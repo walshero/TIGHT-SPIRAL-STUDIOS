@@ -1,94 +1,106 @@
-# Playthrough Sweep — 2026-11-23
+# Playthrough Sweep — 2026-11-30
 
-**Run:** 2026-11-23 11:11 UTC · repo commit `0ee39e1` · agent `playthrough-agent.py` (reporter, always exits 0 — never a deploy gate)
+**Run:** 2026-11-30 11:11 UTC · repo commit `e628407` · agent `playthrough-agent.py` (reporter, always exits 0 — never a deploy gate)
 **Surfaces swept (5):** index.html · arcade.html · choose-your-leader-v7.html · choose-your-leader-v6.html · the-tell.html
-**Prior report:** `reports/playthrough-latest.md` @ 2026-11-16 (HTTP 200, 16,351 B) — 7 days back, a clean one-week diff
+**Prior report:** `reports/playthrough-latest.md` @ 2026-11-23 (HTTP 200, 14,821 B) — 7 days back, a clean one-week diff
 **Runner:** scheduled cloud routine, unattended. One invocation, exit 0. All five surfaces completed; none errored.
 
 ## Classification
 
 | | count | detail |
 |---|---|---|
-| **NEW** | **0** | no finding line appeared that was not in the 2026-11-16 report |
+| **NEW** | **0** | no finding line appeared that was not in the 2026-11-23 report |
 | **FIXED** | **0** | no finding line cleared |
 | **REPEAT** | **4 finding lines** | `index.html` DEAD BUTTONS (2) · v7 CLIPPED TEXT (3) · v7 DEAD BUTTONS (2) · v7 INERT TOUCHES (8) |
 
-**Read this line and stop if you are busy:** no change since 2026-11-16. Nothing broke, nothing was
-fixed, and **not one of the five swept files changed a byte.** All five md5s are identical to last
-week's. This is the quietest possible result: the build stood still and the instrument agreed with
-itself about it.
+**Read this line and stop if you are busy:** no change since 2026-11-23. Every finding line is
+last week's finding line, word for word. The one thing that did move is a *byte* change, not a
+finding: **`arcade.html` was edited and still reports CLEAN.**
 
-## The one thing worth your attention — last week's instrument fault held clean, but is still unguarded
+## The one thing worth your attention — a surface changed and the instrument stayed quiet
 
-Last week's report called out `choose-your-leader-v6.html` reporting **CLIPPED TEXT (7)** on
-2026-11-09 and **CLEAN** on 2026-11-16 off byte-identical bytes, and diagnosed it as an instrument
-fault: every one of those seven clip entries measured `(0px box, 0px of content)`, and a zero-width
-box cannot clip text. The looping-animation settle path at `playthrough-agent.py:219`
-(*"a looping animation never settles; measure anyway"*) can measure before layout exists and report
-the nothing it found as a clip.
+`arcade.html` is the only one of the five whose bytes moved: `95a6d717d4a6` → `537943279b95`.
+Commit `a5e1d82` (2026-11-23 17:03 UTC, *"Self-contained cabinet: cabinet games and Rewilder link
+only to the Cabinet (no Studio, Home or Lab); arcade drops its lab link and gains a jump to the
+games; Rewilder v0.99"*) landed about six hours **after** last week's sweep ran at 11:11 UTC, so
+last week's report described the pre-edit file and this one is the first look at the new bytes.
 
-**This week v6 reports CLEAN again — same bytes (`3e8388c22801`), third consecutive identical
-build, second consecutive clean run.** That is the diagnosis confirmed. The seven clips were never
-in the file.
+The edit is visible in the card exactly where you would expect it. Last week the first walked link
+was `'How EN195 works: the cou'` (the `lab/en195-course.html` link); this week that link is gone and
+`'Go to the games'` is walked in its place. Everything else about the card is identical, and the
+verdict is **CLEAN — 8 clicks, end-reached, nothing mechanical to fix.** A nav rewrite that removes
+one link and adds another is exactly the kind of edit that strands buttons, and none were stranded.
+That is a real pass on changed bytes, which is worth more than the three clean runs on frozen bytes
+that preceded it.
 
-**But the guard was never added.** I checked the CLIPPED TEXT assembly in `playthrough-agent.py`
-(lines 644–654): there is still no `boxH > 0` condition. The false positive is dormant, not fixed —
-it fired once in three runs on unchanged bytes, so it can fire again on any surface with a looping
-animation, and next time it may land on a file somebody *did* edit, where it will read as a real
-regression. Compare v7's three clips this week, which carry real geometry — `(400px box, 417px of
-content)` — and are credible findings.
+The other four surfaces are byte-identical to last week. Nothing else in this repo moved.
 
-The fix is still the one line last week asked for: at the CLIPPED TEXT assembly, drop any entry
-whose measured box is `0px`. One condition, not a rewrite. It is the only open item in this sweep.
+## Still unguarded, third week running — the 0px-box false positive
+
+This is the third consecutive report to say this, so it is stated once and briefly. The CLIPPED
+TEXT assembly in `playthrough-agent.py` (lines 649–654) still has **no `boxH > 0` condition**, and
+line 242 still constructs entries with `"boxH": 0, "needH": 0`. The fault that made
+`choose-your-leader-v6.html` report seven phantom clips on 2026-11-09 is dormant, not fixed.
+
+It has now been dormant for three runs, which is the trap: it fired once on bytes nobody had
+touched, and the next time it fires it may land on a file somebody *did* edit — exactly the case,
+like this week's `arcade.html`, where a false clip reads as a real regression and costs a real
+afternoon. One line at the assembly, skipping any entry whose box measures 0px, closes it.
 
 ## REPEAT — 4 finding lines, summarised not listed
 
-- `index.html` — DEAD BUTTONS (2): `Studio`, `Home`. Unchanged bytes this week (`55be71998ace`),
-  and unchanged findings. These two have now survived an edit (last week) and a quiet week.
+- `index.html` — DEAD BUTTONS (2): `Studio`, `Home`. Unchanged bytes (`55be71998ace`), unchanged
+  finding. Standing item, not a regression.
 - `choose-your-leader-v7.html` — the known August set, unchanged and unsurprising: CLIPPED TEXT (3),
   DEAD BUTTONS (2), INERT TOUCHES (8) in world `#roomStage` (television, evening paper, telephone,
-  doorway, bulletin, wall map). World resolved from `tsp-worlds.json` as designed — the
-  "resolved from tsp-worlds.json" line is expected and correct. Both routes reached their ending.
-- `arcade.html` — CLEAN, unchanged bytes, 3rd consecutive clean run.
-- `choose-your-leader-v6.html` — CLEAN, unchanged bytes, 2nd consecutive clean run (see above).
-- `the-tell.html` — 14 controls showed no DOM change on click, flagged `?` as LIKELY select-state
-  (canvas/style redraw), **not asserted dead**. Identical to last week, down to the count. Still
-  wants one pass by eye; still not a finding the agent is willing to assert.
+  doorway, bulletin, wall map). These are REPEATs until somebody fixes the build; their
+  disappearance is the signal worth shouting about, and it has not happened. v7's clips carry real
+  geometry — `(400px box, 417px of content)` — so unlike v6's phantoms these are credible.
+- `the-tell.html` — 14 controls showed no DOM change on click, flagged `?` (LIKELY select-state,
+  canvas/style redraw) and **not asserted dead**. Byte-identical card to last week. Still wants one
+  pass by eye; the agent declines to call it either way and so does this report.
+- `arcade.html` — CLEAN (see above, on new bytes).
+- `choose-your-leader-v6.html` — CLEAN, unchanged bytes (`3e8388c22801`), 3rd consecutive clean run.
+  The `click timed out on 'Sound'` note is present this week and was present last week; it is not a
+  finding line and has not changed.
 
 ## Byte evidence — what actually moved
 
-| Surface | md5 (12) | vs 2026-11-16 | findings |
-|---|---|---|---|
-| index.html | `55be71998ace` | unchanged | DEAD BUTTONS (2) — repeat |
-| arcade.html | `95a6d717d4a6` | unchanged | CLEAN |
-| choose-your-leader-v7.html | `98c3037f89d8` | unchanged | CLIPPED 3 · DEAD 2 · INERT 8 — all repeat |
-| choose-your-leader-v6.html | `3e8388c22801` | unchanged | CLEAN (2nd consecutive, same bytes) |
-| the-tell.html | `5312b9da8012` | unchanged | 14 select-state controls, not asserted |
+| Surface | md5 (12) | vs 2026-11-23 | size | findings |
+|---|---|---|---|---|
+| index.html | `55be71998ace` | unchanged | 60,956 B | DEAD BUTTONS (2) — repeat |
+| arcade.html | `537943279b95` | **changed** (was `95a6d717d4a6`) | 38,441 B | CLEAN — first run on new bytes |
+| choose-your-leader-v7.html | `98c3037f89d8` | unchanged | 1,585,968 B | CLIPPED 3 · DEAD 2 · INERT 8 — all repeat |
+| choose-your-leader-v6.html | `3e8388c22801` | unchanged | 2,105,777 B | CLEAN (3rd consecutive, same bytes) |
+| the-tell.html | `5312b9da8012` | unchanged | 50,673 B | 14 select-state controls, not asserted |
 
-Zero surfaces moved this week, against one last week. Repo `HEAD` did advance
-(`565e848` → `0ee39e1`), so work landed in the repo — just not in any of the five swept surfaces.
+One surface moved this week, against zero last week. Repo `HEAD` advanced `0ee39e1` → `e628407`,
+so other work landed in the repo as well — `arcade.html` is the only swept surface it touched.
 
 ## Run notes
 
-- Five surfaces, one invocation, exit 0. No surface errored; no Chromium launch fallback needed.
-- `tsp-worlds.json` read automatically; v7's world `#roomStage` resolved from the sidecar as designed.
-- No ledger row written this week. There were no NEW and no FIXED findings, and an append-only
-  record of "nothing happened" is noise. `FUNES-LEDGER.md` is untouched by this run, deliberately.
+- World scoping worked with no flags: v7's INERT TOUCHES resolved world `#roomStage` from
+  `tsp-worlds.json` (the build does not declare its own). The line *"a sidecar world is never
+  silent"* is expected and correct.
+- All five surfaces carry `NO ROUTE` except v7, which has an entry in `tsp-routes.json` and reached
+  **2 of 2 endings** (trust held, trust withheld). The other four are not route-checked at all —
+  endings are unverified there by design, not by failure.
+- No ledger row was written this week. Deliberate: the ledger is append-only, there are no NEW or
+  FIXED findings, and a row saying "nothing happened" is the kind of noise that teaches people to
+  stop reading the ledger.
 
 ## What to do with this, shortest path first
 
-1. **Add the 0px-box guard to `playthrough-agent.py`** (CLIPPED TEXT assembly, ~line 644–654): skip
-   any clip entry whose box measures 0px. One condition. This is the only open item here, and it is
-   in the instrument, not the build — it protects every future sweep from a phantom regression.
-2. **v7's eight inert touches and two dead buttons** remain the real build debt, carried since
-   2026-08-28. Unchanged and not urgent, but they are the thing a founder taste-play would notice.
-3. **`the-tell.html`'s 14 select-state controls** want one look by eye, once. The agent will keep
-   declining to assert them, so this will repeat every week until a human confirms them.
-4. Nothing else. `arcade.html` and `v6` are clean and ready for founder taste-play.
+1. **Add the 0px-box guard to `playthrough-agent.py`** (CLIPPED TEXT assembly, ~lines 649–654): skip
+   any clip entry whose `boxH` is 0. Third ask. One line.
+2. **Look at `the-tell.html` once by eye** — 14 controls the agent will not judge. Five minutes
+   settles whether there is anything there at all.
+3. **The v7 set stays open** (3 clips, 2 dead buttons, 8 inert touches). Known since August, still
+   the largest real defect pile in the sweep. Nothing new to learn from re-reporting it.
 
 ## Raw agent cards
 
-Runs of identical consecutive lines are collapsed as `[xN]`; nothing else is edited.
+Runs of identical lines are collapsed as `[xN]`; nothing else is edited.
 
 ```
 PLAYTHROUGH AGENT — 5 game(s)
@@ -144,7 +156,7 @@ The Ru' navigates to another page (expected for a nav link) — returning to thi
 ┌─ arcade.html
 │  verdict: CLEAN   clicks: 8   end-reached: yes   seed: 1
 │  · NO ROUTE — no entry in tsp-routes.json; endings not checked for this build
-│  · 'How EN195 works: the cou' navigates to another page (expected for a nav link) — returning to this file to keep testing it, not that one
+│  · 'Go to the games' navigates to another page (expected for a nav link) — returning to this file to keep testing it, not that one
 │  · 'Play Kireji Pond' navigates to another page (expected for a nav link) — returning to this file to keep testing it, not that one
 │  · 'Play Reading Lamp' navigates to another page (expected for a nav link) — returning to this file to keep testing it, not that one
 │  · 'Play Dress Rehearsal' navigates to another page (expected for a nav link) — returning to this file to keep testing it, not that one
