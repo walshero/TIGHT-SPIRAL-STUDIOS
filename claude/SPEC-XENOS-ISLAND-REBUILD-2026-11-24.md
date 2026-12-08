@@ -167,3 +167,12 @@ Rules added as checks, not prose:
 Gates: contrast SHIP 10.05, v4 SHIP, comfort pass, voice SHIP, intent clean, World Fingers SHIP x3 (110 routes, 61 objects), World Eyes SHIP. Offline, no emoji.
 
 Still open: 2013 stairs are wide and many-stepped (ours: 3 treads); Market's north lamp row sits behind the pagoda so it carries no lights; back-facing walk; speech bubbles; kiosk hover glow.
+
+## Unlimited-SVG probe (2026-12-08)
+Founder asked to use Baidu's Unlimited-SVG (MIT, released 2026-12-01, image to SVG, 3B MoE, about 0.5B active, NVIDIA BF16 GPU only) to raise fidelity. Founder approved sending one sprite (the train, 432x378) to the public Hugging Face demo (baidu-unlimited-svg.hf.space) through a Zapier code action (Drive file to /gradio_api/upload, then /gradio_api/call/generate).
+Measured:
+- The pipeline works: upload, call and stream all return; the model reads the sprite correctly (its title: a locomotive with a high water tank, front engine and curved rails) and writes structured SVG (named gradients for boiler, brass, green paint, chimney; grouped parts).
+- Anonymous calls are capped by duration: a 400-token take finished (154 tokens); a 3,000-token take was refused ("requested GPU duration 236s is larger than the maximum allowed; PRO allows up to 40 min"). Estimated speed about 17 tokens/s.
+- A full sprite needs thousands of tokens, so the free anonymous demo cannot finish even one.
+Not run: the workspace has no GPU and cannot reach Hugging Face; the founder's Mac was offline and cannot run the CUDA code anyway.
+Ways to scale (founder's call): Hugging Face PRO on his account, or a public duplicate of the Space on paid GPU hardware under his account. The Zapier action code_action_googledrivecliapi__drive_image_to_unlimited_svg is in place; point it at the new host.
