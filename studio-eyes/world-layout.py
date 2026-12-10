@@ -29,7 +29,7 @@ JS = """() => {
   const names = Object.keys(D), walks = {};
   for (const a of names) for (const b of names) if (a < b) {
     const p = X.findPath([D[a][0], D[a][1] + 30], [D[b][0], D[b][1] + 30]);
-    let L = 0; if (p) for (let i = 1; i < p.length; i++) L += Math.hypot(p[i][0] - p[i-1][0], p[i][1] - p[i-1][1]);
+    let L = 0; if (p && p.length) L = Math.hypot(p[0][0] - D[a][0], p[0][1] - D[a][1] - 30); if (p) for (let i = 1; i < p.length; i++)   /* findPath omits the start point */ L += Math.hypot(p[i][0] - p[i-1][0], p[i][1] - p[i-1][1]);
     walks[a + '|' + b] = p ? Math.round(L) : -1;
   }
   let land = 0, cov = 0; const S = 16;
@@ -53,7 +53,7 @@ async def grab(path):
 
 
 def main():
-    path = sys.argv[1]; speed = 110.0
+    path = sys.argv[1]; speed = 147.0   # engine: SPEED 115*CH(0.8), x1.6 on paths over 3 nodes
     if '--speed' in sys.argv: speed = float(sys.argv[sys.argv.index('--speed') + 1])
     import os; r = asyncio.run(grab(os.path.abspath(path)))
     if not r: print('HALT  L-HOOK  no window.__xen; build exposes no debug hook (NOT ARMED)'); sys.exit(1)
