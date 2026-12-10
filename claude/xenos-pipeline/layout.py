@@ -1,5 +1,5 @@
 import cv2,numpy as np,json,heapq
-S=3  # world px per map px (v0.14: was 5; founder took the 40% shrink)
+S=3.9  # v0.21: founder 2026-12-10 "too compact": 30% larger each way (v0.13 was 5, v0.14-v0.20 was 3)
 m=cv2.imread('isle_map.jpg');H,W=m.shape[:2]
 hsv=cv2.cvtColor(m,cv2.COLOR_BGR2HSV)
 sea=((hsv[...,0]>=85)&(hsv[...,0]<=112)&(hsv[...,1]>90))|(hsv[...,2]<40)
@@ -14,7 +14,7 @@ for i in range(1,n2):
     if a<1500 and x>0 and y>0 and x+w<W and y+h<H:land[lab2==i]=1
 cv2.imwrite('land_map.png',land*255)
 # upscale to world grid at 8px cells
-CELL=8;GW,GH=W*S//CELL,H*S//CELL
+CELL=8;GW,GH=int(W*S//CELL),int(H*S//CELL)
 L=cv2.resize(land.astype(np.float32),(GW,GH),interpolation=cv2.INTER_LINEAR)
 L=(cv2.GaussianBlur(L,(0,0),2.5)>0.5).astype(np.uint8)
 def contours(mask,scale,eps=1.2,minA=50):
@@ -29,8 +29,9 @@ def contours(mask,scale,eps=1.2,minA=50):
     return out
 landP=contours(L,CELL)
 grass=cv2.erode(L,np.ones((7,7),np.uint8));grassP=contours(grass,CELL)
-D={'University':(186,118),'Lobby':(330,190),'Market':(547,180),'Pier':(118,292),'Palace gardens':(568,328),'Windmill Hill':(292,48)}  # v0.14: districts spread to use the NE lobe and the south peninsula
-DW={k:[x*S,y*S] for k,(x,y) in D.items()}
+D={'University': (200, 164), 'Lobby': (338, 196), 'Market': (547, 180), 'Pier': (144, 287), 'Palace gardens': (597, 372), 'Windmill Hill': (436, 108)}  # v0.21 World Bible: districts moved onto the broad land (Gardens to the south peninsula, Windmill Hill to the north field)
+DW={k:[round(x*S),round(y*S)] for k,(x,y) in D.items()}
+STN=[2080,1720]  # v0.21: open field on the south peninsula kept for the founder's new stations
 for k,(x,y) in DW.items():print(k,x,y,'land' if L[y//CELL,x//CELL] else 'SEA')
 # roads: A* on land grid preferring distance from shore
 dist=cv2.distanceTransform(L,cv2.DIST_L2,5)
@@ -54,12 +55,12 @@ def astar(a,b):
         for i in range(len(q)-1):n+= [0.75*q[i]+0.25*q[i+1],0.25*q[i]+0.75*q[i+1]]
         n.append(q[-1]);pts=np.array(n)
     return [[round(float(x)),round(float(y))] for x,y in pts]
-R=[('Pier','University'),('University','Lobby'),('Lobby','Market'),('Market','Palace gardens'),('University','Windmill Hill'),('Lobby','Pier')]
-roads=[astar(DW[a],DW[b]) for a,b in R]
-json.dump({'S':S,'W':W*S,'H':H*S,'cell':CELL,'gw':GW,'gh':GH,'land':landP,'grass':grassP,'districts':DW,'roads':roads,
+R=[('Pier','University'),('University','Lobby'),('Lobby','Market'),('Market','Palace gardens'),('Palace gardens','Stations'),('Lobby','Windmill Hill'),('Lobby','Pier')]
+_RD={**DW,'Stations':STN};roads=[astar(_RD[a],_RD[b]) for a,b in R]
+json.dump({'S':S,'W':round(W*S),'H':round(H*S),'cell':CELL,'gw':GW,'gh':GH,'land':landP,'grass':grassP,'districts':DW,'roads':roads,
   'LAND':''.join('1' if v else '0' for v in L.ravel())},open('isle.json','w'))
 vis=cv2.resize(m,(W*2,H*2));
 for P in landP:cv2.polylines(vis,[(np.array(P)/S*2).astype(np.int32)],True,(0,255,255),1)
 for r in roads:cv2.polylines(vis,[(np.array(r)/S*2).astype(np.int32)],False,(0,0,255),2)
-for k,(x,y) in DW.items():cv2.circle(vis,(x*2//S,y*2//S),6,(255,0,255),-1);cv2.putText(vis,k,(x*2//S+8,y*2//S),0,0.5,(255,255,255),2)
+for k,(x,y) in DW.items():cv2.circle(vis,(int(x*2//S),int(y*2//S)),6,(255,0,255),-1);cv2.putText(vis,k,(int(x*2//S+8),int(y*2//S)),0,0.5,(255,255,255),2)
 cv2.imwrite('layout_vis.jpg',vis);print('world',W*S,H*S,'land polys',len(landP))

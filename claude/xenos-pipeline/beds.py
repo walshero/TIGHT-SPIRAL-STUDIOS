@@ -5,6 +5,9 @@ from shapely.ops import unary_union
 W=json.load(open('isle_world.json'));P=json.load(open('props.json'))
 K=0.42
 obst=[Polygon(p['fp']).buffer(10) for p in W['props']]
+from shapely.geometry import box as _box
+_SMALL=('lightpost','palm','lampX','cartM','tree','stilt')
+BLD=[_box(p['x'],p['y'],p['x']+P[p['p']]['w'],p['y']+P[p['p']]['h']) for p in W['props'] if not p['p'].startswith(_SMALL)]   # v0.21: beds never against a building face
 roads=unary_union([LineString(r).buffer(46) for r in W['roads'] if len(r)>1])
 land=unary_union([Polygon(p).buffer(0) for p in W['land']]).buffer(-20)
 placed=[];n=0;ri=0;REASONS={}
@@ -20,7 +23,8 @@ inner=PU.buffer(-4)
 def fit2(name,anchor_local,Q):
     m=P[name];lx,ly=anchor_local;x=Q[0]-lx;y=Q[1]-ly
     fp=[[round(x+a_,1),round(y+b_,1)] for a_,b_ in m['fp']];pg=Polygon(fp)
-    why=('sea' if not land.contains(pg) else 'plaza' if pg.intersects(inner) else 'road' if pg.intersects(roads) else 'prop' if any(pg.intersects(o) for o in obst) else 'bed' if any(pg.buffer(8).intersects(q) for q in placed) else '')
+    sb=_box(x,y,x+m['w'],y+m['h'])
+    why=('sea' if not land.contains(pg) else 'face' if any(sb.intersection(b).area/sb.area>.10 for b in BLD) else 'plaza' if pg.intersects(inner) else 'road' if pg.intersects(roads) else 'prop' if any(pg.intersects(o) for o in obst) else 'bed' if any(pg.buffer(8).intersects(q) for q in placed) else '')
     REASONS[why]=REASONS.get(why,0)+1
     return None if why else (dict(p=name,x=round(x,1),y=round(y,1),fp=fp),pg)
 geoms=getattr(PU,'geoms',[PU])

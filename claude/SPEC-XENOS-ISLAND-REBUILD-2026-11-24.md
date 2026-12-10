@@ -176,3 +176,12 @@ Measured:
 - A full sprite needs thousands of tokens, so the free anonymous demo cannot finish even one.
 Not run: the workspace has no GPU and cannot reach Hugging Face; the founder's Mac was offline and cannot run the CUDA code anyway.
 Ways to scale (founder's call): Hugging Face PRO on his account, or a public duplicate of the Space on paid GPU hardware under his account. The Zapier action code_action_googledrivecliapi__drive_image_to_unlimited_svg is in place; point it at the new host.
+
+## v0.21 layout candidate (2026-12-10), awaiting founder approval
+Founder: "the world is too compact and there's too much overlap." Built per claude/XENOS-WORLD-BIBLE-2026-12-10.md, blockout first.
+- World 2250 x 1500 to 2925 x 1950 (30% larger each way). Districts moved onto the broad land: Palace gardens to the east lobe, Windmill Hill to the north field; the south peninsula is an open Stations field kept for the founder's new stations (fort stands at its edge).
+- New placer claude/xenos-pipeline/blockout.py replaces the accreted packer: every building has an authored position on the plan; the solver only nudges it (up to 140 px) off squares, lanes, other footprints and sprite overlaps. Beds may not touch a building face; tree groves fill open fields away from squares and lanes.
+- world-layout.py: v0.20 HALT (64% covered, 30 overlaps, every centre occupied) to v0.21 SHIP (44% covered, 0 overlaps, every square open; one WARN: Lobby to Windmill Hill 3.5 s). World Fingers SHIP (33/33 taps, 110 routes); contrast SHIP 10.05, comfort, voice, intent clean.
+- Candidate (private artifact): https://claude.ai/artifact/BYJ1tnJUkz92cFsmtVczzs, sha256 33659e41..., 2,118,661 bytes. The live v0.20 artifact is unchanged.
+- Gate fix: world-layout.py walk lengths now include the first leg (findPath omits the start point); speed 147 px/s (engine SPEED 115 x 0.8, x1.6 on long paths).
+Open for the art pass after approval: planter beds (0 placed; every candidate touched a building face), a denser dressing pass at the squares' edges, Windmill Hill reads close to the Market in its view.
