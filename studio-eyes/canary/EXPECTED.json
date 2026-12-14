@@ -190,5 +190,17 @@
   "expect": "HALT",
   "code": "CONTRAST",
   "why": "Twin of p14 with ink truly too dark. The seen-ground fix must measure, not skip."
+ },
+ {
+  "file": "p15-svg-sign-text.html",
+  "expect": "PASS",
+  "code": null,
+  "why": "SVG text paints with fill. Dark red on a white sign, read as white CSS ink against its own glyphs (Mail Drop, 2026-12-14)."
+ },
+ {
+  "file": "t19-svg-sign-faint.html",
+  "expect": "HALT",
+  "code": "CONTRAST",
+  "why": "Twin of p15 with pale letters. SVG text must be measured by fill against the shapes behind it."
  }
 ]

@@ -411,11 +411,17 @@ PROBE = r"""
     // 2026-12-14: tag the element so the pixel sampler can find it again and scroll
     // it into view (see seen_ground below). A closed <details> body is not painted.
     el.setAttribute('data-se-t', String(out.texts.length));
+    // 2026-12-14: SVG text paints with FILL, not color. Reading cs.color measured the
+    // page's body ink (Mail Drop's "MAIL" sign: white CSS color, red fill) and the
+    // glyph blanker never touched it, so the sampler saw its own red glyphs: 1.1:1.
+    const isSvgText = !!el.closest('svg') && el instanceof SVGElement;
+    const svgFill = isSvgText && /^rgba?\(/.test(cs.fill || '') ? cs.fill : null;
     out.texts.push({
+      svg: isSvgText,
       closed: !!(el.closest('details:not([open])') && !el.closest('summary')),
       text: t.slice(0,40),
       sel: chain[0].sel,
-      color: cs.color,
+      color: svgFill || cs.color,
       chain: chain,
       large: (fs >= 24 || (fs >= 18.66 && bold)),
       rect: {x:r.x, y:r.y, w:r.width, h:r.height},
@@ -618,7 +624,8 @@ PROBE = PROBE + _CLIP_BODY + r"""
 # that derives from it paints exactly as it did. Layout is untouched, so the rects
 # collected from the live page still land where they landed.
 GROUND_CSS = ("*,*::before,*::after{-webkit-text-fill-color:transparent!important;"
-              "text-shadow:none!important;-webkit-text-stroke-width:0!important}")
+              "text-shadow:none!important;-webkit-text-stroke-width:0!important}"
+              "svg text,svg tspan,svg textPath{fill:transparent!important;stroke:transparent!important}")
 
 def ground_screenshot(page):
     """The page as painted, minus the glyphs. One shot serves every text on it."""
@@ -674,7 +681,8 @@ SEEN_JS = r"""(i) => {
   window.__seSaved = { list: saved, x: scrollX, y: scrollY };
   el.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' });
   const g = document.createRange(); g.selectNodeContents(el);
-  const b = g.getBoundingClientRect();
+  let b = g.getBoundingClientRect();
+  if (b.width < 2 || b.height < 2) b = el.getBoundingClientRect();
   let x0 = b.left, y0 = b.top, x1 = b.right, y1 = b.bottom;
   for (let q = el.parentElement; q && q !== document.documentElement; q = q.parentElement) {
     const s = getComputedStyle(q);
@@ -752,6 +760,8 @@ def audit_page(page, path, mode_label):
         if not fg:
             continue
         ground, gsel, gimg = resolve_ground(t['chain'])
+        if t.get('svg') and not gimg:
+            gimg = 'svg'   # what sits behind SVG text is drawn shapes: measure pixels
         fgc = flatten(fg, ground)
         floor = WCAG_LARGE if t['large'] else WCAG_TEXT
 
