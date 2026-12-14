@@ -408,7 +408,11 @@ PROBE = r"""
     }
     const fs = parseFloat(cs.fontSize);
     const bold = (parseInt(cs.fontWeight) || 400) >= 700;
+    // 2026-12-14: tag the element so the pixel sampler can find it again and scroll
+    // it into view (see seen_ground below). A closed <details> body is not painted.
+    el.setAttribute('data-se-t', String(out.texts.length));
     out.texts.push({
+      closed: !!(el.closest('details:not([open])') && !el.closest('summary')),
       text: t.slice(0,40),
       sel: chain[0].sel,
       color: cs.color,
@@ -652,6 +656,68 @@ def px_bg_under(png_bytes, rect, dpr=1):
     lo = min(px, key=lum); hi = max(px, key=lum)
     return lo, hi
 
+# SEEN GROUND (2026-12-14). The sampler took ONE screenshot of the first screen and
+# read the pixels at each text's box. Text below the fold, or below the fold of an
+# inner scroller (a How to play panel with overflow:auto), was not on that screenshot:
+# the crop came back empty and the code fell through to judging the ink against
+# WHITE. Triangulate's cream "Keyboard:" line on a dark stone card (about 9:1 to the
+# eye, checked in the cloud browser at 1280x800) was HALTed at 1.7:1 that way, and
+# the same fault ran across the fleet. The fix asks the renderer again: scroll the
+# text into view in every scroller, clip its box to what those scrollers actually
+# show, photograph just that box with the glyphs blanked, then put every scroll
+# position back. Canaries p14 (PASS) and t18 (HALT) hold both sides.
+SEEN_JS = r"""(i) => {
+  const el = document.querySelector('[data-se-t="' + i + '"]');
+  if (!el) return null;
+  const saved = [];
+  for (let q = el.parentElement; q; q = q.parentElement) saved.push([q, q.scrollTop, q.scrollLeft]);
+  window.__seSaved = { list: saved, x: scrollX, y: scrollY };
+  el.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' });
+  const g = document.createRange(); g.selectNodeContents(el);
+  const b = g.getBoundingClientRect();
+  let x0 = b.left, y0 = b.top, x1 = b.right, y1 = b.bottom;
+  for (let q = el.parentElement; q && q !== document.documentElement; q = q.parentElement) {
+    const s = getComputedStyle(q);
+    if (s.overflowX === 'visible' && s.overflowY === 'visible') continue;
+    if (q === document.body) continue;
+    const c = q.getBoundingClientRect();
+    x0 = Math.max(x0, c.left); y0 = Math.max(y0, c.top);
+    x1 = Math.min(x1, c.right); y1 = Math.min(y1, c.bottom);
+  }
+  x0 = Math.max(x0, 0); y0 = Math.max(y0, 0);
+  x1 = Math.min(x1, innerWidth); y1 = Math.min(y1, innerHeight);
+  if (x1 - x0 < 2 || y1 - y0 < 2) return null;
+  return { x: x0, y: y0, w: x1 - x0, h: y1 - y0 };
+}"""
+UNSEE_JS = r"""() => { const s = window.__seSaved; if (!s) return;
+  for (const [q, t, l] of s.list) { q.scrollTop = t; q.scrollLeft = l; }
+  window.scrollTo(s.x, s.y); delete window.__seSaved; }"""
+
+def seen_ground(page, i):
+    """(lo, hi) backdrop extremes behind text i as a reader would see it once
+    scrolled to, or None if it cannot be brought into view at all."""
+    try:
+        r = page.evaluate(SEEN_JS, i)
+        if not r:
+            return None
+        page.evaluate("""(css)=>{let el=document.getElementById('se-ground-probe');
+            if(!el){el=document.createElement('style');el.id='se-ground-probe';
+            document.head.appendChild(el);} el.textContent=css;}""", GROUND_CSS)
+        try:
+            png = page.screenshot(clip={'x': r['x'], 'y': r['y'], 'width': r['w'], 'height': r['h']},
+                                  animations='disabled')
+        finally:
+            page.evaluate("()=>{const el=document.getElementById('se-ground-probe');"
+                          "if(el) el.remove();}")
+        return px_bg_under(png, {'x': 0, 'y': 0, 'w': r['w'], 'h': r['h']})
+    except Exception:
+        return None
+    finally:
+        try:
+            page.evaluate(UNSEE_JS)
+        except Exception:
+            pass
+
 def resolve_ground(chain):
     """Nearest ancestor with an OPAQUE background. No guessing — the browser
     already told us the computed backgroundColor of every ancestor."""
@@ -676,6 +742,8 @@ def resolve_ground(chain):
 def audit_page(page, path, mode_label):
     halts = []
     d = page.evaluate(PROBE)
+    for i, t in enumerate(d['texts']):
+        t['_i'] = i
 
     # -- 1. CONTRAST (computed grounds)
     shot = None
@@ -687,10 +755,15 @@ def audit_page(page, path, mode_label):
         fgc = flatten(fg, ground)
         floor = WCAG_LARGE if t['large'] else WCAG_TEXT
 
+        if t.get('closed'):
+            continue  # inside a closed <details>: not painted, nothing to read yet
+
         if gimg:  # text sits on an image/gradient -> MEASURE THE PIXELS
-            if shot is None:
-                shot = ground_screenshot(page)
-            got = px_bg_under(shot, t.get('trect') or t['rect'])
+            got = seen_ground(page, t['_i'])
+            if got is None:
+                # It could not be brought into view at all. That is a CLIPPED or
+                # ESCAPED question, never a reason to judge the ink against white.
+                continue
             if got:
                 lo, hi = got
                 r = min(ratio(fgc, lo), ratio(fgc, hi))

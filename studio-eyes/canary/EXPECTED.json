@@ -178,5 +178,17 @@
   "expect": "PASS",
   "code": "",
   "why": "Floor 14 false-positive trap: a fixed bottom bar with the page padded by its height and scroll-padding for focus."
+ },
+ {
+  "file": "p14-gradient-card-in-scroller.html",
+  "expect": "PASS",
+  "code": null,
+  "why": "Cream ink on a dark gradient card below an inner scroller's fold, plus a closed details. Was judged against white (Triangulate, 2026-12-14)."
+ },
+ {
+  "file": "t18-low-ink-in-scroller.html",
+  "expect": "HALT",
+  "code": "CONTRAST",
+  "why": "Twin of p14 with ink truly too dark. The seen-ground fix must measure, not skip."
  }
 ]
