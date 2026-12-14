@@ -1,43 +1,46 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
 eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./kireji-pond.html
-  SENSES CRAWL  kireji-pond.html  md5 d834123a1797b70442fff6185e55c55c
-    states 8 · steps 120 · audio sources 45 · page errors 0 · external requests 0
+  SENSES CRAWL  kireji-pond.html  md5 a9fa6443ca1bfbb5b68c7389cbe4566f
+    states 8 · steps 120 · audio sources 41 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/kireji-pond/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  kireji-pond.html  md5 d834123a1797b70442fff6185e55c55c
+  STUDIO EARS · LAYER 1  kireji-pond.html  md5 a9fa6443ca1bfbb5b68c7389cbe4566f
   VERDICT  PASS
     WARN  E5 SIGHT ALONE  6 of 7 state changes carry no sound, vibration or announcement: step 0 "Mode: Day. Tap for Night."; step 1 "Mode: Night. Tap for Sharp, "; step 2 "Mode: Sharp, high contrast. "; step 3 "Haiku fridge: 0 of 12 collec"; step 8 "Mode: Day. Tap for Night."; step 9 "Haiku fridge: 0 of 12 collec". [CITED] XAG 103.
-    fact  mute: {'found': True, 'control': 'Sound on', 'before_dbfs': -36, 'after_press_dbfs': -76.7, 'label_after': 'Sound off', 'after_second_press_dbfs': -35}
+    fact  mute: {'found': True, 'control': 'Sound on', 'before_dbfs': -29.6, 'after_press_dbfs': -82.1, 'label_after': 'Sound off', 'after_second_press_dbfs': -30.1}
     fact  channels: {'state_changes': 7, 'with_sound': 0, 'with_vibration': 0, 'with_announcement': 1, 'sight_only': 6}
-    fact  level: {'peak_linear': 0.1278, 'rms_max_dbfs': -28.9}
+    fact  level: {'peak_linear': 0.1258, 'rms_max_dbfs': -28.7}
 -- fingers play
-  STUDIO FINGERS · PLAY  kireji-pond.html  md5 d834123a1797b70442fff6185e55c55c  (120 taps, 8 states)
+  STUDIO FINGERS · PLAY  kireji-pond.html  md5 a9fa6443ca1bfbb5b68c7389cbe4566f  (120 taps, 8 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  kireji-pond.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 331  p50 16.7 ms  p95 16.8 ms  longest task 143 ms
-    HALT F5 BROKEN_MOTION escaped the page: ellipse at 813,583
-    HALT F5 BROKEN_MOTION escaped the page: ellipse at 793,530
-    HALT F5 BROKEN_MOTION escaped the page: ellipse at 845,577
+    frames 330  p50 16.7 ms  p95 16.8 ms  longest task 137 ms
     WARN COVERED button#snd "Tap for sound" sits under h2#hfTitle in this state, so a tap cannot reach it
     WARN COVERED button#tNext "Next" sits under ol#hfGrid.hfgrid in this state, so a tap cannot reach it
     WARN COVERED button#tSkip "Skip to the stream" sits under ol#hfGrid.hfgrid in this state, so a tap cannot reach it
     WARN COVERED canvas#fx "" sits under li.hfcell in this state, so a tap cannot reach it
     WARN F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)
-    == HALT
+    == PASS
 -- top floor
   PASS ./kireji-pond.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
-         ESCAPED_TEXT [default x2.0] p.jp "古池や" leaves div.basho by 14px on the X axis. A word outside its box is a word the reader has to chase.
+       HALT — 2 defect(s):
+         ESCAPED_TEXT [default x2.0] p.ro "furu ike ya" leaves div.basho by 11px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] p.gl "old pond —" leaves div.basho by 9px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
-  PERSONAS  kireji-pond.html  md5 d834123a1797b70442fff6185e55c55c
-    sighted.md 184 lines · ear.md 179 lines · fingers-states.json: 0 under-floor targets across 8 states
+  PERSONAS  kireji-pond.html  md5 a9fa6443ca1bfbb5b68c7389cbe4566f
+    sighted.md 184 lines · ear.md 178 lines · fingers-states.json: 0 under-floor targets across 8 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/kireji-pond; they predict, the founder's play grades)
 exit=1

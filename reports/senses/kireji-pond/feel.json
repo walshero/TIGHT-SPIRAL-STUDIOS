@@ -3,15 +3,11 @@
  "taps": 2,
  "answered": 2,
  "median_first_ms": 60,
- "frames": 331,
+ "frames": 330,
  "p50_ms": 16.7,
  "p95_ms": 16.8,
- "longest_task_ms": 143,
- "halts": [
-  "F5 BROKEN_MOTION escaped the page: ellipse at 813,583",
-  "F5 BROKEN_MOTION escaped the page: ellipse at 793,530",
-  "F5 BROKEN_MOTION escaped the page: ellipse at 845,577"
- ],
+ "longest_task_ms": 137,
+ "halts": [],
  "warns": [
   "COVERED button#snd \"Tap for sound\" sits under h2#hfTitle in this state, so a tap cannot reach it",
   "COVERED button#tNext \"Next\" sits under ol#hfGrid.hfgrid in this state, so a tap cannot reach it",
@@ -30,7 +26,7 @@
    "control": "button#hfOpen",
    "label": "Haiku fridge: 0 of 12 collecte",
    "first_ms": 60,
-   "ambient": 0.0031
+   "ambient": 0.003
   }
  ]
 }
