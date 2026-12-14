@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-update-the-model.html
 
-build review-update-the-model.html · md5 b2517a9ab2e09a28b96e2796a116eb59 · crawled 2026-12-14T18:24:49+0000 · viewport 400x840
+build review-update-the-model.html · md5 af947eef921c50a9fed956ece5e14558 · crawled 2026-12-14T23:34:01+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -21,6 +21,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -47,13 +48,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "A famous scientist saying the opposite."
     - button "Nothing — I've watched heavy things land first my whole life."
     - button "I'm honestly not sure what would."
-  - button "Meet the evidence" [disabled]
-  - 'button "Next: the 10% brain ›"'
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home — studio
+  - button "Meet the evidence" [disa
 ```
 
 ## State 1  (reached by: step 1: TWO The 10% Brain)
@@ -67,6 +62,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -95,13 +91,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "Not sure what would."
   - button "Meet the evidence" [disabled]
   - 'button "‹ Back: the drop test"'
-  - 'button "Next: the full moon ›"'
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home — studio front door":
-    - /url
+  - 'button "Next:
 ```
 
 ## State 2  (reached by: step 2: THREE The Full Moon)
@@ -115,6 +105,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -143,12 +134,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "Counting ER visits on full-moon nights vs. all other nights, across many months."
     - button "More stories from nurses who were there."
     - button "Nothing — I've felt the full-moon nights myself."
-    - button "Not sure what would."
-  - button "Meet the evidence" [disabled]
-  - 'button "‹ Back: the 10% brain"'
-  - button "See how you updated ›"
-- navigation "Page navigation":
-  - link "Back to the iSL
+    - button "Not sure what wou
 ```
 
 ## State 3  (reached by: step 3: Counting ER visits on full-moon nights vs. all other nights,)
@@ -162,6 +148,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -190,12 +177,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "Counting ER visits on full-moon nights vs. all other nights, across many months." [pressed]
     - button "More stories from nurses who were there."
     - button "Nothing — I've felt the full-moon nights myself."
-    - button "Not sure what would."
-  - button "Meet the evidence"
-  - 'button "‹ Back: the 10% brain"'
-  - button "See how you updated ›"
-- navigation "Page navigation":
-  - link "Back to the iSLO
+    - button "Not sur
 ```
 
 ## State 4  (reached by: step 4: More stories from nurses who were there.)
@@ -209,6 +191,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -237,12 +220,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "Counting ER visits on full-moon nights vs. all other nights, across many months."
     - button "More stories from nurses who were there." [pressed]
     - button "Nothing — I've felt the full-moon nights myself."
-    - button "Not sure what would."
-  - button "Meet the evidence"
-  - 'button "‹ Back: the 10% brain"'
-  - button "See how you updated ›"
-- navigation "Page navigation":
-  - link "Back to the iSLO
+    - button "Not sur
 ```
 
 ## State 5  (reached by: step 5: Nothing — I've felt the full-moon nights myself.)
@@ -256,6 +234,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -284,12 +263,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "Counting ER visits on full-moon nights vs. all other nights, across many months."
     - button "More stories from nurses who were there."
     - button "Nothing — I've felt the full-moon nights myself." [pressed]
-    - button "Not sure what would."
-  - button "Meet the evidence"
-  - 'button "‹ Back: the 10% brain"'
-  - button "See how you updated ›"
-- navigation "Page navigation":
-  - link "Back to the iSLO
+    - button "Not sur
 ```
 
 ## State 6  (reached by: step 6: Not sure what would.)
@@ -303,6 +277,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -331,12 +306,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "Counting ER visits on full-moon nights vs. all other nights, across many months."
     - button "More stories from nurses who were there."
     - button "Nothing — I've felt the full-moon nights myself."
-    - button "Not sure what would." [pressed]
-  - button "Meet the evidence"
-  - 'button "‹ Back: the 10% brain"'
-  - button "See how you updated ›"
-- navigation "Page navigation":
-  - link "Back to the iSLO
+    - button "Not sure what wou
 ```
 
 ## State 7  (reached by: step 7: Meet the evidence)
@@ -350,6 +320,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -378,10 +349,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "Counting ER visits on full-moon nights vs. all other nights, across many months."
     - button "More stories from nurses who were there."
     - button "Nothing — I've felt the full-moon nights myself."
-    - button "Not sure what would." [pressed]
-  - button "Meet the evidence"
-  - paragraph: The evidence
-  - paragraph: Researchers have done exactly that count, many times. A review pooling dozens
+    - button "Not sur
 ```
 
 ## State 8  (reached by: step 9: Brain scans of ordinary people doing ordinary things — to se)
@@ -395,6 +363,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -423,13 +392,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "Not sure what would."
   - button "Meet the evidence"
   - 'button "‹ Back: the drop test"'
-  - 'button "Next: the full moon ›"'
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home — studio front door":
- 
+  - 'butt
 ```
 
 ## State 9  (reached by: step 10: A convincing TED talk.)
@@ -443,6 +406,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -471,13 +435,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "Not sure what would."
   - button "Meet the evidence"
   - 'button "‹ Back: the drop test"'
-  - 'button "Next: the full moon ›"'
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home — studio front door":
- 
+  - 'butt
 ```
 
 ## State 10  (reached by: step 11: Nothing — it matches how unfocused I feel.)
@@ -491,6 +449,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -519,13 +478,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "Not sure what would."
   - button "Meet the evidence"
   - 'button "‹ Back: the drop test"'
-  - 'button "Next: the full moon ›"'
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home — studio front door":
- 
+  - 'butt
 ```
 
 ## State 11  (reached by: step 13: A drop test with the air removed — so weight is the only thi)
@@ -539,6 +492,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -565,13 +519,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "A famous scientist saying the opposite."
     - button "Nothing — I've watched heavy things land first my whole life."
     - button "I'm honestly not sure what would."
-  - button "Meet the evidence"
-  - 'button "Next: the 10% brain ›"'
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home
+  - button "Meet
 ```
 
 ## State 12  (reached by: step 14: A famous scientist saying the opposite.)
@@ -585,6 +533,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -611,13 +560,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "A famous scientist saying the opposite." [pressed]
     - button "Nothing — I've watched heavy things land first my whole life."
     - button "I'm honestly not sure what would."
-  - button "Meet the evidence"
-  - 'button "Next: the 10% brain ›"'
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home
+  - button "Meet
 ```
 
 ## State 13  (reached by: step 15: Nothing — I've watched heavy things land first my whole life)
@@ -631,6 +574,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -657,13 +601,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "A famous scientist saying the opposite."
     - button "Nothing — I've watched heavy things land first my whole life." [pressed]
     - button "I'm honestly not sure what would."
-  - button "Meet the evidence"
-  - 'button "Next: the 10% brain ›"'
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home
+  - button "Meet
 ```
 
 ## State 14  (reached by: step 16: I'm honestly not sure what would.)
@@ -677,6 +615,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -703,13 +642,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "A famous scientist saying the opposite."
     - button "Nothing — I've watched heavy things land first my whole life."
     - button "I'm honestly not sure what would." [pressed]
-  - button "Meet the evidence"
-  - 'button "Next: the 10% brain ›"'
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home
+  - button "Meet
 ```
 
 ## State 15  (reached by: step 17: Next: the 10% brain ›)
@@ -723,6 +656,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -751,13 +685,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "Not sure what would."
   - button "Meet the evidence"
   - 'button "‹ Back: the drop test"'
-  - 'button "Next: the full moon ›"'
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home — studio front door":
- 
+  - 'butt
 ```
 
 ## State 16  (reached by: step 18: Next: the full moon ›)
@@ -771,6 +699,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -799,10 +728,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "Counting ER visits on full-moon nights vs. all other nights, across many months."
     - button "More stories from nurses who were there."
     - button "Nothing — I've felt the full-moon nights myself."
-    - button "Not sure what would." [pressed]
-  - button "Meet the evidence"
-  - paragraph: The evidence
-  - paragraph: Researchers have done exactly that count, many times. A review pooling dozens
+    - button "Not sur
 ```
 
 ## State 17  (reached by: step 19: See how you updated ›)
@@ -816,6 +742,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -835,8 +762,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - list:
     - listitem: Hypothesis — state the belief so it could be proven wrong. "Heavier falls faster" is science; "some things are meant to fall" is not — nothing could test it.
     - listitem: Evidence — go to the world and weigh what it actually shows. A story, a feeling, or a crowd agreeing are not the same as a count in a vacuum.
-    - listitem: Revision — move your confidence by however much the evidence earns. Not all the way for a rumor; a long way for a clean test. Then run the loop again.
-  - paragraph: "Where the evidence comes from. The drop test: NASA's Apollo 15 hammer–feather demonstration (1971) and Galileo's Two New Sci
+    - listitem: Revision — move your confidence by however much the evidence earns. Not all the way for a rumor; a long way for a c
 ```
 
 ## State 18  (reached by: step 24: ‹ Back: the drop test)
@@ -850,6 +776,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
   - heading "How sure are you — and what would change your mind?" [level=1]:
     - text: How sure are you — and
@@ -876,13 +803,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
     - button "A famous scientist saying the opposite."
     - button "Nothing — I've watched heavy things land first my whole life."
     - button "I'm honestly not sure what would." [pressed]
-  - button "Meet the evidence"
-  - 'button "Next: the 10% brain ›"'
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home
+  - button "Meet
 ```
 
 ## Steps: what you pressed, what you heard

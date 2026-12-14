@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-ai-resilient-assignment.html
 
-build review-ai-resilient-assignment.html · md5 d2346cf4ca3ae3e1ea5efa051b8ffd9c · crawled 2026-12-14T18:33:49+0000 · viewport 400x840
+build review-ai-resilient-assignment.html · md5 a8d9c267df14015c6c2e08ade75023fc · crawled 2026-12-14T23:33:57+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -108,8 +108,8 @@ visible text (first 600 chars):
 - step 1: tap "PARTLY" at y=398 -> state 2 (new)
 - step 2: tap "NOT YET" at y=450 -> state 3 (new)
 - step 3: tap "STANCE A Encouraged, with disclosure" at y=390 -> state 4 (new) — screen text did not change
-- step 4: tap "STANCE B Allowed for specific stages only" at y=457 -> state 5 (new)
-- step 5: tap "STANCE C Not permitted on this work" at y=524 -> state 6 (new)
+- step 4: tap "STANCE B Allowed for specific stages only" at y=458 -> state 5 (new)
+- step 5: tap "STANCE C Not permitted on this work" at y=525 -> state 6 (new)
 - step 6: tap "Copy the packet" at y=398 -> state 7 (new)
 - step 7: tap "Print / save as PDF" at y=398 -> state 7 — screen text did not change
 - step 8: tap "STANCE C Not permitted on this work" at y=-15 -> state 7 — screen text did not change
@@ -118,7 +118,7 @@ visible text (first 600 chars):
 - step 11: tap "PARTLY" at y=398 -> state 9 (new)
 - step 12: tap "NOT YET" at y=450 -> state 10 (new)
 - step 13: tap "STANCE B Allowed for specific stages only" at y=390 -> state 11 (new)
-- step 14: tap "NOT YET" at y=-7 -> state 11 — screen text did not change
+- step 14: tap "NOT YET" at y=-8 -> state 11 — screen text did not change
 - step 15: tap "STANCE B Allowed for specific stages only" at y=390 -> state 11 — screen text did not change
 - step 16: tap "BUILT IN" at y=398 -> state 12 (new)
 - step 17: tap "PARTLY" at y=398 -> state 13 (new)

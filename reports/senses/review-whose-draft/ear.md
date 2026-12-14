@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-whose-draft.html
 
-build review-whose-draft.html · md5 a8754b70b1daf8dd7ab1af7af0d67f47 · crawled 2026-12-14T18:25:01+0000 · viewport 400x840
+build review-whose-draft.html · md5 950de5a7ed0b433ede9b3da5efdd6c12 · crawled 2026-12-14T23:33:33+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -21,6 +21,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -62,6 +63,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -104,6 +106,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -146,6 +149,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -188,6 +192,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -230,6 +235,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -272,6 +278,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -298,9 +305,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - paragraph: minor
   - paragraph: What that trade does
   - paragraph: Grammar and spelling tools are near-universal (about 42% of your classmates use them) and generally fine — they fix the surface without changing your ideas. Low risk; a one-line disclosure is plenty.
-  - paragraph: Trains — appropriate, honest use of AI · protecting your own agency and voice.
-  - button "‹ Back"
-  - button "See your draft, read 
+  -
 ```
 
 ## State 7  (reached by: step 8: Draft the paragraph yourself, then ask AI to critique it.)
@@ -314,6 +319,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -356,6 +362,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -398,6 +405,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -440,6 +448,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -466,9 +475,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - paragraph: minor
   - paragraph: What that trade does
   - paragraph: Grammar and spelling tools are near-universal (about 42% of your classmates use them) and generally fine — they fix the surface without changing your ideas. Low risk; a one-line disclosure is plenty.
-  - paragraph: Trains — appropriate, honest use of AI · protecting your own agency and voice.
-  - button "‹ Back"
-  - button "See your draft, read 
+  -
 ```
 
 ## State 11  (reached by: step 12: See your draft, read back ›)
@@ -482,6 +489,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -504,10 +512,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - text: 4 / 12
   - paragraph: Enough that being upfront protects you. Say what you used, plainly.
   - text: A disclosure statement you can adapt
-  - paragraph: On this assignment I submitted AI-written paragraphs; and used a grammar/spell checker. I did the rest of the thinking, drafting, and revising myself, and I verified any sources against the originals.
-  - button "Copy it"
-  - status
-  - heading "The line, in o
+  - paragraph: On this assignment I submitted AI-written paragraphs; and used a grammar/spell checker. I did the rest of the thinki
 ```
 
 ## State 12  (reached by: step 13: Copy it)
@@ -521,6 +526,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -543,10 +549,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - text: 4 / 12
   - paragraph: Enough that being upfront protects you. Say what you used, plainly.
   - text: A disclosure statement you can adapt
-  - paragraph: On this assignment I submitted AI-written paragraphs; and used a grammar/spell checker. I did the rest of the thinking, drafting, and revising myself, and I verified any sources against the originals.
-  - button "Copy it"
-  - status: Copied.
-  - heading "The l
+  - paragraph: On this assignment I submitted AI-written paragraphs; and used a grammar/spell checker. I did the rest of the thinki
 ```
 
 ## State 13  (reached by: step 16: Search the library databases and read the sources yourself.)
@@ -560,6 +563,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -602,6 +606,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -644,6 +649,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -686,6 +692,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —
@@ -728,6 +735,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
   - heading "Whose draft is it — where AI extends your thinking, and where it replaces it." [level=1]:
     - text: Whose draft is it —

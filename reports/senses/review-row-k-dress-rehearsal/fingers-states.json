@@ -1,5 +1,5 @@
 {
- "stamp": "build review-row-k-dress-rehearsal.html \u00b7 md5 b60e7de7f0b49c1b24fcf9d73991eda9 \u00b7 crawled 2026-12-14T18:19:53+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-row-k-dress-rehearsal.html \u00b7 md5 a7b821e8002e9cf44da6d16c5bd9d1c3 \u00b7 crawled 2026-12-14T23:33:58+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -8,7 +8,7 @@
  "per_state": [
   {
    "state": 0,
-   "controls_in_view": 10,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -30,16 +30,12 @@
     [
      "Dark mode",
      150
-    ],
-    [
-     "ROW K: 3 SCENES",
-     296
     ]
    ]
   },
   {
    "state": 1,
-   "controls_in_view": 10,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -61,10 +57,6 @@
     [
      "Dark mode",
      150
-    ],
-    [
-     "ROW K: 3 SCENES",
-     296
     ]
    ]
   },
@@ -92,10 +84,6 @@
     [
      "Dark mode",
      150
-    ],
-    [
-     "ROW K: 3 SCENES",
-     296
     ]
    ]
   },
@@ -398,96 +386,102 @@
   },
   {
    "state": 21,
-   "controls_in_view": 4,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Every time Mrs. Doherty turns ",
-     170
+     "HOME",
+     14
+    ],
+    [
+     "BACK",
+     14
+    ],
+    [
+     "ARCADE",
+     14
+    ],
+    [
+     "Sound",
+     150
+    ],
+    [
+     "Dark mode",
+     150
     ]
    ]
   },
   {
    "state": 22,
-   "controls_in_view": 4,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Every time Mrs. Doherty turns ",
-     170
+     "HOME",
+     14
+    ],
+    [
+     "BACK",
+     14
+    ],
+    [
+     "ARCADE",
+     14
+    ],
+    [
+     "Sound",
+     150
+    ],
+    [
+     "Dark mode",
+     150
     ]
    ]
   },
   {
    "state": 23,
-   "controls_in_view": 4,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Every time Mrs. Doherty turns ",
-     170
-    ]
-   ]
-  },
-  {
-   "state": 24,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "HOME",
-     14
-    ],
-    [
-     "BACK",
-     14
-    ],
-    [
-     "ARCADE",
-     14
-    ],
-    [
-     "Sound",
-     150
-    ],
-    [
-     "Dark mode",
-     150
-    ]
-   ]
-  },
-  {
-   "state": 25,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "HOME",
-     14
-    ],
-    [
-     "BACK",
-     14
-    ],
-    [
-     "ARCADE",
-     14
-    ],
-    [
-     "Sound",
-     150
-    ],
-    [
-     "Dark mode",
-     150
-    ]
-   ]
-  },
-  {
-   "state": 26,
    "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": []
+  },
+  {
+   "state": 24,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 25,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 26,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "HOME",
+     14
+    ],
+    [
+     "BACK",
+     14
+    ],
+    [
+     "ARCADE",
+     14
+    ],
+    [
+     "Sound",
+     150
+    ],
+    [
+     "Dark mode",
+     150
+    ]
+   ]
   },
   {
    "state": 27,
@@ -503,6 +497,12 @@
   },
   {
    "state": 29,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 30,
    "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -527,12 +527,6 @@
      150
     ]
    ]
-  },
-  {
-   "state": 30,
-   "controls_in_view": 3,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
   },
   {
    "state": 31,
@@ -548,30 +542,9 @@
   },
   {
    "state": 33,
-   "controls_in_view": 5,
+   "controls_in_view": 3,
    "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "HOME",
-     14
-    ],
-    [
-     "BACK",
-     14
-    ],
-    [
-     "ARCADE",
-     14
-    ],
-    [
-     "Sound",
-     150
-    ],
-    [
-     "Dark mode",
-     150
-    ]
-   ]
+   "above_thumb_arc": []
   },
   {
    "state": 34,
@@ -581,24 +554,6 @@
   },
   {
    "state": 35,
-   "controls_in_view": 3,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 36,
-   "controls_in_view": 3,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 37,
-   "controls_in_view": 3,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 38,
    "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -625,7 +580,7 @@
    ]
   },
   {
-   "state": 39,
+   "state": 36,
    "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -664,28 +619,28 @@
   "Kevin holds up a sign he made in marker:": 9,
   "NEXT": 10,
   "Every time Mrs. Doherty turns the ball o": 11,
-  "Kevin walks downstage, points at the bro": 12,
-  "Kevin feels his stomach drop all the way": 13,
-  "KEVIN: That's a nice ball, Mrs. Doherty.": 21,
-  "KEVIN (thinking): Please don't notice th": 22,
-  "KEVIN: Okay, I'm going to be honest. It ": 23,
-  "TO THE REVIEW": 24,
-  "Change the prop choice": 25,
-  "BACK TO CURTAIN": 26,
-  "Change the blocking choice": 27,
-  "Change the line choice": 29,
-  "CURTAIN": 37,
-  "RESTAGE": 38,
-  "NEXT SCENE": 73,
-  "Jas wishes, very hard, that she had stuc": 75,
-  "Jas wears a sash across her chest that s": 76,
-  "Jas has a sequin cape on, borrowed from ": 77,
+  "Kevin feels his stomach drop all the way": 12,
+  "Kevin walks downstage, points at the bro": 14,
+  "KEVIN: Okay, I'm going to be honest. It ": 20,
+  "KEVIN (thinking): Please don't notice th": 21,
+  "KEVIN: That's a nice ball, Mrs. Doherty.": 22,
+  "TO THE REVIEW": 23,
+  "Change the prop choice": 24,
+  "BACK TO CURTAIN": 25,
+  "Change the blocking choice": 26,
+  "Change the line choice": 28,
+  "CURTAIN": 36,
+  "RESTAGE": 37,
+  "NEXT SCENE": 72,
+  "Jas wishes, very hard, that she had stuc": 74,
+  "Jas wears a sash across her chest that s": 75,
+  "Jas has a sequin cape on, borrowed from ": 76,
+  "The recorder boy squeaks his last note, ": 84,
   "Jas can hear her heartbeat, loud and fas": 85,
   "A voice on the loudspeaker announces: JA": 86,
-  "The recorder boy squeaks his last note, ": 87,
+  "Jas holds up a card that says DRAMATIC P": 97,
   "Ms. Pike says, \u201cJas, you're up.\u201d Jas loo": 98,
-  "Jas holds up a card that says DRAMATIC P": 99,
-  "Jas pauses inside her head for what feel": 100,
-  "Change the costume choice": 108
+  "Jas pauses inside her head for what feel": 99,
+  "Change the costume choice": 107
  }
 }

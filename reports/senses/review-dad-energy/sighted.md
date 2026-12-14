@@ -1,13 +1,13 @@
 # SIGHTED TRANSCRIPT — review-dad-energy.html
 
-build review-dad-energy.html · md5 c8b4429fb412ca323ccb0d3da553f7fc · crawled 2026-12-14T18:33:34+0000 · viewport 400x840
+build review-dad-energy.html · md5 c9d4e3db177d5d05fec807aedf7c059c · crawled 2026-12-14T23:33:33+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
 ## State 0  (reached by: cold load)
 screenshot: states/00.png
 headings: ['DAD\nENERGY']
-controls in view: ['The studio', 'The cabinet', '▶ PRESS START', 'Home — return to title screen']
+controls in view: ['The studio', 'The cabinet', '▶ PRESS START']
 visible text (first 600 chars):
 > Studio / Cabinet / LAB /  / Last updated December 14, 2026 /  / TIGHT SPIRAL STUDIOS PRESENTS /  / DAD / ENERGY /  / a Father’s Day game /  / You don’t have to be a dad to play, because Dad Energy isn’t a job title: it’s a mode. Anyone can have it. …or can they? /  / ▶ PRESS START /  / 5 scenes · about 3 minutes · no wrong moves /  / Back / Home
 
@@ -90,7 +90,7 @@ visible text (first 600 chars):
 
 ## Steps (what was tapped, where it led)
 
-- step 0: tap "▶ PRESS START" at y=489 -> state 1 (new)
+- step 0: tap "▶ PRESS START" at y=523 -> state 1 (new)
 - step 1: tap "Double down. "A BIG one. With a drawbridge." Commit to the b" at y=377 -> state 2 (new)
 - step 2: tap "NEXT" at y=773 -> state 3 (new)
 - step 3: tap "Take dictation. "Blue flag. Deep moat. Noted." Build her spe" at y=377 -> state 4 (new)
@@ -102,7 +102,7 @@ visible text (first 600 chars):
 - step 9: tap "Present it dead serious. "Your castle, my lady. As promised." at y=377 -> state 10 (new)
 - step 10: tap "SEE HOW THE DAY LANDED" at y=788 -> state 11 (new)
 - step 11: tap "PLAY THE DAY AGAIN" at y=509 -> state 0
-- step 12: tap "▶ PRESS START" at y=489 -> state 1
+- step 12: tap "▶ PRESS START" at y=523 -> state 1
 - step 13: tap "Stay vague. "Somewhere special." Leave yourself an exit." at y=469 -> state 2
 - step 14: tap "NEXT" at y=745 -> state 3
 - step 15: tap "Redirect. "What do YOU think a castle needs?" Let her cook." at y=469 -> state 4
@@ -114,7 +114,7 @@ visible text (first 600 chars):
 - step 21: tap "Come clean, gently. "It's cardboard. I made it for you today" at y=470 -> state 10
 - step 22: tap "SEE HOW THE DAY LANDED" at y=788 -> state 11
 - step 23: tap "PLAY THE DAY AGAIN" at y=509 -> state 0
-- step 24: tap "▶ PRESS START" at y=489 -> state 1
+- step 24: tap "▶ PRESS START" at y=523 -> state 1
 - step 25: tap "Walk it back gently. "Well — a castle-ISH adventure."" at y=570 -> state 2
 - step 26: tap "NEXT" at y=745 -> state 3
 - step 27: tap "Buy time. "It's a SURPRISE castle. No more questions."" at y=569 -> state 4
@@ -126,7 +126,7 @@ visible text (first 600 chars):
 - step 33: tap "Let her lead. "Well? Is it everything you designed?"" at y=570 -> state 10
 - step 34: tap "SEE HOW THE DAY LANDED" at y=582 -> state 11
 - step 35: tap "PLAY THE DAY AGAIN" at y=509 -> state 0
-- step 36: tap "▶ PRESS START" at y=489 -> state 1
+- step 36: tap "▶ PRESS START" at y=523 -> state 1
 - step 37: tap "Double down. "A BIG one. With a drawbridge." Commit to the b" at y=377 -> state 2
 - step 38: tap "NEXT" at y=773 -> state 3
 - step 39: tap "Take dictation. "Blue flag. Deep moat. Noted." Build her spe" at y=377 -> state 4
@@ -138,7 +138,7 @@ visible text (first 600 chars):
 - step 45: tap "Present it dead serious. "Your castle, my lady. As promised." at y=377 -> state 10
 - step 46: tap "SEE HOW THE DAY LANDED" at y=788 -> state 11
 - step 47: tap "PLAY THE DAY AGAIN" at y=509 -> state 0
-- step 48: tap "▶ PRESS START" at y=489 -> state 1
+- step 48: tap "▶ PRESS START" at y=523 -> state 1
 - step 49: tap "Stay vague. "Somewhere special." Leave yourself an exit." at y=469 -> state 2
 - step 50: tap "NEXT" at y=745 -> state 3
 - step 51: tap "Redirect. "What do YOU think a castle needs?" Let her cook." at y=469 -> state 4
@@ -150,7 +150,7 @@ visible text (first 600 chars):
 - step 57: tap "Come clean, gently. "It's cardboard. I made it for you today" at y=470 -> state 10
 - step 58: tap "SEE HOW THE DAY LANDED" at y=788 -> state 11
 - step 59: tap "PLAY THE DAY AGAIN" at y=509 -> state 0
-- step 60: tap "▶ PRESS START" at y=489 -> state 1
+- step 60: tap "▶ PRESS START" at y=523 -> state 1
 - step 61: tap "Walk it back gently. "Well — a castle-ISH adventure."" at y=570 -> state 2
 - step 62: tap "NEXT" at y=745 -> state 3
 - step 63: tap "Buy time. "It's a SURPRISE castle. No more questions."" at y=569 -> state 4
@@ -162,7 +162,7 @@ visible text (first 600 chars):
 - step 69: tap "Let her lead. "Well? Is it everything you designed?"" at y=570 -> state 10
 - step 70: tap "SEE HOW THE DAY LANDED" at y=582 -> state 11
 - step 71: tap "PLAY THE DAY AGAIN" at y=509 -> state 0
-- step 72: tap "▶ PRESS START" at y=489 -> state 1
+- step 72: tap "▶ PRESS START" at y=523 -> state 1
 - step 73: tap "Double down. "A BIG one. With a drawbridge." Commit to the b" at y=377 -> state 2
 - step 74: tap "NEXT" at y=773 -> state 3
 - step 75: tap "Take dictation. "Blue flag. Deep moat. Noted." Build her spe" at y=377 -> state 4
@@ -174,7 +174,7 @@ visible text (first 600 chars):
 - step 81: tap "Present it dead serious. "Your castle, my lady. As promised." at y=377 -> state 10
 - step 82: tap "SEE HOW THE DAY LANDED" at y=788 -> state 11
 - step 83: tap "PLAY THE DAY AGAIN" at y=509 -> state 0
-- step 84: tap "▶ PRESS START" at y=489 -> state 1
+- step 84: tap "▶ PRESS START" at y=523 -> state 1
 - step 85: tap "Stay vague. "Somewhere special." Leave yourself an exit." at y=469 -> state 2
 - step 86: tap "NEXT" at y=745 -> state 3
 - step 87: tap "Redirect. "What do YOU think a castle needs?" Let her cook." at y=469 -> state 4
@@ -186,7 +186,7 @@ visible text (first 600 chars):
 - step 93: tap "Come clean, gently. "It's cardboard. I made it for you today" at y=470 -> state 10
 - step 94: tap "SEE HOW THE DAY LANDED" at y=788 -> state 11
 - step 95: tap "PLAY THE DAY AGAIN" at y=509 -> state 0
-- step 96: tap "▶ PRESS START" at y=489 -> state 1
+- step 96: tap "▶ PRESS START" at y=523 -> state 1
 - step 97: tap "Walk it back gently. "Well — a castle-ISH adventure."" at y=570 -> state 2
 - step 98: tap "NEXT" at y=745 -> state 3
 - step 99: tap "Buy time. "It's a SURPRISE castle. No more questions."" at y=569 -> state 4
@@ -198,7 +198,7 @@ visible text (first 600 chars):
 - step 105: tap "Let her lead. "Well? Is it everything you designed?"" at y=570 -> state 10
 - step 106: tap "SEE HOW THE DAY LANDED" at y=582 -> state 11
 - step 107: tap "PLAY THE DAY AGAIN" at y=509 -> state 0
-- step 108: tap "▶ PRESS START" at y=489 -> state 1
+- step 108: tap "▶ PRESS START" at y=523 -> state 1
 - step 109: tap "Double down. "A BIG one. With a drawbridge." Commit to the b" at y=377 -> state 2
 - step 110: tap "NEXT" at y=773 -> state 3
 - step 111: tap "Take dictation. "Blue flag. Deep moat. Noted." Build her spe" at y=377 -> state 4

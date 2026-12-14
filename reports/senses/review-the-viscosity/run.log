@@ -1,39 +1,41 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./review-the-viscosity.html
-  SENSES CRAWL  review-the-viscosity.html  md5 c517de9a408f13cb2d9fd2fc63c58918
-    states 17 · steps 120 · audio sources 0 · page errors 0 · external requests 0
-    left the build 1x and came back (a link escaped the filter)
+  SENSES CRAWL  review-the-viscosity.html  md5 058af8f6d17f92783deafdf8677b75fc
+    states 15 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-the-viscosity/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  review-the-viscosity.html  md5 c517de9a408f13cb2d9fd2fc63c58918
+  STUDIO EARS · LAYER 1  review-the-viscosity.html  md5 058af8f6d17f92783deafdf8677b75fc
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-the-viscosity.html  md5 c517de9a408f13cb2d9fd2fc63c58918  (120 taps, 17 states)
+  STUDIO FINGERS · PLAY  review-the-viscosity.html  md5 058af8f6d17f92783deafdf8677b75fc  (120 taps, 15 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-the-viscosity.html
-    taps 6  answered 6  median first answer ~120 ms
-    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    taps 6  answered 4  median first answer ~60 ms
+    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    HALT F1 DEAD_TAP div "People not like you
+  Sit with s" changed nothing on screen within 400 ms
+    HALT F1 DEAD_TAP div "The back room
+  The part for the" changed nothing on screen within 400 ms
     WARN F2 SLOW_ANSWER div "The workplace
-  Ask for the shif" first answered at ~120 ms (aim under 100)
-    WARN F2 SLOW_ANSWER div "People not like you
-  Sit with s" first answered at ~400 ms (aim under 100)
-    WARN F2 SLOW_ANSWER div "The back room
-  The part for the" first answered at ~250 ms (aim under 100)
-    == PASS
+  Ask for the shif" first answered at ~250 ms (aim under 100)
+    == HALT
 -- top floor
   PASS ./review-the-viscosity.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
-         IMAGE_FLOOR [default] first screen is 0% image (floor 50). 1 scene element(s): svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-the-viscosity.html  md5 c517de9a408f13cb2d9fd2fc63c58918
-    sighted.md 247 lines · ear.md 223 lines · fingers-states.json: 0 under-floor targets across 17 states
+  PERSONAS  review-the-viscosity.html  md5 058af8f6d17f92783deafdf8677b75fc
+    sighted.md 233 lines · ear.md 213 lines · fingers-states.json: 0 under-floor targets across 15 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-the-viscosity; they predict, the founder's play grades)
 exit=1

@@ -1,20 +1,20 @@
 # SIGHTED TRANSCRIPT — review-row-k-dress-rehearsal.html
 
-build review-row-k-dress-rehearsal.html · md5 b60e7de7f0b49c1b24fcf9d73991eda9 · crawled 2026-12-14T18:19:53+0000 · viewport 400x840
+build review-row-k-dress-rehearsal.html · md5 a7b821e8002e9cf44da6d16c5bd9d1c3 · crawled 2026-12-14T23:33:58+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
 ## State 0  (reached by: cold load)
 screenshot: states/00.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', "TONIGHT'S PROGRAM"]
-controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode', 'ROW K: 3 SCENES', 'EXTENDED RUN: 6 MORE', 'Scene 1: ERNESTO AND THE ELEVATOR', 'Scene 2: NICKY AT THE PAWN SHOP', 'Scene 3: FRANK AND THE BASEMENT CAT']
+controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode', 'ROW K: 3 SCENES', 'EXTENDED RUN: 6 MORE', 'Scene 1: ERNESTO AND THE ELEVATOR', 'Scene 2: NICKY AT THE PAWN SHOP']
 visible text (first 600 chars):
 > HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / TONIGHT'S PROGRAM / ROW K: 3 SCENES / EXTENDED RUN: 6 MORE /  / Three scenes. Three secrets. Choose one and stage it. /  / SCENE 1 / ERNESTO AND THE ELEVATOR / SCENE 2 / NICKY AT THE PAWN SHOP / SCENE 3 / FRANK AND THE BASEMENT CAT / ABOUT THE GAME / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft after Mamet, Saunders, Fore, Sellers and Walsh. EN195.
 
 ## State 1  (reached by: step 2: Dark mode)
 screenshot: states/01.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', "TONIGHT'S PROGRAM"]
-controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode', 'ROW K: 3 SCENES', 'EXTENDED RUN: 6 MORE', 'Scene 1: ERNESTO AND THE ELEVATOR', 'Scene 2: NICKY AT THE PAWN SHOP', 'Scene 3: FRANK AND THE BASEMENT CAT']
+controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode', 'ROW K: 3 SCENES', 'EXTENDED RUN: 6 MORE', 'Scene 1: ERNESTO AND THE ELEVATOR', 'Scene 2: NICKY AT THE PAWN SHOP']
 visible text (first 600 chars):
 > HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / TONIGHT'S PROGRAM / ROW K: 3 SCENES / EXTENDED RUN: 6 MORE /  / Three scenes. Three secrets. Choose one and stage it. /  / SCENE 1 / ERNESTO AND THE ELEVATOR / SCENE 2 / NICKY AT THE PAWN SHOP / SCENE 3 / FRANK AND THE BASEMENT CAT / ABOUT THE GAME / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft after Mamet, Saunders, Fore, Sellers and Walsh. EN195.
 
@@ -58,351 +58,330 @@ screenshot: states/07.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
 controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. / Kevin walks downstage, points at the broken window, then points at his own chest. / Kevin feels his stomach drop all the way to the sidewalk. / NEXT / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft after Mamet, Sa
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. / Kevin feels his stomach drop all the way to the sidewalk. / Kevin walks downstage, points at the broken window, then points at his own chest. / NEXT / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft after Mamet, Sa
 
 ## State 8  (reached by: step 10: Every time Mrs. Doherty turns the ball over in her hand, Kev)
 screenshot: states/08.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
-controls in view: ['Every time Mrs. Doherty turns the ball over in her hand, Kev', 'Kevin walks downstage, points at the broken window, then poi', 'Kevin feels his stomach drop all the way to the sidewalk.']
+controls in view: ['Every time Mrs. Doherty turns the ball over in her hand, Kev', 'Kevin feels his stomach drop all the way to the sidewalk.', 'Kevin walks downstage, points at the broken window, then poi']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb.ON STAGE / Kevin walks downstage, points at the broken window, then points at his own chest. / Kevin feels his stomach drop all the way to the sidewalk. / FRAN, STAGE MANAGER, ON HEADSET /  / One step back for every turn of t
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb.ON STAGE / Kevin feels his stomach drop all the way to the sidewalk. / Kevin walks downstage, points at the broken window, then points at his own chest. / FRAN, STAGE MANAGER, ON HEADSET /  / One step back for every turn of t
 
-## State 9  (reached by: step 11: Kevin walks downstage, points at the broken window, then poi)
+## State 9  (reached by: step 11: Kevin feels his stomach drop all the way to the sidewalk.)
 screenshot: states/09.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
-controls in view: ['Every time Mrs. Doherty turns the ball over in her hand, Kev', 'Kevin walks downstage, points at the broken window, then poi', 'Kevin feels his stomach drop all the way to the sidewalk.']
+controls in view: ['Every time Mrs. Doherty turns the ball over in her hand, Kev', 'Kevin feels his stomach drop all the way to the sidewalk.ON ', 'Kevin walks downstage, points at the broken window, then poi']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. / Kevin walks downstage, points at the broken window, then points at his own chest.ON STAGE / Kevin feels his stomach drop all the way to the sidewalk. / FRAN, STAGE MANAGER, ON HEADSET /  / He can point, sure. Window, then 
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Row K sees nothing here. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. / Kevin feels his stomach drop all the way to the sidewalk.ON STAGE / Kevin walks downstage, points at the broken window, then points at his own chest. / FRAN, STAGE MANAGER, ON HEADSET /  / I have n
 
-## State 10  (reached by: step 12: Kevin feels his stomach drop all the way to the sidewalk.)
+## State 10  (reached by: step 12: Kevin feels his stomach drop all the way to the sidewalk.ON )
 screenshot: states/10.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
-controls in view: ['Every time Mrs. Doherty turns the ball over in her hand, Kev', 'Kevin walks downstage, points at the broken window, then poi', 'Kevin feels his stomach drop all the way to the sidewalk.ON ']
+controls in view: ['Every time Mrs. Doherty turns the ball over in her hand, Kev', 'Kevin feels his stomach drop all the way to the sidewalk.', 'Kevin walks downstage, points at the broken window, then poi']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Row K sees nothing here. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. / Kevin walks downstage, points at the broken window, then points at his own chest. / Kevin feels his stomach drop all the way to the sidewalk.ON STAGE / FRAN, STAGE MANAGER, ON HEADSET /  / I have n
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. / Kevin feels his stomach drop all the way to the sidewalk. / Kevin walks downstage, points at the broken window, then points at his own chest. / NEXT / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft after Mamet, Sa
 
-## State 11  (reached by: step 13: Kevin feels his stomach drop all the way to the sidewalk.ON )
+## State 11  (reached by: step 13: Kevin walks downstage, points at the broken window, then poi)
 screenshot: states/11.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
-controls in view: ['Every time Mrs. Doherty turns the ball over in her hand, Kev', 'Kevin walks downstage, points at the broken window, then poi', 'Kevin feels his stomach drop all the way to the sidewalk.']
+controls in view: ['Every time Mrs. Doherty turns the ball over in her hand, Kev', 'Kevin feels his stomach drop all the way to the sidewalk.', 'Kevin walks downstage, points at the broken window, then poi']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. / Kevin walks downstage, points at the broken window, then points at his own chest. / Kevin feels his stomach drop all the way to the sidewalk. / NEXT / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft after Mamet, Sa
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. / Kevin feels his stomach drop all the way to the sidewalk. / Kevin walks downstage, points at the broken window, then points at his own chest.ON STAGE / FRAN, STAGE MANAGER, ON HEADSET /  / He can point, sure. Window, then 
 
-## State 12  (reached by: step 19: NEXT)
+## State 12  (reached by: step 18: NEXT)
 screenshot: states/12.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
 controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick what gets said out loud. The secret has to stay under the words. /  / One LINE for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. /  / THE SECRET / Kevin broke her window. /  / KEVIN: That's a nice ball, Mrs. Doherty. Somebody must really miss that ball. / KEVIN (thinking): Please don't notice the tape on that ball. Please don't notice my name on the tape. / KEVIN: Okay, I'm going to be honest. It was me, and it was my ball. / TO THE REVIEW / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft after Mamet, Saunders,
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick what gets said out loud. The secret has to stay under the words. /  / One LINE for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. /  / THE SECRET / Kevin broke her window. /  / KEVIN: Okay, I'm going to be honest. It was me, and it was my ball. / KEVIN (thinking): Please don't notice the tape on that ball. Please don't notice my name on the tape. / KEVIN: That's a nice ball, Mrs. Doherty. Somebody must really miss that ball. / TO THE REVIEW / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft after Mamet, Saunders,
 
-## State 13  (reached by: step 20: KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall)
+## State 13  (reached by: step 19: KEVIN: Okay, I'm going to be honest. It was me, and it was m)
 screenshot: states/13.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
-controls in view: ["KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall", "KEVIN (thinking): Please don't notice the tape on that ball.", "KEVIN: Okay, I'm going to be honest. It was me, and it was m"]
+controls in view: ["KEVIN: Okay, I'm going to be honest. It was me, and it was m", "KEVIN (thinking): Please don't notice the tape on that ball.", "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall"]
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick what gets said out loud. The secret has to stay under the words. /  / One LINE for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / That's a nice ball, Mrs. / Doherty. Somebody must / really miss that ball. /  / THE SECRET / Kevin broke her window. /  / KEVIN: That's a nice ball, Mrs. Doherty. Somebody must really miss that ball.ON STAGE / KEVIN (thinking): Please don't notice the tape on that ball. Please don't notice my name on the tape. / KEVIN: Okay, I'm going to be honest. It was me, and it was my ball. / FRAN, STAGE
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick what gets said out loud. The secret has to stay under the words. /  / One LINE for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Okay, I'm going to be / honest. It was me, and / it was my ball. /  / THE SECRET / Kevin broke her window. /  / KEVIN: Okay, I'm going to be honest. It was me, and it was my ball.ON STAGE / KEVIN (thinking): Please don't notice the tape on that ball. Please don't notice my name on the tape. / KEVIN: That's a nice ball, Mrs. Doherty. Somebody must really miss that ball. / FRAN, STAGE MANAGER, 
 
-## State 14  (reached by: step 21: KEVIN (thinking): Please don't notice the tape on that ball.)
+## State 14  (reached by: step 20: KEVIN (thinking): Please don't notice the tape on that ball.)
 screenshot: states/14.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
-controls in view: ["KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall", "KEVIN (thinking): Please don't notice the tape on that ball.", "KEVIN: Okay, I'm going to be honest. It was me, and it was m"]
+controls in view: ["KEVIN: Okay, I'm going to be honest. It was me, and it was m", "KEVIN (thinking): Please don't notice the tape on that ball.", "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall"]
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick what gets said out loud. The secret has to stay under the words. /  / One LINE for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Row K sees nothing here. /  / THE SECRET / Kevin broke her window. /  / KEVIN: That's a nice ball, Mrs. Doherty. Somebody must really miss that ball. / KEVIN (thinking): Please don't notice the tape on that ball. Please don't notice my name on the tape.ON STAGE / KEVIN: Okay, I'm going to be honest. It was me, and it was my ball. / FRAN, STAGE MANAGER, ON HEADSET /  / Nobody past the pit can 
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick what gets said out loud. The secret has to stay under the words. /  / One LINE for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Row K sees nothing here. /  / THE SECRET / Kevin broke her window. /  / KEVIN: Okay, I'm going to be honest. It was me, and it was my ball. / KEVIN (thinking): Please don't notice the tape on that ball. Please don't notice my name on the tape.ON STAGE / KEVIN: That's a nice ball, Mrs. Doherty. Somebody must really miss that ball. / FRAN, STAGE MANAGER, ON HEADSET /  / Nobody past the pit can 
 
-## State 15  (reached by: step 22: KEVIN: Okay, I'm going to be honest. It was me, and it was m)
+## State 15  (reached by: step 21: KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall)
 screenshot: states/15.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
-controls in view: ["KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall", "KEVIN (thinking): Please don't notice the tape on that ball.", "KEVIN: Okay, I'm going to be honest. It was me, and it was m"]
+controls in view: ["KEVIN: Okay, I'm going to be honest. It was me, and it was m", "KEVIN (thinking): Please don't notice the tape on that ball.", "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall"]
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick what gets said out loud. The secret has to stay under the words. /  / One LINE for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Okay, I'm going to be / honest. It was me, and / it was my ball. /  / THE SECRET / Kevin broke her window. /  / KEVIN: That's a nice ball, Mrs. Doherty. Somebody must really miss that ball. / KEVIN (thinking): Please don't notice the tape on that ball. Please don't notice my name on the tape. / KEVIN: Okay, I'm going to be honest. It was me, and it was my ball.ON STAGE / FRAN, STAGE MANAGER, 
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick what gets said out loud. The secret has to stay under the words. /  / One LINE for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / That's a nice ball, Mrs. / Doherty. Somebody must / really miss that ball. /  / THE SECRET / Kevin broke her window. /  / KEVIN: Okay, I'm going to be honest. It was me, and it was my ball. / KEVIN (thinking): Please don't notice the tape on that ball. Please don't notice my name on the tape. / KEVIN: That's a nice ball, Mrs. Doherty. Somebody must really miss that ball.ON STAGE / FRAN, STAGE
 
-## State 16  (reached by: step 23: TO THE REVIEW)
+## State 16  (reached by: step 22: TO THE REVIEW)
 screenshot: states/16.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'YOUR STAGING']
 controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode', 'Change the prop choice']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / YOUR STAGING / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Okay, I'm going to be / honest. It was me, and / it was my ball. /  / THE SECRET / Kevin broke her window. /  / THE PROP /  / Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WINDOW. LOVE, KEVIN. /  / CHANGE THIS / THE BLOCKING /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. /  / CHANGE THIS / THE LINE /  / KEVIN: Okay, I'm going to be honest. It was me, and it was my ball. /  / CHANGE THIS / CURTAIN / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stag
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / YOUR STAGING / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / That's a nice ball, Mrs. / Doherty. Somebody must / really miss that ball. /  / THE SECRET / Kevin broke her window. /  / THE PROP /  / Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WINDOW. LOVE, KEVIN. /  / CHANGE THIS / THE BLOCKING /  / Kevin walks downstage, points at the broken window, then points at his own chest. /  / CHANGE THIS / THE LINE /  / KEVIN: That's a nice ball, Mrs. Doherty. Somebody must really miss that ball. /  / CHANGE THIS / CURTAIN / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft after Mamet, Saun
 
-## State 17  (reached by: step 24: Change the prop choice)
+## State 17  (reached by: step 23: Change the prop choice)
 screenshot: states/17.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 1 OF 3']
 controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 1 OF 3 /  / Pick the object. Somebody has to use it, and Row K has to be able to see it. /  / One PROP for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Okay, I'm going to be / honest. It was me, and / it was my ball. /  / THE SECRET / Kevin broke her window. /  / Kevin's baseball glove lies on the step next to him, empty. When Mrs. Doherty looks down at him, he pushes it behind his back with his heel. / Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WINDOW. LOVE, KEVIN.ON STAGE / Kevin remembers the exact sound the glass 
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 1 OF 3 /  / Pick the object. Somebody has to use it, and Row K has to be able to see it. /  / One PROP for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / That's a nice ball, Mrs. / Doherty. Somebody must / really miss that ball. /  / THE SECRET / Kevin broke her window. /  / Kevin's baseball glove lies on the step next to him, empty. When Mrs. Doherty looks down at him, he pushes it behind his back with his heel. / Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WINDOW. LOVE, KEVIN.ON STAGE / Kevin remembers the exact sound 
 
-## State 18  (reached by: step 26: Change the blocking choice)
+## State 18  (reached by: step 25: Change the blocking choice)
 screenshot: states/18.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
 controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Okay, I'm going to be / honest. It was me, and / it was my ball. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb.ON STAGE / Kevin walks downstage, points at the broken window, then points at his own chest. / Kevin feels his stomach drop all the way to the sidewalk. / FRAN,
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / That's a nice ball, Mrs. / Doherty. Somebody must / really miss that ball. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. / Kevin feels his stomach drop all the way to the sidewalk. / Kevin walks downstage, points at the broken window, then points at his own chest.ON S
 
-## State 19  (reached by: step 28: Change the line choice)
+## State 19  (reached by: step 27: Change the line choice)
 screenshot: states/19.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
 controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick what gets said out loud. The secret has to stay under the words. /  / One LINE for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Okay, I'm going to be / honest. It was me, and / it was my ball. /  / THE SECRET / Kevin broke her window. /  / KEVIN: That's a nice ball, Mrs. Doherty. Somebody must really miss that ball. / KEVIN (thinking): Please don't notice the tape on that ball. Please don't notice my name on the tape. / KEVIN: Okay, I'm going to be honest. It was me, and it was my ball.ON STAGE / FRAN, STAGE MANAGER, 
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick what gets said out loud. The secret has to stay under the words. /  / One LINE for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / That's a nice ball, Mrs. / Doherty. Somebody must / really miss that ball. /  / THE SECRET / Kevin broke her window. /  / KEVIN: Okay, I'm going to be honest. It was me, and it was my ball. / KEVIN (thinking): Please don't notice the tape on that ball. Please don't notice my name on the tape. / KEVIN: That's a nice ball, Mrs. Doherty. Somebody must really miss that ball.ON STAGE / FRAN, STAGE
 
-## State 20  (reached by: step 36: CURTAIN)
+## State 20  (reached by: step 35: CURTAIN)
 screenshot: states/20.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'THE VERDICT: THE WINDOW']
 controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / THE VERDICT: THE WINDOW / TOLD IS NOT SHOWN. /  / The parts you staged worked. The parts you announced died on arrival. /  / YOUR PROP /  / Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WINDOW. LOVE, KEVIN. /  / MARGE, ROW C, RETIRED STAGE MANAGER /  / The sign did the confessing, so Kevin had nothing left to do. He stood there holding his own verdict. /  / YOUR BLOCKING /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. /  / DEV, ROW K, THEATER MAJOR, TAKES NOTES IN THE DARK /  / He took on
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / THE VERDICT: THE WINDOW / TOLD IS NOT SHOWN. /  / The parts you staged worked. The parts you announced died on arrival. /  / YOUR PROP /  / Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WINDOW. LOVE, KEVIN. /  / MARGE, ROW C, RETIRED STAGE MANAGER /  / The sign did the confessing, so Kevin had nothing left to do. He stood there holding his own verdict. /  / YOUR BLOCKING /  / Kevin walks downstage, points at the broken window, then points at his own chest. /  / DEV, ROW K, THEATER MAJOR, TAKES NOTES IN THE DARK /  / He pointed at the window and then at himself. My notes
 
-## State 21  (reached by: step 47: Kevin walks downstage, points at the broken window, then poi)
+## State 21  (reached by: step 71: NEXT SCENE)
 screenshot: states/21.png
-headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
-controls in view: ['Every time Mrs. Doherty turns the ball over in her hand, Kev', 'Kevin walks downstage, points at the broken window, then poi', 'Kevin feels his stomach drop all the way to the sidewalk.', 'BACK TO CURTAIN']
-visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Okay, I'm going to be / honest. It was me, and / it was my ball. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. / Kevin walks downstage, points at the broken window, then points at his own chest.ON STAGE / Kevin feels his stomach drop all the way to the sidewalk. / FRAN,
-
-## State 22  (reached by: step 48: Kevin feels his stomach drop all the way to the sidewalk.)
-screenshot: states/22.png
-headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
-controls in view: ['Every time Mrs. Doherty turns the ball over in her hand, Kev', 'Kevin walks downstage, points at the broken window, then poi', 'Kevin feels his stomach drop all the way to the sidewalk.ON ', 'BACK TO CURTAIN']
-visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Row K sees nothing here. / Okay, I'm going to be / honest. It was me, and / it was my ball. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb. / Kevin walks downstage, points at the broken window, then points at his own chest. / Kevin feels his stomach drop all the way to th
-
-## State 23  (reached by: step 50: Every time Mrs. Doherty turns the ball over in her hand, Kev)
-screenshot: states/23.png
-headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
-controls in view: ['Every time Mrs. Doherty turns the ball over in her hand, Kev', 'Kevin walks downstage, points at the broken window, then poi', 'Kevin feels his stomach drop all the way to the sidewalk.', 'BACK TO CURTAIN']
-visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick where the body goes. Feet tell the truth before mouths do. /  / One BLOCKING for Kevin. Row K has to be able to tell. /  / SORRY ABOUT YOUR WINDOW. / LOVE, KEVIN. / Okay, I'm going to be / honest. It was me, and / it was my ball. /  / THE SECRET / Kevin broke her window. /  / Every time Mrs. Doherty turns the ball over in her hand, Kevin takes one step backward, until he is standing out by the curb.ON STAGE / Kevin walks downstage, points at the broken window, then points at his own chest. / Kevin feels his stomach drop all the way to the sidewalk. / FRAN,
-
-## State 24  (reached by: step 72: NEXT SCENE)
-screenshot: states/24.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'SCENE 2 OF 6: THE TALENT SHOW']
 controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
 visible text (first 600 chars):
 > HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / SCENE 2 OF 6: THE TALENT SHOW /  / It is the talent show at a middle school in Framingham, and we are backstage. Out front, a boy is playing Hot Cross Buns on the recorder for the second time, because the first time did not go well. Jas wants to go on last, or never. Ms. Pike has a clipboard, and the clipboard says Jas is next. You will stage the secret in three choices: /  / THE SECRET /  / Jas signed up for the talent show, and she has no act. / The audience must never be told. They must see it. /  / ONE COSTUME / they see it / ONE SOUND / they hear it / ONE PAUSE / the
 
-## State 25  (reached by: step 73: TO THE STAGE)
-screenshot: states/25.png
+## State 22  (reached by: step 72: TO THE STAGE)
+screenshot: states/22.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 1 OF 3']
 controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
 visible text (first 600 chars):
 > HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 1 OF 3 /  / Pick what they're wearing. Clothes tell the house where somebody has been. /  / One COSTUME for Jas. Row K has to be able to tell. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas wishes, very hard, that she had stuck with tap lessons in third grade. / Jas wears a sash across her chest that says NO TALENT AT THIS TIME. / Jas has a sequin cape on, borrowed from her cousin. Under the cape she has on gym shorts, one sock, and sneakers with the laces tucked in. / NEXT / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft
 
-## State 26  (reached by: step 74: Jas wishes, very hard, that she had stuck with tap lessons i)
-screenshot: states/26.png
+## State 23  (reached by: step 73: Jas wishes, very hard, that she had stuck with tap lessons i)
+screenshot: states/23.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 1 OF 3']
 controls in view: ['Jas wishes, very hard, that she had stuck with tap lessons i', 'Jas wears a sash across her chest that says NO TALENT AT THI', 'Jas has a sequin cape on, borrowed from her cousin. Under th']
 visible text (first 600 chars):
 > HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 1 OF 3 /  / Pick what they're wearing. Clothes tell the house where somebody has been. /  / One COSTUME for Jas. Row K has to be able to tell. /  / Row K sees nothing here. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas wishes, very hard, that she had stuck with tap lessons in third grade.ON STAGE / Jas wears a sash across her chest that says NO TALENT AT THIS TIME. / Jas has a sequin cape on, borrowed from her cousin. Under the cape she has on gym shorts, one sock, and sneakers with the laces tucked in. / FRAN, STAGE MANAGER, ON 
 
-## State 27  (reached by: step 75: Jas wears a sash across her chest that says NO TALENT AT THI)
-screenshot: states/27.png
+## State 24  (reached by: step 74: Jas wears a sash across her chest that says NO TALENT AT THI)
+screenshot: states/24.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 1 OF 3']
 controls in view: ['Jas wishes, very hard, that she had stuck with tap lessons i', 'Jas wears a sash across her chest that says NO TALENT AT THI', 'Jas has a sequin cape on, borrowed from her cousin. Under th']
 visible text (first 600 chars):
 > HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 1 OF 3 /  / Pick what they're wearing. Clothes tell the house where somebody has been. /  / One COSTUME for Jas. Row K has to be able to tell. /  / NO TALENT AT / THIS TIME /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas wishes, very hard, that she had stuck with tap lessons in third grade. / Jas wears a sash across her chest that says NO TALENT AT THIS TIME.ON STAGE / Jas has a sequin cape on, borrowed from her cousin. Under the cape she has on gym shorts, one sock, and sneakers with the laces tucked in. / FRAN, STAGE MANAGER, ON HE
 
-## State 28  (reached by: step 76: Jas has a sequin cape on, borrowed from her cousin. Under th)
-screenshot: states/28.png
+## State 25  (reached by: step 75: Jas has a sequin cape on, borrowed from her cousin. Under th)
+screenshot: states/25.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 1 OF 3']
 controls in view: ['Jas wishes, very hard, that she had stuck with tap lessons i', 'Jas wears a sash across her chest that says NO TALENT AT THI', 'Jas has a sequin cape on, borrowed from her cousin. Under th']
 visible text (first 600 chars):
 > HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 1 OF 3 /  / Pick what they're wearing. Clothes tell the house where somebody has been. /  / One COSTUME for Jas. Row K has to be able to tell. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas wishes, very hard, that she had stuck with tap lessons in third grade. / Jas wears a sash across her chest that says NO TALENT AT THIS TIME. / Jas has a sequin cape on, borrowed from her cousin. Under the cape she has on gym shorts, one sock, and sneakers with the laces tucked in.ON STAGE / FRAN, STAGE MANAGER, ON HEADSET /  / Sequins on top, g
 
-## State 29  (reached by: step 83: NEXT)
+## State 26  (reached by: step 82: NEXT)
+screenshot: states/26.png
+headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
+controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
+visible text (first 600 chars):
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick the sound. Somebody on stage has to answer it. /  / One SOUND for Jas. Row K has to be able to tell. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / The recorder boy squeaks his last note, and the crowd claps. Jas claps too. She keeps clapping after everyone else stops. / Jas can hear her heartbeat, loud and fast, and nobody else can. / A voice on the loudspeaker announces: JAS HAS NOTHING PREPARED. / NEXT / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft after Mamet, Saunders, Fore, Sellers and Walsh. EN195.
+
+## State 27  (reached by: step 83: The recorder boy squeaks his last note, and the crowd claps.)
+screenshot: states/27.png
+headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
+controls in view: ['The recorder boy squeaks his last note, and the crowd claps.', 'Jas can hear her heartbeat, loud and fast, and nobody else c', 'A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR']
+visible text (first 600 chars):
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick the sound. Somebody on stage has to answer it. /  / One SOUND for Jas. Row K has to be able to tell. /  / CLAP CLAP CLAP /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / The recorder boy squeaks his last note, and the crowd claps. Jas claps too. She keeps clapping after everyone else stops.ON STAGE / Jas can hear her heartbeat, loud and fast, and nobody else can. / A voice on the loudspeaker announces: JAS HAS NOTHING PREPARED. / FRAN, STAGE MANAGER, ON HEADSET /  / She keeps clapping after the room stops. I'll cut the appl
+
+## State 28  (reached by: step 84: Jas can hear her heartbeat, loud and fast, and nobody else c)
+screenshot: states/28.png
+headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
+controls in view: ['The recorder boy squeaks his last note, and the crowd claps.', 'Jas can hear her heartbeat, loud and fast, and nobody else c', 'A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR']
+visible text (first 600 chars):
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick the sound. Somebody on stage has to answer it. /  / One SOUND for Jas. Row K has to be able to tell. /  / Row K sees nothing here. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / The recorder boy squeaks his last note, and the crowd claps. Jas claps too. She keeps clapping after everyone else stops. / Jas can hear her heartbeat, loud and fast, and nobody else can.ON STAGE / A voice on the loudspeaker announces: JAS HAS NOTHING PREPARED. / FRAN, STAGE MANAGER, ON HEADSET /  / If only Jas can hear the heartbeat, hon, I can't
+
+## State 29  (reached by: step 85: A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR)
 screenshot: states/29.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
+controls in view: ['The recorder boy squeaks his last note, and the crowd claps.', 'Jas can hear her heartbeat, loud and fast, and nobody else c', 'A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR']
+visible text (first 600 chars):
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick the sound. Somebody on stage has to answer it. /  / One SOUND for Jas. Row K has to be able to tell. /  / ATTENTION / JAS HAS NOTHING / PREPARED. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / The recorder boy squeaks his last note, and the crowd claps. Jas claps too. She keeps clapping after everyone else stops. / Jas can hear her heartbeat, loud and fast, and nobody else can. / A voice on the loudspeaker announces: JAS HAS NOTHING PREPARED.ON STAGE / FRAN, STAGE MANAGER, ON HEADSET /  / I can run the announcement, sure. The
+
+## State 30  (reached by: step 95: NEXT)
+screenshot: states/30.png
+headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
 controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick the sound. Somebody on stage has to answer it. /  / One SOUND for Jas. Row K has to be able to tell. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas can hear her heartbeat, loud and fast, and nobody else can. / A voice on the loudspeaker announces: JAS HAS NOTHING PREPARED. / The recorder boy squeaks his last note, and the crowd claps. Jas claps too. She keeps clapping after everyone else stops. / NEXT / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft after Mamet, Saunders, Fore, Sellers and Walsh. EN195.
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick the silence. The audience should hear what almost got said. /  / One PAUSE for Jas. Row K has to be able to tell. /  / ATTENTION / JAS HAS NOTHING / PREPARED. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas holds up a card that says DRAMATIC PAUSE, and she holds it there. / Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. She looks at Ms. Pike. She bends down and reties a shoe that was already tied. Then she says, “Cool.” / Jas pauses inside her head for what feels like a year. / TO THE REVIEW / TIGHT SPIRAL ST
 
-## State 30  (reached by: step 84: Jas can hear her heartbeat, loud and fast, and nobody else c)
-screenshot: states/30.png
-headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
-controls in view: ['Jas can hear her heartbeat, loud and fast, and nobody else c', 'A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR', 'The recorder boy squeaks his last note, and the crowd claps.']
-visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick the sound. Somebody on stage has to answer it. /  / One SOUND for Jas. Row K has to be able to tell. /  / Row K sees nothing here. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas can hear her heartbeat, loud and fast, and nobody else can.ON STAGE / A voice on the loudspeaker announces: JAS HAS NOTHING PREPARED. / The recorder boy squeaks his last note, and the crowd claps. Jas claps too. She keeps clapping after everyone else stops. / FRAN, STAGE MANAGER, ON HEADSET /  / If only Jas can hear the heartbeat, hon, I can't
-
-## State 31  (reached by: step 85: A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR)
+## State 31  (reached by: step 96: Jas holds up a card that says DRAMATIC PAUSE, and she holds )
 screenshot: states/31.png
-headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
-controls in view: ['Jas can hear her heartbeat, loud and fast, and nobody else c', 'A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR', 'The recorder boy squeaks his last note, and the crowd claps.']
+headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
+controls in view: ['Jas holds up a card that says DRAMATIC PAUSE, and she holds ', "Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S", 'Jas pauses inside her head for what feels like a year.']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick the sound. Somebody on stage has to answer it. /  / One SOUND for Jas. Row K has to be able to tell. /  / ATTENTION / JAS HAS NOTHING / PREPARED. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas can hear her heartbeat, loud and fast, and nobody else can. / A voice on the loudspeaker announces: JAS HAS NOTHING PREPARED.ON STAGE / The recorder boy squeaks his last note, and the crowd claps. Jas claps too. She keeps clapping after everyone else stops. / FRAN, STAGE MANAGER, ON HEADSET /  / I can run the announcement, sure. The
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick the silence. The audience should hear what almost got said. /  / One PAUSE for Jas. Row K has to be able to tell. /  / ATTENTION / JAS HAS NOTHING / PREPARED. / DRAMATIC PAUSE /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas holds up a card that says DRAMATIC PAUSE, and she holds it there.ON STAGE / Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. She looks at Ms. Pike. She bends down and reties a shoe that was already tied. Then she says, “Cool.” / Jas pauses inside her head for what feels like a year. / FRAN, 
 
-## State 32  (reached by: step 86: The recorder boy squeaks his last note, and the crowd claps.)
+## State 32  (reached by: step 97: Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S)
 screenshot: states/32.png
-headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 2 OF 3']
-controls in view: ['Jas can hear her heartbeat, loud and fast, and nobody else c', 'A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR', 'The recorder boy squeaks his last note, and the crowd claps.']
+headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
+controls in view: ['Jas holds up a card that says DRAMATIC PAUSE, and she holds ', "Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S", 'Jas pauses inside her head for what feels like a year.']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 2 OF 3 /  / Pick the sound. Somebody on stage has to answer it. /  / One SOUND for Jas. Row K has to be able to tell. /  / CLAP CLAP CLAP /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas can hear her heartbeat, loud and fast, and nobody else can. / A voice on the loudspeaker announces: JAS HAS NOTHING PREPARED. / The recorder boy squeaks his last note, and the crowd claps. Jas claps too. She keeps clapping after everyone else stops.ON STAGE / FRAN, STAGE MANAGER, ON HEADSET /  / She keeps clapping after the room stops. I'll cut the appl
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick the silence. The audience should hear what almost got said. /  / One PAUSE for Jas. Row K has to be able to tell. /  / ATTENTION / JAS HAS NOTHING / PREPARED. / a long beat / Cool. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas holds up a card that says DRAMATIC PAUSE, and she holds it there. / Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. She looks at Ms. Pike. She bends down and reties a shoe that was already tied. Then she says, “Cool.”ON STAGE / Jas pauses inside her head for what feels like a year. / FRA
 
-## State 33  (reached by: step 96: NEXT)
+## State 33  (reached by: step 98: Jas pauses inside her head for what feels like a year.)
 screenshot: states/33.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
-controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
+controls in view: ['Jas holds up a card that says DRAMATIC PAUSE, and she holds ', "Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S", 'Jas pauses inside her head for what feels like a year.ON STA']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick the silence. The audience should hear what almost got said. /  / One PAUSE for Jas. Row K has to be able to tell. /  / CLAP CLAP CLAP /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. She looks at Ms. Pike. She bends down and reties a shoe that was already tied. Then she says, “Cool.” / Jas holds up a card that says DRAMATIC PAUSE, and she holds it there. / Jas pauses inside her head for what feels like a year. / TO THE REVIEW / TIGHT SPIRAL STUDIOS / Play. Notice. D
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick the silence. The audience should hear what almost got said. /  / One PAUSE for Jas. Row K has to be able to tell. /  / ATTENTION / JAS HAS NOTHING / PREPARED. / Row K sees nothing here. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas holds up a card that says DRAMATIC PAUSE, and she holds it there. / Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. She looks at Ms. Pike. She bends down and reties a shoe that was already tied. Then she says, “Cool.” / Jas pauses inside her head for what feels like a year.ON ST
 
-## State 34  (reached by: step 97: Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S)
+## State 34  (reached by: step 99: Jas pauses inside her head for what feels like a year.ON STA)
 screenshot: states/34.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
-controls in view: ["Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S", 'Jas holds up a card that says DRAMATIC PAUSE, and she holds ', 'Jas pauses inside her head for what feels like a year.']
+controls in view: ['Jas holds up a card that says DRAMATIC PAUSE, and she holds ', "Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S", 'Jas pauses inside her head for what feels like a year.']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick the silence. The audience should hear what almost got said. /  / One PAUSE for Jas. Row K has to be able to tell. /  / CLAP CLAP CLAP / a long beat / Cool. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. She looks at Ms. Pike. She bends down and reties a shoe that was already tied. Then she says, “Cool.”ON STAGE / Jas holds up a card that says DRAMATIC PAUSE, and she holds it there. / Jas pauses inside her head for what feels like a year. / FRAN, STAGE MANAGER, ON 
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick the silence. The audience should hear what almost got said. /  / One PAUSE for Jas. Row K has to be able to tell. /  / ATTENTION / JAS HAS NOTHING / PREPARED. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas holds up a card that says DRAMATIC PAUSE, and she holds it there. / Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. She looks at Ms. Pike. She bends down and reties a shoe that was already tied. Then she says, “Cool.” / Jas pauses inside her head for what feels like a year. / TO THE REVIEW / TIGHT SPIRAL ST
 
-## State 35  (reached by: step 98: Jas holds up a card that says DRAMATIC PAUSE, and she holds )
+## State 35  (reached by: step 105: TO THE REVIEW)
 screenshot: states/35.png
-headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
-controls in view: ["Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S", 'Jas holds up a card that says DRAMATIC PAUSE, and she holds ', 'Jas pauses inside her head for what feels like a year.']
-visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick the silence. The audience should hear what almost got said. /  / One PAUSE for Jas. Row K has to be able to tell. /  / CLAP CLAP CLAP / DRAMATIC PAUSE /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. She looks at Ms. Pike. She bends down and reties a shoe that was already tied. Then she says, “Cool.” / Jas holds up a card that says DRAMATIC PAUSE, and she holds it there.ON STAGE / Jas pauses inside her head for what feels like a year. / FRAN, STAGE MANAGER, ON HEA
-
-## State 36  (reached by: step 99: Jas pauses inside her head for what feels like a year.)
-screenshot: states/36.png
-headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
-controls in view: ["Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S", 'Jas holds up a card that says DRAMATIC PAUSE, and she holds ', 'Jas pauses inside her head for what feels like a year.ON STA']
-visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick the silence. The audience should hear what almost got said. /  / One PAUSE for Jas. Row K has to be able to tell. /  / CLAP CLAP CLAP / Row K sees nothing here. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. She looks at Ms. Pike. She bends down and reties a shoe that was already tied. Then she says, “Cool.” / Jas holds up a card that says DRAMATIC PAUSE, and she holds it there. / Jas pauses inside her head for what feels like a year.ON STAGE / FRAN, STAGE MANAG
-
-## State 37  (reached by: step 100: Jas pauses inside her head for what feels like a year.ON STA)
-screenshot: states/37.png
-headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 3 OF 3']
-controls in view: ["Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S", 'Jas holds up a card that says DRAMATIC PAUSE, and she holds ', 'Jas pauses inside her head for what feels like a year.']
-visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 3 OF 3 /  / Pick the silence. The audience should hear what almost got said. /  / One PAUSE for Jas. Row K has to be able to tell. /  / CLAP CLAP CLAP /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. She looks at Ms. Pike. She bends down and reties a shoe that was already tied. Then she says, “Cool.” / Jas holds up a card that says DRAMATIC PAUSE, and she holds it there. / Jas pauses inside her head for what feels like a year. / TO THE REVIEW / TIGHT SPIRAL STUDIOS / Play. Notice. D
-
-## State 38  (reached by: step 106: TO THE REVIEW)
-screenshot: states/38.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'YOUR STAGING']
 controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / YOUR STAGING / CLAP CLAP CLAP / a long beat / Cool. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / THE COSTUME /  / Jas has a sequin cape on, borrowed from her cousin. Under the cape she has on gym shorts, one sock, and sneakers with the laces tucked in. /  / CHANGE THIS / THE SOUND /  / The recorder boy squeaks his last note, and the crowd claps. Jas claps too. She keeps clapping after everyone else stops. /  / CHANGE THIS / THE PAUSE /  / Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. She looks at Ms. Pike. She bends down and reties a shoe
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / YOUR STAGING / ATTENTION / JAS HAS NOTHING / PREPARED. / DRAMATIC PAUSE /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / THE COSTUME /  / Jas has a sequin cape on, borrowed from her cousin. Under the cape she has on gym shorts, one sock, and sneakers with the laces tucked in. /  / CHANGE THIS / THE SOUND /  / A voice on the loudspeaker announces: JAS HAS NOTHING PREPARED. /  / CHANGE THIS / THE PAUSE /  / Jas holds up a card that says DRAMATIC PAUSE, and she holds it there. /  / CHANGE THIS / CURTAIN / TIGHT SPIRAL STUDIOS / Play. Notice. Design. / Stagecraft after Mam
 
-## State 39  (reached by: step 107: Change the costume choice)
-screenshot: states/39.png
+## State 36  (reached by: step 106: Change the costume choice)
+screenshot: states/36.png
 headings: ['DRESS REHEARSALv58\nAN EN195 GAME', 'CHOICE 1 OF 3']
 controls in view: ['HOME', 'BACK', 'ARCADE', 'Sound', 'Dark mode']
 visible text (first 600 chars):
-> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 1 OF 3 /  / Pick what they're wearing. Clothes tell the house where somebody has been. /  / One COSTUME for Jas. Row K has to be able to tell. /  / CLAP CLAP CLAP / a long beat / Cool. /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas wishes, very hard, that she had stuck with tap lessons in third grade. / Jas wears a sash across her chest that says NO TALENT AT THIS TIME. / Jas has a sequin cape on, borrowed from her cousin. Under the cape she has on gym shorts, one sock, and sneakers with the laces tucked in.ON STAGE / FRAN, STAGE MANA
+> HOME / BACK / ARCADE / DRESS REHEARSALv58 / AN EN195 GAME / CHOICE 1 OF 3 /  / Pick what they're wearing. Clothes tell the house where somebody has been. /  / One COSTUME for Jas. Row K has to be able to tell. /  / ATTENTION / JAS HAS NOTHING / PREPARED. / DRAMATIC PAUSE /  / THE SECRET / Jas signed up for the talent show, and she has no act. /  / Jas wishes, very hard, that she had stuck with tap lessons in third grade. / Jas wears a sash across her chest that says NO TALENT AT THIS TIME. / Jas has a sequin cape on, borrowed from her cousin. Under the cape she has on gym shorts, one sock, and sneakers with the laces tucked in.ON STAG
 
 ## Steps (what was tapped, where it led)
 
 - step 0: tap "HOME" at y=14 -> state 0 — screen text did not change
 - step 1: tap "BACK" at y=14 -> state 0 — screen text did not change
 - step 2: tap "Dark mode" at y=150 -> state 1 (new) — screen text did not change
-- step 3: tap "ROW K: 3 SCENES" at y=296 -> state 1 — screen text did not change
-- step 4: tap "EXTENDED RUN: 6 MORE" at y=361 -> state 2 (new)
-- step 5: tap "Scene 1: THE WINDOW" at y=535 -> state 3 (new)
+- step 3: tap "ROW K: 3 SCENES" at y=384 -> state 1 — screen text did not change
+- step 4: tap "EXTENDED RUN: 6 MORE" at y=449 -> state 2 (new)
+- step 5: tap "Scene 1: THE WINDOW" at y=652 -> state 3 (new)
 - step 6: tap "TO THE STAGE" at y=563 -> state 4 (new)
 - step 7: tap "Kevin's baseball glove lies on the step next to him, empty. " at y=343 -> state 5 (new)
 - step 8: tap "Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WI" at y=559 -> state 6 (new)
 - step 9: tap "NEXT" at y=564 -> state 7 (new)
 - step 10: tap "Every time Mrs. Doherty turns the ball over in her hand, Kev" at y=343 -> state 8 (new)
-- step 11: tap "Kevin walks downstage, points at the broken window, then poi" at y=530 -> state 9 (new)
-- step 12: tap "Kevin feels his stomach drop all the way to the sidewalk." at y=669 -> state 10 (new)
-- step 13: tap "Kevin feels his stomach drop all the way to the sidewalk.ON " at y=650 -> state 11 (new)
+- step 11: tap "Kevin feels his stomach drop all the way to the sidewalk." at y=530 -> state 9 (new)
+- step 12: tap "Kevin feels his stomach drop all the way to the sidewalk.ON " at y=511 -> state 10 (new)
+- step 13: tap "Kevin walks downstage, points at the broken window, then poi" at y=621 -> state 11 (new)
 - step 14: tap "Every time Mrs. Doherty turns the ball over in her hand, Kev" at y=343 -> state 8
-- step 15: tap "Kevin walks downstage, points at the broken window, then poi" at y=530 -> state 9
-- step 16: tap "Kevin feels his stomach drop all the way to the sidewalk." at y=669 -> state 10
-- step 17: tap "Kevin feels his stomach drop all the way to the sidewalk.ON " at y=650 -> state 11
-- step 18: tap "Every time Mrs. Doherty turns the ball over in her hand, Kev" at y=343 -> state 8
-- step 19: tap "NEXT" at y=564 -> state 12 (new)
-- step 20: tap "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall" at y=357 -> state 13 (new)
-- step 21: tap "KEVIN (thinking): Please don't notice the tape on that ball." at y=515 -> state 14 (new)
-- step 22: tap "KEVIN: Okay, I'm going to be honest. It was me, and it was m" at y=683 -> state 15 (new)
-- step 23: tap "TO THE REVIEW" at y=564 -> state 16 (new)
-- step 24: tap "Change the prop choice" at y=783 -> state 17 (new)
-- step 25: tap "BACK TO CURTAIN" at y=564 -> state 16
-- step 26: tap "Change the blocking choice" at y=396 -> state 18 (new)
-- step 27: tap "BACK TO CURTAIN" at y=564 -> state 16
-- step 28: tap "Change the line choice" at y=474 -> state 19 (new)
-- step 29: tap "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall" at y=357 -> state 13
-- step 30: tap "KEVIN (thinking): Please don't notice the tape on that ball." at y=515 -> state 14
-- step 31: tap "KEVIN: Okay, I'm going to be honest. It was me, and it was m" at y=683 -> state 15
-- step 32: tap "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall" at y=357 -> state 13
-- step 33: tap "KEVIN (thinking): Please don't notice the tape on that ball." at y=515 -> state 14
-- step 34: tap "KEVIN: Okay, I'm going to be honest. It was me, and it was m" at y=683 -> state 15
-- step 35: tap "BACK TO CURTAIN" at y=564 -> state 16
-- step 36: tap "CURTAIN" at y=564 -> state 20 (new)
-- step 37: tap "RESTAGE" at y=408 -> state 16
-- step 38: tap "Change the prop choice" at y=783 -> state 17
-- step 39: tap "Kevin's baseball glove lies on the step next to him, empty. " at y=343 -> state 5
-- step 40: tap "Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WI" at y=559 -> state 6
-- step 41: tap "Kevin's baseball glove lies on the step next to him, empty. " at y=343 -> state 5
-- step 42: tap "Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WI" at y=559 -> state 6
-- step 43: tap "Kevin's baseball glove lies on the step next to him, empty. " at y=343 -> state 5
-- step 44: tap "Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WI" at y=559 -> state 6
-- step 45: tap "BACK TO CURTAIN" at y=564 -> state 16
-- step 46: tap "Change the blocking choice" at y=396 -> state 18
-- step 47: tap "Kevin walks downstage, points at the broken window, then poi" at y=357 -> state 21 (new)
-- step 48: tap "Kevin feels his stomach drop all the way to the sidewalk." at y=496 -> state 22 (new)
-- step 49: tap "Kevin feels his stomach drop all the way to the sidewalk.ON " at y=477 -> state 11
-- step 50: tap "Every time Mrs. Doherty turns the ball over in her hand, Kev" at y=170 -> state 23 (new)
-- step 51: tap "Kevin walks downstage, points at the broken window, then poi" at y=357 -> state 21
-- step 52: tap "Kevin feels his stomach drop all the way to the sidewalk." at y=496 -> state 22
-- step 53: tap "Kevin feels his stomach drop all the way to the sidewalk.ON " at y=477 -> state 11
-- step 54: tap "Every time Mrs. Doherty turns the ball over in her hand, Kev" at y=170 -> state 23
-- step 55: tap "Kevin walks downstage, points at the broken window, then poi" at y=357 -> state 21
-- step 56: tap "Kevin feels his stomach drop all the way to the sidewalk." at y=496 -> state 22
-- step 57: tap "Kevin feels his stomach drop all the way to the sidewalk.ON " at y=477 -> state 11
-- step 58: tap "Every time Mrs. Doherty turns the ball over in her hand, Kev" at y=170 -> state 23
-- step 59: tap "BACK TO CURTAIN" at y=564 -> state 16
-- step 60: tap "Change the line choice" at y=474 -> state 19
-- step 61: tap "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall" at y=357 -> state 13
-- step 62: tap "KEVIN (thinking): Please don't notice the tape on that ball." at y=515 -> state 14
-- step 63: tap "KEVIN: Okay, I'm going to be honest. It was me, and it was m" at y=683 -> state 15
-- step 64: tap "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall" at y=357 -> state 13
-- step 65: tap "KEVIN (thinking): Please don't notice the tape on that ball." at y=515 -> state 14
-- step 66: tap "KEVIN: Okay, I'm going to be honest. It was me, and it was m" at y=683 -> state 15
-- step 67: tap "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall" at y=357 -> state 13
-- step 68: tap "KEVIN (thinking): Please don't notice the tape on that ball." at y=515 -> state 14
-- step 69: tap "KEVIN: Okay, I'm going to be honest. It was me, and it was m" at y=683 -> state 15
-- step 70: tap "BACK TO CURTAIN" at y=564 -> state 16
-- step 71: tap "CURTAIN" at y=564 -> state 20
-- step 72: tap "NEXT SCENE" at y=488 -> state 24 (new)
-- step 73: tap "TO THE STAGE" at y=564 -> state 25 (new)
-- step 74: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 26 (new)
-- step 75: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 27 (new)
-- step 76: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 28 (new)
-- step 77: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 26
-- step 78: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 27
-- step 79: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 28
-- step 80: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 26
-- step 81: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 27
-- step 82: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 28
-- step 83: tap "NEXT" at y=564 -> state 29 (new)
-- step 84: tap "Jas can hear her heartbeat, loud and fast, and nobody else c" at y=372 -> state 30 (new)
-- step 85: tap "A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR" at y=530 -> state 31 (new)
-- step 86: tap "The recorder boy squeaks his last note, and the crowd claps." at y=640 -> state 32 (new)
-- step 87: tap "Jas can hear her heartbeat, loud and fast, and nobody else c" at y=372 -> state 30
-- step 88: tap "A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR" at y=530 -> state 31
-- step 89: tap "The recorder boy squeaks his last note, and the crowd claps." at y=640 -> state 32
-- step 90: tap "Jas can hear her heartbeat, loud and fast, and nobody else c" at y=372 -> state 30
-- step 91: tap "A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR" at y=530 -> state 31
-- step 92: tap "The recorder boy squeaks his last note, and the crowd claps." at y=640 -> state 32
-- step 93: tap "Jas can hear her heartbeat, loud and fast, and nobody else c" at y=372 -> state 30
-- step 94: tap "A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR" at y=530 -> state 31
-- step 95: tap "The recorder boy squeaks his last note, and the crowd claps." at y=640 -> state 32
-- step 96: tap "NEXT" at y=564 -> state 33 (new)
-- step 97: tap "Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S" at y=328 -> state 34 (new)
-- step 98: tap "Jas holds up a card that says DRAMATIC PAUSE, and she holds " at y=544 -> state 35 (new)
-- step 99: tap "Jas pauses inside her head for what feels like a year." at y=683 -> state 36 (new)
-- step 100: tap "Jas pauses inside her head for what feels like a year.ON STA" at y=664 -> state 37 (new)
-- step 101: tap "Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S" at y=328 -> state 34
-- step 102: tap "Jas holds up a card that says DRAMATIC PAUSE, and she holds " at y=544 -> state 35
-- step 103: tap "Jas pauses inside her head for what feels like a year." at y=683 -> state 36
-- step 104: tap "Jas pauses inside her head for what feels like a year.ON STA" at y=664 -> state 37
-- step 105: tap "Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S" at y=328 -> state 34
-- step 106: tap "TO THE REVIEW" at y=564 -> state 38 (new)
-- step 107: tap "Change the costume choice" at y=396 -> state 39 (new)
-- step 108: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 26
-- step 109: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 27
-- step 110: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 28
-- step 111: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 26
-- step 112: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 27
-- step 113: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 28
-- step 114: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 26
-- step 115: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 27
-- step 116: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 28
-- step 117: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 26
-- step 118: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 27
-- step 119: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 28
+- step 15: tap "Kevin feels his stomach drop all the way to the sidewalk." at y=530 -> state 9
+- step 16: tap "Kevin feels his stomach drop all the way to the sidewalk.ON " at y=511 -> state 10
+- step 17: tap "Kevin walks downstage, points at the broken window, then poi" at y=621 -> state 11
+- step 18: tap "NEXT" at y=564 -> state 12 (new)
+- step 19: tap "KEVIN: Okay, I'm going to be honest. It was me, and it was m" at y=372 -> state 13 (new)
+- step 20: tap "KEVIN (thinking): Please don't notice the tape on that ball." at y=530 -> state 14 (new)
+- step 21: tap "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall" at y=669 -> state 15 (new)
+- step 22: tap "TO THE REVIEW" at y=564 -> state 16 (new)
+- step 23: tap "Change the prop choice" at y=783 -> state 17 (new)
+- step 24: tap "BACK TO CURTAIN" at y=564 -> state 16
+- step 25: tap "Change the blocking choice" at y=396 -> state 18 (new)
+- step 26: tap "BACK TO CURTAIN" at y=564 -> state 16
+- step 27: tap "Change the line choice" at y=474 -> state 19 (new)
+- step 28: tap "KEVIN: Okay, I'm going to be honest. It was me, and it was m" at y=372 -> state 13
+- step 29: tap "KEVIN (thinking): Please don't notice the tape on that ball." at y=530 -> state 14
+- step 30: tap "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall" at y=669 -> state 15
+- step 31: tap "KEVIN: Okay, I'm going to be honest. It was me, and it was m" at y=372 -> state 13
+- step 32: tap "KEVIN (thinking): Please don't notice the tape on that ball." at y=530 -> state 14
+- step 33: tap "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall" at y=669 -> state 15
+- step 34: tap "BACK TO CURTAIN" at y=564 -> state 16
+- step 35: tap "CURTAIN" at y=564 -> state 20 (new)
+- step 36: tap "RESTAGE" at y=408 -> state 16
+- step 37: tap "Change the prop choice" at y=783 -> state 17
+- step 38: tap "Kevin's baseball glove lies on the step next to him, empty. " at y=343 -> state 5
+- step 39: tap "Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WI" at y=559 -> state 6
+- step 40: tap "Kevin's baseball glove lies on the step next to him, empty. " at y=343 -> state 5
+- step 41: tap "Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WI" at y=559 -> state 6
+- step 42: tap "Kevin's baseball glove lies on the step next to him, empty. " at y=343 -> state 5
+- step 43: tap "Kevin holds up a sign he made in marker: SORRY ABOUT YOUR WI" at y=559 -> state 6
+- step 44: tap "BACK TO CURTAIN" at y=564 -> state 16
+- step 45: tap "Change the blocking choice" at y=396 -> state 18
+- step 46: tap "Every time Mrs. Doherty turns the ball over in her hand, Kev" at y=343 -> state 8
+- step 47: tap "Kevin feels his stomach drop all the way to the sidewalk." at y=530 -> state 9
+- step 48: tap "Kevin feels his stomach drop all the way to the sidewalk.ON " at y=511 -> state 10
+- step 49: tap "Kevin walks downstage, points at the broken window, then poi" at y=621 -> state 11
+- step 50: tap "Every time Mrs. Doherty turns the ball over in her hand, Kev" at y=343 -> state 8
+- step 51: tap "Kevin feels his stomach drop all the way to the sidewalk." at y=530 -> state 9
+- step 52: tap "Kevin feels his stomach drop all the way to the sidewalk.ON " at y=511 -> state 10
+- step 53: tap "Kevin walks downstage, points at the broken window, then poi" at y=621 -> state 11
+- step 54: tap "Every time Mrs. Doherty turns the ball over in her hand, Kev" at y=343 -> state 8
+- step 55: tap "Kevin feels his stomach drop all the way to the sidewalk." at y=530 -> state 9
+- step 56: tap "Kevin feels his stomach drop all the way to the sidewalk.ON " at y=511 -> state 10
+- step 57: tap "Kevin walks downstage, points at the broken window, then poi" at y=621 -> state 11
+- step 58: tap "BACK TO CURTAIN" at y=564 -> state 16
+- step 59: tap "Change the line choice" at y=474 -> state 19
+- step 60: tap "KEVIN: Okay, I'm going to be honest. It was me, and it was m" at y=372 -> state 13
+- step 61: tap "KEVIN (thinking): Please don't notice the tape on that ball." at y=530 -> state 14
+- step 62: tap "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall" at y=669 -> state 15
+- step 63: tap "KEVIN: Okay, I'm going to be honest. It was me, and it was m" at y=372 -> state 13
+- step 64: tap "KEVIN (thinking): Please don't notice the tape on that ball." at y=530 -> state 14
+- step 65: tap "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall" at y=669 -> state 15
+- step 66: tap "KEVIN: Okay, I'm going to be honest. It was me, and it was m" at y=372 -> state 13
+- step 67: tap "KEVIN (thinking): Please don't notice the tape on that ball." at y=530 -> state 14
+- step 68: tap "KEVIN: That's a nice ball, Mrs. Doherty. Somebody must reall" at y=669 -> state 15
+- step 69: tap "BACK TO CURTAIN" at y=564 -> state 16
+- step 70: tap "CURTAIN" at y=564 -> state 20
+- step 71: tap "NEXT SCENE" at y=488 -> state 21 (new)
+- step 72: tap "TO THE STAGE" at y=564 -> state 22 (new)
+- step 73: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 23 (new)
+- step 74: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 24 (new)
+- step 75: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 25 (new)
+- step 76: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 23
+- step 77: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 24
+- step 78: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 25
+- step 79: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 23
+- step 80: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 24
+- step 81: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 25
+- step 82: tap "NEXT" at y=564 -> state 26 (new)
+- step 83: tap "The recorder boy squeaks his last note, and the crowd claps." at y=357 -> state 27 (new)
+- step 84: tap "Jas can hear her heartbeat, loud and fast, and nobody else c" at y=544 -> state 28 (new)
+- step 85: tap "A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR" at y=654 -> state 29 (new)
+- step 86: tap "The recorder boy squeaks his last note, and the crowd claps." at y=357 -> state 27
+- step 87: tap "Jas can hear her heartbeat, loud and fast, and nobody else c" at y=544 -> state 28
+- step 88: tap "A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR" at y=654 -> state 29
+- step 89: tap "The recorder boy squeaks his last note, and the crowd claps." at y=357 -> state 27
+- step 90: tap "Jas can hear her heartbeat, loud and fast, and nobody else c" at y=544 -> state 28
+- step 91: tap "A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR" at y=654 -> state 29
+- step 92: tap "The recorder boy squeaks his last note, and the crowd claps." at y=357 -> state 27
+- step 93: tap "Jas can hear her heartbeat, loud and fast, and nobody else c" at y=544 -> state 28
+- step 94: tap "A voice on the loudspeaker announces: JAS HAS NOTHING PREPAR" at y=654 -> state 29
+- step 95: tap "NEXT" at y=564 -> state 30 (new)
+- step 96: tap "Jas holds up a card that says DRAMATIC PAUSE, and she holds " at y=357 -> state 31 (new)
+- step 97: tap "Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S" at y=515 -> state 32 (new)
+- step 98: tap "Jas pauses inside her head for what feels like a year." at y=712 -> state 33 (new)
+- step 99: tap "Jas pauses inside her head for what feels like a year.ON STA" at y=693 -> state 34 (new)
+- step 100: tap "Jas holds up a card that says DRAMATIC PAUSE, and she holds " at y=357 -> state 31
+- step 101: tap "Ms. Pike says, “Jas, you're up.” Jas looks at the curtain. S" at y=515 -> state 32
+- step 102: tap "Jas pauses inside her head for what feels like a year." at y=712 -> state 33
+- step 103: tap "Jas pauses inside her head for what feels like a year.ON STA" at y=693 -> state 34
+- step 104: tap "Jas holds up a card that says DRAMATIC PAUSE, and she holds " at y=357 -> state 31
+- step 105: tap "TO THE REVIEW" at y=564 -> state 35 (new)
+- step 106: tap "Change the costume choice" at y=396 -> state 36 (new)
+- step 107: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 23
+- step 108: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 24
+- step 109: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 25
+- step 110: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 23
+- step 111: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 24
+- step 112: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 25
+- step 113: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 23
+- step 114: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 24
+- step 115: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 25
+- step 116: tap "Jas wishes, very hard, that she had stuck with tap lessons i" at y=372 -> state 23
+- step 117: tap "Jas wears a sash across her chest that says NO TALENT AT THI" at y=530 -> state 24
+- step 118: tap "Jas has a sequin cape on, borrowed from her cousin. Under th" at y=640 -> state 25
+- step 119: tap "BACK TO CURTAIN" at y=564 -> state 35

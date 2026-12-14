@@ -1,5 +1,5 @@
 {
- "stamp": "build review-dad-energy.html \u00b7 md5 c8b4429fb412ca323ccb0d3da553f7fc \u00b7 crawled 2026-12-14T18:33:34+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-dad-energy.html \u00b7 md5 c9d4e3db177d5d05fec807aedf7c059c \u00b7 crawled 2026-12-14T23:33:33+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -8,7 +8,7 @@
  "per_state": [
   {
    "state": 0,
-   "controls_in_view": 4,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [

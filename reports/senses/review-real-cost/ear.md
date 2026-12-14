@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-real-cost.html
 
-build review-real-cost.html · md5 041f4192fd13e7425b4cc9a5853e608e · crawled 2026-12-14T18:33:35+0000 · viewport 400x840
+build review-real-cost.html · md5 cb1ade06ad73058e1c277549828348c5 · crawled 2026-12-14T23:33:54+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -21,6 +21,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
   - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
     - text: Real cost —
@@ -54,11 +55,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - button "Show me the total"
   - 'button "Next: the hours ›"'
 - navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home — studio front door":
-    - /url:
+  - 
 ```
 
 ## State 1  (reached by: step 1: TWO The Hours)
@@ -72,6 +69,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
   - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
     - text: Real cost —
@@ -102,9 +100,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - text: "15"
   - paragraph: What finishing this course is worth to you
   - paragraph: Toward the degree, the job, the transfer — your number, not a market price.
-  - slider "Value of finishing": "3500"
-  - text: $3,500
-  - paragraph: Before the arithmetic — how many total hours does the 
+  - 
 ```
 
 ## State 2  (reached by: step 2: THREE The Book)
@@ -118,6 +114,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
   - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
     - text: Real cost —
@@ -151,11 +148,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - button "Show me cost per use"
   - 'button "‹ Back: the hours"'
   - 'button "Next: the whole bill ›"'
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home — 
+- nav
 ```
 
 ## State 3  (reached by: step 3: FOUR The Whole Bill)
@@ -169,6 +162,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
   - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
     - text: Real cost —
@@ -202,11 +196,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - button "Show me the whole number"
   - 'button "‹ Back: the book"'
   - button "See what you read ›"
-- navigation "Page navigation":
-  - link "Back to the iSLO Suite":
-    - /url: islo-hub.html
-    - text: Back
-  - link "Home — studio fron
+- navigation "Pa
 ```
 
 ## State 4  (reached by: step 4: Show me the whole number)
@@ -220,6 +210,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
   - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
     - text: Real cost —
@@ -251,10 +242,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - paragraph: Before the arithmetic — what's the real total, before aid?
   - spinbutton "Your guess"
   - button "Show me the whole number"
-  - paragraph: The whole number — what you pay, and what aid already covers
-  - text: The gap after aid Aid, already working for you
-  - paragraph: The reading
-  - paragraph: The whole number is $
+  - paragraph: The whole number — what you pay, and what aid already cover
 ```
 
 ## State 5  (reached by: step 6: Show me cost per use)
@@ -268,6 +256,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
   - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
     - text: Real cost —
@@ -300,9 +289,6 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - spinbutton "Your guess"
   - button "Show me cost per use"
   - paragraph: The sticker, and what your resourcefulness kept
-  - text: What the path actually cost What smart sourcing kept in your pocket
-  - paragraph: The reading
-  - paragraph: I
 ```
 
 ## State 6  (reached by: step 8: Show me the hours)
@@ -316,6 +302,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
   - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
     - text: Real cost —
@@ -345,10 +332,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - slider "Weeks": "15"
   - text: "15"
   - paragraph: What finishing this course is worth to you
-  - paragraph: Toward the degree, the job, the transfer — your number, not a market price.
-  - slider "Value of finishing": "3500"
-  - text: $3,500
-  - paragraph: Before the arithmetic — how many 
+  - paragraph: Toward the degree, the job, the transfer — your number, not
 ```
 
 ## State 7  (reached by: step 10: Show me the total)
@@ -362,6 +346,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
   - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
     - text: Real cost —
@@ -393,10 +378,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - paragraph: Before the arithmetic — what does showing up add to over that time?
   - spinbutton "Your guess"
   - button "Show me the total"
-  - paragraph: One trip vs. every other trip you make
-  - text: The trip you see today The trips the day doesn't show
-  - paragraph: The reading
-  - paragraph: It 
+  - paragraph: One trip vs. every other t
 ```
 
 ## State 8  (reached by: step 14: See what you read ›)
@@ -410,6 +392,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v3 d25ebb4
 - main:
+  - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
   - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
     - text: Real cost —
@@ -427,8 +410,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - paragraph: "Every one of these was already true about your life — the arithmetic just made it visible and plannable. Change any control and it re-reads: the numbers follow you, not the other way around."
   - text: "The Commute The commute: $8.00/trip × 45 trips = $360 (+~38 hrs). The Hours The hours: 135 hrs (45 uncounted) · ~$25.93/hr. The Book The book: $45 ÷ 40 uses = $1.13/use ($175 kept). The Whole Bill The bill: $1,230 whole − $600 aid = $630 gap."
   - heading "The one move, four times" [level=3]
-  - paragraph: "Take the number they show you. Ask what it really is — times how often, over how long, out of what whole. The answer is almost never the headline, and seeing it isn't bad news: it's the difference between a surprise and a plan. Your time, your resourcefulness, and the aid already working for you are assets on this ledger — name them, and the whole number stops being scary and starts being yours."
-  - paragraph: "Method, not market. Ev
+  - paragraph: "Take the number they show you. Ask what it really is — times how often, over how long, out of what whole. The answer is almost never the headline, and seeing it isn't bad news: it's the difference between a surprise and a plan. Your time, your resourcefulness, and the aid already working for you are assets on this 
 ```
 
 ## Steps: what you pressed, what you heard

@@ -1,48 +1,49 @@
 {
  "build": "./review-the-viscosity.html",
  "taps": 6,
- "answered": 6,
- "median_first_ms": 120,
+ "answered": 4,
+ "median_first_ms": 60,
  "frames": 67,
  "p50_ms": 16.7,
- "p95_ms": 16.7,
+ "p95_ms": 16.8,
  "longest_task_ms": 0,
- "halts": [],
+ "halts": [
+  "F1 DEAD_TAP div \"People not like you\nSit with s\" changed nothing on screen within 400 ms",
+  "F1 DEAD_TAP div \"The back room\nThe part for the\" changed nothing on screen within 400 ms"
+ ],
  "warns": [
-  "F2 SLOW_ANSWER div \"The workplace\nAsk for the shif\" first answered at ~120 ms (aim under 100)",
-  "F2 SLOW_ANSWER div \"People not like you\nSit with s\" first answered at ~400 ms (aim under 100)",
-  "F2 SLOW_ANSWER div \"The back room\nThe part for the\" first answered at ~250 ms (aim under 100)"
+  "F2 SLOW_ANSWER div \"The workplace\nAsk for the shif\" first answered at ~250 ms (aim under 100)"
  ],
  "rows": [
   {
    "control": "div",
    "label": "The workplace\nAsk for the shif",
-   "first_ms": 120,
+   "first_ms": 250,
    "ambient": 0.0
   },
   {
    "control": "div",
    "label": "People not like you\nSit with s",
-   "first_ms": 400,
-   "ambient": 0.0017
+   "first_ms": null,
+   "ambient": 0.0021
   },
   {
    "control": "div",
    "label": "The back room\nThe part for the",
-   "first_ms": 250,
+   "first_ms": null,
    "ambient": 0.0
   },
   {
    "control": "button#descend",
    "label": "Take the stairs down",
    "first_ms": 60,
-   "ambient": 0.0009
+   "ambient": 0.0
   },
   {
    "control": "button#bookBtn",
    "label": "Read the book by the stairs",
    "first_ms": 60,
-   "ambient": 0.002
+   "ambient": 0.0008
   },
   {
    "control": "button",

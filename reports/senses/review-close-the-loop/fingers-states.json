@@ -1,5 +1,5 @@
 {
- "stamp": "build review-close-the-loop.html \u00b7 md5 c97c3ed2e892032117addc379e937686 \u00b7 crawled 2026-12-14T18:14:17+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-close-the-loop.html \u00b7 md5 feb2b181d7f7caacf3ca91b7c5f718ed \u00b7 crawled 2026-12-14T23:33:33+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -8,7 +8,7 @@
  "per_state": [
   {
    "state": 0,
-   "controls_in_view": 3,
+   "controls_in_view": 1,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -19,7 +19,7 @@
   },
   {
    "state": 1,
-   "controls_in_view": 3,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -30,24 +30,12 @@
   },
   {
    "state": 2,
-   "controls_in_view": 9,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
      9
-    ],
-    [
-     "",
-     89
-    ],
-    [
-     "",
-     166
-    ],
-    [
-     "50",
-     243
     ]
    ]
   },
@@ -66,16 +54,39 @@
     ],
     [
      "",
-     166
+     167
     ],
     [
      "50",
-     243
+     244
     ]
    ]
   },
   {
    "state": 4,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Home \u2014 studio front door",
+     9
+    ],
+    [
+     "",
+     89
+    ],
+    [
+     "",
+     167
+    ],
+    [
+     "50",
+     244
+    ]
+   ]
+  },
+  {
+   "state": 5,
    "controls_in_view": 6,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -89,7 +100,7 @@
     ],
     [
      "",
-     230
+     229
     ],
     [
      "",
@@ -98,7 +109,7 @@
    ]
   },
   {
-   "state": 5,
+   "state": 6,
    "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -113,17 +124,6 @@
    ]
   },
   {
-   "state": 6,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Home \u2014 studio front door",
-     9
-    ]
-   ]
-  },
-  {
    "state": 7,
    "controls_in_view": 6,
    "under_tap_floor": [],
@@ -134,7 +134,7 @@
     ],
     [
      "",
-     32
+     31
     ],
     [
      "",
@@ -159,23 +159,24 @@
   },
   {
    "state": 9,
-   "controls_in_view": 5,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
      9
-    ]
-   ]
-  },
-  {
-   "state": 10,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
+    ],
     [
-     "Home \u2014 studio front door",
-     9
+     "",
+     88
+    ],
+    [
+     "",
+     166
+    ],
+    [
+     "50",
+     243
     ]
    ]
   }

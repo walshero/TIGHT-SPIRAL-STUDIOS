@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-who-holds-the-room.html
 
-build review-who-holds-the-room.html · md5 9e45550696c68ba5d85698592d515686 · crawled 2026-12-14T18:24:39+0000 · viewport 400x840
+build review-who-holds-the-room.html · md5 6c21a44a5b8a3d122220c3710d031d44 · crawled 2026-12-14T23:33:44+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -171,17 +171,17 @@ visible text (first 600 chars):
 - step 1: tap "READ TWO How it lands" at y=390 -> state 1 (new)
 - step 2: tap "READ THREE The move" at y=390 -> state 2 (new)
 - step 3: tap "Say nothing. Everyone's an adult; managing your own schedule" at y=383 -> state 3 (new) — screen text did not change
-- step 4: tap "Quietly message the professor afterward that the plan is har" at y=488 -> state 4 (new) — screen text did not change
+- step 4: tap "Quietly message the professor afterward that the plan is har" at y=487 -> state 4 (new) — screen text did not change
 - step 5: tap "Suggest the group use a shared doc and rotating roles, so no" at y=547 -> state 5 (new) — screen text did not change
-- step 6: tap "Say it to the group: let's build the work so it doesn't depe" at y=652 -> state 6 (new) — screen text did not change
-- step 7: tap "See what that move does" at y=806 -> state 7 (new)
+- step 6: tap "Say it to the group: let's build the work so it doesn't depe" at y=651 -> state 6 (new) — screen text did not change
+- step 7: tap "See what that move does" at y=805 -> state 7 (new)
 - step 8: tap "‹ Read two" at y=616 -> state 1
 - step 9: tap "MarisolCarrying a 32-hour week on top of full-time classes O" at y=389 -> state 8 (new)
 - step 10: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 9 (new)
-- step 11: tap "DennisParenting two kids; class is his second shift Open +" at y=463 -> state 10 (new)
-- step 12: tap "DennisParenting two kids; class is his second shift Close –" at y=463 -> state 9
+- step 11: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 10 (new)
+- step 12: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 9
 - step 13: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11 (new)
-- step 14: tap "TylerLives on campus, car, no job this term — the default th" at y=796 -> state 11
+- step 14: tap "TylerLives on campus, car, no job this term — the default th" at y=795 -> state 11
 - step 15: tap "‹ Read one" at y=616 -> state 0
 - step 16: tap "has reliable transportation and can get to campus (or anywhe" at y=375 -> state 12 (new) — screen text did not change
 - step 17: tap "has hours free of paid work whenever the group happens to pi" at y=472 -> state 13 (new) — screen text did not change
@@ -198,10 +198,10 @@ visible text (first 600 chars):
 - step 28: tap "‹ Read two" at y=616 -> state 1
 - step 29: tap "MarisolCarrying a 32-hour week on top of full-time classes O" at y=389 -> state 20 (new)
 - step 30: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 11
-- step 31: tap "DennisParenting two kids; class is his second shift Open +" at y=463 -> state 21 (new)
-- step 32: tap "DennisParenting two kids; class is his second shift Close –" at y=463 -> state 11
+- step 31: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 21 (new)
+- step 32: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 11
 - step 33: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11
-- step 34: tap "TylerLives on campus, car, no job this term — the default th" at y=625 -> state 9
+- step 34: tap "TylerLives on campus, car, no job this term — the default th" at y=624 -> state 9
 - step 35: tap "‹ Read one" at y=796 -> state 22 (new)
 - step 36: tap "Read the structure" at y=398 -> state 17 — screen text did not change
 - step 37: tap "Read two: how it lands ›" at y=616 -> state 1
@@ -212,10 +212,10 @@ visible text (first 600 chars):
 - step 42: tap "‹ Read two" at y=616 -> state 1
 - step 43: tap "MarisolCarrying a 32-hour week on top of full-time classes O" at y=389 -> state 8
 - step 44: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 9
-- step 45: tap "DennisParenting two kids; class is his second shift Open +" at y=463 -> state 10
-- step 46: tap "DennisParenting two kids; class is his second shift Close –" at y=463 -> state 9
+- step 45: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 10
+- step 46: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 9
 - step 47: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11
-- step 48: tap "TylerLives on campus, car, no job this term — the default th" at y=796 -> state 11
+- step 48: tap "TylerLives on campus, car, no job this term — the default th" at y=795 -> state 11
 - step 49: tap "‹ Read one" at y=616 -> state 22
 - step 50: tap "Read two: how it lands ›" at y=616 -> state 1
 - step 51: tap "Read three: the move ›" at y=616 -> state 18
@@ -225,10 +225,10 @@ visible text (first 600 chars):
 - step 55: tap "‹ Read two" at y=616 -> state 1
 - step 56: tap "MarisolCarrying a 32-hour week on top of full-time classes O" at y=389 -> state 20
 - step 57: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 11
-- step 58: tap "DennisParenting two kids; class is his second shift Open +" at y=463 -> state 21
-- step 59: tap "DennisParenting two kids; class is his second shift Close –" at y=463 -> state 11
+- step 58: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 21
+- step 59: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 11
 - step 60: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11
-- step 61: tap "TylerLives on campus, car, no job this term — the default th" at y=625 -> state 9
+- step 61: tap "TylerLives on campus, car, no job this term — the default th" at y=624 -> state 9
 - step 62: tap "‹ Read one" at y=796 -> state 22
 - step 63: tap "Read two: how it lands ›" at y=616 -> state 1
 - step 64: tap "Read three: the move ›" at y=616 -> state 18
@@ -238,10 +238,10 @@ visible text (first 600 chars):
 - step 68: tap "‹ Read two" at y=616 -> state 1
 - step 69: tap "MarisolCarrying a 32-hour week on top of full-time classes O" at y=389 -> state 8
 - step 70: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 9
-- step 71: tap "DennisParenting two kids; class is his second shift Open +" at y=463 -> state 10
-- step 72: tap "DennisParenting two kids; class is his second shift Close –" at y=463 -> state 9
+- step 71: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 10
+- step 72: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 9
 - step 73: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11
-- step 74: tap "TylerLives on campus, car, no job this term — the default th" at y=796 -> state 11
+- step 74: tap "TylerLives on campus, car, no job this term — the default th" at y=795 -> state 11
 - step 75: tap "‹ Read one" at y=616 -> state 22
 - step 76: tap "Read two: how it lands ›" at y=616 -> state 1
 - step 77: tap "Read three: the move ›" at y=616 -> state 18
@@ -251,10 +251,10 @@ visible text (first 600 chars):
 - step 81: tap "‹ Read two" at y=616 -> state 1
 - step 82: tap "MarisolCarrying a 32-hour week on top of full-time classes O" at y=389 -> state 20
 - step 83: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 11
-- step 84: tap "DennisParenting two kids; class is his second shift Open +" at y=463 -> state 21
-- step 85: tap "DennisParenting two kids; class is his second shift Close –" at y=463 -> state 11
+- step 84: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 21
+- step 85: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 11
 - step 86: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11
-- step 87: tap "TylerLives on campus, car, no job this term — the default th" at y=625 -> state 9
+- step 87: tap "TylerLives on campus, car, no job this term — the default th" at y=624 -> state 9
 - step 88: tap "‹ Read one" at y=796 -> state 22
 - step 89: tap "Read two: how it lands ›" at y=616 -> state 1
 - step 90: tap "Read three: the move ›" at y=616 -> state 18
@@ -264,10 +264,10 @@ visible text (first 600 chars):
 - step 94: tap "‹ Read two" at y=616 -> state 1
 - step 95: tap "MarisolCarrying a 32-hour week on top of full-time classes O" at y=389 -> state 8
 - step 96: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 9
-- step 97: tap "DennisParenting two kids; class is his second shift Open +" at y=463 -> state 10
-- step 98: tap "DennisParenting two kids; class is his second shift Close –" at y=463 -> state 9
+- step 97: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 10
+- step 98: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 9
 - step 99: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11
-- step 100: tap "TylerLives on campus, car, no job this term — the default th" at y=796 -> state 11
+- step 100: tap "TylerLives on campus, car, no job this term — the default th" at y=795 -> state 11
 - step 101: tap "‹ Read one" at y=616 -> state 22
 - step 102: tap "Read two: how it lands ›" at y=616 -> state 1
 - step 103: tap "Read three: the move ›" at y=616 -> state 18
@@ -277,10 +277,10 @@ visible text (first 600 chars):
 - step 107: tap "‹ Read two" at y=616 -> state 1
 - step 108: tap "MarisolCarrying a 32-hour week on top of full-time classes O" at y=389 -> state 20
 - step 109: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 11
-- step 110: tap "DennisParenting two kids; class is his second shift Open +" at y=463 -> state 21
-- step 111: tap "DennisParenting two kids; class is his second shift Close –" at y=463 -> state 11
+- step 110: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 21
+- step 111: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 11
 - step 112: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11
-- step 113: tap "TylerLives on campus, car, no job this term — the default th" at y=625 -> state 9
+- step 113: tap "TylerLives on campus, car, no job this term — the default th" at y=624 -> state 9
 - step 114: tap "‹ Read one" at y=796 -> state 22
 - step 115: tap "Read two: how it lands ›" at y=616 -> state 1
 - step 116: tap "Read three: the move ›" at y=616 -> state 18

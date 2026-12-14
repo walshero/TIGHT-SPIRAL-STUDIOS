@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-dad-energy.html
 
-build review-dad-energy.html · md5 c8b4429fb412ca323ccb0d3da553f7fc · crawled 2026-12-14T18:33:34+0000 · viewport 400x840
+build review-dad-energy.html · md5 c9d4e3db177d5d05fec807aedf7c059c · crawled 2026-12-14T23:33:33+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -23,6 +23,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
   - text: LAB
 - paragraph: Last updated December 14, 2026
 - application "Dad Energy, a Father's Day game":
+  - 'img "A homemade cardboard castle in a backyard at night: taped refrigerator-box towers, glowing hand-cut windows, a small blue paper flag, and a garden hose for a moat."'
   - paragraph: Tight Spiral Studios presents
   - heading "DAD ENERGY" [level=1]
   - paragraph: a Father’s Day game
