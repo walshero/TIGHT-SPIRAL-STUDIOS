@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="tsp:surface" content="fixture">
+<title>Canary p20: a disabled button waiting for a choice</title>
+<!-- FALSE-POSITIVE TRAP for the focus floor (2026-12-14). Who Holds the Room keeps
+     "Read the structure" disabled until the reader picks an answer. A disabled
+     control cannot take focus, so it cannot show a ring; the enabled one beside it
+     does show one. HALTing the disabled button is crying wolf. -->
+<style>
+body{margin:0;background:#f6f1e7;color:#1d1a16;font:18px/1.5 Georgia,serif}
+main{padding:28px}
+h1{font-size:28px;margin:0 0 12px}
+.btn{min-height:48px;padding:11px 20px;font:600 17px system-ui,sans-serif;background:#1e3350;color:#fff;border:0;border-radius:4px;cursor:pointer}
+.btn:disabled{background:#6c7685;color:#fff;cursor:not-allowed}
+.btn:focus-visible{outline:3px solid #8a3a1c;outline-offset:3px}
+</style></head><body><main>
+<h1>Pick the line that holds the room.</h1>
+<p>The next step opens once you have chosen.</p>
+<button class="btn" type="button">I have chosen</button>
+<button class="btn" type="button" disabled>Read the structure</button>
+</main></body></html>

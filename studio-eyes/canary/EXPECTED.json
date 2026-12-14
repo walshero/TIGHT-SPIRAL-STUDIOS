@@ -244,5 +244,11 @@
   "expect": "PASS",
   "code": null,
   "why": "A long report in its own scroll window does not escape the section around it (AI-Resilient Assignment, 2026-12-14)."
+ },
+ {
+  "file": "p20-disabled-button-focus.html",
+  "expect": "PASS",
+  "code": null,
+  "why": "A disabled button cannot take focus, so it cannot show a ring (Who Holds the Room, 2026-12-14)."
  }
 ]

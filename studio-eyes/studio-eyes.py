@@ -536,7 +536,12 @@ PROBE = r"""
     const r = {width: hr - hx, height: hb - hy};
     el.focus();
     const f = getComputedStyle(el);
-    const ring = (f.outlineStyle !== 'none' && parseFloat(f.outlineWidth) > 0)
+    // 2026-12-14: a DISABLED control cannot take focus at all, so el.focus() is a no-op
+    // and no ring can ever show. Who Holds the Room's "Read the structure" stays disabled
+    // until the reader picks an answer; it read as "no visible focus ring". Graded for
+    // its ring once it is enabled, by the Fingers pass that enables it.
+    const ring = el.disabled === true
+              || (f.outlineStyle !== 'none' && parseFloat(f.outlineWidth) > 0)
               || (f.boxShadow && f.boxShadow !== 'none')
               || (f.borderColor !== cs.borderColor);
     out.targets.push({
