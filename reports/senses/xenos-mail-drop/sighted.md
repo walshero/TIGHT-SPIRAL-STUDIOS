@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — xenos-mail-drop.html
 
-build xenos-mail-drop.html · md5 6db8587d3a41532918e980b1435ee994 · crawled 2026-12-14T16:03:45+0000 · viewport 400x840
+build xenos-mail-drop.html · md5 6db8587d3a41532918e980b1435ee994 · crawled 2026-12-14T16:26:29+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -14,275 +14,296 @@ visible text (first 600 chars):
 ## State 1  (reached by: step 4: Ready)
 screenshot: states/01.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', '1: Pizza Parlor (you, saves the message)', '2: Cab Driver', '3: Dog Walker', '4: Animal Nutritionist']
+controls in view: ['Read aloud', 'Your inbox', '1: Cab Driver (you, saves the message)', '2: Pizza Parlor', '3: Dog Walker', '4: Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:00 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Pizza Parlor / Makes, serves and delivers pizza. / 2 / Cab Driver / Drives people around the city for a fare. / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Animal Nutritionist / Advises on what animals should eat. / You / Pizza Parlor / 0 / 10 / Ana / Cab Driver / 0 / 10 / Kofi / Dog Walker / 0 / 10 / Mei / Animal Nutritionist / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
+> MAIL DROP / Level 2 / Time 0:00 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Animal Nutritionist / Advises on what animals should eat. / You / Cab Driver / 0 / 10 / Ana / Pizza Parlor / 0 / 10 / Kofi / Dog Walker / 0 / 10 / Mei / Animal Nutritionist / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
 
 ## State 2  (reached by: step 7: 3: Dog Walker)
 screenshot: states/02.png
 headings: []
-controls in view: ['Your inbox', '1: Pizza Parlor (you, saves the message)', '2: Cab Driver', '3: Dog Walker', '4: Animal Nutritionist']
+controls in view: ['Your inbox', '1: Cab Driver (you, saves the message)', '2: Pizza Parlor', '3: Dog Walker', '4: Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:02 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 1 / 10 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / 1 / Pizza Parlor / Makes, serves and delivers pizza. / 2 / Cab Driver / Drives people around the city for a fare. / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Animal Nutritionist / Advises on what animals should eat. / You / Pizza Parlor / 1 / 10 / Ana / Cab Driver / 1 / 10 / Kofi / Dog Walker / 1 / 10 / Mei / Animal Nutritionist / 1 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spani
+> MAIL DROP / Level 2 / Time 0:02 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 1 / 10 / Be sure to put on her collar before you go. / 1 / 2 / 3 / 4 / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Animal Nutritionist / Advises on what animals should eat. / You / Cab Driver / 1 / 10 / Ana / Pizza Parlor / 1 / 10 / Kofi / Dog Walker / 0 / 10 / Mei / Animal Nutritionist / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish
 
-## State 3  (reached by: step 9: Send to 1, Pizza Parlor)
+## State 3  (reached by: step 9: Send to 1, Cab Driver)
 screenshot: states/03.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:04 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 4 / 10 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / Are you also a dog sitter? / 1 / 2 / 3 / 4 / Be warned, Charlie hates water! / 1 / 2 / 3 / 4 / Do you have an animal cafeteria? / 1 / 2 / 3 / 4 / 1 / Pizza Parlor / Makes, serves and delivers pizza. / Don't spam me! / 2 / Cab Driver / Drives people around the city for a fare. / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Animal Nutritionist / Advises on what animals should eat. / You / Pizza Parlor / 4 / 10 / Ana / Cab Driver / 1 / 10 / Kofi / Dog Walker / 3 / 10 / Mei / Animal Nutritionist / 3 / 10 /  / Rebuilt fo
+> MAIL DROP / Level 2 / Time 0:04 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 4 / 10 / Be sure to put on her collar before you go. / 1 / 2 / 3 / 4 / Did my dog chase any squirrels? / 1 / 2 / 3 / 4 / Did you teach Max to play dead? That's awesome! / 1 / 2 / 3 / 4 / Feel free to let my dog chase pigeons. / 1 / 2 / 3 / 4 / 1 / Cab Driver / Drives people around the city for a fare. / Don't spam me! / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Animal Nutritionist / Advises on what animals should eat. / You / Cab Driver / 4 / 10 / Ana / Pizza Parlor / 1 / 10 / Kofi / Dog Walker / 0 / 10 / Mei / Animal Nutrit
 
-## State 4  (reached by: step 13: Send to 1, Pizza Parlor)
+## State 4  (reached by: step 10: Send to 2, Pizza Parlor)
 screenshot: states/04.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:06 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 6 / 10 / Be warned, Charlie hates water! / 1 / 2 / 3 / 4 / Do you have an animal cafeteria? / 1 / 2 / 3 / 4 / Do you walk cats? / 1 / 2 / 3 / 4 / Can I ride with my head out the window like a dog? / 1 / 2 / 3 / 4 / Do you also serve pasta? / 1 / 2 / 3 / 4 / 30 minutes of exercise, twice a day for my poodle. / 1 / 2 / 3 / 4 / 1 / Pizza Parlor / Makes, serves and delivers pizza. / Don't spam me! / 2 / Cab Driver / Drives people around the city for a fare. / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Animal Nutritionist / Advises on what animals should eat. / You / Pizza Parlor / 6 / 10
+> MAIL DROP / Level 2 / Time 0:04 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 6 / 10 / Be sure to put on her collar before you go. / 1 / 2 / 3 / 4 / Did my dog chase any squirrels? / 1 / 2 / 3 / 4 / Did you teach Max to play dead? That's awesome! / 1 / 2 / 3 / 4 / Feel free to let my dog chase pigeons. / 1 / 2 / 3 / 4 / Can I ride for free if I paint your car? / 1 / 2 / 3 / 4 / Do drivers own their cars? / 1 / 2 / 3 / 4 / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / Don't spam me! / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Animal Nutritionist / Advises on what animals should eat. / Yo
 
-## State 5  (reached by: step 17: 1: Pizza Parlor (you, saves the message))
+## State 5  (reached by: step 15: Send to 3, Dog Walker)
 screenshot: states/05.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:09 / Sent right 4 / Knockouts 0 / Read aloud / Your inbox / 8 / 10 / Do you walk cats? / 1 / 2 / 3 / 4 / Can I ride with my head out the window like a dog? / 1 / 2 / 3 / 4 / Do you also serve pasta? / 1 / 2 / 3 / 4 / 30 minutes of exercise, twice a day for my poodle. / 1 / 2 / 3 / 4 / Do those mice work here? / 1 / 2 / 3 / 4 / Did anyone find my wallet? I was in the corner booth. / 1 / 2 / 3 / 4 / Does your cab have theme music, or should I bring it? / 1 / 2 / 3 / 4 / Be sure to put on her collar before you go. / 1 / 2 / 3 / 4 / 1 / Pizza Parlor / Makes, serves and delivers pizza. / Don't spam me! / 2 / Cab Driver / Drives people around the city for a fare. / 3 / Dog Walker / 
+> MAIL DROP / Level 2 / Time 0:07 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Did my dog chase any squirrels? / 1 / 2 / 3 / 4 / Did you teach Max to play dead? That's awesome! / 1 / 2 / 3 / 4 / Feel free to let my dog chase pigeons. / 1 / 2 / 3 / 4 / Can I ride for free if I paint your car? / 1 / 2 / 3 / 4 / Do drivers own their cars? / 1 / 2 / 3 / 4 / Does my dog have to wear a seatbelt? / 1 / 2 / 3 / 4 / Can you deliver to a cab stand? / 1 / 2 / 3 / 4 / My dog ate a pile of trash in the park. Will she be OK? / 1 / 2 / 3 / 4 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / Do kangaroos only eat grass? / 1 / 2 / 3 / 4 / Do you have references from previous clients? / 1 / 2 / 
 
-## State 6  (reached by: step 18: 2: Cab Driver)
+## State 6  (reached by: step 16: Change level)
 screenshot: states/06.png
-headings: []
-controls in view: ['Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor']
+headings: ['Mail Drop']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:09 / Sent right 4 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Do you walk cats? / 1 / 2 / 3 / 4 / Can I ride with my head out the window like a dog? / 1 / 2 / 3 / 4 / Do you also serve pasta? / 1 / 2 / 3 / 4 / 30 minutes of exercise, twice a day for my poodle. / 1 / 2 / 3 / 4 / Do those mice work here? / 1 / 2 / 3 / 4 / Did anyone find my wallet? I was in the corner booth. / 1 / 2 / 3 / 4 / Does your cab have theme music, or should I bring it? / 1 / 2 / 3 / 4 / Be sure to put on her collar before you go. / 1 / 2 / 3 / 4 / Can I ride for free if I paint your car? / 1 / 2 / 3 / 4 / Do you arrange play dates with other dogs? / 1 / 2 / 3 / 4 / 1 / Pizza Parlor / Makes, serves an
+> MAIL DROP / Level 2 / Time 0:07 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Did my dog chase any squirrels? / 1 / 2 / 3 / 4 / Did you teach Max to play dead? That's awesome! / 1 / 2 / 3 / 4 / Feel free to let my dog chase pigeons. / 1 / 2 / 3 / 4 / Can I ride for free if I paint your car? / 1 / 2 / 3 / 4 / Do drivers own their cars? / 1 / 2 / 3 / 4 / Does my dog have to wear a seatbelt? / 1 / 2 / 3 / 4 / Can you deliver to a cab stand? / 1 / 2 / 3 / 4 / My dog ate a pile of trash in the park. Will she be OK? / 1 / 2 / 3 / 4 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / Do kangaroos only eat grass? / 1 / 2 / 3 / 4 / Do you have references from previous clients? / 1 / 2 / 
 
-## State 7  (reached by: step 19: 3: Dog Walker)
+## State 7  (reached by: step 18: Ready)
 screenshot: states/07.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', '1: Pizza Parlor (you, saves the message)']
+controls in view: ['Read aloud', 'Your inbox', '1: Animal Nutritionist (you, saves the message)', '2: Pizza Parlor', '3: Dog Walker', '4: Cab Driver']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:09 / Sent right 4 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Do you walk cats? / 1 / 2 / 3 / 4 / Can I ride with my head out the window like a dog? / 1 / 2 / 3 / 4 / Do you also serve pasta? / 1 / 2 / 3 / 4 / 30 minutes of exercise, twice a day for my poodle. / 1 / 2 / 3 / 4 / Do those mice work here? / 1 / 2 / 3 / 4 / Did anyone find my wallet? I was in the corner booth. / 1 / 2 / 3 / 4 / Does your cab have theme music, or should I bring it? / 1 / 2 / 3 / 4 / Be sure to put on her collar before you go. / 1 / 2 / 3 / 4 / Can I ride for free if I paint your car? / 1 / 2 / 3 / 4 / Do you arrange play dates with other dogs? / 1 / 2 / 3 / 4 / Can you take my crocodile when 
+> MAIL DROP / Level 2 / Time 0:00 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Cab Driver / Drives people around the city for a fare. / You / Animal Nutritionist / 0 / 10 / Ana / Pizza Parlor / 0 / 10 / Kofi / Dog Walker / 0 / 10 / Mei / Cab Driver / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
 
-## State 8  (reached by: step 20: Change level)
+## State 8  (reached by: step 20: 4: Cab Driver)
 screenshot: states/08.png
-headings: ['Mail Drop']
-controls in view: ['Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Pizza Parlor', 'Send to 2, Cab Driver', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', '1: Pizza Parlor (you, saves the message)']
+headings: []
+controls in view: ['Your inbox', '1: Animal Nutritionist (you, saves the message)', '2: Pizza Parlor', '3: Dog Walker', '4: Cab Driver']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:09 / Sent right 4 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Do you walk cats? / 1 / 2 / 3 / 4 / Can I ride with my head out the window like a dog? / 1 / 2 / 3 / 4 / Do you also serve pasta? / 1 / 2 / 3 / 4 / 30 minutes of exercise, twice a day for my poodle. / 1 / 2 / 3 / 4 / Do those mice work here? / 1 / 2 / 3 / 4 / Did anyone find my wallet? I was in the corner booth. / 1 / 2 / 3 / 4 / Does your cab have theme music, or should I bring it? / 1 / 2 / 3 / 4 / Be sure to put on her collar before you go. / 1 / 2 / 3 / 4 / Can I ride for free if I paint your car? / 1 / 2 / 3 / 4 / Do you arrange play dates with other dogs? / 1 / 2 / 3 / 4 / Can you take my crocodile when 
+> MAIL DROP / Level 2 / Time 0:02 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Cab Driver / Drives people around the city for a fare. / You / Animal Nutritionist / 0 / 10 / Ana / Pizza Parlor / 1 / 10 / Kofi / Dog Walker / 1 / 10 / Mei / Cab Driver / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
 
-## State 9  (reached by: step 22: Ready)
+## State 9  (reached by: step 22: Send to 1, Animal Nutritionist)
 screenshot: states/09.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', '1: Animal Nutritionist (you, saves the message)', '2: Dog Walker', '3: Cab Driver', '4: Pizza Parlor']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', '1: Animal Nutritionist (you, saves the message)', '2: Pizza Parlor', '3: Dog Walker', '4: Cab Driver']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:00 / Sent right 4 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / 3 / Cab Driver / Drives people around the city for a fare. / 4 / Pizza Parlor / Makes, serves and delivers pizza. / You / Animal Nutritionist / 0 / 10 / Ana / Dog Walker / 0 / 10 / Kofi / Cab Driver / 0 / 10 / Mei / Pizza Parlor / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
+> MAIL DROP / Level 2 / Time 0:03 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 2 / 10 / Come back! I left a slice of pizza in your cab! / 1 / 2 / 3 / 4 / Did my dog chase any squirrels? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / Don't spam me! / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Cab Driver / Drives people around the city for a fare. / You / Animal Nutritionist / 2 / 10 / Ana / Pizza Parlor / 0 / 10 / Kofi / Dog Walker / 0 / 10 / Mei / Cab Driver / 1 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 t
 
-## State 10  (reached by: step 23: 1: Animal Nutritionist (you, saves the message))
+## State 10  (reached by: step 25: Send to 4, Cab Driver)
 screenshot: states/10.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', '1: Animal Nutritionist (you, saves the message)', '2: Dog Walker', '3: Cab Driver', '4: Pizza Parlor']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:01 / Sent right 4 / Knockouts 0 / Read aloud / Your inbox / 1 / 10 / What are the prices for lunch and dinner specials? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / 3 / Cab Driver / Drives people around the city for a fare. / 4 / Pizza Parlor / Makes, serves and delivers pizza. / You / Animal Nutritionist / 1 / 10 / Ana / Dog Walker / 0 / 10 / Kofi / Cab Driver / 0 / 10 / Mei / Pizza Parlor / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The 
+> MAIL DROP / Level 2 / Time 0:05 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 5 / 10 / Did my dog chase any squirrels? / 1 / 2 / 3 / 4 / Are you trained in pet first aid? / 1 / 2 / 3 / 4 / By the way, Rex might have fleas. / 1 / 2 / 3 / 4 / Did one of your cooks lose a ring? / 1 / 2 / 3 / 4 / Do you walk pigs? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Cab Driver / Drives people around the city for a fare. / Don't spam me! / You / Animal Nutritionist / 5 / 10 / Ana / Pizza Parlor / 0 / 10 / Kofi / Dog Walker / 0 / 10 / Mei / Cab Dr
 
-## State 11  (reached by: step 25: Send to 2, Dog Walker)
+## State 11  (reached by: step 26: 2: Pizza Parlor)
 screenshot: states/11.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor']
+controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:02 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 4 / 10 / What are the prices for lunch and dinner specials? / 1 / 2 / 3 / 4 / Do you take people to other states? / 1 / 2 / 3 / 4 / Are you trained in pet first aid? / 1 / 2 / 3 / 4 / Can you make a special pizza for my dog? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / Don't spam me! / 3 / Cab Driver / Drives people around the city for a fare. / 4 / Pizza Parlor / Makes, serves and delivers pizza. / You / Animal Nutritionist / 4 / 10 / Ana / Dog Walker / 1 / 10 / Kofi / Cab Driver / 1 / 10 / Mei / Pizza P
+> MAIL DROP / Level 2 / Time 0:06 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 8 / 10 / Did my dog chase any squirrels? / 1 / 2 / 3 / 4 / Are you trained in pet first aid? / 1 / 2 / 3 / 4 / By the way, Rex might have fleas. / 1 / 2 / 3 / 4 / Did one of your cooks lose a ring? / 1 / 2 / 3 / 4 / Do you walk pigs? / 1 / 2 / 3 / 4 / Do you prefer to be called cab driver or taxi driver? / 1 / 2 / 3 / 4 / What's the most important food for a porcupine? / Forwarded by Kofi / 1 / 2 / 3 / 4 / Come back! I left my dog in your cab! / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / Don't spam me! / 3 / Dog Walker / Walks, w
 
-## State 12  (reached by: step 26: Send to 3, Cab Driver)
+## State 12  (reached by: step 27: 3: Dog Walker)
 screenshot: states/12.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor']
+controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', '1: Animal Nutritionist (you, saves the message)', '2: Pizza Parlor', '3: Dog Walker', '4: Cab Driver']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:02 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 6 / 10 / What are the prices for lunch and dinner specials? / 1 / 2 / 3 / 4 / Do you take people to other states? / 1 / 2 / 3 / 4 / Are you trained in pet first aid? / 1 / 2 / 3 / 4 / Can you make a special pizza for my dog? / 1 / 2 / 3 / 4 / Why can't my reptiles digest cotton candy? / 1 / 2 / 3 / 4 / Does my dog have to wear a seatbelt? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / 3 / Cab Driver / Drives people around the city for a fare. / Don't spam me! / 4 / Pizza Parlor / Makes, serves and deliver
+> MAIL DROP / Level 2 / Time 0:07 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 8 / 10 / Are you trained in pet first aid? / 1 / 2 / 3 / 4 / By the way, Rex might have fleas. / 1 / 2 / 3 / 4 / Did one of your cooks lose a ring? / 1 / 2 / 3 / 4 / Do you walk pigs? / 1 / 2 / 3 / 4 / Do you prefer to be called cab driver or taxi driver? / 1 / 2 / 3 / 4 / What's the most important food for a porcupine? / Forwarded by Kofi / 1 / 2 / 3 / 4 / Come back! I left my dog in your cab! / 1 / 2 / 3 / 4 / Could you deliver to apartment 3B? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Dog Walker / Walks, watches and t
 
-## State 13  (reached by: step 28: 2: Dog Walker)
+## State 13  (reached by: step 30: Send to 2, Pizza Parlor)
 screenshot: states/13.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist']
+controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:04 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 7 / 10 / Do you take people to other states? / 1 / 2 / 3 / 4 / Are you trained in pet first aid? / 1 / 2 / 3 / 4 / Can you make a special pizza for my dog? / 1 / 2 / 3 / 4 / Why can't my reptiles digest cotton candy? / 1 / 2 / 3 / 4 / Does my dog have to wear a seatbelt? / 1 / 2 / 3 / 4 / Do you have references from previous clients? / 1 / 2 / 3 / 4 / Did you really bring my food on horseback? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / Don't spam me! / 3 / Cab Driver / Drives people around the city for a 
+> MAIL DROP / Level 2 / Time 0:08 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Are you trained in pet first aid? / 1 / 2 / 3 / 4 / By the way, Rex might have fleas. / 1 / 2 / 3 / 4 / Did one of your cooks lose a ring? / 1 / 2 / 3 / 4 / Do you walk pigs? / 1 / 2 / 3 / 4 / Do you prefer to be called cab driver or taxi driver? / 1 / 2 / 3 / 4 / What's the most important food for a porcupine? / Forwarded by Kofi / 1 / 2 / 3 / 4 / Come back! I left my dog in your cab! / 1 / 2 / 3 / 4 / Could you deliver to apartment 3B? / 1 / 2 / 3 / 4 / My cat only eats dog food. Should I be concerned? / 1 / 2 / 3 / 4 / Be sure to put on her collar before you go. / 1 / 2 / 3 / 4 / Do drivers own their cars? / 1 / 
 
-## State 14  (reached by: step 31: Send to 1, Animal Nutritionist)
+## State 14  (reached by: step 31: Change level)
 screenshot: states/14.png
-headings: []
-controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist']
+headings: ['Mail Drop']
+controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:06 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Are you trained in pet first aid? / 1 / 2 / 3 / 4 / Can you make a special pizza for my dog? / 1 / 2 / 3 / 4 / Why can't my reptiles digest cotton candy? / 1 / 2 / 3 / 4 / Does my dog have to wear a seatbelt? / 1 / 2 / 3 / 4 / Do you have references from previous clients? / 1 / 2 / 3 / 4 / Did you really bring my food on horseback? / 1 / 2 / 3 / 4 / Did anyone find my wallet? I was in the corner booth. / 1 / 2 / 3 / 4 / Do you separate dogs by personality? / 1 / 2 / 3 / 4 / Can I pay for my ride by credit card? / 1 / 2 / 3 / 4 / Did my dog chase any squirrels? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on
+> MAIL DROP / Level 2 / Time 0:08 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Are you trained in pet first aid? / 1 / 2 / 3 / 4 / By the way, Rex might have fleas. / 1 / 2 / 3 / 4 / Did one of your cooks lose a ring? / 1 / 2 / 3 / 4 / Do you walk pigs? / 1 / 2 / 3 / 4 / Do you prefer to be called cab driver or taxi driver? / 1 / 2 / 3 / 4 / What's the most important food for a porcupine? / Forwarded by Kofi / 1 / 2 / 3 / 4 / Come back! I left my dog in your cab! / 1 / 2 / 3 / 4 / Could you deliver to apartment 3B? / 1 / 2 / 3 / 4 / My cat only eats dog food. Should I be concerned? / 1 / 2 / 3 / 4 / Be sure to put on her collar before you go. / 1 / 2 / 3 / 4 / Do drivers own their cars? / 1 / 
 
-## State 15  (reached by: step 33: Send to 3, Cab Driver)
+## State 15  (reached by: step 36: Ready)
 screenshot: states/15.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist']
+controls in view: ['Read aloud', 'Your inbox', '1: Animal Nutritionist (you, saves the message)', '2: Dog Walker', '3: Pizza Parlor', '4: Cab Driver']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:06 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Are you trained in pet first aid? / 1 / 2 / 3 / 4 / Can you make a special pizza for my dog? / 1 / 2 / 3 / 4 / Why can't my reptiles digest cotton candy? / 1 / 2 / 3 / 4 / Does my dog have to wear a seatbelt? / 1 / 2 / 3 / 4 / Do you have references from previous clients? / 1 / 2 / 3 / 4 / Did you really bring my food on horseback? / 1 / 2 / 3 / 4 / Did anyone find my wallet? I was in the corner booth. / 1 / 2 / 3 / 4 / Do you separate dogs by personality? / 1 / 2 / 3 / 4 / Can I pay for my ride by credit card? / 1 / 2 / 3 / 4 / Did my dog chase any squirrels? / 1 / 2 / 3 / 4 / Squirrels are stealing the bird 
+> MAIL DROP / Level 2 / Time 0:00 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / 3 / Pizza Parlor / Makes, serves and delivers pizza. / 4 / Cab Driver / Drives people around the city for a fare. / You / Animal Nutritionist / 0 / 10 / Ana / Dog Walker / 0 / 10 / Kofi / Pizza Parlor / 0 / 10 / Mei / Cab Driver / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
 
-## State 16  (reached by: step 35: Change level)
+## State 16  (reached by: step 38: 3: Pizza Parlor)
 screenshot: states/16.png
-headings: ['Mail Drop']
-controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist']
+headings: []
+controls in view: ['Your inbox', '1: Animal Nutritionist (you, saves the message)', '2: Dog Walker', '3: Pizza Parlor', '4: Cab Driver']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:06 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Are you trained in pet first aid? / 1 / 2 / 3 / 4 / Can you make a special pizza for my dog? / 1 / 2 / 3 / 4 / Why can't my reptiles digest cotton candy? / 1 / 2 / 3 / 4 / Does my dog have to wear a seatbelt? / 1 / 2 / 3 / 4 / Do you have references from previous clients? / 1 / 2 / 3 / 4 / Did you really bring my food on horseback? / 1 / 2 / 3 / 4 / Did anyone find my wallet? I was in the corner booth. / 1 / 2 / 3 / 4 / Do you separate dogs by personality? / 1 / 2 / 3 / 4 / Can I pay for my ride by credit card? / 1 / 2 / 3 / 4 / Did my dog chase any squirrels? / 1 / 2 / 3 / 4 / Squirrels are stealing the bird 
+> MAIL DROP / Level 2 / Time 0:02 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 2 / 10 / Do you walk pigs? / 1 / 2 / 3 / 4 / Which food group is the most important? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / 3 / Pizza Parlor / Makes, serves and delivers pizza. / Don't spam me! / 4 / Cab Driver / Drives people around the city for a fare. / You / Animal Nutritionist / 2 / 10 / Ana / Dog Walker / 1 / 10 / Kofi / Pizza Parlor / 0 / 10 / Mei / Cab Driver / 1 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the
 
-## State 17  (reached by: step 36: 1: Animal Nutritionist (you, saves the message))
+## State 17  (reached by: step 39: Send to 2, Dog Walker)
 screenshot: states/17.png
-headings: ['Mail Drop']
-controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', '1: Animal Nutritionist (you, saves the message)']
+headings: []
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', '1: Animal Nutritionist (you, saves the message)', '2: Dog Walker', '3: Pizza Parlor', '4: Cab Driver']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:06 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Are you trained in pet first aid? / 1 / 2 / 3 / 4 / Can you make a special pizza for my dog? / 1 / 2 / 3 / 4 / Why can't my reptiles digest cotton candy? / 1 / 2 / 3 / 4 / Does my dog have to wear a seatbelt? / 1 / 2 / 3 / 4 / Do you have references from previous clients? / 1 / 2 / 3 / 4 / Did you really bring my food on horseback? / 1 / 2 / 3 / 4 / Did anyone find my wallet? I was in the corner booth. / 1 / 2 / 3 / 4 / Do you separate dogs by personality? / 1 / 2 / 3 / 4 / Can I pay for my ride by credit card? / 1 / 2 / 3 / 4 / Did my dog chase any squirrels? / 1 / 2 / 3 / 4 / Squirrels are stealing the bird 
+> MAIL DROP / Level 2 / Time 0:03 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 2 / 10 / Which food group is the most important? / 1 / 2 / 3 / 4 / Joe, my monkey, hates bananas. I am concerned. / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / 3 / Pizza Parlor / Makes, serves and delivers pizza. / 4 / Cab Driver / Drives people around the city for a fare. / You / Animal Nutritionist / 2 / 10 / Ana / Dog Walker / 2 / 10 / Kofi / Pizza Parlor / 1 / 10 / Mei / Cab Driver / 1 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 u
 
-## State 18  (reached by: step 52: 4: Pizza Parlor)
+## State 18  (reached by: step 41: Send to 2, Dog Walker)
 screenshot: states/18.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Cab Driver', 'Send to 4, Pizza Parlor', 'Send to 1, Animal Nutritionist']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:05 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 7 / 10 / Joe, my monkey, hates bananas. I am concerned. / Forwarded by Kofi / 1 / 2 / 3 / 4 / Can you take my crocodile when you go out with Fido? / 1 / 2 / 3 / 4 / I'm having an engagement party. Do you cater? / 1 / 2 / 3 / 4 / Does a dog need vitamins? / 1 / 2 / 3 / 4 / What should my dog eat to prepare for the Olympics? / 1 / 2 / 3 / 4 / Be careful with my Sasha! She's a purebred! / 1 / 2 / 3 / 4 / My dog likes to eat leftover pizza. Is it bad for him? / Forwarded by Kofi / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Dog Walker / Walks, watches and trains other 
+> MAIL DROP / Level 2 / Time 0:04 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 5 / 10 / Which food group is the most important? / 1 / 2 / 3 / 4 / Joe, my monkey, hates bananas. I am concerned. / 1 / 2 / 3 / 4 / By the way, Rex might have fleas. / 1 / 2 / 3 / 4 / Can you add two more drinks to my order? / 1 / 2 / 3 / 4 / Do you deliver breadsticks? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / Don't spam me! / 3 / Pizza Parlor / Makes, serves and delivers pizza. / 4 / Cab Driver / Drives people around the city for a fare. / You / Animal Nutritionist / 5 / 10 / Ana / Dog Walker / 1 / 1
 
-## State 19  (reached by: step 65: Ready)
+## State 19  (reached by: step 43: 2: Dog Walker)
 screenshot: states/19.png
 headings: []
-controls in view: ['Your inbox', '1: Animal Nutritionist (you, saves the message)', '2: Cab Driver', '3: Pizza Parlor', '4: Dog Walker']
+controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:00 / Sent right 6 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Cab Driver / Drives people around the city for a fare. / 3 / Pizza Parlor / Makes, serves and delivers pizza. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Animal Nutritionist / 0 / 10 / Ana / Cab Driver / 0 / 10 / Kofi / Pizza Parlor / 0 / 10 / Mei / Dog Walker / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
+> MAIL DROP / Level 2 / Time 0:05 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 9 / 10 / Which food group is the most important? / 1 / 2 / 3 / 4 / Joe, my monkey, hates bananas. I am concerned. / 1 / 2 / 3 / 4 / By the way, Rex might have fleas. / 1 / 2 / 3 / 4 / Can you add two more drinks to my order? / 1 / 2 / 3 / 4 / Do you deliver breadsticks? / 1 / 2 / 3 / 4 / Did you really bring my food on horseback? / 1 / 2 / 3 / 4 / Can I reserve a table for 12 people? / 1 / 2 / 3 / 4 / Do you arrange play dates with other dogs? / 1 / 2 / 3 / 4 / My dog likes to eat leftover pizza. Is it bad for him? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Dog Walker / Walks, 
 
-## State 20  (reached by: step 67: 4: Dog Walker)
+## State 20  (reached by: step 44: 3: Pizza Parlor)
 screenshot: states/20.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Cab Driver', 'Send to 3, Pizza Parlor', 'Send to 4, Dog Walker', '1: Animal Nutritionist (you, saves the message)', '2: Cab Driver', '3: Pizza Parlor', '4: Dog Walker']
+controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:01 / Sent right 6 / Knockouts 0 / Read aloud / Your inbox / 1 / 10 / Don't tie Flash up outside the coffee shop! / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Cab Driver / Drives people around the city for a fare. / 3 / Pizza Parlor / Makes, serves and delivers pizza. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Animal Nutritionist / 1 / 10 / Ana / Cab Driver / 1 / 10 / Kofi / Pizza Parlor / 0 / 10 / Mei / Dog Walker / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish
+> MAIL DROP / Level 2 / Time 0:06 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Which food group is the most important? / 1 / 2 / 3 / 4 / Joe, my monkey, hates bananas. I am concerned. / 1 / 2 / 3 / 4 / By the way, Rex might have fleas. / 1 / 2 / 3 / 4 / Can you add two more drinks to my order? / 1 / 2 / 3 / 4 / Do you deliver breadsticks? / 1 / 2 / 3 / 4 / Did you really bring my food on horseback? / 1 / 2 / 3 / 4 / Can I reserve a table for 12 people? / 1 / 2 / 3 / 4 / Do you arrange play dates with other dogs? / 1 / 2 / 3 / 4 / My dog likes to eat leftover pizza. Is it bad for him? / 1 / 2 / 3 / 4 / Can I use horse feed for donkeys and mules? / 1 / 2 / 3 / 4 / Come back! I left a slice
 
-## State 21  (reached by: step 74: Send to 2, Cab Driver)
+## State 21  (reached by: step 45: Send to 2, Dog Walker)
 screenshot: states/21.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Cab Driver', 'Send to 3, Pizza Parlor', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Cab Driver', 'Send to 3, Pizza Parlor', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Cab Driver', 'Send to 3, Pizza Parlor', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist']
+controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:05 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Can you pick up the dog walker from Central Park? / 1 / 2 / 3 / 4 / Deliver this pizza to Dog Walkers, Inc. on Main Street. / 1 / 2 / 3 / 4 / Bring 50 napkins, please. Don't ask. / 1 / 2 / 3 / 4 / What are the prices for lunch and dinner specials? / 1 / 2 / 3 / 4 / Squirrels are stealing the bird seeds. Help! / 1 / 2 / 3 / 4 / Do you have an animal cafeteria? / 1 / 2 / 3 / 4 / Can I borrow your cab? I'm trying to impress someone. / 1 / 2 / 3 / 4 / Does my pet need her teeth cleaned? / 1 / 2 / 3 / 4 / Do kangaroos only eat grass? / 1 / 2 / 3 / 4 / Did you teach Max to play dead? That's awesome! / 1 / 2 / 3 / 
+> MAIL DROP / Level 2 / Time 0:06 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Which food group is the most important? / 1 / 2 / 3 / 4 / Joe, my monkey, hates bananas. I am concerned. / 1 / 2 / 3 / 4 / By the way, Rex might have fleas. / 1 / 2 / 3 / 4 / Can you add two more drinks to my order? / 1 / 2 / 3 / 4 / Do you deliver breadsticks? / 1 / 2 / 3 / 4 / Did you really bring my food on horseback? / 1 / 2 / 3 / 4 / Can I reserve a table for 12 people? / 1 / 2 / 3 / 4 / Do you arrange play dates with other dogs? / 1 / 2 / 3 / 4 / My dog likes to eat leftover pizza. Is it bad for him? / 1 / 2 / 3 / 4 / Can I use horse feed for donkeys and mules? / 1 / 2 / 3 / 4 / Come back! I left a slice
 
-## State 22  (reached by: step 75: Send to 3, Pizza Parlor)
+## State 22  (reached by: step 47: Change level)
 screenshot: states/22.png
-headings: []
-controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Cab Driver', 'Send to 3, Pizza Parlor', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Cab Driver', 'Send to 3, Pizza Parlor', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Cab Driver', 'Send to 3, Pizza Parlor', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist']
+headings: ['Mail Drop']
+controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:05 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Can you pick up the dog walker from Central Park? / 1 / 2 / 3 / 4 / Deliver this pizza to Dog Walkers, Inc. on Main Street. / 1 / 2 / 3 / 4 / Bring 50 napkins, please. Don't ask. / 1 / 2 / 3 / 4 / What are the prices for lunch and dinner specials? / 1 / 2 / 3 / 4 / Squirrels are stealing the bird seeds. Help! / 1 / 2 / 3 / 4 / Do you have an animal cafeteria? / 1 / 2 / 3 / 4 / Can I borrow your cab? I'm trying to impress someone. / 1 / 2 / 3 / 4 / Does my pet need her teeth cleaned? / 1 / 2 / 3 / 4 / Do kangaroos only eat grass? / 1 / 2 / 3 / 4 / Did you teach Max to play dead? That's awesome! / 1 / 2 / 3 / 
+> MAIL DROP / Level 2 / Time 0:06 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Which food group is the most important? / 1 / 2 / 3 / 4 / Joe, my monkey, hates bananas. I am concerned. / 1 / 2 / 3 / 4 / By the way, Rex might have fleas. / 1 / 2 / 3 / 4 / Can you add two more drinks to my order? / 1 / 2 / 3 / 4 / Do you deliver breadsticks? / 1 / 2 / 3 / 4 / Did you really bring my food on horseback? / 1 / 2 / 3 / 4 / Can I reserve a table for 12 people? / 1 / 2 / 3 / 4 / Do you arrange play dates with other dogs? / 1 / 2 / 3 / 4 / My dog likes to eat leftover pizza. Is it bad for him? / 1 / 2 / 3 / 4 / Can I use horse feed for donkeys and mules? / 1 / 2 / 3 / 4 / Come back! I left a slice
 
-## State 23  (reached by: step 77: 2: Cab Driver)
+## State 23  (reached by: step 48: 2: Dog Walker)
 screenshot: states/23.png
-headings: []
-controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Cab Driver', 'Send to 3, Pizza Parlor', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Cab Driver', 'Send to 3, Pizza Parlor', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Cab Driver', 'Send to 3, Pizza Parlor', 'Send to 4, Dog Walker', '1: Animal Nutritionist (you, saves the message)']
+headings: ['Mail Drop']
+controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', 'Send to 1, Animal Nutritionist', 'Send to 2, Dog Walker', 'Send to 3, Pizza Parlor', 'Send to 4, Cab Driver', '1: Animal Nutritionist (you, saves the message)']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:05 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Can you pick up the dog walker from Central Park? / 1 / 2 / 3 / 4 / Deliver this pizza to Dog Walkers, Inc. on Main Street. / 1 / 2 / 3 / 4 / Bring 50 napkins, please. Don't ask. / 1 / 2 / 3 / 4 / What are the prices for lunch and dinner specials? / 1 / 2 / 3 / 4 / Squirrels are stealing the bird seeds. Help! / 1 / 2 / 3 / 4 / Do you have an animal cafeteria? / 1 / 2 / 3 / 4 / Can I borrow your cab? I'm trying to impress someone. / 1 / 2 / 3 / 4 / Does my pet need her teeth cleaned? / 1 / 2 / 3 / 4 / Do kangaroos only eat grass? / 1 / 2 / 3 / 4 / Did you teach Max to play dead? That's awesome! / 1 / 2 / 3 / 
+> MAIL DROP / Level 2 / Time 0:06 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Which food group is the most important? / 1 / 2 / 3 / 4 / Joe, my monkey, hates bananas. I am concerned. / 1 / 2 / 3 / 4 / By the way, Rex might have fleas. / 1 / 2 / 3 / 4 / Can you add two more drinks to my order? / 1 / 2 / 3 / 4 / Do you deliver breadsticks? / 1 / 2 / 3 / 4 / Did you really bring my food on horseback? / 1 / 2 / 3 / 4 / Can I reserve a table for 12 people? / 1 / 2 / 3 / 4 / Do you arrange play dates with other dogs? / 1 / 2 / 3 / 4 / My dog likes to eat leftover pizza. Is it bad for him? / 1 / 2 / 3 / 4 / Can I use horse feed for donkeys and mules? / 1 / 2 / 3 / 4 / Come back! I left a slice
 
-## State 24  (reached by: step 78: Play again)
+## State 24  (reached by: step 54: Ready)
 screenshot: states/24.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', '1: Pizza Parlor (you, saves the message)', '2: Animal Nutritionist', '3: Cab Driver', '4: Dog Walker']
+controls in view: ['Read aloud', 'Your inbox', '1: Animal Nutritionist (you, saves the message)', '2: Pizza Parlor', '3: Cab Driver', '4: Dog Walker']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:00 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Pizza Parlor / Makes, serves and delivers pizza. / 2 / Animal Nutritionist / Advises on what animals should eat. / 3 / Cab Driver / Drives people around the city for a fare. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Pizza Parlor / 0 / 10 / Ana / Animal Nutritionist / 0 / 10 / Kofi / Cab Driver / 0 / 10 / Mei / Dog Walker / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
+> MAIL DROP / Level 2 / Time 0:00 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Cab Driver / Drives people around the city for a fare. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Animal Nutritionist / 0 / 10 / Ana / Pizza Parlor / 0 / 10 / Kofi / Cab Driver / 0 / 10 / Mei / Dog Walker / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
 
-## State 25  (reached by: step 82: 2: Animal Nutritionist)
+## State 25  (reached by: step 55: 3: Cab Driver)
 screenshot: states/25.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', '1: Pizza Parlor (you, saves the message)', '2: Animal Nutritionist', '3: Cab Driver', '4: Dog Walker']
+controls in view: ['Your inbox', '1: Animal Nutritionist (you, saves the message)', '2: Pizza Parlor', '3: Cab Driver', '4: Dog Walker']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:02 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 1 / 10 / Do you prefer to be called cab driver or taxi driver? / 1 / 2 / 3 / 4 / 1 / Pizza Parlor / Makes, serves and delivers pizza. / 2 / Animal Nutritionist / Advises on what animals should eat. / 3 / Cab Driver / Drives people around the city for a fare. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Pizza Parlor / 1 / 10 / Ana / Animal Nutritionist / 0 / 10 / Kofi / Cab Driver / 2 / 10 / Mei / Dog Walker / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. T
+> MAIL DROP / Level 2 / Time 0:01 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Cab Driver / Drives people around the city for a fare. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Animal Nutritionist / 0 / 10 / Ana / Pizza Parlor / 0 / 10 / Kofi / Cab Driver / 0 / 10 / Mei / Dog Walker / 1 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
 
-## State 26  (reached by: step 84: Send to 2, Animal Nutritionist)
+## State 26  (reached by: step 58: Send to 3, Cab Driver)
 screenshot: states/26.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', '1: Animal Nutritionist (you, saves the message)', '2: Pizza Parlor', '3: Cab Driver', '4: Dog Walker']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:04 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 5 / 10 / Do you prefer to be called cab driver or taxi driver? / 1 / 2 / 3 / 4 / Can I book a ride for eight months from now? / 1 / 2 / 3 / 4 / Do you deliver in bad weather? / 1 / 2 / 3 / 4 / Are your specials made fresh daily? / Forwarded by Kofi / 1 / 2 / 3 / 4 / Does my pet need her teeth cleaned? / 1 / 2 / 3 / 4 / 1 / Pizza Parlor / Makes, serves and delivers pizza. / 2 / Animal Nutritionist / Advises on what animals should eat. / Don't spam me! / 3 / Cab Driver / Drives people around the city for a fare. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Pizza Parlor / 5 / 
+> MAIL DROP / Level 2 / Time 0:03 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 2 / 10 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Cab Driver / Drives people around the city for a fare. / Don't spam me! / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Animal Nutritionist / 2 / 10 / Ana / Pizza Parlor / 2 / 10 / Kofi / Cab Driver / 0 / 10 / Mei / Dog Walker / 1 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 
 
-## State 27  (reached by: step 87: 4: Dog Walker)
+## State 27  (reached by: step 59: Send to 4, Dog Walker)
 screenshot: states/27.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:06 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Do you prefer to be called cab driver or taxi driver? / 1 / 2 / 3 / 4 / Can I book a ride for eight months from now? / 1 / 2 / 3 / 4 / Do you deliver in bad weather? / 1 / 2 / 3 / 4 / Are your specials made fresh daily? / Forwarded by Kofi / 1 / 2 / 3 / 4 / Does my pet need her teeth cleaned? / 1 / 2 / 3 / 4 / Do kangaroos only eat grass? / 1 / 2 / 3 / 4 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / What should my dog eat to prepare for the Olympics? / 1 / 2 / 3 / 4 / Don't tie Flash up outside the coffee shop! / 1 / 2 / 3 / 4 / Can you take my crocodile when you go out with Fido? / 1 / 2 / 3 / 4 / A pi
+> MAIL DROP / Level 2 / Time 0:04 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 4 / 10 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / Did you remember to use the scooper? / 1 / 2 / 3 / 4 / What should my dog eat to prepare for the Olympics? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Cab Driver / Drives people around the city for a fare. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / Don't spam me! / You / Animal Nutritionist / 4 / 10 / Ana / Pizza Parlor / 1 / 10 / Kofi / Cab Driver / 0 / 10 / M
 
-## State 28  (reached by: step 88: Send to 1, Pizza Parlor)
+## State 28  (reached by: step 60: Send to 3, Cab Driver)
 screenshot: states/28.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:06 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Do you prefer to be called cab driver or taxi driver? / 1 / 2 / 3 / 4 / Can I book a ride for eight months from now? / 1 / 2 / 3 / 4 / Do you deliver in bad weather? / 1 / 2 / 3 / 4 / Are your specials made fresh daily? / Forwarded by Kofi / 1 / 2 / 3 / 4 / Does my pet need her teeth cleaned? / 1 / 2 / 3 / 4 / Do kangaroos only eat grass? / 1 / 2 / 3 / 4 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / What should my dog eat to prepare for the Olympics? / 1 / 2 / 3 / 4 / Don't tie Flash up outside the coffee shop! / 1 / 2 / 3 / 4 / Can you take my crocodile when you go out with Fido? / 1 / 2 / 3 / 4 / A pi
+> MAIL DROP / Level 2 / Time 0:04 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 6 / 10 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / Did you remember to use the scooper? / 1 / 2 / 3 / 4 / What should my dog eat to prepare for the Olympics? / 1 / 2 / 3 / 4 / Do you also serve pasta? / 1 / 2 / 3 / 4 / Do you deliver breadsticks? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Cab Driver / Drives people around the city for a fare. / Don't spam me! / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Animal
 
-## State 29  (reached by: step 91: Change level)
+## State 29  (reached by: step 62: 4: Dog Walker)
 screenshot: states/29.png
-headings: ['Mail Drop']
-controls in view: ['Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor']
+headings: []
+controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:06 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Do you prefer to be called cab driver or taxi driver? / 1 / 2 / 3 / 4 / Can I book a ride for eight months from now? / 1 / 2 / 3 / 4 / Do you deliver in bad weather? / 1 / 2 / 3 / 4 / Are your specials made fresh daily? / Forwarded by Kofi / 1 / 2 / 3 / 4 / Does my pet need her teeth cleaned? / 1 / 2 / 3 / 4 / Do kangaroos only eat grass? / 1 / 2 / 3 / 4 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / What should my dog eat to prepare for the Olympics? / 1 / 2 / 3 / 4 / Don't tie Flash up outside the coffee shop! / 1 / 2 / 3 / 4 / Can you take my crocodile when you go out with Fido? / 1 / 2 / 3 / 4 / A pi
+> MAIL DROP / Level 2 / Time 0:06 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / Did you remember to use the scooper? / 1 / 2 / 3 / 4 / What should my dog eat to prepare for the Olympics? / 1 / 2 / 3 / 4 / Do you also serve pasta? / 1 / 2 / 3 / 4 / Do you deliver breadsticks? / 1 / 2 / 3 / 4 / A pizza guy hit my car. Can I hire you for the week? / 1 / 2 / 3 / 4 / Don't run her too fast! / 1 / 2 / 3 / 4 / Does your cab have theme music, or should I bring it? / 1 / 2 / 3 / 4 / Do drivers own their cars? / 1 / 2 / 3 / 4 / 1 / Animal Nutritionist / Advises on what animals should eat
 
-## State 30  (reached by: step 94: 4: Dog Walker)
+## State 30  (reached by: step 68: Send to 3, Cab Driver)
 screenshot: states/30.png
 headings: []
-controls in view: ['Your inbox', '1: Pizza Parlor (you, saves the message)', '2: Animal Nutritionist', '3: Cab Driver', '4: Dog Walker']
+controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:02 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Pizza Parlor / Makes, serves and delivers pizza. / 2 / Animal Nutritionist / Advises on what animals should eat. / 3 / Cab Driver / Drives people around the city for a fare. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Pizza Parlor / 0 / 10 / Ana / Animal Nutritionist / 0 / 10 / Kofi / Cab Driver / 1 / 10 / Mei / Dog Walker / 2 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
+> MAIL DROP / Level 2 / Time 0:09 / Sent right 3 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / Did you remember to use the scooper? / 1 / 2 / 3 / 4 / What should my dog eat to prepare for the Olympics? / 1 / 2 / 3 / 4 / Do you also serve pasta? / 1 / 2 / 3 / 4 / Do you deliver breadsticks? / 1 / 2 / 3 / 4 / Do drivers own their cars? / 1 / 2 / 3 / 4 / Do you mind if I nap in the back while you drive? / 1 / 2 / 3 / 4 / Does your cab have bulletproof windows? / 1 / 2 / 3 / 4 / Could you deliver to apartment 3B? / 1 / 2 / 3 / 4 / Do you pick up packages, or just people? / 1 / 2 / 3 / 4 / 1 / Animal Nutr
 
-## State 31  (reached by: step 98: Send to 1, Pizza Parlor)
+## State 31  (reached by: step 70: Change level)
 screenshot: states/31.png
-headings: []
-controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker']
+headings: ['Mail Drop']
+controls in view: ['Your inbox', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist', 'Send to 2, Pizza Parlor', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:04 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 4 / 10 / Can you make a special pizza for my dog? / 1 / 2 / 3 / 4 / Do you have a flat rate to go to the airport? / 1 / 2 / 3 / 4 / A pizza guy hit my car. Can I hire you for the week? / 1 / 2 / 3 / 4 / Can you pick up the dog walker from Central Park? / 1 / 2 / 3 / 4 / 1 / Pizza Parlor / Makes, serves and delivers pizza. / 2 / Animal Nutritionist / Advises on what animals should eat. / 3 / Cab Driver / Drives people around the city for a fare. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Pizza Parlor / 4 / 10 / Ana / Animal Nutritionist / 1 / 10 / Kofi / Cab Driver / 0 /
+> MAIL DROP / Level 2 / Time 0:09 / Sent right 3 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / Did you remember to use the scooper? / 1 / 2 / 3 / 4 / What should my dog eat to prepare for the Olympics? / 1 / 2 / 3 / 4 / Do you also serve pasta? / 1 / 2 / 3 / 4 / Do you deliver breadsticks? / 1 / 2 / 3 / 4 / Do drivers own their cars? / 1 / 2 / 3 / 4 / Do you mind if I nap in the back while you drive? / 1 / 2 / 3 / 4 / Does your cab have bulletproof windows? / 1 / 2 / 3 / 4 / Could you deliver to apartment 3B? / 1 / 2 / 3 / 4 / Do you pick up packages, or just people? / 1 / 2 / 3 / 4 / 1 / Animal Nutr
 
-## State 32  (reached by: step 103: 2: Animal Nutritionist)
+## State 32  (reached by: step 76: Ready)
 screenshot: states/32.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor', 'Send to 2, Animal Nutritionist', 'Send to 3, Cab Driver', 'Send to 4, Dog Walker', 'Send to 1, Pizza Parlor']
+controls in view: ['Read aloud', 'Your inbox', '1: Cab Driver (you, saves the message)', '2: Dog Walker', '3: Animal Nutritionist', '4: Pizza Parlor']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:07 / Sent right 3 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Do you have a flat rate to go to the airport? / 1 / 2 / 3 / 4 / A pizza guy hit my car. Can I hire you for the week? / 1 / 2 / 3 / 4 / Can you pick up the dog walker from Central Park? / 1 / 2 / 3 / 4 / Do you arrange play dates with other dogs? / 1 / 2 / 3 / 4 / Can I borrow your cab? I'm trying to impress someone. / 1 / 2 / 3 / 4 / Did one of your cooks lose a ring? / 1 / 2 / 3 / 4 / Do you prefer to be called cab driver or taxi driver? / 1 / 2 / 3 / 4 / ¿Prefiere que le digan chofer de taxi o taxista? / Can I get extra basil on the side? / 1 / 2 / 3 / 4 / Does my pet need her teeth cleaned
+> MAIL DROP / Level 2 / Time 0:00 / Sent right 3 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / 3 / Animal Nutritionist / Advises on what animals should eat. / 4 / Pizza Parlor / Makes, serves and delivers pizza. / You / Cab Driver / 0 / 10 / Ana / Dog Walker / 0 / 10 / Kofi / Animal Nutritionist / 0 / 10 / Mei / Pizza Parlor / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
 
-## State 33  (reached by: step 106: Ready)
+## State 33  (reached by: step 77: 3: Animal Nutritionist)
 screenshot: states/33.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', '1: Cab Driver (you, saves the message)', '2: Pizza Parlor', '3: Animal Nutritionist', '4: Dog Walker']
+controls in view: ['Your inbox', '1: Cab Driver (you, saves the message)', '2: Dog Walker', '3: Animal Nutritionist', '4: Pizza Parlor']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:00 / Sent right 3 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Animal Nutritionist / Advises on what animals should eat. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Cab Driver / 0 / 10 / Ana / Pizza Parlor / 0 / 10 / Kofi / Animal Nutritionist / 0 / 10 / Mei / Dog Walker / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
+> MAIL DROP / Level 2 / Time 0:01 / Sent right 3 / Knockouts 0 / Read aloud / Your inbox / 0 / 10 / Your inbox is empty. More messages are on the way. / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / 3 / Animal Nutritionist / Advises on what animals should eat. / 4 / Pizza Parlor / Makes, serves and delivers pizza. / You / Cab Driver / 0 / 10 / Ana / Dog Walker / 0 / 10 / Kofi / Animal Nutritionist / 1 / 10 / Mei / Pizza Parlor / 0 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish 
 
-## State 34  (reached by: step 108: 2: Pizza Parlor)
+## State 34  (reached by: step 79: Send to 3, Animal Nutritionist)
 screenshot: states/34.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', '1: Cab Driver (you, saves the message)', '2: Pizza Parlor', '3: Animal Nutritionist', '4: Dog Walker']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor', '1: Cab Driver (you, saves the message)', '2: Dog Walker', '3: Animal Nutritionist', '4: Pizza Parlor']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:01 / Sent right 3 / Knockouts 0 / Read aloud / Your inbox / 1 / 10 / Does my pet need her teeth cleaned? / 1 / 2 / 3 / 4 / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Animal Nutritionist / Advises on what animals should eat. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Cab Driver / 1 / 10 / Ana / Pizza Parlor / 0 / 10 / Kofi / Animal Nutritionist / 0 / 10 / Mei / Dog Walker / 1 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a st
+> MAIL DROP / Level 2 / Time 0:03 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 2 / 10 / Do the pizzas get soggy when it rains? / 1 / 2 / 3 / 4 / What should I feed the monkeys in my garden? / 1 / 2 / 3 / 4 / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / 3 / Animal Nutritionist / Advises on what animals should eat. / Don't spam me! / 4 / Pizza Parlor / Makes, serves and delivers pizza. / You / Cab Driver / 2 / 10 / Ana / Dog Walker / 1 / 10 / Kofi / Animal Nutritionist / 0 / 10 / Mei / Pizza Parlor / 1 / 10 /  / Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 20
 
-## State 35  (reached by: step 110: Send to 2, Pizza Parlor)
+## State 35  (reached by: step 93: Send to 1, Cab Driver)
 screenshot: states/35.png
 headings: []
-controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:02 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 4 / 10 / Does my pet need her teeth cleaned? / 1 / 2 / 3 / 4 / Can I ride with my head out the window like a dog? / 1 / 2 / 3 / 4 / Can you add two more drinks to my order? / 1 / 2 / 3 / 4 / Can I get extra basil on the side? / 1 / 2 / 3 / 4 / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / Don't spam me! / 3 / Animal Nutritionist / Advises on what animals should eat. / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Cab Driver / 4 / 10 / Ana / Pizza Parlor / 1 / 10 / Kofi / Animal Nutritionist / 0 / 10 / Mei / Dog 
+> MAIL DROP / Level 2 / Time 0:11 / Sent right 4 / Knockouts 0 / Read aloud / Your inbox / 4 / 10 / Which food group is the most important? / 1 / 2 / 3 / 4 / Can I ride for free if I paint your car? / 1 / 2 / 3 / 4 / Do you walk pigs? / 1 / 2 / 3 / 4 / Squirrels are stealing the bird seeds. Help! / 1 / 2 / 3 / 4 / 1 / Cab Driver / Drives people around the city for a fare. / Don't spam me! / 2 / Dog Walker / Walks, watches and trains other people's dogs. / 3 / Animal Nutritionist / Advises on what animals should eat. / 4 / Pizza Parlor / Makes, serves and delivers pizza. / You / Cab Driver / 4 / 10 / Ana / Dog Walker / 3 / 10 / Kofi / Animal Nutritionist / 2 / 10 / Mei / Pizza Parlor / 3 / 10 /  / Rebu
 
-## State 36  (reached by: step 112: 3: Animal Nutritionist)
+## State 36  (reached by: step 95: Send to 4, Pizza Parlor)
 screenshot: states/36.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', '1: Cab Driver (you, saves the message)']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:04 / Sent right 1 / Knockouts 0 / Read aloud / Your inbox / 5 / 10 / Can I ride with my head out the window like a dog? / 1 / 2 / 3 / 4 / Can you add two more drinks to my order? / 1 / 2 / 3 / 4 / Can I get extra basil on the side? / 1 / 2 / 3 / 4 / Do you walk in the rain, snow, or cold weather? / 1 / 2 / 3 / 4 / Does your cab have theme music, or should I bring it? / 1 / 2 / 3 / 4 / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Animal Nutritionist / Advises on what animals should eat. / Don't spam me! / 4 / Dog Walker / Walks, watches and trains other people's dogs. / You / Cab Driv
+> MAIL DROP / Level 2 / Time 0:12 / Sent right 5 / Knockouts 0 / Read aloud / Your inbox / 5 / 10 / Can I ride for free if I paint your car? / 1 / 2 / 3 / 4 / Do you walk pigs? / 1 / 2 / 3 / 4 / Squirrels are stealing the bird seeds. Help! / 1 / 2 / 3 / 4 / Deliver this pizza to Dog Walkers, Inc. on Main Street. / 1 / 2 / 3 / 4 / Can you recommend good feed for our cattle? / 1 / 2 / 3 / 4 / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Dog Walker / Walks, watches and trains other people's dogs. / 3 / Animal Nutritionist / Advises on what animals should eat. / 4 / Pizza Parlor / Makes, serves and delivers pizza. / Don't spam me! / You / Cab Driver / 5 / 10 / Ana / Dog Walker / 
 
-## State 37  (reached by: step 115: Send to 3, Animal Nutritionist)
+## State 37  (reached by: step 101: Send to 4, Pizza Parlor)
 screenshot: states/37.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:06 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 8 / 10 / Can I ride with my head out the window like a dog? / 1 / 2 / 3 / 4 / Can you add two more drinks to my order? / 1 / 2 / 3 / 4 / Do you walk in the rain, snow, or cold weather? / 1 / 2 / 3 / 4 / Does your cab have theme music, or should I bring it? / 1 / 2 / 3 / 4 / Do you take people to other states? / 1 / 2 / 3 / 4 / Can I borrow your cab? I'm trying to impress someone. / 1 / 2 / 3 / 4 / Do I have to pay for your gas, or is that included? / 1 / 2 / 3 / 4 / Can Molly stay with you this weekend? / 1 / 2 / 3 / 4 / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Pizza Parlor / Makes, ser
+> MAIL DROP / Level 2 / Time 0:15 / Sent right 6 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Do you walk pigs? / 1 / 2 / 3 / 4 / Squirrels are stealing the bird seeds. Help! / 1 / 2 / 3 / 4 / Deliver this pizza to Dog Walkers, Inc. on Main Street. / 1 / 2 / 3 / 4 / Can you recommend good feed for our cattle? / 1 / 2 / 3 / 4 / Can a hippopotamus get mad cow disease? / 1 / 2 / 3 / 4 / My dog likes to eat leftover pizza. Is it bad for him? / 1 / 2 / 3 / 4 / Do you have references from previous clients? / 1 / 2 / 3 / 4 / My donkey is depressed. Could his diet be to blame? / 1 / 2 / 3 / 4 / You're basically a veterinarian, right? / 1 / 2 / 3 / 4 / Did anyone find my wallet? I was in the corner bo
 
-## State 38  (reached by: step 116: 1: Cab Driver (you, saves the message))
+## State 38  (reached by: step 102: Change level)
 screenshot: states/38.png
-headings: []
-controls in view: ['Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver']
+headings: ['Mail Drop']
+controls in view: ['Read aloud', 'Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor', 'Send to 1, Cab Driver', 'Send to 2, Dog Walker', 'Send to 3, Animal Nutritionist', 'Send to 4, Pizza Parlor']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:06 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Can I ride with my head out the window like a dog? / 1 / 2 / 3 / 4 / Can you add two more drinks to my order? / 1 / 2 / 3 / 4 / Do you walk in the rain, snow, or cold weather? / 1 / 2 / 3 / 4 / Does your cab have theme music, or should I bring it? / 1 / 2 / 3 / 4 / Do you take people to other states? / 1 / 2 / 3 / 4 / Can I borrow your cab? I'm trying to impress someone. / 1 / 2 / 3 / 4 / Do I have to pay for your gas, or is that included? / 1 / 2 / 3 / 4 / Can Molly stay with you this weekend? / 1 / 2 / 3 / 4 / Can you walk my little brother? / 1 / 2 / 3 / 4 / A pizza guy hit my car. Can I hire you 
+> MAIL DROP / Level 2 / Time 0:15 / Sent right 6 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Do you walk pigs? / 1 / 2 / 3 / 4 / Squirrels are stealing the bird seeds. Help! / 1 / 2 / 3 / 4 / Deliver this pizza to Dog Walkers, Inc. on Main Street. / 1 / 2 / 3 / 4 / Can you recommend good feed for our cattle? / 1 / 2 / 3 / 4 / Can a hippopotamus get mad cow disease? / 1 / 2 / 3 / 4 / My dog likes to eat leftover pizza. Is it bad for him? / 1 / 2 / 3 / 4 / Do you have references from previous clients? / 1 / 2 / 3 / 4 / My donkey is depressed. Could his diet be to blame? / 1 / 2 / 3 / 4 / You're basically a veterinarian, right? / 1 / 2 / 3 / 4 / Did anyone find my wallet? I was in the corner bo
 
-## State 39  (reached by: step 117: 2: Pizza Parlor)
+## State 39  (reached by: step 111: 4: Animal Nutritionist)
 screenshot: states/39.png
 headings: []
-controls in view: ['Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Animal Nutritionist', 'Send to 4, Dog Walker', 'Send to 1, Cab Driver']
+controls in view: ['Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', '1: Cab Driver (you, saves the message)', '2: Pizza Parlor', '3: Dog Walker', '4: Animal Nutritionist']
 visible text (first 600 chars):
-> MAIL DROP / Level 2 / Time 0:07 / Sent right 2 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Can I ride with my head out the window like a dog? / 1 / 2 / 3 / 4 / Can you add two more drinks to my order? / 1 / 2 / 3 / 4 / Do you walk in the rain, snow, or cold weather? / 1 / 2 / 3 / 4 / Does your cab have theme music, or should I bring it? / 1 / 2 / 3 / 4 / Do you take people to other states? / 1 / 2 / 3 / 4 / Can I borrow your cab? I'm trying to impress someone. / 1 / 2 / 3 / 4 / Do I have to pay for your gas, or is that included? / 1 / 2 / 3 / 4 / Can Molly stay with you this weekend? / 1 / 2 / 3 / 4 / Can you walk my little brother? / 1 / 2 / 3 / 4 / A pizza guy hit my car. Can I hire you 
+> MAIL DROP / Level 2 / Time 0:03 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 4 / 10 / Bring 50 napkins, please. Don't ask. / 1 / 2 / 3 / 4 / Does your cab have bulletproof windows? / 1 / 2 / 3 / 4 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / Can I use horse feed for donkeys and mules? / 1 / 2 / 3 / 4 / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Dog Walker / Walks, watches and trains other people's dogs. / 4 / Animal Nutritionist / Advises on what animals should eat. / Don't spam me! / You / Cab Driver / 4 / 10 / Ana / Pizza Parlor / 1 / 10 / Kofi / Dog Walker / 0 / 10 / Mei / Animal Nutritionist / 
+
+## State 40  (reached by: step 113: 4: Animal Nutritionist)
+screenshot: states/40.png
+headings: []
+controls in view: ['Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver']
+visible text (first 600 chars):
+> MAIL DROP / Level 2 / Time 0:04 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 8 / 10 / Bring 50 napkins, please. Don't ask. / 1 / 2 / 3 / 4 / Does your cab have bulletproof windows? / 1 / 2 / 3 / 4 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / Can I use horse feed for donkeys and mules? / 1 / 2 / 3 / 4 / Can a hippopotamus get mad cow disease? / 1 / 2 / 3 / 4 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / Can I blast music while we drive around? / 1 / 2 / 3 / 4 / Do you have a GPS? I don't know the way. / 1 / 2 / 3 / 4 / 1 / Cab Driver / Drives people around the city for a fare. / 2 / Pizza Parlor / Makes, serves and delivers pizza. / 3 / Dog Walker / Walks, watche
+
+## State 41  (reached by: step 116: 4: Animal Nutritionist)
+screenshot: states/41.png
+headings: []
+controls in view: ['Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', '1: Cab Driver (you, saves the message)', '2: Pizza Parlor', '3: Dog Walker', '4: Animal Nutritionist', 'Change level']
+visible text (first 600 chars):
+> MAIL DROP / Level 2 / Time 0:06 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Bring 50 napkins, please. Don't ask. / 1 / 2 / 3 / 4 / Does your cab have bulletproof windows? / 1 / 2 / 3 / 4 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / Can I use horse feed for donkeys and mules? / 1 / 2 / 3 / 4 / Can a hippopotamus get mad cow disease? / 1 / 2 / 3 / 4 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / Can I blast music while we drive around? / 1 / 2 / 3 / 4 / Do you have a GPS? I don't know the way. / 1 / 2 / 3 / 4 / Are fatty foods bad for gerbils who don't exercise? / 1 / 2 / 3 / 4 / Did you teach Max to play dead? That's awesome! / 1 / 2 / 3 / 4 / Can I order m
+
+## State 42  (reached by: step 117: Change level)
+screenshot: states/42.png
+headings: ['Mail Drop']
+controls in view: ['Your inbox', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', 'Send to 1, Cab Driver', 'Send to 2, Pizza Parlor', 'Send to 3, Dog Walker', 'Send to 4, Animal Nutritionist', '1: Cab Driver (you, saves the message)', '2: Pizza Parlor', '3: Dog Walker', '4: Animal Nutritionist', '1: agency, chef, doctor, superstore']
+visible text (first 600 chars):
+> MAIL DROP / Level 2 / Time 0:06 / Sent right 0 / Knockouts 0 / Read aloud / Your inbox / 10 / 10 / Bring 50 napkins, please. Don't ask. / 1 / 2 / 3 / 4 / Does your cab have bulletproof windows? / 1 / 2 / 3 / 4 / Do you deliver to my neighborhood? / 1 / 2 / 3 / 4 / Can I use horse feed for donkeys and mules? / 1 / 2 / 3 / 4 / Can a hippopotamus get mad cow disease? / 1 / 2 / 3 / 4 / Can you drive us to the nutrition conference? / 1 / 2 / 3 / 4 / Can I blast music while we drive around? / 1 / 2 / 3 / 4 / Do you have a GPS? I don't know the way. / 1 / 2 / 3 / 4 / Are fatty foods bad for gerbils who don't exercise? / 1 / 2 / 3 / 4 / Did you teach Max to play dead? That's awesome! / 1 / 2 / 3 / 4 / Can I order m
 
 ## Steps (what was tapped, where it led)
 
@@ -291,118 +312,118 @@ visible text (first 600 chars):
 - step 2: tap "1: agency, chef, doctor, superstore" at y=445 -> state 0 — screen text did not change
 - step 3: tap "2: dog walker, cab, pizza, animal food" at y=497 -> state 0 — screen text did not change
 - step 4: tap "Ready" at y=579 -> state 1 (new)
-- step 5: tap "1: Pizza Parlor (you, saves the message)" at y=671 -> state 1
-- step 6: tap "2: Cab Driver" at y=671 -> state 1
+- step 5: tap "1: Cab Driver (you, saves the message)" at y=671 -> state 1
+- step 6: tap "2: Pizza Parlor" at y=671 -> state 1
 - step 7: tap "3: Dog Walker" at y=350 -> state 2 (new)
 - step 8: tap "4: Animal Nutritionist" at y=350 -> state 2
-- step 9: tap "Send to 1, Pizza Parlor" at y=294 -> state 3 (new)
-- step 10: tap "Send to 2, Cab Driver" at y=294 -> state 3
-- step 11: tap "Send to 3, Dog Walker" at y=268 -> state 3
-- step 12: tap "Send to 4, Animal Nutritionist" at y=268 -> state 3
-- step 13: tap "Send to 1, Pizza Parlor" at y=268 -> state 4 (new)
-- step 14: tap "Send to 2, Cab Driver" at y=268 -> state 4
-- step 15: tap "Send to 3, Dog Walker" at y=268 -> state 4
-- step 16: tap "Send to 4, Animal Nutritionist" at y=268 -> state 4
-- step 17: tap "1: Pizza Parlor (you, saves the message)" at y=359 -> state 5 (new)
-- step 18: tap "2: Cab Driver" at y=493 -> state 6 (new)
-- step 19: tap "3: Dog Walker" at y=484 -> state 7 (new)
-- step 20: tap "Change level" at y=545 -> state 8 (new)
-- step 21: tap "4: Animal Nutritionist" at y=484 -> state 8 — screen text did not change
-- step 22: tap "Ready" at y=579 -> state 9 (new)
-- step 23: tap "1: Animal Nutritionist (you, saves the message)" at y=657 -> state 10 (new)
-- step 24: tap "Send to 1, Animal Nutritionist" at y=263 -> state 10
-- step 25: tap "Send to 2, Dog Walker" at y=280 -> state 11 (new)
-- step 26: tap "Send to 3, Cab Driver" at y=280 -> state 12 (new)
-- step 27: tap "Send to 4, Pizza Parlor" at y=280 -> state 12
-- step 28: tap "2: Dog Walker" at y=350 -> state 13 (new)
-- step 29: tap "3: Cab Driver" at y=634 -> state 13
-- step 30: tap "4: Pizza Parlor" at y=660 -> state 13
-- step 31: tap "Send to 1, Animal Nutritionist" at y=24 -> state 14 (new)
-- step 32: tap "Send to 2, Dog Walker" at y=24 -> state 14
-- step 33: tap "Send to 3, Cab Driver" at y=24 -> state 15 (new)
-- step 34: tap "Send to 4, Pizza Parlor" at y=24 -> state 15
-- step 35: tap "Change level" at y=534 -> state 16 (new)
-- step 36: tap "1: Animal Nutritionist (you, saves the message)" at y=350 -> state 17 (new) — screen text did not change
-- step 37: tap "2: Dog Walker" at y=350 -> state 17 — screen text did not change
-- step 38: tap "3: Cab Driver" at y=499 -> state 17 — screen text did not change
-- step 39: tap "4: Pizza Parlor" at y=499 -> state 17 — screen text did not change
-- step 40: tap "Send to 1, Animal Nutritionist" at y=24 -> state 17 — screen text did not change
-- step 41: tap "Send to 2, Dog Walker" at y=24 -> state 17 — screen text did not change
-- step 42: tap "Send to 3, Cab Driver" at y=24 -> state 17 — screen text did not change
-- step 43: tap "Send to 4, Pizza Parlor" at y=24 -> state 17 — screen text did not change
-- step 44: tap "Ready" at y=579 -> state 9
-- step 45: tap "Read aloud" at y=106 -> state 9
-- step 46: tap "Your inbox" at y=210 -> state 9
-- step 47: tap "Read aloud" at y=106 -> state 10
-- step 48: tap "Your inbox" at y=210 -> state 10
-- step 49: tap "1: Animal Nutritionist (you, saves the message)" at y=657 -> state 10
-- step 50: tap "2: Dog Walker" at y=657 -> state 10
-- step 51: tap "3: Cab Driver" at y=359 -> state 13
-- step 52: tap "4: Pizza Parlor" at y=467 -> state 18 (new)
-- step 53: tap "Your inbox" at y=-238 -> state 18
-- step 54: tap "Send to 1, Animal Nutritionist" at y=-8 -> state 14
-- step 55: tap "Send to 2, Dog Walker" at y=-8 -> state 14
-- step 56: tap "Send to 3, Cab Driver" at y=-8 -> state 14
-- step 57: tap "Send to 4, Pizza Parlor" at y=-8 -> state 14
-- step 58: tap "Read aloud" at y=120 -> state 12
-- step 59: tap "1: Animal Nutritionist (you, saves the message)" at y=350 -> state 13
-- step 60: tap "2: Dog Walker" at y=215 -> state 13
-- step 61: tap "3: Cab Driver" at y=231 -> state 13
-- step 62: tap "4: Pizza Parlor" at y=365 -> state 13
-- step 63: tap "Your inbox" at y=-260 -> state 15
-- step 64: tap "Change level" at y=534 -> state 16
-- step 65: tap "Ready" at y=579 -> state 19 (new)
-- step 66: tap "3: Pizza Parlor" at y=597 -> state 19
-- step 67: tap "4: Dog Walker" at y=597 -> state 20 (new)
-- step 68: tap "Send to 3, Pizza Parlor" at y=48 -> state 20
-- step 69: tap "Send to 4, Dog Walker" at y=70 -> state 20
-- step 70: tap "Send to 3, Pizza Parlor" at y=70 -> state 20
-- step 71: tap "Send to 4, Dog Walker" at y=70 -> state 20
-- step 72: tap "3: Pizza Parlor" at y=459 -> state 20
-- step 73: tap "4: Dog Walker" at y=593 -> state 20
-- step 74: tap "Send to 2, Cab Driver" at y=-17 -> state 21 (new)
-- step 75: tap "Send to 3, Pizza Parlor" at y=-17 -> state 22 (new)
-- step 76: tap "Send to 4, Dog Walker" at y=-17 -> state 22
-- step 77: tap "2: Cab Driver" at y=350 -> state 23 (new)
-- step 78: tap "Play again" at y=530 -> state 24 (new)
-- step 79: tap "2: Animal Nutritionist" at y=657 -> state 24
-- step 80: tap "2: Animal Nutritionist" at y=657 -> state 24
-- step 81: tap "1: Pizza Parlor (you, saves the message)" at y=657 -> state 24
-- step 82: tap "2: Animal Nutritionist" at y=657 -> state 25 (new)
-- step 83: tap "Send to 2, Animal Nutritionist" at y=280 -> state 25
-- step 84: tap "Send to 2, Animal Nutritionist" at y=280 -> state 26 (new)
-- step 85: tap "Send to 1, Pizza Parlor" at y=280 -> state 26
-- step 86: tap "Send to 2, Animal Nutritionist" at y=280 -> state 26
-- step 87: tap "4: Dog Walker" at y=484 -> state 27 (new)
-- step 88: tap "Send to 1, Pizza Parlor" at y=-17 -> state 28 (new)
-- step 89: tap "Send to 2, Animal Nutritionist" at y=-17 -> state 28
-- step 90: tap "Send to 4, Dog Walker" at y=-17 -> state 28 — screen text did not change
-- step 91: tap "Change level" at y=545 -> state 29 (new)
-- step 92: tap "1: Pizza Parlor (you, saves the message)" at y=557 -> state 24
-- step 93: tap "2: Animal Nutritionist" at y=657 -> state 24
-- step 94: tap "4: Dog Walker" at y=350 -> state 30 (new)
-- step 95: tap "1: Pizza Parlor (you, saves the message)" at y=200 -> state 30
-- step 96: tap "2: Animal Nutritionist" at y=200 -> state 30
-- step 97: tap "4: Dog Walker" at y=350 -> state 27
-- step 98: tap "Send to 1, Pizza Parlor" at y=264 -> state 31 (new)
-- step 99: tap "Send to 2, Animal Nutritionist" at y=264 -> state 26
-- step 100: tap "Send to 1, Pizza Parlor" at y=264 -> state 26
-- step 101: tap "Send to 2, Animal Nutritionist" at y=264 -> state 26
-- step 102: tap "1: Pizza Parlor (you, saves the message)" at y=547 -> state 27
-- step 103: tap "2: Animal Nutritionist" at y=655 -> state 32 (new)
-- step 104: tap "4: Dog Walker" at y=485 -> state 28
-- step 105: tap "Change level" at y=545 -> state 29
-- step 106: tap "Ready" at y=579 -> state 33 (new)
-- step 107: tap "1: Cab Driver (you, saves the message)" at y=657 -> state 33
-- step 108: tap "2: Pizza Parlor" at y=657 -> state 34 (new)
-- step 109: tap "Send to 1, Cab Driver" at y=280 -> state 34
-- step 110: tap "Send to 2, Pizza Parlor" at y=280 -> state 35 (new)
-- step 111: tap "Send to 3, Animal Nutritionist" at y=280 -> state 35
-- step 112: tap "3: Animal Nutritionist" at y=350 -> state 36 (new)
-- step 113: tap "Send to 1, Cab Driver" at y=1 -> state 36
-- step 114: tap "Send to 2, Pizza Parlor" at y=1 -> state 36
-- step 115: tap "Send to 3, Animal Nutritionist" at y=27 -> state 37 (new)
-- step 116: tap "1: Cab Driver (you, saves the message)" at y=755 -> state 38 (new)
-- step 117: tap "2: Pizza Parlor" at y=493 -> state 39 (new)
-- step 118: tap "3: Animal Nutritionist" at y=624 -> state 39
-- step 119: tap "Send to 1, Cab Driver" at y=33 -> state 39
+- step 9: tap "Send to 1, Cab Driver" at y=294 -> state 3 (new)
+- step 10: tap "Send to 2, Pizza Parlor" at y=294 -> state 4 (new)
+- step 11: tap "Send to 3, Dog Walker" at y=294 -> state 4
+- step 12: tap "Send to 4, Animal Nutritionist" at y=268 -> state 4
+- step 13: tap "Send to 1, Cab Driver" at y=268 -> state 4
+- step 14: tap "Send to 2, Pizza Parlor" at y=268 -> state 4
+- step 15: tap "Send to 3, Dog Walker" at y=268 -> state 5 (new)
+- step 16: tap "Change level" at y=545 -> state 6 (new)
+- step 17: tap "Send to 4, Animal Nutritionist" at y=268 -> state 6 — screen text did not change
+- step 18: tap "Ready" at y=579 -> state 7 (new)
+- step 19: tap "1: Animal Nutritionist (you, saves the message)" at y=671 -> state 7
+- step 20: tap "4: Cab Driver" at y=350 -> state 8 (new)
+- step 21: tap "1: Animal Nutritionist (you, saves the message)" at y=200 -> state 8
+- step 22: tap "Send to 1, Animal Nutritionist" at y=294 -> state 9 (new)
+- step 23: tap "Send to 4, Cab Driver" at y=294 -> state 9
+- step 24: tap "Send to 1, Animal Nutritionist" at y=268 -> state 9
+- step 25: tap "Send to 4, Cab Driver" at y=268 -> state 10 (new)
+- step 26: tap "2: Pizza Parlor" at y=484 -> state 11 (new)
+- step 27: tap "3: Dog Walker" at y=458 -> state 12 (new)
+- step 28: tap "4: Cab Driver" at y=350 -> state 12
+- step 29: tap "Send to 1, Animal Nutritionist" at y=9 -> state 12
+- step 30: tap "Send to 2, Pizza Parlor" at y=9 -> state 13 (new)
+- step 31: tap "Change level" at y=545 -> state 14 (new)
+- step 32: tap "Send to 3, Dog Walker" at y=9 -> state 14 — screen text did not change
+- step 33: tap "Send to 4, Cab Driver" at y=9 -> state 14 — screen text did not change
+- step 34: tap "1: Animal Nutritionist (you, saves the message)" at y=576 -> state 14 — screen text did not change
+- step 35: tap "2: Pizza Parlor" at y=576 -> state 14 — screen text did not change
+- step 36: tap "Ready" at y=579 -> state 15 (new)
+- step 37: tap "2: Dog Walker" at y=657 -> state 15
+- step 38: tap "3: Pizza Parlor" at y=359 -> state 16 (new)
+- step 39: tap "Send to 2, Dog Walker" at y=268 -> state 17 (new)
+- step 40: tap "Send to 3, Pizza Parlor" at y=294 -> state 17
+- step 41: tap "Send to 2, Dog Walker" at y=294 -> state 18 (new)
+- step 42: tap "Send to 3, Pizza Parlor" at y=294 -> state 18
+- step 43: tap "2: Dog Walker" at y=484 -> state 19 (new)
+- step 44: tap "3: Pizza Parlor" at y=768 -> state 20 (new)
+- step 45: tap "Send to 2, Dog Walker" at y=-1 -> state 21 (new)
+- step 46: tap "Send to 3, Pizza Parlor" at y=-1 -> state 21
+- step 47: tap "Change level" at y=545 -> state 22 (new)
+- step 48: tap "2: Dog Walker" at y=350 -> state 23 (new) — screen text did not change
+- step 49: tap "3: Pizza Parlor" at y=499 -> state 23 — screen text did not change
+- step 50: tap "4: Cab Driver" at y=499 -> state 23 — screen text did not change
+- step 51: tap "Send to 1, Animal Nutritionist" at y=-2 -> state 23 — screen text did not change
+- step 52: tap "Send to 2, Dog Walker" at y=-2 -> state 23 — screen text did not change
+- step 53: tap "Send to 3, Pizza Parlor" at y=-2 -> state 23 — screen text did not change
+- step 54: tap "Ready" at y=579 -> state 24 (new)
+- step 55: tap "3: Cab Driver" at y=350 -> state 25 (new)
+- step 56: tap "4: Dog Walker" at y=350 -> state 25
+- step 57: tap "3: Cab Driver" at y=350 -> state 25
+- step 58: tap "Send to 3, Cab Driver" at y=294 -> state 26 (new)
+- step 59: tap "Send to 4, Dog Walker" at y=294 -> state 27 (new)
+- step 60: tap "Send to 3, Cab Driver" at y=294 -> state 28 (new)
+- step 61: tap "Send to 4, Dog Walker" at y=294 -> state 28
+- step 62: tap "4: Dog Walker" at y=484 -> state 29 (new)
+- step 63: tap "Send to 3, Cab Driver" at y=9 -> state 29
+- step 64: tap "Send to 4, Dog Walker" at y=-17 -> state 29
+- step 65: tap "3: Cab Driver" at y=484 -> state 29
+- step 66: tap "4: Dog Walker" at y=350 -> state 29
+- step 67: tap "Send to 2, Pizza Parlor" at y=-17 -> state 29
+- step 68: tap "Send to 3, Cab Driver" at y=-17 -> state 30 (new)
+- step 69: tap "Send to 4, Dog Walker" at y=-17 -> state 30
+- step 70: tap "Change level" at y=534 -> state 31 (new)
+- step 71: tap "3: Cab Driver" at y=726 -> state 31 — screen text did not change
+- step 72: tap "4: Dog Walker" at y=726 -> state 31 — screen text did not change
+- step 73: tap "Send to 2, Pizza Parlor" at y=-17 -> state 31 — screen text did not change
+- step 74: tap "Send to 3, Cab Driver" at y=-17 -> state 31 — screen text did not change
+- step 75: tap "Send to 4, Dog Walker" at y=-17 -> state 31 — screen text did not change
+- step 76: tap "Ready" at y=579 -> state 32 (new)
+- step 77: tap "3: Animal Nutritionist" at y=350 -> state 33 (new)
+- step 78: tap "4: Pizza Parlor" at y=350 -> state 33
+- step 79: tap "Send to 3, Animal Nutritionist" at y=294 -> state 34 (new)
+- step 80: tap "Send to 4, Pizza Parlor" at y=294 -> state 34
+- step 81: tap "Send to 3, Animal Nutritionist" at y=294 -> state 34
+- step 82: tap "Send to 4, Pizza Parlor" at y=294 -> state 32
+- step 83: tap "1: Cab Driver (you, saves the message)" at y=671 -> state 32
+- step 84: tap "3: Animal Nutritionist" at y=350 -> state 33
+- step 85: tap "4: Pizza Parlor" at y=350 -> state 33
+- step 86: tap "1: Cab Driver (you, saves the message)" at y=201 -> state 33
+- step 87: tap "3: Animal Nutritionist" at y=350 -> state 33 — screen text did not change
+- step 88: tap "4: Pizza Parlor" at y=350 -> state 33
+- step 89: tap "1: Cab Driver (you, saves the message)" at y=201 -> state 33
+- step 90: tap "4: Pizza Parlor" at y=350 -> state 33
+- step 91: tap "1: Cab Driver (you, saves the message)" at y=201 -> state 33
+- step 92: tap "4: Pizza Parlor" at y=350 -> state 33
+- step 93: tap "Send to 1, Cab Driver" at y=294 -> state 35 (new)
+- step 94: tap "Send to 3, Animal Nutritionist" at y=294 -> state 35
+- step 95: tap "Send to 4, Pizza Parlor" at y=294 -> state 36 (new)
+- step 96: tap "Send to 1, Cab Driver" at y=294 -> state 36
+- step 97: tap "Send to 3, Animal Nutritionist" at y=268 -> state 36
+- step 98: tap "Send to 4, Pizza Parlor" at y=268 -> state 36
+- step 99: tap "Send to 1, Cab Driver" at y=268 -> state 36
+- step 100: tap "Send to 3, Animal Nutritionist" at y=268 -> state 36
+- step 101: tap "Send to 4, Pizza Parlor" at y=268 -> state 37 (new)
+- step 102: tap "Change level" at y=560 -> state 38 (new)
+- step 103: tap "Send to 1, Cab Driver" at y=268 -> state 38 — screen text did not change
+- step 104: tap "Send to 3, Animal Nutritionist" at y=268 -> state 38 — screen text did not change
+- step 105: tap "Send to 4, Pizza Parlor" at y=268 -> state 38 — screen text did not change
+- step 106: tap "Ready" at y=579 -> state 1
+- step 107: tap "4: Animal Nutritionist" at y=350 -> state 2
+- step 108: tap "3: Dog Walker" at y=350 -> state 2
+- step 109: tap "4: Animal Nutritionist" at y=350 -> state 2
+- step 110: tap "3: Dog Walker" at y=350 -> state 2
+- step 111: tap "4: Animal Nutritionist" at y=350 -> state 39 (new)
+- step 112: tap "3: Dog Walker" at y=433 -> state 39
+- step 113: tap "4: Animal Nutritionist" at y=701 -> state 40 (new)
+- step 114: tap "1: Cab Driver (you, saves the message)" at y=493 -> state 39
+- step 115: tap "3: Dog Walker" at y=759 -> state 40
+- step 116: tap "4: Animal Nutritionist" at y=350 -> state 41 (new)
+- step 117: tap "Change level" at y=545 -> state 42 (new)
+- step 118: tap "1: Cab Driver (you, saves the message)" at y=219 -> state 42 — screen text did not change
+- step 119: tap "3: Dog Walker" at y=350 -> state 42 — screen text did not change

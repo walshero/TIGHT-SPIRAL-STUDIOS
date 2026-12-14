@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — funny-boneys-factory.html
 
-build funny-boneys-factory.html · md5 167a3511fa3f7bd3db05785b7238d1f3 · crawled 2026-12-14T15:55:52+0000 · viewport 400x840
+build funny-boneys-factory.html · md5 167a3511fa3f7bd3db05785b7238d1f3 · crawled 2026-12-14T16:17:09+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -86,14 +86,14 @@ screenshot: states/11.png
 headings: ['Make the cat laugh.', 'You showed it. Here is the room.', 'Predicted vs. actual', 'How did you ask them?']
 controls in view: ['The studio', 'The cabinet', '"Was that funny?" — yes / no One blunt question. Cheap. Peop', 'Count the real laughs Measure what bodies did, not what mout', 'Adaptive: ask, then follow up Ask, then ask the surprised on', 'Recalibrate & go again', 'Carry this out', 'Show the engine underneath']
 visible text (first 600 chars):
-> Studio / Cabinet / Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable / Last updated December 14, 2026 · v25 246aeaf / Make the cat laugh. / Step in / How this plays / Funny Boney's Factory / Spellcaster / Coder / Storyteller / Build / Show / Poll / See the gap / Recalibrate / You showed it. Here is the room. / Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. / Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run. / Predicted vs. actual / You 
+> Studio / Cabinet / Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable / Last updated December 14, 2026 · v25 246aeaf / Make the cat laugh. / Step in / How this plays / Funny Boney's Factory / Spellcaster / Coder / Storyteller / Build / Show / Poll / See the gap / Recalibrate / You showed it. Here is the room. / You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. / Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run. / Predicted vs. actual / You predicted / 55% / They actually laughed / 7
 
 ## State 12  (reached by: step 12: Adaptive: ask, then follow up Ask, then ask the surprised on)
 screenshot: states/12.png
 headings: ['Make the cat laugh.', 'You showed it. Here is the room.', 'Predicted vs. actual', 'How did you ask them?']
 controls in view: ['The studio', 'The cabinet', '"Was that funny?" — yes / no One blunt question. Cheap. Peop', 'Count the real laughs Measure what bodies did, not what mout', 'Adaptive: ask, then follow up Ask, then ask the surprised on', 'Recalibrate & go again', 'Carry this out', 'Show the engine underneath']
 visible text (first 600 chars):
-> Studio / Cabinet / Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable / Last updated December 14, 2026 · v25 246aeaf / Make the cat laugh. / Step in / How this plays / Funny Boney's Factory / Spellcaster / Coder / Storyteller / Build / Show / Poll / See the gap / Recalibrate / You showed it. Here is the room. / Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. / Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is 
+> Studio / Cabinet / Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable / Last updated December 14, 2026 · v25 246aeaf / Make the cat laugh. / Step in / How this plays / Funny Boney's Factory / Spellcaster / Coder / Storyteller / Build / Show / Poll / See the gap / Recalibrate / You showed it. Here is the room. / You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. / Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do. / Pred
 
 ## State 13  (reached by: step 15: How this plays)
 screenshot: states/13.png
@@ -170,14 +170,14 @@ screenshot: states/23.png
 headings: ['Make the cat laugh.', 'You showed it. Here is the room.', 'Predicted vs. actual', 'How did you ask them?']
 controls in view: ['The studio', 'The cabinet', '"Was that funny?" — yes / no One blunt question. Cheap. Peop', 'Count the real laughs Measure what bodies did, not what mout', 'Adaptive: ask, then follow up Ask, then ask the surprised on', 'Recalibrate & go again', 'Carry this out', 'Show the engine underneath', 'Back', 'Home']
 visible text (first 600 chars):
-> Studio / Cabinet / Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable / Last updated December 14, 2026 · v25 246aeaf / Make the cat laugh. / Step in / How this plays / Funny Boney's Factory / Spellcaster / Coder / Storyteller / Build / Show / Poll / See the gap / Recalibrate / You showed it. Here is the room. / You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. / Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing. / Predicted vs. actual / You predicted / 55% / Th
+> Studio / Cabinet / Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable / Last updated December 14, 2026 · v25 246aeaf / Make the cat laugh. / Step in / How this plays / Funny Boney's Factory / Spellcaster / Coder / Storyteller / Build / Show / Poll / See the gap / Recalibrate / You showed it. Here is the room. / You over-guessed. You thought it was funnier than strangers online did. The gap is the lesson: your taste isn't their taste. / Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing. / Predicted vs. actu
 
 ## State 24  (reached by: step 29: Count the real laughs Measure what bodies did, not what mout)
 screenshot: states/24.png
 headings: ['Make the cat laugh.', 'You showed it. Here is the room.', 'Predicted vs. actual', 'How did you ask them?']
 controls in view: ['The studio', 'The cabinet', '"Was that funny?" — yes / no One blunt question. Cheap. Peop', 'Count the real laughs Measure what bodies did, not what mout', 'Adaptive: ask, then follow up Ask, then ask the surprised on', 'Recalibrate & go again', 'Carry this out', 'Show the engine underneath', 'Back', 'Home']
 visible text (first 600 chars):
-> Studio / Cabinet / Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable / Last updated December 14, 2026 · v25 246aeaf / Make the cat laugh. / Step in / How this plays / Funny Boney's Factory / Spellcaster / Coder / Storyteller / Build / Show / Poll / See the gap / Recalibrate / You showed it. Here is the room. / Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. / Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run. / Predicted vs. actual / You 
+> Studio / Cabinet / Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable / Last updated December 14, 2026 · v25 246aeaf / Make the cat laugh. / Step in / How this plays / Funny Boney's Factory / Spellcaster / Coder / Storyteller / Build / Show / Poll / See the gap / Recalibrate / You showed it. Here is the room. / You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. / Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run. / Predicted vs. actual / You predicted / 55% / They actually laughed / 7
 
 ## State 25  (reached by: step 32: Back to the scene)
 screenshot: states/25.png
@@ -186,7 +186,7 @@ controls in view: ['The studio', 'The cabinet', 'Step in', 'How this plays', 'Sp
 visible text (first 600 chars):
 > Studio / Cabinet / Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable / Last updated December 14, 2026 · v25 246aeaf / Make the cat laugh. / Step in / How this plays / Funny Boney's Factory / Spellcaster / Coder / Storyteller / Build / Show / Poll / See the gap / Recalibrate / Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that. / Back / Home
 
-## State 26  (reached by: step 58: Show the crowd)
+## State 26  (reached by: step 36: Show the crowd)
 screenshot: states/26.png
 headings: ['Make the cat laugh.', 'You showed it. Here is the room.', 'Predicted vs. actual', 'How did you ask them?']
 controls in view: ['The studio', 'The cabinet']
@@ -231,11 +231,11 @@ visible text (first 600 chars):
 - step 33: tap "Step in" at y=510 -> state 16
 - step 34: tap "How this plays" at y=395 -> state 15
 - step 35: tap "Got it — let me play" at y=562 -> state 16
-- step 36: tap "Show the crowd" at y=691 -> state 20
-- step 37: tap "Show the engine underneath" at y=575 -> state 22
-- step 38: tap "Hide the engine" at y=123 -> state 21
-- step 39: tap ""Was that funny?" — yes / no One blunt question. Cheap. Peop" at y=189 -> state 23
-- step 40: tap "Count the real laughs Measure what bodies did, not what mout" at y=267 -> state 24
+- step 36: tap "Show the crowd" at y=691 -> state 26 (new)
+- step 37: tap "Show the engine underneath" at y=574 -> state 22
+- step 38: tap "Hide the engine" at y=122 -> state 21
+- step 39: tap ""Was that funny?" — yes / no One blunt question. Cheap. Peop" at y=188 -> state 23
+- step 40: tap "Count the real laughs Measure what bodies did, not what mout" at y=266 -> state 24
 - step 41: tap "Adaptive: ask, then follow up Ask, then ask the surprised on" at y=345 -> state 21
 - step 42: tap "Recalibrate & go again" at y=446 -> state 16
 - step 43: tap "Back to the scene" at y=751 -> state 25
@@ -253,11 +253,11 @@ visible text (first 600 chars):
 - step 55: tap "Step in" at y=510 -> state 16
 - step 56: tap "How this plays" at y=395 -> state 15
 - step 57: tap "Got it — let me play" at y=562 -> state 16
-- step 58: tap "Show the crowd" at y=691 -> state 26 (new)
+- step 58: tap "Show the crowd" at y=691 -> state 26
 - step 59: tap "Show the engine underneath" at y=574 -> state 22
 - step 60: tap "Hide the engine" at y=122 -> state 21
 - step 61: tap ""Was that funny?" — yes / no One blunt question. Cheap. Peop" at y=188 -> state 23
-- step 62: tap "Count the real laughs Measure what bodies did, not what mout" at y=267 -> state 24
+- step 62: tap "Count the real laughs Measure what bodies did, not what mout" at y=266 -> state 24
 - step 63: tap "Adaptive: ask, then follow up Ask, then ask the surprised on" at y=345 -> state 21
 - step 64: tap "Recalibrate & go again" at y=446 -> state 16
 - step 65: tap "Back to the scene" at y=751 -> state 25
@@ -275,11 +275,11 @@ visible text (first 600 chars):
 - step 77: tap "Step in" at y=510 -> state 16
 - step 78: tap "How this plays" at y=395 -> state 15
 - step 79: tap "Got it — let me play" at y=562 -> state 16
-- step 80: tap "Show the crowd" at y=691 -> state 26
-- step 81: tap "Show the engine underneath" at y=574 -> state 22
-- step 82: tap "Hide the engine" at y=122 -> state 21
-- step 83: tap ""Was that funny?" — yes / no One blunt question. Cheap. Peop" at y=188 -> state 23
-- step 84: tap "Count the real laughs Measure what bodies did, not what mout" at y=266 -> state 24
+- step 80: tap "Show the crowd" at y=691 -> state 20
+- step 81: tap "Show the engine underneath" at y=575 -> state 22
+- step 82: tap "Hide the engine" at y=123 -> state 21
+- step 83: tap ""Was that funny?" — yes / no One blunt question. Cheap. Peop" at y=189 -> state 23
+- step 84: tap "Count the real laughs Measure what bodies did, not what mout" at y=267 -> state 24
 - step 85: tap "Adaptive: ask, then follow up Ask, then ask the surprised on" at y=345 -> state 21
 - step 86: tap "Recalibrate & go again" at y=446 -> state 16
 - step 87: tap "Back to the scene" at y=751 -> state 25
@@ -297,11 +297,11 @@ visible text (first 600 chars):
 - step 99: tap "Step in" at y=510 -> state 16
 - step 100: tap "How this plays" at y=395 -> state 15
 - step 101: tap "Got it — let me play" at y=562 -> state 16
-- step 102: tap "Show the crowd" at y=691 -> state 26
-- step 103: tap "Show the engine underneath" at y=574 -> state 22
-- step 104: tap "Hide the engine" at y=122 -> state 21
-- step 105: tap ""Was that funny?" — yes / no One blunt question. Cheap. Peop" at y=188 -> state 23
-- step 106: tap "Count the real laughs Measure what bodies did, not what mout" at y=266 -> state 24
+- step 102: tap "Show the crowd" at y=691 -> state 20
+- step 103: tap "Show the engine underneath" at y=575 -> state 22
+- step 104: tap "Hide the engine" at y=123 -> state 21
+- step 105: tap ""Was that funny?" — yes / no One blunt question. Cheap. Peop" at y=189 -> state 23
+- step 106: tap "Count the real laughs Measure what bodies did, not what mout" at y=267 -> state 24
 - step 107: tap "Adaptive: ask, then follow up Ask, then ask the surprised on" at y=345 -> state 21
 - step 108: tap "Recalibrate & go again" at y=446 -> state 16
 - step 109: tap "Back to the scene" at y=751 -> state 25

@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — flash-ballast.html
 
-build flash-ballast.html · md5 d4435e6fdc6c412c44b0ea58b2c663c1 · crawled 2026-12-14T15:55:31+0000 · viewport 400x840
+build flash-ballast.html · md5 d4435e6fdc6c412c44b0ea58b2c663c1 · crawled 2026-12-14T16:16:50+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

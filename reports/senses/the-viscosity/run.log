@@ -14,12 +14,12 @@
   VERDICT PASS
 -- feel
   FEEL PROBE  the-viscosity.html
-    taps 6  answered 6  median first answer ~120 ms
-    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    taps 6  answered 6  median first answer ~250 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN F2 SLOW_ANSWER div "The workplace
-  Ask for the shif" first answered at ~120 ms (aim under 100)
+  Ask for the shif" first answered at ~250 ms (aim under 100)
     WARN F2 SLOW_ANSWER div "People not like you
-  Sit with s" first answered at ~120 ms (aim under 100)
+  Sit with s" first answered at ~250 ms (aim under 100)
     WARN F2 SLOW_ANSWER div "The back room
   The part for the" first answered at ~250 ms (aim under 100)
     == PASS
@@ -28,6 +28,7 @@
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 1 defect(s):
+         IMAGE_FLOOR [default] first screen is 0% image (floor 50). 1 scene element(s): svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  the-viscosity.html  md5 9f2c0bd82629a3d63dafead94d0681a0

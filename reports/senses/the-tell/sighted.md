@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — the-tell.html
 
-build the-tell.html · md5 5312b9da801256fb11fd34d8050d8e92 · crawled 2026-12-14T16:01:03+0000 · viewport 400x840
+build the-tell.html · md5 5312b9da801256fb11fd34d8050d8e92 · crawled 2026-12-14T16:22:30+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

@@ -1,5 +1,5 @@
 {
- "stamp": "build behind-this-door.html \u00b7 md5 19b71e740c5eae9e2624355b4d85ac33 \u00b7 crawled 2026-12-14T15:53:15+0000 \u00b7 viewport 400x840",
+ "stamp": "build behind-this-door.html \u00b7 md5 19b71e740c5eae9e2624355b4d85ac33 \u00b7 crawled 2026-12-14T16:14:50+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -38,21 +38,6 @@
   },
   {
    "state": 2,
-   "controls_in_view": 3,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The studio",
-     8
-    ],
-    [
-     "The cabinet",
-     8
-    ]
-   ]
-  },
-  {
-   "state": 3,
    "controls_in_view": 2,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -67,7 +52,7 @@
    ]
   },
   {
-   "state": 4,
+   "state": 3,
    "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -82,8 +67,23 @@
    ]
   },
   {
-   "state": 5,
+   "state": 4,
    "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -143,7 +143,7 @@
   },
   {
    "state": 9,
-   "controls_in_view": 3,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -173,7 +173,7 @@
   },
   {
    "state": 11,
-   "controls_in_view": 3,
+   "controls_in_view": 2,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -218,7 +218,7 @@
   },
   {
    "state": 14,
-   "controls_in_view": 5,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -263,7 +263,7 @@
   },
   {
    "state": 17,
-   "controls_in_view": 5,
+   "controls_in_view": 2,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -278,7 +278,7 @@
   },
   {
    "state": 18,
-   "controls_in_view": 3,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -293,7 +293,7 @@
   },
   {
    "state": 19,
-   "controls_in_view": 2,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -323,7 +323,7 @@
   },
   {
    "state": 21,
-   "controls_in_view": 4,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -368,7 +368,7 @@
   },
   {
    "state": 24,
-   "controls_in_view": 5,
+   "controls_in_view": 4,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -383,7 +383,7 @@
   },
   {
    "state": 25,
-   "controls_in_view": 3,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -398,7 +398,7 @@
   },
   {
    "state": 26,
-   "controls_in_view": 5,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -473,7 +473,7 @@
   },
   {
    "state": 31,
-   "controls_in_view": 3,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -488,21 +488,6 @@
   },
   {
    "state": 32,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The studio",
-     8
-    ],
-    [
-     "The cabinet",
-     8
-    ]
-   ]
-  },
-  {
-   "state": 33,
    "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -517,8 +502,23 @@
    ]
   },
   {
-   "state": 34,
+   "state": 33,
    "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 34,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -533,7 +533,7 @@
   },
   {
    "state": 35,
-   "controls_in_view": 5,
+   "controls_in_view": 2,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -548,7 +548,7 @@
   },
   {
    "state": 36,
-   "controls_in_view": 2,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -578,7 +578,7 @@
   },
   {
    "state": 38,
-   "controls_in_view": 3,
+   "controls_in_view": 4,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -608,7 +608,7 @@
   },
   {
    "state": 40,
-   "controls_in_view": 3,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -623,7 +623,7 @@
   },
   {
    "state": 41,
-   "controls_in_view": 5,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -668,7 +668,7 @@
   },
   {
    "state": 44,
-   "controls_in_view": 3,
+   "controls_in_view": 2,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -683,7 +683,7 @@
   },
   {
    "state": 45,
-   "controls_in_view": 4,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -698,7 +698,7 @@
   },
   {
    "state": 46,
-   "controls_in_view": 5,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -713,7 +713,7 @@
   },
   {
    "state": 47,
-   "controls_in_view": 5,
+   "controls_in_view": 4,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -728,7 +728,7 @@
   },
   {
    "state": 48,
-   "controls_in_view": 3,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -743,7 +743,7 @@
   },
   {
    "state": 49,
-   "controls_in_view": 5,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -758,21 +758,6 @@
   },
   {
    "state": 50,
-   "controls_in_view": 3,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The studio",
-     8
-    ],
-    [
-     "The cabinet",
-     8
-    ]
-   ]
-  },
-  {
-   "state": 51,
    "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -787,7 +772,7 @@
    ]
   },
   {
-   "state": 52,
+   "state": 51,
    "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -802,8 +787,23 @@
    ]
   },
   {
+   "state": 52,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
    "state": 53,
-   "controls_in_view": 2,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -833,7 +833,7 @@
   },
   {
    "state": 55,
-   "controls_in_view": 5,
+   "controls_in_view": 4,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -848,7 +848,7 @@
   },
   {
    "state": 56,
-   "controls_in_view": 4,
+   "controls_in_view": 2,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -908,7 +908,7 @@
   },
   {
    "state": 60,
-   "controls_in_view": 2,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -938,37 +938,7 @@
   },
   {
    "state": 62,
-   "controls_in_view": 4,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The studio",
-     8
-    ],
-    [
-     "The cabinet",
-     8
-    ]
-   ]
-  },
-  {
-   "state": 63,
-   "controls_in_view": 2,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The studio",
-     8
-    ],
-    [
-     "The cabinet",
-     8
-    ]
-   ]
-  },
-  {
-   "state": 64,
-   "controls_in_view": 4,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -984,68 +954,66 @@
  ],
  "taps_to_first_press_of": {
   "Knock: World Doors": 1,
-  "1George Bernard Shaw": 2,
-  "2Oscar Wilde": 3,
-  "Next door": 4,
-  "1Leopold Bloom \u2014 Joyce's Ulysses": 5,
-  "Swing the door again": 6,
-  "1Octavio Paz": 8,
-  "2Frida Kahlo": 9,
-  "1Oscar Wilde": 11,
-  "2The Inklings \u2014 Tolkien & C. S. Lewis": 12,
-  "1Louisa May Alcott": 14,
-  "2Emily Dickinson": 15,
-  "1The Beatles": 17,
-  "1Hotel Chelsea": 19,
-  "1Pablo Neruda": 21,
-  "1W. B. Yeats": 23,
-  "2Dylan Thomas": 24,
-  "1Duke Ellington": 26,
-  "2Ella Fitzgerald": 27,
-  "Walk the street again": 29,
-  "3George Bernard Shaw": 30,
-  "1Samuel Beckett": 33,
-  "2Leopold Bloom \u2014 Joyce's Ulysses": 34,
-  "2Jos\u00e9 Clemente Orozco": 36,
-  "3Frida Kahlo": 37,
-  "1Lewis Carroll": 39,
-  "3Oscar Wilde": 40,
-  "1Robert Frost": 42,
-  "2Louisa May Alcott": 43,
-  "1The Rolling Stones": 45,
-  "2The Beatles": 46,
-  "2CBGB": 48,
-  "3The Algonquin Hotel": 49,
-  "1Isabel Allende": 51,
-  "2Pablo Neruda": 52,
-  "1Dylan Thomas": 54,
-  "2Louis Armstrong": 56,
-  "2W. B. Yeats": 59,
-  "2Bram Stoker": 62,
-  "3Samuel Beckett": 63,
-  "1Frida Kahlo": 65,
+  "1Oscar Wilde": 2,
+  "Next door": 3,
+  "1Leopold Bloom \u2014 Joyce's Ulysses": 4,
+  "Swing the door again": 5,
+  "1Frida Kahlo": 7,
+  "1Lewis Carroll": 9,
+  "2The Inklings \u2014 Tolkien & C. S. Lewis": 10,
+  "1Emily Dickinson": 12,
+  "1The Beatles": 14,
+  "1CBGB": 16,
+  "2The Algonquin Hotel": 17,
+  "1Pablo Neruda": 19,
+  "1W. B. Yeats": 21,
+  "2Seamus Heaney": 22,
+  "1Duke Ellington": 24,
+  "2Louis Armstrong": 25,
+  "Walk the street again": 27,
+  "2George Bernard Shaw": 28,
+  "3W. B. Yeats": 29,
+  "1Bram Stoker": 31,
+  "2Samuel Beckett": 32,
+  "1Octavio Paz": 34,
+  "2Frida Kahlo": 35,
+  "3Oscar Wilde": 37,
+  "1Louisa May Alcott": 40,
+  "2Emily Dickinson": 41,
+  "1Pink Floyd": 43,
+  "2The Beatles": 44,
+  "1The Algonquin Hotel": 46,
+  "2Hotel Chelsea": 47,
+  "2Gabriel Garc\u00eda M\u00e1rquez": 49,
+  "3Isabel Allende": 50,
+  "1Seamus Heaney": 52,
+  "2Dylan Thomas": 53,
+  "1Ella Fitzgerald": 55,
+  "2Duke Ellington": 56,
+  "Take a clue (drops the prize to one key)": 59,
+  "3Leopold Bloom \u2014 Joyce's Ulysses": 62,
+  "1Jos\u00e9 Clemente Orozco": 64,
+  "3Octavio Paz": 65,
   "1The Inklings \u2014 Tolkien & C. S. Lewis": 67,
-  "2Robert Frost": 69,
-  "3Emily Dickinson": 70,
-  "3Pink Floyd": 72,
-  "2The Algonquin Hotel": 75,
-  "3CBGB": 76,
-  "1Gabriel Garc\u00eda M\u00e1rquez": 78,
-  "2Isabel Allende": 79,
-  "2Seamus Heaney": 81,
-  "3Dylan Thomas": 82,
-  "1Ella Fitzgerald": 84,
-  "3Duke Ellington": 85,
-  "Take a clue (drops the prize to one key)": 88,
-  "3Leopold Bloom \u2014 Joyce's Ulysses": 91,
-  "3Octavio Paz": 93,
-  "1Emily Dickinson": 99,
-  "2The Rolling Stones": 101,
-  "1The Algonquin Hotel": 104,
-  "2Hotel Chelsea": 105,
-  "2Gabriel Garc\u00eda M\u00e1rquez": 107,
-  "3Isabel Allende": 108,
-  "3Seamus Heaney": 110,
-  "3Bram Stoker": 120
+  "3Robert Frost": 69,
+  "1The Rolling Stones": 72,
+  "3Pink Floyd": 73,
+  "3Hotel Chelsea": 75,
+  "1Isabel Allende": 77,
+  "2Pablo Neruda": 78,
+  "1Dylan Thomas": 80,
+  "1Louis Armstrong": 82,
+  "1George Bernard Shaw": 85,
+  "2Oscar Wilde": 86,
+  "3Bram Stoker": 88,
+  "2Robert Frost": 96,
+  "3Louisa May Alcott": 97,
+  "2Pink Floyd": 99,
+  "3The Rolling Stones": 100,
+  "3CBGB": 102,
+  "3Ella Fitzgerald": 109,
+  "2Leopold Bloom \u2014 Joyce's Ulysses": 116,
+  "2Octavio Paz": 118,
+  "3Frida Kahlo": 119
  }
 }

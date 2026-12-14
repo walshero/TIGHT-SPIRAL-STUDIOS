@@ -1,5 +1,5 @@
 {
- "stamp": "build reading-lamp.html \u00b7 md5 14ca3bb58e979a87ebd09480fe8bce10 \u00b7 crawled 2026-12-14T15:57:14+0000 \u00b7 viewport 400x840",
+ "stamp": "build reading-lamp.html \u00b7 md5 14ca3bb58e979a87ebd09480fe8bce10 \u00b7 crawled 2026-12-14T16:19:02+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -193,7 +193,7 @@
      8
     ],
     [
-     "Change this line: so quiet you",
+     "Change this line: filled with ",
      194
     ],
     [
@@ -227,7 +227,7 @@
      8
     ],
     [
-     "Change this line: so quiet you",
+     "Change this line: filled with ",
      194
     ],
     [
@@ -339,7 +339,7 @@
      8
     ],
     [
-     "Change this line: filled with ",
+     "Change this line: so quiet you",
      194
     ],
     [
@@ -373,7 +373,7 @@
      8
     ],
     [
-     "Change this line: filled with ",
+     "Change this line: so quiet you",
      194
     ],
     [
@@ -392,8 +392,8 @@
      38
     ],
     [
-     "Change this line: radiating pu",
-     186,
+     "Change this line: grinning fro",
+     182,
      38
     ],
     [
@@ -419,12 +419,12 @@
    "under_tap_floor": [
     [
      "Change this line: quiet as a t",
-     128,
+     119,
      38
     ],
     [
-     "Change this line: radiating pu",
-     186,
+     "Change this line: happy as a c",
+     125,
      38
     ],
     [
@@ -458,12 +458,12 @@
    "under_tap_floor": [
     [
      "Change this line: quiet as a t",
-     128,
+     119,
      38
     ],
     [
-     "Change this line: radiating pu",
-     186,
+     "Change this line: happy as a c",
+     125,
      38
     ],
     [
@@ -501,8 +501,8 @@
      38
     ],
     [
-     "Change this line: happy as a c",
-     125,
+     "Change this line: radiating pu",
+     186,
      38
     ],
     [
@@ -540,8 +540,8 @@
      38
     ],
     [
-     "Change this line: happy as a c",
-     125,
+     "Change this line: radiating pu",
+     186,
      38
     ],
     [
@@ -639,6 +639,32 @@
   },
   {
    "state": 19,
+   "controls_in_view": 11,
+   "under_tap_floor": [
+    [
+     "Change this line: quiet as a t",
+     119,
+     38
+    ],
+    [
+     "Change this line: young and ca",
+     148,
+     38
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     8
+    ],
+    [
+     "Mode: Paper. Tap for Dim.",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 20,
    "controls_in_view": 14,
    "under_tap_floor": [
     [
@@ -663,32 +689,11 @@
     ],
     [
      "Change this line: quiet as a t",
-     194
+     232
     ],
     [
      "Change this line: the years ca",
-     232
-    ]
-   ]
-  },
-  {
-   "state": 20,
-   "controls_in_view": 10,
-   "under_tap_floor": [
-    [
-     "Change this line: young and ca",
-     148,
-     38
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "The cabinet",
-     8
-    ],
-    [
-     "Mode: Paper. Tap for Dim.",
-     8
+     270
     ]
    ]
   },
@@ -712,12 +717,12 @@
      8
     ],
     [
-     "Change this line: so quiet you",
-     232
+     "Change this line: filled with ",
+     194
     ],
     [
      "Change this line: the years ca",
-     298
+     260
     ]
    ]
   },
@@ -741,12 +746,12 @@
      8
     ],
     [
-     "Change this line: so quiet you",
-     232
+     "Change this line: filled with ",
+     194
     ],
     [
      "Change this line: the years ca",
-     298
+     260
     ]
    ]
   },
@@ -838,7 +843,7 @@
      8
     ],
     [
-     "Change this line: filled with ",
+     "Change this line: so quiet you",
      194
     ],
     [
@@ -867,7 +872,7 @@
      8
     ],
     [
-     "Change this line: filled with ",
+     "Change this line: so quiet you",
      194
     ],
     [
@@ -888,20 +893,20 @@
   "Back": 8,
   "Change this line: it was time to say goo": 9,
   "Read it to the room": 10,
-  "so quiet you could hear a pin drop": 12,
-  "Change this line: so quiet you could hea": 13,
+  "filled with a silence that seemed to hol": 12,
+  "Change this line: filled with a silence ": 13,
   "quiet except for the fridge": 14,
   "Change this line: quiet except for the f": 15,
-  "filled with a silence that seemed to hol": 16,
-  "Change this line: filled with a silence ": 17,
+  "so quiet you could hear a pin drop": 16,
+  "Change this line: so quiet you could hea": 17,
   "Keep it": 18,
-  "radiating pure happiness": 20,
-  "Read it again": 21,
-  "Change this line: radiating pure happine": 22,
-  "happy as a clam": 23,
-  "Change this line: happy as a clam": 24,
+  "Read it again": 19,
+  "happy as a clam": 21,
+  "Change this line: happy as a clam": 22,
+  "radiating pure happiness": 23,
+  "Change this line: radiating pure happine": 24,
   "squinting into the sun, one hand hooked ": 25,
   "Change this line: squinting into the sun": 26,
-  "Revise the page": 31
+  "Revise the page": 29
  }
 }

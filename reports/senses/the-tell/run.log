@@ -16,13 +16,15 @@
 -- feel
   FEEL PROBE  the-tell.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 133  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 134  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./the-tell.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 2 defect(s):
+         IMAGE_FLOOR [default] first screen is 21% image (floor 50). 2 scene element(s): svg, svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
+         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 40px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  the-tell.html  md5 5312b9da801256fb11fd34d8050d8e92

@@ -14,13 +14,22 @@
 -- feel
   FEEL PROBE  trail-notes.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 151  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 148  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./trail-notes.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 9 defect(s):
+         ESCAPED_TEXT [default x2.0] div.d "Fly Boston (BOS) to Ashevill" leaves div.day by 15px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] div.d "Pick up the car, drive to th" leaves div.day by 3px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] small "About 90 minutes, AVL to Nan" leaves div.day by 3px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] div.d "Nantahala Gorge train, depar" leaves div.day by 19px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] small "~4.5 hr round trip · 1 hr la" leaves div.day by 14px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] div.d "Back in Bryson City · aftern" leaves div.day by 15px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] small "Good window for a short driv" leaves div.day by 11px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] div.d "Drive to Asheville, fly out" leaves div.day by 20px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] small "A close campus on the way ou" leaves div.day by 11px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  trail-notes.html  md5 77d537197bb8eafbc2783b31f35c3673

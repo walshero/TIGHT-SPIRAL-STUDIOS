@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — xenos-mail-drop.html
 
-build xenos-mail-drop.html · md5 6db8587d3a41532918e980b1435ee994 · crawled 2026-12-14T16:03:45+0000 · viewport 400x840
+build xenos-mail-drop.html · md5 6db8587d3a41532918e980b1435ee994 · crawled 2026-12-14T16:26:29+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -46,11 +46,11 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
   - text: Your inbox 0 / 10
   - list "Your inbox":
     - listitem: Your inbox is empty. More messages are on the way.
-  - 'button "1: Pizza Parlor (you, saves the message)"': 1 Pizza Parlor Makes, serves and delivers pizza. You
-  - 'button "2: Cab Driver"': 2 Cab Driver Drives people around the city for a fare.
+  - 'button "1: Cab Driver (you, saves the message)"': 1 Cab Driver Drives people around the city for a fare. You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
   - 'button "3: Dog Walker"': 3 Dog Walker Walks, watches and trains other people's dogs.
   - 'button "4: Animal Nutritionist"': 4 Animal Nutritionist Advises on what animals should eat.
-  - complementary "Players": You Pizza Parlor 0 / 10 Ana Cab Driver 0 / 10 Kofi Dog Walker 0 / 10 Mei Animal Nutritionist 0 / 10
+  - complementary "Players": You Cab Driver 0 / 10 Ana Pizza Parlor 0 / 10 Kofi Dog Walker 0 / 10 Mei Animal Nutritionist 0 / 10
 - paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
 ```
 
@@ -63,20 +63,20 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
   - text: Your inbox 1 / 10
   - list "Your inbox":
     - listitem:
-      - text: Can you drive us to the nutrition conference?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Be sure to put on her collar before you go.
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
-  - 'button "1: Pizza Parlor (you, saves the message)"': 1 Pizza Parlor Makes, serves and delivers pizza. You
-  - 'button "2: Cab Driver"': 2 Cab Driver Drives people around the city for a fare.
+  - 'button "1: Cab Driver (you, saves the message)"': 1 Cab Driver Drives people around the city for a fare. You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
   - 'button "3: Dog Walker"': 3 Dog Walker Walks, watches and trains other people's dogs.
   - 'button "4: Animal Nutritionist"': 4 Animal Nutritionist Advises on what animals should eat.
-  - complementary "Players": You Pizza Parlor 1 / 10 Ana Cab Driver 1 / 10 Kofi Dog Walker 1 / 10 Mei Animal Nutritionist 1 / 10
+  - complementary "Players": You Cab Driver 1 / 10 Ana Pizza Parlor 1 / 10 Kofi Dog Walker 0 / 10 Mei Animal Nutritionist 0 / 10
 - paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
 ```
 
-## State 3  (reached by: step 9: Send to 1, Pizza Parlor)
+## State 3  (reached by: step 9: Send to 1, Cab Driver)
 ```
 - banner:
   - text: MAIL DROP Level 2 Time 0:04 Sent right 0 Knockouts 0
@@ -85,1009 +85,206 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
   - text: Your inbox 4 / 10
   - list "Your inbox":
     - listitem:
-      - text: Can you drive us to the nutrition conference?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Be sure to put on her collar before you go.
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Are you also a dog sitter?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Did my dog chase any squirrels?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Be warned, Charlie hates water!
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Did you teach Max to play dead? That's awesome!
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do you have an animal cafeteria?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Feel free to let my dog chase pigeons.
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
-  - 'button "1: Pizza Parlor (you, saves the message)"': 1 Pizza Parlor Makes, serves and delivers pizza. Don't spam me! You
-  - 'button "2: Cab Driver"': 2 Cab Driver Drives people around the city for a fare.
+  - 'button "1: Cab Driver (you, saves the message)"': 1 Cab Driver Drives people around the city for a fare. Don't spam me! You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
   - 'button "3: Dog Walker"': 3 Dog Walker Walks, watches and trains other people's dogs.
   - 'button "4: Animal Nutritionist"': 4 Animal Nutritionist Advises on what animals should eat.
-  - complementary "Players": You Pizza Parlor 4 / 10 Ana Cab Driver 1 / 10 Kofi Dog Walker 3 / 10 Mei Animal Nutritionist 3 / 10
+  - complementary "Players": You Cab Driver 4 / 10 Ana Pizza Parlor 1 / 10 Kofi Dog Walker 0 / 10 Mei Animal Nutritionist 0 / 10
 - paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
 - text: Wrong person. Two extra messages are coming.
 ```
 
-## State 4  (reached by: step 13: Send to 1, Pizza Parlor)
+## State 4  (reached by: step 10: Send to 2, Pizza Parlor)
 ```
 - banner:
-  - text: MAIL DROP Level 2 Time 0:06 Sent right 2 Knockouts 0
+  - text: MAIL DROP Level 2 Time 0:04 Sent right 0 Knockouts 0
   - button "Read aloud"
 - main:
   - text: Your inbox 6 / 10
   - list "Your inbox":
     - listitem:
-      - text: Be warned, Charlie hates water!
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Be sure to put on her collar before you go.
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do you have an animal cafeteria?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Did my dog chase any squirrels?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do you walk cats?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Did you teach Max to play dead? That's awesome!
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can I ride with my head out the window like a dog?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Feel free to let my dog chase pigeons.
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do you also serve pasta?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Can I ride for free if I paint your car?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: 30 minutes of exercise, twice a day for my poodle.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Do drivers own their cars?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
-  - 'button "1: Pizza Parlor (you, saves the message)"': 1 Pizza Parlor Makes, serves and delivers pizza. Don't spam me! You
-  - 'button "2: Cab Driver"': 2 Cab Driver Drives people around the city for a fare.
+  - 'button "1: Cab Driver (you, saves the message)"': 1 Cab Driver Drives people around the city for a fare. You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza. Don't spam me!
   - 'button "3: Dog Walker"': 3 Dog Walker Walks, watches and trains other people's dogs.
   - 'button "4: Animal Nutritionist"': 4 Animal Nutritionist Advises on what animals should eat.
-  - complementary "Players": You Pizza Parlor 6 / 10 Ana Cab Driver 2 / 10 Kofi Dog Walker 3 / 10 Mei Animal Nutritionist 4 / 10
-- para
+  - complementary "Players": You Cab Driver 6 / 10 Ana Pizza Parlor 1 / 10 Kofi Dog Walker 0 / 10 Mei Animal Nutri
 ```
 
-## State 5  (reached by: step 17: 1: Pizza Parlor (you, saves the message))
+## State 5  (reached by: step 15: Send to 3, Dog Walker)
 ```
 - banner:
-  - text: MAIL DROP Level 2 Time 0:09 Sent right 4 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 8 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Do you walk cats?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Can I ride with my head out the window like a dog?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Do you also serve pasta?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: 30 minutes of exercise, twice a day for my poodle.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Do those mice work here?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Did anyone find my wallet? I was in the corner booth.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Does your cab have theme music, or should I bring it?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Be sure to put on her collar before you go.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutri
-```
-
-## State 6  (reached by: step 18: 2: Cab Driver)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:09 Sent right 4 Knockouts 0
+  - text: MAIL DROP Level 2 Time 0:07 Sent right 1 Knockouts 0
   - button "Read aloud"
 - main:
   - text: Your inbox 10 / 10
   - list "Your inbox":
     - listitem:
-      - text: Do you walk cats?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Did my dog chase any squirrels?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can I ride with my head out the window like a dog?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Did you teach Max to play dead? That's awesome!
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do you also serve pasta?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Feel free to let my dog chase pigeons.
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: 30 minutes of exercise, twice a day for my poodle.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Can I ride for free if I paint your car?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do those mice work here?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
+      - text: Do drivers own their cars?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Dog Walker": "3"
       - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Did anyone find my wallet? I was in the corner booth.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Does your cab have theme music, or should I bring it?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Be sure to put on her collar before you go.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutr
-```
-
-## State 7  (reached by: step 19: 3: Dog Walker)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:09 Sent right 4 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 10 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Do you walk cats?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Can I ride with my head out the window like a dog?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Do you also serve pasta?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: 30 minutes of exercise, twice a day for my poodle.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Do those mice work here?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Did anyone find my wallet? I was in the corner booth.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Does your cab have theme music, or should I bring it?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Be sure to put on her collar before you go.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutr
-```
-
-## State 8  (reached by: step 20: Change level)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:09 Sent right 4 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 10 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Do you walk cats?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Can I ride with my head out the window like a dog?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Do you also serve pasta?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: 30 minutes of exercise, twice a day for my poodle.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Do those mice work here?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Did anyone find my wallet? I was in the corner booth.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Does your cab have theme music, or should I bring it?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutritionist": "4"
-    - listitem:
-      - text: Be sure to put on her collar before you go.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Dog Walker": "3"
-      - button "Send to 4, Animal Nutr
-```
-
-## State 9  (reached by: step 22: Ready)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:00 Sent right 4 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 0 / 10
-  - list "Your inbox":
-    - listitem: Your inbox is empty. More messages are on the way.
-  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
-  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs.
-  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare.
-  - 'button "4: Pizza Parlor"': 4 Pizza Parlor Makes, serves and delivers pizza.
-  - complementary "Players": You Animal Nutritionist 0 / 10 Ana Dog Walker 0 / 10 Kofi Cab Driver 0 / 10 Mei Pizza Parlor 0 / 10
-- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
-- text: Fourth place. Total score 8.
-```
-
-## State 10  (reached by: step 23: 1: Animal Nutritionist (you, saves the message))
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:01 Sent right 4 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 1 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: What are the prices for lunch and dinner specials?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
-  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs.
-  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare.
-  - 'button "4: Pizza Parlor"': 4 Pizza Parlor Makes, serves and delivers pizza.
-  - complementary "Players": You Animal Nutritionist 1 / 10 Ana Dog Walker 0 / 10 Kofi Cab Driver 0 / 10 Mei Pizza Parlor 0 / 10
-- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
-- text: Fourth place. Total score 8.
-```
-
-## State 11  (reached by: step 25: Send to 2, Dog Walker)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:02 Sent right 0 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 4 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: What are the prices for lunch and dinner specials?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Do you take people to other states?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Are you trained in pet first aid?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Can you make a special pizza for my dog?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
-  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs. Don't spam me!
-  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare.
-  - 'button "4: Pizza Parlor"': 4 Pizza Parlor Makes, serves and delivers pizza.
-  - complementary "Players": You Animal Nutritionist 4 / 10 Ana Dog Walker 1 / 10 Kofi Cab Driver 1 / 10 Mei Pizza Parlor 0 / 10
-- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
-- text: Wrong person. Two extra messages are coming.
-```
-
-## State 12  (reached by: step 26: Send to 3, Cab Driver)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:03 Sent right 0 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 6 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: What are the prices for lunch and dinner specials?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Do you take people to other states?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Are you trained in pet first aid?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Can you make a special pizza for my dog?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Why can't my reptiles digest cotton candy?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
     - listitem:
       - text: Does my dog have to wear a seatbelt?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
-  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs.
-  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare. Don't spam me!
-  - 'button "4: Pizza Parlor"': 4 Pizza Parlor Makes, serves and delivers pizza.
-  - complementary "Players": You Animal Nutritionist 6 / 10 Ana Dog Walker 1 / 10 Kofi Cab Driver 0 / 1
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
+    - listitem:
+      - text: Can you deliver to a cab stand?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
+    - listitem:
+      - text: My dog ate a pile of trash in the park. Will she be OK?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist":
 ```
 
-## State 13  (reached by: step 28: 2: Dog Walker)
+## State 6  (reached by: step 16: Change level)
 ```
 - banner:
-  - text: MAIL DROP Level 2 Time 0:04 Sent right 1 Knockouts 0
+  - text: MAIL DROP Level 2 Time 0:07 Sent right 1 Knockouts 0
   - button "Read aloud"
 - main:
-  - text: Your inbox 7 / 10
+  - text: Your inbox 10 / 10
   - list "Your inbox":
     - listitem:
-      - text: Do you take people to other states?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
+      - text: Did my dog chase any squirrels?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Are you trained in pet first aid?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
+      - text: Did you teach Max to play dead? That's awesome!
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can you make a special pizza for my dog?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
+      - text: Feel free to let my dog chase pigeons.
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Why can't my reptiles digest cotton candy?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
+      - text: Can I ride for free if I paint your car?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
+    - listitem:
+      - text: Do drivers own their cars?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
       - text: Does my dog have to wear a seatbelt?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do you have references from previous clients?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
+      - text: Can you deliver to a cab stand?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Did you really bring my food on horseback?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
-  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs. Don't spam me!
-  - 'button "3
+      - text: My dog ate a pile of trash in the park. Will she be OK?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist":
 ```
 
-## State 14  (reached by: step 31: Send to 1, Animal Nutritionist)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:06 Sent right 2 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 10 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Are you trained in pet first aid?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Can you make a special pizza for my dog?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Why can't my reptiles digest cotton candy?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Does my dog have to wear a seatbelt?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Do you have references from previous clients?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Did you really bring my food on horseback?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Did anyone find my wallet? I was in the corner booth.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Do you separate dogs by personality?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Se
-```
-
-## State 15  (reached by: step 33: Send to 3, Cab Driver)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:06 Sent right 2 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 10 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Are you trained in pet first aid?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Can you make a special pizza for my dog?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Why can't my reptiles digest cotton candy?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Does my dog have to wear a seatbelt?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Do you have references from previous clients?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Did you really bring my food on horseback?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Did anyone find my wallet? I was in the corner booth.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Do you separate dogs by personality?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Se
-```
-
-## State 16  (reached by: step 35: Change level)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:06 Sent right 2 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 10 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Are you trained in pet first aid?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Can you make a special pizza for my dog?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Why can't my reptiles digest cotton candy?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Does my dog have to wear a seatbelt?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Do you have references from previous clients?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Did you really bring my food on horseback?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Did anyone find my wallet? I was in the corner booth.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Do you separate dogs by personality?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Se
-```
-
-## State 17  (reached by: step 36: 1: Animal Nutritionist (you, saves the message))
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:06 Sent right 2 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 10 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Are you trained in pet first aid?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Can you make a special pizza for my dog?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Why can't my reptiles digest cotton candy?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Does my dog have to wear a seatbelt?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Do you have references from previous clients?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Did you really bring my food on horseback?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Did anyone find my wallet? I was in the corner booth.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Do you separate dogs by personality?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Se
-```
-
-## State 18  (reached by: step 52: 4: Pizza Parlor)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:05 Sent right 1 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 7 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Joe, my monkey, hates bananas. I am concerned. Forwarded by Kofi
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Can you take my crocodile when you go out with Fido?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: I'm having an engagement party. Do you cater?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Does a dog need vitamins?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: What should my dog eat to prepare for the Olympics?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: Be careful with my Sasha! She's a purebred!
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-    - listitem:
-      - text: My dog likes to eat leftover pizza. Is it bad for him? Forwarded by Kofi
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Dog Walker": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Pizza Parlor": "4"
-  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
-  - 'button "2: Dog Walker"': 2 Dog Walk
-```
-
-## State 19  (reached by: step 65: Ready)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:00 Sent right 6 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 0 / 10
-  - list "Your inbox":
-    - listitem: Your inbox is empty. More messages are on the way.
-  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
-  - 'button "2: Cab Driver"': 2 Cab Driver Drives people around the city for a fare.
-  - 'button "3: Pizza Parlor"': 3 Pizza Parlor Makes, serves and delivers pizza.
-  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
-  - complementary "Players": You Animal Nutritionist 0 / 10 Ana Cab Driver 0 / 10 Kofi Pizza Parlor 0 / 10 Mei Dog Walker 0 / 10
-- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
-- text: Fourth place. Total score 12.
-```
-
-## State 20  (reached by: step 67: 4: Dog Walker)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:01 Sent right 6 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 1 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Don't tie Flash up outside the coffee shop!
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
-  - 'button "2: Cab Driver"': 2 Cab Driver Drives people around the city for a fare.
-  - 'button "3: Pizza Parlor"': 3 Pizza Parlor Makes, serves and delivers pizza.
-  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
-  - complementary "Players": You Animal Nutritionist 1 / 10 Ana Cab Driver 1 / 10 Kofi Pizza Parlor 0 / 10 Mei Dog Walker 1 / 10
-- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
-- text: Fourth place. Total score 12.
-```
-
-## State 21  (reached by: step 74: Send to 2, Cab Driver)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:05 Sent right 1 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 10 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Can you pick up the dog walker from Central Park?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Deliver this pizza to Dog Walkers, Inc. on Main Street.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Bring 50 napkins, please. Don't ask.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: What are the prices for lunch and dinner specials?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Squirrels are stealing the bird seeds. Help!
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you have an animal cafeteria?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Can I borrow your cab? I'm trying to impress someone.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Does my pet need her teeth cleaned?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Pa
-```
-
-## State 22  (reached by: step 75: Send to 3, Pizza Parlor)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:05 Sent right 1 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 10 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Can you pick up the dog walker from Central Park?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Deliver this pizza to Dog Walkers, Inc. on Main Street.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Bring 50 napkins, please. Don't ask.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: What are the prices for lunch and dinner specials?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Squirrels are stealing the bird seeds. Help!
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you have an animal cafeteria?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Can I borrow your cab? I'm trying to impress someone.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Does my pet need her teeth cleaned?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Pa
-```
-
-## State 23  (reached by: step 77: 2: Cab Driver)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:05 Sent right 1 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 10 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Can you pick up the dog walker from Central Park?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Deliver this pizza to Dog Walkers, Inc. on Main Street.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Bring 50 napkins, please. Don't ask.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: What are the prices for lunch and dinner specials?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Squirrels are stealing the bird seeds. Help!
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you have an animal cafeteria?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Can I borrow your cab? I'm trying to impress someone.
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Parlor": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Does my pet need her teeth cleaned?
-      - button "Send to 1, Animal Nutritionist": "1"
-      - button "Send to 2, Cab Driver": "2"
-      - button "Send to 3, Pizza Pa
-```
-
-## State 24  (reached by: step 78: Play again)
+## State 7  (reached by: step 18: Ready)
 ```
 - banner:
   - text: MAIL DROP Level 2 Time 0:00 Sent right 1 Knockouts 0
@@ -1096,260 +293,16 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
   - text: Your inbox 0 / 10
   - list "Your inbox":
     - listitem: Your inbox is empty. More messages are on the way.
-  - 'button "1: Pizza Parlor (you, saves the message)"': 1 Pizza Parlor Makes, serves and delivers pizza. You
-  - 'button "2: Animal Nutritionist"': 2 Animal Nutritionist Advises on what animals should eat.
-  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare.
-  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
-  - complementary "Players": You Pizza Parlor 0 / 10 Ana Animal Nutritionist 0 / 10 Kofi Cab Driver 0 / 10 Mei Dog Walker 0 / 10
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "3: Dog Walker"': 3 Dog Walker Walks, watches and trains other people's dogs.
+  - 'button "4: Cab Driver"': 4 Cab Driver Drives people around the city for a fare.
+  - complementary "Players": You Animal Nutritionist 0 / 10 Ana Pizza Parlor 0 / 10 Kofi Dog Walker 0 / 10 Mei Cab Driver 0 / 10
 - paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
 - text: Fourth place. Total score 2.
 ```
 
-## State 25  (reached by: step 82: 2: Animal Nutritionist)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:02 Sent right 1 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 1 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Do you prefer to be called cab driver or taxi driver?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-  - 'button "1: Pizza Parlor (you, saves the message)"': 1 Pizza Parlor Makes, serves and delivers pizza. You
-  - 'button "2: Animal Nutritionist"': 2 Animal Nutritionist Advises on what animals should eat.
-  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare.
-  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
-  - complementary "Players": You Pizza Parlor 1 / 10 Ana Animal Nutritionist 0 / 10 Kofi Cab Driver 3 / 10 Mei Dog Walker 0 / 10
-- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
-- text: Fourth place. Total score 2.
-```
-
-## State 26  (reached by: step 84: Send to 2, Animal Nutritionist)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:04 Sent right 0 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 5 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Do you prefer to be called cab driver or taxi driver?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Can I book a ride for eight months from now?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you deliver in bad weather?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Are your specials made fresh daily? Forwarded by Kofi
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Does my pet need her teeth cleaned?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-  - 'button "1: Pizza Parlor (you, saves the message)"': 1 Pizza Parlor Makes, serves and delivers pizza. You
-  - 'button "2: Animal Nutritionist"': 2 Animal Nutritionist Advises on what animals should eat. Don't spam me!
-  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare.
-  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
-  - complementary "Players": You Pizza Parlor 5 / 10 Ana Animal Nutritionist 0 / 10 Kofi Cab Driver 2 / 10 Mei Dog Walker 0 / 10
-- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
-- text: Wrong person. Two 
-```
-
-## State 27  (reached by: step 87: 4: Dog Walker)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:06 Sent right 0 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 10 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Do you prefer to be called cab driver or taxi driver?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Can I book a ride for eight months from now?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you deliver in bad weather?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Are your specials made fresh daily? Forwarded by Kofi
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Does my pet need her teeth cleaned?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do kangaroos only eat grass?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you deliver to my neighborhood?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: What should my dog eat to prepare for the Olympics?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button 
-```
-
-## State 28  (reached by: step 88: Send to 1, Pizza Parlor)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:06 Sent right 0 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 10 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Do you prefer to be called cab driver or taxi driver?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Can I book a ride for eight months from now?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you deliver in bad weather?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Are your specials made fresh daily? Forwarded by Kofi
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Does my pet need her teeth cleaned?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do kangaroos only eat grass?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you deliver to my neighborhood?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: What should my dog eat to prepare for the Olympics?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button 
-```
-
-## State 29  (reached by: step 91: Change level)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:06 Sent right 0 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 10 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Do you prefer to be called cab driver or taxi driver?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Can I book a ride for eight months from now?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you deliver in bad weather?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Are your specials made fresh daily? Forwarded by Kofi
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Does my pet need her teeth cleaned?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do kangaroos only eat grass?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you deliver to my neighborhood?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: What should my dog eat to prepare for the Olympics?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button 
-```
-
-## State 30  (reached by: step 94: 4: Dog Walker)
+## State 8  (reached by: step 20: 4: Cab Driver)
 ```
 - banner:
   - text: MAIL DROP Level 2 Time 0:02 Sent right 1 Knockouts 0
@@ -1358,114 +311,1071 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
   - text: Your inbox 0 / 10
   - list "Your inbox":
     - listitem: Your inbox is empty. More messages are on the way.
-  - 'button "1: Pizza Parlor (you, saves the message)"': 1 Pizza Parlor Makes, serves and delivers pizza. You
-  - 'button "2: Animal Nutritionist"': 2 Animal Nutritionist Advises on what animals should eat.
-  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare.
-  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
-  - complementary "Players": You Pizza Parlor 0 / 10 Ana Animal Nutritionist 0 / 10 Kofi Cab Driver 1 / 10 Mei Dog Walker 2 / 10
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "3: Dog Walker"': 3 Dog Walker Walks, watches and trains other people's dogs.
+  - 'button "4: Cab Driver"': 4 Cab Driver Drives people around the city for a fare.
+  - complementary "Players": You Animal Nutritionist 0 / 10 Ana Pizza Parlor 1 / 10 Kofi Dog Walker 1 / 10 Mei Cab Driver 0 / 10
 - paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
-- text: Fourth place. Total score 0.
+- text: Fourth place. Total score 2.
 ```
 
-## State 31  (reached by: step 98: Send to 1, Pizza Parlor)
+## State 9  (reached by: step 22: Send to 1, Animal Nutritionist)
 ```
 - banner:
-  - text: MAIL DROP Level 2 Time 0:04 Sent right 2 Knockouts 0
+  - text: MAIL DROP Level 2 Time 0:03 Sent right 0 Knockouts 0
   - button "Read aloud"
 - main:
-  - text: Your inbox 4 / 10
+  - text: Your inbox 2 / 10
   - list "Your inbox":
     - listitem:
-      - text: Can you make a special pizza for my dog?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - text: Come back! I left a slice of pizza in your cab!
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
     - listitem:
-      - text: Do you have a flat rate to go to the airport?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: A pizza guy hit my car. Can I hire you for the week?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Can you pick up the dog walker from Central Park?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-  - 'button "1: Pizza Parlor (you, saves the message)"': 1 Pizza Parlor Makes, serves and delivers pizza. You
-  - 'button "2: Animal Nutritionist"': 2 Animal Nutritionist Advises on what animals should eat.
-  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare.
-  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
-  - complementary "Players": You Pizza Parlor 4 / 10 Ana Animal Nutritionist 1 / 10 Kofi Cab Driver 0 / 10 Mei Dog Walker 4 / 10
+      - text: Did my dog chase any squirrels?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. Don't spam me! You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "3: Dog Walker"': 3 Dog Walker Walks, watches and trains other people's dogs.
+  - 'button "4: Cab Driver"': 4 Cab Driver Drives people around the city for a fare.
+  - complementary "Players": You Animal Nutritionist 2 / 10 Ana Pizza Parlor 0 / 10 Kofi Dog Walker 0 / 10 Mei Cab Driver 1 / 10
 - paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
 - text: Wrong person. Two extra messages are coming.
 ```
 
-## State 32  (reached by: step 103: 2: Animal Nutritionist)
+## State 10  (reached by: step 25: Send to 4, Cab Driver)
 ```
 - banner:
-  - text: MAIL DROP Level 2 Time 0:07 Sent right 3 Knockouts 0
+  - text: MAIL DROP Level 2 Time 0:05 Sent right 1 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 5 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Did my dog chase any squirrels?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Are you trained in pet first aid?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: By the way, Rex might have fleas.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Did one of your cooks lose a ring?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you walk pigs?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "3: Dog Walker"': 3 Dog Walker Walks, watches and trains other people's dogs.
+  - 'button "4: Cab Driver"': 4 Cab Driver Drives people around the city for a fare. Don't spam me!
+  - complementary "Players": You Animal Nutritionist 5 / 10 Ana Pizza Parlor 0 / 10 Kofi Dog Walker 0 / 10 Mei Cab Driver 1 / 10
+- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
+- text: Wrong person. Two extra messages are coming.
+```
+
+## State 11  (reached by: step 26: 2: Pizza Parlor)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:06 Sent right 1 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 8 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Did my dog chase any squirrels?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Are you trained in pet first aid?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: By the way, Rex might have fleas.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Did one of your cooks lose a ring?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you walk pigs?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you prefer to be called cab driver or taxi driver?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: What's the most important food for a porcupine? Forwarded by Kofi
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Come back! I left my dog in your cab!
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "
+```
+
+## State 12  (reached by: step 27: 3: Dog Walker)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:07 Sent right 2 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 8 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Are you trained in pet first aid?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: By the way, Rex might have fleas.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Did one of your cooks lose a ring?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you walk pigs?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you prefer to be called cab driver or taxi driver?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: What's the most important food for a porcupine? Forwarded by Kofi
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Come back! I left my dog in your cab!
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Could you deliver to apartment 3B?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver"
+```
+
+## State 13  (reached by: step 30: Send to 2, Pizza Parlor)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:08 Sent right 2 Knockouts 0
   - button "Read aloud"
 - main:
   - text: Your inbox 10 / 10
   - list "Your inbox":
     - listitem:
-      - text: Do you have a flat rate to go to the airport?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
+      - text: Are you trained in pet first aid?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: By the way, Rex might have fleas.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Did one of your cooks lose a ring?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you walk pigs?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you prefer to be called cab driver or taxi driver?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: What's the most important food for a porcupine? Forwarded by Kofi
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Come back! I left my dog in your cab!
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Could you deliver to apartment 3B?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver
+```
+
+## State 14  (reached by: step 31: Change level)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:08 Sent right 2 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 10 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Are you trained in pet first aid?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: By the way, Rex might have fleas.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Did one of your cooks lose a ring?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you walk pigs?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you prefer to be called cab driver or taxi driver?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: What's the most important food for a porcupine? Forwarded by Kofi
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Come back! I left my dog in your cab!
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Could you deliver to apartment 3B?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Cab Driver
+```
+
+## State 15  (reached by: step 36: Ready)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:00 Sent right 2 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 0 / 10
+  - list "Your inbox":
+    - listitem: Your inbox is empty. More messages are on the way.
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
+  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs.
+  - 'button "3: Pizza Parlor"': 3 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "4: Cab Driver"': 4 Cab Driver Drives people around the city for a fare.
+  - complementary "Players": You Animal Nutritionist 0 / 10 Ana Dog Walker 0 / 10 Kofi Pizza Parlor 0 / 10 Mei Cab Driver 0 / 10
+- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
+- text: Fourth place. Total score 4.
+```
+
+## State 16  (reached by: step 38: 3: Pizza Parlor)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:02 Sent right 0 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 2 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Do you walk pigs?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Which food group is the most important?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
+  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs.
+  - 'button "3: Pizza Parlor"': 3 Pizza Parlor Makes, serves and delivers pizza. Don't spam me!
+  - 'button "4: Cab Driver"': 4 Cab Driver Drives people around the city for a fare.
+  - complementary "Players": You Animal Nutritionist 2 / 10 Ana Dog Walker 1 / 10 Kofi Pizza Parlor 0 / 10 Mei Cab Driver 1 / 10
+- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
+- text: Wrong person. Two extra messages are coming.
+```
+
+## State 17  (reached by: step 39: Send to 2, Dog Walker)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:03 Sent right 1 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 2 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Which food group is the most important?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Joe, my monkey, hates bananas. I am concerned.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
+  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs.
+  - 'button "3: Pizza Parlor"': 3 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "4: Cab Driver"': 4 Cab Driver Drives people around the city for a fare.
+  - complementary "Players": You Animal Nutritionist 2 / 10 Ana Dog Walker 2 / 10 Kofi Pizza Parlor 1 / 10 Mei Cab Driver 1 / 10
+- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
+- text: Wrong person. Two extra messages are coming.
+```
+
+## State 18  (reached by: step 41: Send to 2, Dog Walker)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:04 Sent right 1 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 5 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Which food group is the most important?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Joe, my monkey, hates bananas. I am concerned.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: By the way, Rex might have fleas.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Can you add two more drinks to my order?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you deliver breadsticks?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
+  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs. Don't spam me!
+  - 'button "3: Pizza Parlor"': 3 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "4: Cab Driver"': 4 Cab Driver Drives people around the city for a fare.
+  - complementary "Players": You Animal Nutritionist 5 / 10 Ana Dog Walker 1 / 10 Kofi Pizza Parlor 3 / 10 Mei Cab Driver 1 / 10
+- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
+- text: Wrong person. Two extra messages are coming.
+```
+
+## State 19  (reached by: step 43: 2: Dog Walker)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:05 Sent right 1 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 9 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Which food group is the most important?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Joe, my monkey, hates bananas. I am concerned.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: By the way, Rex might have fleas.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Can you add two more drinks to my order?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you deliver breadsticks?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Did you really bring my food on horseback?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Can I reserve a table for 12 people?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you arrange play dates with other dogs?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver":
+```
+
+## State 20  (reached by: step 44: 3: Pizza Parlor)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:06 Sent right 1 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 10 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Which food group is the most important?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Joe, my monkey, hates bananas. I am concerned.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: By the way, Rex might have fleas.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Can you add two more drinks to my order?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you deliver breadsticks?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Did you really bring my food on horseback?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Can I reserve a table for 12 people?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you arrange play dates with other dogs?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver"
+```
+
+## State 21  (reached by: step 45: Send to 2, Dog Walker)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:06 Sent right 1 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 10 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Which food group is the most important?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Joe, my monkey, hates bananas. I am concerned.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: By the way, Rex might have fleas.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Can you add two more drinks to my order?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you deliver breadsticks?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Did you really bring my food on horseback?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Can I reserve a table for 12 people?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you arrange play dates with other dogs?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver"
+```
+
+## State 22  (reached by: step 47: Change level)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:06 Sent right 1 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 10 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Which food group is the most important?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Joe, my monkey, hates bananas. I am concerned.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: By the way, Rex might have fleas.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Can you add two more drinks to my order?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you deliver breadsticks?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Did you really bring my food on horseback?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Can I reserve a table for 12 people?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you arrange play dates with other dogs?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver"
+```
+
+## State 23  (reached by: step 48: 2: Dog Walker)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:06 Sent right 1 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 10 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Which food group is the most important?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Joe, my monkey, hates bananas. I am concerned.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: By the way, Rex might have fleas.
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Can you add two more drinks to my order?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you deliver breadsticks?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Did you really bring my food on horseback?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Can I reserve a table for 12 people?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver": "4"
+    - listitem:
+      - text: Do you arrange play dates with other dogs?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Pizza Parlor": "3"
+      - button "Send to 4, Cab Driver"
+```
+
+## State 24  (reached by: step 54: Ready)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:00 Sent right 1 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 0 / 10
+  - list "Your inbox":
+    - listitem: Your inbox is empty. More messages are on the way.
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare.
+  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
+  - complementary "Players": You Animal Nutritionist 0 / 10 Ana Pizza Parlor 0 / 10 Kofi Cab Driver 0 / 10 Mei Dog Walker 0 / 10
+- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
+- text: Fourth place. Total score 2.
+```
+
+## State 25  (reached by: step 55: 3: Cab Driver)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:01 Sent right 1 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 0 / 10
+  - list "Your inbox":
+    - listitem: Your inbox is empty. More messages are on the way.
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare.
+  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
+  - complementary "Players": You Animal Nutritionist 0 / 10 Ana Pizza Parlor 0 / 10 Kofi Cab Driver 0 / 10 Mei Dog Walker 1 / 10
+- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
+- text: Fourth place. Total score 2.
+```
+
+## State 26  (reached by: step 58: Send to 3, Cab Driver)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:03 Sent right 0 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 2 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Do you deliver to my neighborhood?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Can you drive us to the nutrition conference?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare. Don't spam me!
+  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
+  - complementary "Players": You Animal Nutritionist 2 / 10 Ana Pizza Parlor 2 / 10 Kofi Cab Driver 0 / 10 Mei Dog Walker 1 / 10
+- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
+- text: Wrong person. Two extra messages are coming.
+```
+
+## State 27  (reached by: step 59: Send to 4, Dog Walker)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:04 Sent right 0 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 4 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Do you deliver to my neighborhood?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Can you drive us to the nutrition conference?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Did you remember to use the scooper?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: What should my dog eat to prepare for the Olympics?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare.
+  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs. Don't spam me!
+  - complementary "Players": You Animal Nutritionist 4 / 10 Ana Pizza Parlor 1 / 10 Kofi Cab Driver 0 / 10 Mei Dog Walker 1 / 10
+- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
+- text: Wrong person. Two extra messages are coming.
+```
+
+## State 28  (reached by: step 60: Send to 3, Cab Driver)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:04 Sent right 0 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 6 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Do you deliver to my neighborhood?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Can you drive us to the nutrition conference?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Did you remember to use the scooper?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: What should my dog eat to prepare for the Olympics?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Do you also serve pasta?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Do you deliver breadsticks?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+  - 'button "1: Animal Nutritionist (you, saves the message)"': 1 Animal Nutritionist Advises on what animals should eat. You
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "3: Cab Driver"': 3 Cab Driver Drives people around the city for a fare. Don't spam me!
+  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
+  - complementary "Players": You Animal Nutritionist 6 / 10 Ana Pizza Parlor 1 / 10 Kofi Cab Driver 0 / 10 Mei Dog Walker 
+```
+
+## State 29  (reached by: step 62: 4: Dog Walker)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:06 Sent right 0 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 10 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Do you deliver to my neighborhood?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Can you drive us to the nutrition conference?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Did you remember to use the scooper?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: What should my dog eat to prepare for the Olympics?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Do you also serve pasta?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Do you deliver breadsticks?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Cab Driver": "3"
       - button "Send to 4, Dog Walker": "4"
     - listitem:
       - text: A pizza guy hit my car. Can I hire you for the week?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Cab Driver": "3"
       - button "Send to 4, Dog Walker": "4"
     - listitem:
-      - text: Can you pick up the dog walker from Central Park?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
+      - text: Don't run her too fast!
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
       - button "Send to 3, Cab Driver": "3"
       - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you arrange play dates with other dogs?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Can I borrow your cab? I'm trying to impress someone.
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Did one of your cooks lose a ring?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you prefer to be called cab driver or taxi driver?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button "Send to 2, Animal Nutritionist": "2"
-      - button "Send to 3, Cab Driver": "3"
-      - button "Send to 4, Dog Walker": "4"
-      - text: ¿Prefiere que le digan chofer de taxi o taxista?
-    - listitem:
-      - text: Can I get extra basil on the side?
-      - button "Send to 1, Pizza Parlor": "1"
-      - button 
+    - l
 ```
 
-## State 33  (reached by: step 106: Ready)
+## State 30  (reached by: step 68: Send to 3, Cab Driver)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:09 Sent right 3 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 10 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Do you deliver to my neighborhood?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Can you drive us to the nutrition conference?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Did you remember to use the scooper?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: What should my dog eat to prepare for the Olympics?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Do you also serve pasta?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Do you deliver breadsticks?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Do drivers own their cars?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Do you mind if I nap in the back while you drive?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - l
+```
+
+## State 31  (reached by: step 70: Change level)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:09 Sent right 3 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 10 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Do you deliver to my neighborhood?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Can you drive us to the nutrition conference?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Did you remember to use the scooper?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: What should my dog eat to prepare for the Olympics?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Do you also serve pasta?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Do you deliver breadsticks?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Do drivers own their cars?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - listitem:
+      - text: Do you mind if I nap in the back while you drive?
+      - button "Send to 1, Animal Nutritionist": "1"
+      - button "Send to 2, Pizza Parlor": "2"
+      - button "Send to 3, Cab Driver": "3"
+      - button "Send to 4, Dog Walker": "4"
+    - l
+```
+
+## State 32  (reached by: step 76: Ready)
 ```
 - banner:
   - text: MAIL DROP Level 2 Time 0:00 Sent right 3 Knockouts 0
@@ -1475,38 +1385,264 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
   - list "Your inbox":
     - listitem: Your inbox is empty. More messages are on the way.
   - 'button "1: Cab Driver (you, saves the message)"': 1 Cab Driver Drives people around the city for a fare. You
-  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs.
   - 'button "3: Animal Nutritionist"': 3 Animal Nutritionist Advises on what animals should eat.
-  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
-  - complementary "Players": You Cab Driver 0 / 10 Ana Pizza Parlor 0 / 10 Kofi Animal Nutritionist 0 / 10 Mei Dog Walker 0 / 10
+  - 'button "4: Pizza Parlor"': 4 Pizza Parlor Makes, serves and delivers pizza.
+  - complementary "Players": You Cab Driver 0 / 10 Ana Dog Walker 0 / 10 Kofi Animal Nutritionist 0 / 10 Mei Pizza Parlor 0 / 10
 - paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
 - text: Fourth place. Total score 6.
 ```
 
-## State 34  (reached by: step 108: 2: Pizza Parlor)
+## State 33  (reached by: step 77: 3: Animal Nutritionist)
 ```
 - banner:
   - text: MAIL DROP Level 2 Time 0:01 Sent right 3 Knockouts 0
   - button "Read aloud"
 - main:
-  - text: Your inbox 1 / 10
+  - text: Your inbox 0 / 10
   - list "Your inbox":
-    - listitem:
-      - text: Does my pet need her teeth cleaned?
-      - button "Send to 1, Cab Driver": "1"
-      - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+    - listitem: Your inbox is empty. More messages are on the way.
   - 'button "1: Cab Driver (you, saves the message)"': 1 Cab Driver Drives people around the city for a fare. You
-  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs.
   - 'button "3: Animal Nutritionist"': 3 Animal Nutritionist Advises on what animals should eat.
-  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
-  - complementary "Players": You Cab Driver 1 / 10 Ana Pizza Parlor 0 / 10 Kofi Animal Nutritionist 0 / 10 Mei Dog Walker 1 / 10
+  - 'button "4: Pizza Parlor"': 4 Pizza Parlor Makes, serves and delivers pizza.
+  - complementary "Players": You Cab Driver 0 / 10 Ana Dog Walker 0 / 10 Kofi Animal Nutritionist 1 / 10 Mei Pizza Parlor 0 / 10
 - paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
 - text: Fourth place. Total score 6.
 ```
 
-## State 35  (reached by: step 110: Send to 2, Pizza Parlor)
+## State 34  (reached by: step 79: Send to 3, Animal Nutritionist)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:03 Sent right 0 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 2 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Do the pizzas get soggy when it rains?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: What should I feed the monkeys in my garden?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+  - 'button "1: Cab Driver (you, saves the message)"': 1 Cab Driver Drives people around the city for a fare. You
+  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs.
+  - 'button "3: Animal Nutritionist"': 3 Animal Nutritionist Advises on what animals should eat. Don't spam me!
+  - 'button "4: Pizza Parlor"': 4 Pizza Parlor Makes, serves and delivers pizza.
+  - complementary "Players": You Cab Driver 2 / 10 Ana Dog Walker 1 / 10 Kofi Animal Nutritionist 0 / 10 Mei Pizza Parlor 1 / 10
+- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
+- text: Wrong person. Two extra messages are coming.
+```
+
+## State 35  (reached by: step 93: Send to 1, Cab Driver)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:11 Sent right 4 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 4 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Which food group is the most important?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Can I ride for free if I paint your car?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Do you walk pigs?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Squirrels are stealing the bird seeds. Help!
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+  - 'button "1: Cab Driver (you, saves the message)"': 1 Cab Driver Drives people around the city for a fare. Don't spam me! You
+  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs.
+  - 'button "3: Animal Nutritionist"': 3 Animal Nutritionist Advises on what animals should eat.
+  - 'button "4: Pizza Parlor"': 4 Pizza Parlor Makes, serves and delivers pizza.
+  - complementary "Players": You Cab Driver 4 / 10 Ana Dog Walker 3 / 10 Kofi Animal Nutritionist 2 / 10 Mei Pizza Parlor 4 / 10
+- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
+- text: Wrong person. Two extra messages are coming.
+```
+
+## State 36  (reached by: step 95: Send to 4, Pizza Parlor)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:12 Sent right 5 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 5 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Can I ride for free if I paint your car?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Do you walk pigs?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Squirrels are stealing the bird seeds. Help!
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Deliver this pizza to Dog Walkers, Inc. on Main Street.
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Can you recommend good feed for our cattle?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+  - 'button "1: Cab Driver (you, saves the message)"': 1 Cab Driver Drives people around the city for a fare. You
+  - 'button "2: Dog Walker"': 2 Dog Walker Walks, watches and trains other people's dogs.
+  - 'button "3: Animal Nutritionist"': 3 Animal Nutritionist Advises on what animals should eat.
+  - 'button "4: Pizza Parlor"': 4 Pizza Parlor Makes, serves and delivers pizza. Don't spam me!
+  - complementary "Players": You Cab Driver 5 / 10 Ana Dog Walker 3 / 10 Kofi Animal Nutritionist 2 / 10 Mei Pizza Parlor 5 / 10
+- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
+- text: Wrong person. Two extra messages a
+```
+
+## State 37  (reached by: step 101: Send to 4, Pizza Parlor)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:15 Sent right 6 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 10 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Do you walk pigs?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Squirrels are stealing the bird seeds. Help!
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Deliver this pizza to Dog Walkers, Inc. on Main Street.
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Can you recommend good feed for our cattle?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Can a hippopotamus get mad cow disease?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: My dog likes to eat leftover pizza. Is it bad for him?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Do you have references from previous clients?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: My donkey is depressed. Could his diet be to blame?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "
+```
+
+## State 38  (reached by: step 102: Change level)
+```
+- banner:
+  - text: MAIL DROP Level 2 Time 0:15 Sent right 6 Knockouts 0
+  - button "Read aloud"
+- main:
+  - text: Your inbox 10 / 10
+  - list "Your inbox":
+    - listitem:
+      - text: Do you walk pigs?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Squirrels are stealing the bird seeds. Help!
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Deliver this pizza to Dog Walkers, Inc. on Main Street.
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Can you recommend good feed for our cattle?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Can a hippopotamus get mad cow disease?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: My dog likes to eat leftover pizza. Is it bad for him?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: Do you have references from previous clients?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "3"
+      - button "Send to 4, Pizza Parlor": "4"
+    - listitem:
+      - text: My donkey is depressed. Could his diet be to blame?
+      - button "Send to 1, Cab Driver": "1"
+      - button "Send to 2, Dog Walker": "2"
+      - button "Send to 3, Animal Nutritionist": "
+```
+
+## State 39  (reached by: step 111: 4: Animal Nutritionist)
 ```
 - banner:
   - text: MAIL DROP Level 2 Time 0:03 Sent right 0 Knockouts 0
@@ -1515,254 +1651,210 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
   - text: Your inbox 4 / 10
   - list "Your inbox":
     - listitem:
-      - text: Does my pet need her teeth cleaned?
+      - text: Bring 50 napkins, please. Don't ask.
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can I ride with my head out the window like a dog?
+      - text: Does your cab have bulletproof windows?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can you add two more drinks to my order?
+      - text: Do you deliver to my neighborhood?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can I get extra basil on the side?
+      - text: Can I use horse feed for donkeys and mules?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
   - 'button "1: Cab Driver (you, saves the message)"': 1 Cab Driver Drives people around the city for a fare. You
-  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza. Don't spam me!
-  - 'button "3: Animal Nutritionist"': 3 Animal Nutritionist Advises on what animals should eat.
-  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
-  - complementary "Players": You Cab Driver 4 / 10 Ana Pizza Parlor 1 / 10 Kofi Animal Nutritionist 0 / 10 Mei Dog Walker 0 / 10
+  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
+  - 'button "3: Dog Walker"': 3 Dog Walker Walks, watches and trains other people's dogs.
+  - 'button "4: Animal Nutritionist"': 4 Animal Nutritionist Advises on what animals should eat. Don't spam me!
+  - complementary "Players": You Cab Driver 4 / 10 Ana Pizza Parlor 1 / 10 Kofi Dog Walker 0 / 10 Mei Animal Nutritionist 1 / 10
 - paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
 - text: Wrong person. Two extra messages are coming.
 ```
 
-## State 36  (reached by: step 112: 3: Animal Nutritionist)
+## State 40  (reached by: step 113: 4: Animal Nutritionist)
 ```
 - banner:
-  - text: MAIL DROP Level 2 Time 0:04 Sent right 1 Knockouts 0
-  - button "Read aloud"
-- main:
-  - text: Your inbox 5 / 10
-  - list "Your inbox":
-    - listitem:
-      - text: Can I ride with my head out the window like a dog?
-      - button "Send to 1, Cab Driver": "1"
-      - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Can you add two more drinks to my order?
-      - button "Send to 1, Cab Driver": "1"
-      - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Can I get extra basil on the side?
-      - button "Send to 1, Cab Driver": "1"
-      - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Do you walk in the rain, snow, or cold weather?
-      - button "Send to 1, Cab Driver": "1"
-      - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
-    - listitem:
-      - text: Does your cab have theme music, or should I bring it?
-      - button "Send to 1, Cab Driver": "1"
-      - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
-  - 'button "1: Cab Driver (you, saves the message)"': 1 Cab Driver Drives people around the city for a fare. You
-  - 'button "2: Pizza Parlor"': 2 Pizza Parlor Makes, serves and delivers pizza.
-  - 'button "3: Animal Nutritionist"': 3 Animal Nutritionist Advises on what animals should eat. Don't spam me!
-  - 'button "4: Dog Walker"': 4 Dog Walker Walks, watches and trains other people's dogs.
-  - complementary "Players": You Cab Driver 5 / 10 Ana Pizza Parlor 1 / 10 Kofi Animal Nutritionist 0 / 10 Mei Dog Walker 0 / 10
-- paragraph: Rebuilt for Tight Spiral Studios from the Xenos Mail Drop design (2013 rules, 2014 to 2016 update) and the original message sheets. The Spanish is a studio draft for review.
-- text: Wrong per
-```
-
-## State 37  (reached by: step 115: Send to 3, Animal Nutritionist)
-```
-- banner:
-  - text: MAIL DROP Level 2 Time 0:06 Sent right 2 Knockouts 0
+  - text: MAIL DROP Level 2 Time 0:04 Sent right 0 Knockouts 0
   - button "Read aloud"
 - main:
   - text: Your inbox 8 / 10
   - list "Your inbox":
     - listitem:
-      - text: Can I ride with my head out the window like a dog?
+      - text: Bring 50 napkins, please. Don't ask.
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can you add two more drinks to my order?
+      - text: Does your cab have bulletproof windows?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do you walk in the rain, snow, or cold weather?
+      - text: Do you deliver to my neighborhood?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Does your cab have theme music, or should I bring it?
+      - text: Can I use horse feed for donkeys and mules?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do you take people to other states?
+      - text: Can a hippopotamus get mad cow disease?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can I borrow your cab? I'm trying to impress someone.
+      - text: Can you drive us to the nutrition conference?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do I have to pay for your gas, or is that included?
+      - text: Can I blast music while we drive around?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can Molly stay with you this weekend?
+      - text: Do you have a GPS? I don't know the way.
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Anim
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nut
 ```
 
-## State 38  (reached by: step 116: 1: Cab Driver (you, saves the message))
+## State 41  (reached by: step 116: 4: Animal Nutritionist)
 ```
 - banner:
-  - text: MAIL DROP Level 2 Time 0:06 Sent right 2 Knockouts 0
+  - text: MAIL DROP Level 2 Time 0:06 Sent right 0 Knockouts 0
   - button "Read aloud"
 - main:
   - text: Your inbox 10 / 10
   - list "Your inbox":
     - listitem:
-      - text: Can I ride with my head out the window like a dog?
+      - text: Bring 50 napkins, please. Don't ask.
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can you add two more drinks to my order?
+      - text: Does your cab have bulletproof windows?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do you walk in the rain, snow, or cold weather?
+      - text: Do you deliver to my neighborhood?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Does your cab have theme music, or should I bring it?
+      - text: Can I use horse feed for donkeys and mules?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do you take people to other states?
+      - text: Can a hippopotamus get mad cow disease?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can I borrow your cab? I'm trying to impress someone.
+      - text: Can you drive us to the nutrition conference?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do I have to pay for your gas, or is that included?
+      - text: Can I blast music while we drive around?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can Molly stay with you this weekend?
+      - text: Do you have a GPS? I don't know the way.
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Ani
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nu
 ```
 
-## State 39  (reached by: step 117: 2: Pizza Parlor)
+## State 42  (reached by: step 117: Change level)
 ```
 - banner:
-  - text: MAIL DROP Level 2 Time 0:07 Sent right 2 Knockouts 0
+  - text: MAIL DROP Level 2 Time 0:06 Sent right 0 Knockouts 0
   - button "Read aloud"
 - main:
   - text: Your inbox 10 / 10
   - list "Your inbox":
     - listitem:
-      - text: Can I ride with my head out the window like a dog?
+      - text: Bring 50 napkins, please. Don't ask.
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can you add two more drinks to my order?
+      - text: Does your cab have bulletproof windows?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do you walk in the rain, snow, or cold weather?
+      - text: Do you deliver to my neighborhood?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Does your cab have theme music, or should I bring it?
+      - text: Can I use horse feed for donkeys and mules?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do you take people to other states?
+      - text: Can a hippopotamus get mad cow disease?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can I borrow your cab? I'm trying to impress someone.
+      - text: Can you drive us to the nutrition conference?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Do I have to pay for your gas, or is that included?
+      - text: Can I blast music while we drive around?
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Animal Nutritionist": "3"
-      - button "Send to 4, Dog Walker": "4"
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nutritionist": "4"
     - listitem:
-      - text: Can Molly stay with you this weekend?
+      - text: Do you have a GPS? I don't know the way.
       - button "Send to 1, Cab Driver": "1"
       - button "Send to 2, Pizza Parlor": "2"
-      - button "Send to 3, Ani
+      - button "Send to 3, Dog Walker": "3"
+      - button "Send to 4, Animal Nu
 ```
 
 ## Steps: what you pressed, what you heard
@@ -1772,126 +1864,130 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
 - step 2: pressed "1: agency, chef, doctor, superstore" -> state 0. Heard: no sound. Announced: nothing announced
 - step 3: pressed "2: dog walker, cab, pizza, animal food" -> state 0. Heard: no sound. Announced: nothing announced
 - step 4: pressed "Ready" -> state 1. Heard: no sound. Announced: nothing announced
-- step 5: pressed "1: Pizza Parlor (you, saves the message)" -> state 1. Heard: no sound. Announced: nothing announced
-- step 6: pressed "2: Cab Driver" -> state 1. Heard: no sound. Announced: nothing announced
-- step 7: pressed "3: Dog Walker" -> state 2. Heard: 1 short sound(s). Announced: Can you drive us to the nutrition conference?1234
+- step 5: pressed "1: Cab Driver (you, saves the message)" -> state 1. Heard: no sound. Announced: nothing announced
+- step 6: pressed "2: Pizza Parlor" -> state 1. Heard: no sound. Announced: nothing announced
+- step 7: pressed "3: Dog Walker" -> state 2. Heard: 1 short sound(s). Announced: Be sure to put on her collar before you go.1234
 - step 8: pressed "4: Animal Nutritionist" -> state 2. Heard: 1 short sound(s). Announced: Wrong person. Two extra messages are coming.
-- step 9: pressed "Send to 1, Pizza Parlor" -> state 3. Heard: 1 short sound(s). Announced: nothing announced
-- step 10: pressed "Send to 2, Cab Driver" -> state 3. Heard: 4 short sound(s). Announced: Are you also a dog sitter?1234Be warned, Charlie hates water!1234Do you have an animal cafeteria?1234 | Are you also a dog sitter?1234Be warned, Charlie hates water!1234Do you have an animal cafeteria?1234Do you walk cats?1234
-- step 11: pressed "Send to 3, Dog Walker" -> state 3. Heard: 2 short sound(s). Announced: Be warned, Charlie hates water!1234Do you have an animal cafeteria?1234Do you walk cats?1234
-- step 12: pressed "Send to 4, Animal Nutritionist" -> state 3. Heard: 1 short sound(s). Announced: nothing announced
-- step 13: pressed "Send to 1, Pizza Parlor" -> state 4. Heard: 3 short sound(s). Announced: Be warned, Charlie hates water!1234Do you have an animal cafeteria?1234Do you walk cats?1234Can I ride with my head out the window like a dog?1234Do you also serve pasta?1234
-- step 14: pressed "Send to 2, Cab Driver" -> state 4. Heard: 3 short sound(s). Announced: nothing announced
-- step 15: pressed "Send to 3, Dog Walker" -> state 4. Heard: 4 short sound(s). Announced: Do you have an animal cafeteria?1234Do you walk cats?1234Can I ride with my head out the window like a dog?1234Do you also serve pasta?123430 minutes of exercise, twice a day for my poodle.1234Do thos
-- step 16: pressed "Send to 4, Animal Nutritionist" -> state 4. Heard: 2 short sound(s). Announced: Do you walk cats?1234Can I ride with my head out the window like a dog?1234Do you also serve pasta?123430 minutes of exercise, twice a day for my poodle.1234Do those mice work here?1234Did anyone find
-- step 17: pressed "1: Pizza Parlor (you, saves the message)" -> state 5. Heard: 1 short sound(s). Announced: nothing announced
-- step 18: pressed "2: Cab Driver" -> state 6. Heard: 3 short sound(s). Announced: nothing announced
-- step 19: pressed "3: Dog Walker" -> state 7. Heard: 4 short sound(s). Announced: Fourth place. Total score 8.
-- step 20: pressed "Change level" -> state 8. Heard: 11 short sound(s). Announced: nothing announced
-- step 21: pressed "4: Animal Nutritionist" -> state 8. Heard: 11 short sound(s). Announced: nothing announced
-- step 22: pressed "Ready" -> state 9. Heard: 1 short sound(s). Announced: Your inbox is empty. More messages are on the way.
-- step 23: pressed "1: Animal Nutritionist (you, saves the message)" -> state 10. Heard: no sound. Announced: nothing announced
-- step 24: pressed "Send to 1, Animal Nutritionist" -> state 10. Heard: 1 short sound(s). Announced: Wrong person. Two extra messages are coming.
-- step 25: pressed "Send to 2, Dog Walker" -> state 11. Heard: 3 short sound(s). Announced: What are the prices for lunch and dinner specials?1234Do you take people to other states?1234Are you trained in pet first aid?1234
-- step 26: pressed "Send to 3, Cab Driver" -> state 12. Heard: 3 short sound(s). Announced: What are the prices for lunch and dinner specials?1234Do you take people to other states?1234Are you trained in pet first aid?1234Can you make a special pizza for my dog?1234Why can't my reptiles dige
-- step 27: pressed "Send to 4, Pizza Parlor" -> state 12. Heard: 4 short sound(s). Announced: Do you take people to other states?1234Are you trained in pet first aid?1234Can you make a special pizza for my dog?1234Why can't my reptiles digest cotton candy?1234Does my dog have to wear a seatbel
-- step 28: pressed "2: Dog Walker" -> state 13. Heard: 1 short sound(s). Announced: nothing announced
-- step 29: pressed "3: Cab Driver" -> state 13. Heard: 4 short sound(s). Announced: Are you trained in pet first aid?1234Can you make a special pizza for my dog?1234Why can't my reptiles digest cotton candy?1234Does my dog have to wear a seatbelt?1234Do you have references from previ
-- step 30: pressed "4: Pizza Parlor" -> state 13. Heard: 1 short sound(s). Announced: nothing announced
-- step 31: pressed "Send to 1, Animal Nutritionist" -> state 14. Heard: 3 short sound(s). Announced: nothing announced
-- step 32: pressed "Send to 2, Dog Walker" -> state 14. Heard: 6 short sound(s). Announced: nothing announced
-- step 33: pressed "Send to 3, Cab Driver" -> state 15. Heard: 10 short sound(s). Announced: Fourth place. Total score 4.
-- step 34: pressed "Send to 4, Pizza Parlor" -> state 15. Heard: 11 short sound(s). Announced: nothing announced
-- step 35: pressed "Change level" -> state 16. Heard: 11 short sound(s). Announced: nothing announced
-- step 36: pressed "1: Animal Nutritionist (you, saves the message)" -> state 17. Heard: no sound. Announced: nothing announced
-- step 37: pressed "2: Dog Walker" -> state 17. Heard: no sound. Announced: nothing announced
-- step 38: pressed "3: Cab Driver" -> state 17. Heard: no sound. Announced: nothing announced
-- step 39: pressed "4: Pizza Parlor" -> state 17. Heard: no sound. Announced: nothing announced
-- step 40: pressed "Send to 1, Animal Nutritionist" -> state 17. Heard: no sound. Announced: nothing announced
-- step 41: pressed "Send to 2, Dog Walker" -> state 17. Heard: no sound. Announced: nothing announced
-- step 42: pressed "Send to 3, Cab Driver" -> state 17. Heard: no sound. Announced: nothing announced
-- step 43: pressed "Send to 4, Pizza Parlor" -> state 17. Heard: no sound. Announced: nothing announced
-- step 44: pressed "Ready" -> state 9. Heard: no sound. Announced: Your inbox is empty. More messages are on the way.
-- step 45: pressed "Read aloud" -> state 9. Heard: no sound. Announced: nothing announced
-- step 46: pressed "Your inbox" -> state 9. Heard: no sound. Announced: nothing announced
-- step 47: pressed "Read aloud" -> state 10. Heard: 1 short sound(s). Announced: Are you also a dog sitter?1234
-- step 48: pressed "Your inbox" -> state 10. Heard: no sound. Announced: nothing announced
-- step 49: pressed "1: Animal Nutritionist (you, saves the message)" -> state 10. Heard: 1 short sound(s). Announced: Wrong person. Two extra messages are coming.
-- step 50: pressed "2: Dog Walker" -> state 10. Heard: 4 short sound(s). Announced: Joe, my monkey, hates bananas. I am concerned.Forwarded by Kofi1234Can you take my crocodile when you go out with Fido?1234 | Joe, my monkey, hates bananas. I am concerned.Forwarded by Kofi1234Can you take my crocodile when you go out with Fido?1234I'm having an engagement party. Do you cater?1234
-- step 51: pressed "3: Cab Driver" -> state 13. Heard: 1 short sound(s). Announced: nothing announced
-- step 52: pressed "4: Pizza Parlor" -> state 18. Heard: 3 short sound(s). Announced: nothing announced
-- step 53: pressed "Your inbox" -> state 18. Heard: 4 short sound(s). Announced: Joe, my monkey, hates bananas. I am concerned.Forwarded by Kofi1234Can you take my crocodile when you go out with Fido?1234I'm having an engagement party. Do you cater?1234What should my dog eat to pr
-- step 54: pressed "Send to 1, Animal Nutritionist" -> state 14. Heard: 1 short sound(s). Announced: nothing announced
-- step 55: pressed "Send to 2, Dog Walker" -> state 14. Heard: 4 short sound(s). Announced: Joe, my monkey, hates bananas. I am concerned.Forwarded by Kofi1234I'm having an engagement party. Do you cater?1234What should my dog eat to prepare for the Olympics?1234Be careful with my Sasha! She
-- step 56: pressed "Send to 3, Cab Driver" -> state 14. Heard: 1 short sound(s). Announced: nothing announced
-- step 57: pressed "Send to 4, Pizza Parlor" -> state 14. Heard: 4 short sound(s). Announced: Joe, my monkey, hates bananas. I am concerned.Forwarded by Kofi1234What should my dog eat to prepare for the Olympics?1234Be careful with my Sasha! She's a purebred!1234My dog likes to eat leftover pi
-- step 58: pressed "Read aloud" -> state 12. Heard: no sound. Announced: nothing announced
-- step 59: pressed "1: Animal Nutritionist (you, saves the message)" -> state 13. Heard: 2 short sound(s). Announced: Joe, my monkey, hates bananas. I am concerned.Forwarded by Kofi1234Be careful with my Sasha! She's a purebred!1234My dog likes to eat leftover pizza. Is it bad for him?Forwarded by Kofi1234My cat only
-- step 60: pressed "2: Dog Walker" -> state 13. Heard: 2 short sound(s). Announced: Joe, my monkey, hates bananas. I am concerned.Forwarded by Kofi1234My dog likes to eat leftover pizza. Is it bad for him?Forwarded by Kofi1234My cat only eats dog food. Should I be concerned?1234Feel 
-- step 61: pressed "3: Cab Driver" -> state 13. Heard: 1 short sound(s). Announced: nothing announced
-- step 62: pressed "4: Pizza Parlor" -> state 13. Heard: 3 short sound(s). Announced: nothing announced
-- step 63: pressed "Your inbox" -> state 15. Heard: 2 short sound(s). Announced: Fourth place. Total score 12.
-- step 64: pressed "Change level" -> state 16. Heard: 11 short sound(s). Announced: nothing announced
-- step 65: pressed "Ready" -> state 19. Heard: 11 short sound(s). Announced: Your inbox is empty. More messages are on the way.
-- step 66: pressed "3: Pizza Parlor" -> state 19. Heard: 5 short sound(s). Announced: nothing announced
-- step 67: pressed "4: Dog Walker" -> state 20. Heard: no sound. Announced: nothing announced
-- step 68: pressed "Send to 3, Pizza Parlor" -> state 20. Heard: 1 short sound(s). Announced: Wrong person. Two extra messages are coming.
-- step 69: pressed "Send to 4, Dog Walker" -> state 20. Heard: 4 short sound(s). Announced: Can you pick up the dog walker from Central Park?1234 | Can you pick up the dog walker from Central Park?1234Deliver this pizza to Dog Walkers, Inc. on Main Street.1234
-- step 70: pressed "Send to 3, Pizza Parlor" -> state 20. Heard: 1 short sound(s). Announced: nothing announced
-- step 71: pressed "Send to 4, Dog Walker" -> state 20. Heard: 3 short sound(s). Announced: Can you pick up the dog walker from Central Park?1234Deliver this pizza to Dog Walkers, Inc. on Main Street.1234Bring 50 napkins, please. Don't ask.1234What are the prices for lunch and dinner special
-- step 72: pressed "3: Pizza Parlor" -> state 20. Heard: 1 short sound(s). Announced: nothing announced
-- step 73: pressed "4: Dog Walker" -> state 20. Heard: 3 short sound(s). Announced: nothing announced
-- step 74: pressed "Send to 2, Cab Driver" -> state 21. Heard: 3 short sound(s). Announced: nothing announced
-- step 75: pressed "Send to 3, Pizza Parlor" -> state 22. Heard: 1 short sound(s). Announced: nothing announced
-- step 76: pressed "Send to 4, Dog Walker" -> state 22. Heard: 11 short sound(s). Announced: nothing announced
-- step 77: pressed "2: Cab Driver" -> state 23. Heard: 10 short sound(s). Announced: nothing announced
-- step 78: pressed "Play again" -> state 24. Heard: no sound. Announced: Your inbox is empty. More messages are on the way.
-- step 79: pressed "2: Animal Nutritionist" -> state 24. Heard: no sound. Announced: nothing announced
-- step 80: pressed "2: Animal Nutritionist" -> state 24. Heard: no sound. Announced: nothing announced
-- step 81: pressed "1: Pizza Parlor (you, saves the message)" -> state 24. Heard: no sound. Announced: nothing announced
-- step 82: pressed "2: Animal Nutritionist" -> state 25. Heard: 1 short sound(s). Announced: Do you prefer to be called cab driver or taxi driver?1234
-- step 83: pressed "Send to 2, Animal Nutritionist" -> state 25. Heard: 1 short sound(s). Announced: Wrong person. Two extra messages are coming.
-- step 84: pressed "Send to 2, Animal Nutritionist" -> state 26. Heard: 4 short sound(s). Announced: Do you prefer to be called cab driver or taxi driver?1234Can I book a ride for eight months from now?1234Do you deliver in bad weather?1234 | Do you prefer to be called cab driver or taxi driver?1234Can I book a ride for eight months from now?1234Do you deliver in bad weather?1234Are your specials made fresh daily?Forwarded by Kofi1234
-- step 85: pressed "Send to 1, Pizza Parlor" -> state 26. Heard: 3 short sound(s). Announced: nothing announced
-- step 86: pressed "Send to 2, Animal Nutritionist" -> state 26. Heard: 3 short sound(s). Announced: nothing announced
-- step 87: pressed "4: Dog Walker" -> state 27. Heard: 1 short sound(s). Announced: nothing announced
-- step 88: pressed "Send to 1, Pizza Parlor" -> state 28. Heard: 1 short sound(s). Announced: nothing announced
-- step 89: pressed "Send to 2, Animal Nutritionist" -> state 28. Heard: 11 short sound(s). Announced: nothing announced
-- step 90: pressed "Send to 4, Dog Walker" -> state 28. Heard: 12 short sound(s). Announced: nothing announced
-- step 91: pressed "Change level" -> state 29. Heard: 6 short sound(s). Announced: nothing announced
-- step 92: pressed "1: Pizza Parlor (you, saves the message)" -> state 24. Heard: no sound. Announced: Your inbox is empty. More messages are on the way.
-- step 93: pressed "2: Animal Nutritionist" -> state 24. Heard: no sound. Announced: nothing announced
-- step 94: pressed "4: Dog Walker" -> state 30. Heard: 2 short sound(s). Announced: Your inbox is empty. More messages are on the way.
-- step 95: pressed "1: Pizza Parlor (you, saves the message)" -> state 30. Heard: 1 short sound(s). Announced: Do you deliver in bad weather?Forwarded by Kofi1234
-- step 96: pressed "2: Animal Nutritionist" -> state 30. Heard: 1 short sound(s). Announced: Wrong person. Two extra messages are coming.
-- step 97: pressed "4: Dog Walker" -> state 27. Heard: 3 short sound(s). Announced: Do you deliver in bad weather?Forwarded by Kofi1234Can you make a special pizza for my dog?1234Do you have a flat rate to go to the airport?1234
-- step 98: pressed "Send to 1, Pizza Parlor" -> state 31. Heard: 2 short sound(s). Announced: Can you make a special pizza for my dog?1234Do you have a flat rate to go to the airport?1234A pizza guy hit my car. Can I hire you for the week?1234Can you pick up the dog walker from Central Park?12
-- step 99: pressed "Send to 2, Animal Nutritionist" -> state 26. Heard: 1 short sound(s). Announced: nothing announced
-- step 100: pressed "Send to 1, Pizza Parlor" -> state 26. Heard: 4 short sound(s). Announced: Do you have a flat rate to go to the airport?1234A pizza guy hit my car. Can I hire you for the week?1234Can you pick up the dog walker from Central Park?1234Do you arrange play dates with other dogs?
-- step 101: pressed "Send to 2, Animal Nutritionist" -> state 26. Heard: 1 short sound(s). Announced: nothing announced
-- step 102: pressed "1: Pizza Parlor (you, saves the message)" -> state 27. Heard: 1 short sound(s). Announced: nothing announced
-- step 103: pressed "2: Animal Nutritionist" -> state 32. Heard: 3 short sound(s). Announced: nothing announced
-- step 104: pressed "4: Dog Walker" -> state 28. Heard: 4 short sound(s). Announced: Fourth place. Total score 6.
-- step 105: pressed "Change level" -> state 29. Heard: 12 short sound(s). Announced: nothing announced
-- step 106: pressed "Ready" -> state 33. Heard: 12 short sound(s). Announced: Your inbox is empty. More messages are on the way.
-- step 107: pressed "1: Cab Driver (you, saves the message)" -> state 33. Heard: 3 short sound(s). Announced: nothing announced
-- step 108: pressed "2: Pizza Parlor" -> state 34. Heard: 1 short sound(s). Announced: Does my pet need her teeth cleaned?1234
-- step 109: pressed "Send to 1, Cab Driver" -> state 34. Heard: 1 short sound(s). Announced: Wrong person. Two extra messages are coming.
-- step 110: pressed "Send to 2, Pizza Parlor" -> state 35. Heard: 3 short sound(s). Announced: Does my pet need her teeth cleaned?1234Can I ride with my head out the window like a dog?1234Can you add two more drinks to my order?1234
-- step 111: pressed "Send to 3, Animal Nutritionist" -> state 35. Heard: 4 short sound(s). Announced: Can I ride with my head out the window like a dog?1234Can you add two more drinks to my order?1234Can I get extra basil on the side?1234 | Can I ride with my head out the window like a dog?1234Can you add two more drinks to my order?1234Can I get extra basil on the side?1234Do you walk in the rain, snow, or cold weather?1234
-- step 112: pressed "3: Animal Nutritionist" -> state 36. Heard: 1 short sound(s). Announced: nothing announced
-- step 113: pressed "Send to 1, Cab Driver" -> state 36. Heard: 3 short sound(s). Announced: nothing announced
-- step 114: pressed "Send to 2, Pizza Parlor" -> state 36. Heard: 4 short sound(s). Announced: Can I ride with my head out the window like a dog?1234Can you add two more drinks to my order?1234Do you walk in the rain, snow, or cold weather?1234Does your cab have theme music, or should I bring i
-- step 115: pressed "Send to 3, Animal Nutritionist" -> state 37. Heard: 1 short sound(s). Announced: nothing announced
-- step 116: pressed "1: Cab Driver (you, saves the message)" -> state 38. Heard: 3 short sound(s). Announced: nothing announced
-- step 117: pressed "2: Pizza Parlor" -> state 39. Heard: 4 short sound(s). Announced: Fourth place. Total score 4.
-- step 118: pressed "3: Animal Nutritionist" -> state 39. Heard: 11 short sound(s). Announced: nothing announced
-- step 119: pressed "Send to 1, Cab Driver" -> state 39. Heard: 12 short sound(s). Announced: nothing announced
+- step 9: pressed "Send to 1, Cab Driver" -> state 3. Heard: 1 short sound(s). Announced: nothing announced
+- step 10: pressed "Send to 2, Pizza Parlor" -> state 4. Heard: 3 short sound(s). Announced: Be sure to put on her collar before you go.1234Did my dog chase any squirrels?1234Did you teach Max to play dead? That's awesome!1234Feel free to let my dog chase pigeons.1234Can I ride for free if I 
+- step 11: pressed "Send to 3, Dog Walker" -> state 4. Heard: 4 short sound(s). Announced: Did my dog chase any squirrels?1234Did you teach Max to play dead? That's awesome!1234Feel free to let my dog chase pigeons.1234Can I ride for free if I paint your car?1234Do drivers own their cars?12
+- step 12: pressed "Send to 4, Animal Nutritionist" -> state 4. Heard: 1 short sound(s). Announced: nothing announced
+- step 13: pressed "Send to 1, Cab Driver" -> state 4. Heard: 3 short sound(s). Announced: nothing announced
+- step 14: pressed "Send to 2, Pizza Parlor" -> state 4. Heard: 3 short sound(s). Announced: nothing announced
+- step 15: pressed "Send to 3, Dog Walker" -> state 5. Heard: 1 short sound(s). Announced: nothing announced
+- step 16: pressed "Change level" -> state 6. Heard: 11 short sound(s). Announced: nothing announced
+- step 17: pressed "Send to 4, Animal Nutritionist" -> state 6. Heard: 12 short sound(s). Announced: nothing announced
+- step 18: pressed "Ready" -> state 7. Heard: 6 short sound(s). Announced: Your inbox is empty. More messages are on the way.
+- step 19: pressed "1: Animal Nutritionist (you, saves the message)" -> state 7. Heard: no sound. Announced: nothing announced
+- step 20: pressed "4: Cab Driver" -> state 8. Heard: no sound. Announced: nothing announced
+- step 21: pressed "1: Animal Nutritionist (you, saves the message)" -> state 8. Heard: 1 short sound(s). Announced: Come back! I left a slice of pizza in your cab!1234
+- step 22: pressed "Send to 1, Animal Nutritionist" -> state 9. Heard: 1 short sound(s). Announced: Wrong person. Two extra messages are coming.
+- step 23: pressed "Send to 4, Cab Driver" -> state 9. Heard: 4 short sound(s). Announced: Did my dog chase any squirrels?1234 | Did my dog chase any squirrels?1234Are you trained in pet first aid?1234
+- step 24: pressed "Send to 1, Animal Nutritionist" -> state 9. Heard: 1 short sound(s). Announced: nothing announced
+- step 25: pressed "Send to 4, Cab Driver" -> state 10. Heard: 3 short sound(s). Announced: Did my dog chase any squirrels?1234Are you trained in pet first aid?1234By the way, Rex might have fleas.1234Did one of your cooks lose a ring?1234
+- step 26: pressed "2: Pizza Parlor" -> state 11. Heard: 2 short sound(s). Announced: nothing announced
+- step 27: pressed "3: Dog Walker" -> state 12. Heard: 2 short sound(s). Announced: Are you trained in pet first aid?1234By the way, Rex might have fleas.1234Did one of your cooks lose a ring?1234Do you walk pigs?1234Do you prefer to be called cab driver or taxi driver?1234What's the
+- step 28: pressed "4: Cab Driver" -> state 12. Heard: 1 short sound(s). Announced: nothing announced
+- step 29: pressed "Send to 1, Animal Nutritionist" -> state 12. Heard: 3 short sound(s). Announced: nothing announced
+- step 30: pressed "Send to 2, Pizza Parlor" -> state 13. Heard: 1 short sound(s). Announced: nothing announced
+- step 31: pressed "Change level" -> state 14. Heard: 11 short sound(s). Announced: nothing announced
+- step 32: pressed "Send to 3, Dog Walker" -> state 14. Heard: 12 short sound(s). Announced: nothing announced
+- step 33: pressed "Send to 4, Cab Driver" -> state 14. Heard: 6 short sound(s). Announced: nothing announced
+- step 34: pressed "1: Animal Nutritionist (you, saves the message)" -> state 14. Heard: no sound. Announced: nothing announced
+- step 35: pressed "2: Pizza Parlor" -> state 14. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Ready" -> state 15. Heard: no sound. Announced: Your inbox is empty. More messages are on the way.
+- step 37: pressed "2: Dog Walker" -> state 15. Heard: no sound. Announced: nothing announced
+- step 38: pressed "3: Pizza Parlor" -> state 16. Heard: 1 short sound(s). Announced: Wrong person. Two extra messages are coming.
+- step 39: pressed "Send to 2, Dog Walker" -> state 17. Heard: 2 short sound(s). Announced: Which food group is the most important?1234Joe, my monkey, hates bananas. I am concerned.1234
+- step 40: pressed "Send to 3, Pizza Parlor" -> state 17. Heard: 1 short sound(s). Announced: nothing announced
+- step 41: pressed "Send to 2, Dog Walker" -> state 18. Heard: 3 short sound(s). Announced: Which food group is the most important?1234Joe, my monkey, hates bananas. I am concerned.1234By the way, Rex might have fleas.1234Can you add two more drinks to my order?1234
+- step 42: pressed "Send to 3, Pizza Parlor" -> state 18. Heard: 3 short sound(s). Announced: nothing announced
+- step 43: pressed "2: Dog Walker" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
+- step 44: pressed "3: Pizza Parlor" -> state 20. Heard: 3 short sound(s). Announced: nothing announced
+- step 45: pressed "Send to 2, Dog Walker" -> state 21. Heard: 1 short sound(s). Announced: nothing announced
+- step 46: pressed "Send to 3, Pizza Parlor" -> state 21. Heard: 11 short sound(s). Announced: nothing announced
+- step 47: pressed "Change level" -> state 22. Heard: 11 short sound(s). Announced: nothing announced
+- step 48: pressed "2: Dog Walker" -> state 23. Heard: no sound. Announced: nothing announced
+- step 49: pressed "3: Pizza Parlor" -> state 23. Heard: no sound. Announced: nothing announced
+- step 50: pressed "4: Cab Driver" -> state 23. Heard: no sound. Announced: nothing announced
+- step 51: pressed "Send to 1, Animal Nutritionist" -> state 23. Heard: no sound. Announced: nothing announced
+- step 52: pressed "Send to 2, Dog Walker" -> state 23. Heard: no sound. Announced: nothing announced
+- step 53: pressed "Send to 3, Pizza Parlor" -> state 23. Heard: no sound. Announced: nothing announced
+- step 54: pressed "Ready" -> state 24. Heard: no sound. Announced: Your inbox is empty. More messages are on the way.
+- step 55: pressed "3: Cab Driver" -> state 25. Heard: no sound. Announced: nothing announced
+- step 56: pressed "4: Dog Walker" -> state 25. Heard: no sound. Announced: nothing announced
+- step 57: pressed "3: Cab Driver" -> state 25. Heard: 1 short sound(s). Announced: Do you deliver to my neighborhood?1234
+- step 58: pressed "Send to 3, Cab Driver" -> state 26. Heard: 1 short sound(s). Announced: Wrong person. Two extra messages are coming.
+- step 59: pressed "Send to 4, Dog Walker" -> state 27. Heard: 3 short sound(s). Announced: Do you deliver to my neighborhood?1234Can you drive us to the nutrition conference?1234Did you remember to use the scooper?1234
+- step 60: pressed "Send to 3, Cab Driver" -> state 28. Heard: 3 short sound(s). Announced: Do you deliver to my neighborhood?1234Can you drive us to the nutrition conference?1234Did you remember to use the scooper?1234What should my dog eat to prepare for the Olympics?1234Do you also serve 
+- step 61: pressed "Send to 4, Dog Walker" -> state 28. Heard: 3 short sound(s). Announced: nothing announced
+- step 62: pressed "4: Dog Walker" -> state 29. Heard: 1 short sound(s). Announced: nothing announced
+- step 63: pressed "Send to 3, Cab Driver" -> state 29. Heard: 4 short sound(s). Announced: nothing announced
+- step 64: pressed "Send to 4, Dog Walker" -> state 29. Heard: 2 short sound(s). Announced: nothing announced
+- step 65: pressed "3: Cab Driver" -> state 29. Heard: 2 short sound(s). Announced: nothing announced
+- step 66: pressed "4: Dog Walker" -> state 29. Heard: 1 short sound(s). Announced: nothing announced
+- step 67: pressed "Send to 2, Pizza Parlor" -> state 29. Heard: 3 short sound(s). Announced: nothing announced
+- step 68: pressed "Send to 3, Cab Driver" -> state 30. Heard: 1 short sound(s). Announced: nothing announced
+- step 69: pressed "Send to 4, Dog Walker" -> state 30. Heard: 11 short sound(s). Announced: nothing announced
+- step 70: pressed "Change level" -> state 31. Heard: 11 short sound(s). Announced: nothing announced
+- step 71: pressed "3: Cab Driver" -> state 31. Heard: 6 short sound(s). Announced: nothing announced
+- step 72: pressed "4: Dog Walker" -> state 31. Heard: no sound. Announced: nothing announced
+- step 73: pressed "Send to 2, Pizza Parlor" -> state 31. Heard: no sound. Announced: nothing announced
+- step 74: pressed "Send to 3, Cab Driver" -> state 31. Heard: no sound. Announced: nothing announced
+- step 75: pressed "Send to 4, Dog Walker" -> state 31. Heard: no sound. Announced: nothing announced
+- step 76: pressed "Ready" -> state 32. Heard: no sound. Announced: Your inbox is empty. More messages are on the way.
+- step 77: pressed "3: Animal Nutritionist" -> state 33. Heard: no sound. Announced: nothing announced
+- step 78: pressed "4: Pizza Parlor" -> state 33. Heard: 1 short sound(s). Announced: Do the pizzas get soggy when it rains?1234
+- step 79: pressed "Send to 3, Animal Nutritionist" -> state 34. Heard: 1 short sound(s). Announced: Wrong person. Two extra messages are coming.
+- step 80: pressed "Send to 4, Pizza Parlor" -> state 34. Heard: 4 short sound(s). Announced: What should I feed the monkeys in my garden?1234 | What should I feed the monkeys in my garden?1234Can you put black pepper on mine, please?1234
+- step 81: pressed "Send to 3, Animal Nutritionist" -> state 34. Heard: 2 short sound(s). Announced: Can you put black pepper on mine, please?1234
+- step 82: pressed "Send to 4, Pizza Parlor" -> state 32. Heard: 2 short sound(s). Announced: Your inbox is empty. More messages are on the way.
+- step 83: pressed "1: Cab Driver (you, saves the message)" -> state 32. Heard: no sound. Announced: nothing announced
+- step 84: pressed "3: Animal Nutritionist" -> state 33. Heard: no sound. Announced: nothing announced
+- step 85: pressed "4: Pizza Parlor" -> state 33. Heard: 1 short sound(s). Announced: Do you have a GPS? I don't know the way.1234
+- step 86: pressed "1: Cab Driver (you, saves the message)" -> state 33. Heard: 2 short sound(s). Announced: Your inbox is empty. More messages are on the way.
+- step 87: pressed "3: Animal Nutritionist" -> state 33. Heard: no sound. Announced: nothing announced
+- step 88: pressed "4: Pizza Parlor" -> state 33. Heard: no sound. Announced: nothing announced
+- step 89: pressed "1: Cab Driver (you, saves the message)" -> state 33. Heard: no sound. Announced: nothing announced
+- step 90: pressed "4: Pizza Parlor" -> state 33. Heard: no sound. Announced: nothing announced
+- step 91: pressed "1: Cab Driver (you, saves the message)" -> state 33. Heard: no sound. Announced: nothing announced
+- step 92: pressed "4: Pizza Parlor" -> state 33. Heard: 1 short sound(s). Announced: nothing announced
+- step 93: pressed "Send to 1, Cab Driver" -> state 35. Heard: 1 short sound(s). Announced: nothing announced
+- step 94: pressed "Send to 3, Animal Nutritionist" -> state 35. Heard: 4 short sound(s). Announced: Can I ride for free if I paint your car?1234Do you walk pigs?1234Squirrels are stealing the bird seeds. Help!1234 | Can I ride for free if I paint your car?1234Do you walk pigs?1234Squirrels are stealing the bird seeds. Help!1234Deliver this pizza to Dog Walkers, Inc. on Main Street.1234
+- step 95: pressed "Send to 4, Pizza Parlor" -> state 36. Heard: 1 short sound(s). Announced: nothing announced
+- step 96: pressed "Send to 1, Cab Driver" -> state 36. Heard: 4 short sound(s). Announced: Do you walk pigs?1234Squirrels are stealing the bird seeds. Help!1234Deliver this pizza to Dog Walkers, Inc. on Main Street.1234Can you recommend good feed for our cattle?1234 | Do you walk pigs?1234Squirrels are stealing the bird seeds. Help!1234Deliver this pizza to Dog Walkers, Inc. on Main Street.1234Can you recommend good feed for our cattle?1234Can a hippopotamus get ma
+- step 97: pressed "Send to 3, Animal Nutritionist" -> state 36. Heard: 1 short sound(s). Announced: nothing announced
+- step 98: pressed "Send to 4, Pizza Parlor" -> state 36. Heard: 3 short sound(s). Announced: nothing announced
+- step 99: pressed "Send to 1, Cab Driver" -> state 36. Heard: 3 short sound(s). Announced: nothing announced
+- step 100: pressed "Send to 3, Animal Nutritionist" -> state 36. Heard: 6 short sound(s). Announced: nothing announced
+- step 101: pressed "Send to 4, Pizza Parlor" -> state 37. Heard: 7 short sound(s). Announced: Fourth place. Total score 12.
+- step 102: pressed "Change level" -> state 38. Heard: 11 short sound(s). Announced: nothing announced
+- step 103: pressed "Send to 1, Cab Driver" -> state 38. Heard: 12 short sound(s). Announced: nothing announced
+- step 104: pressed "Send to 3, Animal Nutritionist" -> state 38. Heard: no sound. Announced: nothing announced
+- step 105: pressed "Send to 4, Pizza Parlor" -> state 38. Heard: no sound. Announced: nothing announced
+- step 106: pressed "Ready" -> state 1. Heard: no sound. Announced: Your inbox is empty. More messages are on the way.
+- step 107: pressed "4: Animal Nutritionist" -> state 2. Heard: no sound. Announced: nothing announced
+- step 108: pressed "3: Dog Walker" -> state 2. Heard: no sound. Announced: nothing announced
+- step 109: pressed "4: Animal Nutritionist" -> state 2. Heard: 1 short sound(s). Announced: Bring 50 napkins, please. Don't ask.1234
+- step 110: pressed "3: Dog Walker" -> state 2. Heard: 1 short sound(s). Announced: Wrong person. Two extra messages are coming.
+- step 111: pressed "4: Animal Nutritionist" -> state 39. Heard: 3 short sound(s). Announced: Bring 50 napkins, please. Don't ask.1234Does your cab have bulletproof windows?1234Do you deliver to my neighborhood?1234
+- step 112: pressed "3: Dog Walker" -> state 39. Heard: 3 short sound(s). Announced: Bring 50 napkins, please. Don't ask.1234Does your cab have bulletproof windows?1234Do you deliver to my neighborhood?1234Can I use horse feed for donkeys and mules?1234Can a hippopotamus get mad cow d
+- step 113: pressed "4: Animal Nutritionist" -> state 40. Heard: 3 short sound(s). Announced: nothing announced
+- step 114: pressed "1: Cab Driver (you, saves the message)" -> state 39. Heard: 1 short sound(s). Announced: nothing announced
+- step 115: pressed "3: Dog Walker" -> state 40. Heard: 6 short sound(s). Announced: nothing announced
+- step 116: pressed "4: Animal Nutritionist" -> state 41. Heard: 12 short sound(s). Announced: nothing announced
+- step 117: pressed "Change level" -> state 42. Heard: 12 short sound(s). Announced: nothing announced
+- step 118: pressed "1: Cab Driver (you, saves the message)" -> state 42. Heard: 3 short sound(s). Announced: nothing announced
+- step 119: pressed "3: Dog Walker" -> state 42. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT HALT
 - HALT E2 MUTE WORKS  no sound control found. [CITED] WCAG 2.2 SC 1.4.2.
-- HALT E3 MUTE REACHABLE  sound control not in view in state(s) [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]. [CITED] WCAG 1.4.2.
-- WARN E4 SOUND ALONE  step 21 "4: Animal Nutritionist": sound, no visible change, no announcement. [CITED] XAG 104.
-- WARN E4 SOUND ALONE  step 90 "Send to 4, Dog Walker": sound, no visible change, no announcement. [CITED] XAG 104.
-- WARN E5 SIGHT ALONE  4 of 39 state changes carry no sound, vibration or announcement: step 4 "Ready"; step 23 "1: Animal Nutritionist (you,"; step 36 "1: Animal Nutritionist (you,"; step 67 "4: Dog Walker". [CITED] XAG 103.
+- HALT E3 MUTE REACHABLE  sound control not in view in state(s) [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]. [CITED] WCAG 1.4.2.
+- WARN E4 SOUND ALONE  step 17 "Send to 4, Animal Nutritionist": sound, no visible change, no announcement. [CITED] XAG 104.
+- WARN E4 SOUND ALONE  step 32 "Send to 3, Dog Walker": sound, no visible change, no announcement. [CITED] XAG 104.
+- WARN E4 SOUND ALONE  step 33 "Send to 4, Cab Driver": sound, no visible change, no announcement. [CITED] XAG 104.
+- WARN E4 SOUND ALONE  step 71 "3: Cab Driver": sound, no visible change, no announcement. [CITED] XAG 104.
+- WARN E4 SOUND ALONE  step 103 "Send to 1, Cab Driver": sound, no visible change, no announcement. [CITED] XAG 104.
+- WARN E4 SOUND ALONE  step 118 "1: Cab Driver (you, saves the message)": sound, no visible change, no announcement. [CITED] XAG 104.
+- WARN E5 SIGHT ALONE  5 of 42 state changes carry no sound, vibration or announcement: step 4 "Ready"; step 20 "4: Cab Driver"; step 48 "2: Dog Walker"; step 55 "3: Cab Driver"; step 77 "3: Animal Nutritionist". [CITED] XAG 103.

@@ -3,10 +3,10 @@
  "taps": 2,
  "answered": 2,
  "median_first_ms": 60,
- "frames": 343,
+ "frames": 309,
  "p50_ms": 16.7,
  "p95_ms": 16.8,
- "longest_task_ms": 184,
+ "longest_task_ms": 123,
  "halts": [
   "F5 BROKEN_MOTION escaped the page: ellipse at 813,583",
   "F5 BROKEN_MOTION escaped the page: ellipse at 793,530",
@@ -24,13 +24,13 @@
    "control": "button#lite",
    "label": "Mode: Day. Tap for Night.",
    "first_ms": 60,
-   "ambient": 0.0028
+   "ambient": 0.002
   },
   {
    "control": "button#hfOpen",
    "label": "Haiku fridge: 0 of 12 collecte",
    "first_ms": 60,
-   "ambient": 0.0036
+   "ambient": 0.0019
   }
  ]
 }

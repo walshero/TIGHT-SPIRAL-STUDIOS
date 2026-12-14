@@ -3,7 +3,7 @@
  "taps": 1,
  "answered": 1,
  "median_first_ms": 60,
- "frames": 139,
+ "frames": 140,
  "p50_ms": 16.7,
  "p95_ms": 16.7,
  "longest_task_ms": 0,

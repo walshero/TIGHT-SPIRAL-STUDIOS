@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — course-river.html
 
-build course-river.html · md5 88ea8b7e44d8837a21dcc50462221f5a · crawled 2026-12-14T15:53:15+0000 · viewport 400x840
+build course-river.html · md5 88ea8b7e44d8837a21dcc50462221f5a · crawled 2026-12-14T16:15:01+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

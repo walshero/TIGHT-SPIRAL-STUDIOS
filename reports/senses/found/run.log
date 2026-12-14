@@ -15,7 +15,7 @@
 -- feel
   FEEL PROBE  found.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 131  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 132  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./found.html
@@ -24,10 +24,11 @@
        HALT — 3 defect(s):
          CONTRAST [default] h1 "Found" = 1.0:1 on IMAGE/GRADIENT (floor 3.0)
          CONTRAST [prefers-dark] h1 "Found" = 1.0:1 on IMAGE/GRADIENT (floor 3.0)
-       ADAPTIVITY — 5 advisory (not a HALT; OS §3.1 selectable profiles):
+         TOKEN_ROLE --gold is BOTH text and decoration. Light may be dim; text may not. Split it.
+       ADAPTIVITY — 6 advisory (not a HALT; OS §3.1 selectable profiles):
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  found.html  md5 711873c207c6b4757f49aa637ba834c1
-    sighted.md 842 lines · ear.md 648 lines · fingers-states.json: 2760 under-floor targets across 102 states
+    sighted.md 842 lines · ear.md 648 lines · fingers-states.json: 3100 under-floor targets across 102 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/found; they predict, the founder's play grades)
 exit=1

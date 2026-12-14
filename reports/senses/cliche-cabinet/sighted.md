@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — cliche-cabinet.html
 
-build cliche-cabinet.html · md5 e679f8c9d8d61ec0d3eeede32631b0a2 · crawled 2026-12-14T15:53:22+0000 · viewport 400x840
+build cliche-cabinet.html · md5 e679f8c9d8d61ec0d3eeede32631b0a2 · crawled 2026-12-14T16:14:49+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

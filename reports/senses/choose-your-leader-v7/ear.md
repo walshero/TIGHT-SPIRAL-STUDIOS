@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — choose-your-leader-v7.html
 
-build choose-your-leader-v7.html · md5 98c3037f89d83a2e352fd6f0e3c46b77 · crawled 2026-12-14T15:53:23+0000 · viewport 400x840
+build choose-your-leader-v7.html · md5 98c3037f89d83a2e352fd6f0e3c46b77 · crawled 2026-12-14T16:14:56+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

@@ -14,16 +14,19 @@
 -- feel
   FEEL PROBE  reading-lamp.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 139  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 140  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./reading-lamp.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 3 defect(s):
+         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --panel is BOTH text and decoration. Light may be dim; text may not. Split it.
+         ESCAPED_TEXT [default x2.0] h1 "READING LAMP" leaves div by 3px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  reading-lamp.html  md5 14ca3bb58e979a87ebd09480fe8bce10
-    sighted.md 317 lines · ear.md 273 lines · fingers-states.json: 53 under-floor targets across 27 states
+    sighted.md 317 lines · ear.md 273 lines · fingers-states.json: 54 under-floor targets across 27 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/reading-lamp; they predict, the founder's play grades)
 exit=1

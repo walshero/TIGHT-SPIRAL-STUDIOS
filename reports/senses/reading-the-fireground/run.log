@@ -14,7 +14,7 @@
 -- feel
   FEEL PROBE  reading-the-fireground.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 251  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 247  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -25,6 +25,14 @@
 -- eyes
        HALT — 9 defect(s):
          OBSCURED [default] focused a "Skip to content" is more than half hidden under header (SC 2.4.11). Add scroll-padding.
+         TOKEN_ROLE --pick is BOTH text and decoration. Light may be dim; text may not. Split it.
+         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 60px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.ch3 "Under Load" leaves button.casecard by 3px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.cp "A partial building collapse " leaves button.casecard by 21px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.cmeta "Structural collapse · 3 deci" leaves button.casecard by 23px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.ch3 "Reading the Smoke" leaves button.casecard by 23px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.cp "A house fire before flashove" leaves button.casecard by 18px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.cmeta "Fire behavior · 3 decisions" leaves button.casecard by 15px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  reading-the-fireground.html  md5 39a6ab845850fc415d34fb4fe476296f

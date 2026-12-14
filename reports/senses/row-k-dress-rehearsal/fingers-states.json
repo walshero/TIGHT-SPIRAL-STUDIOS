@@ -1,5 +1,5 @@
 {
- "stamp": "build row-k-dress-rehearsal.html \u00b7 md5 f8988d95c7d1cecdc5527dfe78525ae0 \u00b7 crawled 2026-12-14T15:57:53+0000 \u00b7 viewport 400x840",
+ "stamp": "build row-k-dress-rehearsal.html \u00b7 md5 f8988d95c7d1cecdc5527dfe78525ae0 \u00b7 crawled 2026-12-14T16:29:24+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -398,78 +398,39 @@
   },
   {
    "state": 21,
-   "controls_in_view": 5,
+   "controls_in_view": 4,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "HOME",
-     14
-    ],
-    [
-     "BACK",
-     14
-    ],
-    [
-     "ARCADE",
-     14
-    ],
-    [
-     "Sound",
-     150
-    ],
-    [
-     "Dark mode",
-     150
+     "Kevin walks downstage, points ",
+     185
     ]
    ]
   },
   {
    "state": 22,
-   "controls_in_view": 5,
+   "controls_in_view": 4,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "HOME",
-     14
-    ],
-    [
-     "BACK",
-     14
-    ],
-    [
-     "ARCADE",
-     14
-    ],
-    [
-     "Sound",
-     150
-    ],
-    [
-     "Dark mode",
-     150
+     "Kevin walks downstage, points ",
+     185
     ]
    ]
   },
   {
    "state": 23,
-   "controls_in_view": 3,
+   "controls_in_view": 4,
    "under_tap_floor": [],
-   "above_thumb_arc": []
+   "above_thumb_arc": [
+    [
+     "Kevin walks downstage, points ",
+     185
+    ]
+   ]
   },
   {
    "state": 24,
-   "controls_in_view": 3,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 25,
-   "controls_in_view": 3,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 26,
    "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -494,6 +455,39 @@
      150
     ]
    ]
+  },
+  {
+   "state": 25,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "HOME",
+     14
+    ],
+    [
+     "BACK",
+     14
+    ],
+    [
+     "ARCADE",
+     14
+    ],
+    [
+     "Sound",
+     150
+    ],
+    [
+     "Dark mode",
+     150
+    ]
+   ]
+  },
+  {
+   "state": 26,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
   },
   {
    "state": 27,
@@ -509,12 +503,6 @@
   },
   {
    "state": 29,
-   "controls_in_view": 3,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 30,
    "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -541,6 +529,12 @@
    ]
   },
   {
+   "state": 30,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
    "state": 31,
    "controls_in_view": 3,
    "under_tap_floor": [],
@@ -554,9 +548,30 @@
   },
   {
    "state": 33,
-   "controls_in_view": 3,
+   "controls_in_view": 5,
    "under_tap_floor": [],
-   "above_thumb_arc": []
+   "above_thumb_arc": [
+    [
+     "HOME",
+     14
+    ],
+    [
+     "BACK",
+     14
+    ],
+    [
+     "ARCADE",
+     14
+    ],
+    [
+     "Sound",
+     150
+    ],
+    [
+     "Dark mode",
+     150
+    ]
+   ]
   },
   {
    "state": 34,
@@ -566,6 +581,24 @@
   },
   {
    "state": 35,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 36,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 37,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 38,
    "controls_in_view": 6,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -592,34 +625,7 @@
    ]
   },
   {
-   "state": 36,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "HOME",
-     14
-    ],
-    [
-     "BACK",
-     14
-    ],
-    [
-     "ARCADE",
-     14
-    ],
-    [
-     "Sound",
-     150
-    ],
-    [
-     "Dark mode",
-     150
-    ]
-   ]
-  },
-  {
-   "state": 37,
+   "state": 39,
    "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -654,33 +660,32 @@
   "EXTENDED RUN: 6 MORE": 5,
   "Scene 1: THE WINDOW": 6,
   "TO THE STAGE": 7,
-  "Kevin's baseball glove lies on the step ": 8,
-  "Kevin holds up a sign he made in marker:": 9,
+  "Kevin holds up a sign he made in marker:": 8,
+  "Kevin's baseball glove lies on the step ": 9,
   "NEXT": 10,
-  "Kevin feels his stomach drop all the way": 11,
-  "Kevin walks downstage, points at the bro": 13,
-  "Every time Mrs. Doherty turns the ball o": 14,
-  "KEVIN (thinking): Please don't notice th": 20,
-  "KEVIN: That's a nice ball, Mrs. Doherty.": 21,
-  "KEVIN: Okay, I'm going to be honest. It ": 22,
-  "TO THE REVIEW": 23,
-  "Change the prop choice": 24,
-  "BACK TO CURTAIN": 25,
-  "Change the blocking choice": 26,
-  "Change the line choice": 28,
-  "CURTAIN": 36,
-  "RESTAGE": 37,
-  "NEXT SCENE": 72,
-  "Jas wishes, very hard, that she had stuc": 74,
-  "Jas has a sequin cape on, borrowed from ": 75,
-  "Jas wears a sash across her chest that s": 76,
-  "Jas can hear her heartbeat, loud and fas": 84,
-  "A voice on the loudspeaker announces: JA": 85,
-  "The recorder boy squeaks his last note, ": 86,
-  "Jas holds up a card that says DRAMATIC P": 97,
-  "Jas pauses inside her head for what feel": 98,
-  "Ms. Pike says, \u201cJas, you're up.\u201d Jas loo": 100,
-  "Change the costume choice": 106,
-  "Change the pause choice": 120
+  "Kevin walks downstage, points at the bro": 11,
+  "Every time Mrs. Doherty turns the ball o": 12,
+  "Kevin feels his stomach drop all the way": 13,
+  "KEVIN (thinking): Please don't notice th": 21,
+  "KEVIN: That's a nice ball, Mrs. Doherty.": 22,
+  "KEVIN: Okay, I'm going to be honest. It ": 23,
+  "TO THE REVIEW": 24,
+  "Change the prop choice": 25,
+  "BACK TO CURTAIN": 26,
+  "Change the blocking choice": 27,
+  "Change the line choice": 29,
+  "CURTAIN": 37,
+  "RESTAGE": 38,
+  "NEXT SCENE": 73,
+  "Jas wears a sash across her chest that s": 75,
+  "Jas has a sequin cape on, borrowed from ": 76,
+  "Jas wishes, very hard, that she had stuc": 77,
+  "The recorder boy squeaks his last note, ": 85,
+  "Jas can hear her heartbeat, loud and fas": 86,
+  "A voice on the loudspeaker announces: JA": 87,
+  "Jas holds up a card that says DRAMATIC P": 98,
+  "Jas pauses inside her head for what feel": 99,
+  "Ms. Pike says, \u201cJas, you're up.\u201d Jas loo": 101,
+  "Change the costume choice": 107
  }
 }

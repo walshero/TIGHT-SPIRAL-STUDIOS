@@ -13,13 +13,18 @@
 -- feel
   FEEL PROBE  workshop-wall.html
     taps 7  answered 7  median first answer ~60 ms
-    frames 297  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 301  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./workshop-wall.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 5 defect(s):
+         TOKEN_ROLE --accent is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --accent2 is BOTH text and decoration. Light may be dim; text may not. Split it.
+         ESCAPED_TEXT [default x2.0] div.name "Implication" leaves div.head by 12px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] div.name "Compression" leaves div.head by 25px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] div.name "The Unflinching Line" leaves div.head by 14px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  workshop-wall.html  md5 eddf0fb3efbbf7dbcbe72ebb2f8da451

@@ -17,13 +17,16 @@
 -- feel
   FEEL PROBE  choose-your-leader-v7.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 230  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 212  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./choose-your-leader-v7.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 3 defect(s):
+         TOKEN_ROLE --bg is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --teal is BOTH text and decoration. Light may be dim; text may not. Split it.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  choose-your-leader-v7.html  md5 98c3037f89d83a2e352fd6f0e3c46b77

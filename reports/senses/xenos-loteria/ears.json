@@ -2,11 +2,11 @@
  "build": "xenos-loteria.html",
  "md5": "ecc83bbdfbc442e3e09a8aa5b2b94b9c",
  "halt": [
-  "E3 MUTE REACHABLE  sound control not in view in state(s) [5, 6, 8, 10]. [CITED] WCAG 1.4.2."
+  "E3 MUTE REACHABLE  sound control not in view in state(s) [4, 5, 6, 11, 19, 22, 31]. [CITED] WCAG 1.4.2."
  ],
  "warn": [
   "E2 MUTE RESTORE  second press gave -180 dBFS against -43.1 before muting.",
-  "E5 SIGHT ALONE  19 of 26 state changes carry no sound, vibration or announcement: step 0 \"Sit down and play\"; step 4 \"Clue 2. It walks around on t\"; step 27 \"Clue 1. This one wears a uni\"; step 43 \"Row 4, column 1: bridge, on \"; step 44 \"Clue 1. My friend says she s\"; step 48 \"Clue 1. My little sister say\" .... [CITED] XAG 103."
+  "E5 SIGHT ALONE  24 of 36 state changes carry no sound, vibration or announcement: step 0 \"Sit down and play\"; step 4 \"Clue 2. Look underneath, and\"; step 21 \"Row 4, column 1: horse, on t\"; step 25 \"Clue 1. My dad says you can \"; step 31 \"Clue 1. My friend says she s\"; step 34 \"Clue 1. You can find this ne\" .... [CITED] XAG 103."
  ],
  "facts": {
   "mute": {
@@ -19,15 +19,15 @@
    "after_second_press_dbfs": -180
   },
   "channels": {
-   "state_changes": 26,
-   "with_sound": 7,
+   "state_changes": 36,
+   "with_sound": 12,
    "with_vibration": 0,
-   "with_announcement": 0,
-   "sight_only": 19
+   "with_announcement": 2,
+   "sight_only": 24
   },
   "level": {
-   "peak_linear": 0.0975,
-   "rms_max_dbfs": -27.7
+   "peak_linear": 0.1452,
+   "rms_max_dbfs": -25.5
   }
  },
  "verdict": "HALT"

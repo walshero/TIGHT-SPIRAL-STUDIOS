@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — real-cost.html
 
-build real-cost.html · md5 3797fb8c761aa246d3dee11766df51f6 · crawled 2026-12-14T15:57:19+0000 · viewport 400x840
+build real-cost.html · md5 3797fb8c761aa246d3dee11766df51f6 · crawled 2026-12-14T16:19:34+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

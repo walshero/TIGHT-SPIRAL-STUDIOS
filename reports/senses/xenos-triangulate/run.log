@@ -1,6 +1,6 @@
 == STUDIO SENSES  ./xenos-triangulate.html
   SENSES CRAWL  xenos-triangulate.html  md5 abbb2d440b12e89566f8caa23084eaf1
-    states 6 · steps 39 · audio sources 0 · page errors 0 · external requests 0
+    states 5 · steps 34 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-triangulate/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
@@ -8,13 +8,13 @@
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  xenos-triangulate.html  md5 abbb2d440b12e89566f8caa23084eaf1  (39 taps, 6 states)
+  STUDIO FINGERS · PLAY  xenos-triangulate.html  md5 abbb2d440b12e89566f8caa23084eaf1  (34 taps, 5 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  xenos-triangulate.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 441  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 435  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED button#hear "Hear again" sits under img#ruinImg in this state, so a tap cannot reach it
     WARN COVERED button#capBtn "Captions" sits under div.card in this state, so a tap cannot reach it
     WARN COVERED button#slowBtn "Slow ledges" sits under img#ruinImg in this state, so a tap cannot reach it
@@ -37,10 +37,13 @@
          CONTRAST [prefers-dark] p "Clear the board by match" = 3.7:1 on IMAGE/GRADIENT (floor 4.5)
          CONTRAST [prefers-dark] p.keys "Keyboard:" = 1.7:1 (floor 4.5, ground div.card.intro)
          CONTRAST [prefers-dark] p.note "Rebuilt for Tight Spiral" = 1.0:1 on IMAGE/GRADIENT (floor 4.5)
+         TOKEN_ROLE --gold is BOTH text and decoration. Light may be dim; text may not. Split it.
+         ESCAPED_TEXT [default x2.0] h2 "Triangulate" leaves div.card.intro by 34px on the X axis. A word outside its box is a word the reader has to chase.
        ADAPTIVITY — 12 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +2 more
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  xenos-triangulate.html  md5 abbb2d440b12e89566f8caa23084eaf1
-    sighted.md 89 lines · ear.md 86 lines · fingers-states.json: 0 under-floor targets across 6 states
+    sighted.md 77 lines · ear.md 76 lines · fingers-states.json: 0 under-floor targets across 5 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-triangulate; they predict, the founder's play grades)
 exit=1

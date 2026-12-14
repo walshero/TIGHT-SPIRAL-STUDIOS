@@ -1,15 +1,14 @@
 == STUDIO SENSES  ./cliche-hunter.html
   SENSES CRAWL  cliche-hunter.html  md5 bd6d70cb8c4fe8dd11dab5c56a952ab6
-    states 102 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    states 109 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage SHALLOW  5/6 screens reached: s-entry, play, s-form, s-set, s-print  (never reached: s-done)
-    left the build 1x and came back (a link escaped the filter)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-hunter/manifest.json
 -- ears
   STUDIO EARS · LAYER 1  cliche-hunter.html  md5 bd6d70cb8c4fe8dd11dab5c56a952ab6
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  cliche-hunter.html  md5 bd6d70cb8c4fe8dd11dab5c56a952ab6  (120 taps, 102 states)
+  STUDIO FINGERS · PLAY  cliche-hunter.html  md5 bd6d70cb8c4fe8dd11dab5c56a952ab6  (120 taps, 109 states)
   HALT  P2 path in view: 'Take the impression' (s-set -> s-print) needed a scroll
   HALT  P3 shallow: never reached s-done
   VERDICT HALT
@@ -25,10 +24,12 @@
        HALT — 4 defect(s):
          CONTRAST [default] h1 "Cliché Hunter" = 1.0:1 on IMAGE/GRADIENT (floor 3.0)
          CONTRAST [prefers-dark] h1 "Cliché Hunter" = 1.0:1 on IMAGE/GRADIENT (floor 3.0)
+         TOKEN_ROLE --gold is BOTH text and decoration. Light may be dim; text may not. Split it.
+         ESCAPED_TEXT [default x2.0] p.kick "Six poems came back from the" leaves div.stage by 120px on the Y axis. A word outside its box is a word the reader has to chase.
        ADAPTIVITY — 6 advisory (not a HALT; OS §3.1 selectable profiles):
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  cliche-hunter.html  md5 bd6d70cb8c4fe8dd11dab5c56a952ab6
-    sighted.md 842 lines · ear.md 648 lines · fingers-states.json: 0 under-floor targets across 102 states
+    sighted.md 891 lines · ear.md 683 lines · fingers-states.json: 0 under-floor targets across 109 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-hunter; they predict, the founder's play grades)
 exit=1

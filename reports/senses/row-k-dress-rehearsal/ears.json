@@ -3,9 +3,10 @@
  "md5": "f8988d95c7d1cecdc5527dfe78525ae0",
  "halt": [],
  "warn": [
-  "E2 MUTE RESTORE  second press gave -105.4 dBFS against -66.7 before muting.",
+  "E2 MUTE RESTORE  second press gave -180 dBFS against -72.8 before muting.",
   "E4 SOUND ALONE  step 0 \"HOME\": sound, no visible change, no announcement. [CITED] XAG 104.",
-  "E5 SIGHT ALONE  12 of 37 state changes carry no sound, vibration or announcement: step 2 \"Dark mode\"; step 4 \"EXTENDED RUN: 6 MORE\"; step 6 \"TO THE STAGE\"; step 9 \"NEXT\"; step 11 \"Kevin feels his stomach drop\"; step 18 \"NEXT\" .... [CITED] XAG 103."
+  "E5 SIGHT ALONE  12 of 39 state changes carry no sound, vibration or announcement: step 2 \"Dark mode\"; step 4 \"EXTENDED RUN: 6 MORE\"; step 6 \"TO THE STAGE\"; step 9 \"NEXT\"; step 13 \"Kevin feels his stomach drop\"; step 19 \"NEXT\" .... [CITED] XAG 103.",
+  "E7 LEVEL BAND  loudest short-term RMS -37.1 dBFS, outside -36.0..-12.0. [PROXY] unweighted RMS standing in for ASWG-R001 loudness."
  ],
  "facts": {
   "mute": {
@@ -13,20 +14,20 @@
    "control": "Sound",
    "kind": "oneshot",
    "action": "HOME",
-   "before_dbfs": -66.7,
-   "after_press_dbfs": -77.8,
-   "after_second_press_dbfs": -105.4
+   "before_dbfs": -72.8,
+   "after_press_dbfs": -77.4,
+   "after_second_press_dbfs": -180
   },
   "channels": {
-   "state_changes": 37,
+   "state_changes": 39,
    "with_sound": 3,
    "with_vibration": 0,
-   "with_announcement": 22,
+   "with_announcement": 24,
    "sight_only": 12
   },
   "level": {
-   "peak_linear": 0.0978,
-   "rms_max_dbfs": -32.3
+   "peak_linear": 0.1584,
+   "rms_max_dbfs": -37.1
   }
  },
  "verdict": "PASS"

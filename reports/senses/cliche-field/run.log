@@ -14,11 +14,8 @@
 -- feel
   FEEL PROBE  cliche-field.html
     taps 8  answered 8  median first answer ~60 ms
-    frames 436  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 459  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under p.rules in this state, so a tap cannot reach it
-    WARN F1 KEY ArrowLeft held 300 ms changed nothing (keyboard play may be unwired)
-    WARN F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)
-    WARN F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)
     == PASS
 -- top floor
   HALT ./cliche-field.html
@@ -41,6 +38,7 @@
          CLIPPED_TEXT [default] span.h "cliché" is cut off by 131px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
          CLIPPED_TEXT [default] b "Fire" is cut off by 131px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
          CLIPPED_TEXT [default] span.g "living line" is cut off by 87px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
+         ... +40 more
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  cliche-field.html  md5 f31fef6a01542952515881f792a469ff

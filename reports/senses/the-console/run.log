@@ -7,7 +7,7 @@
   STUDIO EARS · LAYER 1  the-console.html  md5 6f95c37addacf0b7035eecfa7c6ed538
   VERDICT  PASS
     WARN  E5 SIGHT ALONE  7 of 22 state changes carry no sound, vibration or announcement: step 0 "Clock in"; step 10 "Continue →"; step 17 "Continue →"; step 24 "Continue →"; step 31 "Continue →"; step 34 "'Seen' receipts" .... [CITED] XAG 103.
-    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Release notifications', 'before_dbfs': -25.5, 'after_press_dbfs': -180, 'after_second_press_dbfs': -25.5}
+    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Release notifications', 'before_dbfs': -25.6, 'after_press_dbfs': -180, 'after_second_press_dbfs': -25.5}
     fact  channels: {'state_changes': 22, 'with_sound': 0, 'with_vibration': 0, 'with_announcement': 15, 'sight_only': 7}
     fact  level: {'peak_linear': 0.172, 'rms_max_dbfs': -25.5}
 -- fingers play
@@ -23,7 +23,7 @@
 -- feel
   FEEL PROBE  the-console.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 68  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 68  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -33,6 +33,7 @@
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 1 defect(s):
+         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 60px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  the-console.html  md5 6f95c37addacf0b7035eecfa7c6ed538

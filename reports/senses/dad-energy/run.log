@@ -14,13 +14,23 @@
 -- feel
   FEEL PROBE  dad-energy.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 165  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 161  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./dad-energy.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 10 defect(s):
+         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --marker is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --paper is BOTH text and decoration. Light may be dim; text may not. Split it.
+         FOCUS [default] button has no visible focus ring
+         IMAGE_FLOOR [default] first screen is 0% image (floor 50). 1 scene element(s): svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
+         ESCAPED_TEXT [default x1.5] h1.arcade-title "DAD" leaves div.arcade by 14px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 36px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] p.arcade-tag "Tight Spiral Studios present" leaves div.arcade by 7px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] h1.arcade-title "DAD" leaves div.arcade by 79px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] button.arcade-start "▶ Press start" leaves div.arcade by 7px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  dad-energy.html  md5 ead27858f8bd17f12c1eaacd21557d1c

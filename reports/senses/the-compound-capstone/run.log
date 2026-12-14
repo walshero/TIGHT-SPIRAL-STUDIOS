@@ -17,13 +17,14 @@
 -- feel
   FEEL PROBE  the-compound-capstone.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 68  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./the-compound-capstone.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       ADAPTIVITY — 12 advisory (not a HALT; OS §3.1 selectable profiles):
+       ADAPTIVITY — 11 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +1 more
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  the-compound-capstone.html  md5 dd5e3dcad90c8d697d35162aadab0392

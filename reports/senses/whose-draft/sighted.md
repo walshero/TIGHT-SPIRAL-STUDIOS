@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — whose-draft.html
 
-build whose-draft.html · md5 f441666545a334123202dfe8ce0eb40c · crawled 2026-12-14T16:03:18+0000 · viewport 400x840
+build whose-draft.html · md5 f441666545a334123202dfe8ce0eb40c · crawled 2026-12-14T16:25:10+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

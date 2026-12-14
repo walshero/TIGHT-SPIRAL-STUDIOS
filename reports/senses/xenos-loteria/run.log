@@ -1,25 +1,25 @@
 == STUDIO SENSES  ./xenos-loteria.html
   SENSES CRAWL  xenos-loteria.html  md5 ecc83bbdfbc442e3e09a8aa5b2b94b9c
-    states 27 · steps 120 · audio sources 28 · page errors 0 · external requests 0
+    states 37 · steps 120 · audio sources 43 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-loteria/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
   STUDIO EARS · LAYER 1  xenos-loteria.html  md5 ecc83bbdfbc442e3e09a8aa5b2b94b9c
   VERDICT  HALT
-    HALT  E3 MUTE REACHABLE  sound control not in view in state(s) [5, 6, 8, 10]. [CITED] WCAG 1.4.2.
+    HALT  E3 MUTE REACHABLE  sound control not in view in state(s) [4, 5, 6, 11, 19, 22, 31]. [CITED] WCAG 1.4.2.
     WARN  E2 MUTE RESTORE  second press gave -180 dBFS against -43.1 before muting.
-    WARN  E5 SIGHT ALONE  19 of 26 state changes carry no sound, vibration or announcement: step 0 "Sit down and play"; step 4 "Clue 2. It walks around on t"; step 27 "Clue 1. This one wears a uni"; step 43 "Row 4, column 1: bridge, on "; step 44 "Clue 1. My friend says she s"; step 48 "Clue 1. My little sister say" .... [CITED] XAG 103.
+    WARN  E5 SIGHT ALONE  24 of 36 state changes carry no sound, vibration or announcement: step 0 "Sit down and play"; step 4 "Clue 2. Look underneath, and"; step 21 "Row 4, column 1: horse, on t"; step 25 "Clue 1. My dad says you can "; step 31 "Clue 1. My friend says she s"; step 34 "Clue 1. You can find this ne" .... [CITED] XAG 103.
     fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Next clue (N)', 'before_dbfs': -43.1, 'after_press_dbfs': -180, 'after_second_press_dbfs': -180}
-    fact  channels: {'state_changes': 26, 'with_sound': 7, 'with_vibration': 0, 'with_announcement': 0, 'sight_only': 19}
-    fact  level: {'peak_linear': 0.0975, 'rms_max_dbfs': -27.7}
+    fact  channels: {'state_changes': 36, 'with_sound': 12, 'with_vibration': 0, 'with_announcement': 2, 'sight_only': 24}
+    fact  level: {'peak_linear': 0.1452, 'rms_max_dbfs': -25.5}
 -- fingers play
-  STUDIO FINGERS · PLAY  xenos-loteria.html  md5 ecc83bbdfbc442e3e09a8aa5b2b94b9c  (120 taps, 27 states)
+  STUDIO FINGERS · PLAY  xenos-loteria.html  md5 ecc83bbdfbc442e3e09a8aa5b2b94b9c  (120 taps, 37 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  xenos-loteria.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 976  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 979  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap summary: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -57,10 +57,12 @@
          CONTRAST [default] a "Mulberry Symbols" = 1.2:1 (floor 4.5, ground body)
          CONTRAST [prefers-dark] p.credit "Pictures:" = 1.3:1 (floor 4.5, ground body)
          CONTRAST [prefers-dark] a "Mulberry Symbols" = 1.2:1 (floor 4.5, ground body)
+         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --yellow is BOTH text and decoration. Light may be dim; text may not. Split it.
        ADAPTIVITY — 8 advisory (not a HALT; OS §3.1 selectable profiles):
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  xenos-loteria.html  md5 ecc83bbdfbc442e3e09a8aa5b2b94b9c
-    sighted.md 317 lines · ear.md 276 lines · fingers-states.json: 0 under-floor targets across 27 states
+    sighted.md 387 lines · ear.md 326 lines · fingers-states.json: 0 under-floor targets across 37 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-loteria; they predict, the founder's play grades)
 exit=1

@@ -14,14 +14,18 @@
 -- feel
   FEEL PROBE  sandbags.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 187  p50 16.7 ms  p95 16.8 ms  longest task 95 ms
+    frames 189  p50 16.7 ms  p95 16.8 ms  longest task 97 ms
     == PASS
 -- top floor
   PASS ./sandbags.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 3 defect(s):
+         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --stamp is BOTH text and decoration. Light may be dim; text may not. Split it.
+         ESCAPED_TEXT [default x2.0] p "Sandbags, a Tight Spiral Stu" leaves div.foot by 29px on the X axis. A word outside its box is a word the reader has to chase.
        ADAPTIVITY — 26 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +16 more
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  sandbags.html  md5 f459aa0f522cde888618a6c1cc9a203a

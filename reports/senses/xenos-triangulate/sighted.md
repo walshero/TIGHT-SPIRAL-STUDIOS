@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — xenos-triangulate.html
 
-build xenos-triangulate.html · md5 abbb2d440b12e89566f8caa23084eaf1 · crawled 2026-12-14T16:10:33+0000 · viewport 400x840
+build xenos-triangulate.html · md5 abbb2d440b12e89566f8caa23084eaf1 · crawled 2026-12-14T16:26:24+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -37,14 +37,7 @@ screenshot: states/04.png
 headings: ['Triangulate']
 controls in view: ['Hear again', 'Captions', 'Slow ledges', 'Triangulate board']
 visible text (first 600 chars):
-> Triangulate / Time 9:57 / Score 0 / Cleared 0% / Hear again / Captions / Slow ledges / Turn your phone sideways for a bigger board. /  / Rebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.
-
-## State 5  (reached by: step 21: Captions)
-screenshot: states/05.png
-headings: ['Triangulate']
-controls in view: ['Hear again', 'Captions', 'Slow ledges', 'Triangulate board']
-visible text (first 600 chars):
-> Triangulate / Time 9:50 / Score 0 / Cleared 0% / Hear again / Captions / Slow ledges / Turn your phone sideways for a bigger board. / to make your body long to loosen your muscles /  / Rebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.
+> Triangulate / Time 9:58 / Score 0 / Cleared 0% / Hear again / Captions / Slow ledges / Turn your phone sideways for a bigger board. /  / Rebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.
 
 ## Steps (what was tapped, where it led)
 
@@ -61,29 +54,24 @@ visible text (first 600 chars):
 - step 10: tap "Captions" at y=151 -> state 3 (new) — screen text did not change
 - step 11: tap "Slow ledges" at y=151 -> state 4 (new)
 - step 12: tap "Triangulate board" at y=282 -> state 4
-- step 13: tap "Hear again" at y=98 -> state 4 — screen text did not change
+- step 13: tap "Hear again" at y=98 -> state 4
 - step 14: tap "Slow ledges" at y=151 -> state 3
-- step 15: tap "Triangulate board" at y=282 -> state 3
-- step 16: tap "Slow ledges" at y=151 -> state 4 — screen text did not change
-- step 17: tap "Triangulate board" at y=282 -> state 4
-- step 18: tap "Triangulate board" at y=282 -> state 4
-- step 19: tap "Triangulate board" at y=282 -> state 4
-- step 20: tap "Triangulate board" at y=282 -> state 4 — screen text did not change
-- step 21: tap "Captions" at y=151 -> state 5 (new)
-- step 22: tap "Hear again" at y=98 -> state 5
-- step 23: tap "Captions" at y=151 -> state 4
-- step 24: tap "Hear again" at y=98 -> state 4
-- step 25: tap "Captions" at y=151 -> state 5
-- step 26: tap "Slow ledges" at y=151 -> state 2
-- step 27: tap "Hear again" at y=98 -> state 2
-- step 28: tap "Captions" at y=151 -> state 3 — screen text did not change
-- step 29: tap "Slow ledges" at y=151 -> state 4
-- step 30: tap "Hear again" at y=98 -> state 4
-- step 31: tap "Slow ledges" at y=151 -> state 3 — screen text did not change
-- step 32: tap "Hear again" at y=98 -> state 3
-- step 33: tap "Triangulate board" at y=282 -> state 3
-- step 34: tap "Hear again" at y=98 -> state 3
-- step 35: tap "Triangulate board" at y=282 -> state 3 — screen text did not change
-- step 36: tap "Hear again" at y=98 -> state 3
-- step 37: tap "Hear again" at y=98 -> state 3
-- step 38: tap "Hear again" at y=98 -> state 3 — screen text did not change
+- step 15: tap "Triangulate board" at y=282 -> state 3 — screen text did not change
+- step 16: tap "Hear again" at y=98 -> state 3
+- step 17: tap "Slow ledges" at y=151 -> state 4
+- step 18: tap "Hear again" at y=98 -> state 4 — screen text did not change
+- step 19: tap "Slow ledges" at y=151 -> state 3
+- step 20: tap "Slow ledges" at y=151 -> state 4
+- step 21: tap "Slow ledges" at y=151 -> state 3 — screen text did not change
+- step 22: tap "Captions" at y=151 -> state 2
+- step 23: tap "Captions" at y=151 -> state 3
+- step 24: tap "Triangulate board" at y=282 -> state 3 — screen text did not change
+- step 25: tap "Captions" at y=151 -> state 2
+- step 26: tap "Hear again" at y=98 -> state 2
+- step 27: tap "Captions" at y=151 -> state 3 — screen text did not change
+- step 28: tap "Hear again" at y=98 -> state 3
+- step 29: tap "Hear again" at y=98 -> state 3
+- step 30: tap "Slow ledges" at y=151 -> state 4 — screen text did not change
+- step 31: tap "Hear again" at y=98 -> state 4
+- step 32: tap "Hear again" at y=98 -> state 4
+- step 33: tap "Hear again" at y=98 -> state 4 — screen text did not change

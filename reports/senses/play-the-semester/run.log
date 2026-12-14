@@ -31,6 +31,14 @@
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 8 defect(s):
+         TOKEN_ROLE --accent-strong is BOTH text and decoration. Light may be dim; text may not. Split it.
+         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 40px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.nm "Creative Nonfiction" leaves button.stn by 21px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.ds "The true thing, told with cr" leaves button.stn by 47px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.ds "Where I'm From, then free ve" leaves button.stn by 39px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.ds "Tension on a small stage. A " leaves button.stn by 14px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.nm "Flash Fiction" leaves button.stn.here by 9px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.ds "The whole story in one breat" leaves button.stn.here by 13px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  play-the-semester.html  md5 10bf819fec3781b28362934d9bddf3bc

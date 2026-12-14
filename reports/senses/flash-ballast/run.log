@@ -14,13 +14,15 @@
 -- feel
   FEEL PROBE  flash-ballast.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./flash-ballast.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 2 defect(s):
+         TOKEN_ROLE --accent-strong is BOTH text and decoration. Light may be dim; text may not. Split it.
+         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 40px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  flash-ballast.html  md5 d4435e6fdc6c412c44b0ea58b2c663c1

@@ -14,7 +14,7 @@
 -- feel
   FEEL PROBE  update-the-model.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 728  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 725  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap input#c0-prior: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -39,6 +39,11 @@
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 5 defect(s):
+         TOKEN_ROLE --cool-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --warn-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
+         FOCUS [default] button.btn has no visible focus ring
+         IMAGE_FLOOR [default] first screen is 3% image (floor 50). 2 scene element(s): svg, svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  update-the-model.html  md5 2fa87c2ee20eb54d08fbe495735eb5eb

@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — fys_fys-treasure-trove.html
 
-build fys_fys-treasure-trove.html · md5 3bc2ce261f1220bb7ebbafdc2758b3ab · crawled 2026-12-14T15:56:08+0000 · viewport 400x840
+build fys_fys-treasure-trove.html · md5 3bc2ce261f1220bb7ebbafdc2758b3ab · crawled 2026-12-14T16:30:13+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

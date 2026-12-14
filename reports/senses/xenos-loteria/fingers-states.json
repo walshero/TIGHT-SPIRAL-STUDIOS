@@ -1,5 +1,5 @@
 {
- "stamp": "build xenos-loteria.html \u00b7 md5 ecc83bbdfbc442e3e09a8aa5b2b94b9c \u00b7 crawled 2026-12-14T16:03:33+0000 \u00b7 viewport 400x840",
+ "stamp": "build xenos-loteria.html \u00b7 md5 ecc83bbdfbc442e3e09a8aa5b2b94b9c \u00b7 crawled 2026-12-14T16:26:01+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -24,11 +24,11 @@
    "above_thumb_arc": [
     [
      "Sound on",
-     42
+     20
     ],
     [
-     "Clue 1. This can leave the gro",
-     261
+     "Clue 1. Watch closely: this on",
+     239
     ]
    ]
   },
@@ -39,11 +39,11 @@
    "above_thumb_arc": [
     [
      "Sound on",
-     42
+     20
     ],
     [
-     "Clue 1. This can leave the gro",
-     261
+     "Clue 1. Watch closely: this on",
+     239
     ]
    ]
   },
@@ -54,110 +54,86 @@
    "above_thumb_arc": [
     [
      "Sound on",
-     42
+     20
     ],
     [
-     "Clue 1. This can leave the gro",
-     261
+     "Clue 1. Watch closely: this on",
+     239
     ]
    ]
   },
   {
    "state": 4,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     42
-    ],
-    [
-     "Clue 1. You can find dozens of",
-     261
-    ]
-   ]
-  },
-  {
-   "state": 5,
    "controls_in_view": 18,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Hear again (R)",
-     74
+     102
     ],
     [
      "Next clue (N)",
-     74
-    ],
-    [
-     "Row 1, column 1: bicycle, on t",
-     277
-    ],
-    [
-     "Row 1, column 2: tractor",
-     277
-    ],
-    [
-     "Row 1, column 3: airplane",
-     277
-    ],
-    [
-     "Row 1, column 4: duck, on the ",
-     277
+     102
     ]
    ]
   },
   {
-   "state": 6,
+   "state": 5,
    "controls_in_view": 20,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Hear again (R)",
-     52
+     80
     ],
     [
      "Next clue (N)",
-     52
+     80
     ],
     [
      "Use card (C)",
-     266
+     294
     ]
    ]
   },
   {
-   "state": 7,
-   "controls_in_view": 6,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     88
-    ],
-    [
-     "Clue 1. This one wears a unifo",
-     307
-    ]
-   ]
-  },
-  {
-   "state": 8,
+   "state": 6,
    "controls_in_view": 19,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Hear again (R)",
-     87
+     80
     ],
     [
      "Next clue (N)",
-     87
+     80
     ],
     [
      "Use card (C)",
-     301
+     294
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
     ]
    ]
   },
@@ -174,6 +150,21 @@
   },
   {
    "state": 10,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
+    ],
+    [
+     "Clue 1. You can find this near",
+     307
+    ]
+   ]
+  },
+  {
+   "state": 11,
    "controls_in_view": 17,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -182,63 +173,52 @@
      -16
     ],
     [
-     "Row 1, column 1: bicycle, on t",
-     81
+     "Row 1, column 1: cafe, on the ",
+     80
     ],
     [
-     "Row 1, column 2: tractor",
-     81
+     "Row 1, column 2: monkey",
+     80
     ],
     [
-     "Row 1, column 3: airplane",
-     81
+     "Row 1, column 3: pilot, bean p",
+     80
     ],
     [
-     "Row 1, column 4: duck, on the ",
-     81
+     "Row 1, column 4: canoe, on the",
+     80
     ],
     [
-     "Row 2, column 1: canoe",
+     "Row 2, column 1: bicycle",
      179
     ],
     [
-     "Row 2, column 2: taxi cab, on ",
+     "Row 2, column 2: plumber, on t",
      179
     ],
     [
-     "Row 2, column 3: pilot, on the",
+     "Row 2, column 3: bridge, on th",
      179
     ],
     [
-     "Row 2, column 4: plumber",
+     "Row 2, column 4: skateboarder",
      179
     ],
     [
-     "Row 3, column 1: skateboarder",
+     "Row 3, column 1: tractor",
      277
     ],
     [
-     "Row 3, column 2: fisherman, on",
+     "Row 3, column 2: chef, on the ",
      277
     ],
     [
-     "Row 3, column 3: farmer, on th",
+     "Row 3, column 3: airplane, on ",
      277
     ],
     [
-     "Row 3, column 4: cafe",
+     "Row 3, column 4: fisherman",
      277
-    ]
-   ]
-  },
-  {
-   "state": 11,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     88
     ]
    ]
   },
@@ -250,6 +230,10 @@
     [
      "Sound on",
      88
+    ],
+    [
+     "Clue 1. To get inside, you ope",
+     307
     ]
    ]
   },
@@ -263,38 +247,30 @@
      88
     ],
     [
-     "Clue 1. This one wears a unifo",
+     "Clue 1. My sister says it stan",
      307
     ]
    ]
   },
   {
    "state": 14,
-   "controls_in_view": 6,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     88
-    ],
-    [
-     "Clue 1. This one wears a unifo",
-     307
-    ]
-   ]
-  },
-  {
-   "state": 15,
    "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Sound on",
      88
-    ],
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
     [
-     "Clue 1. This one has two legs.",
-     307
+     "Sound on",
+     88
     ]
    ]
   },
@@ -306,6 +282,10 @@
     [
      "Sound on",
      88
+    ],
+    [
+     "Clue 1. This gets you somewher",
+     307
     ]
    ]
   },
@@ -317,6 +297,10 @@
     [
      "Sound on",
      88
+    ],
+    [
+     "Clue 1. This one wears a unifo",
+     307
     ]
    ]
   },
@@ -333,12 +317,20 @@
   },
   {
    "state": 19,
-   "controls_in_view": 5,
+   "controls_in_view": 19,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Sound on",
-     88
+     "Hear again (R)",
+     64
+    ],
+    [
+     "Next clue (N)",
+     64
+    ],
+    [
+     "Use card (C)",
+     278
     ]
    ]
   },
@@ -361,25 +353,65 @@
     [
      "Sound on",
      88
-    ],
-    [
-     "Clue 1. This one uses tools.",
-     307
     ]
    ]
   },
   {
    "state": 22,
-   "controls_in_view": 6,
+   "controls_in_view": 17,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Sound on",
-     88
+     "Use card (C)",
+     -16
     ],
     [
-     "Clue 1. This one uses tools.",
-     307
+     "Row 1, column 1: cafe, on the ",
+     80
+    ],
+    [
+     "Row 1, column 2: monkey",
+     80
+    ],
+    [
+     "Row 1, column 3: pilot",
+     80
+    ],
+    [
+     "Row 1, column 4: canoe, on the",
+     80
+    ],
+    [
+     "Row 2, column 1: bicycle",
+     179
+    ],
+    [
+     "Row 2, column 2: plumber, on t",
+     179
+    ],
+    [
+     "Row 2, column 3: bridge, on th",
+     179
+    ],
+    [
+     "Row 2, column 4: skateboarder",
+     179
+    ],
+    [
+     "Row 3, column 1: tractor",
+     277
+    ],
+    [
+     "Row 3, column 2: chef, on the ",
+     277
+    ],
+    [
+     "Row 3, column 3: airplane, on ",
+     277
+    ],
+    [
+     "Row 3, column 4: fisherman",
+     277
     ]
    ]
   },
@@ -400,23 +432,31 @@
   },
   {
    "state": 24,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
+    ],
+    [
+     "Clue 1. This helps give us foo",
+     307
+    ]
+   ]
+  },
+  {
+   "state": 25,
    "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Sound on",
      88
-    ]
-   ]
-  },
-  {
-   "state": 25,
-   "controls_in_view": 4,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
+    ],
     [
-     "Sound on",
-     88
+     "Clue 1. It walks around on two",
+     307
     ]
    ]
   },
@@ -430,52 +470,194 @@
      88
     ]
    ]
+  },
+  {
+   "state": 27,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
+    ],
+    [
+     "Clue 1. You can sit here.",
+     307
+    ]
+   ]
+  },
+  {
+   "state": 28,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
+    ],
+    [
+     "Clue 1. This has doors.",
+     307
+    ]
+   ]
+  },
+  {
+   "state": 29,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
+    ],
+    [
+     "Clue 1. This has doors.",
+     307
+    ]
+   ]
+  },
+  {
+   "state": 30,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
+    ]
+   ]
+  },
+  {
+   "state": 31,
+   "controls_in_view": 20,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Hear again (R)",
+     64
+    ],
+    [
+     "Next clue (N)",
+     64
+    ],
+    [
+     "Use card (C)",
+     278
+    ]
+   ]
+  },
+  {
+   "state": 32,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
+    ]
+   ]
+  },
+  {
+   "state": 33,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
+    ]
+   ]
+  },
+  {
+   "state": 34,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
+    ],
+    [
+     "Clue 1. This can leave the gro",
+     307
+    ]
+   ]
+  },
+  {
+   "state": 35,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
+    ]
+   ]
+  },
+  {
+   "state": 36,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     88
+    ]
+   ]
   }
  ],
  "taps_to_first_press_of": {
   "Sit down and play": 1,
-  "Clue 1. This can leave the ground.": 2,
+  "Clue 1. Watch closely: this one goes up ": 2,
   "Hear again (R)": 3,
   "Next clue (N)": 4,
-  "Clue 2. It walks around on two legs.": 5,
-  "Clue 3. This one uses tools.": 6,
-  "Clue 4. It loves bananas and swings from": 7,
-  "Row 1, column 1: bicycle, on the X": 8,
-  "Row 1, column 2: tractor": 9,
-  "Row 1, column 3: airplane": 10,
-  "Row 1, column 4: duck, on the X": 11,
-  "Clue 1. You can find dozens of people he": 12,
-  "Row 2, column 1: canoe": 13,
-  "Row 2, column 2: taxi cab, on the X": 14,
-  "Row 2, column 3: pilot, on the X": 15,
-  "Use card (C)": 16,
-  "Row 2, column 3: pilot, on the X, bean p": 17,
-  "Row 2, column 4: plumber": 18,
-  "Row 3, column 1: skateboarder": 19,
-  "Row 3, column 2: fisherman, on the X": 20,
-  "Row 3, column 3: farmer, on the X": 21,
-  "Row 3, column 4: cafe": 22,
-  "Row 4, column 1: bridge, on the X": 23,
-  "Row 4, column 2: monkey": 24,
-  "Row 4, column 3: chef": 25,
-  "Row 4, column 4: horse, on the X": 26,
-  "Next picture": 27,
-  "Clue 1. This one wears a uniform.": 28,
-  "Clue 1. My friend says she saw a big cro": 45,
-  "Clue 1. My little sister says it walks o": 49,
-  "Clue 1. My aunt says she always sees thi": 53,
-  "Clue 2. You would see this one working w": 62,
-  "Clue 1. This one has two legs.": 66,
-  "Clue 1. My grandmother says there is a g": 73,
-  "Clue 1. If you need to travel, this can ": 77,
-  "Clue 1. Look out at a city street, and y": 81,
-  "Clue 1. My brother says it rolls along o": 85,
-  "Clue 1. When you get tired, you can sit ": 90,
-  "Clue 1. This one uses tools.": 94,
-  "Clue 2. At work, this one wears a unifor": 99,
-  "Clue 1. This helps give us food.": 105,
-  "Clue 1. My mom says you go in and out th": 110,
-  "Clue 1. My cousin Freddy says that this ": 115,
+  "Clue 2. Look underneath, and you will se": 5,
+  "Clue 3. You can see this on the street.": 6,
+  "Clue 4. This person rides a board with f": 7,
+  "Row 1, column 1: cafe, on the X": 8,
+  "Row 1, column 2: monkey": 9,
+  "Row 1, column 3: pilot": 10,
+  "Use card (C)": 11,
+  "Row 1, column 3: pilot, bean placed": 12,
+  "Row 1, column 4: canoe, on the X": 13,
+  "Row 2, column 1: bicycle": 14,
+  "Row 2, column 2: plumber, on the X": 15,
+  "Row 2, column 3: bridge, on the X": 16,
+  "Row 2, column 4: skateboarder": 17,
+  "Row 3, column 1: tractor": 18,
+  "Row 3, column 2: chef, on the X": 19,
+  "Row 3, column 3: airplane, on the X": 20,
+  "Row 3, column 4: fisherman": 21,
+  "Row 4, column 1: horse, on the X": 22,
+  "Row 4, column 2: duck": 23,
+  "Row 4, column 3: farmer": 24,
+  "Row 4, column 4: taxi cab, on the X": 25,
+  "Clue 1. My dad says you can spot this pe": 26,
+  "Clue 2. You would see this one working w": 29,
+  "Clue 1. My friend says she saw a big cro": 32,
+  "Clue 1. You can find this near water.": 35,
+  "Clue 1. To get inside, you open a door.": 38,
+  "Clue 1. My sister says it stands on two ": 41,
+  "Clue 1. If you need to travel, this can ": 44,
+  "Clue 2. This has wheels.": 46,
+  "Clue 1. This gets you somewhere.": 49,
+  "Clue 1. This one wears a uniform.": 53,
+  "Clue 1. You would see this one working w": 58,
+  "Clue 1. My grandmother says there is a g": 61,
+  "Clue 1. Count the legs: there are more t": 64,
+  "Clue 1. This helps give us food.": 68,
+  "Clue 2. My aunt says she always sees thi": 73,
+  "Clue 1. It walks around on two legs.": 75,
+  "Clue 1. Lots and lots of people can fit ": 80,
+  "Clue 1. You can sit here.": 85,
+  "Clue 1. This has doors.": 91,
+  "Clue 2. When you get tired, you can sit ": 94,
+  "Clue 1. Take a trip to the countryside, ": 98,
+  "Next picture": 100,
+  "Clue 1. My uncle says this is how a lot ": 104,
+  "Clue 2. My dad says you can spot this pe": 109,
+  "Clue 1. This can leave the ground.": 113,
+  "Clue 1. Go down to the lake or the river": 116,
   "Clue 1. My grandfather says he saw this ": 120
  }
 }

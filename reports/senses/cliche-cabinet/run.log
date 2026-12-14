@@ -14,7 +14,7 @@
 -- feel
   FEEL PROBE  cliche-cabinet.html
     taps 0  answered 0  median first answer ~None ms
-    frames 174  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 173  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN COVERED a "1
   Cliché Field
   AFTER ASTEROIDS" sits under div.rotate in this state, so a tap cannot reach it
@@ -35,6 +35,8 @@
   TOP FLOOR: 0 pass, 1 halt, 0 retired (skipped)
 -- eyes
        HALT — 2 defect(s):
+         ESCAPED_TEXT [default x1.5] div.studio "Tight Spiral Studios" leaves div.marquee by 24px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] div.studio "Tight Spiral Studios" leaves div.marquee by 89px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  cliche-cabinet.html  md5 e679f8c9d8d61ec0d3eeede32631b0a2

@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — how-an-idea-travels.html
 
-build how-an-idea-travels.html · md5 50e637227625a2986d25a6e1e9b2ca0a · crawled 2026-12-14T15:55:40+0000 · viewport 400x840
+build how-an-idea-travels.html · md5 50e637227625a2986d25a6e1e9b2ca0a · crawled 2026-12-14T16:17:28+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

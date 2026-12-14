@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — table-four.html
 
-build table-four.html · md5 1ddab6755c71e07670f74385e324fdb3 · crawled 2026-12-14T15:59:31+0000 · viewport 400x840
+build table-four.html · md5 1ddab6755c71e07670f74385e324fdb3 · crawled 2026-12-14T16:21:23+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

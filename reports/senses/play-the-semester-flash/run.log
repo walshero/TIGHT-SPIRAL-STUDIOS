@@ -25,6 +25,7 @@
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 1 defect(s):
+         TOKEN_ROLE --accent2 is BOTH text and decoration. Light may be dim; text may not. Split it.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  play-the-semester-flash.html  md5 f3a60938c59c1c73ada26512f2fab350

@@ -14,13 +14,17 @@
 -- feel
   FEEL PROBE  cliche-cowpaths.html
     taps 0  answered 0  median first answer ~None ms
-    frames 104  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 103  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./cliche-cowpaths.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
        HALT — 4 defect(s):
+         TOKEN_ROLE --accent-strong is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --amber-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
+         ESCAPED_TEXT [default x1.5] div.studio "Tight Spiral Studios" leaves div.marquee by 47px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] div.studio "Tight Spiral Studios" leaves div.marquee by 112px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  cliche-cowpaths.html  md5 6d1af3c3cae07bac5f0d12907b13e7f4
