@@ -1,0 +1,93 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
+== STUDIO SENSES  ./review-confluence-v49.html
+  SENSES CRAWL  review-confluence-v49.html  md5 caca253dc0257de783ca49597f57b26b
+    states 17 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-confluence-v49/manifest.json
+  (no .screen census: single-scene build, coverage not judged)
+-- ears
+  STUDIO EARS · LAYER 1  review-confluence-v49.html  md5 caca253dc0257de783ca49597f57b26b
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-confluence-v49.html  md5 caca253dc0257de783ca49597f57b26b  (120 taps, 17 states)
+  WARN  P3 single-scene build: no .screen census, coverage not judged
+  VERDICT PASS
+-- feel
+  FEEL PROBE  review-confluence-v49.html
+    taps 7  answered 7  median first answer ~60 ms
+    frames 1588  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button#splashNext: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN COVERED button#splashFab "Tour" sits under circle#cr4 in this state, so a tap cannot reach it
+    WARN COVERED button#a11yBtn "Accessibility" sits under circle#cr4 in this state, so a tap cannot reach it
+    WARN COVERED button#rnavBtn "Navigate" sits under circle#cr5 in this state, so a tap cannot reach it
+    WARN COVERED button#calibBtn "Calibration" sits under circle#cr4 in this state, so a tap cannot reach it
+    == PASS
+-- top floor
+  HALT ./review-confluence-v49.html
+    HALT T1 iphone: 4 buried text: mh-eyebrow "MassBay Community College · English Depa" under splash-overlay open; mh-name "Confluence Calibration: An Assessment Hu" under splash-overlay open
+    HALT T2 iphone: the page opens on 349 px of nothing
+    HALT T1 iphone-se: 4 buried text: mh-eyebrow "MassBay Community College · English Depa" under splash-overlay open; mh-name "Confluence Calibration: An Assessment Hu" under splash-overlay open
+    HALT T2 iphone-se: the page opens on 241 px of nothing
+  TOP FLOOR: 0 pass, 1 halt, 0 retired (skipped)
+-- eyes
+       HALT — 162 defect(s):
+         EMOJI in rendered text: "☰"
+         CONTRAST [default] p.splash-eyebrow "What Confluence is" = 3.9:1 (floor 4.5, ground div.splash-card)
+         CONTRAST [default] span "Tour" = 4.2:1 (floor 4.5, ground button.splash-fab)
+         CONTRAST [default] span.mh-eyebrow "MassBay Community Colleg" = 3.8:1 (floor 4.5, ground header.mh)
+         CONTRAST [default] div.circles-kicker "MassBay Community Colleg" = 3.0:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [default] p.circles-sub "Click any ring to explor" = 2.9:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [default] textpath "COMMUNITY · lumière · PU" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [default] textpath "CIVIC VOICE · AWARDS · A" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [default] textpath "GRADUATION COMPETENCIES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [default] textpath "INSTITUTIONAL OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [default] textpath "PROGRAM PLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [default] textpath "5 OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [default] textpath "COURSE SLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [default] textpath "EN101 → ESL" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         ... +148 more
+         NONTEXT_GHOST [default] circle.gap-arc.dir-cw.a5 in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
+         NONTEXT_GHOST [default] circle.gap-arc.dir-ccw.a4 in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
+         NONTEXT_GHOST [default] circle.gap-arc.dir-cw.a3 in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
+         NONTEXT_GHOST [default] circle.gap-arc.dir-ccw.a2 in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
+         NONTEXT_GHOST [default] circle.gap-arc.dir-cw.a1 in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
+         NONTEXT_GHOST [default] path.trib in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
+         NONTEXT_GHOST [default] circle in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
+         NONTEXT_GHOST [default] circle.mote.m3 in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
+       ADAPTIVITY — 80 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +70 more
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  review-confluence-v49.html  md5 caca253dc0257de783ca49597f57b26b
+    sighted.md 247 lines · ear.md 223 lines · fingers-states.json: 135 under-floor targets across 17 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-confluence-v49; they predict, the founder's play grades)
+exit=1

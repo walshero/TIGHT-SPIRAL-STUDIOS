@@ -1,0 +1,1436 @@
+{
+ "stamp": "build review-confluence-v49.html \u00b7 md5 caca253dc0257de783ca49597f57b26b \u00b7 crawled 2026-12-14T23:16:07+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 45,
+   "under_tap_floor": [
+    [
+     "Go to stop 1 of 7",
+     14,
+     14
+    ],
+    [
+     "Go to stop 2 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 3 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 4 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 5 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 6 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 7 of 7",
+     11,
+     11
+    ],
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ],
+    [
+     "Collapse the Overview ring to ",
+     40,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Skip tour",
+     87
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ],
+    [
+     "Collapse the Overview ring to ",
+     296
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 36,
+   "under_tap_floor": [
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ],
+    [
+     "Collapse the Overview ring to ",
+     40,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ],
+    [
+     "Collapse the Overview ring to ",
+     296
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 29,
+   "under_tap_floor": [
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 29,
+   "under_tap_floor": [
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 38,
+   "under_tap_floor": [
+    [
+     "Go to stop 1 of 7",
+     14,
+     14
+    ],
+    [
+     "Go to stop 2 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 3 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 4 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 5 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 6 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 7 of 7",
+     11,
+     11
+    ],
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Skip tour",
+     87
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 32,
+   "under_tap_floor": [
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ],
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 32,
+   "under_tap_floor": [
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 31,
+   "under_tap_floor": [
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 28,
+   "under_tap_floor": [
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 38,
+   "under_tap_floor": [
+    [
+     "Go to stop 1 of 7",
+     14,
+     14
+    ],
+    [
+     "Go to stop 2 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 3 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 4 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 5 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 6 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 7 of 7",
+     11,
+     11
+    ],
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Skip tour",
+     87
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 39,
+   "under_tap_floor": [
+    [
+     "Go to stop 1 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 2 of 7",
+     14,
+     14
+    ],
+    [
+     "Go to stop 3 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 4 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 5 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 6 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 7 of 7",
+     11,
+     11
+    ],
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Skip tour",
+     73
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 39,
+   "under_tap_floor": [
+    [
+     "Go to stop 1 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 2 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 3 of 7",
+     14,
+     14
+    ],
+    [
+     "Go to stop 4 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 5 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 6 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 7 of 7",
+     11,
+     11
+    ],
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Skip tour",
+     73
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 39,
+   "under_tap_floor": [
+    [
+     "Go to stop 1 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 2 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 3 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 4 of 7",
+     14,
+     14
+    ],
+    [
+     "Go to stop 5 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 6 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 7 of 7",
+     11,
+     11
+    ],
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Skip tour",
+     57
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 39,
+   "under_tap_floor": [
+    [
+     "Go to stop 1 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 2 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 3 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 4 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 5 of 7",
+     14,
+     14
+    ],
+    [
+     "Go to stop 6 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 7 of 7",
+     11,
+     11
+    ],
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Skip tour",
+     57
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 39,
+   "under_tap_floor": [
+    [
+     "Go to stop 1 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 2 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 3 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 4 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 5 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 6 of 7",
+     14,
+     14
+    ],
+    [
+     "Go to stop 7 of 7",
+     11,
+     11
+    ],
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Skip tour",
+     57
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 39,
+   "under_tap_floor": [
+    [
+     "Go to stop 1 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 2 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 3 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 4 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 5 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 6 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 7 of 7",
+     14,
+     14
+    ],
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Skip tour",
+     57
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 39,
+   "under_tap_floor": [
+    [
+     "Go to stop 1 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 2 of 7",
+     14,
+     14
+    ],
+    [
+     "Go to stop 3 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 4 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 5 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 6 of 7",
+     11,
+     11
+    ],
+    [
+     "Go to stop 7 of 7",
+     11,
+     11
+    ],
+    [
+     "Core runs offline; one optiona",
+     160,
+     31
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     183,
+     31
+    ],
+    [
+     "Your name",
+     160,
+     40
+    ],
+    [
+     "Your course",
+     177,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Skip tour",
+     73
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     123
+    ],
+    [
+     "Open navigation menu",
+     61
+    ],
+    [
+     "Overview",
+     169
+    ],
+    [
+     "Why Assessment",
+     217
+    ],
+    [
+     "Student View",
+     265
+    ],
+    [
+     "Your name",
+     178
+    ],
+    [
+     "Your course",
+     233
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Open navigation menu": 1,
+  "Core runs offline; one optional feature ": 2,
+  "Pre-release prototype. Open full note in": 3,
+  "Overview": 4,
+  "Why Assessment": 5,
+  "Student View": 6,
+  "Course Map": 7,
+  "Program Review": 8,
+  "Outcomes Irrigation": 9,
+  "Assessment Guide": 10,
+  "Submit Sample": 11,
+  "Norming": 12,
+  "Coordinator": 13,
+  "Faculty Directory": 14,
+  "Materials": 15,
+  "Calibration readout": 16,
+  "Replay the guided tour": 17,
+  "Skip tour": 18,
+  "Scholars": 19,
+  "Channel instrument. Streams converging": 20,
+  "Done": 21,
+  "Your confluence progress: 0 percent, Awa": 22,
+  "Open the navigation wheel": 23,
+  "Accessibility options": 24,
+  "Home": 25,
+  "Students": 26,
+  "Submit": 27,
+  "More": 28,
+  "About / Scope": 29,
+  "Skip to main content": 30,
+  "Rings Texture carries hierarchy, not col": 31,
+  "Skins A skin is a pedagogical stance, no": 32,
+  "Lens You norm in the picture you choose": 33,
+  "Access Accessibility is the design, not ": 34,
+  "Survive One file, no lock-in, portable t": 35,
+  "Go to stop 1 of 7": 40,
+  "Go to stop 2 of 7": 41,
+  "Go to stop 3 of 7": 42,
+  "Go to stop 4 of 7": 43,
+  "Go to stop 5 of 7": 44,
+  "Go to stop 6 of 7": 45,
+  "Go to stop 7 of 7": 46,
+  "Start using Confluence": 47,
+  "Next": 50,
+  "Back": 51
+ }
+}

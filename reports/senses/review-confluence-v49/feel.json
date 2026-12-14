@@ -1,0 +1,96 @@
+{
+ "build": "./review-confluence-v49.html",
+ "taps": 7,
+ "answered": 7,
+ "median_first_ms": 60,
+ "frames": 1588,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button#splashNext: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "COVERED button#splashFab \"Tour\" sits under circle#cr4 in this state, so a tap cannot reach it",
+  "COVERED button#a11yBtn \"Accessibility\" sits under circle#cr4 in this state, so a tap cannot reach it",
+  "COVERED button#rnavBtn \"Navigate\" sits under circle#cr5 in this state, so a tap cannot reach it",
+  "COVERED button#calibBtn \"Calibration\" sits under circle#cr4 in this state, so a tap cannot reach it",
+  "COVERED button \"Why Assessment\" sits under select#ctxCourse in this state, so a tap cannot reach it",
+  "COVERED button \"Student View\" sits under div.ctx-bar in this state, so a tap cannot reach it",
+  "COVERED button \"Course Map\" sits under div.ctx-bar in this state, so a tap cannot reach it",
+  "COVERED button \"Program Review\" sits under div.ctx-bar in this state, so a tap cannot reach it",
+  "COVERED button \"Outcomes Irrigation\" sits under div.ctx-bar in this state, so a tap cannot reach it",
+  "COVERED button \"Assessment Guide\" sits under div.ctx-bar in this state, so a tap cannot reach it",
+  "COVERED button \"Submit Sample\" sits under div.ctx-bar in this state, so a tap cannot reach it",
+  "COVERED button \"Norming\" sits under div.ctx-bar in this state, so a tap cannot reach it",
+  "COVERED button \"Coordinator\" sits under div.ctx-bar in this state, so a tap cannot reach it",
+  "COVERED button \"Faculty Directory\" sits under div.ctx-bar in this state, so a tap cannot reach it",
+  "COVERED button \"Materials\" sits under div.ctx-bar in this state, so a tap cannot reach it",
+  "COVERED button \"Scholars\" sits under div.ctx-bar in this state, so a tap cannot reach it",
+  "COVERED button \"About / Scope\" sits under div.ctx-bar in this state, so a tap cannot reach it",
+  "COVERED button \"Home\" sits under svg#cSvg in this state, so a tap cannot reach it",
+  "COVERED button \"Students\" sits under circle#cr4 in this state, so a tap cannot reach it",
+  "COVERED button \"Norming\" sits under circle#cr5 in this state, so a tap cannot reach it",
+  "COVERED button \"Submit\" sits under svg#cSvg in this state, so a tap cannot reach it",
+  "COVERED button#bnavMore \"More\" sits under svg#cSvg in this state, so a tap cannot reach it",
+  "COVERED button#ovwCollapseBtn \"\u00d7\" sits under div.circles-kicker in this state, so a tap cannot reach it",
+  "COVERED circle#cr5 \"Community ring\" sits under circle#cr0 in this state, so a tap cannot reach it",
+  "COVERED circle#cr4 \"Graduation competencies ring\" sits under circle#cr0 in this state, so a tap cannot reach it",
+  "COVERED circle#cr3 \"Program learning outcomes ring\" sits under circle#cr0 in this state, so a tap cannot reach it",
+  "COVERED circle#cr2 \"Course learning objectives rin\" sits under circle#cr0 in this state, so a tap cannot reach it",
+  "COVERED circle#cr1 \"Assignment outcomes ring\" sits under circle#cr0 in this state, so a tap cannot reach it",
+  "COVERED button \"\u2190\" sits under div#ringOverlay.ring-overlay-bg in this state, so a tap cannot reach it",
+  "COVERED button \"\u2192\" sits under div#ringOverlay.ring-overlay-bg in this state, so a tap cannot reach it",
+  "COVERED button#progFab \"0%\nNot started\" sits under button#ringBtn.btn in this state, so a tap cannot reach it"
+ ],
+ "rows": [
+  {
+   "control": "a",
+   "label": "Skip to main content",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#splashSkip",
+   "label": "Skip tour",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "\u25c9\nLocal-first",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "\u25cf\nPRE\u00b7prototype",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#menuBtn",
+   "label": "\u2630",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "Overview",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "circle#cr0",
+   "label": "Student center",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}
