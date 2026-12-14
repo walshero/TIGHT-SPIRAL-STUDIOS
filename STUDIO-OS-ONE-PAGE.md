@@ -23,7 +23,7 @@ with no hook is a wish, and this page names it as one.
 | Story | Failure it prevents | The check | Hook |
 |---|---|---|---|
 | Garden of Forking Paths | Branching that no one can hold | The world is data. A narrative build ships as a playable scene graph before any art lane opens. | Build step 3 |
-| Pierre Menard | The reskin that says nothing new | A build on a reused engine names, in one sentence, what its new domain changes about the mechanic. No sentence, no build. | Build step 3 |
+| Pierre Menard | The reskin that says nothing new | A build on a reused engine names, in one sentence, what its new domain changes about the mechanic. No sentence, no build. The Ombuds holds it. | Build step 3 |
 | Library of Babel | Generation without verification | Check the arrived artifact, never the sending: `verify-push.sh`, the live URL, and the cloud-browser look (build step 4b) before any link goes out. | Push |
 | Funes | Memory without thought | Every ship writes one ledger row in the same push. Keep kernels, not transcripts. An ask that cannot become a check is named a wish. | Push |
 | The Aleph | The total view that answers nothing | Each session asks one question: why aren't builds moving? BLIND gates are named out loud. Blind is never green. | Session start |
@@ -43,11 +43,16 @@ verify the live bytes, ledger row, live link in chat. Steps live in
 `.claude/skills/tsp-game-build/SKILL.md`. When a step there and this page disagree, the
 repo's scripts win.
 
-## The panel, trimmed (proposal)
+## The panel
 
-Three seats hold a HALT and sit on every build: the AI-Skeptic, the TLDR Kids and the
-Accessibility Officer. Every other seat fires only when its trigger fires (OS 5.4.5). No new
-seats until this page has run one month.
+Every seat fires only when its trigger fires (OS 5.4.5); the rest sleep. Three hold a HALT on
+every build: the AI-Skeptic, the TLDR Kids and the Accessibility Officer. Four seats added by
+founder ruling (2026-12-14):
+
+- **Semiotic Domain Ombuds:** researches the field a game enters and speaks for its people. Owns the Menard check.
+- **Rhetorical Situation Director:** writes each build's situation brief and keeps every lane saying one thing.
+- **Experience Guru (Osterweil school):** designs for free play; signs off before a game ships.
+- **Assessment Accuracy (Horvath school):** a score that does not measure what it names does not ship.
 
 ## What the founder decides
 

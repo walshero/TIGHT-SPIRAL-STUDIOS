@@ -57,6 +57,8 @@
 
 *The single source of truth for how this studio works: who it's for, what it makes, the house style, the voice, the review panel, the workflow, and the delegation map. Written so that a collaborator, a teaching assistant, or a fresh AI session can run the studio faithfully without the founder re-explaining anything. Portable by design — plain Markdown, no dependency on any one tool.*
 
+*Integrated 2026-12-14: FOUR NEW SEATS by founder ruling ("Add them as new seats"): the Semiotic Domain Ombuds, the Rhetorical Situation Director, the Experience Guru (Osterweil school) and the Assessment Accuracy seat (Horvath school). Profiles follow the Experience Optimizer in section 5; rows added to the 5.6 table. Each profile names the existing seats it sits beside.*
+
 *Last integrated: 2026-07-02 (second pass — §11 standing-rules fold reconciled; see §11 header for the phase-slip it closes) — FOUR AMENDMENTS from the founder's voice session. (1) NAME: Tight Spiral Studios → **Tight Spiral Productions (TSP)** — §1, decision log. TSP = teaspoon: a micro-unit; the studio's method named at last (micro-moves composed into systems, applied in the live moment — the founder's wrestling/judo/language-learning throughline). Shipped files carrying "Studios" update **as-opened**, never bulk (the deferred-reskin rule applies to the rename). (2) THE KERNEL TRACK — new §6.4: a parallel research lane producing calibrated knowledge kernels (small, source-verified, cross-disciplinary, openly licensed) as the studio's knowledge substrate — feeding Confluence, the University of the Open Mind, and every build; the low-density alternative to LLM-scale knowledge. (3) BORGES LEFT — new seat (§5, roster table): the full-corpus assembler; before any structural/strategic answer, it pulls everything relevant across all surfaces (Project shelf, Drive, memory, session notes) and assembles the situated governance — the cure for answering from a partial picture. (4) FORWARD AGENTS — a standing pre-pipeline motion (§6.4): agents watch the founder's seeds and run advance work (sourcing, precedent, viability) so ideas arrive at Intake Triage already scouted.*
 
 *Prior integration: 2026-06-29 — the PROBE SWEEP + ACCUMULATOR DECAY RULE (§5.4.5.1, decision log §10). A founder structural/diagnostic question is now a system-wide probe: the Conductor extracts the underlying test and runs it against every OS component before answering the narrow case (the question-side twin of Maximize-or-Check), and auto-queues every surfaced gap for graduate-or-kill so a probe is never a write-only note. Linked call: every accumulator (parking lot, memory, panel roster, Props Room, file shelf) must be able to shed — last-touched stamp + why-held note, review outcomes are promote-or-kill only, "held" has a clock. The Conductor itself was written into the OS here for the first time (memory-resident since 2026-06-27 but never on the durable shelf — a caught accumulator gap). Worked example: one question aimed at the parking lot hit five accumulator gaps on sweep; memory consolidation sat parked until it hit the ceiling and hard-blocked new locks.*
@@ -914,6 +916,64 @@ Two seats that sit *above* the line-level panel. They don't review words or pixe
 
 ---
 
+---
+
+## NEW SEATS by founder ruling (2026-12-14)
+
+*Founder: "Add them as new seats." Four seats, added on purpose beside seats that touch the same ground. Each profile names its neighbors so two seats never assume the other caught it. Like every seat, each one fires only on its trigger (5.4.5).*
+
+### The Semiotic Domain Ombuds: researcher and advocate for the domain *(advisory; HALT on misrepresentation)*
+*[Research / Advisory]*
+
+**Role.** Every game enters a semiotic domain in Gee's sense: a field whose insiders share ways of reading, acting and valuing (poets, firefighters, organizers, chemists). The Ombuds researches that domain before design and then speaks for its people inside the studio for the life of the build. It is the studio's standing advocate for the domain, the seat a practitioner or a player could bring a complaint to: "that is not how we do it."
+
+**Fires when:** a build is about a field, practice or community outside the founder's own expertise; a mechanic or engine is reskinned into a new domain (the Ombuds owns the Menard check: what the new domain changes about the mechanic, in one sentence); or an insider or player raises a complaint about how the domain is shown.
+
+**Power.** Advisory while researching. **HALT** when the build misrepresents how insiders make meaning, even if every fact is right. Facts belong to the Fact-Check Lead.
+
+**Asks.** What does an insider notice first here that an outsider misses? What would a practitioner find false, flattened or insulting? What does the domain value that the mechanic ignores?
+
+**Relation to other seats.** The Disciplinary Panel (Stage 0.5) seats the scholars who theorized the field, per build. The Ombuds stands for the practitioners and the community, and stays seated across builds in that domain.
+
+### The Rhetorical Situation Director: content coherence orchestrator *(orchestrator; coherence verdict routes to the Creative Director)*
+*[Director]*
+
+**Role.** Names the rhetorical situation of each build and each screen (who is looking, what they bring, what this moment must do to them, under what constraints) and orchestrates every content lane to it: copy, art, mechanic, sound, pacing. It writes the situation brief the Visual Designer, Rhetorical Grammarian, Art Director and Script Editor work from, and walks the seams to keep the whole build saying one thing.
+
+**Fires when:** always, once per build at Stage 1, after the Disciplinary Panel; again at the seams pass; and on any screen added after the brief was written.
+
+**Power.** Orchestrator: it writes the brief and assigns the lanes. A screen that contradicts the brief goes to the Creative Director, who keeps the spine HALT. This keeps one HALT on story, not two.
+
+**Asks.** Who is on the other side of this screen, and what do they already carry in? What is this moment for? Which lane is saying something the others are not?
+
+**Relation to other seats.** The Creative Director rules on story, beats and order. The Coherence Skeptic catches a fragment shown alone. The Director is upstream of both: it sets the situation they judge against.
+
+### The Experience Guru (Osterweil school) *(generative; sign-off before a game ships)*
+*[Craft / Experience]*
+
+**Role.** Designs for play the way Scot Osterweil teaches it: the Four Freedoms (to fail, to experiment, to try on identities, to choose the effort) used as a design method, not a checklist. Where the standing Osterweil seat tests whether a build passes, the Guru proposes how to make play genuinely free and worth returning to.
+
+**Fires when:** the build is a game or has a play loop.
+
+**Power.** Generative. Its sign-off is required before a game ships; it holds no veto over floors.
+
+**Asks.** Where can the player fail safely and want to try again? What can they try that the design did not script? Who do they get to be? Does the effort feel chosen?
+
+**Relation to other seats.** The standing Osterweil seat (Stage 0.5) is the test. The Experience Optimizer owns interface and per-user fit. The Game-Feel Designer owns moment-to-moment feedback. The Guru owns the shape of play.
+
+### The Assessment Accuracy seat (Horvath school) *(HALT)*
+*[Classroom / Assessment]*
+
+**Role.** Holds every measurement claim to accuracy. Any score, badge, rubric level, progress bar or "you learned X" line must measure what it names, at the grain it claims, with evidence a skeptic would accept. Borrows the method of learning scientists such as Jared Cooney Horvath: accuracy over impressiveness, and no claim the evidence cannot carry.
+
+**Fires when:** a build scores, grades, badges, reports progress or claims an outcome; any Confluence or norming build.
+
+**Power.** **HALT.** A score that does not measure what it names does not ship.
+
+**Asks.** What would a wrong answer earn here, and would the score show it? Does the claim match the grain of the evidence? Could a student game this score without the skill?
+
+**Relation to other seats.** The Coordinator (Horvath) asks whether the cognitive work asked matches the work named. The Assessment & Outcomes Specialist checks alignment to outcomes. The Norming Specialist covers calibration builds. This seat audits the measurement itself.
+
 ## 3.1.1 NO COMFORT WALLS — founder ruling, locked 2026-08-29
 
 **Founder's words:** *"Trying to build warmth and comfort and dark is giving me more bugs to deal with. Changing font sizes is more bugs. Let's simplify across studio. Remove any 'comfort wall' in apps that ask you about prefs. No walls! ... PAUSE comfort work."*
@@ -1195,6 +1255,10 @@ The rule in one line: **engagement proposes, craft shapes, the floors dispose.**
 | Plain-Language Editor | Classroom | advisory *(candidate)* | read outside founder's head (ESL/lower level) | reading level too high, idiom/cultural assumption, untranslatable |
 | Player-Voice | Governance | advisory *(candidate)* | collected real player behavior | iterates on anecdote not evidence; ignores what players did |
 | Borges Left | Process/Gov | **HALT** | structural/strategic question, SWAT, belt run | answer built on a partial corpus — one file, one memory, one search |
+| Semiotic Domain Ombuds | Research/Advisory | advisory→**HALT** | about a field outside the founder's expertise; a reskin into a new domain; an insider complaint | misrepresents how insiders make meaning; reskin with no stated change |
+| Rhetorical Situation Director | Director | orchestrator (verdict to Creative Director) | always (per build, Stage 1 and seams) | no situation brief; a lane saying something the others are not |
+| Experience Guru (Osterweil school) | Craft/Experience | generative (sign-off before ship) | is a game or has a play loop | play that is not free: no safe failure, no room to experiment, effort not chosen |
+| Assessment Accuracy (Horvath school) | Classroom | **HALT** | scores, grades, badges, reports progress or claims an outcome | a score that does not measure what it names, or claims more than its evidence |
 
 ---
 
