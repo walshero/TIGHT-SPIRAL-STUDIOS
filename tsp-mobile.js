@@ -286,9 +286,19 @@
     hint.innerHTML = '<span class="rk">↻</span>' +
       '<span>Turn sideways for more room</span>' +
       '<button type="button" aria-label="Dismiss">×</button>';
-    hint.querySelector("button").addEventListener("click", function () {
+    function dismiss() {
       root.classList.add("tsp-rot-dismissed");
-    });
+      try { sessionStorage.setItem("tsp-rot-dismissed", "1"); } catch (e) {}
+    }
+    try { if (sessionStorage.getItem("tsp-rot-dismissed")) root.classList.add("tsp-rot-dismissed"); } catch (e) {}
+    hint.querySelector("button").addEventListener("click", dismiss);
+    // The hint sits over the play area, so it steps aside on its own: after
+    // 6 seconds, or at the player's first touch anywhere else (Studio Senses
+    // found it burying game text in the Cliche games, 2026-12-14).
+    setTimeout(dismiss, 6000);
+    d.addEventListener("pointerdown", function (e) {
+      if (!hint.contains(e.target)) dismiss();
+    }, { once: true, capture: true });
     d.body.appendChild(hint);
   }
 

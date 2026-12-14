@@ -40,7 +40,7 @@
 :root{
   --bg:#f3ead8; --surface:#fffaf0; --surface-2:#efe1c2; --ink:#1f1b12; --ink2:#1f1b12; --ink-fill:#1f1b12;
   --line:#d8caa8; --line2:#c2b288;
-  --accent:#3a4654; --accent2:#2b3540; --accent-strong:#2b3540; --on-accent:#ffffff;
+  --accent:#3a4654; --accent2:#2b3540; --accent-strong:#2b3540;--accent-strong-text:#2b3540; --on-accent:#ffffff;
   --water:#4a6b86; --water-d:#2b4256;
   --gold:#6e4700; --gold-br:#c8900a; --gold-pale:#fbeec6;
   --rust:#8a3a1c;
@@ -59,7 +59,7 @@ html[data-light="dusk"]{
 html[data-light="night"]{
   --bg:#1c1a16; --surface:#26231d; --surface-2:#33302a; --ink:#f3e4c0; --ink2:#f3e4c0; --ink-fill:#f3e4c0;
   --line:#4a4230; --line2:#5e553e;
-  --accent:#8fa6bd; --accent2:#9fb6cd; --accent-strong:#a9bcd0; --on-accent:#141109;
+  --accent:#8fa6bd; --accent2:#9fb6cd; --accent-strong:#a9bcd0;--accent-strong-text:#a9bcd0; --on-accent:#141109;
   --water:#8fb4d0; --water-d:#a9c6dd; --gold:#f0c357; --gold-br:#f0c357; --gold-pale:#332c1a; --rust:#e8a07c;
 }
 /* ---- TOGGLE: high contrast ---- */
@@ -83,7 +83,7 @@ body{ font-family:var(--serif); background:var(--bg); color:var(--ink); line-hei
   padding:8px 12px; border:1.5px solid var(--line2); border-radius:8px; background:var(--surface-2);
   color:var(--ink); font-family:var(--mono); font-weight:700; font-size:13px; text-decoration:none; }
 .se-brand{ justify-self:center; display:inline-flex; align-items:center; gap:9px; color:var(--ink); }
-.se-brand svg{ width:34px; height:20px; color:var(--accent-strong); flex:0 0 auto; }
+.se-brand svg{ width:34px; height:20px; color:var(--accent-strong-text); flex:0 0 auto; }
 .se-brand .wm{ font-family:var(--serif); font-size:16px; letter-spacing:.01em; white-space:nowrap; }
 .se-eyes{ justify-self:end; display:inline-flex; align-items:center; gap:7px; min-height:var(--tap);
   padding:8px 13px; border:2px solid transparent; border-radius:8px; background:var(--accent-strong);
