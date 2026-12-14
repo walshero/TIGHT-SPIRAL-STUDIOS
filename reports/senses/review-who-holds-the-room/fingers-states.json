@@ -1,5 +1,5 @@
 {
- "stamp": "build review-who-holds-the-room.html \u00b7 md5 e0eb79bde509a0b152ece99e05a8ad25 \u00b7 crawled 2026-12-14T17:55:01+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-who-holds-the-room.html \u00b7 md5 9e45550696c68ba5d85698592d515686 \u00b7 crawled 2026-12-14T18:16:24+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -54,13 +54,7 @@
   {
    "state": 3,
    "controls_in_view": 10,
-   "under_tap_floor": [
-    [
-     "See what that move does",
-     231,
-     40
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -87,13 +81,7 @@
   {
    "state": 4,
    "controls_in_view": 10,
-   "under_tap_floor": [
-    [
-     "See what that move does",
-     231,
-     40
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -120,13 +108,7 @@
   {
    "state": 5,
    "controls_in_view": 10,
-   "under_tap_floor": [
-    [
-     "See what that move does",
-     231,
-     40
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -153,13 +135,7 @@
   {
    "state": 6,
    "controls_in_view": 10,
-   "under_tap_floor": [
-    [
-     "See what that move does",
-     231,
-     40
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -186,13 +162,7 @@
   {
    "state": 7,
    "controls_in_view": 5,
-   "under_tap_floor": [
-    [
-     "See what that move does",
-     231,
-     40
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -204,15 +174,15 @@
     ],
     [
      "Suggest the group use a shared",
-     -66
+     -70
     ],
     [
      "Say it to the group: let's bui",
-     39
+     35
     ],
     [
      "See what that move does",
-     193
+     189
     ]
    ]
   },
@@ -246,18 +216,7 @@
   {
    "state": 9,
    "controls_in_view": 11,
-   "under_tap_floor": [
-    [
-     "\u2039 Read one",
-     124,
-     42
-    ],
-    [
-     "Read three: the move \u203a",
-     214,
-     42
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -338,13 +297,7 @@
   {
    "state": 12,
    "controls_in_view": 9,
-   "under_tap_floor": [
-    [
-     "Read the structure",
-     181,
-     40
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -363,13 +316,7 @@
   {
    "state": 13,
    "controls_in_view": 9,
-   "under_tap_floor": [
-    [
-     "Read the structure",
-     181,
-     40
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -388,13 +335,7 @@
   {
    "state": 14,
    "controls_in_view": 9,
-   "under_tap_floor": [
-    [
-     "Read the structure",
-     181,
-     40
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -413,13 +354,7 @@
   {
    "state": 15,
    "controls_in_view": 9,
-   "under_tap_floor": [
-    [
-     "Read the structure",
-     181,
-     40
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -438,13 +373,7 @@
   {
    "state": 16,
    "controls_in_view": 9,
-   "under_tap_floor": [
-    [
-     "Read the structure",
-     181,
-     40
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -463,13 +392,7 @@
   {
    "state": 17,
    "controls_in_view": 4,
-   "under_tap_floor": [
-    [
-     "Read the structure",
-     181,
-     40
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -481,11 +404,11 @@
     ],
     [
      "can organize a group without h",
-     -60
+     -64
     ],
     [
      "Read the structure",
-     22
+     18
     ]
    ]
   },
