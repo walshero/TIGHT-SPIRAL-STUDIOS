@@ -1,0 +1,34 @@
+{
+ "build": "./xenos-mail-drop.html",
+ "taps": 2,
+ "answered": 2,
+ "median_first_ms": 60,
+ "frames": 350,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "COVERED button#readBtn \"Read aloud\" sits under div.card in this state, so a tap cannot reach it",
+  "COVERED button \"1\nEmployment Agency\nFinds peop\" sits under div#introP.panel in this state, so a tap cannot reach it",
+  "COVERED button \"2\nCrazy Chef\nCooks wild dishes\" sits under div#introP.panel in this state, so a tap cannot reach it",
+  "COVERED button \"3\nDoctor\nHelps people who feel\" sits under p.lede in this state, so a tap cannot reach it",
+  "COVERED button \"4\nSuperstore Customer Service\n\" sits under p.lede in this state, so a tap cannot reach it",
+  "COVERED button \"2: dog walker, cab, pizza, ani\" sits under button.btn in this state, so a tap cannot reach it",
+  "could not tap summary: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
+ ],
+ "rows": [
+  {
+   "control": "button",
+   "label": "1: agency, chef, doctor, super",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#ready",
+   "label": "Ready",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

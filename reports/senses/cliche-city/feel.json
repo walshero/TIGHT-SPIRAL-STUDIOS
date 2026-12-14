@@ -1,0 +1,54 @@
+{
+ "build": "./cliche-city.html",
+ "taps": 6,
+ "answered": 6,
+ "median_first_ms": 60,
+ "frames": 376,
+ "p50_ms": 16.7,
+ "p95_ms": 16.8,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "COVERED canvas#game \"\" sits under p.rules in this state, so a tap cannot reach it",
+  "F1 KEY ArrowLeft held 300 ms changed nothing (keyboard play may be unwired)",
+  "F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)"
+ ],
+ "rows": [
+  {
+   "control": "button#startBtn",
+   "label": "BREAK GROUND",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "\u25c0",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "\u25b6",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "ROTATE",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "DROP",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "\u00d7",
+   "first_ms": 60,
+   "ambient": 0.0001
+  }
+ ]
+}

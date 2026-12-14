@@ -1,0 +1,38 @@
+{
+ "build": "./the-asking-room.html",
+ "taps": 4,
+ "answered": 4,
+ "median_first_ms": 60,
+ "frames": 258,
+ "p50_ms": 16.7,
+ "p95_ms": 16.8,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [],
+ "rows": [
+  {
+   "control": "button",
+   "label": "1. Presto",
+   "first_ms": 60,
+   "ambient": 0.001
+  },
+  {
+   "control": "button",
+   "label": "2. Daiko",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "3. Dead Ants",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "summary",
+   "label": "About this room, its rules, an",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

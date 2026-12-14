@@ -1,0 +1,53 @@
+{
+ "stamp": "build fys_fys-treasure-trove.html \u00b7 md5 3bc2ce261f1220bb7ebbafdc2758b3ab \u00b7 crawled 2026-12-14T15:56:08+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Skip to the map legend (contents)": 1,
+  "The Compass What FYS is for \u2014 the outcom": 2,
+  "The Workshop Vault Ten field-tested work": 3,
+  "The Skills Constellation What first-year": 4,
+  "The Common Reading The OneBook model tha": 5,
+  "The Calendar Engine The weekly rhythm th": 6,
+  "The Evidence Chest Student data and voic": 7,
+  "The Expansion Frontier Where the program": 8,
+  "The Quick-Start Lantern New to FYS this ": 9,
+  "The Logbook Faculty voices from the fiel": 10,
+  "Back to the map legend": 11
+ }
+}

@@ -1,0 +1,44 @@
+== STUDIO SENSES  ./score-the-room.html
+  SENSES CRAWL  score-the-room.html  md5 d5fd9b446ef26c4bd70978375b07ae4b
+    states 11 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/score-the-room/manifest.json
+  (no .screen census: single-scene build, coverage not judged)
+-- ears
+  STUDIO EARS · LAYER 1  score-the-room.html  md5 d5fd9b446ef26c4bd70978375b07ae4b
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  score-the-room.html  md5 d5fd9b446ef26c4bd70978375b07ae4b  (120 taps, 11 states)
+  WARN  P3 single-scene build: no .screen census, coverage not judged
+  VERDICT PASS
+-- feel
+  FEEL PROBE  score-the-room.html
+    taps 4  answered 4  median first answer ~60 ms
+    frames 668  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    == PASS
+-- top floor
+  PASS ./score-the-room.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 7 defect(s):
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  score-the-room.html  md5 d5fd9b446ef26c4bd70978375b07ae4b
+    sighted.md 205 lines · ear.md 192 lines · fingers-states.json: 0 under-floor targets across 11 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/score-the-room; they predict, the founder's play grades)
+exit=1

@@ -1,0 +1,58 @@
+{
+ "build": "./course-river.html",
+ "taps": 7,
+ "answered": 7,
+ "median_first_ms": 60,
+ "frames": 67,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "F2 SLOW_ANSWER button \"W3\" first answered at ~120 ms (aim under 100)"
+ ],
+ "rows": [
+  {
+   "control": "button",
+   "label": "W1",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "W2",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "W3",
+   "first_ms": 120,
+   "ambient": 0.3659
+  },
+  {
+   "control": "button",
+   "label": "W4",
+   "first_ms": 60,
+   "ambient": 0.1928
+  },
+  {
+   "control": "button",
+   "label": "W5",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "W6",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "Back",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

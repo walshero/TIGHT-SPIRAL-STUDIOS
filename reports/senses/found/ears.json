@@ -1,0 +1,10 @@
+{
+ "build": "found.html",
+ "md5": "711873c207c6b4757f49aa637ba834c1",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

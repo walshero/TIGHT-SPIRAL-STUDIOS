@@ -1,0 +1,28 @@
+== STUDIO SENSES  ./workshop-wall.html
+  SENSES CRAWL  workshop-wall.html  md5 eddf0fb3efbbf7dbcbe72ebb2f8da451
+    states 2 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage FULL  1/1 screens reached: wall
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/workshop-wall/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  workshop-wall.html  md5 eddf0fb3efbbf7dbcbe72ebb2f8da451
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  workshop-wall.html  md5 eddf0fb3efbbf7dbcbe72ebb2f8da451  (120 taps, 2 states)
+  VERDICT PASS
+-- feel
+  FEEL PROBE  workshop-wall.html
+    taps 7  answered 7  median first answer ~60 ms
+    frames 297  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./workshop-wall.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 5 defect(s):
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  workshop-wall.html  md5 eddf0fb3efbbf7dbcbe72ebb2f8da451
+    sighted.md 142 lines · ear.md 147 lines · fingers-states.json: 0 under-floor targets across 2 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/workshop-wall; they predict, the founder's play grades)
+exit=1

@@ -1,0 +1,44 @@
+{
+ "build": "./real-cost.html",
+ "taps": 4,
+ "answered": 4,
+ "median_first_ms": 60,
+ "frames": 664,
+ "p50_ms": 16.7,
+ "p95_ms": 16.8,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "could not tap input#c0-trip: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap input#c0-meet: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap input#c0-wk: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button#c0-show: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
+ ],
+ "rows": [
+  {
+   "control": "button",
+   "label": "ONE\nThe Commute",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "TWO\nThe Hours",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "THREE\nThe Book",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "FOUR\nThe Whole Bill",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

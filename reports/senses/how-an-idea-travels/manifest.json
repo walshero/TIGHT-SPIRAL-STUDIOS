@@ -1,0 +1,329 @@
+{
+ "build": "how-an-idea-travels.html",
+ "md5": "50e637227625a2986d25a6e1e9b2ca0a",
+ "sha256": "cc0f0666edf45e666f84478e06ed6488235570e22738f36e144f8e100b4c9990",
+ "viewport": {
+  "width": 400,
+  "height": 840
+ },
+ "crawled": "2026-12-14T15:55:40+0000",
+ "tool": "senses-crawl.py v2.1",
+ "states": [
+  {
+   "n": 0,
+   "sig": "9887c62ae8ac",
+   "reached_by": "cold load",
+   "png": "states/00.png",
+   "aria": "states/00.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "The studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 14,
+     "y": 9,
+     "w": 73,
+     "h": 44,
+     "hw": 73,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "The cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 160,
+     "y": 9,
+     "w": 81,
+     "h": 44,
+     "hw": 81,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "\u2190 Back to the front door",
+     "visible": "\u2190 Back to the front door",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": false,
+     "scrollable": false,
+     "x": 119,
+     "y": 3247,
+     "w": 162,
+     "h": 44,
+     "hw": 162,
+     "hh": 44,
+     "inView": false
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "seBack",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 126,
+     "y": 3393,
+     "w": 69,
+     "h": 44,
+     "hw": 69,
+     "hh": 44,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 205,
+     "y": 3393,
+     "w": 69,
+     "h": 44,
+     "hw": 69,
+     "hh": 44,
+     "inView": false
+    }
+   ],
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\nTIGHT SPIRAL PRODUCTIONS\nHow an idea travels\n\nFollow one idea from the back of a napkin to a machine a stranger can play. Every station is real. Every gate can stop it.\n\n1\nThe spark\nMATT, USUALLY WALKING\n\nAn idea shows up. Half a metaphor, a mechanic, a thing a student said that stuck. It goes in the door as a sentence.\n\nWhy it matters: nothing gets built from a feature request. It gets built from a noticing.\n2\n?\nThe Medium Gate\nGATE \u00b7 FIRES FIRST, EVERY TIME\n\nBefore a single pixel: what medium teaches this best? A game? A card? A room? A sentence on a wall? Efficacy decides \u2014 never what's easiest to build.\n\nWhy it matters: most studios pick the medium first and bend the idea to fit. That's backwards, and you can feel it in the result.\n3\nThe panel convenes\nFIVE SEATS \u00b7 SILENT UNLESS ONE HAS A REAL OBJECTION\n\nMedium. Art direction. Who it's for. First screen. And the Aleph seat, who asks the annoying question: is this one thing, or is it a system?\n\nWhy it matters: the panel runs before the build, not after. Catching a wrong first screen at the sketch stage costs a sentence. Catching it at launch costs the build.\n4\nThe build\nONE FILE. OFFLINE. NO ACCOUNT. NOTHING KEPT.\n\nA single HTML file you could email to someone. It runs on a plane. It stores nothing about you. It works on a ten-year-old phone.\n\nWhy it matters: a tool that needs a login, a server, and a subscription is a tool a teacher can't actually use in March when the wifi is down.\n5\nComfort\nGATE \u00b7 A MACHINE, NOT A MEMORY\n\nEvery push, a real browser opens the file on a real phone screen \u2014 in light and in the dark. It measures contrast, tap targets, focus rings. It cannot be talked out of it.\n\nWhy it matters: I have retinitis pigmentosa. If accessibility is a thing someone has to remember, it will get forgotten on a Tuesday. So it isn't a habit here. It's a gate.\n6\nCold play\nGATE \u00b7 THE FOUNDER, ON A PHONE, NO WARM-UP\n\nI pick it up cold, like a stranger would, and ask two questions: does it still do its job? did anything surprise me? Nobody else can run this gate for me.\n\nWhy it matters: the person who built it always knows where to click. That's exactly why they're the wrong person to test it \u2014 unless they can forget.\n\u25b6\nA stranger plays it.\n\nAnd learns a writing move by doing it \u2014 not by being told about it.\n\nPlay. Notice. Design.\nSix stations. Three of them are gates that can stop the idea cold. That's the point: most things should not ship.\n\n\u2190 Back ",
+   "headings": [
+    "How an idea travels",
+    "The spark",
+    "The Medium Gate",
+    "The panel convenes",
+    "The build",
+    "Comfort",
+    "Cold play",
+    "A stranger plays it."
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "n": 0,
+   "dead_end": true,
+   "state": 0
+  }
+ ],
+ "tab_walk": [
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "\u2190 Back to the front door",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": "seBack"
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "\u2190 Back to the front door",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": "seBack"
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "\u2190 Back to the front door",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": "seBack"
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "\u2190 Back to the front door",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": "seBack"
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "\u2190 Back to the front door",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": "seBack"
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "\u2190 Back to the front door",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": "seBack"
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "\u2190 Back to the front door",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": "seBack"
+  }
+ ],
+ "external_requests": [],
+ "screens_seen": [],
+ "left_build": [],
+ "mute_test": {
+  "found": false,
+  "control": null
+ },
+ "audio": {
+  "first_gesture_ms": null,
+  "contexts": 0,
+  "peak_linear": 0,
+  "rms_max_dbfs": -120,
+  "level_windows": [],
+  "pre_gesture_sources": [],
+  "sources_total": 0,
+  "media_total": 0
+ },
+ "page_errors": [],
+ "screens_secondary": [],
+ "screens_total": []
+}

@@ -1,0 +1,32 @@
+{
+ "build": "./sandbags.html",
+ "taps": 3,
+ "answered": 3,
+ "median_first_ms": 60,
+ "frames": 187,
+ "p50_ms": 16.7,
+ "p95_ms": 16.8,
+ "longest_task_ms": 95,
+ "halts": [],
+ "warns": [],
+ "rows": [
+  {
+   "control": "span",
+   "label": "A",
+   "first_ms": 60,
+   "ambient": 0.0001
+  },
+  {
+   "control": "button#undo",
+   "label": "Put the last word back",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#nextPiece",
+   "label": "Try a different piece",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

@@ -1,0 +1,1051 @@
+{
+ "stamp": "build behind-this-door.html \u00b7 md5 19b71e740c5eae9e2624355b4d85ac33 \u00b7 crawled 2026-12-14T15:53:15+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 18,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 19,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 20,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 21,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 22,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 23,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 24,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 25,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 26,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 27,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 28,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 29,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 30,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 31,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 32,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 33,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 34,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 35,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 36,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 37,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 38,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 39,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 40,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 41,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 42,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 43,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 44,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 45,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 46,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 47,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 48,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 49,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 50,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 51,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 52,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 53,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 54,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 55,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 56,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 57,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 58,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 59,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 60,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 61,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 62,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 63,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 64,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Knock: World Doors": 1,
+  "1George Bernard Shaw": 2,
+  "2Oscar Wilde": 3,
+  "Next door": 4,
+  "1Leopold Bloom \u2014 Joyce's Ulysses": 5,
+  "Swing the door again": 6,
+  "1Octavio Paz": 8,
+  "2Frida Kahlo": 9,
+  "1Oscar Wilde": 11,
+  "2The Inklings \u2014 Tolkien & C. S. Lewis": 12,
+  "1Louisa May Alcott": 14,
+  "2Emily Dickinson": 15,
+  "1The Beatles": 17,
+  "1Hotel Chelsea": 19,
+  "1Pablo Neruda": 21,
+  "1W. B. Yeats": 23,
+  "2Dylan Thomas": 24,
+  "1Duke Ellington": 26,
+  "2Ella Fitzgerald": 27,
+  "Walk the street again": 29,
+  "3George Bernard Shaw": 30,
+  "1Samuel Beckett": 33,
+  "2Leopold Bloom \u2014 Joyce's Ulysses": 34,
+  "2Jos\u00e9 Clemente Orozco": 36,
+  "3Frida Kahlo": 37,
+  "1Lewis Carroll": 39,
+  "3Oscar Wilde": 40,
+  "1Robert Frost": 42,
+  "2Louisa May Alcott": 43,
+  "1The Rolling Stones": 45,
+  "2The Beatles": 46,
+  "2CBGB": 48,
+  "3The Algonquin Hotel": 49,
+  "1Isabel Allende": 51,
+  "2Pablo Neruda": 52,
+  "1Dylan Thomas": 54,
+  "2Louis Armstrong": 56,
+  "2W. B. Yeats": 59,
+  "2Bram Stoker": 62,
+  "3Samuel Beckett": 63,
+  "1Frida Kahlo": 65,
+  "1The Inklings \u2014 Tolkien & C. S. Lewis": 67,
+  "2Robert Frost": 69,
+  "3Emily Dickinson": 70,
+  "3Pink Floyd": 72,
+  "2The Algonquin Hotel": 75,
+  "3CBGB": 76,
+  "1Gabriel Garc\u00eda M\u00e1rquez": 78,
+  "2Isabel Allende": 79,
+  "2Seamus Heaney": 81,
+  "3Dylan Thomas": 82,
+  "1Ella Fitzgerald": 84,
+  "3Duke Ellington": 85,
+  "Take a clue (drops the prize to one key)": 88,
+  "3Leopold Bloom \u2014 Joyce's Ulysses": 91,
+  "3Octavio Paz": 93,
+  "1Emily Dickinson": 99,
+  "2The Rolling Stones": 101,
+  "1The Algonquin Hotel": 104,
+  "2Hotel Chelsea": 105,
+  "2Gabriel Garc\u00eda M\u00e1rquez": 107,
+  "3Isabel Allende": 108,
+  "3Seamus Heaney": 110,
+  "3Bram Stoker": 120
+ }
+}

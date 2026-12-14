@@ -1,0 +1,39 @@
+{
+ "build": "./who-holds-the-room.html",
+ "taps": 3,
+ "answered": 3,
+ "median_first_ms": 60,
+ "frames": 726,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
+ ],
+ "rows": [
+  {
+   "control": "button",
+   "label": "READ ONE\nWho holds power",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "READ TWO\nHow it lands",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "READ THREE\nThe move",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

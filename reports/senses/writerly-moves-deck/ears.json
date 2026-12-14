@@ -1,0 +1,10 @@
+{
+ "build": "writerly-moves-deck.html",
+ "md5": "5ffa9dcb231218d4be915d69af81613c",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

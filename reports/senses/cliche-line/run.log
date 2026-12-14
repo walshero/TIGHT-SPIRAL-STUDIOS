@@ -1,0 +1,47 @@
+== STUDIO SENSES  ./cliche-line.html
+  SENSES CRAWL  cliche-line.html  md5 7840a83cf0e2ea857a9e258ff94c4b28
+    states 2 · steps 13 · audio sources 0 · page errors 0 · external requests 0
+    coverage SHALLOW  1/3 screens reached: startScreen  (never reached: waveScreen, overScreen)
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-line/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  cliche-line.html  md5 7840a83cf0e2ea857a9e258ff94c4b28
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  cliche-line.html  md5 7840a83cf0e2ea857a9e258ff94c4b28  (13 taps, 2 states)
+  HALT  P3 shallow: never reached waveScreen, overScreen
+  VERDICT HALT
+-- feel
+  FEEL PROBE  cliche-line.html
+    taps 5  answered 5  median first answer ~60 ms
+    frames 346  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    WARN COVERED canvas#game "" sits under p.rules in this state, so a tap cannot reach it
+    WARN F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)
+    == PASS
+-- top floor
+  HALT ./cliche-line.html
+    HALT T1 iphone: 7 buried text: hud-item "Cut0" under lede; hud-item gold "Line1" under tsp-rot
+    HALT T1 iphone-se: 8 buried text: hud-item "Cut0" under tsp-rot; hud-item gold "Line1" under tsp-rot
+  TOP FLOOR: 0 pass, 1 halt, 0 retired (skipped)
+-- eyes
+       HALT — 38 defect(s):
+         CLIPPED_TEXT [default] div.hud-item "Cut" is cut off by 102px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [default] b "0" is cut off by 102px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [default] div.hud-item.gold "Line" is cut off by 102px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [default] b "1" is cut off by 102px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [default] div.hud-item.cool.meterwrap "Control" is cut off by 99px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [default] div.hud-item.hot "Lives" is cut off by 102px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [default] b "3" is cut off by 102px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [default] p.lede "A real sentence locks behind" is cut off by 149px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [default] span.fieldc "Field up:" is cut off by 38px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [default] p.rules "read only. You can move, but" is cut off by 40px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [default] b "cannot fire" is cut off by 38px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [prefers-dark] div.hud-item "Cut" is cut off by 102px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [prefers-dark] b "0" is cut off by 102px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [prefers-dark] div.hud-item.gold "Line" is cut off by 102px inside div (239px box holding 349px of content). Text that is laid out and then discarded is text nobody can read.
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  cliche-line.html  md5 7840a83cf0e2ea857a9e258ff94c4b28
+    sighted.md 35 lines · ear.md 41 lines · fingers-states.json: 0 under-floor targets across 2 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-line; they predict, the founder's play grades)
+exit=1

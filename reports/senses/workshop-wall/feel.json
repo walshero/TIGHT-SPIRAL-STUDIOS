@@ -1,0 +1,56 @@
+{
+ "build": "./workshop-wall.html",
+ "taps": 7,
+ "answered": 7,
+ "median_first_ms": 60,
+ "frames": 297,
+ "p50_ms": 16.7,
+ "p95_ms": 16.8,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [],
+ "rows": [
+  {
+   "control": "button#flip0",
+   "label": "Show the lean version \u00b7 HEAVY",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#flip1",
+   "label": "Show the lean version \u00b7 HEAVY",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#flip2",
+   "label": "Show the lean version \u00b7 HEAVY",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#flip3",
+   "label": "Show the lean version \u00b7 HEAVY",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#flip4",
+   "label": "Show the lean version \u00b7 HEAVY",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#flip5",
+   "label": "Show the lean version \u00b7 HEAVY",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#done",
+   "label": "I know the rack \u2014 back to the ",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

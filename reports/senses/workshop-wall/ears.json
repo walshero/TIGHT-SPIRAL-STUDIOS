@@ -1,0 +1,10 @@
+{
+ "build": "workshop-wall.html",
+ "md5": "eddf0fb3efbbf7dbcbe72ebb2f8da451",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

@@ -1,0 +1,10 @@
+{
+ "build": "real-cost.html",
+ "md5": "3797fb8c761aa246d3dee11766df51f6",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

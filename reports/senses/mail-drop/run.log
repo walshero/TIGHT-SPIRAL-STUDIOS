@@ -1,0 +1,31 @@
+== STUDIO SENSES  ./mail-drop.html
+  SENSES CRAWL  mail-drop.html  md5 639c0cc79c03a9ed907a9f1d31fc510f
+    states 5 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage FULL  4/4 screens reached: s-entry, play, s-sort, s-tally
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/mail-drop/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  mail-drop.html  md5 639c0cc79c03a9ed907a9f1d31fc510f
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  mail-drop.html  md5 639c0cc79c03a9ed907a9f1d31fc510f  (120 taps, 5 states)
+  VERDICT PASS
+-- feel
+  FEEL PROBE  mail-drop.html
+    taps 1  answered 1  median first answer ~60 ms
+    frames 133  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./mail-drop.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 2 defect(s):
+         CONTRAST [default] h1 "Mail Drop" = 1.0:1 on IMAGE/GRADIENT (floor 3.0)
+         CONTRAST [prefers-dark] h1 "Mail Drop" = 1.0:1 on IMAGE/GRADIENT (floor 3.0)
+       ADAPTIVITY — 6 advisory (not a HALT; OS §3.1 selectable profiles):
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  mail-drop.html  md5 639c0cc79c03a9ed907a9f1d31fc510f
+    sighted.md 163 lines · ear.md 163 lines · fingers-states.json: 0 under-floor targets across 5 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/mail-drop; they predict, the founder's play grades)
+exit=1

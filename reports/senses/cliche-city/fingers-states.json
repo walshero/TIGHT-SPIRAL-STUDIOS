@@ -1,0 +1,52 @@
+{
+ "stamp": "build cliche-city.html \u00b7 md5 c535a1383b1786975e699fc28c3c56a9 \u00b7 crawled 2026-12-14T15:53:30+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Dismiss",
+     79
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Dismiss": 1,
+  "BREAK GROUND": 2,
+  "Rotate": 3,
+  "Move left": 4,
+  "Move right": 5,
+  "Drop / place": 6
+ }
+}

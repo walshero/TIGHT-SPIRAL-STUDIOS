@@ -1,0 +1,33 @@
+== STUDIO SENSES  ./reading-the-fireground.html
+  SENSES CRAWL  reading-the-fireground.html  md5 39a6ab845850fc415d34fb4fe476296f
+    states 60 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/reading-the-fireground/manifest.json
+  (no .screen census: single-scene build, coverage not judged)
+-- ears
+  STUDIO EARS · LAYER 1  reading-the-fireground.html  md5 39a6ab845850fc415d34fb4fe476296f
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  reading-the-fireground.html  md5 39a6ab845850fc415d34fb4fe476296f  (120 taps, 60 states)
+  WARN  P3 single-scene build: no .screen census, coverage not judged
+  VERDICT PASS
+-- feel
+  FEEL PROBE  reading-the-fireground.html
+    taps 2  answered 2  median first answer ~60 ms
+    frames 251  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    == PASS
+-- top floor
+  PASS ./reading-the-fireground.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 9 defect(s):
+         OBSCURED [default] focused a "Skip to content" is more than half hidden under header (SC 2.4.11). Add scroll-padding.
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  reading-the-fireground.html  md5 39a6ab845850fc415d34fb4fe476296f
+    sighted.md 548 lines · ear.md 438 lines · fingers-states.json: 183 under-floor targets across 60 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/reading-the-fireground; they predict, the founder's play grades)
+exit=1

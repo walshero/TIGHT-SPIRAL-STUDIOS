@@ -1,0 +1,36 @@
+== STUDIO SENSES  ./the-viscosity.html
+  SENSES CRAWL  the-viscosity.html  md5 9f2c0bd82629a3d63dafead94d0681a0
+    states 17 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    left the build 1x and came back (a link escaped the filter)
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-viscosity/manifest.json
+  (no .screen census: single-scene build, coverage not judged)
+-- ears
+  STUDIO EARS · LAYER 1  the-viscosity.html  md5 9f2c0bd82629a3d63dafead94d0681a0
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  the-viscosity.html  md5 9f2c0bd82629a3d63dafead94d0681a0  (120 taps, 17 states)
+  WARN  P3 single-scene build: no .screen census, coverage not judged
+  VERDICT PASS
+-- feel
+  FEEL PROBE  the-viscosity.html
+    taps 6  answered 6  median first answer ~120 ms
+    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    WARN F2 SLOW_ANSWER div "The workplace
+  Ask for the shif" first answered at ~120 ms (aim under 100)
+    WARN F2 SLOW_ANSWER div "People not like you
+  Sit with s" first answered at ~120 ms (aim under 100)
+    WARN F2 SLOW_ANSWER div "The back room
+  The part for the" first answered at ~250 ms (aim under 100)
+    == PASS
+-- top floor
+  PASS ./the-viscosity.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 1 defect(s):
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  the-viscosity.html  md5 9f2c0bd82629a3d63dafead94d0681a0
+    sighted.md 247 lines · ear.md 223 lines · fingers-states.json: 0 under-floor targets across 17 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-viscosity; they predict, the founder's play grades)
+exit=1

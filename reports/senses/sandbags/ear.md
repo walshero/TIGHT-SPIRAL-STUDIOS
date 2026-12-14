@@ -1,0 +1,2330 @@
+# EAR TRANSCRIPT — sandbags.html
+
+build sandbags.html · md5 f459aa0f522cde888618a6c1cc9a203a · crawled 2026-12-14T15:58:59+0000 · viewport 400x840
+
+You cannot see the screen. You play with a screen reader and your ears.
+You get the accessibility tree (what a screen reader would read), what was announced aloud,
+and a plain description of every sound. There are no pictures in this transcript on purpose.
+
+## Cold keyboard walk from load (Tab, Tab, Tab...)
+
+Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> drop the word A -> drop the word heavy -> drop the word rain -> drop the word fell -> drop the word and -> drop the word the -> drop the word villagers -> drop the word slowly -> drop the word opened -> drop the word their -> drop the word umbrellas -> drop the word The -> drop the word rainstorm -> drop the word completely ...
+
+## State 0  (reached by: cold load)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word A": A
+- button "drop the word heavy": heavy
+- button "drop the word rain": rain
+- button "drop the word fell": fell
+- text: ","
+- button "drop the word and": and
+- button "drop the word the": the
+- button "drop the word villagers": villagers
+- button "drop the word slowly": slowly
+- button "drop the word opened": opened
+- button "drop the word their": their
+- button "drop the word umbrellas": umbrellas
+- text: .
+- button "drop the word The": The
+- button "drop the word rainstorm": rainstorm
+- button "drop the word completely": completely
+- button "drop the word consumed": consumed
+- button "drop the word me": me
+- text: ","
+- button "drop the word but": but
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word stood": stood
+- button "drop the word there": there
+- text: .
+- button "drop the word I": I
+- button "drop the word quickly": quickly
+- button "drop the word ran": ran
+- button "drop the word to": to
+- button "drop the word a": a
+- button "drop the word small": small
+- button "drop the word noodle": noodle
+- button "drop the word shop": shop
+- button "drop the word with": with
+- button "drop the word big": big
+- button "drop the word bowls": bowls
+- button "drop the word of": of
+- button "drop the word plastic": plastic
+- button "drop the word ramen": ramen
+- button "drop the word in": in
+- button "drop the word the": the
+- button "drop the word window": window
+- text: .
+- button "drop the word I": I
+- button "drop the word sat": sat
+- button "drop the word down": down
+- button "drop the word at": at
+- button "drop the word the": the
+- button "drop the word counter": counter
+- button "drop the word with":
+```
+
+## State 1  (reached by: step 0: drop the word A)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word heavy": Heavy
+- button "drop the word rain": rain
+- button "drop the word fell": fell
+- text: ","
+- button "drop the word and": and
+- button "drop the word the": the
+- button "drop the word villagers": villagers
+- button "drop the word slowly": slowly
+- button "drop the word opened": opened
+- button "drop the word their": their
+- button "drop the word umbrellas": umbrellas
+- text: .
+- button "drop the word The": The
+- button "drop the word rainstorm": rainstorm
+- button "drop the word completely": completely
+- button "drop the word consumed": consumed
+- button "drop the word me": me
+- text: ","
+- button "drop the word but": but
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word stood": stood
+- button "drop the word there": there
+- text: .
+- button "drop the word I": I
+- button "drop the word quickly": quickly
+- button "drop the word ran": ran
+- button "drop the word to": to
+- button "drop the word a": a
+- button "drop the word small": small
+- button "drop the word noodle": noodle
+- button "drop the word shop": shop
+- button "drop the word with": with
+- button "drop the word big": big
+- button "drop the word bowls": bowls
+- button "drop the word of": of
+- button "drop the word plastic": plastic
+- button "drop the word ramen": ramen
+- button "drop the word in": in
+- button "drop the word the": the
+- button "drop the word window": window
+- text: .
+- button "drop the word I": I
+- button "drop the word sat": sat
+- button "drop the word down": down
+- button "drop the word at": at
+- button "drop the word the": the
+- button "drop the word counter": counter
+- button "drop the word with": with
+- button "drop the word 
+```
+
+## State 2  (reached by: step 1: drop the word heavy)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word rain": Rain
+- button "drop the word fell": fell
+- text: ","
+- button "drop the word and": and
+- button "drop the word the": the
+- button "drop the word villagers": villagers
+- button "drop the word slowly": slowly
+- button "drop the word opened": opened
+- button "drop the word their": their
+- button "drop the word umbrellas": umbrellas
+- text: .
+- button "drop the word The": The
+- button "drop the word rainstorm": rainstorm
+- button "drop the word completely": completely
+- button "drop the word consumed": consumed
+- button "drop the word me": me
+- text: ","
+- button "drop the word but": but
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word stood": stood
+- button "drop the word there": there
+- text: .
+- button "drop the word I": I
+- button "drop the word quickly": quickly
+- button "drop the word ran": ran
+- button "drop the word to": to
+- button "drop the word a": a
+- button "drop the word small": small
+- button "drop the word noodle": noodle
+- button "drop the word shop": shop
+- button "drop the word with": with
+- button "drop the word big": big
+- button "drop the word bowls": bowls
+- button "drop the word of": of
+- button "drop the word plastic": plastic
+- button "drop the word ramen": ramen
+- button "drop the word in": in
+- button "drop the word the": the
+- button "drop the word window": window
+- text: .
+- button "drop the word I": I
+- button "drop the word sat": sat
+- button "drop the word down": down
+- button "drop the word at": at
+- button "drop the word the": the
+- button "drop the word counter": counter
+- button "drop the word with": with
+- button "drop the word all": all
+- button "drop the word the"
+```
+
+## State 3  (reached by: step 3: drop the word fell)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Down it comes. Two tears is more than the meaning can hold.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- text: Rain fell , and the villagers slowly opened their umbrellas . The rainstorm completely consumed me , but I just stood there . I quickly ran to a small noodle shop with big bowls of plastic ramen in the window . I sat down at the counter with all the other salarymen . We slurped our noodles together without talking and just listened quietly to the rain . “fell” is a strut. the sentence tears without it.
+- paragraph: Now you know two struts by feel. That is not a loss. That is the lesson.
+- 'heading "The heap: weight this flight didn''t need (it may fly another day)" [level=2]'
+- text: A heavy
+- paragraph: Crash. The word fell was load-bearing.
+- button "Put the last word back"
+- button "Try a different piece"
+- 'heading "It crashed: the words that were holding it up" [level=2]'
+- text: “rain” and “fell” They looked like sandbags. They were struts. A crash is never shame; the next flight starts lighter in the head.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- button "Fly the next piece"
+- button "Fly this one again"
+- paragraph: "Sandbags, a Tight Spiral Studios production for EN195 Creative Writing, MassBay Community College. Stagecraft: Matt Walsh. Tight Spiral Studios · walshero@gmail.com. Single-file, offline, stores nothing. A strike is never shame. That word was holding the piece up, and now you know it by feel. Excerpts from four pieces by Matt Walsh, used by the author. Art: original cut-paper SVG, CC0, Tight Spiral Paper Craft."
+- paragraph: Last updated December 14, 2026 · v46 ac1602f · v49
+- text: TIGHT SPIRAL STUDIOS Play. Notice. Design.
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+    - text: Back
+```
+
+## State 4  (reached by: step 4: Put the last word back)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Down it comes. Two tears is more than the meaning can hold.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- text: Rain fell , and the villagers slowly opened their umbrellas . The rainstorm completely consumed me , but I just stood there . I quickly ran to a small noodle shop with big bowls of plastic ramen in the window . I sat down at the counter with all the other salarymen . We slurped our noodles together without talking and just listened quietly to the rain . “fell” is a strut. the sentence tears without it.
+- paragraph: Now you know two struts by feel. That is not a loss. That is the lesson.
+- 'heading "The heap: weight this flight didn''t need (it may fly another day)" [level=2]'
+- text: A heavy
+- paragraph: Crash. The word fell was load-bearing.
+- button "Put the last word back"
+- button "Try a different piece"
+- 'heading "It crashed: the words that were holding it up" [level=2]'
+- text: “rain” and “fell” They looked like sandbags. They were struts. A crash is never shame; the next flight starts lighter in the head.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- button "Fly the next piece"
+- button "Fly this one again"
+- paragraph: "Sandbags, a Tight Spiral Studios production for EN195 Creative Writing, MassBay Community College. Stagecraft: Matt Walsh. Tight Spiral Studios · walshero@gmail.com. Single-file, offline, stores nothing. A strike is never shame. That word was holding the piece up, and now you know it by feel. Excerpts from four pieces by Matt Walsh, used by the author. Art: original cut-paper SVG, CC0, Tight Spiral Paper Craft."
+- paragraph: Last updated December 14, 2026 · v46 ac1602f · v49
+- text: TIGHT SPIRAL STUDIOS Play. Notice. Design.
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+    - text: Back
+```
+
+## State 5  (reached by: step 6: drop the word My)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Black Spots on the Crosswalk” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word father": Father
+- button "drop the word slowly": slowly
+- button "drop the word reached": reached
+- button "drop the word out": out
+- button "drop the word for": for
+- button "drop the word my": my
+- button "drop the word hand": hand
+- button "drop the word as": as
+- button "drop the word we": we
+- button "drop the word stepped": stepped
+- button "drop the word right": right
+- button "drop the word to": to
+- button "drop the word the": the
+- button "drop the word very": very
+- button "drop the word edge": edge
+- button "drop the word of": of
+- button "drop the word the": the
+- button "drop the word curb": curb
+- text: ","
+- button "drop the word though": though
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word thought": thought
+- button "drop the word I": I
+- button "drop the word was": was
+- button "drop the word probably": probably
+- button "drop the word old": old
+- button "drop the word enough": enough
+- button "drop the word that": that
+- button "drop the word perhaps": perhaps
+- button "drop the word I": I
+- button "drop the word didn't": didn't
+- button "drop the word really": really
+- button "drop the word need": need
+- button "drop the word to": to
+- text: .
+- button "drop the word “What": “What
+- button "drop the word are": are
+- button "drop the word those": those
+- button "drop the word black": black
+- button "drop the word spots": spots
+- button "drop the word on": "on"
+- button "drop the word the": the
+- button "drop the word crosswalk?”": crosswalk?”
+- button "drop the word I": I
+- button "drop the word asked": asked
+- button "drop the word him": him
+- button "drop the word quietly": quiet
+```
+
+## State 6  (reached by: step 8: drop the word slowly)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Black Spots on the Crosswalk” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word father": Father
+- button "drop the word reached": reached
+- button "drop the word out": out
+- button "drop the word for": for
+- button "drop the word my": my
+- button "drop the word hand": hand
+- button "drop the word as": as
+- button "drop the word we": we
+- button "drop the word stepped": stepped
+- button "drop the word right": right
+- button "drop the word to": to
+- button "drop the word the": the
+- button "drop the word very": very
+- button "drop the word edge": edge
+- button "drop the word of": of
+- button "drop the word the": the
+- button "drop the word curb": curb
+- text: ","
+- button "drop the word though": though
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word thought": thought
+- button "drop the word I": I
+- button "drop the word was": was
+- button "drop the word probably": probably
+- button "drop the word old": old
+- button "drop the word enough": enough
+- button "drop the word that": that
+- button "drop the word perhaps": perhaps
+- button "drop the word I": I
+- button "drop the word didn't": didn't
+- button "drop the word really": really
+- button "drop the word need": need
+- button "drop the word to": to
+- text: .
+- button "drop the word “What": “What
+- button "drop the word are": are
+- button "drop the word those": those
+- button "drop the word black": black
+- button "drop the word spots": spots
+- button "drop the word on": "on"
+- button "drop the word the": the
+- button "drop the word crosswalk?”": crosswalk?”
+- button "drop the word I": I
+- button "drop the word asked": asked
+- button "drop the word him": him
+- button "drop the word quietly": quietly
+- text: .
+- button "drop the word They": They
+- button "drop th
+```
+
+## State 7  (reached by: step 11: drop the word We)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Peach Cobbler” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word talked": talked
+- button "drop the word about": about
+- button "drop the word moving": moving
+- button "drop the word again": again
+- text: .
+- button "drop the word My": My
+- button "drop the word wife": wife
+- button "drop the word even": even
+- button "drop the word made": made
+- button "drop the word me": me
+- button "drop the word sleep": sleep
+- button "drop the word down": down
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word cellar": cellar
+- button "drop the word door": door
+- text: .
+- button "drop the word The": The
+- button "drop the word kids": kids
+- button "drop the word wanted": wanted
+- button "drop the word their": their
+- button "drop the word toys": toys
+- button "drop the word back": back
+- text: ","
+- button "drop the word but": but
+- button "drop the word the": the
+- button "drop the word hives": hives
+- button "drop the word on": "on"
+- button "drop the word my": my
+- button "drop the word hands": hands
+- button "drop the word only": only
+- button "drop the word got": got
+- button "drop the word much": much
+- button "drop the word worse": worse
+- button "drop the word when": when
+- button "drop the word I": I
+- button "drop the word really": really
+- button "drop the word thought": thought
+- button "drop the word about": about
+- button "drop the word actually": actually
+- button "drop the word going": going
+- button "drop the word over": over
+- text: .
+- button "drop the word I": I
+- button "drop the word simply": simply
+- button "drop the word prayed": prayed
+- button "drop the word about": about
+- button "drop the word it": it
+- text: .
+- button "drop the word I": I
+- button "drop the w
+```
+
+## State 8  (reached by: step 17: drop the word were)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Dead Ants” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word were": were
+- button "drop the word just": just
+- button "drop the word standing": standing
+- button "drop the word around": around
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word old": old
+- button "drop the word payphones": payphones
+- button "drop the word across": across
+- button "drop the word from": from
+- button "drop the word Sparr's": Sparr's
+- text: ","
+- button "drop the word patiently": patiently
+- button "drop the word waiting": waiting
+- button "drop the word for": for
+- button "drop the word the": the
+- button "drop the word 39": "39"
+- button "drop the word bus": bus
+- text: .
+- button "drop the word An": An
+- button "drop the word ant": ant
+- button "drop the word walked": walked
+- button "drop the word between": between
+- button "drop the word us": us
+- button "drop the word on": "on"
+- button "drop the word the": the
+- button "drop the word sidewalk": sidewalk
+- text: ","
+- button "drop the word and": and
+- button "drop the word you": you
+- button "drop the word suddenly": suddenly
+- button "drop the word stepped": stepped
+- button "drop the word without": without
+- button "drop the word thinking": thinking
+- text: ","
+- button "drop the word slid": slid
+- button "drop the word your": your
+- button "drop the word sneaker": sneaker
+- button "drop the word quickly": quickly
+- button "drop the word across": across
+- button "drop the word the": the
+- button "drop the word pavement": pavement
+- text: ","
+- button "drop the word and": and
+- button "drop the word completely": completely
+- button "drop the word smeared": smeared
+- button "drop the word it": it
+- button "drop the word from": from
+- button
+```
+
+## State 9  (reached by: step 18: drop the word just)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Dead Ants” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word were": were
+- button "drop the word standing": standing
+- button "drop the word around": around
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word old": old
+- button "drop the word payphones": payphones
+- button "drop the word across": across
+- button "drop the word from": from
+- button "drop the word Sparr's": Sparr's
+- text: ","
+- button "drop the word patiently": patiently
+- button "drop the word waiting": waiting
+- button "drop the word for": for
+- button "drop the word the": the
+- button "drop the word 39": "39"
+- button "drop the word bus": bus
+- text: .
+- button "drop the word An": An
+- button "drop the word ant": ant
+- button "drop the word walked": walked
+- button "drop the word between": between
+- button "drop the word us": us
+- button "drop the word on": "on"
+- button "drop the word the": the
+- button "drop the word sidewalk": sidewalk
+- text: ","
+- button "drop the word and": and
+- button "drop the word you": you
+- button "drop the word suddenly": suddenly
+- button "drop the word stepped": stepped
+- button "drop the word without": without
+- button "drop the word thinking": thinking
+- text: ","
+- button "drop the word slid": slid
+- button "drop the word your": your
+- button "drop the word sneaker": sneaker
+- button "drop the word quickly": quickly
+- button "drop the word across": across
+- button "drop the word the": the
+- button "drop the word pavement": pavement
+- text: ","
+- button "drop the word and": and
+- button "drop the word completely": completely
+- button "drop the word smeared": smeared
+- button "drop the word it": it
+- button "drop the word from": from
+- button "drop the word existence": existenc
+```
+
+## State 10  (reached by: step 21: drop the word and)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word A": A
+- button "drop the word heavy": heavy
+- button "drop the word rain": rain
+- button "drop the word fell": fell
+- text: ","
+- button "drop the word and": and
+- button "drop the word the": the
+- button "drop the word villagers": villagers
+- button "drop the word slowly": slowly
+- button "drop the word opened": opened
+- button "drop the word their": their
+- button "drop the word umbrellas": umbrellas
+- text: .
+- button "drop the word The": The
+- button "drop the word rainstorm": rainstorm
+- button "drop the word completely": completely
+- button "drop the word consumed": consumed
+- button "drop the word me": me
+- text: ","
+- button "drop the word but": but
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word stood": stood
+- button "drop the word there": there
+- text: .
+- button "drop the word I": I
+- button "drop the word quickly": quickly
+- button "drop the word ran": ran
+- button "drop the word to": to
+- button "drop the word a": a
+- button "drop the word small": small
+- button "drop the word noodle": noodle
+- button "drop the word shop": shop
+- button "drop the word with": with
+- button "drop the word big": big
+- button "drop the word bowls": bowls
+- button "drop the word of": of
+- button "drop the word plastic": plastic
+- button "drop the word ramen": ramen
+- button "drop the word in": in
+- button "drop the word the": the
+- button "drop the word window": window
+- text: .
+- button "drop the word I": I
+- button "drop the word sat": sat
+- button "drop the word down": down
+- button "drop the word at": at
+- button "drop the word the": the
+- button "drop the word counter": counter
+- button "drop the word with": with
+- button "drop the w
+```
+
+## State 11  (reached by: step 24: drop the word villagers)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word A": A
+- button "drop the word heavy": heavy
+- button "drop the word rain": rain
+- button "drop the word fell": fell
+- text: ","
+- button "drop the word and": and
+- button "drop the word the": the
+- button "drop the word villagers": villagers
+- button "drop the word slowly": slowly
+- button "drop the word opened": opened
+- button "drop the word their": their
+- button "drop the word umbrellas": umbrellas
+- text: .
+- button "drop the word The": The
+- button "drop the word rainstorm": rainstorm
+- button "drop the word completely": completely
+- button "drop the word consumed": consumed
+- button "drop the word me": me
+- text: ","
+- button "drop the word but": but
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word stood": stood
+- button "drop the word there": there
+- text: .
+- button "drop the word I": I
+- button "drop the word quickly": quickly
+- button "drop the word ran": ran
+- button "drop the word to": to
+- button "drop the word a": a
+- button "drop the word small": small
+- button "drop the word noodle": noodle
+- button "drop the word shop": shop
+- button "drop the word with": with
+- button "drop the word big": big
+- button "drop the word bowls": bowls
+- button "drop the word of": of
+- button "drop the word plastic": plastic
+- button "drop the word ramen": ramen
+- button "drop the word in": in
+- button "drop the word the": the
+- button "drop the word window": window
+- text: .
+- button "drop the word I": I
+- button "drop the word sat": sat
+- button "drop the word down": down
+- button "drop the word at": at
+- button "drop the word the": the
+- button "drop the word counter": counter
+- button "drop the word with": with
+- button "drop the w
+```
+
+## State 12  (reached by: step 27: drop the word out)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Black Spots on the Crosswalk” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word My": My
+- button "drop the word father": father
+- button "drop the word slowly": slowly
+- button "drop the word reached": reached
+- button "drop the word for": for
+- button "drop the word my": my
+- button "drop the word hand": hand
+- button "drop the word as": as
+- button "drop the word we": we
+- button "drop the word stepped": stepped
+- button "drop the word right": right
+- button "drop the word to": to
+- button "drop the word the": the
+- button "drop the word very": very
+- button "drop the word edge": edge
+- button "drop the word of": of
+- button "drop the word the": the
+- button "drop the word curb": curb
+- text: ","
+- button "drop the word though": though
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word thought": thought
+- button "drop the word I": I
+- button "drop the word was": was
+- button "drop the word probably": probably
+- button "drop the word old": old
+- button "drop the word enough": enough
+- button "drop the word that": that
+- button "drop the word perhaps": perhaps
+- button "drop the word I": I
+- button "drop the word didn't": didn't
+- button "drop the word really": really
+- button "drop the word need": need
+- button "drop the word to": to
+- text: .
+- button "drop the word “What": “What
+- button "drop the word are": are
+- button "drop the word those": those
+- button "drop the word black": black
+- button "drop the word spots": spots
+- button "drop the word on": "on"
+- button "drop the word the": the
+- button "drop the word crosswalk?”": crosswalk?”
+- button "drop the word I": I
+- button "drop the word asked": asked
+- button "drop the word him": him
+- button "drop the word quietly": quietly
+```
+
+## State 13  (reached by: step 31: drop the word again)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Peach Cobbler” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word talked": talked
+- button "drop the word about": about
+- button "drop the word moving": moving
+- text: .
+- button "drop the word My": My
+- button "drop the word wife": wife
+- button "drop the word even": even
+- button "drop the word made": made
+- button "drop the word me": me
+- button "drop the word sleep": sleep
+- button "drop the word down": down
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word cellar": cellar
+- button "drop the word door": door
+- text: .
+- button "drop the word The": The
+- button "drop the word kids": kids
+- button "drop the word wanted": wanted
+- button "drop the word their": their
+- button "drop the word toys": toys
+- button "drop the word back": back
+- text: ","
+- button "drop the word but": but
+- button "drop the word the": the
+- button "drop the word hives": hives
+- button "drop the word on": "on"
+- button "drop the word my": my
+- button "drop the word hands": hands
+- button "drop the word only": only
+- button "drop the word got": got
+- button "drop the word much": much
+- button "drop the word worse": worse
+- button "drop the word when": when
+- button "drop the word I": I
+- button "drop the word really": really
+- button "drop the word thought": thought
+- button "drop the word about": about
+- button "drop the word actually": actually
+- button "drop the word going": going
+- button "drop the word over": over
+- text: .
+- button "drop the word I": I
+- button "drop the word simply": simply
+- button "drop the word prayed": prayed
+- button "drop the word about": about
+- button "drop the word it": it
+- text: .
+- button "drop the word I": I
+- button "drop the word meditate
+```
+
+## State 14  (reached by: step 33: drop the word even)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Peach Cobbler” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word talked": talked
+- button "drop the word about": about
+- button "drop the word moving": moving
+- text: .
+- button "drop the word My": My
+- button "drop the word wife": wife
+- button "drop the word made": made
+- button "drop the word me": me
+- button "drop the word sleep": sleep
+- button "drop the word down": down
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word cellar": cellar
+- button "drop the word door": door
+- text: .
+- button "drop the word The": The
+- button "drop the word kids": kids
+- button "drop the word wanted": wanted
+- button "drop the word their": their
+- button "drop the word toys": toys
+- button "drop the word back": back
+- text: ","
+- button "drop the word but": but
+- button "drop the word the": the
+- button "drop the word hives": hives
+- button "drop the word on": "on"
+- button "drop the word my": my
+- button "drop the word hands": hands
+- button "drop the word only": only
+- button "drop the word got": got
+- button "drop the word much": much
+- button "drop the word worse": worse
+- button "drop the word when": when
+- button "drop the word I": I
+- button "drop the word really": really
+- button "drop the word thought": thought
+- button "drop the word about": about
+- button "drop the word actually": actually
+- button "drop the word going": going
+- button "drop the word over": over
+- text: .
+- button "drop the word I": I
+- button "drop the word simply": simply
+- button "drop the word prayed": prayed
+- button "drop the word about": about
+- button "drop the word it": it
+- text: .
+- button "drop the word I": I
+- button "drop the word meditated": meditated
+- button "drop the word quietly": quietly
+- text
+```
+
+## State 15  (reached by: step 36: drop the word me)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Peach Cobbler” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word talked": talked
+- button "drop the word about": about
+- button "drop the word moving": moving
+- button "drop the word again": again
+- text: .
+- button "drop the word My": My
+- button "drop the word wife": wife
+- button "drop the word even": even
+- button "drop the word made": made
+- button "drop the word me": me
+- button "drop the word sleep": sleep
+- button "drop the word down": down
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word cellar": cellar
+- button "drop the word door": door
+- text: .
+- button "drop the word The": The
+- button "drop the word kids": kids
+- button "drop the word wanted": wanted
+- button "drop the word their": their
+- button "drop the word toys": toys
+- button "drop the word back": back
+- text: ","
+- button "drop the word but": but
+- button "drop the word the": the
+- button "drop the word hives": hives
+- button "drop the word on": "on"
+- button "drop the word my": my
+- button "drop the word hands": hands
+- button "drop the word only": only
+- button "drop the word got": got
+- button "drop the word much": much
+- button "drop the word worse": worse
+- button "drop the word when": when
+- button "drop the word I": I
+- button "drop the word really": really
+- button "drop the word thought": thought
+- button "drop the word about": about
+- button "drop the word actually": actually
+- button "drop the word going": going
+- button "drop the word over": over
+- text: .
+- button "drop the word I": I
+- button "drop the word simply": simply
+- button "drop the word prayed": prayed
+- button "drop the word about": about
+- button "drop the word it": it
+- text: .
+- button "drop the word I": I
+- button "drop the w
+```
+
+## State 16  (reached by: step 39: drop the word around)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Dead Ants” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word were": were
+- button "drop the word just": just
+- button "drop the word standing": standing
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word old": old
+- button "drop the word payphones": payphones
+- button "drop the word across": across
+- button "drop the word from": from
+- button "drop the word Sparr's": Sparr's
+- text: ","
+- button "drop the word patiently": patiently
+- button "drop the word waiting": waiting
+- button "drop the word for": for
+- button "drop the word the": the
+- button "drop the word 39": "39"
+- button "drop the word bus": bus
+- text: .
+- button "drop the word An": An
+- button "drop the word ant": ant
+- button "drop the word walked": walked
+- button "drop the word between": between
+- button "drop the word us": us
+- button "drop the word on": "on"
+- button "drop the word the": the
+- button "drop the word sidewalk": sidewalk
+- text: ","
+- button "drop the word and": and
+- button "drop the word you": you
+- button "drop the word suddenly": suddenly
+- button "drop the word stepped": stepped
+- button "drop the word without": without
+- button "drop the word thinking": thinking
+- text: ","
+- button "drop the word slid": slid
+- button "drop the word your": your
+- button "drop the word sneaker": sneaker
+- button "drop the word quickly": quickly
+- button "drop the word across": across
+- button "drop the word the": the
+- button "drop the word pavement": pavement
+- text: ","
+- button "drop the word and": and
+- button "drop the word completely": completely
+- button "drop the word smeared": smeared
+- button "drop the word it": it
+- button "drop the word from": from
+- button "drop the wor
+```
+
+## State 17  (reached by: step 41: drop the word old)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Dead Ants” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word were": were
+- button "drop the word just": just
+- button "drop the word standing": standing
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word payphones": payphones
+- button "drop the word across": across
+- button "drop the word from": from
+- button "drop the word Sparr's": Sparr's
+- text: ","
+- button "drop the word patiently": patiently
+- button "drop the word waiting": waiting
+- button "drop the word for": for
+- button "drop the word the": the
+- button "drop the word 39": "39"
+- button "drop the word bus": bus
+- text: .
+- button "drop the word An": An
+- button "drop the word ant": ant
+- button "drop the word walked": walked
+- button "drop the word between": between
+- button "drop the word us": us
+- button "drop the word on": "on"
+- button "drop the word the": the
+- button "drop the word sidewalk": sidewalk
+- text: ","
+- button "drop the word and": and
+- button "drop the word you": you
+- button "drop the word suddenly": suddenly
+- button "drop the word stepped": stepped
+- button "drop the word without": without
+- button "drop the word thinking": thinking
+- text: ","
+- button "drop the word slid": slid
+- button "drop the word your": your
+- button "drop the word sneaker": sneaker
+- button "drop the word quickly": quickly
+- button "drop the word across": across
+- button "drop the word the": the
+- button "drop the word pavement": pavement
+- text: ","
+- button "drop the word and": and
+- button "drop the word completely": completely
+- button "drop the word smeared": smeared
+- button "drop the word it": it
+- button "drop the word from": from
+- button "drop the word existence": existence
+- text: ","
+- button "drop the word 
+```
+
+## State 18  (reached by: step 50: drop the word hand)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Black Spots on the Crosswalk” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word My": My
+- button "drop the word father": father
+- button "drop the word slowly": slowly
+- button "drop the word reached": reached
+- button "drop the word out": out
+- button "drop the word for": for
+- button "drop the word my": my
+- button "drop the word hand": hand
+- button "drop the word as": as
+- button "drop the word we": we
+- button "drop the word stepped": stepped
+- button "drop the word right": right
+- button "drop the word to": to
+- button "drop the word the": the
+- button "drop the word very": very
+- button "drop the word edge": edge
+- button "drop the word of": of
+- button "drop the word the": the
+- button "drop the word curb": curb
+- text: ","
+- button "drop the word though": though
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word thought": thought
+- button "drop the word I": I
+- button "drop the word was": was
+- button "drop the word probably": probably
+- button "drop the word old": old
+- button "drop the word enough": enough
+- button "drop the word that": that
+- button "drop the word perhaps": perhaps
+- button "drop the word I": I
+- button "drop the word didn't": didn't
+- button "drop the word really": really
+- button "drop the word need": need
+- button "drop the word to": to
+- text: .
+- button "drop the word “What": “What
+- button "drop the word are": are
+- button "drop the word those": those
+- button "drop the word black": black
+- button "drop the word spots": spots
+- button "drop the word on": "on"
+- button "drop the word the": the
+- button "drop the word crosswalk?”": crosswalk?”
+- button "drop the word I": I
+- button "drop the word asked": asked
+- button "drop the word him": him
+- button "drop the word quietly":
+```
+
+## State 19  (reached by: step 53: drop the word down)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Peach Cobbler” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word talked": talked
+- button "drop the word about": about
+- button "drop the word moving": moving
+- button "drop the word again": again
+- text: .
+- button "drop the word My": My
+- button "drop the word wife": wife
+- button "drop the word even": even
+- button "drop the word made": made
+- button "drop the word me": me
+- button "drop the word sleep": sleep
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word cellar": cellar
+- button "drop the word door": door
+- text: .
+- button "drop the word The": The
+- button "drop the word kids": kids
+- button "drop the word wanted": wanted
+- button "drop the word their": their
+- button "drop the word toys": toys
+- button "drop the word back": back
+- text: ","
+- button "drop the word but": but
+- button "drop the word the": the
+- button "drop the word hives": hives
+- button "drop the word on": "on"
+- button "drop the word my": my
+- button "drop the word hands": hands
+- button "drop the word only": only
+- button "drop the word got": got
+- button "drop the word much": much
+- button "drop the word worse": worse
+- button "drop the word when": when
+- button "drop the word I": I
+- button "drop the word really": really
+- button "drop the word thought": thought
+- button "drop the word about": about
+- button "drop the word actually": actually
+- button "drop the word going": going
+- button "drop the word over": over
+- text: .
+- button "drop the word I": I
+- button "drop the word simply": simply
+- button "drop the word prayed": prayed
+- button "drop the word about": about
+- button "drop the word it": it
+- text: .
+- button "drop the word I": I
+- button "drop the word medita
+```
+
+## State 20  (reached by: step 57: drop the word kids)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Peach Cobbler” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word talked": talked
+- button "drop the word about": about
+- button "drop the word moving": moving
+- button "drop the word again": again
+- text: .
+- button "drop the word My": My
+- button "drop the word wife": wife
+- button "drop the word even": even
+- button "drop the word made": made
+- button "drop the word me": me
+- button "drop the word sleep": sleep
+- button "drop the word down": down
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word cellar": cellar
+- button "drop the word door": door
+- text: .
+- button "drop the word The": The
+- button "drop the word kids": kids
+- button "drop the word wanted": wanted
+- button "drop the word their": their
+- button "drop the word toys": toys
+- button "drop the word back": back
+- text: ","
+- button "drop the word but": but
+- button "drop the word the": the
+- button "drop the word hives": hives
+- button "drop the word on": "on"
+- button "drop the word my": my
+- button "drop the word hands": hands
+- button "drop the word only": only
+- button "drop the word got": got
+- button "drop the word much": much
+- button "drop the word worse": worse
+- button "drop the word when": when
+- button "drop the word I": I
+- button "drop the word really": really
+- button "drop the word thought": thought
+- button "drop the word about": about
+- button "drop the word actually": actually
+- button "drop the word going": going
+- button "drop the word over": over
+- text: .
+- button "drop the word I": I
+- button "drop the word simply": simply
+- button "drop the word prayed": prayed
+- button "drop the word about": about
+- button "drop the word it": it
+- text: .
+- button "drop the word I": I
+- button "drop the w
+```
+
+## State 21  (reached by: step 60: drop the word across)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Dead Ants” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word were": were
+- button "drop the word just": just
+- button "drop the word standing": standing
+- button "drop the word around": around
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word old": old
+- button "drop the word payphones": payphones
+- button "drop the word across": across
+- button "drop the word from": from
+- button "drop the word Sparr's": Sparr's
+- text: ","
+- button "drop the word patiently": patiently
+- button "drop the word waiting": waiting
+- button "drop the word for": for
+- button "drop the word the": the
+- button "drop the word 39": "39"
+- button "drop the word bus": bus
+- text: .
+- button "drop the word An": An
+- button "drop the word ant": ant
+- button "drop the word walked": walked
+- button "drop the word between": between
+- button "drop the word us": us
+- button "drop the word on": "on"
+- button "drop the word the": the
+- button "drop the word sidewalk": sidewalk
+- text: ","
+- button "drop the word and": and
+- button "drop the word you": you
+- button "drop the word suddenly": suddenly
+- button "drop the word stepped": stepped
+- button "drop the word without": without
+- button "drop the word thinking": thinking
+- text: ","
+- button "drop the word slid": slid
+- button "drop the word your": your
+- button "drop the word sneaker": sneaker
+- button "drop the word quickly": quickly
+- button "drop the word across": across
+- button "drop the word the": the
+- button "drop the word pavement": pavement
+- text: ","
+- button "drop the word and": and
+- button "drop the word completely": completely
+- button "drop the word smeared": smeared
+- button "drop the word it": it
+- button "drop the word from": from
+- button
+```
+
+## State 22  (reached by: step 63: drop the word completely)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word A": A
+- button "drop the word heavy": heavy
+- button "drop the word rain": rain
+- button "drop the word fell": fell
+- text: ","
+- button "drop the word and": and
+- button "drop the word the": the
+- button "drop the word villagers": villagers
+- button "drop the word slowly": slowly
+- button "drop the word opened": opened
+- button "drop the word their": their
+- button "drop the word umbrellas": umbrellas
+- text: .
+- button "drop the word The": The
+- button "drop the word rainstorm": rainstorm
+- button "drop the word consumed": consumed
+- button "drop the word me": me
+- text: ","
+- button "drop the word but": but
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word stood": stood
+- button "drop the word there": there
+- text: .
+- button "drop the word I": I
+- button "drop the word quickly": quickly
+- button "drop the word ran": ran
+- button "drop the word to": to
+- button "drop the word a": a
+- button "drop the word small": small
+- button "drop the word noodle": noodle
+- button "drop the word shop": shop
+- button "drop the word with": with
+- button "drop the word big": big
+- button "drop the word bowls": bowls
+- button "drop the word of": of
+- button "drop the word plastic": plastic
+- button "drop the word ramen": ramen
+- button "drop the word in": in
+- button "drop the word the": the
+- button "drop the word window": window
+- text: .
+- button "drop the word I": I
+- button "drop the word sat": sat
+- button "drop the word down": down
+- button "drop the word at": at
+- button "drop the word the": the
+- button "drop the word counter": counter
+- button "drop the word with": with
+- button "drop the word all": all
+- button
+```
+
+## State 23  (reached by: step 73: drop the word toys)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Peach Cobbler” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word talked": talked
+- button "drop the word about": about
+- button "drop the word moving": moving
+- button "drop the word again": again
+- text: .
+- button "drop the word My": My
+- button "drop the word wife": wife
+- button "drop the word even": even
+- button "drop the word made": made
+- button "drop the word me": me
+- button "drop the word sleep": sleep
+- button "drop the word down": down
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word cellar": cellar
+- button "drop the word door": door
+- text: .
+- button "drop the word The": The
+- button "drop the word kids": kids
+- button "drop the word wanted": wanted
+- button "drop the word their": their
+- button "drop the word toys": toys
+- button "drop the word back": back
+- text: ","
+- button "drop the word but": but
+- button "drop the word the": the
+- button "drop the word hives": hives
+- button "drop the word on": "on"
+- button "drop the word my": my
+- button "drop the word hands": hands
+- button "drop the word only": only
+- button "drop the word got": got
+- button "drop the word much": much
+- button "drop the word worse": worse
+- button "drop the word when": when
+- button "drop the word I": I
+- button "drop the word really": really
+- button "drop the word thought": thought
+- button "drop the word about": about
+- button "drop the word actually": actually
+- button "drop the word going": going
+- button "drop the word over": over
+- text: .
+- button "drop the word I": I
+- button "drop the word simply": simply
+- button "drop the word prayed": prayed
+- button "drop the word about": about
+- button "drop the word it": it
+- text: .
+- button "drop the word I": I
+- button "drop the w
+```
+
+## State 24  (reached by: step 74: drop the word back)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Peach Cobbler” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word talked": talked
+- button "drop the word about": about
+- button "drop the word moving": moving
+- button "drop the word again": again
+- text: .
+- button "drop the word My": My
+- button "drop the word wife": wife
+- button "drop the word even": even
+- button "drop the word made": made
+- button "drop the word me": me
+- button "drop the word sleep": sleep
+- button "drop the word down": down
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word cellar": cellar
+- button "drop the word door": door
+- text: .
+- button "drop the word The": The
+- button "drop the word kids": kids
+- button "drop the word wanted": wanted
+- button "drop the word their": their
+- button "drop the word toys": toys
+- text: ","
+- button "drop the word but": but
+- button "drop the word the": the
+- button "drop the word hives": hives
+- button "drop the word on": "on"
+- button "drop the word my": my
+- button "drop the word hands": hands
+- button "drop the word only": only
+- button "drop the word got": got
+- button "drop the word much": much
+- button "drop the word worse": worse
+- button "drop the word when": when
+- button "drop the word I": I
+- button "drop the word really": really
+- button "drop the word thought": thought
+- button "drop the word about": about
+- button "drop the word actually": actually
+- button "drop the word going": going
+- button "drop the word over": over
+- text: .
+- button "drop the word I": I
+- button "drop the word simply": simply
+- button "drop the word prayed": prayed
+- button "drop the word about": about
+- button "drop the word it": it
+- text: .
+- button "drop the word I": I
+- button "drop the word meditated": meditated
+- button "
+```
+
+## State 25  (reached by: step 81: drop the word patiently)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Dead Ants” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word were": were
+- button "drop the word just": just
+- button "drop the word standing": standing
+- button "drop the word around": around
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word old": old
+- button "drop the word payphones": payphones
+- button "drop the word across": across
+- button "drop the word from": from
+- button "drop the word Sparr's": Sparr's
+- text: ","
+- button "drop the word waiting": waiting
+- button "drop the word for": for
+- button "drop the word the": the
+- button "drop the word 39": "39"
+- button "drop the word bus": bus
+- text: .
+- button "drop the word An": An
+- button "drop the word ant": ant
+- button "drop the word walked": walked
+- button "drop the word between": between
+- button "drop the word us": us
+- button "drop the word on": "on"
+- button "drop the word the": the
+- button "drop the word sidewalk": sidewalk
+- text: ","
+- button "drop the word and": and
+- button "drop the word you": you
+- button "drop the word suddenly": suddenly
+- button "drop the word stepped": stepped
+- button "drop the word without": without
+- button "drop the word thinking": thinking
+- text: ","
+- button "drop the word slid": slid
+- button "drop the word your": your
+- button "drop the word sneaker": sneaker
+- button "drop the word quickly": quickly
+- button "drop the word across": across
+- button "drop the word the": the
+- button "drop the word pavement": pavement
+- text: ","
+- button "drop the word and": and
+- button "drop the word completely": completely
+- button "drop the word smeared": smeared
+- button "drop the word it": it
+- button "drop the word from": from
+- button "drop the word existence": existence
+- text: 
+```
+
+## State 26  (reached by: step 84: drop the word there)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word A": A
+- button "drop the word heavy": heavy
+- button "drop the word rain": rain
+- button "drop the word fell": fell
+- text: ","
+- button "drop the word and": and
+- button "drop the word the": the
+- button "drop the word villagers": villagers
+- button "drop the word slowly": slowly
+- button "drop the word opened": opened
+- button "drop the word their": their
+- button "drop the word umbrellas": umbrellas
+- text: .
+- button "drop the word The": The
+- button "drop the word rainstorm": rainstorm
+- button "drop the word completely": completely
+- button "drop the word consumed": consumed
+- button "drop the word me": me
+- text: ","
+- button "drop the word but": but
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word stood": stood
+- text: .
+- button "drop the word I": I
+- button "drop the word quickly": quickly
+- button "drop the word ran": ran
+- button "drop the word to": to
+- button "drop the word a": a
+- button "drop the word small": small
+- button "drop the word noodle": noodle
+- button "drop the word shop": shop
+- button "drop the word with": with
+- button "drop the word big": big
+- button "drop the word bowls": bowls
+- button "drop the word of": of
+- button "drop the word plastic": plastic
+- button "drop the word ramen": ramen
+- button "drop the word in": in
+- button "drop the word the": the
+- button "drop the word window": window
+- text: .
+- button "drop the word I": I
+- button "drop the word sat": sat
+- button "drop the word down": down
+- button "drop the word at": at
+- button "drop the word the": the
+- button "drop the word counter": counter
+- button "drop the word with": with
+- button "drop the word all": al
+```
+
+## State 27  (reached by: step 85: drop the word quickly)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word A": A
+- button "drop the word heavy": heavy
+- button "drop the word rain": rain
+- button "drop the word fell": fell
+- text: ","
+- button "drop the word and": and
+- button "drop the word the": the
+- button "drop the word villagers": villagers
+- button "drop the word slowly": slowly
+- button "drop the word opened": opened
+- button "drop the word their": their
+- button "drop the word umbrellas": umbrellas
+- text: .
+- button "drop the word The": The
+- button "drop the word rainstorm": rainstorm
+- button "drop the word completely": completely
+- button "drop the word consumed": consumed
+- button "drop the word me": me
+- text: ","
+- button "drop the word but": but
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word stood": stood
+- text: .
+- button "drop the word I": I
+- button "drop the word ran": ran
+- button "drop the word to": to
+- button "drop the word a": a
+- button "drop the word small": small
+- button "drop the word noodle": noodle
+- button "drop the word shop": shop
+- button "drop the word with": with
+- button "drop the word big": big
+- button "drop the word bowls": bowls
+- button "drop the word of": of
+- button "drop the word plastic": plastic
+- button "drop the word ramen": ramen
+- button "drop the word in": in
+- button "drop the word the": the
+- button "drop the word window": window
+- text: .
+- button "drop the word I": I
+- button "drop the word sat": sat
+- button "drop the word down": down
+- button "drop the word at": at
+- button "drop the word the": the
+- button "drop the word counter": counter
+- button "drop the word with": with
+- button "drop the word all": all
+- button "drop the word the": the
+- butt
+```
+
+## State 28  (reached by: step 90: drop the word small)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word A": A
+- button "drop the word heavy": heavy
+- button "drop the word rain": rain
+- button "drop the word fell": fell
+- text: ","
+- button "drop the word and": and
+- button "drop the word the": the
+- button "drop the word villagers": villagers
+- button "drop the word slowly": slowly
+- button "drop the word opened": opened
+- button "drop the word their": their
+- button "drop the word umbrellas": umbrellas
+- text: .
+- button "drop the word The": The
+- button "drop the word rainstorm": rainstorm
+- button "drop the word completely": completely
+- button "drop the word consumed": consumed
+- button "drop the word me": me
+- text: ","
+- button "drop the word but": but
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word stood": stood
+- button "drop the word there": there
+- text: .
+- button "drop the word I": I
+- button "drop the word quickly": quickly
+- button "drop the word ran": ran
+- button "drop the word to": to
+- button "drop the word a": a
+- button "drop the word noodle": noodle
+- button "drop the word shop": shop
+- button "drop the word with": with
+- button "drop the word big": big
+- button "drop the word bowls": bowls
+- button "drop the word of": of
+- button "drop the word plastic": plastic
+- button "drop the word ramen": ramen
+- button "drop the word in": in
+- button "drop the word the": the
+- button "drop the word window": window
+- text: .
+- button "drop the word I": I
+- button "drop the word sat": sat
+- button "drop the word down": down
+- button "drop the word at": at
+- button "drop the word the": the
+- button "drop the word counter": counter
+- button "drop the word with": with
+- button "drop the word all": all
+- button "drop the word 
+```
+
+## State 29  (reached by: step 93: drop the word right)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Black Spots on the Crosswalk” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word My": My
+- button "drop the word father": father
+- button "drop the word slowly": slowly
+- button "drop the word reached": reached
+- button "drop the word out": out
+- button "drop the word for": for
+- button "drop the word my": my
+- button "drop the word hand": hand
+- button "drop the word as": as
+- button "drop the word we": we
+- button "drop the word stepped": stepped
+- button "drop the word to": to
+- button "drop the word the": the
+- button "drop the word very": very
+- button "drop the word edge": edge
+- button "drop the word of": of
+- button "drop the word the": the
+- button "drop the word curb": curb
+- text: ","
+- button "drop the word though": though
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word thought": thought
+- button "drop the word I": I
+- button "drop the word was": was
+- button "drop the word probably": probably
+- button "drop the word old": old
+- button "drop the word enough": enough
+- button "drop the word that": that
+- button "drop the word perhaps": perhaps
+- button "drop the word I": I
+- button "drop the word didn't": didn't
+- button "drop the word really": really
+- button "drop the word need": need
+- button "drop the word to": to
+- text: .
+- button "drop the word “What": “What
+- button "drop the word are": are
+- button "drop the word those": those
+- button "drop the word black": black
+- button "drop the word spots": spots
+- button "drop the word on": "on"
+- button "drop the word the": the
+- button "drop the word crosswalk?”": crosswalk?”
+- button "drop the word I": I
+- button "drop the word asked": asked
+- button "drop the word him": him
+- button "drop the word quietly": quietly
+- t
+```
+
+## State 30  (reached by: step 94: drop the word very)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Black Spots on the Crosswalk” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word My": My
+- button "drop the word father": father
+- button "drop the word slowly": slowly
+- button "drop the word reached": reached
+- button "drop the word out": out
+- button "drop the word for": for
+- button "drop the word my": my
+- button "drop the word hand": hand
+- button "drop the word as": as
+- button "drop the word we": we
+- button "drop the word stepped": stepped
+- button "drop the word to": to
+- button "drop the word the": the
+- button "drop the word edge": edge
+- button "drop the word of": of
+- button "drop the word the": the
+- button "drop the word curb": curb
+- text: ","
+- button "drop the word though": though
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word thought": thought
+- button "drop the word I": I
+- button "drop the word was": was
+- button "drop the word probably": probably
+- button "drop the word old": old
+- button "drop the word enough": enough
+- button "drop the word that": that
+- button "drop the word perhaps": perhaps
+- button "drop the word I": I
+- button "drop the word didn't": didn't
+- button "drop the word really": really
+- button "drop the word need": need
+- button "drop the word to": to
+- text: .
+- button "drop the word “What": “What
+- button "drop the word are": are
+- button "drop the word those": those
+- button "drop the word black": black
+- button "drop the word spots": spots
+- button "drop the word on": "on"
+- button "drop the word the": the
+- button "drop the word crosswalk?”": crosswalk?”
+- button "drop the word I": I
+- button "drop the word asked": asked
+- button "drop the word him": him
+- button "drop the word quietly": quietly
+- text: .
+- button "drop the word They"
+```
+
+## State 31  (reached by: step 98: drop the word only)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Peach Cobbler” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word talked": talked
+- button "drop the word about": about
+- button "drop the word moving": moving
+- button "drop the word again": again
+- text: .
+- button "drop the word My": My
+- button "drop the word wife": wife
+- button "drop the word even": even
+- button "drop the word made": made
+- button "drop the word me": me
+- button "drop the word sleep": sleep
+- button "drop the word down": down
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word cellar": cellar
+- button "drop the word door": door
+- text: .
+- button "drop the word The": The
+- button "drop the word kids": kids
+- button "drop the word wanted": wanted
+- button "drop the word their": their
+- button "drop the word toys": toys
+- button "drop the word back": back
+- text: ","
+- button "drop the word but": but
+- button "drop the word the": the
+- button "drop the word hives": hives
+- button "drop the word on": "on"
+- button "drop the word my": my
+- button "drop the word hands": hands
+- button "drop the word got": got
+- button "drop the word much": much
+- button "drop the word worse": worse
+- button "drop the word when": when
+- button "drop the word I": I
+- button "drop the word really": really
+- button "drop the word thought": thought
+- button "drop the word about": about
+- button "drop the word actually": actually
+- button "drop the word going": going
+- button "drop the word over": over
+- text: .
+- button "drop the word I": I
+- button "drop the word simply": simply
+- button "drop the word prayed": prayed
+- button "drop the word about": about
+- button "drop the word it": it
+- text: .
+- button "drop the word I": I
+- button "drop the word medita
+```
+
+## State 32  (reached by: step 100: drop the word much)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Peach Cobbler” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word talked": talked
+- button "drop the word about": about
+- button "drop the word moving": moving
+- button "drop the word again": again
+- text: .
+- button "drop the word My": My
+- button "drop the word wife": wife
+- button "drop the word even": even
+- button "drop the word made": made
+- button "drop the word me": me
+- button "drop the word sleep": sleep
+- button "drop the word down": down
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word cellar": cellar
+- button "drop the word door": door
+- text: .
+- button "drop the word The": The
+- button "drop the word kids": kids
+- button "drop the word wanted": wanted
+- button "drop the word their": their
+- button "drop the word toys": toys
+- button "drop the word back": back
+- text: ","
+- button "drop the word but": but
+- button "drop the word the": the
+- button "drop the word hives": hives
+- button "drop the word on": "on"
+- button "drop the word my": my
+- button "drop the word hands": hands
+- button "drop the word got": got
+- button "drop the word worse": worse
+- button "drop the word when": when
+- button "drop the word I": I
+- button "drop the word really": really
+- button "drop the word thought": thought
+- button "drop the word about": about
+- button "drop the word actually": actually
+- button "drop the word going": going
+- button "drop the word over": over
+- text: .
+- button "drop the word I": I
+- button "drop the word simply": simply
+- button "drop the word prayed": prayed
+- button "drop the word about": about
+- button "drop the word it": it
+- text: .
+- button "drop the word I": I
+- button "drop the word meditated": meditated
+- button "drop the word quietly": quietly
+- te
+```
+
+## State 33  (reached by: step 104: drop the word really)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: It plummets, but holds. That word stays. One more tear and it crashes.
+- paragraph: from “Peach Cobbler” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word We": We
+- button "drop the word talked": talked
+- button "drop the word about": about
+- button "drop the word moving": moving
+- button "drop the word again": again
+- text: .
+- button "drop the word My": My
+- button "drop the word wife": wife
+- button "drop the word even": even
+- button "drop the word made": made
+- button "drop the word me": me
+- button "drop the word sleep": sleep
+- button "drop the word down": down
+- button "drop the word by": by
+- button "drop the word the": the
+- button "drop the word cellar": cellar
+- button "drop the word door": door
+- text: .
+- button "drop the word The": The
+- button "drop the word kids": kids
+- button "drop the word wanted": wanted
+- button "drop the word their": their
+- button "drop the word toys": toys
+- button "drop the word back": back
+- text: ","
+- button "drop the word but": but
+- button "drop the word the": the
+- button "drop the word hives": hives
+- button "drop the word on": "on"
+- button "drop the word my": my
+- button "drop the word hands": hands
+- button "drop the word only": only
+- button "drop the word got": got
+- button "drop the word much": much
+- button "drop the word worse": worse
+- button "drop the word when": when
+- button "drop the word I": I
+- button "drop the word thought": thought
+- button "drop the word about": about
+- button "drop the word actually": actually
+- button "drop the word going": going
+- button "drop the word over": over
+- text: .
+- button "drop the word I": I
+- button "drop the word simply": simply
+- button "drop the word prayed": prayed
+- button "drop the word about": about
+- button "drop the word it": it
+- text: .
+- button "drop the word I": I
+- button "drop the word meditated": meditated
+- button "drop
+```
+
+## State 34  (reached by: step 113: drop the word big)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Light. Tap for Dark."'
+- paragraph: A Tight Spiral Studios production for EN195
+- heading "Sandbags v49 a flash fiction climb" [level=1]
+- paragraph: Too heavy to fly. Tap words this piece can live without. Tear the meaning twice, and it crashes.
+- paragraph: from “Ramen at Echigo Kawaguchi” · Matt Walsh
+- 'heading "The cargo manifest: every word is a sandbag; some are holding the piece up" [level=2]'
+- button "drop the word A": A
+- button "drop the word heavy": heavy
+- button "drop the word rain": rain
+- button "drop the word fell": fell
+- text: ","
+- button "drop the word and": and
+- button "drop the word the": the
+- button "drop the word villagers": villagers
+- button "drop the word slowly": slowly
+- button "drop the word opened": opened
+- button "drop the word their": their
+- button "drop the word umbrellas": umbrellas
+- text: .
+- button "drop the word The": The
+- button "drop the word rainstorm": rainstorm
+- button "drop the word completely": completely
+- button "drop the word consumed": consumed
+- button "drop the word me": me
+- text: ","
+- button "drop the word but": but
+- button "drop the word I": I
+- button "drop the word just": just
+- button "drop the word stood": stood
+- button "drop the word there": there
+- text: .
+- button "drop the word I": I
+- button "drop the word quickly": quickly
+- button "drop the word ran": ran
+- button "drop the word to": to
+- button "drop the word a": a
+- button "drop the word small": small
+- button "drop the word noodle": noodle
+- button "drop the word shop": shop
+- button "drop the word with": with
+- button "drop the word bowls": bowls
+- button "drop the word of": of
+- button "drop the word plastic": plastic
+- button "drop the word ramen": ramen
+- button "drop the word in": in
+- button "drop the word the": the
+- button "drop the word window": window
+- text: .
+- button "drop the word I": I
+- button "drop the word sat": sat
+- button "drop the word down": down
+- button "drop the word at": at
+- button "drop the word the": the
+- button "drop the word counter": counter
+- button "drop the word with": with
+- button "drop the word all"
+```
+
+## Steps: what you pressed, what you heard
+
+- step 0: pressed "drop the word A" -> state 1. Heard: no sound. Announced: Lighter, but every next cut is riskier. | Lift 1 of 8.
+- step 1: pressed "drop the word heavy" -> state 2. Heard: no sound. Announced: Lift 2 of 8.
+- step 2: pressed "drop the word rain" -> state 2. Heard: no sound. Announced: “rain” is a strut. the piece opens and closes on rain; cut the first one and the ending loses its echo. | You lost altitude. Climb again, carefully. | Strike. The word rain was load-bearing. The balloon dropped hard but holds.
+- step 3: pressed "drop the word fell" -> state 3. Heard: no sound. Announced: “fell” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word fell was load-bearing.
+- step 4: pressed "Put the last word back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 5: pressed "Try a different piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 6: pressed "drop the word My" -> state 5. Heard: no sound. Announced: “My” was a maybe. The piece survives either way. It fell to the heap, but nothing got lighter. | Dropped the maybe word My. No lift, no harm.
+- step 7: pressed "drop the word father" -> state 5. Heard: no sound. Announced: “father” is a strut. the piece is a transaction between a child and this one man. He has to be named. | You lost altitude. Climb again, carefully. | Strike. The word father was load-bearing. The balloon dropped hard but holds.
+- step 8: pressed "drop the word slowly" -> state 6. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 9: pressed "drop the word reached" -> state 3. Heard: no sound. Announced: “reached” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word reached was load-bearing.
+- step 10: pressed "Fly the next piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 11: pressed "drop the word We" -> state 7. Heard: no sound. Announced: “We” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word We was load-bearing. The balloon dropped hard but holds.
+- step 12: pressed "drop the word talked" -> state 3. Heard: no sound. Announced: “talked” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word talked was load-bearing.
+- step 13: pressed "Fly this one again" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 14: pressed "drop the word about" -> state 7. Heard: no sound. Announced: “about” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word about was load-bearing. The balloon dropped hard but holds.
+- step 15: pressed "drop the word moving" -> state 3. Heard: no sound. Announced: “moving” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word moving was load-bearing.
+- step 16: pressed "Try a different piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 17: pressed "drop the word were" -> state 8. Heard: no sound. Announced: “were” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word were was load-bearing. The balloon dropped hard but holds.
+- step 18: pressed "drop the word just" -> state 9. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 19: pressed "drop the word standing" -> state 3. Heard: no sound. Announced: “standing” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word standing was load-bearing.
+- step 20: pressed "Fly the next piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 21: pressed "drop the word and" -> state 10. Heard: no sound. Announced: “and” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word and was load-bearing. The balloon dropped hard but holds.
+- step 22: pressed "drop the word the" -> state 3. Heard: no sound. Announced: “the” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word the was load-bearing.
+- step 23: pressed "Fly this one again" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 24: pressed "drop the word villagers" -> state 11. Heard: no sound. Announced: “villagers” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word villagers was load-bearing. The balloon dropped hard but holds.
+- step 25: pressed "drop the word opened" -> state 3. Heard: no sound. Announced: “opened” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word opened was load-bearing.
+- step 26: pressed "Try a different piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 27: pressed "drop the word out" -> state 12. Heard: no sound. Announced: Lighter, but every next cut is riskier. | Lift 1 of 7.
+- step 28: pressed "drop the word for" -> state 12. Heard: no sound. Announced: “for” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word for was load-bearing. The balloon dropped hard but holds.
+- step 29: pressed "drop the word my" -> state 3. Heard: no sound. Announced: “my” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word my was load-bearing.
+- step 30: pressed "Fly the next piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 31: pressed "drop the word again" -> state 13. Heard: no sound. Announced: Lighter, but every next cut is riskier. | Lift 1 of 8.
+- step 32: pressed "drop the word wife" -> state 13. Heard: no sound. Announced: “wife” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word wife was load-bearing. The balloon dropped hard but holds.
+- step 33: pressed "drop the word even" -> state 14. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 34: pressed "drop the word made" -> state 3. Heard: no sound. Announced: “made” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word made was load-bearing.
+- step 35: pressed "Fly this one again" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 36: pressed "drop the word me" -> state 15. Heard: no sound. Announced: “me” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word me was load-bearing. The balloon dropped hard but holds.
+- step 37: pressed "drop the word sleep" -> state 3. Heard: no sound. Announced: “sleep” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word sleep was load-bearing.
+- step 38: pressed "Try a different piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 39: pressed "drop the word around" -> state 16. Heard: no sound. Announced: Lighter, but every next cut is riskier. | Lift 1 of 7.
+- step 40: pressed "drop the word by" -> state 16. Heard: no sound. Announced: “by” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word by was load-bearing. The balloon dropped hard but holds.
+- step 41: pressed "drop the word old" -> state 17. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 42: pressed "drop the word payphones" -> state 3. Heard: no sound. Announced: “payphones” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word payphones was load-bearing.
+- step 43: pressed "Fly the next piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 44: pressed "drop the word their" -> state 11. Heard: no sound. Announced: “their” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word their was load-bearing. The balloon dropped hard but holds.
+- step 45: pressed "drop the word umbrellas" -> state 3. Heard: no sound. Announced: “umbrellas” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word umbrellas was load-bearing.
+- step 46: pressed "Fly this one again" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 47: pressed "drop the word The" -> state 11. Heard: no sound. Announced: “The” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word The was load-bearing. The balloon dropped hard but holds.
+- step 48: pressed "drop the word rainstorm" -> state 3. Heard: no sound. Announced: “rainstorm” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word rainstorm was load-bearing.
+- step 49: pressed "Try a different piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 50: pressed "drop the word hand" -> state 18. Heard: no sound. Announced: “hand” is a strut. the entire piece is about whether to take it. | You lost altitude. Climb again, carefully. | Strike. The word hand was load-bearing. The balloon dropped hard but holds.
+- step 51: pressed "drop the word as" -> state 3. Heard: no sound. Announced: “as” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word as was load-bearing.
+- step 52: pressed "Fly the next piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 53: pressed "drop the word down" -> state 19. Heard: no sound. Announced: Lighter, but every next cut is riskier. | Lift 1 of 8.
+- step 54: pressed "drop the word cellar" -> state 19. Heard: no sound. Announced: “cellar” is a strut. the funny-sad specific; he guards the one door the neighbors keep coming through. | You lost altitude. Climb again, carefully. | Strike. The word cellar was load-bearing. The balloon dropped hard but holds.
+- step 55: pressed "drop the word door" -> state 3. Heard: no sound. Announced: “door” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word door was load-bearing.
+- step 56: pressed "Fly this one again" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 57: pressed "drop the word kids" -> state 20. Heard: no sound. Announced: “kids” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word kids was load-bearing. The balloon dropped hard but holds.
+- step 58: pressed "drop the word wanted" -> state 3. Heard: no sound. Announced: “wanted” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word wanted was load-bearing.
+- step 59: pressed "Try a different piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 60: pressed "drop the word across" -> state 21. Heard: no sound. Announced: “across” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word across was load-bearing. The balloon dropped hard but holds.
+- step 61: pressed "drop the word from" -> state 3. Heard: no sound. Announced: “from” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word from was load-bearing.
+- step 62: pressed "Fly the next piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 63: pressed "drop the word completely" -> state 22. Heard: no sound. Announced: Lighter, but every next cut is riskier. | Lift 1 of 8.
+- step 64: pressed "drop the word consumed" -> state 22. Heard: no sound. Announced: “consumed” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word consumed was load-bearing. The balloon dropped hard but holds.
+- step 65: pressed "drop the word but" -> state 3. Heard: no sound. Announced: “but” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word but was load-bearing.
+- step 66: pressed "Fly this one again" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 67: pressed "drop the word I" -> state 11. Heard: no sound. Announced: “I” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word I was load-bearing. The balloon dropped hard but holds.
+- step 68: pressed "drop the word stood" -> state 3. Heard: no sound. Announced: “stood” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word stood was load-bearing.
+- step 69: pressed "Try a different piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 70: pressed "drop the word we" -> state 18. Heard: no sound. Announced: “we” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word we was load-bearing. The balloon dropped hard but holds.
+- step 71: pressed "drop the word stepped" -> state 3. Heard: no sound. Announced: “stepped” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word stepped was load-bearing.
+- step 72: pressed "Fly the next piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 73: pressed "drop the word toys" -> state 23. Heard: no sound. Announced: “toys” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word toys was load-bearing. The balloon dropped hard but holds.
+- step 74: pressed "drop the word back" -> state 24. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 75: pressed "drop the word hives" -> state 3. Heard: no sound. Announced: “hives” is a strut. the body keeping score; the conflict has broken out on his skin. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word hives was load-bearing.
+- step 76: pressed "Fly this one again" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 77: pressed "drop the word on" -> state 23. Heard: no sound. Announced: “on” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word on was load-bearing. The balloon dropped hard but holds.
+- step 78: pressed "drop the word hands" -> state 3. Heard: no sound. Announced: “hands” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word hands was load-bearing.
+- step 79: pressed "Try a different piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 80: pressed "drop the word Sparr's" -> state 21. Heard: no sound. Announced: “Sparr's” is a strut. the real name makes the memory real. Proper nouns are load-bearing in memoir. | You lost altitude. Climb again, carefully. | Strike. The word Sparr's was load-bearing. The balloon dropped hard but holds.
+- step 81: pressed "drop the word patiently" -> state 25. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 82: pressed "drop the word waiting" -> state 3. Heard: no sound. Announced: “waiting” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word waiting was load-bearing.
+- step 83: pressed "Fly the next piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 84: pressed "drop the word there" -> state 26. Heard: no sound. Announced: “there” was a maybe. The piece survives either way. It fell to the heap, but nothing got lighter. | Dropped the maybe word there. No lift, no harm.
+- step 85: pressed "drop the word quickly" -> state 27. Heard: no sound. Announced: Lighter, but every next cut is riskier. | Lift 1 of 8.
+- step 86: pressed "drop the word ran" -> state 27. Heard: no sound. Announced: “ran” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word ran was load-bearing. The balloon dropped hard but holds.
+- step 87: pressed "drop the word to" -> state 3. Heard: no sound. Announced: “to” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word to was load-bearing.
+- step 88: pressed "Fly this one again" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 89: pressed "drop the word a" -> state 11. Heard: no sound. Announced: “a” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word a was load-bearing. The balloon dropped hard but holds.
+- step 90: pressed "drop the word small" -> state 28. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 91: pressed "drop the word noodle" -> state 3. Heard: no sound. Announced: “noodle” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word noodle was load-bearing.
+- step 92: pressed "Try a different piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 93: pressed "drop the word right" -> state 29. Heard: no sound. Announced: Lighter, but every next cut is riskier. | Lift 1 of 7.
+- step 94: pressed "drop the word very" -> state 30. Heard: no sound. Announced: Lift 2 of 7.
+- step 95: pressed "drop the word edge" -> state 30. Heard: no sound. Announced: “edge” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word edge was load-bearing. The balloon dropped hard but holds.
+- step 96: pressed "drop the word of" -> state 3. Heard: no sound. Announced: “of” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word of was load-bearing.
+- step 97: pressed "Fly the next piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 98: pressed "drop the word only" -> state 31. Heard: no sound. Announced: Lighter, but every next cut is riskier. | Lift 1 of 8.
+- step 99: pressed "drop the word got" -> state 31. Heard: no sound. Announced: “got” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word got was load-bearing. The balloon dropped hard but holds.
+- step 100: pressed "drop the word much" -> state 32. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 101: pressed "drop the word worse" -> state 3. Heard: no sound. Announced: “worse” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word worse was load-bearing.
+- step 102: pressed "Fly this one again" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 103: pressed "drop the word when" -> state 23. Heard: no sound. Announced: “when” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word when was load-bearing. The balloon dropped hard but holds.
+- step 104: pressed "drop the word really" -> state 33. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 105: pressed "drop the word thought" -> state 3. Heard: no sound. Announced: “thought” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word thought was load-bearing.
+- step 106: pressed "Try a different piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 107: pressed "drop the word 39" -> state 21. Heard: no sound. Announced: “39” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word 39 was load-bearing. The balloon dropped hard but holds.
+- step 108: pressed "drop the word bus" -> state 3. Heard: no sound. Announced: “bus” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word bus was load-bearing.
+- step 109: pressed "Fly the next piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 110: pressed "drop the word shop" -> state 11. Heard: no sound. Announced: “shop” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word shop was load-bearing. The balloon dropped hard but holds.
+- step 111: pressed "drop the word with" -> state 3. Heard: no sound. Announced: “with” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word with was load-bearing.
+- step 112: pressed "Fly this one again" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+- step 113: pressed "drop the word big" -> state 34. Heard: no sound. Announced: Lighter, but every next cut is riskier. | Lift 1 of 8.
+- step 114: pressed "drop the word bowls" -> state 34. Heard: no sound. Announced: “bowls” is a strut. the sentence tears without it. | You lost altitude. Climb again, carefully. | Strike. The word bowls was load-bearing. The balloon dropped hard but holds.
+- step 115: pressed "drop the word plastic" -> state 3. Heard: no sound. Announced: “plastic” is a strut. the whole image; fake ramen in the window, real hunger at the counter. Cut it and it is just a restaurant. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word plastic was load-bearing.
+- step 116: pressed "Try a different piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 7.
+- step 117: pressed "drop the word curb" -> state 18. Heard: no sound. Announced: “curb” is a strut. the edge the whole piece stands on; one step from the crosswalk and its black spots. | You lost altitude. Climb again, carefully. | Strike. The word curb was load-bearing. The balloon dropped hard but holds.
+- step 118: pressed "drop the word though" -> state 3. Heard: no sound. Announced: “though” is a strut. the sentence tears without it. | Now you know two struts by feel. That is not a loss. That is the lesson. | Crash. The word though was load-bearing.
+- step 119: pressed "Fly the next piece" -> state 0. Heard: no sound. Announced: Every word looks the same. Some are holding the piece up. | Lift 0 of 8.
+
+## Studio Ears Layer 1 verdict on this build
+VERDICT SILENT

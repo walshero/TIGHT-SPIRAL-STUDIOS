@@ -1,0 +1,1012 @@
+# EAR TRANSCRIPT — update-the-model.html
+
+build update-the-model.html · md5 2fa87c2ee20eb54d08fbe495735eb5eb · crawled 2026-12-14T16:01:35+0000 · viewport 400x840
+
+You cannot see the screen. You play with a screen reader and your ears.
+You get the accessibility tree (what a screen reader would read), what was announced aloud,
+and a plain description of every sound. There are no pictures in this transcript on purpose.
+
+## Cold keyboard walk from load (Tab, Tab, Tab...)
+
+Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -> THREE The Full Moon -> Prior confidence, percent -> A drop test with the air removed — so weight is the only thi -> A famous scientist saying the opposite. -> Nothing — I've watched heavy things land first my whole life -> I'm honestly not sure what would. -> Next: the 10% brain › -> Back to the iSLO Suite -> Home — studio front door -> (focus on page body) -> The studio -> The cabinet ...
+
+## State 0  (reached by: cold load)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three The Full Moon"
+  - paragraph: Belief one · the drop test
+  - heading "The Drop Test" [level=2]
+  - paragraph: Aristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are — then name what would actually settle it.
+  - paragraph: The claim
+  - text: Drop a bowling ball and a feather together, and the ball hits the ground first.
+  - paragraph: Because it is heavier. Right?
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "60"
+  - text: 60% certainly false certainly true
+  - paragraph: Before any evidence — what would actually change your mind?
+  - group "What would change your mind":
+    - button "A drop test with the air removed — so weight is the only thing left to matter."
+    - button "A famous scientist saying the opposite."
+    - button "Nothing — I've watched heavy things land first my whole life."
+    - button "I'm honestly not sure what would."
+  - button "Meet the evidence" [disabled]
+  - 'button "Next: the 10% brain ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio
+```
+
+## State 1  (reached by: step 1: TWO The 10% Brain)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three The Full Moon"
+  - paragraph: Belief two · the 10% brain
+  - heading "The 10% Brain" [level=2]
+  - paragraph: "It's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true — we all know we could focus better. But feeling true and being true are different tests."
+  - paragraph: The claim
+  - text: We only use 10% of our brains. The other 90% sits idle.
+  - paragraph: Imagine what you'd do with the rest.
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "50"
+  - text: 50% certainly false certainly true
+  - paragraph: Before any evidence — what would change your mind?
+  - group "What would change your mind":
+    - button "Brain scans of ordinary people doing ordinary things — to see if 90% really goes dark."
+    - button "A convincing TED talk."
+    - button "Nothing — it matches how unfocused I feel."
+    - button "Not sure what would."
+  - button "Meet the evidence" [disabled]
+  - 'button "‹ Back: the drop test"'
+  - 'button "Next: the full moon ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio front door":
+    - /url
+```
+
+## State 2  (reached by: step 2: THREE The Full Moon)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three The Full Moon"
+  - paragraph: Belief three · the full moon
+  - heading "The Full Moon" [level=2]
+  - paragraph:
+    - text: Nurses swear by it. Police swear by it. The word
+    - emphasis: lunatic
+    - text: is built on it. When a belief is this widely shared by experienced people, it feels settled — which is exactly when the scientific move is most useful.
+  - paragraph: The claim
+  - text: A full moon makes people act strangely — more ER visits, more crime, more chaos.
+  - paragraph: Everybody who works nights knows it.
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "55"
+  - text: 55% certainly false certainly true
+  - paragraph: Before any evidence — what would change your mind?
+  - group "What would change your mind":
+    - button "Counting ER visits on full-moon nights vs. all other nights, across many months."
+    - button "More stories from nurses who were there."
+    - button "Nothing — I've felt the full-moon nights myself."
+    - button "Not sure what would."
+  - button "Meet the evidence" [disabled]
+  - 'button "‹ Back: the 10% brain"'
+  - button "See how you updated ›"
+- navigation "Page navigation":
+  - link "Back to the iSL
+```
+
+## State 3  (reached by: step 3: Counting ER visits on full-moon nights vs. all other nights,)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three The Full Moon"
+  - paragraph: Belief three · the full moon
+  - heading "The Full Moon" [level=2]
+  - paragraph:
+    - text: Nurses swear by it. Police swear by it. The word
+    - emphasis: lunatic
+    - text: is built on it. When a belief is this widely shared by experienced people, it feels settled — which is exactly when the scientific move is most useful.
+  - paragraph: The claim
+  - text: A full moon makes people act strangely — more ER visits, more crime, more chaos.
+  - paragraph: Everybody who works nights knows it.
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "55"
+  - text: 55% certainly false certainly true
+  - paragraph: Before any evidence — what would change your mind?
+  - group "What would change your mind":
+    - button "Counting ER visits on full-moon nights vs. all other nights, across many months." [pressed]
+    - button "More stories from nurses who were there."
+    - button "Nothing — I've felt the full-moon nights myself."
+    - button "Not sure what would."
+  - button "Meet the evidence"
+  - 'button "‹ Back: the 10% brain"'
+  - button "See how you updated ›"
+- navigation "Page navigation":
+  - link "Back to the iSLO
+```
+
+## State 4  (reached by: step 4: More stories from nurses who were there.)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three The Full Moon"
+  - paragraph: Belief three · the full moon
+  - heading "The Full Moon" [level=2]
+  - paragraph:
+    - text: Nurses swear by it. Police swear by it. The word
+    - emphasis: lunatic
+    - text: is built on it. When a belief is this widely shared by experienced people, it feels settled — which is exactly when the scientific move is most useful.
+  - paragraph: The claim
+  - text: A full moon makes people act strangely — more ER visits, more crime, more chaos.
+  - paragraph: Everybody who works nights knows it.
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "55"
+  - text: 55% certainly false certainly true
+  - paragraph: Before any evidence — what would change your mind?
+  - group "What would change your mind":
+    - button "Counting ER visits on full-moon nights vs. all other nights, across many months."
+    - button "More stories from nurses who were there." [pressed]
+    - button "Nothing — I've felt the full-moon nights myself."
+    - button "Not sure what would."
+  - button "Meet the evidence"
+  - 'button "‹ Back: the 10% brain"'
+  - button "See how you updated ›"
+- navigation "Page navigation":
+  - link "Back to the iSLO
+```
+
+## State 5  (reached by: step 5: Nothing — I've felt the full-moon nights myself.)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three The Full Moon"
+  - paragraph: Belief three · the full moon
+  - heading "The Full Moon" [level=2]
+  - paragraph:
+    - text: Nurses swear by it. Police swear by it. The word
+    - emphasis: lunatic
+    - text: is built on it. When a belief is this widely shared by experienced people, it feels settled — which is exactly when the scientific move is most useful.
+  - paragraph: The claim
+  - text: A full moon makes people act strangely — more ER visits, more crime, more chaos.
+  - paragraph: Everybody who works nights knows it.
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "55"
+  - text: 55% certainly false certainly true
+  - paragraph: Before any evidence — what would change your mind?
+  - group "What would change your mind":
+    - button "Counting ER visits on full-moon nights vs. all other nights, across many months."
+    - button "More stories from nurses who were there."
+    - button "Nothing — I've felt the full-moon nights myself." [pressed]
+    - button "Not sure what would."
+  - button "Meet the evidence"
+  - 'button "‹ Back: the 10% brain"'
+  - button "See how you updated ›"
+- navigation "Page navigation":
+  - link "Back to the iSLO
+```
+
+## State 6  (reached by: step 6: Not sure what would.)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three The Full Moon"
+  - paragraph: Belief three · the full moon
+  - heading "The Full Moon" [level=2]
+  - paragraph:
+    - text: Nurses swear by it. Police swear by it. The word
+    - emphasis: lunatic
+    - text: is built on it. When a belief is this widely shared by experienced people, it feels settled — which is exactly when the scientific move is most useful.
+  - paragraph: The claim
+  - text: A full moon makes people act strangely — more ER visits, more crime, more chaos.
+  - paragraph: Everybody who works nights knows it.
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "55"
+  - text: 55% certainly false certainly true
+  - paragraph: Before any evidence — what would change your mind?
+  - group "What would change your mind":
+    - button "Counting ER visits on full-moon nights vs. all other nights, across many months."
+    - button "More stories from nurses who were there."
+    - button "Nothing — I've felt the full-moon nights myself."
+    - button "Not sure what would." [pressed]
+  - button "Meet the evidence"
+  - 'button "‹ Back: the 10% brain"'
+  - button "See how you updated ›"
+- navigation "Page navigation":
+  - link "Back to the iSLO
+```
+
+## State 7  (reached by: step 7: Meet the evidence)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three · updated The Full Moon"
+  - paragraph: Belief three · the full moon
+  - heading "The Full Moon" [level=2]
+  - paragraph:
+    - text: Nurses swear by it. Police swear by it. The word
+    - emphasis: lunatic
+    - text: is built on it. When a belief is this widely shared by experienced people, it feels settled — which is exactly when the scientific move is most useful.
+  - paragraph: The claim
+  - text: A full moon makes people act strangely — more ER visits, more crime, more chaos.
+  - paragraph: Everybody who works nights knows it.
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "55"
+  - text: 55% certainly false certainly true
+  - paragraph: Before any evidence — what would change your mind?
+  - group "What would change your mind":
+    - button "Counting ER visits on full-moon nights vs. all other nights, across many months."
+    - button "More stories from nurses who were there."
+    - button "Nothing — I've felt the full-moon nights myself."
+    - button "Not sure what would." [pressed]
+  - button "Meet the evidence"
+  - paragraph: The evidence
+  - paragraph: Researchers have done exactly that count, many times. A review pooling dozens
+```
+
+## State 8  (reached by: step 9: Brain scans of ordinary people doing ordinary things — to se)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three · updated The Full Moon"
+  - paragraph: Belief two · the 10% brain
+  - heading "The 10% Brain" [level=2]
+  - paragraph: "It's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true — we all know we could focus better. But feeling true and being true are different tests."
+  - paragraph: The claim
+  - text: We only use 10% of our brains. The other 90% sits idle.
+  - paragraph: Imagine what you'd do with the rest.
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "50"
+  - text: 50% certainly false certainly true
+  - paragraph: Before any evidence — what would change your mind?
+  - group "What would change your mind":
+    - button "Brain scans of ordinary people doing ordinary things — to see if 90% really goes dark." [pressed]
+    - button "A convincing TED talk."
+    - button "Nothing — it matches how unfocused I feel."
+    - button "Not sure what would."
+  - button "Meet the evidence"
+  - 'button "‹ Back: the drop test"'
+  - 'button "Next: the full moon ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio front door":
+ 
+```
+
+## State 9  (reached by: step 10: A convincing TED talk.)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three · updated The Full Moon"
+  - paragraph: Belief two · the 10% brain
+  - heading "The 10% Brain" [level=2]
+  - paragraph: "It's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true — we all know we could focus better. But feeling true and being true are different tests."
+  - paragraph: The claim
+  - text: We only use 10% of our brains. The other 90% sits idle.
+  - paragraph: Imagine what you'd do with the rest.
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "50"
+  - text: 50% certainly false certainly true
+  - paragraph: Before any evidence — what would change your mind?
+  - group "What would change your mind":
+    - button "Brain scans of ordinary people doing ordinary things — to see if 90% really goes dark."
+    - button "A convincing TED talk." [pressed]
+    - button "Nothing — it matches how unfocused I feel."
+    - button "Not sure what would."
+  - button "Meet the evidence"
+  - 'button "‹ Back: the drop test"'
+  - 'button "Next: the full moon ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio front door":
+ 
+```
+
+## State 10  (reached by: step 11: Nothing — it matches how unfocused I feel.)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three · updated The Full Moon"
+  - paragraph: Belief two · the 10% brain
+  - heading "The 10% Brain" [level=2]
+  - paragraph: "It's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true — we all know we could focus better. But feeling true and being true are different tests."
+  - paragraph: The claim
+  - text: We only use 10% of our brains. The other 90% sits idle.
+  - paragraph: Imagine what you'd do with the rest.
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "50"
+  - text: 50% certainly false certainly true
+  - paragraph: Before any evidence — what would change your mind?
+  - group "What would change your mind":
+    - button "Brain scans of ordinary people doing ordinary things — to see if 90% really goes dark."
+    - button "A convincing TED talk."
+    - button "Nothing — it matches how unfocused I feel." [pressed]
+    - button "Not sure what would."
+  - button "Meet the evidence"
+  - 'button "‹ Back: the drop test"'
+  - 'button "Next: the full moon ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio front door":
+ 
+```
+
+## State 11  (reached by: step 13: A drop test with the air removed — so weight is the only thi)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three · updated The Full Moon"
+  - paragraph: Belief one · the drop test
+  - heading "The Drop Test" [level=2]
+  - paragraph: Aristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are — then name what would actually settle it.
+  - paragraph: The claim
+  - text: Drop a bowling ball and a feather together, and the ball hits the ground first.
+  - paragraph: Because it is heavier. Right?
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "60"
+  - text: 60% certainly false certainly true
+  - paragraph: Before any evidence — what would actually change your mind?
+  - group "What would change your mind":
+    - button "A drop test with the air removed — so weight is the only thing left to matter." [pressed]
+    - button "A famous scientist saying the opposite."
+    - button "Nothing — I've watched heavy things land first my whole life."
+    - button "I'm honestly not sure what would."
+  - button "Meet the evidence"
+  - 'button "Next: the 10% brain ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home
+```
+
+## State 12  (reached by: step 14: A famous scientist saying the opposite.)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three · updated The Full Moon"
+  - paragraph: Belief one · the drop test
+  - heading "The Drop Test" [level=2]
+  - paragraph: Aristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are — then name what would actually settle it.
+  - paragraph: The claim
+  - text: Drop a bowling ball and a feather together, and the ball hits the ground first.
+  - paragraph: Because it is heavier. Right?
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "60"
+  - text: 60% certainly false certainly true
+  - paragraph: Before any evidence — what would actually change your mind?
+  - group "What would change your mind":
+    - button "A drop test with the air removed — so weight is the only thing left to matter."
+    - button "A famous scientist saying the opposite." [pressed]
+    - button "Nothing — I've watched heavy things land first my whole life."
+    - button "I'm honestly not sure what would."
+  - button "Meet the evidence"
+  - 'button "Next: the 10% brain ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home
+```
+
+## State 13  (reached by: step 15: Nothing — I've watched heavy things land first my whole life)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three · updated The Full Moon"
+  - paragraph: Belief one · the drop test
+  - heading "The Drop Test" [level=2]
+  - paragraph: Aristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are — then name what would actually settle it.
+  - paragraph: The claim
+  - text: Drop a bowling ball and a feather together, and the ball hits the ground first.
+  - paragraph: Because it is heavier. Right?
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "60"
+  - text: 60% certainly false certainly true
+  - paragraph: Before any evidence — what would actually change your mind?
+  - group "What would change your mind":
+    - button "A drop test with the air removed — so weight is the only thing left to matter."
+    - button "A famous scientist saying the opposite."
+    - button "Nothing — I've watched heavy things land first my whole life." [pressed]
+    - button "I'm honestly not sure what would."
+  - button "Meet the evidence"
+  - 'button "Next: the 10% brain ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home
+```
+
+## State 14  (reached by: step 16: I'm honestly not sure what would.)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three · updated The Full Moon"
+  - paragraph: Belief one · the drop test
+  - heading "The Drop Test" [level=2]
+  - paragraph: Aristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are — then name what would actually settle it.
+  - paragraph: The claim
+  - text: Drop a bowling ball and a feather together, and the ball hits the ground first.
+  - paragraph: Because it is heavier. Right?
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "60"
+  - text: 60% certainly false certainly true
+  - paragraph: Before any evidence — what would actually change your mind?
+  - group "What would change your mind":
+    - button "A drop test with the air removed — so weight is the only thing left to matter."
+    - button "A famous scientist saying the opposite."
+    - button "Nothing — I've watched heavy things land first my whole life."
+    - button "I'm honestly not sure what would." [pressed]
+  - button "Meet the evidence"
+  - 'button "Next: the 10% brain ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home
+```
+
+## State 15  (reached by: step 17: Next: the 10% brain ›)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three · updated The Full Moon"
+  - paragraph: Belief two · the 10% brain
+  - heading "The 10% Brain" [level=2]
+  - paragraph: "It's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true — we all know we could focus better. But feeling true and being true are different tests."
+  - paragraph: The claim
+  - text: We only use 10% of our brains. The other 90% sits idle.
+  - paragraph: Imagine what you'd do with the rest.
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "50"
+  - text: 50% certainly false certainly true
+  - paragraph: Before any evidence — what would change your mind?
+  - group "What would change your mind":
+    - button "Brain scans of ordinary people doing ordinary things — to see if 90% really goes dark."
+    - button "A convincing TED talk."
+    - button "Nothing — it matches how unfocused I feel." [pressed]
+    - button "Not sure what would."
+  - button "Meet the evidence"
+  - 'button "‹ Back: the drop test"'
+  - 'button "Next: the full moon ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio front door":
+ 
+```
+
+## State 16  (reached by: step 18: Next: the full moon ›)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three · updated The Full Moon"
+  - paragraph: Belief three · the full moon
+  - heading "The Full Moon" [level=2]
+  - paragraph:
+    - text: Nurses swear by it. Police swear by it. The word
+    - emphasis: lunatic
+    - text: is built on it. When a belief is this widely shared by experienced people, it feels settled — which is exactly when the scientific move is most useful.
+  - paragraph: The claim
+  - text: A full moon makes people act strangely — more ER visits, more crime, more chaos.
+  - paragraph: Everybody who works nights knows it.
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "55"
+  - text: 55% certainly false certainly true
+  - paragraph: Before any evidence — what would change your mind?
+  - group "What would change your mind":
+    - button "Counting ER visits on full-moon nights vs. all other nights, across many months."
+    - button "More stories from nurses who were there."
+    - button "Nothing — I've felt the full-moon nights myself."
+    - button "Not sure what would." [pressed]
+  - button "Meet the evidence"
+  - paragraph: The evidence
+  - paragraph: Researchers have done exactly that count, many times. A review pooling dozens
+```
+
+## State 17  (reached by: step 19: See how you updated ›)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three · updated The Full Moon"
+  - paragraph: Your updating profile
+  - heading "Being right first was never the point." [level=2]
+  - paragraph: Here is what you did with each belief — where you started, whether you named a real test, and how far the evidence moved you. There is no winning score. Moving honestly is the whole skill.
+  - text: The Drop Test not played — go back and meet the evidence The 10% Brain not played — go back and meet the evidence The Full Moon 55% → 55% · held at 55% · no test named
+  - heading "The loop that is science" [level=3]
+  - list:
+    - listitem: Hypothesis — state the belief so it could be proven wrong. "Heavier falls faster" is science; "some things are meant to fall" is not — nothing could test it.
+    - listitem: Evidence — go to the world and weigh what it actually shows. A story, a feeling, or a crowd agreeing are not the same as a count in a vacuum.
+    - listitem: Revision — move your confidence by however much the evidence earns. Not all the way for a rumor; a long way for a clean test. Then run the loop again.
+  - paragraph: "Where the evidence comes from. The drop test: NASA's Apollo 15 hammer–feather demonstration (1971) and Galileo's Two New Sci
+```
+
+## State 18  (reached by: step 24: ‹ Back: the drop test)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
+  - heading "How sure are you — and what would change your mind?" [level=1]:
+    - text: How sure are you — and
+    - emphasis: what would change your mind?
+  - paragraph: "Science is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update — by however much the evidence earns."
+  - paragraph: Three beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.
+  - paragraph: State a prior · Name the test · Meet the evidence · Update
+  - tablist "Three beliefs":
+    - tab "One The Drop Test"
+    - tab "Two The 10% Brain"
+    - tab "Three · updated The Full Moon"
+  - paragraph: Belief one · the drop test
+  - heading "The Drop Test" [level=2]
+  - paragraph: Aristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are — then name what would actually settle it.
+  - paragraph: The claim
+  - text: Drop a bowling ball and a feather together, and the ball hits the ground first.
+  - paragraph: Because it is heavier. Right?
+  - paragraph: Right now, how likely is the claim TRUE?
+  - slider "Prior confidence, percent": "60"
+  - text: 60% certainly false certainly true
+  - paragraph: Before any evidence — what would actually change your mind?
+  - group "What would change your mind":
+    - button "A drop test with the air removed — so weight is the only thing left to matter."
+    - button "A famous scientist saying the opposite."
+    - button "Nothing — I've watched heavy things land first my whole life."
+    - button "I'm honestly not sure what would." [pressed]
+  - button "Meet the evidence"
+  - 'button "Next: the 10% brain ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home
+```
+
+## Steps: what you pressed, what you heard
+
+- step 0: pressed "ONE The Drop Test" -> state 0. Heard: no sound. Announced: nothing announced
+- step 1: pressed "TWO The 10% Brain" -> state 1. Heard: no sound. Announced: nothing announced
+- step 2: pressed "THREE The Full Moon" -> state 2. Heard: no sound. Announced: nothing announced
+- step 3: pressed "Counting ER visits on full-moon nights vs. all other nights," -> state 3. Heard: no sound. Announced: nothing announced
+- step 4: pressed "More stories from nurses who were there." -> state 4. Heard: no sound. Announced: nothing announced
+- step 5: pressed "Nothing — I've felt the full-moon nights myself." -> state 5. Heard: no sound. Announced: nothing announced
+- step 6: pressed "Not sure what would." -> state 6. Heard: no sound. Announced: nothing announced
+- step 7: pressed "Meet the evidence" -> state 7. Heard: no sound. Announced: nothing announced
+- step 8: pressed "‹ Back: the 10% brain" -> state 1. Heard: no sound. Announced: nothing announced
+- step 9: pressed "Brain scans of ordinary people doing ordinary things — to se" -> state 8. Heard: no sound. Announced: nothing announced
+- step 10: pressed "A convincing TED talk." -> state 9. Heard: no sound. Announced: nothing announced
+- step 11: pressed "Nothing — it matches how unfocused I feel." -> state 10. Heard: no sound. Announced: nothing announced
+- step 12: pressed "‹ Back: the drop test" -> state 0. Heard: no sound. Announced: nothing announced
+- step 13: pressed "A drop test with the air removed — so weight is the only thi" -> state 11. Heard: no sound. Announced: nothing announced
+- step 14: pressed "A famous scientist saying the opposite." -> state 12. Heard: no sound. Announced: nothing announced
+- step 15: pressed "Nothing — I've watched heavy things land first my whole life" -> state 13. Heard: no sound. Announced: nothing announced
+- step 16: pressed "I'm honestly not sure what would." -> state 14. Heard: no sound. Announced: nothing announced
+- step 17: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 18: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 19: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 20: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 21: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 22: pressed "Meet the evidence" -> state 7. Heard: no sound. Announced: nothing announced
+- step 23: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 24: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 25: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 26: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 27: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 28: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 29: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 30: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 31: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 32: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 33: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 34: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 35: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 36: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 37: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 38: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 39: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 40: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 41: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 42: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 43: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 44: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 45: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 46: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 47: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 48: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 49: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 50: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 51: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 52: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 53: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 54: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 55: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 56: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 57: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 58: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 59: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 60: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 61: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 62: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 63: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 64: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 65: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 66: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 67: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 68: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 69: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 70: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 71: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 72: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 73: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 74: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 75: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 76: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 77: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 78: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 79: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 80: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 81: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 82: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 83: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 84: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 85: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 86: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 87: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 88: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 89: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 90: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 91: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 92: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 93: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 94: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 97: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 98: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 99: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 100: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 101: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 102: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 103: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 104: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 105: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 106: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 107: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 108: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 109: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 110: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 111: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 112: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 113: pressed "THREE The Full Moon" -> state 16. Heard: no sound. Announced: nothing announced
+- step 114: pressed "‹ Back: the 10% brain" -> state 15. Heard: no sound. Announced: nothing announced
+- step 115: pressed "‹ Back: the drop test" -> state 18. Heard: no sound. Announced: nothing announced
+- step 116: pressed "Next: the 10% brain ›" -> state 15. Heard: no sound. Announced: nothing announced
+- step 117: pressed "Next: the full moon ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 118: pressed "See how you updated ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 119: pressed "TWO The 10% Brain" -> state 15. Heard: no sound. Announced: nothing announced
+
+## Studio Ears Layer 1 verdict on this build
+VERDICT SILENT

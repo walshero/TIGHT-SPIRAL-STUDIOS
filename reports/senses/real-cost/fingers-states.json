@@ -1,0 +1,220 @@
+{
+ "stamp": "build real-cost.html \u00b7 md5 3797fb8c761aa246d3dee11766df51f6 \u00b7 crawled 2026-12-14T15:57:19+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 4,
+   "under_tap_floor": [
+    [
+     "Your guess",
+     150,
+     41
+    ],
+    [
+     "Show me the whole number",
+     252,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Your guess",
+     -39
+    ],
+    [
+     "Show me the whole number",
+     16
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 3,
+   "under_tap_floor": [
+    [
+     "Show me cost per use",
+     209,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Show me cost per use",
+     -17
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 3,
+   "under_tap_floor": [
+    [
+     "Show me the hours",
+     188,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Show me the hours",
+     0
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 4,
+   "under_tap_floor": [
+    [
+     "Your guess",
+     150,
+     41
+    ],
+    [
+     "Show me the total",
+     177,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Your guess",
+     -2
+    ],
+    [
+     "Show me the total",
+     53
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "ONE The Commute": 1,
+  "TWO The Hours": 2,
+  "THREE The Book": 3,
+  "FOUR The Whole Bill": 4,
+  "Show me the whole number": 5,
+  "\u2039 Back: the book": 6,
+  "Show me cost per use": 7,
+  "\u2039 Back: the hours": 8,
+  "Show me the hours": 9,
+  "\u2039 Back: the commute": 10,
+  "Show me the total": 11,
+  "Next: the hours \u203a": 12,
+  "Next: the book \u203a": 13,
+  "Next: the whole bill \u203a": 14,
+  "See what you read \u203a": 15
+ }
+}

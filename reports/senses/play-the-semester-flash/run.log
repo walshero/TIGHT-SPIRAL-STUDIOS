@@ -1,0 +1,33 @@
+== STUDIO SENSES  ./play-the-semester-flash.html
+  SENSES CRAWL  play-the-semester-flash.html  md5 f3a60938c59c1c73ada26512f2fab350
+    states 4 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage SHALLOW  3/4 screens reached: role, student, unlock  (never reached: instructor)
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/play-the-semester-flash/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  play-the-semester-flash.html  md5 f3a60938c59c1c73ada26512f2fab350
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  play-the-semester-flash.html  md5 f3a60938c59c1c73ada26512f2fab350  (120 taps, 4 states)
+  HALT  P2 path in view: 'Open what fits →' (student -> unlock) needed a scroll
+  HALT  P3 shallow: never reached instructor
+  VERDICT HALT
+-- feel
+  FEEL PROBE  play-the-semester-flash.html
+    taps 1  answered 1  median first answer ~60 ms
+    frames 221  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    WARN could not tap button#asInstructor: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    == PASS
+-- top floor
+  PASS ./play-the-semester-flash.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 1 defect(s):
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  play-the-semester-flash.html  md5 f3a60938c59c1c73ada26512f2fab350
+    sighted.md 156 lines · ear.md 158 lines · fingers-states.json: 0 under-floor targets across 4 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/play-the-semester-flash; they predict, the founder's play grades)
+exit=1

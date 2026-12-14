@@ -1,0 +1,29 @@
+== STUDIO SENSES  ./reading-lamp.html
+  SENSES CRAWL  reading-lamp.html  md5 14ca3bb58e979a87ebd09480fe8bce10
+    states 27 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/reading-lamp/manifest.json
+  (no .screen census: single-scene build, coverage not judged)
+-- ears
+  STUDIO EARS · LAYER 1  reading-lamp.html  md5 14ca3bb58e979a87ebd09480fe8bce10
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  reading-lamp.html  md5 14ca3bb58e979a87ebd09480fe8bce10  (120 taps, 27 states)
+  WARN  P3 single-scene build: no .screen census, coverage not judged
+  VERDICT PASS
+-- feel
+  FEEL PROBE  reading-lamp.html
+    taps 1  answered 1  median first answer ~60 ms
+    frames 139  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./reading-lamp.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 3 defect(s):
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  reading-lamp.html  md5 14ca3bb58e979a87ebd09480fe8bce10
+    sighted.md 317 lines · ear.md 273 lines · fingers-states.json: 53 under-floor targets across 27 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/reading-lamp; they predict, the founder's play grades)
+exit=1

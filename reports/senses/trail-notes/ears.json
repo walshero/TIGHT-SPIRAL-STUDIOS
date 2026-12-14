@@ -1,0 +1,10 @@
+{
+ "build": "trail-notes.html",
+ "md5": "77d537197bb8eafbc2783b31f35c3673",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

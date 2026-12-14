@@ -1,0 +1,361 @@
+{
+ "stamp": "build update-the-model.html \u00b7 md5 2fa87c2ee20eb54d08fbe495735eb5eb \u00b7 crawled 2026-12-14T16:01:35+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Prior confidence, percent",
+     230
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Prior confidence, percent",
+     230
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Prior confidence, percent",
+     230
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Prior confidence, percent",
+     230
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Prior confidence, percent",
+     219
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Prior confidence, percent",
+     219
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Prior confidence, percent",
+     219
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Prior confidence, percent",
+     230
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Prior confidence, percent",
+     230
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Prior confidence, percent",
+     230
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Prior confidence, percent",
+     230
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 18,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "ONE The Drop Test": 1,
+  "TWO The 10% Brain": 2,
+  "THREE The Full Moon": 3,
+  "Counting ER visits on full-moon nights v": 4,
+  "More stories from nurses who were there.": 5,
+  "Nothing \u2014 I've felt the full-moon nights": 6,
+  "Not sure what would.": 7,
+  "Meet the evidence": 8,
+  "\u2039 Back: the 10% brain": 9,
+  "Brain scans of ordinary people doing ord": 10,
+  "A convincing TED talk.": 11,
+  "Nothing \u2014 it matches how unfocused I fee": 12,
+  "\u2039 Back: the drop test": 13,
+  "A drop test with the air removed \u2014 so we": 14,
+  "A famous scientist saying the opposite.": 15,
+  "Nothing \u2014 I've watched heavy things land": 16,
+  "I'm honestly not sure what would.": 17,
+  "Next: the 10% brain \u203a": 18,
+  "Next: the full moon \u203a": 19,
+  "See how you updated \u203a": 20
+ }
+}

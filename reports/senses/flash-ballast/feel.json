@@ -1,0 +1,26 @@
+{
+ "build": "./flash-ballast.html",
+ "taps": 2,
+ "answered": 2,
+ "median_first_ms": 60,
+ "frames": 67,
+ "p50_ms": 16.7,
+ "p95_ms": 16.8,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [],
+ "rows": [
+  {
+   "control": "button#toPlay",
+   "label": "Walk up to the balloon \u2192",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#seBack",
+   "label": "Back",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

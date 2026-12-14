@@ -1,0 +1,10 @@
+{
+ "build": "behind-this-door.html",
+ "md5": "19b71e740c5eae9e2624355b4d85ac33",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

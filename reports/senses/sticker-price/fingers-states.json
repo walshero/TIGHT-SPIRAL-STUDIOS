@@ -1,0 +1,427 @@
+{
+ "stamp": "build sticker-price.html \u00b7 md5 0d272512aa6b204153af63385d2776f6 \u00b7 crawled 2026-12-14T15:59:35+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "1 year",
+     -9
+    ],
+    [
+     "4 years (a degree)",
+     -9
+    ],
+    [
+     "10 years",
+     -9
+    ],
+    [
+     "Your guess for the total",
+     127
+    ],
+    [
+     "Multiply it out",
+     127
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Count last year",
+     121
+    ],
+    [
+     "Count this year",
+     215
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Count last year",
+     121
+    ],
+    [
+     "Count this year",
+     215
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Still alarming",
+     -10
+    ],
+    [
+     "Smaller than it sounded",
+     -10
+    ],
+    [
+     "Put the counts back",
+     46
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Your guess for the net price",
+     93
+    ],
+    [
+     "Show me the net",
+     93
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Amount borrowed",
+     221
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Amount borrowed",
+     221
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Amount borrowed",
+     221
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "3 years",
+     -9
+    ],
+    [
+     "5 years",
+     -9
+    ],
+    [
+     "10 years",
+     -9
+    ],
+    [
+     "20 years",
+     -9
+    ],
+    [
+     "Your guess for the monthly pay",
+     127
+    ],
+    [
+     "Show me the price",
+     127
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 18,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 19,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "ONE The Loan": 1,
+  "TWO The Sticker": 2,
+  "THREE The Statistic": 3,
+  "FOUR The Small Charge": 4,
+  "1 year": 5,
+  "4 years (a degree)": 6,
+  "10 years": 7,
+  "Multiply it out": 8,
+  "\u2039 Back: the statistic": 9,
+  "Still alarming": 10,
+  "Smaller than it sounded": 11,
+  "Put the counts back": 12,
+  "\u2039 Back: the sticker": 13,
+  "Show me the net": 14,
+  "\u2039 Back: the loan": 15,
+  "3 years": 16,
+  "5 years": 17,
+  "20 years": 18,
+  "Show me the price": 19,
+  "Next: the sticker \u203a": 20,
+  "Next: the statistic \u203a": 21,
+  "Next: the small charge \u203a": 22,
+  "See what you read \u203a": 23
+ }
+}

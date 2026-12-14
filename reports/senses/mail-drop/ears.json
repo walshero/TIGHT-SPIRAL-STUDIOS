@@ -1,0 +1,10 @@
+{
+ "build": "mail-drop.html",
+ "md5": "639c0cc79c03a9ed907a9f1d31fc510f",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

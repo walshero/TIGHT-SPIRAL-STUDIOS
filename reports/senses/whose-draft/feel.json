@@ -1,0 +1,43 @@
+{
+ "build": "./whose-draft.html",
+ "taps": 4,
+ "answered": 4,
+ "median_first_ms": 60,
+ "frames": 573,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
+ ],
+ "rows": [
+  {
+   "control": "button",
+   "label": "STEP ONE\nThe Ideas",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "STEP TWO\nThe Evidence",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "STEP THREE\nThe Draft",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "STEP FOUR\nThe Polish",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

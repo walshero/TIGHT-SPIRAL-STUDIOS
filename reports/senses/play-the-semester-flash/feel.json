@@ -1,0 +1,22 @@
+{
+ "build": "./play-the-semester-flash.html",
+ "taps": 1,
+ "answered": 1,
+ "median_first_ms": 60,
+ "frames": 221,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "could not tap button#asInstructor: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
+ ],
+ "rows": [
+  {
+   "control": "button#asStudent",
+   "label": "I'm a student\nI'll say where I",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

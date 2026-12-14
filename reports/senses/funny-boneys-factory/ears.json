@@ -1,0 +1,10 @@
+{
+ "build": "funny-boneys-factory.html",
+ "md5": "167a3511fa3f7bd3db05785b7238d1f3",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

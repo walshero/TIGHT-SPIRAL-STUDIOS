@@ -1,0 +1,692 @@
+{
+ "build": "cliche-cabinet.html",
+ "md5": "e679f8c9d8d61ec0d3eeede32631b0a2",
+ "sha256": "ce8e9ee676d7ea58f16b126e8d957e70f842c4163a6ce767d3121e3c89f6f9d9",
+ "viewport": {
+  "width": 400,
+  "height": 840
+ },
+ "crawled": "2026-12-14T15:53:22+0000",
+ "tool": "senses-crawl.py v2.1",
+ "states": [
+  {
+   "n": 0,
+   "sig": "66b4b1b3903d",
+   "reached_by": "cold load",
+   "png": "states/00.png",
+   "aria": "states/00.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "The studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 14,
+     "y": 9,
+     "w": 73,
+     "h": 48,
+     "hw": 73,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "The cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 160,
+     "y": 9,
+     "w": 81,
+     "h": 48,
+     "hw": 81,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "1 Clich\u00e9 Field AFTER ASTEROIDS Read the drifting phrases. Fi",
+     "visible": "1 Clich\u00e9 Field AFTER ASTEROIDS Read the drifting phrases. Fi",
+     "tag": "a",
+     "id": "",
+     "cls": "cart sel",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 20,
+     "y": 287,
+     "w": 360,
+     "h": 247,
+     "hw": 360,
+     "hh": 247,
+     "inView": true
+    },
+    {
+     "name": "2 Clich\u00e9 Line AFTER SPACE INVADERS A sentence locks behind a",
+     "visible": "2 Clich\u00e9 Line AFTER SPACE INVADERS A sentence locks behind a",
+     "tag": "a",
+     "id": "",
+     "cls": "cart",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 20,
+     "y": 549,
+     "w": 360,
+     "h": 265,
+     "hw": 360,
+     "hh": 265,
+     "inView": true
+    },
+    {
+     "name": "3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+     "visible": "3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+     "tag": "a",
+     "id": "",
+     "cls": "cart",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 20,
+     "y": 826,
+     "w": 360,
+     "h": 247,
+     "hw": 360,
+     "hh": 247,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "seBack",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 126,
+     "y": 1190,
+     "w": 69,
+     "h": 48,
+     "hw": 69,
+     "hh": 48,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 205,
+     "y": 1190,
+     "w": 69,
+     "h": 48,
+     "hw": 69,
+     "hh": 48,
+     "inView": false
+    }
+   ],
+   "text": "Turn your phone sideways\nto play The Clich\u00e9 Cabinet\nStudio\nCabinet\n\nLast updated December 14, 2026\n\nThe Clich\u00e9 Cabinet LAB\nKILL YOUR CLICH\u00c9S\nTIGHT SPIRAL STUDIOS\nARCADE \u00b7 3 CARTRIDGES\n1\nClich\u00e9 Field\nAFTER ASTEROIDS\n\nRead the drifting phrases. Fire the clich\u00e9s onto the pile; beam the living lines in to build a microfiction.\n\nRecognize. Fire vs. beam.\nINSERT \u00b7 PLAY\n2\nClich\u00e9 Line\nAFTER SPACE INVADERS\n\nA sentence locks behind a force field. Read it, then cut the clich\u00e9 before it reaches press \u2014 and spare every honest word.\n\nDiscipline. Read, then fire.\nINSERT \u00b7 PLAY\n3\nClich\u00e9 City\nAFTER TETRIS\n\nStack the clich\u00e9s you collected into a skyline. Rotate to fit, complete a floor, zone a district and raise a landmark.\n\nBuild. Place & rotate.\nINSERT \u00b7 PLAY\nCABINET DRAWER\n0 filed yet \u2014 every clich\u00e9 you clear in a game drops in here\nBack\nHome",
+   "headings": [
+    "The Clich\u00e9 Cabinet LAB",
+    "Clich\u00e9 Field",
+    "Clich\u00e9 Line",
+    "Clich\u00e9 City"
+   ]
+  },
+  {
+   "n": 1,
+   "sig": "b2688f3e3fff",
+   "reached_by": "step 2: 3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+   "png": "states/01.png",
+   "aria": "states/01.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "The studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 14,
+     "y": 9,
+     "w": 73,
+     "h": 48,
+     "hw": 73,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "The cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 160,
+     "y": 9,
+     "w": 81,
+     "h": 48,
+     "hw": 81,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "1 Clich\u00e9 Field AFTER ASTEROIDS Read the drifting phrases. Fi",
+     "visible": "1 Clich\u00e9 Field AFTER ASTEROIDS Read the drifting phrases. Fi",
+     "tag": "a",
+     "id": "",
+     "cls": "cart sel",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 20,
+     "y": -127,
+     "w": 360,
+     "h": 247,
+     "hw": 360,
+     "hh": 247,
+     "inView": true
+    },
+    {
+     "name": "2 Clich\u00e9 Line AFTER SPACE INVADERS A sentence locks behind a",
+     "visible": "2 Clich\u00e9 Line AFTER SPACE INVADERS A sentence locks behind a",
+     "tag": "a",
+     "id": "",
+     "cls": "cart",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 20,
+     "y": 135,
+     "w": 360,
+     "h": 265,
+     "hw": 360,
+     "hh": 265,
+     "inView": true
+    },
+    {
+     "name": "3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+     "visible": "3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+     "tag": "a",
+     "id": "",
+     "cls": "cart",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 20,
+     "y": 412,
+     "w": 360,
+     "h": 247,
+     "hw": 360,
+     "hh": 247,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "seBack",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 126,
+     "y": 776,
+     "w": 69,
+     "h": 48,
+     "hw": 69,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 205,
+     "y": 776,
+     "w": 69,
+     "h": 48,
+     "hw": 69,
+     "hh": 48,
+     "inView": true
+    }
+   ],
+   "text": "Turn your phone sideways\nto play The Clich\u00e9 Cabinet\nStudio\nCabinet\n\nLast updated December 14, 2026\n\nThe Clich\u00e9 Cabinet LAB\nKILL YOUR CLICH\u00c9S\nTIGHT SPIRAL STUDIOS\nARCADE \u00b7 3 CARTRIDGES\n1\nClich\u00e9 Field\nAFTER ASTEROIDS\n\nRead the drifting phrases. Fire the clich\u00e9s onto the pile; beam the living lines in to build a microfiction.\n\nRecognize. Fire vs. beam.\nINSERT \u00b7 PLAY\n2\nClich\u00e9 Line\nAFTER SPACE INVADERS\n\nA sentence locks behind a force field. Read it, then cut the clich\u00e9 before it reaches press \u2014 and spare every honest word.\n\nDiscipline. Read, then fire.\nINSERT \u00b7 PLAY\n3\nClich\u00e9 City\nAFTER TETRIS\n\nStack the clich\u00e9s you collected into a skyline. Rotate to fit, complete a floor, zone a district and raise a landmark.\n\nBuild. Place & rotate.\nINSERT \u00b7 PLAY\nCABINET DRAWER\n0 filed yet \u2014 every clich\u00e9 you clear in a game drops in here\nBack\nHome",
+   "headings": [
+    "The Clich\u00e9 Cabinet LAB",
+    "Clich\u00e9 Field",
+    "Clich\u00e9 Line",
+    "Clich\u00e9 City"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "n": 0,
+   "label": "1 Clich\u00e9 Field AFTER ASTEROIDS Read the drifting phrases. Fi",
+   "from": 0,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 1496,
+   "box": [
+    20,
+    287,
+    360,
+    247
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 1,
+   "label": "2 Clich\u00e9 Line AFTER SPACE INVADERS A sentence locks behind a",
+   "from": 0,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 2058,
+   "box": [
+    20,
+    549,
+    360,
+    265
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 2,
+   "label": "3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+   "from": 0,
+   "to": 1,
+   "new_state": true,
+   "needs_scroll": true,
+   "t_click": 2989,
+   "box": [
+    20,
+    412,
+    360,
+    247
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 3,
+   "label": "1 Clich\u00e9 Field AFTER ASTEROIDS Read the drifting phrases. Fi",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 3990,
+   "box": [
+    20,
+    287,
+    360,
+    247
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 4,
+   "label": "2 Clich\u00e9 Line AFTER SPACE INVADERS A sentence locks behind a",
+   "from": 0,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 4548,
+   "box": [
+    20,
+    549,
+    360,
+    265
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 5,
+   "label": "3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 5464,
+   "box": [
+    20,
+    412,
+    360,
+    247
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 6,
+   "label": "1 Clich\u00e9 Field AFTER ASTEROIDS Read the drifting phrases. Fi",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 6375,
+   "box": [
+    20,
+    287,
+    360,
+    247
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 7,
+   "label": "2 Clich\u00e9 Line AFTER SPACE INVADERS A sentence locks behind a",
+   "from": 0,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 6933,
+   "box": [
+    20,
+    549,
+    360,
+    265
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 8,
+   "label": "3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 7845,
+   "box": [
+    20,
+    412,
+    360,
+    247
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  }
+ ],
+ "tab_walk": [
+  {
+   "name": "2 Clich\u00e9 Line AFTER SPACE INVADERS A sentence locks behind a",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": "seBack"
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "1 Clich\u00e9 Field AFTER ASTEROIDS Read the drifting phrases. Fi",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "2 Clich\u00e9 Line AFTER SPACE INVADERS A sentence locks behind a",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": "seBack"
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "1 Clich\u00e9 Field AFTER ASTEROIDS Read the drifting phrases. Fi",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "2 Clich\u00e9 Line AFTER SPACE INVADERS A sentence locks behind a",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": "seBack"
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "1 Clich\u00e9 Field AFTER ASTEROIDS Read the drifting phrases. Fi",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "2 Clich\u00e9 Line AFTER SPACE INVADERS A sentence locks behind a",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": "seBack"
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "1 Clich\u00e9 Field AFTER ASTEROIDS Read the drifting phrases. Fi",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "2 Clich\u00e9 Line AFTER SPACE INVADERS A sentence locks behind a",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "3 Clich\u00e9 City AFTER TETRIS Stack the clich\u00e9s you collected i",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": "seBack"
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "1 Clich\u00e9 Field AFTER ASTEROIDS Read the drifting phrases. Fi",
+   "tag": "a",
+   "id": ""
+  }
+ ],
+ "external_requests": [],
+ "screens_seen": [],
+ "left_build": [],
+ "mute_test": {
+  "found": false,
+  "control": null
+ },
+ "audio": {
+  "first_gesture_ms": 1498.8999999999942,
+  "contexts": 0,
+  "peak_linear": 0,
+  "rms_max_dbfs": -120,
+  "level_windows": [],
+  "pre_gesture_sources": [],
+  "sources_total": 0,
+  "media_total": 0
+ },
+ "page_errors": [],
+ "screens_secondary": [],
+ "screens_total": []
+}

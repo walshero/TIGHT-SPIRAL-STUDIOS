@@ -1,0 +1,10 @@
+{
+ "build": "reading-lamp.html",
+ "md5": "14ca3bb58e979a87ebd09480fe8bce10",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

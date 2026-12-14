@@ -1,0 +1,67 @@
+{
+ "build": "./cliche-field.html",
+ "taps": 8,
+ "answered": 8,
+ "median_first_ms": 60,
+ "frames": 436,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "COVERED canvas#game \"\" sits under p.rules in this state, so a tap cannot reach it",
+  "F1 KEY ArrowLeft held 300 ms changed nothing (keyboard play may be unwired)",
+  "F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)",
+  "F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)"
+ ],
+ "rows": [
+  {
+   "control": "button#startBtn",
+   "label": "ENTER THE FIELD",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "\u21ba",
+   "first_ms": 60,
+   "ambient": 0.0143
+  },
+  {
+   "control": "button",
+   "label": "\u21bb",
+   "first_ms": 60,
+   "ambient": 0.01
+  },
+  {
+   "control": "button",
+   "label": "BEAM",
+   "first_ms": 60,
+   "ambient": 0.0106
+  },
+  {
+   "control": "button",
+   "label": "THRUST",
+   "first_ms": 60,
+   "ambient": 0.0087
+  },
+  {
+   "control": "button",
+   "label": "FIRE",
+   "first_ms": 60,
+   "ambient": 0.017
+  },
+  {
+   "control": "button",
+   "label": "HYPER",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "\u00d7",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

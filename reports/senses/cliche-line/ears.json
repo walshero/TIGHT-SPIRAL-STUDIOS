@@ -1,0 +1,10 @@
+{
+ "build": "cliche-line.html",
+ "md5": "7840a83cf0e2ea857a9e258ff94c4b28",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

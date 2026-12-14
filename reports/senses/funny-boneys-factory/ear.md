@@ -1,0 +1,1465 @@
+# EAR TRANSCRIPT — funny-boneys-factory.html
+
+build funny-boneys-factory.html · md5 167a3511fa3f7bd3db05785b7238d1f3 · crawled 2026-12-14T15:55:52+0000 · viewport 400x840
+
+You cannot see the screen. You play with a screen reader and your ears.
+You get the accessibility tree (what a screen reader would read), what was announced aloud,
+and a plain description of every sound. There are no pictures in this transcript on purpose.
+
+## Cold keyboard walk from load (Tab, Tab, Tab...)
+
+Tab stops: The studio -> The cabinet -> Step in -> How this plays -> Spellcaster -> Coder -> Storyteller -> Back -> Home -> (focus on page body) -> The studio -> The cabinet -> Step in -> How this plays -> Spellcaster -> Coder ...
+The walk CYCLES every 10 stops from a cold load: only these are reachable by keyboard before any tap.
+
+## State 0  (reached by: cold load)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 1  (reached by: step 0: Step in)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "Build your gag":
+  - heading "Choose the spell you think will land hardest." [level=2]
+  - paragraph: You are guessing which enchantment makes a crowd laugh. That guess is the whole game. Choose one.
+  - group "Gag parts":
+    - 'button "Tumbling Charm the marble trips over its own feet You bet: 62% will laugh"'
+    - 'button "Bucket Hex a pail forgets which way is up You bet: 48% will laugh"'
+    - 'button "Fowl Summons a rubber chicken appears from nowhere You bet: 78% will laugh"'
+    - 'button "Boing Enchant the floor decides to be a trampoline You bet: 55% will laugh"'
+  - text: Who are you showing it to? The same gag lands differently for a different crowd. That is not a bug — it is the point.
+  - group "Choose an audience":
+    - button "One sleepy cat" [pressed]
+    - button "A room of kids"
+    - button "Tired grown-ups"
+    - button "Strangers online"
+  - button "Show the crowd" [disabled]
+  - button "Back to the scene"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 2  (reached by: step 1: Tumbling Charm the marble trips over its own feet You bet: 6)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "Build your gag":
+  - heading "Choose the spell you think will land hardest." [level=2]
+  - paragraph: You are guessing which enchantment makes a crowd laugh. That guess is the whole game. Choose one.
+  - group "Gag parts":
+    - 'button "Tumbling Charm the marble trips over its own feet You bet: 62% will laugh" [pressed]'
+    - 'button "Bucket Hex a pail forgets which way is up You bet: 48% will laugh"'
+    - 'button "Fowl Summons a rubber chicken appears from nowhere You bet: 78% will laugh"'
+    - 'button "Boing Enchant the floor decides to be a trampoline You bet: 55% will laugh"'
+  - text: Who are you showing it to? The same gag lands differently for a different crowd. That is not a bug — it is the point.
+  - group "Choose an audience":
+    - button "One sleepy cat" [pressed]
+    - button "A room of kids"
+    - button "Tired grown-ups"
+    - button "Strangers online"
+  - button "Show the crowd"
+  - button "Back to the scene"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 3  (reached by: step 2: Bucket Hex a pail forgets which way is up You bet: 48% will )
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "Build your gag":
+  - heading "Choose the spell you think will land hardest." [level=2]
+  - paragraph: You are guessing which enchantment makes a crowd laugh. That guess is the whole game. Choose one.
+  - group "Gag parts":
+    - 'button "Tumbling Charm the marble trips over its own feet You bet: 62% will laugh"'
+    - 'button "Bucket Hex a pail forgets which way is up You bet: 48% will laugh" [pressed]'
+    - 'button "Fowl Summons a rubber chicken appears from nowhere You bet: 78% will laugh"'
+    - 'button "Boing Enchant the floor decides to be a trampoline You bet: 55% will laugh"'
+  - text: Who are you showing it to? The same gag lands differently for a different crowd. That is not a bug — it is the point.
+  - group "Choose an audience":
+    - button "One sleepy cat" [pressed]
+    - button "A room of kids"
+    - button "Tired grown-ups"
+    - button "Strangers online"
+  - button "Show the crowd"
+  - button "Back to the scene"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 4  (reached by: step 3: Fowl Summons a rubber chicken appears from nowhere You bet: )
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "Build your gag":
+  - heading "Choose the spell you think will land hardest." [level=2]
+  - paragraph: You are guessing which enchantment makes a crowd laugh. That guess is the whole game. Choose one.
+  - group "Gag parts":
+    - 'button "Tumbling Charm the marble trips over its own feet You bet: 62% will laugh"'
+    - 'button "Bucket Hex a pail forgets which way is up You bet: 48% will laugh"'
+    - 'button "Fowl Summons a rubber chicken appears from nowhere You bet: 78% will laugh" [pressed]'
+    - 'button "Boing Enchant the floor decides to be a trampoline You bet: 55% will laugh"'
+  - text: Who are you showing it to? The same gag lands differently for a different crowd. That is not a bug — it is the point.
+  - group "Choose an audience":
+    - button "One sleepy cat" [pressed]
+    - button "A room of kids"
+    - button "Tired grown-ups"
+    - button "Strangers online"
+  - button "Show the crowd"
+  - button "Back to the scene"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 5  (reached by: step 4: Boing Enchant the floor decides to be a trampoline You bet: )
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "Build your gag":
+  - heading "Choose the spell you think will land hardest." [level=2]
+  - paragraph: You are guessing which enchantment makes a crowd laugh. That guess is the whole game. Choose one.
+  - group "Gag parts":
+    - 'button "Tumbling Charm the marble trips over its own feet You bet: 62% will laugh"'
+    - 'button "Bucket Hex a pail forgets which way is up You bet: 48% will laugh"'
+    - 'button "Fowl Summons a rubber chicken appears from nowhere You bet: 78% will laugh"'
+    - 'button "Boing Enchant the floor decides to be a trampoline You bet: 55% will laugh" [pressed]'
+  - text: Who are you showing it to? The same gag lands differently for a different crowd. That is not a bug — it is the point.
+  - group "Choose an audience":
+    - button "One sleepy cat" [pressed]
+    - button "A room of kids"
+    - button "Tired grown-ups"
+    - button "Strangers online"
+  - button "Show the crowd"
+  - button "Back to the scene"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 6  (reached by: step 6: A room of kids)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "Build your gag":
+  - heading "Choose the spell you think will land hardest." [level=2]
+  - paragraph: You are guessing which enchantment makes a crowd laugh. That guess is the whole game. Choose one.
+  - group "Gag parts":
+    - 'button "Tumbling Charm the marble trips over its own feet You bet: 62% will laugh"'
+    - 'button "Bucket Hex a pail forgets which way is up You bet: 48% will laugh"'
+    - 'button "Fowl Summons a rubber chicken appears from nowhere You bet: 78% will laugh"'
+    - 'button "Boing Enchant the floor decides to be a trampoline You bet: 55% will laugh" [pressed]'
+  - text: Who are you showing it to? The same gag lands differently for a different crowd. That is not a bug — it is the point.
+  - group "Choose an audience":
+    - button "One sleepy cat"
+    - button "A room of kids" [pressed]
+    - button "Tired grown-ups"
+    - button "Strangers online"
+  - button "Show the crowd"
+  - button "Back to the scene"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 7  (reached by: step 7: Tired grown-ups)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "Build your gag":
+  - heading "Choose the spell you think will land hardest." [level=2]
+  - paragraph: You are guessing which enchantment makes a crowd laugh. That guess is the whole game. Choose one.
+  - group "Gag parts":
+    - 'button "Tumbling Charm the marble trips over its own feet You bet: 62% will laugh"'
+    - 'button "Bucket Hex a pail forgets which way is up You bet: 48% will laugh"'
+    - 'button "Fowl Summons a rubber chicken appears from nowhere You bet: 78% will laugh"'
+    - 'button "Boing Enchant the floor decides to be a trampoline You bet: 55% will laugh" [pressed]'
+  - text: Who are you showing it to? The same gag lands differently for a different crowd. That is not a bug — it is the point.
+  - group "Choose an audience":
+    - button "One sleepy cat"
+    - button "A room of kids"
+    - button "Tired grown-ups" [pressed]
+    - button "Strangers online"
+  - button "Show the crowd"
+  - button "Back to the scene"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 8  (reached by: step 8: Strangers online)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "Build your gag":
+  - heading "Choose the spell you think will land hardest." [level=2]
+  - paragraph: You are guessing which enchantment makes a crowd laugh. That guess is the whole game. Choose one.
+  - group "Gag parts":
+    - 'button "Tumbling Charm the marble trips over its own feet You bet: 62% will laugh"'
+    - 'button "Bucket Hex a pail forgets which way is up You bet: 48% will laugh"'
+    - 'button "Fowl Summons a rubber chicken appears from nowhere You bet: 78% will laugh"'
+    - 'button "Boing Enchant the floor decides to be a trampoline You bet: 55% will laugh" [pressed]'
+  - text: Who are you showing it to? The same gag lands differently for a different crowd. That is not a bug — it is the point.
+  - group "Choose an audience":
+    - button "One sleepy cat"
+    - button "A room of kids"
+    - button "Tired grown-ups"
+    - button "Strangers online" [pressed]
+  - button "Show the crowd"
+  - button "Back to the scene"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 9  (reached by: step 9: Show the crowd)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 79% 24 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy." [pressed]
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and the most work."'
+
+```
+
+## State 10  (reached by: step 10: "Was that funny?" — yes / no One blunt question. Cheap. Peop)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 93% 38 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy." [pressed]
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and the most work."'
+
+```
+
+## State 11  (reached by: step 11: Count the real laughs Measure what bodies did, not what mout)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 61% 6 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner." [pressed]
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and th
+```
+
+## State 12  (reached by: step 12: Adaptive: ask, then follow up Ask, then ask the surprised on)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 63% 8 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask th
+```
+
+## State 13  (reached by: step 15: How this plays)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "How this plays":
+  - heading "How this plays" [level=2]
+  - paragraph: Five beats, on a loop. The rail up top shows where you are.
+  - text: 1 · Build Guess which beat is funny. The guess is the game. 2 · Show Put it in front of a crowd you choose. 3 · Poll Ask them — and how you ask changes the truth. 4 · See the gap Your guess vs. what actually landed. A number. 5 · Recalibrate Use the gap to guess better next time.
+  - paragraph: A flat gag is never a failure here. It is the crowd telling you something you didn't know. That is worth more than an easy laugh.
+  - button "Got it — let me play"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 14  (reached by: step 17: Coder)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder" [pressed]
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "How this plays":
+  - heading "How this plays" [level=2]
+  - paragraph: Five beats, on a loop. The rail up top shows where you are.
+  - text: 1 · Build Guess which beat is funny. The guess is the game. 2 · Show Put it in front of a crowd you choose. 3 · Poll Ask them — and how you ask changes the truth. 4 · See the gap Your guess vs. what actually landed. A number. 5 · Recalibrate Use the gap to guess better next time.
+  - paragraph: A flat gag is never a failure here. It is the crowd telling you something you didn't know. That is worth more than an easy laugh.
+  - button "Got it — let me play"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 15  (reached by: step 18: Storyteller)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "How this plays":
+  - heading "How this plays" [level=2]
+  - paragraph: Five beats, on a loop. The rail up top shows where you are.
+  - text: 1 · Build Guess which beat is funny. The guess is the game. 2 · Show Put it in front of a crowd you choose. 3 · Poll Ask them — and how you ask changes the truth. 4 · See the gap Your guess vs. what actually landed. A number. 5 · Recalibrate Use the gap to guess better next time.
+  - paragraph: A flat gag is never a failure here. It is the crowd telling you something you didn't know. That is worth more than an easy laugh.
+  - button "Got it — let me play"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 16  (reached by: step 19: Got it — let me play)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "Build your gag":
+  - heading "Choose the turn you think the crowd won't see coming." [level=2]
+  - paragraph: You are guessing which twist makes a crowd laugh. That guess is the whole game. Choose one.
+  - group "Gag parts":
+    - 'button "The Clumsy Hero our marble trips at the worst moment You bet: 62% will laugh"'
+    - 'button "The Traitor Pail the bucket everyone trusted turns You bet: 48% will laugh"'
+    - 'button "The Sudden Chicken nobody wrote a chicken into this story You bet: 78% will laugh"'
+    - 'button "The Floor Rebels even the ground has had enough You bet: 55% will laugh" [pressed]'
+  - text: Who are you showing it to? The same gag lands differently for a different crowd. That is not a bug — it is the point.
+  - group "Choose an audience":
+    - button "One sleepy cat"
+    - button "A room of kids"
+    - button "Tired grown-ups"
+    - button "Strangers online" [pressed]
+  - button "Show the crowd"
+  - button "Back to the scene"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 17  (reached by: step 20: The Clumsy Hero our marble trips at the worst moment You bet)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "Build your gag":
+  - heading "Choose the turn you think the crowd won't see coming." [level=2]
+  - paragraph: You are guessing which twist makes a crowd laugh. That guess is the whole game. Choose one.
+  - group "Gag parts":
+    - 'button "The Clumsy Hero our marble trips at the worst moment You bet: 62% will laugh" [pressed]'
+    - 'button "The Traitor Pail the bucket everyone trusted turns You bet: 48% will laugh"'
+    - 'button "The Sudden Chicken nobody wrote a chicken into this story You bet: 78% will laugh"'
+    - 'button "The Floor Rebels even the ground has had enough You bet: 55% will laugh"'
+  - text: Who are you showing it to? The same gag lands differently for a different crowd. That is not a bug — it is the point.
+  - group "Choose an audience":
+    - button "One sleepy cat"
+    - button "A room of kids"
+    - button "Tired grown-ups"
+    - button "Strangers online" [pressed]
+  - button "Show the crowd"
+  - button "Back to the scene"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 18  (reached by: step 21: The Traitor Pail the bucket everyone trusted turns You bet: )
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "Build your gag":
+  - heading "Choose the turn you think the crowd won't see coming." [level=2]
+  - paragraph: You are guessing which twist makes a crowd laugh. That guess is the whole game. Choose one.
+  - group "Gag parts":
+    - 'button "The Clumsy Hero our marble trips at the worst moment You bet: 62% will laugh"'
+    - 'button "The Traitor Pail the bucket everyone trusted turns You bet: 48% will laugh" [pressed]'
+    - 'button "The Sudden Chicken nobody wrote a chicken into this story You bet: 78% will laugh"'
+    - 'button "The Floor Rebels even the ground has had enough You bet: 55% will laugh"'
+  - text: Who are you showing it to? The same gag lands differently for a different crowd. That is not a bug — it is the point.
+  - group "Choose an audience":
+    - button "One sleepy cat"
+    - button "A room of kids"
+    - button "Tired grown-ups"
+    - button "Strangers online" [pressed]
+  - button "Show the crowd"
+  - button "Back to the scene"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 19  (reached by: step 22: The Sudden Chicken nobody wrote a chicken into this story Yo)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "Build your gag":
+  - heading "Choose the turn you think the crowd won't see coming." [level=2]
+  - paragraph: You are guessing which twist makes a crowd laugh. That guess is the whole game. Choose one.
+  - group "Gag parts":
+    - 'button "The Clumsy Hero our marble trips at the worst moment You bet: 62% will laugh"'
+    - 'button "The Traitor Pail the bucket everyone trusted turns You bet: 48% will laugh"'
+    - 'button "The Sudden Chicken nobody wrote a chicken into this story You bet: 78% will laugh" [pressed]'
+    - 'button "The Floor Rebels even the ground has had enough You bet: 55% will laugh"'
+  - text: Who are you showing it to? The same gag lands differently for a different crowd. That is not a bug — it is the point.
+  - group "Choose an audience":
+    - button "One sleepy cat"
+    - button "A room of kids"
+    - button "Tired grown-ups"
+    - button "Strangers online" [pressed]
+  - button "Show the crowd"
+  - button "Back to the scene"
+- text: "Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 20  (reached by: step 24: Show the crowd)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 70% 15 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest sig
+```
+
+## State 21  (reached by: step 25: Carry this out)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 70% 15 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest sig
+```
+
+## State 22  (reached by: step 26: Show the engine underneath)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 70% 15 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest sig
+```
+
+## State 23  (reached by: step 28: "Was that funny?" — yes / no One blunt question. Cheap. Peop)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 76% 21 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy." [pressed]
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and the most work."'
+
+```
+
+## State 24  (reached by: step 29: Count the real laughs Measure what bodies did, not what mout)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 63% 8 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner." [pressed]
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and th
+```
+
+## State 25  (reached by: step 32: Back to the scene)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: "Build Show Poll See the gap Recalibrate Humor is situated: what's funny depends on who's in the room, how their mind works, and where they're from. This game is honest about that."
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 26  (reached by: step 58: Show the crowd)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 62% 7 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask th
+```
+
+## Steps: what you pressed, what you heard
+
+- step 0: pressed "Step in" -> state 1. Heard: no sound. Announced: nothing announced
+- step 1: pressed "Tumbling Charm the marble trips over its own feet You bet: 6" -> state 2. Heard: no sound. Announced: nothing announced
+- step 2: pressed "Bucket Hex a pail forgets which way is up You bet: 48% will " -> state 3. Heard: no sound. Announced: nothing announced
+- step 3: pressed "Fowl Summons a rubber chicken appears from nowhere You bet: " -> state 4. Heard: no sound. Announced: nothing announced
+- step 4: pressed "Boing Enchant the floor decides to be a trampoline You bet: " -> state 5. Heard: no sound. Announced: nothing announced
+- step 5: pressed "One sleepy cat" -> state 5. Heard: no sound. Announced: nothing announced
+- step 6: pressed "A room of kids" -> state 6. Heard: no sound. Announced: nothing announced
+- step 7: pressed "Tired grown-ups" -> state 7. Heard: no sound. Announced: nothing announced
+- step 8: pressed "Strangers online" -> state 8. Heard: no sound. Announced: nothing announced
+- step 9: pressed "Show the crowd" -> state 9. Heard: no sound. Announced: nothing announced
+- step 10: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 10. Heard: no sound. Announced: nothing announced
+- step 11: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 11. Heard: no sound. Announced: nothing announced
+- step 12: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 12. Heard: no sound. Announced: nothing announced
+- step 13: pressed "Recalibrate & go again" -> state 8. Heard: no sound. Announced: nothing announced
+- step 14: pressed "Back to the scene" -> state 0. Heard: no sound. Announced: nothing announced
+- step 15: pressed "How this plays" -> state 13. Heard: no sound. Announced: nothing announced
+- step 16: pressed "Spellcaster" -> state 13. Heard: no sound. Announced: nothing announced
+- step 17: pressed "Coder" -> state 14. Heard: no sound. Announced: nothing announced
+- step 18: pressed "Storyteller" -> state 15. Heard: no sound. Announced: nothing announced
+- step 19: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 20: pressed "The Clumsy Hero our marble trips at the worst moment You bet" -> state 17. Heard: no sound. Announced: nothing announced
+- step 21: pressed "The Traitor Pail the bucket everyone trusted turns You bet: " -> state 18. Heard: no sound. Announced: nothing announced
+- step 22: pressed "The Sudden Chicken nobody wrote a chicken into this story Yo" -> state 19. Heard: no sound. Announced: nothing announced
+- step 23: pressed "The Floor Rebels even the ground has had enough You bet: 55%" -> state 16. Heard: no sound. Announced: nothing announced
+- step 24: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 25: pressed "Carry this out" -> state 21. Heard: no sound. Announced: nothing announced
+- step 26: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 27: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 28: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 29: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 30: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 31: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 32: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 33: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 34: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 37: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 38: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 39: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 40: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 41: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 42: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 43: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 44: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 45: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 46: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 47: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 48: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 49: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 50: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 51: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 52: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 53: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 54: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 55: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 56: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 57: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 58: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
+- step 59: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 60: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 61: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 62: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 63: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 64: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 65: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 66: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 67: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 68: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 69: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 70: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 71: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 72: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 73: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 74: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 75: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 76: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 77: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 78: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 79: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 80: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
+- step 81: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 82: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 83: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 84: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 85: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 86: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 87: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 88: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 89: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 90: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 91: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 92: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 93: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 94: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 97: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 98: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 99: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 100: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 101: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 102: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
+- step 103: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 104: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 105: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 106: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 107: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 108: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 109: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 110: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 111: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 112: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 113: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 114: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 115: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 116: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 117: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 118: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 119: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+
+## Studio Ears Layer 1 verdict on this build
+VERDICT SILENT

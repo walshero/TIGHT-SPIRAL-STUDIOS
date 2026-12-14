@@ -1,0 +1,164 @@
+{
+ "stamp": "build table-four.html \u00b7 md5 1ddab6755c71e07670f74385e324fdb3 \u00b7 crawled 2026-12-14T15:59:31+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     8
+    ],
+    [
+     "The cabinet",
+     8
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Skip to the room": 1,
+  "SERVE Run the corner plate before it die": 2,
+  "SERVE Go to the wall table and give them": 3,
+  "SERVE Take the round to the bar yourself": 4,
+  "SERVE Get the bottle from the cellar so ": 5,
+  "SERVE Drop the check on the four-top bef": 6,
+  "SERVE Get to table four": 7,
+  "SERVE Cover the door yourself and seat t": 8,
+  "SERVE Stop at the window table and learn": 9,
+  "AGAIN Work the same Friday differently": 10,
+  "NOTICE TABLE 1 Two-top by the window": 11,
+  "NOTICE TABLE 2 The wall table": 12,
+  "NOTICE TABLE 3 Four-top, working dinner": 13,
+  "NOTICE TABLE 4 The family \u2014 two children": 14,
+  "NOTICE TABLE 5 The corner table": 15,
+  "Back a beat": 16,
+  "Start over": 17
+ }
+}

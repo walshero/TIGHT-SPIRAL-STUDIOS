@@ -1,0 +1,31 @@
+== STUDIO SENSES  ./table-four.html
+  SENSES CRAWL  table-four.html  md5 1ddab6755c71e07670f74385e324fdb3
+    states 9 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/table-four/manifest.json
+  (no .screen census: single-scene build, coverage not judged)
+-- ears
+  STUDIO EARS · LAYER 1  table-four.html  md5 1ddab6755c71e07670f74385e324fdb3
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  table-four.html  md5 1ddab6755c71e07670f74385e324fdb3  (120 taps, 9 states)
+  WARN  P3 single-scene build: no .screen census, coverage not judged
+  VERDICT PASS
+-- feel
+  FEEL PROBE  table-four.html
+    taps 4  answered 4  median first answer ~60 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./table-four.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 1 defect(s):
+         OBSCURED [default] focused a "Skip to the room" is more than half hidden under header (SC 2.4.11). Add scroll-padding.
+       ADAPTIVITY — 7 advisory (not a HALT; OS §3.1 selectable profiles):
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  table-four.html  md5 1ddab6755c71e07670f74385e324fdb3
+    sighted.md 191 lines · ear.md 182 lines · fingers-states.json: 0 under-floor targets across 9 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/table-four; they predict, the founder's play grades)
+exit=1

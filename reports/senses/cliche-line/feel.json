@@ -1,0 +1,47 @@
+{
+ "build": "./cliche-line.html",
+ "taps": 5,
+ "answered": 5,
+ "median_first_ms": 60,
+ "frames": 346,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "COVERED canvas#game \"\" sits under p.rules in this state, so a tap cannot reach it",
+  "F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)"
+ ],
+ "rows": [
+  {
+   "control": "button#startBtn",
+   "label": "HOLD THE LINE",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "\u25c0",
+   "first_ms": 60,
+   "ambient": 0.0002
+  },
+  {
+   "control": "button",
+   "label": "\u25b6",
+   "first_ms": 60,
+   "ambient": 0.0001
+  },
+  {
+   "control": "button",
+   "label": "FIRE",
+   "first_ms": 60,
+   "ambient": 0.0002
+  },
+  {
+   "control": "button",
+   "label": "\u00d7",
+   "first_ms": 60,
+   "ambient": 0.0002
+  }
+ ]
+}

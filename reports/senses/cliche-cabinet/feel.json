@@ -1,0 +1,18 @@
+{
+ "build": "./cliche-cabinet.html",
+ "taps": 0,
+ "answered": 0,
+ "median_first_ms": null,
+ "frames": 174,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "COVERED a \"1\nClich\u00e9 Field\nAFTER ASTEROIDS\" sits under div.rotate in this state, so a tap cannot reach it",
+  "COVERED a \"2\nClich\u00e9 Line\nAFTER SPACE INVA\" sits under div.rotate in this state, so a tap cannot reach it",
+  "COVERED a \"3\nClich\u00e9 City\nAFTER TETRIS\n\nSt\" sits under div.rotate in this state, so a tap cannot reach it",
+  "COVERED button#seBack \"Back\" sits under div.rotate in this state, so a tap cannot reach it"
+ ],
+ "rows": []
+}

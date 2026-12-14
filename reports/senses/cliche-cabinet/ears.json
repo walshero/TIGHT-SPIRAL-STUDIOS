@@ -1,0 +1,10 @@
+{
+ "build": "cliche-cabinet.html",
+ "md5": "e679f8c9d8d61ec0d3eeede32631b0a2",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

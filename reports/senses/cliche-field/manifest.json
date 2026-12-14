@@ -1,0 +1,1175 @@
+{
+ "build": "cliche-field.html",
+ "md5": "f31fef6a01542952515881f792a469ff",
+ "sha256": "fa6427a1b1b652c2d98251984c02842a2630e6ba95531ffe7aca67ea54bd2a2f",
+ "viewport": {
+  "width": 400,
+  "height": 840
+ },
+ "crawled": "2026-12-14T15:53:05+0000",
+ "tool": "senses-crawl.py v2.1",
+ "states": [
+  {
+   "n": 0,
+   "sig": "d466d1053afd",
+   "reached_by": "cold load",
+   "png": "states/00.png",
+   "aria": "states/00.aria.txt",
+   "screen": "startScreen",
+   "controls": [
+    {
+     "name": "The studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 14,
+     "y": 9,
+     "w": 75,
+     "h": 48,
+     "hw": 75,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "The cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 158,
+     "y": 9,
+     "w": 83,
+     "h": 48,
+     "hw": 83,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "ENTER THE FIELD",
+     "visible": "ENTER THE FIELD",
+     "tag": "button",
+     "id": "startBtn",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 89,
+     "y": 622,
+     "w": 221,
+     "h": 44,
+     "hw": 221,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "\u2039 CABINET",
+     "visible": "\u2039 CABINET",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "cliche-cowpaths.html",
+     "chrome": false,
+     "scrollable": false,
+     "x": 28,
+     "y": 509,
+     "w": 90,
+     "h": 44,
+     "hw": 90,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Back to the Clich\u00e9 cabinet",
+     "visible": "Back",
+     "tag": "a",
+     "id": "",
+     "cls": "se-rail-back",
+     "pressed": null,
+     "href": "cliche-cowpaths.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 124,
+     "y": 776,
+     "w": 71,
+     "h": 48,
+     "hw": 71,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 205,
+     "y": 776,
+     "w": 71,
+     "h": 48,
+     "hw": 71,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Turn left",
+     "visible": "\u21ba",
+     "tag": "button",
+     "id": "",
+     "cls": "tsp-btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 14,
+     "y": 762,
+     "w": 62,
+     "h": 62,
+     "hw": 62,
+     "hh": 62,
+     "inView": true
+    },
+    {
+     "name": "Turn right",
+     "visible": "\u21bb",
+     "tag": "button",
+     "id": "",
+     "cls": "tsp-btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 88,
+     "y": 762,
+     "w": 62,
+     "h": 62,
+     "hw": 62,
+     "hh": 62,
+     "inView": true
+    },
+    {
+     "name": "Beam \u00b7 hold to keep",
+     "visible": "BEAM",
+     "tag": "button",
+     "id": "",
+     "cls": "tsp-btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 310,
+     "y": 574,
+     "w": 76,
+     "h": 62,
+     "hw": 76,
+     "hh": 62,
+     "inView": true
+    },
+    {
+     "name": "Thrust",
+     "visible": "THRUST",
+     "tag": "button",
+     "id": "",
+     "cls": "tsp-btn big",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 288,
+     "y": 648,
+     "w": 98,
+     "h": 82,
+     "hw": 98,
+     "hh": 82,
+     "inView": true
+    },
+    {
+     "name": "Fire",
+     "visible": "FIRE",
+     "tag": "button",
+     "id": "",
+     "cls": "tsp-btn big",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 208,
+     "y": 742,
+     "w": 82,
+     "h": 82,
+     "hw": 82,
+     "hh": 82,
+     "inView": true
+    },
+    {
+     "name": "Hyperspace",
+     "visible": "HYPER",
+     "tag": "button",
+     "id": "",
+     "cls": "tsp-btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 302,
+     "y": 762,
+     "w": 84,
+     "h": 62,
+     "hw": 84,
+     "hh": 62,
+     "inView": true
+    },
+    {
+     "name": "Dismiss",
+     "visible": "\u00d7",
+     "tag": "button",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 280,
+     "y": 79,
+     "w": 44,
+     "h": 44,
+     "hw": 44,
+     "hh": 44,
+     "inView": true
+    }
+   ],
+   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v15 75e938c\n\nCLEARED0\nSTORY0/6\nSHIELDS\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Field LAB\n\nEverything drifting out there looks the same. Some of it is tired clich\u00e9. Some of it is the living line of a story. Nothing is color-coded. You have to read.\n\nThink it's a clich\u00e9? Fire \u2014 it drops onto the pile of dead language below.\nThink it's a living line? Beam it in (hold \u2193) and keep holding to lock it into your story. The beam holds a phrase safely up close so you can read it \u2014 not a keeper? Let go.\nA clich\u00e9 that touches your ship costs shields. Recover all six lines to win. Watch for a golden line.\n\nTurn \u2190\u2192\nThrust \u2191\nBeam \u00b7 hold to keep \u2193\nFire Space\nHyperspace Shift\nENTER THE FIELD\n\nIt drifts slowly. Read first. Fire or beam second.\n\nTIGHT SPIRAL STUDIOS \u00b7 RECOGNITION BUILD\n\u2039 CABINET\nBack\nHome\n\u21ba\n\u21bb\nBEAM\nTHRUST\nFIRE\nHYPER\n\u21bb\nTurn sideways for more room\n\u00d7",
+   "headings": [
+    "Clich\u00e9 Field LAB"
+   ]
+  },
+  {
+   "n": 1,
+   "sig": "db741eb6e361",
+   "reached_by": "step 0: Dismiss",
+   "png": "states/01.png",
+   "aria": "states/01.aria.txt",
+   "screen": "startScreen",
+   "controls": [
+    {
+     "name": "The studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 14,
+     "y": 9,
+     "w": 75,
+     "h": 48,
+     "hw": 75,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "The cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 158,
+     "y": 9,
+     "w": 83,
+     "h": 48,
+     "hw": 83,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "ENTER THE FIELD",
+     "visible": "ENTER THE FIELD",
+     "tag": "button",
+     "id": "startBtn",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 89,
+     "y": 622,
+     "w": 221,
+     "h": 44,
+     "hw": 221,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "\u2039 CABINET",
+     "visible": "\u2039 CABINET",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "cliche-cowpaths.html",
+     "chrome": false,
+     "scrollable": false,
+     "x": 28,
+     "y": 509,
+     "w": 90,
+     "h": 44,
+     "hw": 90,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Back to the Clich\u00e9 cabinet",
+     "visible": "Back",
+     "tag": "a",
+     "id": "",
+     "cls": "se-rail-back",
+     "pressed": null,
+     "href": "cliche-cowpaths.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 124,
+     "y": 776,
+     "w": 71,
+     "h": 48,
+     "hw": 71,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 205,
+     "y": 776,
+     "w": 71,
+     "h": 48,
+     "hw": 71,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Turn left",
+     "visible": "\u21ba",
+     "tag": "button",
+     "id": "",
+     "cls": "tsp-btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 14,
+     "y": 762,
+     "w": 62,
+     "h": 62,
+     "hw": 62,
+     "hh": 62,
+     "inView": true
+    },
+    {
+     "name": "Turn right",
+     "visible": "\u21bb",
+     "tag": "button",
+     "id": "",
+     "cls": "tsp-btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 88,
+     "y": 762,
+     "w": 62,
+     "h": 62,
+     "hw": 62,
+     "hh": 62,
+     "inView": true
+    },
+    {
+     "name": "Beam \u00b7 hold to keep",
+     "visible": "BEAM",
+     "tag": "button",
+     "id": "",
+     "cls": "tsp-btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 310,
+     "y": 574,
+     "w": 76,
+     "h": 62,
+     "hw": 76,
+     "hh": 62,
+     "inView": true
+    },
+    {
+     "name": "Thrust",
+     "visible": "THRUST",
+     "tag": "button",
+     "id": "",
+     "cls": "tsp-btn big",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 288,
+     "y": 648,
+     "w": 98,
+     "h": 82,
+     "hw": 98,
+     "hh": 82,
+     "inView": true
+    },
+    {
+     "name": "Fire",
+     "visible": "FIRE",
+     "tag": "button",
+     "id": "",
+     "cls": "tsp-btn big",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 208,
+     "y": 742,
+     "w": 82,
+     "h": 82,
+     "hw": 82,
+     "hh": 82,
+     "inView": true
+    },
+    {
+     "name": "Hyperspace",
+     "visible": "HYPER",
+     "tag": "button",
+     "id": "",
+     "cls": "tsp-btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 302,
+     "y": 762,
+     "w": 84,
+     "h": 62,
+     "hw": 84,
+     "hh": 62,
+     "inView": true
+    }
+   ],
+   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v15 75e938c\n\nCLEARED0\nSTORY0/6\nSHIELDS\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Field LAB\n\nEverything drifting out there looks the same. Some of it is tired clich\u00e9. Some of it is the living line of a story. Nothing is color-coded. You have to read.\n\nThink it's a clich\u00e9? Fire \u2014 it drops onto the pile of dead language below.\nThink it's a living line? Beam it in (hold \u2193) and keep holding to lock it into your story. The beam holds a phrase safely up close so you can read it \u2014 not a keeper? Let go.\nA clich\u00e9 that touches your ship costs shields. Recover all six lines to win. Watch for a golden line.\n\nTurn \u2190\u2192\nThrust \u2191\nBeam \u00b7 hold to keep \u2193\nFire Space\nHyperspace Shift\nENTER THE FIELD\n\nIt drifts slowly. Read first. Fire or beam second.\n\nTIGHT SPIRAL STUDIOS \u00b7 RECOGNITION BUILD\n\u2039 CABINET\nBack\nHome\n\u21ba\n\u21bb\nBEAM\nTHRUST\nFIRE\nHYPER",
+   "headings": [
+    "Clich\u00e9 Field LAB"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "n": 0,
+   "label": "Dismiss",
+   "from": 0,
+   "to": 1,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 1499,
+   "box": [
+    280,
+    79,
+    44,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 1,
+   "label": "Beam \u00b7 hold to keep",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 2154,
+   "box": [
+    310,
+    574,
+    76,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 2,
+   "label": "ENTER THE FIELD",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 2712,
+   "box": [
+    89,
+    622,
+    221,
+    44
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 3,
+   "label": "Thrust",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 3262,
+   "box": [
+    288,
+    648,
+    98,
+    82
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 4,
+   "label": "Fire",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 3816,
+   "box": [
+    208,
+    742,
+    82,
+    82
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 5,
+   "label": "Turn left",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 4370,
+   "box": [
+    14,
+    762,
+    62,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 6,
+   "label": "Turn right",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 4923,
+   "box": [
+    88,
+    762,
+    62,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 7,
+   "label": "Hyperspace",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 5475,
+   "box": [
+    302,
+    762,
+    84,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 8,
+   "label": "Beam \u00b7 hold to keep",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 6027,
+   "box": [
+    310,
+    574,
+    76,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 9,
+   "label": "ENTER THE FIELD",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 6578,
+   "box": [
+    89,
+    622,
+    221,
+    44
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 10,
+   "label": "Thrust",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 7131,
+   "box": [
+    288,
+    648,
+    98,
+    82
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 11,
+   "label": "Fire",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 7683,
+   "box": [
+    208,
+    742,
+    82,
+    82
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 12,
+   "label": "Turn left",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 8235,
+   "box": [
+    14,
+    762,
+    62,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 13,
+   "label": "Turn right",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 8786,
+   "box": [
+    88,
+    762,
+    62,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 14,
+   "label": "Hyperspace",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 9337,
+   "box": [
+    302,
+    762,
+    84,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 15,
+   "label": "Beam \u00b7 hold to keep",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 9888,
+   "box": [
+    310,
+    574,
+    76,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 16,
+   "label": "ENTER THE FIELD",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 10439,
+   "box": [
+    89,
+    622,
+    221,
+    44
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 17,
+   "label": "Thrust",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 10990,
+   "box": [
+    288,
+    648,
+    98,
+    82
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 18,
+   "label": "Fire",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 11541,
+   "box": [
+    208,
+    742,
+    82,
+    82
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 19,
+   "label": "Turn left",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 12093,
+   "box": [
+    14,
+    762,
+    62,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 20,
+   "label": "Turn right",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 12645,
+   "box": [
+    88,
+    762,
+    62,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 21,
+   "label": "Hyperspace",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 13196,
+   "box": [
+    302,
+    762,
+    84,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  }
+ ],
+ "tab_walk": [
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "ENTER THE FIELD",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  {
+   "name": "\u2039 CABINET",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back to the Clich\u00e9 cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Turn left",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Turn right",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Beam \u00b7 hold to keep",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Thrust",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Fire",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Hyperspace",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Dismiss",
+   "tag": "button",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "ENTER THE FIELD",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  {
+   "name": "\u2039 CABINET",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back to the Clich\u00e9 cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Turn left",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Turn right",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Beam \u00b7 hold to keep",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Thrust",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Fire",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Hyperspace",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Dismiss",
+   "tag": "button",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "ENTER THE FIELD",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  {
+   "name": "\u2039 CABINET",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back to the Clich\u00e9 cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Turn left",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Turn right",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Beam \u00b7 hold to keep",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Thrust",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Fire",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Hyperspace",
+   "tag": "button",
+   "id": ""
+  }
+ ],
+ "external_requests": [],
+ "screens_seen": [
+  "startScreen"
+ ],
+ "left_build": [],
+ "mute_test": {
+  "found": false,
+  "control": null
+ },
+ "audio": {
+  "first_gesture_ms": 1500.9000000000015,
+  "contexts": 0,
+  "peak_linear": 0,
+  "rms_max_dbfs": -120,
+  "level_windows": [],
+  "pre_gesture_sources": [],
+  "sources_total": 0,
+  "media_total": 0
+ },
+ "page_errors": [],
+ "screens_secondary": [],
+ "screens_total": [
+  "startScreen",
+  "winScreen",
+  "overScreen"
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "stamp": "build whose-draft.html \u00b7 md5 f441666545a334123202dfe8ce0eb40c \u00b7 crawled 2026-12-14T16:03:18+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "STEP ONE The Ideas",
+     118
+    ],
+    [
+     "STEP TWO The Evidence",
+     118
+    ],
+    [
+     "STEP THREE The Draft",
+     184
+    ],
+    [
+     "STEP FOUR The Polish",
+     184
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "STEP ONE The Ideas",
+     118
+    ],
+    [
+     "STEP TWO The Evidence",
+     118
+    ],
+    [
+     "STEP THREE The Draft",
+     184
+    ],
+    [
+     "STEP FOUR The Polish",
+     184
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Revise and proofread it yourse",
+     128
+    ],
+    [
+     "Run it through Grammarly / an ",
+     187
+    ],
+    [
+     "Ask AI to rewrite it to sound ",
+     269
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "STEP ONE The Ideas",
+     106
+    ],
+    [
+     "STEP TWO The Evidence",
+     106
+    ],
+    [
+     "STEP THREE The Draft",
+     172
+    ],
+    [
+     "STEP FOUR The Polish",
+     172
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "STEP ONE The Ideas",
+     106
+    ],
+    [
+     "STEP TWO The Evidence",
+     106
+    ],
+    [
+     "STEP THREE The Draft",
+     172
+    ],
+    [
+     "STEP FOUR The Polish",
+     172
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "STEP ONE The Ideas",
+     106
+    ],
+    [
+     "STEP TWO The Evidence",
+     106
+    ],
+    [
+     "STEP THREE The Draft",
+     172
+    ],
+    [
+     "STEP FOUR The Polish",
+     172
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "STEP ONE The Ideas",
+     83
+    ],
+    [
+     "STEP TWO The Evidence",
+     83
+    ],
+    [
+     "STEP THREE The Draft",
+     149
+    ],
+    [
+     "STEP FOUR The Polish",
+     149
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "STEP ONE The Ideas",
+     83
+    ],
+    [
+     "STEP TWO The Evidence",
+     83
+    ],
+    [
+     "STEP THREE The Draft",
+     149
+    ],
+    [
+     "STEP FOUR The Polish",
+     149
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "STEP ONE The Ideas",
+     83
+    ],
+    [
+     "STEP TWO The Evidence",
+     83
+    ],
+    [
+     "STEP THREE The Draft",
+     149
+    ],
+    [
+     "STEP FOUR The Polish",
+     149
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "STEP ONE The Ideas": 1,
+  "STEP TWO The Evidence": 2,
+  "STEP THREE The Draft": 3,
+  "STEP FOUR The Polish": 4,
+  "Revise and proofread it yourself.": 5,
+  "Run it through Grammarly / an AI checker": 6,
+  "Make the call": 7,
+  "\u2039 Back": 8,
+  "Draft the paragraph yourself, then ask A": 9,
+  "Ask AI for an outline, then write the pr": 10,
+  "Ask AI to write the paragraph, then subm": 11,
+  "Next step \u203a": 12,
+  "See your draft, read back \u203a": 13,
+  "Copy it": 14,
+  "Search the library databases and read th": 17,
+  "Ask AI for search terms and where to loo": 18,
+  "Ask AI to give you quotes and citations ": 19
+ }
+}

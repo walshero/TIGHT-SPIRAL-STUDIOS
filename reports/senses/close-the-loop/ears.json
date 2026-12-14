@@ -1,0 +1,10 @@
+{
+ "build": "close-the-loop.html",
+ "md5": "b2a24b88e0d0b94df306525906730562",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

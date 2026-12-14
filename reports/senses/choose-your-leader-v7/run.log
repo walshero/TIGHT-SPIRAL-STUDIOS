@@ -1,0 +1,32 @@
+== STUDIO SENSES  ./choose-your-leader-v7.html
+  SENSES CRAWL  choose-your-leader-v7.html  md5 98c3037f89d83a2e352fd6f0e3c46b77
+    states 18 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage SHALLOW  6/8 screens reached: s-entry, s-room, s-address, s-record, s-drop, s-walk  (never reached: s-shift, s-arc)
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/choose-your-leader-v7/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  choose-your-leader-v7.html  md5 98c3037f89d83a2e352fd6f0e3c46b77
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  choose-your-leader-v7.html  md5 98c3037f89d83a2e352fd6f0e3c46b77  (120 taps, 18 states)
+  HALT  P2 path in view: 'The room goes quiet. Listen.' (s-room -> s-address) needed a scroll
+  HALT  P2 path in view: 'Not much' (s-address -> s-record) needed a scroll
+  HALT  P2 path in view: 'Some' (s-record -> s-drop) needed a scroll
+  HALT  P3 shallow: never reached s-shift, s-arc
+  VERDICT HALT
+-- feel
+  FEEL PROBE  choose-your-leader-v7.html
+    taps 3  answered 3  median first answer ~60 ms
+    frames 230  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./choose-your-leader-v7.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 3 defect(s):
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  choose-your-leader-v7.html  md5 98c3037f89d83a2e352fd6f0e3c46b77
+    sighted.md 254 lines · ear.md 228 lines · fingers-states.json: 0 under-floor targets across 18 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/choose-your-leader-v7; they predict, the founder's play grades)
+exit=1

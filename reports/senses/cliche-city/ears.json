@@ -1,0 +1,10 @@
+{
+ "build": "cliche-city.html",
+ "md5": "c535a1383b1786975e699fc28c3c56a9",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

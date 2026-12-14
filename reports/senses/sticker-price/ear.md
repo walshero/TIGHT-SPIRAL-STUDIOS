@@ -1,0 +1,1143 @@
+# EAR TRANSCRIPT — sticker-price.html
+
+build sticker-price.html · md5 0d272512aa6b204153af63385d2776f6 · crawled 2026-12-14T15:59:35+0000 · viewport 400x840
+
+You cannot see the screen. You play with a screen reader and your ears.
+You get the accessibility tree (what a screen reader would read), what was announced aloud,
+and a plain description of every sound. There are no pictures in this transcript on purpose.
+
+## Cold keyboard walk from load (Tab, Tab, Tab...)
+
+Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE The Statistic -> FOUR The Small Charge -> Amount borrowed -> Annual interest rate, percent -> 3 years -> 5 years -> 10 years -> 20 years -> Your guess for the monthly payment -> Show me the price -> Next: the sticker › -> Back to the iSLO Suite ...
+
+## State 0  (reached by: cold load)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two The Sticker"
+  - tab "Three The Statistic"
+  - tab "Four The Small Charge"
+- main
+- paragraph: Number one · a real amortization
+- heading "The Loan" [level=2]
+- paragraph: You borrow a round number. The number you borrow is the sticker. The number you pay back is the price — and it is bigger, because time and interest charge rent on every dollar. Set the terms to yours; it is an example until you make it real.
+- paragraph: What you borrow — the sticker
+- text: $12,000
+- paragraph: Change any control below. Nothing here is your verdict — it is arithmetic you can steer.
+- paragraph: How much do you borrow?
+- slider "Amount borrowed": "12000"
+- text: $12,000
+- paragraph: At what interest rate (APR)?
+- paragraph: Federal student loans run mid-single-digits; a credit card can run 3–4× that. The rate is the rent on the money.
+- slider "Annual interest rate, percent": "6.5"
+- text: 6.5%
+- paragraph: Paid back over how long?
+- group "Repayment term":
+  - button "3 years"
+  - button "5 years"
+  - button "10 years" [pressed]
+  - button "20 years"
+- paragraph: Before the arithmetic — what do you think you pay each month?
+- spinbutton "Your guess for the monthly payment"
+- button "Show me the price"
+- 'button "Next: the sticker ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /ur
+```
+
+## State 1  (reached by: step 1: TWO The Sticker)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two The Sticker"
+  - tab "Three The Statistic"
+  - tab "Four The Small Charge"
+- main
+- paragraph: Number two · sticker vs. net price
+- heading "The Sticker" [level=2]
+- paragraph: "Colleges publish a sticker price. Almost nobody pays it. Grants and scholarships — money you do not repay — come off the top, and what is left is the net price: the number that actually leaves your pocket. The published figure is a starting point, never a verdict."
+- paragraph: Published price — the sticker
+- text: $24,000
+- paragraph: A one-year example. Put your own program's published cost and your own aid in — it re-reads live.
+- paragraph: Published cost for the year
+- slider "Published yearly cost": "24000"
+- text: $24,000
+- paragraph:
+  - text: Grants & scholarships you do
+  - emphasis: not
+  - text: repay
+- paragraph: Pell, state aid, institutional scholarships, fee waivers. Gift aid, not loans.
+- slider "Grants and scholarships": "9000"
+- text: $9,000
+- paragraph: Before the reveal — what net price do you think is left?
+- spinbutton "Your guess for the net price"
+- button "Show me the net"
+- 'button "‹ Back: the loan"'
+- 'button "Next: the statistic ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio front door":
+    - /url: in
+```
+
+## State 2  (reached by: step 2: THREE The Statistic)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two The Sticker"
+  - tab "Three The Statistic"
+  - tab "Four The Small Charge"
+- main
+- paragraph: Number three · a percentage with no denominator
+- heading "The Statistic" [level=2]
+- paragraph: A headline says a number tripled. Scary — until you ask tripled from what? A percentage change hides the two counts underneath it. Put them back and the same true fact can read as an alarm or a shrug. Neither is lying; the frame is the choice.
+- paragraph: The headline
+- text: +200%
+- paragraph: “Incidents are up 200% since last year.”
+- paragraph: Last year — the actual count
+- slider "Count last year": "2"
+- text: "2"
+- paragraph: This year — the actual count
+- slider "Count this year": "6"
+- text: "6"
+- paragraph: Out of how many? (the denominator)
+- paragraph: The pool the count comes from — students, days, attempts. This is the number the headline drops.
+- slider "The total pool": "5000"
+- text: 5,000
+- paragraph: Before the reveal — does putting the counts back make this bigger or smaller than it sounded?
+- group "Your guess":
+  - button "Still alarming"
+  - button "Smaller than it sounded"
+- button "Put the counts back"
+- 'button "‹ Back: the sticker"'
+- 'button "Next: the small charge ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  
+```
+
+## State 3  (reached by: step 3: FOUR The Small Charge)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two The Sticker"
+  - tab "Three The Statistic"
+  - tab "Four The Small Charge"
+- main
+- paragraph: Number four · small times often is not small
+- heading "The Small Charge" [level=2]
+- paragraph: "A monthly number is designed to feel like nothing. Multiply it by time and it stops being nothing. This is the same trick as the loan, run in reverse: a little, forever, adds up to a lot — and you get to decide if it is worth it, once you can see the real total."
+- paragraph: The charge, as shown
+- text: $14.99 /mo
+- paragraph: A subscription, a fee, a "just" — set it to one of yours.
+- paragraph: How much a month?
+- slider "Monthly charge": "14.99"
+- text: $14.99
+- paragraph: Kept for how long?
+- group "How long":
+  - button "1 year"
+  - button "4 years (a degree)" [pressed]
+  - button "10 years"
+- paragraph: Before the reveal — what does it total over that time?
+- spinbutton "Your guess for the total"
+- button "Multiply it out"
+- 'button "‹ Back: the statistic"'
+- button "See what you read ›"
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio front door":
+    - /url: index.html
+    - text: Home
+```
+
+## State 4  (reached by: step 4: 1 year)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two The Sticker"
+  - tab "Three The Statistic"
+  - tab "Four The Small Charge"
+- main
+- paragraph: Number four · small times often is not small
+- heading "The Small Charge" [level=2]
+- paragraph: "A monthly number is designed to feel like nothing. Multiply it by time and it stops being nothing. This is the same trick as the loan, run in reverse: a little, forever, adds up to a lot — and you get to decide if it is worth it, once you can see the real total."
+- paragraph: The charge, as shown
+- text: $14.99 /mo
+- paragraph: A subscription, a fee, a "just" — set it to one of yours.
+- paragraph: How much a month?
+- slider "Monthly charge": "14.99"
+- text: $14.99
+- paragraph: Kept for how long?
+- group "How long":
+  - button "1 year" [pressed]
+  - button "4 years (a degree)"
+  - button "10 years"
+- paragraph: Before the reveal — what does it total over that time?
+- spinbutton "Your guess for the total"
+- button "Multiply it out"
+- 'button "‹ Back: the statistic"'
+- button "See what you read ›"
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio front door":
+    - /url: index.html
+    - text: Home
+```
+
+## State 5  (reached by: step 5: 4 years (a degree))
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two The Sticker"
+  - tab "Three The Statistic"
+  - tab "Four The Small Charge"
+- main
+- paragraph: Number four · small times often is not small
+- heading "The Small Charge" [level=2]
+- paragraph: "A monthly number is designed to feel like nothing. Multiply it by time and it stops being nothing. This is the same trick as the loan, run in reverse: a little, forever, adds up to a lot — and you get to decide if it is worth it, once you can see the real total."
+- paragraph: The charge, as shown
+- text: $14.99 /mo
+- paragraph: A subscription, a fee, a "just" — set it to one of yours.
+- paragraph: How much a month?
+- slider "Monthly charge": "14.99"
+- text: $14.99
+- paragraph: Kept for how long?
+- group "How long":
+  - button "1 year"
+  - button "4 years (a degree)" [pressed]
+  - button "10 years"
+- paragraph: Before the reveal — what does it total over that time?
+- spinbutton "Your guess for the total"
+- button "Multiply it out"
+- 'button "‹ Back: the statistic"'
+- button "See what you read ›"
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio front door":
+    - /url: index.html
+    - text: Home
+```
+
+## State 6  (reached by: step 6: 10 years)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two The Sticker"
+  - tab "Three The Statistic"
+  - tab "Four The Small Charge"
+- main
+- paragraph: Number four · small times often is not small
+- heading "The Small Charge" [level=2]
+- paragraph: "A monthly number is designed to feel like nothing. Multiply it by time and it stops being nothing. This is the same trick as the loan, run in reverse: a little, forever, adds up to a lot — and you get to decide if it is worth it, once you can see the real total."
+- paragraph: The charge, as shown
+- text: $14.99 /mo
+- paragraph: A subscription, a fee, a "just" — set it to one of yours.
+- paragraph: How much a month?
+- slider "Monthly charge": "14.99"
+- text: $14.99
+- paragraph: Kept for how long?
+- group "How long":
+  - button "1 year"
+  - button "4 years (a degree)"
+  - button "10 years" [pressed]
+- paragraph: Before the reveal — what does it total over that time?
+- spinbutton "Your guess for the total"
+- button "Multiply it out"
+- 'button "‹ Back: the statistic"'
+- button "See what you read ›"
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio front door":
+    - /url: index.html
+    - text: Home
+```
+
+## State 7  (reached by: step 7: Multiply it out)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two The Sticker"
+  - tab "Three The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: Number four · small times often is not small
+- heading "The Small Charge" [level=2]
+- paragraph: "A monthly number is designed to feel like nothing. Multiply it by time and it stops being nothing. This is the same trick as the loan, run in reverse: a little, forever, adds up to a lot — and you get to decide if it is worth it, once you can see the real total."
+- paragraph: The charge, as shown
+- text: $14.99 /mo
+- paragraph: A subscription, a fee, a "just" — set it to one of yours.
+- paragraph: How much a month?
+- slider "Monthly charge": "14.99"
+- text: $14.99
+- paragraph: Kept for how long?
+- group "How long":
+  - button "1 year"
+  - button "4 years (a degree)"
+  - button "10 years" [pressed]
+- paragraph: Before the reveal — what does it total over that time?
+- spinbutton "Your guess for the total"
+- button "Multiply it out"
+- paragraph: One month vs. the whole run
+- img
+- paragraph
+- text: The number they showed you The number they did not
+- paragraph: The reading
+- paragraph: It totals $1,799. $14.99 a month is $180 a year, and over 10 years that's $1,799 across 120 charges.
+- paragraph: What the /mo hid
+- paragraph: The /mo is the small number they show; the total is the big one they don't. 
+```
+
+## State 8  (reached by: step 9: Still alarming)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two The Sticker"
+  - tab "Three The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: Number three · a percentage with no denominator
+- heading "The Statistic" [level=2]
+- paragraph: A headline says a number tripled. Scary — until you ask tripled from what? A percentage change hides the two counts underneath it. Put them back and the same true fact can read as an alarm or a shrug. Neither is lying; the frame is the choice.
+- paragraph: The headline
+- text: +200%
+- paragraph: “Incidents are up 200% since last year.”
+- paragraph: Last year — the actual count
+- slider "Count last year": "2"
+- text: "2"
+- paragraph: This year — the actual count
+- slider "Count this year": "6"
+- text: "6"
+- paragraph: Out of how many? (the denominator)
+- paragraph: The pool the count comes from — students, days, attempts. This is the number the headline drops.
+- slider "The total pool": "5000"
+- text: 5,000
+- paragraph: Before the reveal — does putting the counts back make this bigger or smaller than it sounded?
+- group "Your guess":
+  - button "Still alarming" [pressed]
+  - button "Smaller than it sounded"
+- button "Put the counts back"
+- 'button "‹ Back: the sticker"'
+- 'button "Next: the small charge ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+  
+```
+
+## State 9  (reached by: step 10: Smaller than it sounded)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two The Sticker"
+  - tab "Three The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: Number three · a percentage with no denominator
+- heading "The Statistic" [level=2]
+- paragraph: A headline says a number tripled. Scary — until you ask tripled from what? A percentage change hides the two counts underneath it. Put them back and the same true fact can read as an alarm or a shrug. Neither is lying; the frame is the choice.
+- paragraph: The headline
+- text: +200%
+- paragraph: “Incidents are up 200% since last year.”
+- paragraph: Last year — the actual count
+- slider "Count last year": "2"
+- text: "2"
+- paragraph: This year — the actual count
+- slider "Count this year": "6"
+- text: "6"
+- paragraph: Out of how many? (the denominator)
+- paragraph: The pool the count comes from — students, days, attempts. This is the number the headline drops.
+- slider "The total pool": "5000"
+- text: 5,000
+- paragraph: Before the reveal — does putting the counts back make this bigger or smaller than it sounded?
+- group "Your guess":
+  - button "Still alarming"
+  - button "Smaller than it sounded" [pressed]
+- button "Put the counts back"
+- 'button "‹ Back: the sticker"'
+- 'button "Next: the small charge ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+  
+```
+
+## State 10  (reached by: step 11: Put the counts back)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two The Sticker"
+  - tab "Three · read The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: Number three · a percentage with no denominator
+- heading "The Statistic" [level=2]
+- paragraph: A headline says a number tripled. Scary — until you ask tripled from what? A percentage change hides the two counts underneath it. Put them back and the same true fact can read as an alarm or a shrug. Neither is lying; the frame is the choice.
+- paragraph: The headline
+- text: +200%
+- paragraph: “Incidents are up 200% since last year.”
+- paragraph: Last year — the actual count
+- slider "Count last year": "2"
+- text: "2"
+- paragraph: This year — the actual count
+- slider "Count this year": "6"
+- text: "6"
+- paragraph: Out of how many? (the denominator)
+- paragraph: The pool the count comes from — students, days, attempts. This is the number the headline drops.
+- slider "The total pool": "5000"
+- text: 5,000
+- paragraph: Before the reveal — does putting the counts back make this bigger or smaller than it sounded?
+- group "Your guess":
+  - button "Still alarming"
+  - button "Smaller than it sounded" [pressed]
+- button "Put the counts back"
+- paragraph: The same fact, two ways to say it
+- img
+- paragraph
+- text: The incidents in question The rest of the pool the headline ignored
+- paragraph: The r
+```
+
+## State 11  (reached by: step 13: Show me the net)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two · read The Sticker"
+  - tab "Three · read The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: Number two · sticker vs. net price
+- heading "The Sticker" [level=2]
+- paragraph: "Colleges publish a sticker price. Almost nobody pays it. Grants and scholarships — money you do not repay — come off the top, and what is left is the net price: the number that actually leaves your pocket. The published figure is a starting point, never a verdict."
+- paragraph: Published price — the sticker
+- text: $24,000
+- paragraph: A one-year example. Put your own program's published cost and your own aid in — it re-reads live.
+- paragraph: Published cost for the year
+- slider "Published yearly cost": "24000"
+- text: $24,000
+- paragraph:
+  - text: Grants & scholarships you do
+  - emphasis: not
+  - text: repay
+- paragraph: Pell, state aid, institutional scholarships, fee waivers. Gift aid, not loans.
+- slider "Grants and scholarships": "9000"
+- text: $9,000
+- paragraph: Before the reveal — what net price do you think is left?
+- spinbutton "Your guess for the net price"
+- button "Show me the net"
+- paragraph: Where the sticker goes
+- img: you pay covered by aid
+- paragraph
+- text: Net price — what you actually pay Gift aid — comes off the sticker
+- paragraph: The reading
+- paragraph: The net price 
+```
+
+## State 12  (reached by: step 15: 3 years)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two · read The Sticker"
+  - tab "Three · read The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: Number one · a real amortization
+- heading "The Loan" [level=2]
+- paragraph: You borrow a round number. The number you borrow is the sticker. The number you pay back is the price — and it is bigger, because time and interest charge rent on every dollar. Set the terms to yours; it is an example until you make it real.
+- paragraph: What you borrow — the sticker
+- text: $12,000
+- paragraph: Change any control below. Nothing here is your verdict — it is arithmetic you can steer.
+- paragraph: How much do you borrow?
+- slider "Amount borrowed": "12000"
+- text: $12,000
+- paragraph: At what interest rate (APR)?
+- paragraph: Federal student loans run mid-single-digits; a credit card can run 3–4× that. The rate is the rent on the money.
+- slider "Annual interest rate, percent": "6.5"
+- text: 6.5%
+- paragraph: Paid back over how long?
+- group "Repayment term":
+  - button "3 years" [pressed]
+  - button "5 years"
+  - button "10 years"
+  - button "20 years"
+- paragraph: Before the arithmetic — what do you think you pay each month?
+- spinbutton "Your guess for the monthly payment"
+- button "Show me the price"
+- 'button "Next: the sticker ›"'
+- navigation "Page navigation":
+  - link "Back to the i
+```
+
+## State 13  (reached by: step 16: 5 years)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two · read The Sticker"
+  - tab "Three · read The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: Number one · a real amortization
+- heading "The Loan" [level=2]
+- paragraph: You borrow a round number. The number you borrow is the sticker. The number you pay back is the price — and it is bigger, because time and interest charge rent on every dollar. Set the terms to yours; it is an example until you make it real.
+- paragraph: What you borrow — the sticker
+- text: $12,000
+- paragraph: Change any control below. Nothing here is your verdict — it is arithmetic you can steer.
+- paragraph: How much do you borrow?
+- slider "Amount borrowed": "12000"
+- text: $12,000
+- paragraph: At what interest rate (APR)?
+- paragraph: Federal student loans run mid-single-digits; a credit card can run 3–4× that. The rate is the rent on the money.
+- slider "Annual interest rate, percent": "6.5"
+- text: 6.5%
+- paragraph: Paid back over how long?
+- group "Repayment term":
+  - button "3 years"
+  - button "5 years" [pressed]
+  - button "10 years"
+  - button "20 years"
+- paragraph: Before the arithmetic — what do you think you pay each month?
+- spinbutton "Your guess for the monthly payment"
+- button "Show me the price"
+- 'button "Next: the sticker ›"'
+- navigation "Page navigation":
+  - link "Back to the i
+```
+
+## State 14  (reached by: step 17: 20 years)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One The Loan"
+  - tab "Two · read The Sticker"
+  - tab "Three · read The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: Number one · a real amortization
+- heading "The Loan" [level=2]
+- paragraph: You borrow a round number. The number you borrow is the sticker. The number you pay back is the price — and it is bigger, because time and interest charge rent on every dollar. Set the terms to yours; it is an example until you make it real.
+- paragraph: What you borrow — the sticker
+- text: $12,000
+- paragraph: Change any control below. Nothing here is your verdict — it is arithmetic you can steer.
+- paragraph: How much do you borrow?
+- slider "Amount borrowed": "12000"
+- text: $12,000
+- paragraph: At what interest rate (APR)?
+- paragraph: Federal student loans run mid-single-digits; a credit card can run 3–4× that. The rate is the rent on the money.
+- slider "Annual interest rate, percent": "6.5"
+- text: 6.5%
+- paragraph: Paid back over how long?
+- group "Repayment term":
+  - button "3 years"
+  - button "5 years"
+  - button "10 years"
+  - button "20 years" [pressed]
+- paragraph: Before the arithmetic — what do you think you pay each month?
+- spinbutton "Your guess for the monthly payment"
+- button "Show me the price"
+- 'button "Next: the sticker ›"'
+- navigation "Page navigation":
+  - link "Back to the i
+```
+
+## State 15  (reached by: step 18: Show me the price)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One · read The Loan"
+  - tab "Two · read The Sticker"
+  - tab "Three · read The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: Number one · a real amortization
+- heading "The Loan" [level=2]
+- paragraph: You borrow a round number. The number you borrow is the sticker. The number you pay back is the price — and it is bigger, because time and interest charge rent on every dollar. Set the terms to yours; it is an example until you make it real.
+- paragraph: What you borrow — the sticker
+- text: $12,000
+- paragraph: Change any control below. Nothing here is your verdict — it is arithmetic you can steer.
+- paragraph: How much do you borrow?
+- slider "Amount borrowed": "12000"
+- text: $12,000
+- paragraph: At what interest rate (APR)?
+- paragraph: Federal student loans run mid-single-digits; a credit card can run 3–4× that. The rate is the rent on the money.
+- slider "Annual interest rate, percent": "6.5"
+- text: 6.5%
+- paragraph: Paid back over how long?
+- group "Repayment term":
+  - button "3 years"
+  - button "5 years"
+  - button "10 years"
+  - button "20 years" [pressed]
+- paragraph: Before the arithmetic — what do you think you pay each month?
+- spinbutton "Your guess for the monthly payment"
+- button "Show me the price"
+- paragraph: What you pay back, in two parts
+- img: principal interest
+- paragrap
+```
+
+## State 16  (reached by: step 20: Next: the statistic ›)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One · read The Loan"
+  - tab "Two · read The Sticker"
+  - tab "Three · read The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: Number three · a percentage with no denominator
+- heading "The Statistic" [level=2]
+- paragraph: A headline says a number tripled. Scary — until you ask tripled from what? A percentage change hides the two counts underneath it. Put them back and the same true fact can read as an alarm or a shrug. Neither is lying; the frame is the choice.
+- paragraph: The headline
+- text: +200%
+- paragraph: “Incidents are up 200% since last year.”
+- paragraph: Last year — the actual count
+- slider "Count last year": "2"
+- text: "2"
+- paragraph: This year — the actual count
+- slider "Count this year": "6"
+- text: "6"
+- paragraph: Out of how many? (the denominator)
+- paragraph: The pool the count comes from — students, days, attempts. This is the number the headline drops.
+- slider "The total pool": "5000"
+- text: 5,000
+- paragraph: Before the reveal — does putting the counts back make this bigger or smaller than it sounded?
+- group "Your guess":
+  - button "Still alarming"
+  - button "Smaller than it sounded" [pressed]
+- button "Put the counts back"
+- paragraph: The same fact, two ways to say it
+- img
+- paragraph
+- text: The incidents in question The rest of the pool the headline ignored
+- pa
+```
+
+## State 17  (reached by: step 21: Next: the small charge ›)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One · read The Loan"
+  - tab "Two · read The Sticker"
+  - tab "Three · read The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: Number four · small times often is not small
+- heading "The Small Charge" [level=2]
+- paragraph: "A monthly number is designed to feel like nothing. Multiply it by time and it stops being nothing. This is the same trick as the loan, run in reverse: a little, forever, adds up to a lot — and you get to decide if it is worth it, once you can see the real total."
+- paragraph: The charge, as shown
+- text: $14.99 /mo
+- paragraph: A subscription, a fee, a "just" — set it to one of yours.
+- paragraph: How much a month?
+- slider "Monthly charge": "14.99"
+- text: $14.99
+- paragraph: Kept for how long?
+- group "How long":
+  - button "1 year"
+  - button "4 years (a degree)"
+  - button "10 years" [pressed]
+- paragraph: Before the reveal — what does it total over that time?
+- spinbutton "Your guess for the total"
+- button "Multiply it out"
+- paragraph: One month vs. the whole run
+- img
+- paragraph
+- text: The number they showed you The number they did not
+- paragraph: The reading
+- paragraph: It totals $1,799. $14.99 a month is $180 a year, and over 10 years that's $1,799 across 120 charges.
+- paragraph: What the /mo hid
+- paragraph: The /mo is the small number they show; the total is the
+```
+
+## State 18  (reached by: step 22: See what you read ›)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One · read The Loan"
+  - tab "Two · read The Sticker"
+  - tab "Three · read The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: The fine-print reading
+- heading "Four headlines, four real numbers." [level=2]
+- paragraph: Here is what each sticker actually said once you did the arithmetic. Change any control and come back — the reading follows the numbers, not the other way around.
+- text: The Loan A $12,000 loan at 6.5% costs $21,473 ($89/mo × 240). The Sticker A $24,000 sticker with $9,000 in grants nets to $15,000. The Statistic 2 → 6 reads as “up 200%” but is 0.12% of 5,000. The Small Charge $14.99/mo is $1,799 over 10 years.
+- heading "The one move, four times" [level=3]
+- list:
+  - listitem:
+    - text: Interpretation — the number you are shown is a claim, not a fact. Ask what it is the number
+    - emphasis: of
+    - text: .
+  - listitem: Calculation — do the arithmetic yourself. A loan, a total over time, a rate — the tools are simple; the discipline is using them before you decide.
+  - listitem: Assumptions — find what the number left out. The denominator, the aid, the asterisk, the time.
+  - listitem: Communication — say the real number plainly, to yourself and to someone else. That sentence is the deliverable.
+- paragraph:
+  - text: How the arithmetic works, and where it comes from. The loa
+```
+
+## State 19  (reached by: step 31: ‹ Back: the loan)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026
+- paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+- heading "Every number is a headline. Read the fine print." [level=1]:
+  - text: Every number is a headline.
+  - emphasis: Read the fine print.
+- paragraph: A sticker price is the number someone wants you to see. The real price is what it costs once you do the arithmetic — over time, after the asterisk, with the denominator put back.
+- paragraph: "Four numbers below. For each one: guess first, then watch it come apart. The gap between your guess and the arithmetic is the whole skill."
+- paragraph: Guess · Calculate · Find what it hid · Say it plainly
+- tablist "Four numbers":
+  - tab "One · read The Loan"
+  - tab "Two · read The Sticker"
+  - tab "Three · read The Statistic"
+  - tab "Four · read The Small Charge"
+- main
+- paragraph: Number one · a real amortization
+- heading "The Loan" [level=2]
+- paragraph: You borrow a round number. The number you borrow is the sticker. The number you pay back is the price — and it is bigger, because time and interest charge rent on every dollar. Set the terms to yours; it is an example until you make it real.
+- paragraph: What you borrow — the sticker
+- text: $12,000
+- paragraph: Change any control below. Nothing here is your verdict — it is arithmetic you can steer.
+- paragraph: How much do you borrow?
+- slider "Amount borrowed": "12000"
+- text: $12,000
+- paragraph: At what interest rate (APR)?
+- paragraph: Federal student loans run mid-single-digits; a credit card can run 3–4× that. The rate is the rent on the money.
+- slider "Annual interest rate, percent": "6.5"
+- text: 6.5%
+- paragraph: Paid back over how long?
+- group "Repayment term":
+  - button "3 years"
+  - button "5 years"
+  - button "10 years"
+  - button "20 years" [pressed]
+- paragraph: Before the arithmetic — what do you think you pay each month?
+- spinbutton "Your guess for the monthly payment"
+- button "Show me the price"
+- paragraph: What you pay back, in two parts
+- img: principal interest
+- paragrap
+```
+
+## Steps: what you pressed, what you heard
+
+- step 0: pressed "ONE The Loan" -> state 0. Heard: no sound. Announced: nothing announced
+- step 1: pressed "TWO The Sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 2: pressed "THREE The Statistic" -> state 2. Heard: no sound. Announced: nothing announced
+- step 3: pressed "FOUR The Small Charge" -> state 3. Heard: no sound. Announced: nothing announced
+- step 4: pressed "1 year" -> state 4. Heard: no sound. Announced: nothing announced
+- step 5: pressed "4 years (a degree)" -> state 5. Heard: no sound. Announced: nothing announced
+- step 6: pressed "10 years" -> state 6. Heard: no sound. Announced: nothing announced
+- step 7: pressed "Multiply it out" -> state 7. Heard: no sound. Announced: nothing announced
+- step 8: pressed "‹ Back: the statistic" -> state 2. Heard: no sound. Announced: nothing announced
+- step 9: pressed "Still alarming" -> state 8. Heard: no sound. Announced: nothing announced
+- step 10: pressed "Smaller than it sounded" -> state 9. Heard: no sound. Announced: nothing announced
+- step 11: pressed "Put the counts back" -> state 10. Heard: no sound. Announced: nothing announced
+- step 12: pressed "‹ Back: the sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 13: pressed "Show me the net" -> state 11. Heard: no sound. Announced: nothing announced
+- step 14: pressed "‹ Back: the loan" -> state 0. Heard: no sound. Announced: nothing announced
+- step 15: pressed "3 years" -> state 12. Heard: no sound. Announced: nothing announced
+- step 16: pressed "5 years" -> state 13. Heard: no sound. Announced: nothing announced
+- step 17: pressed "20 years" -> state 14. Heard: no sound. Announced: nothing announced
+- step 18: pressed "Show me the price" -> state 15. Heard: no sound. Announced: nothing announced
+- step 19: pressed "Next: the sticker ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 20: pressed "Next: the statistic ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 21: pressed "Next: the small charge ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 22: pressed "See what you read ›" -> state 18. Heard: no sound. Announced: nothing announced
+- step 23: pressed "TWO The Sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 24: pressed "THREE The Statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 25: pressed "FOUR The Small Charge" -> state 17. Heard: no sound. Announced: nothing announced
+- step 26: pressed "Multiply it out" -> state 7. Heard: no sound. Announced: nothing announced
+- step 27: pressed "‹ Back: the statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 28: pressed "Put the counts back" -> state 10. Heard: no sound. Announced: nothing announced
+- step 29: pressed "‹ Back: the sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 30: pressed "Show me the net" -> state 11. Heard: no sound. Announced: nothing announced
+- step 31: pressed "‹ Back: the loan" -> state 19. Heard: no sound. Announced: nothing announced
+- step 32: pressed "Show me the price" -> state 15. Heard: no sound. Announced: nothing announced
+- step 33: pressed "Next: the sticker ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 34: pressed "Next: the statistic ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Next: the small charge ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 36: pressed "See what you read ›" -> state 18. Heard: no sound. Announced: nothing announced
+- step 37: pressed "TWO The Sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 38: pressed "THREE The Statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 39: pressed "FOUR The Small Charge" -> state 17. Heard: no sound. Announced: nothing announced
+- step 40: pressed "‹ Back: the statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 41: pressed "‹ Back: the sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 42: pressed "‹ Back: the loan" -> state 19. Heard: no sound. Announced: nothing announced
+- step 43: pressed "Next: the sticker ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 44: pressed "Next: the statistic ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 45: pressed "Next: the small charge ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 46: pressed "See what you read ›" -> state 18. Heard: no sound. Announced: nothing announced
+- step 47: pressed "TWO The Sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 48: pressed "THREE The Statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 49: pressed "FOUR The Small Charge" -> state 17. Heard: no sound. Announced: nothing announced
+- step 50: pressed "‹ Back: the statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 51: pressed "‹ Back: the sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 52: pressed "‹ Back: the loan" -> state 19. Heard: no sound. Announced: nothing announced
+- step 53: pressed "Next: the sticker ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 54: pressed "Next: the statistic ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 55: pressed "Next: the small charge ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 56: pressed "See what you read ›" -> state 18. Heard: no sound. Announced: nothing announced
+- step 57: pressed "TWO The Sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 58: pressed "THREE The Statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 59: pressed "FOUR The Small Charge" -> state 17. Heard: no sound. Announced: nothing announced
+- step 60: pressed "‹ Back: the statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 61: pressed "‹ Back: the sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 62: pressed "‹ Back: the loan" -> state 19. Heard: no sound. Announced: nothing announced
+- step 63: pressed "Next: the sticker ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 64: pressed "Next: the statistic ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 65: pressed "Next: the small charge ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 66: pressed "See what you read ›" -> state 18. Heard: no sound. Announced: nothing announced
+- step 67: pressed "TWO The Sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 68: pressed "THREE The Statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 69: pressed "FOUR The Small Charge" -> state 17. Heard: no sound. Announced: nothing announced
+- step 70: pressed "‹ Back: the statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 71: pressed "‹ Back: the sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 72: pressed "‹ Back: the loan" -> state 19. Heard: no sound. Announced: nothing announced
+- step 73: pressed "Next: the sticker ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 74: pressed "Next: the statistic ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 75: pressed "Next: the small charge ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 76: pressed "See what you read ›" -> state 18. Heard: no sound. Announced: nothing announced
+- step 77: pressed "TWO The Sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 78: pressed "THREE The Statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 79: pressed "FOUR The Small Charge" -> state 17. Heard: no sound. Announced: nothing announced
+- step 80: pressed "‹ Back: the statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 81: pressed "‹ Back: the sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 82: pressed "‹ Back: the loan" -> state 19. Heard: no sound. Announced: nothing announced
+- step 83: pressed "Next: the sticker ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 84: pressed "Next: the statistic ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 85: pressed "Next: the small charge ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 86: pressed "See what you read ›" -> state 18. Heard: no sound. Announced: nothing announced
+- step 87: pressed "TWO The Sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 88: pressed "THREE The Statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 89: pressed "FOUR The Small Charge" -> state 17. Heard: no sound. Announced: nothing announced
+- step 90: pressed "‹ Back: the statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 91: pressed "‹ Back: the sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 92: pressed "‹ Back: the loan" -> state 19. Heard: no sound. Announced: nothing announced
+- step 93: pressed "Next: the sticker ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 94: pressed "Next: the statistic ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Next: the small charge ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 96: pressed "See what you read ›" -> state 18. Heard: no sound. Announced: nothing announced
+- step 97: pressed "TWO The Sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 98: pressed "THREE The Statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 99: pressed "FOUR The Small Charge" -> state 17. Heard: no sound. Announced: nothing announced
+- step 100: pressed "‹ Back: the statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 101: pressed "‹ Back: the sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 102: pressed "‹ Back: the loan" -> state 19. Heard: no sound. Announced: nothing announced
+- step 103: pressed "Next: the sticker ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 104: pressed "Next: the statistic ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 105: pressed "Next: the small charge ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 106: pressed "See what you read ›" -> state 18. Heard: no sound. Announced: nothing announced
+- step 107: pressed "TWO The Sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 108: pressed "THREE The Statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 109: pressed "FOUR The Small Charge" -> state 17. Heard: no sound. Announced: nothing announced
+- step 110: pressed "‹ Back: the statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 111: pressed "‹ Back: the sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 112: pressed "‹ Back: the loan" -> state 19. Heard: no sound. Announced: nothing announced
+- step 113: pressed "Next: the sticker ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 114: pressed "Next: the statistic ›" -> state 16. Heard: no sound. Announced: nothing announced
+- step 115: pressed "Next: the small charge ›" -> state 17. Heard: no sound. Announced: nothing announced
+- step 116: pressed "See what you read ›" -> state 18. Heard: no sound. Announced: nothing announced
+- step 117: pressed "TWO The Sticker" -> state 1. Heard: no sound. Announced: nothing announced
+- step 118: pressed "THREE The Statistic" -> state 16. Heard: no sound. Announced: nothing announced
+- step 119: pressed "FOUR The Small Charge" -> state 17. Heard: no sound. Announced: nothing announced
+
+## Studio Ears Layer 1 verdict on this build
+VERDICT SILENT

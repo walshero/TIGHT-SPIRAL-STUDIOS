@@ -1,0 +1,10 @@
+{
+ "build": "fys_fys-treasure-trove.html",
+ "md5": "3bc2ce261f1220bb7ebbafdc2758b3ab",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

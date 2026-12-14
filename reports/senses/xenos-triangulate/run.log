@@ -1,0 +1,46 @@
+== STUDIO SENSES  ./xenos-triangulate.html
+  SENSES CRAWL  xenos-triangulate.html  md5 abbb2d440b12e89566f8caa23084eaf1
+    states 6 · steps 39 · audio sources 0 · page errors 0 · external requests 0
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-triangulate/manifest.json
+  (no .screen census: single-scene build, coverage not judged)
+-- ears
+  STUDIO EARS · LAYER 1  xenos-triangulate.html  md5 abbb2d440b12e89566f8caa23084eaf1
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  xenos-triangulate.html  md5 abbb2d440b12e89566f8caa23084eaf1  (39 taps, 6 states)
+  WARN  P3 single-scene build: no .screen census, coverage not judged
+  VERDICT PASS
+-- feel
+  FEEL PROBE  xenos-triangulate.html
+    taps 3  answered 3  median first answer ~60 ms
+    frames 441  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    WARN COVERED button#hear "Hear again" sits under img#ruinImg in this state, so a tap cannot reach it
+    WARN COVERED button#capBtn "Captions" sits under div.card in this state, so a tap cannot reach it
+    WARN COVERED button#slowBtn "Slow ledges" sits under img#ruinImg in this state, so a tap cannot reach it
+    WARN COVERED canvas#cv "Triangulate board" sits under div in this state, so a tap cannot reach it
+    WARN could not tap summary: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    == PASS
+-- top floor
+  HALT ./xenos-triangulate.html
+    HALT T1 iphone: 7 buried text: H1 "Triangulate" under panel; stat "Time 10:00" under panel
+    HALT T2 iphone: the page opens on 110 px of nothing
+    HALT T1 iphone-se: 7 buried text: H1 "Triangulate" under card intro; stat "Time 10:00" under card intro
+  TOP FLOOR: 0 pass, 1 halt, 0 retired (skipped)
+-- eyes
+       HALT — 8 defect(s):
+         CONTRAST [default] p "Clear the board by match" = 3.7:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [default] p.keys "Keyboard:" = 1.7:1 (floor 4.5, ground div.card.intro)
+         CONTRAST [default] p.note "Rebuilt for Tight Spiral" = 1.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] p "Clear the board by match" = 3.7:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] p.keys "Keyboard:" = 1.7:1 (floor 4.5, ground div.card.intro)
+         CONTRAST [prefers-dark] p.note "Rebuilt for Tight Spiral" = 1.0:1 on IMAGE/GRADIENT (floor 4.5)
+       ADAPTIVITY — 12 advisory (not a HALT; OS §3.1 selectable profiles):
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  xenos-triangulate.html  md5 abbb2d440b12e89566f8caa23084eaf1
+    sighted.md 89 lines · ear.md 86 lines · fingers-states.json: 0 under-floor targets across 6 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-triangulate; they predict, the founder's play grades)
+exit=1

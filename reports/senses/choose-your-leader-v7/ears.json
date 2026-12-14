@@ -1,0 +1,10 @@
+{
+ "build": "choose-your-leader-v7.html",
+ "md5": "98c3037f89d83a2e352fd6f0e3c46b77",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

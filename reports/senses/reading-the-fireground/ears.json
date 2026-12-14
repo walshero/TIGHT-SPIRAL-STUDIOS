@@ -1,0 +1,10 @@
+{
+ "build": "reading-the-fireground.html",
+ "md5": "39a6ab845850fc415d34fb4fe476296f",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

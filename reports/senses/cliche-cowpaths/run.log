@@ -1,0 +1,29 @@
+== STUDIO SENSES  ./cliche-cowpaths.html
+  SENSES CRAWL  cliche-cowpaths.html  md5 6d1af3c3cae07bac5f0d12907b13e7f4
+    states 1 · steps 1 · audio sources 0 · page errors 0 · external requests 0
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-cowpaths/manifest.json
+  (no .screen census: single-scene build, coverage not judged)
+-- ears
+  STUDIO EARS · LAYER 1  cliche-cowpaths.html  md5 6d1af3c3cae07bac5f0d12907b13e7f4
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  cliche-cowpaths.html  md5 6d1af3c3cae07bac5f0d12907b13e7f4  (1 taps, 1 states)
+  WARN  P3 single-scene build: no .screen census, coverage not judged
+  VERDICT PASS
+-- feel
+  FEEL PROBE  cliche-cowpaths.html
+    taps 0  answered 0  median first answer ~None ms
+    frames 104  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./cliche-cowpaths.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 4 defect(s):
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  cliche-cowpaths.html  md5 6d1af3c3cae07bac5f0d12907b13e7f4
+    sighted.md 15 lines · ear.md 23 lines · fingers-states.json: 0 under-floor targets across 1 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-cowpaths; they predict, the founder's play grades)
+exit=1

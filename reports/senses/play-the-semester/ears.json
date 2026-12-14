@@ -1,0 +1,10 @@
+{
+ "build": "play-the-semester.html",
+ "md5": "10bf819fec3781b28362934d9bddf3bc",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

@@ -1,0 +1,45 @@
+{
+ "stamp": "build workshop-wall.html \u00b7 md5 eddf0fb3efbbf7dbcbe72ebb2f8da451 \u00b7 crawled 2026-12-14T16:03:13+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Show the lean version \u00b7 HEAVY": 1,
+  "Show the heavy version \u00b7 LEAN": 2,
+  "I know the rack \u2014 back to the top": 3
+ }
+}
