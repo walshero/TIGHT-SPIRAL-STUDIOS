@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — xenos-triangulate.html
 
-build xenos-triangulate.html · md5 abbb2d440b12e89566f8caa23084eaf1 · crawled 2026-12-14T16:26:24+0000 · viewport 400x840
+build xenos-triangulate.html · md5 abbb2d440b12e89566f8caa23084eaf1 · crawled 2026-12-14T16:45:21+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -75,7 +75,7 @@ Tab stops: Hear again -> Captions -> Slow ledges -> Triangulate board -> 1: hear
 ```
 - banner:
   - heading "Triangulate" [level=1]
-  - text: Time 9:58 Score 0 Cleared 0%
+  - text: Time 9:59 Score 0 Cleared 0%
   - button "Hear again"
   - button "Captions" [pressed]
   - button "Slow ledges"
@@ -87,11 +87,23 @@ Tab stops: Hear again -> Captions -> Slow ledges -> Triangulate board -> 1: hear
 ```
 - banner:
   - heading "Triangulate" [level=1]
-  - text: Time 9:57 Score 0 Cleared 0%
+  - text: Time 9:58 Score 0 Cleared 0%
   - button "Hear again"
   - button "Captions" [pressed]
   - button "Slow ledges" [pressed]
 - text: Turn your phone sideways for a bigger board.
+- paragraph: "Rebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review."
+```
+
+## State 5  (reached by: step 13: Captions)
+```
+- banner:
+  - heading "Triangulate" [level=1]
+  - text: Time 9:56 Score 0 Cleared 0%
+  - button "Hear again"
+  - button "Captions"
+  - button "Slow ledges" [pressed]
+- text: Turn your phone sideways for a bigger board. to exercise to get stronger
 - paragraph: "Rebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review."
 ```
 
@@ -110,27 +122,33 @@ Tab stops: Hear again -> Captions -> Slow ledges -> Triangulate board -> 1: hear
 - step 10: pressed "Captions" -> state 3. Heard: no sound. Announced: nothing announced
 - step 11: pressed "Slow ledges" -> state 4. Heard: no sound. Announced: nothing announced
 - step 12: pressed "Triangulate board" -> state 4. Heard: no sound. Announced: nothing announced
-- step 13: pressed "Hear again" -> state 4. Heard: no sound. Announced: nothing announced
-- step 14: pressed "Slow ledges" -> state 3. Heard: no sound. Announced: nothing announced
-- step 15: pressed "Triangulate board" -> state 3. Heard: no sound. Announced: nothing announced
-- step 16: pressed "Hear again" -> state 3. Heard: no sound. Announced: nothing announced
-- step 17: pressed "Slow ledges" -> state 4. Heard: no sound. Announced: nothing announced
-- step 18: pressed "Hear again" -> state 4. Heard: no sound. Announced: nothing announced
-- step 19: pressed "Slow ledges" -> state 3. Heard: no sound. Announced: nothing announced
-- step 20: pressed "Slow ledges" -> state 4. Heard: no sound. Announced: nothing announced
-- step 21: pressed "Slow ledges" -> state 3. Heard: no sound. Announced: nothing announced
-- step 22: pressed "Captions" -> state 2. Heard: no sound. Announced: nothing announced
-- step 23: pressed "Captions" -> state 3. Heard: no sound. Announced: nothing announced
-- step 24: pressed "Triangulate board" -> state 3. Heard: no sound. Announced: nothing announced
-- step 25: pressed "Captions" -> state 2. Heard: no sound. Announced: nothing announced
+- step 13: pressed "Captions" -> state 5. Heard: no sound. Announced: nothing announced
+- step 14: pressed "Slow ledges" -> state 2. Heard: no sound. Announced: nothing announced
+- step 15: pressed "Triangulate board" -> state 2. Heard: no sound. Announced: nothing announced
+- step 16: pressed "Slow ledges" -> state 5. Heard: no sound. Announced: nothing announced
+- step 17: pressed "Triangulate board" -> state 5. Heard: no sound. Announced: nothing announced
+- step 18: pressed "Triangulate board" -> state 5. Heard: no sound. Announced: nothing announced
+- step 19: pressed "Triangulate board" -> state 5. Heard: no sound. Announced: nothing announced
+- step 20: pressed "Hear again" -> state 5. Heard: no sound. Announced: nothing announced
+- step 21: pressed "Hear again" -> state 5. Heard: no sound. Announced: nothing announced
+- step 22: pressed "Captions" -> state 4. Heard: no sound. Announced: nothing announced
+- step 23: pressed "Hear again" -> state 4. Heard: no sound. Announced: nothing announced
+- step 24: pressed "Captions" -> state 5. Heard: no sound. Announced: nothing announced
+- step 25: pressed "Slow ledges" -> state 2. Heard: no sound. Announced: nothing announced
 - step 26: pressed "Hear again" -> state 2. Heard: no sound. Announced: nothing announced
 - step 27: pressed "Captions" -> state 3. Heard: no sound. Announced: nothing announced
-- step 28: pressed "Hear again" -> state 3. Heard: no sound. Announced: nothing announced
-- step 29: pressed "Hear again" -> state 3. Heard: no sound. Announced: nothing announced
-- step 30: pressed "Slow ledges" -> state 4. Heard: no sound. Announced: nothing announced
-- step 31: pressed "Hear again" -> state 4. Heard: no sound. Announced: nothing announced
-- step 32: pressed "Hear again" -> state 4. Heard: no sound. Announced: nothing announced
-- step 33: pressed "Hear again" -> state 4. Heard: no sound. Announced: nothing announced
+- step 28: pressed "Slow ledges" -> state 4. Heard: no sound. Announced: nothing announced
+- step 29: pressed "Hear again" -> state 4. Heard: no sound. Announced: nothing announced
+- step 30: pressed "Captions" -> state 5. Heard: no sound. Announced: nothing announced
+- step 31: pressed "Slow ledges" -> state 2. Heard: no sound. Announced: nothing announced
+- step 32: pressed "Triangulate board" -> state 2. Heard: no sound. Announced: nothing announced
+- step 33: pressed "Hear again" -> state 2. Heard: no sound. Announced: nothing announced
+- step 34: pressed "Captions" -> state 3. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Triangulate board" -> state 3. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Hear again" -> state 3. Heard: no sound. Announced: nothing announced
+- step 37: pressed "Triangulate board" -> state 3. Heard: no sound. Announced: nothing announced
+- step 38: pressed "Hear again" -> state 3. Heard: no sound. Announced: nothing announced
+- step 39: pressed "Hear again" -> state 3. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

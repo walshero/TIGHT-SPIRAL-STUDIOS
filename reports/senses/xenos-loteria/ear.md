@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — xenos-loteria.html
 
-build xenos-loteria.html · md5 ecc83bbdfbc442e3e09a8aa5b2b94b9c · crawled 2026-12-14T16:26:01+0000 · viewport 400x840
+build xenos-loteria.html · md5 ecc83bbdfbc442e3e09a8aa5b2b94b9c · crawled 2026-12-14T16:45:29+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -54,22 +54,22 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - heading "Your card" [level=2]
     - paragraph: No card. Get a picture right to earn one.
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
     - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
@@ -93,7 +93,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
       - listitem:
         - 'button "Clue 1. Watch closely: this one goes up into the air."': "1 Watch closely: this one goes up into the air."
       - listitem:
-        - button "Clue 2. Look underneath, and you will see wheels.": 2 Look underneath, and you will see wheels.
+        - button "Clue 2. This one uses tools.": 2 This one uses tools.
       - listitem:
         - button "Clue 3, not yet" [disabled]: 3 Coming up.
       - listitem:
@@ -104,32 +104,33 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - heading "Your card" [level=2]
     - paragraph: No card. Get a picture right to earn one.
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
     - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
   - paragraph:
     - text: "Pictures:"
     - link "Mulberry Symbols":
-      - /url: https://mulberrysym
+      - /url: https://mulberrysymbols.org/
+    - text: "by Steve Lee, CC BY
 ```
 
-## State 3  (reached by: step 4: Clue 2. Look underneath, and you will see wheels.)
+## State 3  (reached by: step 4: Clue 2. This one uses tools.)
 ```
 - banner:
   - text: LOTERÍA Chips 0 Your X 0/8
@@ -142,39 +143,42 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
       - listitem:
         - 'button "Clue 1. Watch closely: this one goes up into the air."': "1 Watch closely: this one goes up into the air."
       - listitem:
-        - button "Clue 2. Look underneath, and you will see wheels.": 2 Look underneath, and you will see wheels.
+        - button "Clue 2. This one uses tools.": 2 This one uses tools.
       - listitem:
-        - button "Clue 3. You can see this on the street.": 3 You can see this on the street.
+        - button "Clue 3. My sister says it stands on two legs.": 3 My sister says it stands on two legs.
       - listitem:
-        - button "Clue 4. This person rides a board with four small wheels and does tricks at the skate park.": 4 This person rides a board with four small wheels and does tricks at the skate park.
+        - button "Clue 4. It loves bananas and swings from tree to tree.": 4 It loves bananas and swings from tree to tree.
     - text: Guess now for 1 chip
     - button "Hear again (R)"
     - button "Next clue (N)" [disabled]
     - heading "Your card" [level=2]
     - paragraph: No card. Get a picture right to earn one.
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on th
+    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
+  - paragraph:
+    - text: "Pictures:"
+    -
 ```
 
-## State 4  (reached by: step 7: Row 1, column 1: cafe, on the X)
+## State 4  (reached by: step 7: Row 1, column 1: plumber, on the X)
 ```
 - banner:
   - text: LOTERÍA Chips 0 Your X 0/8
@@ -182,10 +186,10 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
 - main:
   - region "Loteria table":
     - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 53 seconds left Picture 2 this turn
+    - text: Clue 1 of 4. 54 seconds left Picture 2 this turn
     - list "Clues":
       - listitem:
-        - button "Clue 1. My cousin Freddy says this one always has a tool in hand.": 1 My cousin Freddy says this one always has a tool in hand.
+        - button "Clue 1. If you need to travel, this can get you there.": 1 If you need to travel, this can get you there.
       - listitem:
         - button "Clue 2, not yet" [disabled]: 2 Coming up.
       - listitem:
@@ -198,22 +202,22 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - heading "Your card" [level=2]
     - paragraph: No card. Get a picture right to earn one.
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
     - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
@@ -221,21 +225,21 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: "Pictures:"
     - link "Mulberry Symbols":
       - /url: https://mulberrysymbols.org/
-    
+    - text: "by Steve Lee,
 ```
 
-## State 5  (reached by: step 9: Row 1, column 3: pilot)
+## State 5  (reached by: step 11: Row 1, column 4: cafe, on the X)
 ```
 - banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
+  - text: LOTERÍA Chips 0 Your X 0/8
   - button "Sound on" [pressed]
 - main:
   - region "Loteria table":
     - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 53 seconds left Picture 3 this turn
+    - text: Clue 1 of 4. 51 seconds left Picture 3 this turn
     - list "Clues":
       - listitem:
-        - button "Clue 1. This one wears a uniform.": 1 This one wears a uniform.
+        - button "Clue 1. My uncle says this is how a lot of food gets to the table.": 1 My uncle says this is how a lot of food gets to the table.
       - listitem:
         - button "Clue 2, not yet" [disabled]: 2 Coming up.
       - listitem:
@@ -246,25 +250,24 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - button "Hear again (R)"
     - button "Next clue (N)"
     - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
+    - paragraph: No card. Get a picture right to earn one.
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
     - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
@@ -275,15 +278,15 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
   
 ```
 
-## State 6  (reached by: step 21: Row 4, column 1: horse, on the X)
+## State 6  (reached by: step 13: Row 2, column 1: canoe)
 ```
 - banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
+  - text: LOTERÍA Chips 0 Your X 0/8
   - button "Sound on" [pressed]
 - main:
   - region "Loteria table":
     - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 60 seconds left
+    - text: Clue 1 of 4. 50 seconds left Picture 4 this turn
     - list "Clues":
       - listitem:
         - button "Clue 1. You can sit here.": 1 You can sit here.
@@ -297,25 +300,24 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - button "Hear again (R)"
     - button "Next clue (N)"
     - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
+    - paragraph: No card. Get a picture right to earn one.
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
     - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
@@ -323,10 +325,208 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: "Pictures:"
     - link "Mulberry Symbols":
       - /url: https://mulberrysymbols.org/
-    - text: "by Steve Lee, CC BY-SA 4.
+    - text: "by Steve Lee, CC BY-SA 4.0 (canoe, chef, duck, taxi, horse, cafe, bicyc
 ```
 
-## State 7  (reached by: step 25: Clue 1. My dad says you can spot this person by the uniform.)
+## State 7  (reached by: step 22: Row 4, column 2: pilot)
+```
+- banner:
+  - text: LOTERÍA Chips 4 Your X 0/8
+  - button "Sound on" [pressed]
+- main:
+  - region "Loteria table":
+    - heading "The Caller" [level=2]
+    - text: Clue 1 of 4. 45 seconds left Picture 12 this turn
+    - list "Clues":
+      - listitem:
+        - button "Clue 1. My dad says you can spot this person by the uniform.": 1 My dad says you can spot this person by the uniform.
+      - listitem:
+        - button "Clue 2, not yet" [disabled]: 2 Coming up.
+      - listitem:
+        - button "Clue 3, not yet" [disabled]: 3 Coming up.
+      - listitem:
+        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
+    - text: Guess now for 4 chips
+    - button "Hear again (R)"
+    - button "Next clue (N)"
+    - heading "Your card" [level=2]
+    - text: "Wipe Out: Random Take a random bean off another player's board."
+    - button "Use card (C)"
+    - grid "Your board. The orange squares make the X.":
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
+      - 'gridcell "Row 3, column 1: tractor"': tractor
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
+    - paragraph: Orange squares make the X. A bean means you have that picture.
+    - heading "At the table" [level=2]
+    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
+  - paragraph:
+    - text: "Pictures:"
+    - link "Mulberry Symbol
+```
+
+## State 8  (reached by: step 28: Clue 1. My dad says you can spot this person by the uniform.)
+```
+- banner:
+  - text: LOTERÍA Chips 4 Your X 0/8
+  - button "Sound on" [pressed]
+- main:
+  - region "Loteria table":
+    - heading "The Caller" [level=2]
+    - text: Clue 1 of 4. 45 seconds left Picture 12 this turn
+    - list "Clues":
+      - listitem:
+        - button "Clue 1. My dad says you can spot this person by the uniform.": 1 My dad says you can spot this person by the uniform.
+      - listitem:
+        - button "Clue 2, not yet" [disabled]: 2 Coming up.
+      - listitem:
+        - button "Clue 3, not yet" [disabled]: 3 Coming up.
+      - listitem:
+        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
+    - text: Guess now for 4 chips
+    - button "Hear again (R)"
+    - button "Next clue (N)"
+    - heading "Your card" [level=2]
+    - text: "Wipe Out: Random Take a random bean off another player's board."
+    - button "Use card (C)"
+    - grid "Your board. The orange squares make the X.":
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
+      - 'gridcell "Row 3, column 1: tractor"': tractor
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
+    - paragraph: Orange squares make the X. A bean means you have that picture.
+    - heading "At the table" [level=2]
+    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
+  - paragraph:
+    - text: "Pictures:"
+    - link "Mulberry Symbol
+```
+
+## State 9  (reached by: step 41: Row 4, column 1: fisherman, on the X)
+```
+- banner:
+  - text: LOTERÍA Chips 4 Your X 0/8
+  - button "Sound on" [pressed]
+- main:
+  - region "Loteria table":
+    - heading "The Caller" [level=2]
+    - text: Clue 1 of 4. 60 seconds left
+    - list "Clues":
+      - listitem:
+        - button "Clue 1. When you get tired, you can sit down on this, or in it.": 1 When you get tired, you can sit down on this, or in it.
+      - listitem:
+        - button "Clue 2, not yet" [disabled]: 2 Coming up.
+      - listitem:
+        - button "Clue 3, not yet" [disabled]: 3 Coming up.
+      - listitem:
+        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
+    - text: Guess now for 4 chips
+    - button "Hear again (R)"
+    - button "Next clue (N)"
+    - heading "Your card" [level=2]
+    - text: "Wipe Out: Random Take a random bean off another player's board."
+    - button "Use card (C)"
+    - grid "Your board. The orange squares make the X.":
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
+      - 'gridcell "Row 3, column 1: tractor"': tractor
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
+    - paragraph: Orange squares make the X. A bean means you have that picture.
+    - heading "At the table" [level=2]
+    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
+  - paragraph:
+    - text: "Pictures:"
+    - link "Mulberry Symbols":
+      - /ur
+```
+
+## State 10  (reached by: step 42: Clue 1. When you get tired, you can sit down on this, or in )
+```
+- banner:
+  - text: LOTERÍA Chips 4 Your X 0/8
+  - button "Sound on" [pressed]
+- main:
+  - region "Loteria table":
+    - heading "The Caller" [level=2]
+    - text: Clue 1 of 4. 59 seconds left
+    - list "Clues":
+      - listitem:
+        - button "Clue 1. When you get tired, you can sit down on this, or in it.": 1 When you get tired, you can sit down on this, or in it.
+      - listitem:
+        - button "Clue 2, not yet" [disabled]: 2 Coming up.
+      - listitem:
+        - button "Clue 3, not yet" [disabled]: 3 Coming up.
+      - listitem:
+        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
+    - text: Guess now for 4 chips
+    - button "Hear again (R)"
+    - button "Next clue (N)"
+    - heading "Your card" [level=2]
+    - text: "Wipe Out: Random Take a random bean off another player's board."
+    - button "Use card (C)"
+    - grid "Your board. The orange squares make the X.":
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
+      - 'gridcell "Row 3, column 1: tractor"': tractor
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
+    - paragraph: Orange squares make the X. A bean means you have that picture.
+    - heading "At the table" [level=2]
+    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
+  - paragraph:
+    - text: "Pictures:"
+    - link "Mulberry Symbols":
+      - /ur
+```
+
+## State 11  (reached by: step 45: Row 4, column 1: fisherman, on the X)
 ```
 - banner:
   - text: LOTERÍA Chips 4 Your X 0/8
@@ -337,7 +537,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Clue 1 of 4. 57 seconds left Picture 2 this turn
     - list "Clues":
       - listitem:
-        - button "Clue 1. My dad says you can spot this person by the uniform.": 1 My dad says you can spot this person by the uniform.
+        - button "Clue 1. You can sit here.": 1 You can sit here.
       - listitem:
         - button "Clue 2, not yet" [disabled]: 2 Coming up.
       - listitem:
@@ -348,180 +548,36 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - button "Hear again (R)"
     - button "Next clue (N)"
     - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
+    - text: "Wipe Out: Random Take a random bean off another player's board."
     - button "Use card (C)"
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry S
-```
-
-## State 8  (reached by: step 27: Next clue (N))
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 2 of 4. 56 seconds left Picture 2 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. My dad says you can spot this person by the uniform.": 1 My dad says you can spot this person by the uniform.
-      - listitem:
-        - button "Clue 2. You would see this one working with tools.": 2 You would see this one working with tools.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 3 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
-  - p
-```
-
-## State 9  (reached by: step 31: Clue 1. My friend says she saw a big crowd of people here.)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 53 seconds left Picture 3 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. My friend says she saw a big crowd of people here.": 1 My friend says she saw a big crowd of people here.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry Symbo
-```
-
-## State 10  (reached by: step 34: Clue 1. You can find this near water.)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 50 seconds left Picture 4 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. You can find this near water.": 1 You can find this near water.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
     - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
   - paragraph:
     - text: "Pictures:"
     - link "Mulberry Symbols":
-      - /url: https://mulberrysymbols
+      - /url: https://mulberrysymbols.org/
+    - text: "by Steve Le
 ```
 
-## State 11  (reached by: step 36: Row 4, column 1: horse, on the X)
+## State 12  (reached by: step 46: Clue 1. You can sit here.)
 ```
 - banner:
   - text: LOTERÍA Chips 4 Your X 0/8
@@ -529,10 +585,10 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
 - main:
   - region "Loteria table":
     - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 49 seconds left Picture 5 this turn
+    - text: Clue 1 of 4. 55 seconds left Picture 2 this turn
     - list "Clues":
       - listitem:
-        - button "Clue 1. To get inside, you open a door.": 1 To get inside, you open a door.
+        - button "Clue 1. You can sit here.": 1 You can sit here.
       - listitem:
         - button "Clue 2, not yet" [disabled]: 2 Coming up.
       - listitem:
@@ -543,35 +599,36 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - button "Hear again (R)"
     - button "Next clue (N)"
     - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
+    - text: "Wipe Out: Random Take a random bean off another player's board."
     - button "Use card (C)"
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
     - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
   - paragraph:
     - text: "Pictures:"
     - link "Mulberry Symbols":
-      - /url: https://mulberrysym
+      - /url: https://mulberrysymbols.org/
+    - text: "by Steve Le
 ```
 
-## State 12  (reached by: step 37: Clue 1. To get inside, you open a door.)
+## State 13  (reached by: step 51: Clue 1. This helps give us food.)
 ```
 - banner:
   - text: LOTERÍA Chips 4 Your X 0/8
@@ -579,10 +636,10 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
 - main:
   - region "Loteria table":
     - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 47 seconds left Picture 5 this turn
+    - text: Clue 1 of 4. 52 seconds left Picture 3 this turn
     - list "Clues":
       - listitem:
-        - button "Clue 1. To get inside, you open a door.": 1 To get inside, you open a door.
+        - button "Clue 1. This helps give us food.": 1 This helps give us food.
       - listitem:
         - button "Clue 2, not yet" [disabled]: 2 Coming up.
       - listitem:
@@ -593,43 +650,194 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - button "Hear again (R)"
     - button "Next clue (N)"
     - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
+    - text: "Wipe Out: Random Take a random bean off another player's board."
     - button "Use card (C)"
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
     - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
   - paragraph:
     - text: "Pictures:"
     - link "Mulberry Symbols":
-      - /url: https://mulberrysym
+      - /url: https://mulberrysymbols.org/
+    - text
 ```
 
-## State 13  (reached by: step 40: Clue 1. My sister says it stands on two legs.)
+## State 14  (reached by: step 54: Row 4, column 1: fisherman, on the X)
 ```
 - banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
+  - text: LOTERÍA Chips 8 Your X 1/8
   - button "Sound on" [pressed]
 - main:
   - region "Loteria table":
     - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 45 seconds left Picture 6 this turn
+    - text: Clue 1 of 4. 50 seconds left Picture 3 this turn
+    - list "Clues":
+      - listitem:
+        - button "Clue 1. This helps give us food.": 1 This helps give us food.
+      - listitem:
+        - button "Clue 2, not yet" [disabled]: 2 Coming up.
+      - listitem:
+        - button "Clue 3, not yet" [disabled]: 3 Coming up.
+      - listitem:
+        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
+    - text: Guess now for 4 chips
+    - button "Hear again (R)"
+    - button "Next clue (N)"
+    - heading "Your card" [level=2]
+    - text: "Wipe Out: Random Take a random bean off another player's board."
+    - button "Use card (C)"
+    - grid "Your board. The orange squares make the X.":
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
+      - 'gridcell "Row 3, column 1: tractor"': tractor
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X, bean placed"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
+    - paragraph: Orange squares make the X. A bean means you have that picture.
+    - heading "At the table" [level=2]
+    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
+  - paragraph:
+    - text: "Pictures:"
+    - link "Mulberry Symbols":
+      - /url: https://mulberrysymbols.or
+```
+
+## State 15  (reached by: step 66: Hear again (R))
+```
+- banner:
+  - text: LOTERÍA Chips 8 Your X 1/8
+  - button "Sound on" [pressed]
+- main:
+  - region "Loteria table":
+    - heading "The Caller" [level=2]
+    - text: Clue 1 of 4. 50 seconds left Picture 3 this turn
+    - list "Clues":
+      - listitem:
+        - button "Clue 1. This helps give us food.": 1 This helps give us food.
+      - listitem:
+        - button "Clue 2, not yet" [disabled]: 2 Coming up.
+      - listitem:
+        - button "Clue 3, not yet" [disabled]: 3 Coming up.
+      - listitem:
+        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
+    - text: Guess now for 4 chips
+    - button "Hear again (R)"
+    - button "Next clue (N)"
+    - heading "Your card" [level=2]
+    - text: "Wipe Out: Random Take a random bean off another player's board."
+    - button "Use card (C)"
+    - grid "Your board. The orange squares make the X.":
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
+      - 'gridcell "Row 3, column 1: tractor"': tractor
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X, bean placed"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
+    - paragraph: Orange squares make the X. A bean means you have that picture.
+    - heading "At the table" [level=2]
+    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
+  - paragraph:
+    - text: "Pictures:"
+    - link "Mulberry Symbols":
+      - /url: https://mulberrysymbols.or
+```
+
+## State 16  (reached by: step 68: Row 1, column 1: plumber, on the X)
+```
+- banner:
+  - text: LOTERÍA Chips 8 Your X 1/8
+  - button "Sound on" [pressed]
+- main:
+  - region "Loteria table":
+    - heading "The Caller" [level=2]
+    - text: Clue 1 of 4. 50 seconds left Picture 3 this turn
+    - list "Clues":
+      - listitem:
+        - button "Clue 1. This helps give us food.": 1 This helps give us food.
+      - listitem:
+        - button "Clue 2, not yet" [disabled]: 2 Coming up.
+      - listitem:
+        - button "Clue 3, not yet" [disabled]: 3 Coming up.
+      - listitem:
+        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
+    - text: Guess now for 4 chips
+    - button "Hear again (R)"
+    - button "Next clue (N)"
+    - heading "Your card" [level=2]
+    - text: "Wipe Out: Random Take a random bean off another player's board."
+    - button "Use card (C)"
+    - grid "Your board. The orange squares make the X.":
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
+      - 'gridcell "Row 3, column 1: tractor"': tractor
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X, bean placed"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
+    - paragraph: Orange squares make the X. A bean means you have that picture.
+    - heading "At the table" [level=2]
+    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
+  - paragraph:
+    - text: "Pictures:"
+    - link "Mulberry Symbols":
+      - /url: https://mulberrysymbols.or
+```
+
+## State 17  (reached by: step 71: Row 1, column 4: cafe, on the X)
+```
+- banner:
+  - text: LOTERÍA Chips 8 Your X 1/8
+  - button "Sound on" [pressed]
+- main:
+  - region "Loteria table":
+    - heading "The Caller" [level=2]
+    - text: Clue 1 of 4. 60 seconds left
     - list "Clues":
       - listitem:
         - button "Clue 1. My sister says it stands on two legs.": 1 My sister says it stands on two legs.
@@ -643,46 +851,46 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - button "Hear again (R)"
     - button "Next clue (N)"
     - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
+    - text: "Wipe Out: Random Take a random bean off another player's board."
     - button "Use card (C)"
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X, bean placed"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
     - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
   - paragraph:
     - text: "Pictures:"
     - link "Mulberry Symbols":
-      - /url: https:/
+      - /url: https://mulberrysymb
 ```
 
-## State 14  (reached by: step 43: Clue 1. If you need to travel, this can get you there.)
+## State 18  (reached by: step 72: Clue 1. My sister says it stands on two legs.)
 ```
 - banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
+  - text: LOTERÍA Chips 8 Your X 1/8
   - button "Sound on" [pressed]
 - main:
   - region "Loteria table":
     - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 42 seconds left Picture 7 this turn
+    - text: Clue 1 of 4. 59 seconds left
     - list "Clues":
       - listitem:
-        - button "Clue 1. If you need to travel, this can get you there.": 1 If you need to travel, this can get you there.
+        - button "Clue 1. My sister says it stands on two legs.": 1 My sister says it stands on two legs.
       - listitem:
         - button "Clue 2, not yet" [disabled]: 2 Coming up.
       - listitem:
@@ -693,95 +901,96 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - button "Hear again (R)"
     - button "Next clue (N)"
     - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
+    - text: "Wipe Out: Random Take a random bean off another player's board."
     - button "Use card (C)"
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X, bean placed"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
     - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
   - paragraph:
     - text: "Pictures:"
     - link "Mulberry Symbols":
-   
+      - /url: https://mulberrysymb
 ```
 
-## State 15  (reached by: step 44: Next clue (N))
+## State 19  (reached by: step 75: Row 2, column 1: canoe)
 ```
 - banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
+  - text: LOTERÍA Chips 8 Your X 1/8
   - button "Sound on" [pressed]
 - main:
   - region "Loteria table":
     - heading "The Caller" [level=2]
-    - text: Clue 2 of 4. 42 seconds left Picture 7 this turn
+    - text: Clue 1 of 4. 57 seconds left Picture 2 this turn
     - list "Clues":
       - listitem:
-        - button "Clue 1. If you need to travel, this can get you there.": 1 If you need to travel, this can get you there.
+        - button "Clue 1. It walks around on two legs.": 1 It walks around on two legs.
       - listitem:
-        - button "Clue 2. This has wheels.": 2 This has wheels.
+        - button "Clue 2, not yet" [disabled]: 2 Coming up.
       - listitem:
         - button "Clue 3, not yet" [disabled]: 3 Coming up.
       - listitem:
         - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 3 chips
+    - text: Guess now for 4 chips
     - button "Hear again (R)"
     - button "Next clue (N)"
     - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
+    - text: "Wipe Out: Random Take a random bean off another player's board."
     - button "Use card (C)"
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X, bean placed"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
     - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
   - paragraph:
     - text: "Pictures:"
     - link "Mulberry Symbols":
+      - /url: https://mulberrysy
 ```
 
-## State 16  (reached by: step 48: Clue 1. This gets you somewhere.)
+## State 20  (reached by: step 76: Clue 1. It walks around on two legs.)
 ```
 - banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
+  - text: LOTERÍA Chips 8 Your X 1/8
   - button "Sound on" [pressed]
 - main:
   - region "Loteria table":
     - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 39 seconds left Picture 8 this turn
+    - text: Clue 1 of 4. 56 seconds left Picture 2 this turn
     - list "Clues":
       - listitem:
-        - button "Clue 1. This gets you somewhere.": 1 This gets you somewhere.
+        - button "Clue 1. It walks around on two legs.": 1 It walks around on two legs.
       - listitem:
         - button "Clue 2, not yet" [disabled]: 2 Coming up.
       - listitem:
@@ -792,47 +1001,46 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - button "Hear again (R)"
     - button "Next clue (N)"
     - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
+    - text: "Wipe Out: Random Take a random bean off another player's board."
     - button "Use card (C)"
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X, bean placed"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
     - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
   - paragraph:
     - text: "Pictures:"
     - link "Mulberry Symbols":
-      - /url: https://mulberrysymbols.org/
-    
+      - /url: https://mulberrysy
 ```
 
-## State 17  (reached by: step 52: Clue 1. This one wears a uniform.)
+## State 21  (reached by: step 80: Row 2, column 2: monkey, on the X)
 ```
 - banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
+  - text: LOTERÍA Chips 12 Your X 2/8
   - button "Sound on" [pressed]
 - main:
   - region "Loteria table":
     - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 36 seconds left Picture 9 this turn
+    - text: Clue 1 of 4. 54 seconds left Picture 2 this turn
     - list "Clues":
       - listitem:
-        - button "Clue 1. This one wears a uniform.": 1 This one wears a uniform.
+        - button "Clue 1. It walks around on two legs.": 1 It walks around on two legs.
       - listitem:
         - button "Clue 2, not yet" [disabled]: 2 Coming up.
       - listitem:
@@ -843,392 +1051,43 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - button "Hear again (R)"
     - button "Next clue (N)"
     - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
+    - text: "Wipe Out: Random Take a random bean off another player's board."
     - button "Use card (C)"
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot, bean placed"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X, bean placed"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X, bean placed"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips Holding a card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
+    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
   - paragraph:
     - text: "Pictures:"
     - link "Mulberry Symbols":
-      - /url: https://mulberrysymbols.
+      - /url: http
 ```
 
-## State 18  (reached by: step 57: Clue 1. You would see this one working with tools.)
+## State 22  (reached by: step 82: Take Shuffle Me)
 ```
 - banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
+  - text: LOTERÍA Chips 12 Your X 2/8
   - button "Sound on" [pressed]
 - main:
   - region "Loteria table":
     - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 32 seconds left Picture 11 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. You would see this one working with tools.": 1 You would see this one working with tools.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry Symbols":
-      - /url: https://m
-```
-
-## State 19  (reached by: step 59: Row 1, column 3: pilot)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 30 seconds left Picture 12 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. My grandmother says there is a good place to sit here.": 1 My grandmother says there is a good place to sit here.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry Symbols":
-```
-
-## State 20  (reached by: step 60: Clue 1. My grandmother says there is a good place to sit her)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 29 seconds left Picture 12 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. My grandmother says there is a good place to sit here.": 1 My grandmother says there is a good place to sit here.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry Symbols":
-```
-
-## State 21  (reached by: step 63: Clue 1. Count the legs: there are more than two.)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 27 seconds left Picture 13 this turn
-    - list "Clues":
-      - listitem:
-        - 'button "Clue 1. Count the legs: there are more than two."': "1 Count the legs: there are more than two."
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry Symbols":
-      - /url: https://m
-```
-
-## State 22  (reached by: step 66: Row 4, column 4: taxi cab, on the X)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 25 seconds left Picture 14 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. This helps give us food.": 1 This helps give us food.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry Symbols":
-      - /url: https://mulberrysymbols.org/
-    - tex
-```
-
-## State 23  (reached by: step 67: Clue 1. This helps give us food.)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 23 seconds left Picture 14 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. This helps give us food.": 1 This helps give us food.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry Symbols":
-      - /url: https://mulberrysymbols.org/
-    - tex
-```
-
-## State 24  (reached by: step 71: Next clue (N))
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 2 of 4. 21 seconds left Picture 14 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. This helps give us food.": 1 This helps give us food.
-      - listitem:
-        - button "Clue 2. My aunt says she always sees this by the water.": 2 My aunt says she always sees this by the water.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 3 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulbe
-```
-
-## State 25  (reached by: step 74: Clue 1. It walks around on two legs.)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 19 seconds left Picture 15 this turn
+    - text: Clue 1 of 4. 54 seconds left Picture 2 this turn
     - list "Clues":
       - listitem:
         - button "Clue 1. It walks around on two legs.": 1 It walks around on two legs.
@@ -1245,44 +1104,43 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
     - button "Use card (C)"
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X, bean placed"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X, bean placed"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
+    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
   - paragraph:
     - text: "Pictures:"
     - link "Mulberry Symbols":
-      - /url: https://mulberrysymbols.org/
- 
+      - /url
 ```
 
-## State 26  (reached by: step 79: Clue 1. Lots and lots of people can fit here at the same tim)
+## State 23  (reached by: step 92: Clue 1. It walks around on two legs.)
 ```
 - banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
+  - text: LOTERÍA Chips 12 Your X 2/8
   - button "Sound on" [pressed]
 - main:
   - region "Loteria table":
     - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 15 seconds left Picture 16 this turn
+    - text: Clue 1 of 4. 54 seconds left Picture 2 this turn
     - list "Clues":
       - listitem:
-        - button "Clue 1. Lots and lots of people can fit here at the same time.": 1 Lots and lots of people can fit here at the same time.
+        - button "Clue 1. It walks around on two legs.": 1 It walks around on two legs.
       - listitem:
         - button "Clue 2, not yet" [disabled]: 2 Coming up.
       - listitem:
@@ -1296,521 +1154,29 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
     - button "Use card (C)"
     - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
+      - 'gridcell "Row 1, column 1: plumber, on the X"': plumber
+      - 'gridcell "Row 1, column 2: bicycle"': bicycle
+      - 'gridcell "Row 1, column 3: duck"': duck
+      - 'gridcell "Row 1, column 4: cafe, on the X"': cafe
+      - 'gridcell "Row 2, column 1: canoe"': canoe
+      - 'gridcell "Row 2, column 2: monkey, on the X, bean placed"': monkey
+      - 'gridcell "Row 2, column 3: skateboarder, on the X"': skateboarder
+      - 'gridcell "Row 2, column 4: horse"': horse
       - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
+      - 'gridcell "Row 3, column 2: bridge, on the X"': bridge
+      - 'gridcell "Row 3, column 3: farmer, on the X"': farmer
+      - 'gridcell "Row 3, column 4: taxi cab"': taxi cab
+      - 'gridcell "Row 4, column 1: fisherman, on the X, bean placed"': fisherman
+      - 'gridcell "Row 4, column 2: pilot, bean placed"': pilot
+      - 'gridcell "Row 4, column 3: airplane"': airplane
+      - 'gridcell "Row 4, column 4: chef, on the X"': chef
     - paragraph: Orange squares make the X. A bean means you have that picture.
     - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry Sy
-```
-
-## State 27  (reached by: step 84: Clue 1. You can sit here.)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 11 seconds left Picture 18 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. You can sit here.": 1 You can sit here.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
+    - text: Ana 0 of 8 on the X · 0 chips No card Kofi 0 of 8 on the X · 0 chips No card Mei 0 of 8 on the X · 0 chips No card
   - paragraph:
     - text: "Pictures:"
     - link "Mulberry Symbols":
-      - /url: https://mulberrysymbols.org/
-    - text: "by Steve L
-```
-
-## State 28  (reached by: step 90: Clue 1. This has doors.)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 6 seconds left Picture 20 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. This has doors.": 1 This has doors.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry Symbols":
-      - /url: https://mulberrysymbols.org/
-    - text: "by Steve Lee, C
-```
-
-## State 29  (reached by: step 92: Next clue (N))
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 2 of 4. 5 seconds left Picture 20 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. This has doors.": 1 This has doors.
-      - listitem:
-        - button "Clue 2. When you get tired, you can sit down on this, or in it.": 2 When you get tired, you can sit down on this, or in it.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 3 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry
-```
-
-## State 30  (reached by: step 97: Clue 1. Take a trip to the countryside, and you will find th)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 1 seconds left Picture 22 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. Take a trip to the countryside, and you will find this on a farm.": 1 Take a trip to the countryside, and you will find this on a farm.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-  
-```
-
-## State 31  (reached by: step 98: Row 1, column 3: pilot)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 1 seconds left Picture 22 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. Take a trip to the countryside, and you will find this on a farm.": 1 Take a trip to the countryside, and you will find this on a farm.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 0 of 8 on the X · 2 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-  
-```
-
-## State 32  (reached by: step 103: Clue 1. My uncle says this is how a lot of food gets to the )
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 57 seconds left Picture 4 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. My uncle says this is how a lot of food gets to the table.": 1 My uncle says this is how a lot of food gets to the table.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 1 of 8 on the X · 4 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulb
-```
-
-## State 33  (reached by: step 107: Next clue (N))
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 2 of 4. 55 seconds left Picture 4 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. My uncle says this is how a lot of food gets to the table.": 1 My uncle says this is how a lot of food gets to the table.
-      - listitem:
-        - button "Clue 2. My dad says you can spot this person by the uniform.": 2 My dad says you can spot this person by the uniform.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 3 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 1 of 8 on the X · 4 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the
-```
-
-## State 34  (reached by: step 112: Clue 1. This can leave the ground.)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 51 seconds left Picture 6 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. This can leave the ground.": 1 This can leave the ground.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 1 of 8 on the X · 4 chips No card Kofi 1 of 8 on the X · 1 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry Symbols":
-      - /url: https://mulberrysymbols.org/
-    - 
-```
-
-## State 35  (reached by: step 115: Clue 1. Go down to the lake or the river, and you might find)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 49 seconds left Picture 7 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. Go down to the lake or the river, and you might find this.": 1 Go down to the lake or the river, and you might find this.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 1 of 8 on the X · 4 chips No card Kofi 2 of 8 on the X · 3 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulb
-```
-
-## State 36  (reached by: step 119: Clue 1. My grandfather says he saw this on the farm every da)
-```
-- banner:
-  - text: LOTERÍA Chips 4 Your X 0/8
-  - button "Sound on" [pressed]
-- main:
-  - region "Loteria table":
-    - heading "The Caller" [level=2]
-    - text: Clue 1 of 4. 46 seconds left Picture 8 this turn
-    - list "Clues":
-      - listitem:
-        - button "Clue 1. My grandfather says he saw this on the farm every day.": 1 My grandfather says he saw this on the farm every day.
-      - listitem:
-        - button "Clue 2, not yet" [disabled]: 2 Coming up.
-      - listitem:
-        - button "Clue 3, not yet" [disabled]: 3 Coming up.
-      - listitem:
-        - button "Clue 4, not yet" [disabled]: 4 The giveaway clue comes last.
-    - text: Guess now for 4 chips
-    - button "Hear again (R)"
-    - button "Next clue (N)"
-    - heading "Your card" [level=2]
-    - text: Shuffle Me Shuffle your own board. Your beans move with their pictures.
-    - button "Use card (C)"
-    - grid "Your board. The orange squares make the X.":
-      - 'gridcell "Row 1, column 1: cafe, on the X"': cafe
-      - 'gridcell "Row 1, column 2: monkey"': monkey
-      - 'gridcell "Row 1, column 3: pilot"': pilot
-      - 'gridcell "Row 1, column 4: canoe, on the X"': canoe
-      - 'gridcell "Row 2, column 1: bicycle"': bicycle
-      - 'gridcell "Row 2, column 2: plumber, on the X"': plumber
-      - 'gridcell "Row 2, column 3: bridge, on the X"': bridge
-      - 'gridcell "Row 2, column 4: skateboarder"': skateboarder
-      - 'gridcell "Row 3, column 1: tractor"': tractor
-      - 'gridcell "Row 3, column 2: chef, on the X"': chef
-      - 'gridcell "Row 3, column 3: airplane, on the X"': airplane
-      - 'gridcell "Row 3, column 4: fisherman"': fisherman
-      - 'gridcell "Row 4, column 1: horse, on the X"': horse
-      - 'gridcell "Row 4, column 2: duck"': duck
-      - 'gridcell "Row 4, column 3: farmer"': farmer
-      - 'gridcell "Row 4, column 4: taxi cab, on the X"': taxi cab
-    - paragraph: Orange squares make the X. A bean means you have that picture.
-    - heading "At the table" [level=2]
-    - text: Ana 1 of 8 on the X · 4 chips No card Kofi 2 of 8 on the X · 3 chips Holding a card Mei 0 of 8 on the X · 0 chips No card
-  - paragraph:
-    - text: "Pictures:"
-    - link "Mulberry Sym
+      - /url
 ```
 
 ## Steps: what you pressed, what you heard
@@ -1819,125 +1185,119 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
 - step 1: pressed "Clue 1. Watch closely: this one goes up into the air." -> state 1. Heard: no sound. Announced: nothing announced
 - step 2: pressed "Hear again (R)" -> state 1. Heard: no sound. Announced: nothing announced
 - step 3: pressed "Next clue (N)" -> state 2. Heard: 1 short sound(s). Announced: nothing announced
-- step 4: pressed "Clue 2. Look underneath, and you will see wheels." -> state 3. Heard: no sound. Announced: nothing announced
-- step 5: pressed "Clue 3. You can see this on the street." -> state 3. Heard: no sound. Announced: nothing announced
-- step 6: pressed "Clue 4. This person rides a board with four small wheels and" -> state 3. Heard: no sound. Announced: nothing announced
-- step 7: pressed "Row 1, column 1: cafe, on the X" -> state 4. Heard: 1 short sound(s). Announced: Not that one. Here are clues for a different picture. | Not that one. Here are clues for a different picture.
-- step 8: pressed "Row 1, column 2: monkey" -> state 4. Heard: 1 short sound(s). Announced: nothing announced
-- step 9: pressed "Row 1, column 3: pilot" -> state 5. Heard: 3 short sound(s). Announced: nothing announced
-- step 10: pressed "Use card (C)" -> state 5. Heard: no sound. Announced: nothing announced
-- step 11: pressed "Row 1, column 3: pilot, bean placed" -> state 5. Heard: no sound. Announced: nothing announced
-- step 12: pressed "Row 1, column 4: canoe, on the X" -> state 5. Heard: no sound. Announced: nothing announced
-- step 13: pressed "Row 2, column 1: bicycle" -> state 5. Heard: no sound. Announced: nothing announced
-- step 14: pressed "Row 2, column 2: plumber, on the X" -> state 5. Heard: no sound. Announced: nothing announced
-- step 15: pressed "Row 2, column 3: bridge, on the X" -> state 5. Heard: no sound. Announced: nothing announced
-- step 16: pressed "Row 2, column 4: skateboarder" -> state 5. Heard: no sound. Announced: nothing announced
-- step 17: pressed "Row 3, column 1: tractor" -> state 5. Heard: no sound. Announced: nothing announced
-- step 18: pressed "Row 3, column 2: chef, on the X" -> state 5. Heard: no sound. Announced: nothing announced
-- step 19: pressed "Row 3, column 3: airplane, on the X" -> state 5. Heard: no sound. Announced: nothing announced
-- step 20: pressed "Row 3, column 4: fisherman" -> state 5. Heard: no sound. Announced: nothing announced
-- step 21: pressed "Row 4, column 1: horse, on the X" -> state 6. Heard: no sound. Announced: nothing announced
-- step 22: pressed "Row 4, column 2: duck" -> state 6. Heard: no sound. Announced: nothing announced
-- step 23: pressed "Row 4, column 3: farmer" -> state 6. Heard: no sound. Announced: nothing announced
-- step 24: pressed "Row 4, column 4: taxi cab, on the X" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
-- step 25: pressed "Clue 1. My dad says you can spot this person by the uniform." -> state 7. Heard: no sound. Announced: nothing announced
-- step 26: pressed "Clue 1. My dad says you can spot this person by the uniform." -> state 7. Heard: no sound. Announced: nothing announced
-- step 27: pressed "Next clue (N)" -> state 8. Heard: 1 short sound(s). Announced: nothing announced
-- step 28: pressed "Clue 2. You would see this one working with tools." -> state 8. Heard: no sound. Announced: nothing announced
-- step 29: pressed "Clue 2. You would see this one working with tools." -> state 8. Heard: no sound. Announced: nothing announced
-- step 30: pressed "Row 1, column 1: cafe, on the X" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
-- step 31: pressed "Clue 1. My friend says she saw a big crowd of people here." -> state 9. Heard: no sound. Announced: nothing announced
-- step 32: pressed "Clue 1. My friend says she saw a big crowd of people here." -> state 9. Heard: no sound. Announced: nothing announced
-- step 33: pressed "Row 1, column 2: monkey" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
-- step 34: pressed "Clue 1. You can find this near water." -> state 10. Heard: no sound. Announced: nothing announced
-- step 35: pressed "Clue 1. You can find this near water." -> state 10. Heard: no sound. Announced: nothing announced
-- step 36: pressed "Row 4, column 1: horse, on the X" -> state 11. Heard: 1 short sound(s). Announced: nothing announced
-- step 37: pressed "Clue 1. To get inside, you open a door." -> state 12. Heard: no sound. Announced: nothing announced
-- step 38: pressed "Clue 1. To get inside, you open a door." -> state 12. Heard: no sound. Announced: nothing announced
-- step 39: pressed "Row 4, column 2: duck" -> state 11. Heard: 1 short sound(s). Announced: nothing announced
-- step 40: pressed "Clue 1. My sister says it stands on two legs." -> state 13. Heard: no sound. Announced: nothing announced
-- step 41: pressed "Clue 1. My sister says it stands on two legs." -> state 13. Heard: no sound. Announced: nothing announced
-- step 42: pressed "Row 4, column 4: taxi cab, on the X" -> state 11. Heard: 1 short sound(s). Announced: nothing announced
-- step 43: pressed "Clue 1. If you need to travel, this can get you there." -> state 14. Heard: no sound. Announced: nothing announced
-- step 44: pressed "Next clue (N)" -> state 15. Heard: 1 short sound(s). Announced: nothing announced
-- step 45: pressed "Clue 2. This has wheels." -> state 15. Heard: no sound. Announced: nothing announced
-- step 46: pressed "Clue 2. This has wheels." -> state 15. Heard: no sound. Announced: nothing announced
-- step 47: pressed "Row 1, column 1: cafe, on the X" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
-- step 48: pressed "Clue 1. This gets you somewhere." -> state 16. Heard: no sound. Announced: nothing announced
-- step 49: pressed "Clue 1. This gets you somewhere." -> state 16. Heard: no sound. Announced: nothing announced
-- step 50: pressed "Clue 1. This gets you somewhere." -> state 16. Heard: no sound. Announced: nothing announced
-- step 51: pressed "Row 1, column 2: monkey" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
-- step 52: pressed "Clue 1. This one wears a uniform." -> state 17. Heard: no sound. Announced: nothing announced
-- step 53: pressed "Clue 1. This one wears a uniform." -> state 17. Heard: no sound. Announced: nothing announced
-- step 54: pressed "Clue 1. This one wears a uniform." -> state 17. Heard: no sound. Announced: nothing announced
-- step 55: pressed "Row 4, column 1: horse, on the X" -> state 11. Heard: 1 short sound(s). Announced: nothing announced
-- step 56: pressed "Row 4, column 2: duck" -> state 11. Heard: 1 short sound(s). Announced: nothing announced
-- step 57: pressed "Clue 1. You would see this one working with tools." -> state 18. Heard: no sound. Announced: nothing announced
-- step 58: pressed "Clue 1. You would see this one working with tools." -> state 18. Heard: no sound. Announced: nothing announced
-- step 59: pressed "Row 1, column 3: pilot" -> state 19. Heard: 1 short sound(s). Announced: Not that one. Here are clues for a different picture. | Not that one. Here are clues for a different picture.
-- step 60: pressed "Clue 1. My grandmother says there is a good place to sit her" -> state 20. Heard: no sound. Announced: nothing announced
-- step 61: pressed "Clue 1. My grandmother says there is a good place to sit her" -> state 20. Heard: no sound. Announced: nothing announced
-- step 62: pressed "Row 1, column 3: pilot" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
-- step 63: pressed "Clue 1. Count the legs: there are more than two." -> state 21. Heard: no sound. Announced: nothing announced
-- step 64: pressed "Clue 1. Count the legs: there are more than two." -> state 21. Heard: no sound. Announced: nothing announced
-- step 65: pressed "Clue 1. Count the legs: there are more than two." -> state 21. Heard: no sound. Announced: nothing announced
-- step 66: pressed "Row 4, column 4: taxi cab, on the X" -> state 22. Heard: 1 short sound(s). Announced: nothing announced
-- step 67: pressed "Clue 1. This helps give us food." -> state 23. Heard: no sound. Announced: nothing announced
-- step 68: pressed "Clue 1. This helps give us food." -> state 23. Heard: no sound. Announced: nothing announced
-- step 69: pressed "Clue 1. This helps give us food." -> state 23. Heard: no sound. Announced: nothing announced
-- step 70: pressed "Clue 1. This helps give us food." -> state 23. Heard: no sound. Announced: nothing announced
-- step 71: pressed "Next clue (N)" -> state 24. Heard: 1 short sound(s). Announced: nothing announced
-- step 72: pressed "Clue 2. My aunt says she always sees this by the water." -> state 24. Heard: no sound. Announced: nothing announced
-- step 73: pressed "Row 1, column 1: cafe, on the X" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
-- step 74: pressed "Clue 1. It walks around on two legs." -> state 25. Heard: no sound. Announced: nothing announced
-- step 75: pressed "Clue 1. It walks around on two legs." -> state 25. Heard: no sound. Announced: nothing announced
-- step 76: pressed "Clue 1. It walks around on two legs." -> state 25. Heard: no sound. Announced: nothing announced
-- step 77: pressed "Clue 1. It walks around on two legs." -> state 25. Heard: no sound. Announced: nothing announced
-- step 78: pressed "Row 1, column 2: monkey" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
-- step 79: pressed "Clue 1. Lots and lots of people can fit here at the same tim" -> state 26. Heard: no sound. Announced: nothing announced
-- step 80: pressed "Clue 1. Lots and lots of people can fit here at the same tim" -> state 26. Heard: no sound. Announced: nothing announced
-- step 81: pressed "Clue 1. Lots and lots of people can fit here at the same tim" -> state 26. Heard: no sound. Announced: nothing announced
-- step 82: pressed "Row 1, column 3: pilot" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
-- step 83: pressed "Row 4, column 1: horse, on the X" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
-- step 84: pressed "Clue 1. You can sit here." -> state 27. Heard: no sound. Announced: nothing announced
-- step 85: pressed "Clue 1. You can sit here." -> state 27. Heard: no sound. Announced: nothing announced
-- step 86: pressed "Row 4, column 2: duck" -> state 22. Heard: 1 short sound(s). Announced: nothing announced
-- step 87: pressed "Clue 1. My sister says it stands on two legs." -> state 13. Heard: no sound. Announced: nothing announced
-- step 88: pressed "Clue 1. My sister says it stands on two legs." -> state 13. Heard: no sound. Announced: nothing announced
-- step 89: pressed "Row 4, column 4: taxi cab, on the X" -> state 22. Heard: 1 short sound(s). Announced: nothing announced
-- step 90: pressed "Clue 1. This has doors." -> state 28. Heard: no sound. Announced: nothing announced
-- step 91: pressed "Clue 1. This has doors." -> state 28. Heard: no sound. Announced: nothing announced
-- step 92: pressed "Next clue (N)" -> state 29. Heard: 1 short sound(s). Announced: nothing announced
-- step 93: pressed "Clue 2. When you get tired, you can sit down on this, or in " -> state 29. Heard: no sound. Announced: nothing announced
-- step 94: pressed "Clue 2. When you get tired, you can sit down on this, or in " -> state 29. Heard: no sound. Announced: nothing announced
-- step 95: pressed "Row 1, column 1: cafe, on the X" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
-- step 96: pressed "Row 1, column 2: monkey" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
-- step 97: pressed "Clue 1. Take a trip to the countryside, and you will find th" -> state 30. Heard: no sound. Announced: nothing announced
-- step 98: pressed "Row 1, column 3: pilot" -> state 31. Heard: 1 short sound(s). Announced: nothing announced
-- step 99: pressed "Next picture" -> state 19. Heard: no sound. Announced: nothing announced
-- step 100: pressed "Row 4, column 1: horse, on the X" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
-- step 101: pressed "Row 4, column 2: duck" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
-- step 102: pressed "Row 4, column 4: taxi cab, on the X" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
-- step 103: pressed "Clue 1. My uncle says this is how a lot of food gets to the " -> state 32. Heard: no sound. Announced: nothing announced
-- step 104: pressed "Clue 1. My uncle says this is how a lot of food gets to the " -> state 32. Heard: no sound. Announced: nothing announced
-- step 105: pressed "Clue 1. My uncle says this is how a lot of food gets to the " -> state 32. Heard: no sound. Announced: nothing announced
-- step 106: pressed "Clue 1. My uncle says this is how a lot of food gets to the " -> state 32. Heard: no sound. Announced: nothing announced
-- step 107: pressed "Next clue (N)" -> state 33. Heard: 1 short sound(s). Announced: nothing announced
-- step 108: pressed "Clue 2. My dad says you can spot this person by the uniform." -> state 33. Heard: no sound. Announced: nothing announced
-- step 109: pressed "Clue 2. My dad says you can spot this person by the uniform." -> state 33. Heard: no sound. Announced: nothing announced
-- step 110: pressed "Row 1, column 1: cafe, on the X" -> state 19. Heard: 1 short sound(s). Announced: Not that one. Here are clues for a different picture.
-- step 111: pressed "Row 1, column 2: monkey" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
-- step 112: pressed "Clue 1. This can leave the ground." -> state 34. Heard: no sound. Announced: nothing announced
-- step 113: pressed "Clue 1. This can leave the ground." -> state 34. Heard: no sound. Announced: nothing announced
-- step 114: pressed "Row 1, column 3: pilot" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
-- step 115: pressed "Clue 1. Go down to the lake or the river, and you might find" -> state 35. Heard: no sound. Announced: nothing announced
-- step 116: pressed "Clue 1. Go down to the lake or the river, and you might find" -> state 35. Heard: no sound. Announced: nothing announced
-- step 117: pressed "Clue 1. Go down to the lake or the river, and you might find" -> state 35. Heard: no sound. Announced: nothing announced
-- step 118: pressed "Row 4, column 1: horse, on the X" -> state 22. Heard: 1 short sound(s). Announced: nothing announced
-- step 119: pressed "Clue 1. My grandfather says he saw this on the farm every da" -> state 36. Heard: no sound. Announced: nothing announced
+- step 4: pressed "Clue 2. This one uses tools." -> state 3. Heard: no sound. Announced: nothing announced
+- step 5: pressed "Clue 3. My sister says it stands on two legs." -> state 3. Heard: no sound. Announced: nothing announced
+- step 6: pressed "Clue 4. It loves bananas and swings from tree to tree." -> state 3. Heard: no sound. Announced: nothing announced
+- step 7: pressed "Row 1, column 1: plumber, on the X" -> state 4. Heard: 1 short sound(s). Announced: Not that one. Here are clues for a different picture. | Not that one. Here are clues for a different picture.
+- step 8: pressed "Clue 1. If you need to travel, this can get you there." -> state 4. Heard: no sound. Announced: nothing announced
+- step 9: pressed "Row 1, column 2: bicycle" -> state 4. Heard: no sound. Announced: nothing announced
+- step 10: pressed "Row 1, column 3: duck" -> state 4. Heard: no sound. Announced: nothing announced
+- step 11: pressed "Row 1, column 4: cafe, on the X" -> state 5. Heard: 1 short sound(s). Announced: nothing announced
+- step 12: pressed "Clue 1. My uncle says this is how a lot of food gets to the " -> state 5. Heard: no sound. Announced: nothing announced
+- step 13: pressed "Row 2, column 1: canoe" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
+- step 14: pressed "Row 2, column 2: monkey, on the X" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
+- step 15: pressed "Row 2, column 3: skateboarder, on the X" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
+- step 16: pressed "Row 2, column 4: horse" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
+- step 17: pressed "Row 3, column 1: tractor" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
+- step 18: pressed "Row 3, column 2: bridge, on the X" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
+- step 19: pressed "Row 3, column 3: farmer, on the X" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
+- step 20: pressed "Row 3, column 4: taxi cab" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
+- step 21: pressed "Row 4, column 1: fisherman, on the X" -> state 6. Heard: 1 short sound(s). Announced: nothing announced
+- step 22: pressed "Row 4, column 2: pilot" -> state 7. Heard: 3 short sound(s). Announced: nothing announced
+- step 23: pressed "Use card (C)" -> state 7. Heard: no sound. Announced: nothing announced
+- step 24: pressed "Row 4, column 2: pilot, bean placed" -> state 7. Heard: no sound. Announced: nothing announced
+- step 25: pressed "Row 4, column 3: airplane" -> state 7. Heard: no sound. Announced: nothing announced
+- step 26: pressed "Row 4, column 4: chef, on the X" -> state 7. Heard: no sound. Announced: nothing announced
+- step 27: pressed "Next picture" -> state 7. Heard: no sound. Announced: nothing announced
+- step 28: pressed "Clue 1. My dad says you can spot this person by the uniform." -> state 8. Heard: no sound. Announced: nothing announced
+- step 29: pressed "Next clue (N)" -> state 8. Heard: no sound. Announced: nothing announced
+- step 30: pressed "Row 1, column 1: plumber, on the X" -> state 7. Heard: no sound. Announced: nothing announced
+- step 31: pressed "Row 1, column 3: duck" -> state 7. Heard: no sound. Announced: nothing announced
+- step 32: pressed "Row 1, column 4: cafe, on the X" -> state 7. Heard: no sound. Announced: nothing announced
+- step 33: pressed "Row 2, column 1: canoe" -> state 7. Heard: no sound. Announced: nothing announced
+- step 34: pressed "Row 2, column 2: monkey, on the X" -> state 7. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Row 2, column 3: skateboarder, on the X" -> state 7. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Row 2, column 4: horse" -> state 7. Heard: no sound. Announced: nothing announced
+- step 37: pressed "Row 3, column 1: tractor" -> state 7. Heard: no sound. Announced: nothing announced
+- step 38: pressed "Row 3, column 2: bridge, on the X" -> state 7. Heard: no sound. Announced: nothing announced
+- step 39: pressed "Row 3, column 3: farmer, on the X" -> state 7. Heard: no sound. Announced: nothing announced
+- step 40: pressed "Row 3, column 4: taxi cab" -> state 7. Heard: no sound. Announced: nothing announced
+- step 41: pressed "Row 4, column 1: fisherman, on the X" -> state 9. Heard: no sound. Announced: nothing announced
+- step 42: pressed "Clue 1. When you get tired, you can sit down on this, or in " -> state 10. Heard: no sound. Announced: nothing announced
+- step 43: pressed "Clue 1. When you get tired, you can sit down on this, or in " -> state 10. Heard: no sound. Announced: nothing announced
+- step 44: pressed "Clue 1. When you get tired, you can sit down on this, or in " -> state 10. Heard: no sound. Announced: nothing announced
+- step 45: pressed "Row 4, column 1: fisherman, on the X" -> state 11. Heard: 1 short sound(s). Announced: nothing announced
+- step 46: pressed "Clue 1. You can sit here." -> state 12. Heard: no sound. Announced: nothing announced
+- step 47: pressed "Clue 1. You can sit here." -> state 12. Heard: no sound. Announced: nothing announced
+- step 48: pressed "Clue 1. You can sit here." -> state 12. Heard: no sound. Announced: nothing announced
+- step 49: pressed "Clue 1. You can sit here." -> state 12. Heard: no sound. Announced: nothing announced
+- step 50: pressed "Row 4, column 1: fisherman, on the X" -> state 11. Heard: 1 short sound(s). Announced: nothing announced
+- step 51: pressed "Clue 1. This helps give us food." -> state 13. Heard: no sound. Announced: nothing announced
+- step 52: pressed "Clue 1. This helps give us food." -> state 13. Heard: no sound. Announced: nothing announced
+- step 53: pressed "Clue 1. This helps give us food." -> state 13. Heard: no sound. Announced: nothing announced
+- step 54: pressed "Row 4, column 1: fisherman, on the X" -> state 14. Heard: 3 short sound(s). Announced: nothing announced
+- step 55: pressed "Row 4, column 1: fisherman, on the X, bean placed" -> state 14. Heard: no sound. Announced: nothing announced
+- step 56: pressed "Keep Wipe Out: Random" -> state 14. Heard: no sound. Announced: nothing announced
+- step 57: pressed "Take Wipe Out: Random" -> state 14. Heard: no sound. Announced: nothing announced
+- step 58: pressed "Use card (C)" -> state 14. Heard: no sound. Announced: nothing announced
+- step 59: pressed "Row 1, column 2: bicycle" -> state 14. Heard: no sound. Announced: nothing announced
+- step 60: pressed "Row 4, column 1: fisherman, on the X, bean placed" -> state 14. Heard: no sound. Announced: nothing announced
+- step 61: pressed "Row 4, column 2: pilot, bean placed" -> state 14. Heard: no sound. Announced: nothing announced
+- step 62: pressed "Row 4, column 3: airplane" -> state 14. Heard: no sound. Announced: nothing announced
+- step 63: pressed "Row 4, column 4: chef, on the X" -> state 14. Heard: no sound. Announced: nothing announced
+- step 64: pressed "Keep Wipe Out: Random" -> state 14. Heard: no sound. Announced: nothing announced
+- step 65: pressed "Take Wipe Out: Random" -> state 14. Heard: no sound. Announced: nothing announced
+- step 66: pressed "Hear again (R)" -> state 15. Heard: no sound. Announced: nothing announced
+- step 67: pressed "Next clue (N)" -> state 15. Heard: no sound. Announced: nothing announced
+- step 68: pressed "Row 1, column 1: plumber, on the X" -> state 16. Heard: no sound. Announced: nothing announced
+- step 69: pressed "Next picture" -> state 16. Heard: no sound. Announced: nothing announced
+- step 70: pressed "Row 1, column 3: duck" -> state 16. Heard: no sound. Announced: nothing announced
+- step 71: pressed "Row 1, column 4: cafe, on the X" -> state 17. Heard: no sound. Announced: nothing announced
+- step 72: pressed "Clue 1. My sister says it stands on two legs." -> state 18. Heard: no sound. Announced: nothing announced
+- step 73: pressed "Clue 1. My sister says it stands on two legs." -> state 18. Heard: no sound. Announced: nothing announced
+- step 74: pressed "Clue 1. My sister says it stands on two legs." -> state 18. Heard: no sound. Announced: nothing announced
+- step 75: pressed "Row 2, column 1: canoe" -> state 19. Heard: 1 short sound(s). Announced: nothing announced
+- step 76: pressed "Clue 1. It walks around on two legs." -> state 20. Heard: no sound. Announced: nothing announced
+- step 77: pressed "Clue 1. It walks around on two legs." -> state 20. Heard: no sound. Announced: nothing announced
+- step 78: pressed "Clue 1. It walks around on two legs." -> state 20. Heard: no sound. Announced: nothing announced
+- step 79: pressed "Clue 1. It walks around on two legs." -> state 20. Heard: no sound. Announced: nothing announced
+- step 80: pressed "Row 2, column 2: monkey, on the X" -> state 21. Heard: 3 short sound(s). Announced: nothing announced
+- step 81: pressed "Row 2, column 2: monkey, on the X, bean placed" -> state 21. Heard: no sound. Announced: nothing announced
+- step 82: pressed "Take Shuffle Me" -> state 22. Heard: no sound. Announced: nothing announced
+- step 83: pressed "Row 2, column 2: monkey, on the X, bean placed" -> state 22. Heard: no sound. Announced: nothing announced
+- step 84: pressed "Row 2, column 3: skateboarder, on the X" -> state 22. Heard: no sound. Announced: nothing announced
+- step 85: pressed "Row 2, column 4: horse" -> state 22. Heard: no sound. Announced: nothing announced
+- step 86: pressed "Row 3, column 1: tractor" -> state 22. Heard: no sound. Announced: nothing announced
+- step 87: pressed "Row 3, column 2: bridge, on the X" -> state 22. Heard: no sound. Announced: nothing announced
+- step 88: pressed "Row 3, column 3: farmer, on the X" -> state 22. Heard: no sound. Announced: nothing announced
+- step 89: pressed "Row 3, column 4: taxi cab" -> state 22. Heard: no sound. Announced: nothing announced
+- step 90: pressed "Row 1, column 4: cafe, on the X" -> state 22. Heard: no sound. Announced: nothing announced
+- step 91: pressed "Row 2, column 1: canoe" -> state 22. Heard: no sound. Announced: nothing announced
+- step 92: pressed "Clue 1. It walks around on two legs." -> state 23. Heard: no sound. Announced: nothing announced
+- step 93: pressed "Hear again (R)" -> state 23. Heard: no sound. Announced: nothing announced
+- step 94: pressed "Next picture" -> state 23. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Use card (C)" -> state 23. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Row 1, column 2: bicycle" -> state 22. Heard: no sound. Announced: nothing announced
+- step 97: pressed "Row 2, column 2: monkey, on the X, bean placed" -> state 22. Heard: no sound. Announced: nothing announced
+- step 98: pressed "Row 4, column 1: fisherman, on the X, bean placed" -> state 22. Heard: no sound. Announced: nothing announced
+- step 99: pressed "Row 4, column 2: pilot, bean placed" -> state 22. Heard: no sound. Announced: nothing announced
+- step 100: pressed "Row 4, column 3: airplane" -> state 22. Heard: no sound. Announced: nothing announced
+- step 101: pressed "Row 4, column 4: chef, on the X" -> state 22. Heard: no sound. Announced: nothing announced
+- step 102: pressed "Next clue (N)" -> state 22. Heard: no sound. Announced: nothing announced
+- step 103: pressed "Row 1, column 1: plumber, on the X" -> state 22. Heard: no sound. Announced: nothing announced
+- step 104: pressed "Row 1, column 3: duck" -> state 22. Heard: no sound. Announced: nothing announced
+- step 105: pressed "Row 2, column 3: skateboarder, on the X" -> state 22. Heard: no sound. Announced: nothing announced
+- step 106: pressed "Row 2, column 4: horse" -> state 22. Heard: no sound. Announced: nothing announced
+- step 107: pressed "Row 3, column 1: tractor" -> state 22. Heard: no sound. Announced: nothing announced
+- step 108: pressed "Row 3, column 2: bridge, on the X" -> state 22. Heard: no sound. Announced: nothing announced
+- step 109: pressed "Row 3, column 3: farmer, on the X" -> state 22. Heard: no sound. Announced: nothing announced
+- step 110: pressed "Row 3, column 4: taxi cab" -> state 22. Heard: no sound. Announced: nothing announced
+- step 111: pressed "Row 1, column 4: cafe, on the X" -> state 22. Heard: no sound. Announced: nothing announced
+- step 112: pressed "Row 2, column 1: canoe" -> state 22. Heard: no sound. Announced: nothing announced
+- step 113: pressed "Clue 1. It walks around on two legs." -> state 23. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT HALT
-- HALT E3 MUTE REACHABLE  sound control not in view in state(s) [4, 5, 6, 11, 19, 22, 31]. [CITED] WCAG 1.4.2.
-- WARN E2 MUTE RESTORE  second press gave -180 dBFS against -43.1 before muting.
-- WARN E5 SIGHT ALONE  24 of 36 state changes carry no sound, vibration or announcement: step 0 "Sit down and play"; step 4 "Clue 2. Look underneath, and"; step 21 "Row 4, column 1: horse, on t"; step 25 "Clue 1. My dad says you can "; step 31 "Clue 1. My friend says she s"; step 34 "Clue 1. You can find this ne" .... [CITED] XAG 103.
+- HALT E3 MUTE REACHABLE  sound control not in view in state(s) [6, 7, 11, 14, 19, 21]. [CITED] WCAG 1.4.2.
+- WARN E2 MUTE RESTORE  second press gave -180 dBFS against -33.5 before muting.
+- WARN E5 SIGHT ALONE  14 of 23 state changes carry no sound, vibration or announcement: step 0 "Sit down and play"; step 4 "Clue 2. This one uses tools."; step 28 "Clue 1. My dad says you can "; step 41 "Row 4, column 1: fisherman, "; step 42 "Clue 1. When you get tired, "; step 46 "Clue 1. You can sit here." .... [CITED] XAG 103.
