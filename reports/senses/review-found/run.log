@@ -1,8 +1,12 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+eyes-selftest:   FAIL p18-pinned-link-in-stage.html    expect PASS got HALT
+eyes-selftest:   SELF-TEST FAILED — 1/40 canaries misgraded.
+eyes-selftest:       expected PASS, got HALT
+eyes-selftest:         - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
+eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
 == STUDIO SENSES  ./review-found.html
   SENSES CRAWL  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7
-    states 82 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    states 67 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage SHALLOW  3/5 screens reached: s-entry, play, s-shelf  (never reached: s-table, s-poem)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-found/manifest.json
 -- ears
@@ -10,7 +14,7 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7  (120 taps, 82 states)
+  STUDIO FINGERS · PLAY  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7  (120 taps, 67 states)
   HALT  P3 shallow: never reached s-table, s-poem
   VERDICT HALT
 -- feel
@@ -22,10 +26,11 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
   PASS ./review-found.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       ADAPTIVITY — 2 advisory (not a HALT; OS §3.1 selectable profiles):
-    === 0 of 1 at HALT ===
+        expected PASS, got HALT
+          - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
+          - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
 -- personas
   PERSONAS  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7
-    sighted.md 702 lines · ear.md 548 lines · fingers-states.json: 0 under-floor targets across 82 states
+    sighted.md 597 lines · ear.md 473 lines · fingers-states.json: 0 under-floor targets across 67 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-found; they predict, the founder's play grades)
 exit=1

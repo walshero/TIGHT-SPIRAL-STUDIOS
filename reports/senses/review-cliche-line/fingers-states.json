@@ -1,5 +1,5 @@
 {
- "stamp": "build review-cliche-line.html \u00b7 md5 7322b35594efc16cd37910a732446197 \u00b7 crawled 2026-12-14T17:48:12+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-cliche-line.html \u00b7 md5 60d3f8dea8a4815e54f792e22dc8d493 \u00b7 crawled 2026-12-14T18:05:25+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -37,14 +37,6 @@
     [
      "The cabinet",
      9
-    ],
-    [
-     "\u2039 CABINET",
-     273
-    ],
-    [
-     "Dismiss",
-     79
     ]
    ]
   },

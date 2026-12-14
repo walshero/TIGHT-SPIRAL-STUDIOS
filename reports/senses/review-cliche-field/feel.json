@@ -1,15 +1,16 @@
 {
  "build": "./review-cliche-field.html",
- "taps": 8,
- "answered": 8,
+ "taps": 7,
+ "answered": 7,
  "median_first_ms": 60,
- "frames": 434,
+ "frames": 497,
  "p50_ms": 16.7,
- "p95_ms": 16.7,
+ "p95_ms": 16.8,
  "longest_task_ms": 0,
  "halts": [],
  "warns": [
-  "COVERED canvas#game \"\" sits under p.rules in this state, so a tap cannot reach it"
+  "COVERED canvas#game \"\" sits under p.rules in this state, so a tap cannot reach it",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
  ],
  "rows": [
   {
@@ -22,43 +23,37 @@
    "control": "button",
    "label": "\u21ba",
    "first_ms": 60,
-   "ambient": 0.0175
+   "ambient": 0.0146
   },
   {
    "control": "button",
    "label": "\u21bb",
    "first_ms": 60,
-   "ambient": 0.0096
+   "ambient": 0.015
   },
   {
    "control": "button",
    "label": "BEAM",
    "first_ms": 60,
-   "ambient": 0.0165
+   "ambient": 0.0162
   },
   {
    "control": "button",
    "label": "THRUST",
    "first_ms": 60,
-   "ambient": 0.0118
+   "ambient": 0.0155
   },
   {
    "control": "button",
    "label": "FIRE",
    "first_ms": 60,
-   "ambient": 0.0192
+   "ambient": 0.0131
   },
   {
    "control": "button",
    "label": "HYPER",
    "first_ms": 60,
-   "ambient": 0.0207
-  },
-  {
-   "control": "button",
-   "label": "\u00d7",
-   "first_ms": 60,
-   "ambient": 0.0251
+   "ambient": 0.0194
   }
  ]
 }

@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-choose-your-leader-v7.html
 
-build review-choose-your-leader-v7.html · md5 d5457da9c52f607eb9f31a8760135287 · crawled 2026-12-14T17:48:18+0000 · viewport 400x840
+build review-choose-your-leader-v7.html · md5 d5457da9c52f607eb9f31a8760135287 · crawled 2026-12-14T18:04:57+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -231,91 +231,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - button "Comfort"
 ```
 
-## State 13  (reached by: step 23: Back to the set)
-```
-- region "The room":
-  - img "A living room, the era's set glowing. The household's room for the address of August 4, 1964."
-  - paragraph: August 4, 1964 · President Johnson
-  - paragraph: A den, past midnight. A bulletin has cut into the late movie.
-  - paragraph: Tap whatever your eye goes to. Every read is valid.
-  - button "The bulletin"
-  - button "The wall map"
-  - button "The clock"
-  - button "The radio"
-  - button "The room goes quiet. Listen."
-- button "Home"
-- button "Comfort"
-```
-
-## State 14  (reached by: step 24: The bulletin)
-```
-- region "The room":
-  - img "A living room, the era's set glowing. The household's room for the address of August 4, 1964."
-  - paragraph: August 4, 1964 · President Johnson
-  - paragraph: A den, past midnight. A bulletin has cut into the late movie.
-  - paragraph: Tap whatever your eye goes to. Every read is valid.
-  - button "The bulletin" [pressed]
-  - button "The wall map"
-  - button "The clock"
-  - button "The radio"
-  - paragraph: The bulletin. An announcer, grave, reading copy handed to him minutes ago. He knows only what he was given.
-  - button "The room goes quiet. Listen."
-- button "Home"
-- button "Comfort"
-```
-
-## State 15  (reached by: step 25: The wall map)
-```
-- region "The room":
-  - img "A living room, the era's set glowing. The household's room for the address of August 4, 1964."
-  - paragraph: August 4, 1964 · President Johnson
-  - paragraph: A den, past midnight. A bulletin has cut into the late movie.
-  - paragraph: Tap whatever your eye goes to. Every read is valid.
-  - button "The bulletin"
-  - button "The wall map" [pressed]
-  - button "The clock"
-  - button "The radio"
-  - paragraph: The wall map. The Gulf of Tonkin is a name most people are learning tonight for the first time.
-  - button "The room goes quiet. Listen."
-- button "Home"
-- button "Comfort"
-```
-
-## State 16  (reached by: step 26: The clock)
-```
-- region "The room":
-  - img "A living room, the era's set glowing. The household's room for the address of August 4, 1964."
-  - paragraph: August 4, 1964 · President Johnson
-  - paragraph: A den, past midnight. A bulletin has cut into the late movie.
-  - paragraph: Tap whatever your eye goes to. Every read is valid.
-  - button "The bulletin"
-  - button "The wall map"
-  - button "The clock" [pressed]
-  - button "The radio"
-  - paragraph: The clock. Late. Decisions that will outlast the night are being made while most of the country sleeps.
-  - button "The room goes quiet. Listen."
-- button "Home"
-- button "Comfort"
-```
-
-## State 17  (reached by: step 27: The radio)
-```
-- region "The room":
-  - img "A living room, the era's set glowing. The household's room for the address of August 4, 1964."
-  - paragraph: August 4, 1964 · President Johnson
-  - paragraph: A den, past midnight. A bulletin has cut into the late movie.
-  - paragraph: Tap whatever your eye goes to. Every read is valid.
-  - button "The bulletin"
-  - button "The wall map"
-  - button "The clock"
-  - button "The radio" [pressed]
-  - paragraph: The radio. Another version of the same story, arriving a half-beat behind the television.
-  - button "The room goes quiet. Listen."
-- button "Home"
-- button "Comfort"
-```
-
-## State 18  (reached by: step 38: The doorway)
+## State 13  (reached by: step 29: The doorway)
 ```
 - region "The room":
   - img "A living room, the era's set glowing. The household's room for the address of October 22, 1962."
@@ -340,7 +256,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
   - paragraph: Nothing is saved. Leaving clears everything.
 ```
 
-## State 19  (reached by: step 39: The room goes quiet. Listen.)
+## State 14  (reached by: step 30: The room goes quiet. Listen.)
 ```
 - region "The address":
   - 'img "The broadcast: a figure made of scan lines. No face resolves."'
@@ -365,7 +281,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
   - paragraph: Nothing is saved. Leaving clears everything.
 ```
 
-## State 20  (reached by: step 40: Mostly)
+## State 15  (reached by: step 31: Mostly)
 ```
 - region "The address":
   - 'img "The broadcast: a figure made of scan lines. No face resolves."'
@@ -390,7 +306,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
   - paragraph: Nothing is saved. Leaving clears everything.
 ```
 
-## State 21  (reached by: step 41: Fully)
+## State 16  (reached by: step 32: Fully)
 ```
 - region "The record turns":
   - 'heading "The record turns: October 22, 1962" [level=2]'
@@ -418,7 +334,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
   - paragraph: Nothing is saved. Leaving clears everything.
 ```
 
-## State 22  (reached by: step 42: Not much)
+## State 17  (reached by: step 33: Not much)
 ```
 - region "The record turns":
   - 'heading "The record turns: October 22, 1962" [level=2]'
@@ -471,103 +387,103 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - step 20: pressed "The back room Touch the thing you were fixing" -> state 12. Heard: no sound. Announced: nothing announced
 - step 21: pressed "The shelf Get this week's groceries" -> state 12. Heard: no sound. Announced: nothing announced
 - step 22: pressed "The house. Arrow keys move you. Enter acts." -> state 12. Heard: no sound. Announced: nothing announced
-- step 23: pressed "Back to the set" -> state 13. Heard: no sound. Announced: nothing announced
-- step 24: pressed "The bulletin" -> state 14. Heard: no sound. Announced: nothing announced
-- step 25: pressed "The wall map" -> state 15. Heard: no sound. Announced: nothing announced
-- step 26: pressed "The clock" -> state 16. Heard: no sound. Announced: nothing announced
-- step 27: pressed "The radio" -> state 17. Heard: no sound. Announced: nothing announced
-- step 28: pressed "The bulletin" -> state 14. Heard: no sound. Announced: nothing announced
-- step 29: pressed "The wall map" -> state 15. Heard: no sound. Announced: nothing announced
-- step 30: pressed "The clock" -> state 16. Heard: no sound. Announced: nothing announced
-- step 31: pressed "The radio" -> state 17. Heard: no sound. Announced: nothing announced
-- step 32: pressed "Home" -> state 0. Heard: no sound. Announced: nothing announced
-- step 33: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
-- step 34: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
-- step 35: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
-- step 36: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
-- step 37: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
-- step 38: pressed "The doorway" -> state 18. Heard: no sound. Announced: nothing announced
-- step 39: pressed "The room goes quiet. Listen." -> state 19. Heard: no sound. Announced: nothing announced
-- step 40: pressed "Mostly" -> state 20. Heard: no sound. Announced: nothing announced
-- step 41: pressed "Fully" -> state 21. Heard: no sound. Announced: nothing announced
-- step 42: pressed "Not much" -> state 22. Heard: no sound. Announced: nothing announced
-- step 43: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
-- step 44: pressed "Home" -> state 0. Heard: no sound. Announced: nothing announced
-- step 45: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
-- step 46: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
-- step 47: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
-- step 48: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
-- step 49: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
-- step 50: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
-- step 51: pressed "The doorway" -> state 18. Heard: no sound. Announced: nothing announced
-- step 52: pressed "The room goes quiet. Listen." -> state 19. Heard: no sound. Announced: nothing announced
-- step 53: pressed "Fully" -> state 21. Heard: no sound. Announced: nothing announced
-- step 54: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
-- step 55: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
-- step 56: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
-- step 57: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
-- step 58: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
-- step 59: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
-- step 60: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
-- step 61: pressed "The doorway" -> state 18. Heard: no sound. Announced: nothing announced
-- step 62: pressed "The room goes quiet. Listen." -> state 19. Heard: no sound. Announced: nothing announced
-- step 63: pressed "Fully" -> state 21. Heard: no sound. Announced: nothing announced
-- step 64: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
-- step 65: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
-- step 66: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
-- step 67: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
-- step 68: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
-- step 69: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
-- step 70: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
-- step 71: pressed "The doorway" -> state 18. Heard: no sound. Announced: nothing announced
-- step 72: pressed "The room goes quiet. Listen." -> state 19. Heard: no sound. Announced: nothing announced
-- step 73: pressed "Fully" -> state 21. Heard: no sound. Announced: nothing announced
-- step 74: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
-- step 75: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
-- step 76: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
-- step 77: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
-- step 78: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
-- step 79: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
-- step 80: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
-- step 81: pressed "The doorway" -> state 18. Heard: no sound. Announced: nothing announced
-- step 82: pressed "The room goes quiet. Listen." -> state 19. Heard: no sound. Announced: nothing announced
-- step 83: pressed "Fully" -> state 21. Heard: no sound. Announced: nothing announced
-- step 84: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
-- step 85: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
-- step 86: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
-- step 87: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
-- step 88: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
-- step 89: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
-- step 90: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
-- step 91: pressed "The doorway" -> state 18. Heard: no sound. Announced: nothing announced
-- step 92: pressed "The room goes quiet. Listen." -> state 19. Heard: no sound. Announced: nothing announced
-- step 93: pressed "Fully" -> state 21. Heard: no sound. Announced: nothing announced
-- step 94: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
-- step 95: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
-- step 96: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
-- step 97: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
-- step 98: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
-- step 99: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
-- step 100: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
-- step 101: pressed "The doorway" -> state 18. Heard: no sound. Announced: nothing announced
-- step 102: pressed "The room goes quiet. Listen." -> state 19. Heard: no sound. Announced: nothing announced
-- step 103: pressed "Fully" -> state 21. Heard: no sound. Announced: nothing announced
-- step 104: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
-- step 105: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
-- step 106: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
-- step 107: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
-- step 108: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
-- step 109: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
-- step 110: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
-- step 111: pressed "The doorway" -> state 18. Heard: no sound. Announced: nothing announced
-- step 112: pressed "The room goes quiet. Listen." -> state 19. Heard: no sound. Announced: nothing announced
-- step 113: pressed "Fully" -> state 21. Heard: no sound. Announced: nothing announced
-- step 114: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
-- step 115: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
-- step 116: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
-- step 117: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
-- step 118: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
-- step 119: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
+- step 23: pressed "Home" -> state 0. Heard: no sound. Announced: nothing announced
+- step 24: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
+- step 25: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
+- step 26: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
+- step 27: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
+- step 28: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
+- step 29: pressed "The doorway" -> state 13. Heard: no sound. Announced: nothing announced
+- step 30: pressed "The room goes quiet. Listen." -> state 14. Heard: no sound. Announced: nothing announced
+- step 31: pressed "Mostly" -> state 15. Heard: no sound. Announced: nothing announced
+- step 32: pressed "Fully" -> state 16. Heard: no sound. Announced: nothing announced
+- step 33: pressed "Not much" -> state 17. Heard: no sound. Announced: nothing announced
+- step 34: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Home" -> state 0. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
+- step 37: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
+- step 38: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
+- step 39: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
+- step 40: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
+- step 41: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
+- step 42: pressed "The doorway" -> state 13. Heard: no sound. Announced: nothing announced
+- step 43: pressed "The room goes quiet. Listen." -> state 14. Heard: no sound. Announced: nothing announced
+- step 44: pressed "Fully" -> state 16. Heard: no sound. Announced: nothing announced
+- step 45: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
+- step 46: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
+- step 47: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
+- step 48: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
+- step 49: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
+- step 50: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
+- step 51: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
+- step 52: pressed "The doorway" -> state 13. Heard: no sound. Announced: nothing announced
+- step 53: pressed "The room goes quiet. Listen." -> state 14. Heard: no sound. Announced: nothing announced
+- step 54: pressed "Fully" -> state 16. Heard: no sound. Announced: nothing announced
+- step 55: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
+- step 56: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
+- step 57: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
+- step 58: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
+- step 59: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
+- step 60: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
+- step 61: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
+- step 62: pressed "The doorway" -> state 13. Heard: no sound. Announced: nothing announced
+- step 63: pressed "The room goes quiet. Listen." -> state 14. Heard: no sound. Announced: nothing announced
+- step 64: pressed "Fully" -> state 16. Heard: no sound. Announced: nothing announced
+- step 65: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
+- step 66: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
+- step 67: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
+- step 68: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
+- step 69: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
+- step 70: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
+- step 71: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
+- step 72: pressed "The doorway" -> state 13. Heard: no sound. Announced: nothing announced
+- step 73: pressed "The room goes quiet. Listen." -> state 14. Heard: no sound. Announced: nothing announced
+- step 74: pressed "Fully" -> state 16. Heard: no sound. Announced: nothing announced
+- step 75: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
+- step 76: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
+- step 77: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
+- step 78: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
+- step 79: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
+- step 80: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
+- step 81: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
+- step 82: pressed "The doorway" -> state 13. Heard: no sound. Announced: nothing announced
+- step 83: pressed "The room goes quiet. Listen." -> state 14. Heard: no sound. Announced: nothing announced
+- step 84: pressed "Fully" -> state 16. Heard: no sound. Announced: nothing announced
+- step 85: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
+- step 86: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
+- step 87: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
+- step 88: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
+- step 89: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
+- step 90: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
+- step 91: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
+- step 92: pressed "The doorway" -> state 13. Heard: no sound. Announced: nothing announced
+- step 93: pressed "The room goes quiet. Listen." -> state 14. Heard: no sound. Announced: nothing announced
+- step 94: pressed "Fully" -> state 16. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
+- step 97: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
+- step 98: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
+- step 99: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
+- step 100: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
+- step 101: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
+- step 102: pressed "The doorway" -> state 13. Heard: no sound. Announced: nothing announced
+- step 103: pressed "The room goes quiet. Listen." -> state 14. Heard: no sound. Announced: nothing announced
+- step 104: pressed "Fully" -> state 16. Heard: no sound. Announced: nothing announced
+- step 105: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
+- step 106: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
+- step 107: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
+- step 108: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
+- step 109: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
+- step 110: pressed "The evening paper" -> state 3. Heard: no sound. Announced: nothing announced
+- step 111: pressed "The telephone" -> state 4. Heard: no sound. Announced: nothing announced
+- step 112: pressed "The doorway" -> state 13. Heard: no sound. Announced: nothing announced
+- step 113: pressed "The room goes quiet. Listen." -> state 14. Heard: no sound. Announced: nothing announced
+- step 114: pressed "Fully" -> state 16. Heard: no sound. Announced: nothing announced
+- step 115: pressed "Some" -> state 0. Heard: no sound. Announced: nothing announced
+- step 116: pressed "Comfort" -> state 8. Heard: no sound. Announced: nothing announced
+- step 117: pressed "Leave the game" -> state 0. Heard: no sound. Announced: nothing announced
+- step 118: pressed "Sit down" -> state 1. Heard: no sound. Announced: nothing announced
+- step 119: pressed "The television" -> state 2. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

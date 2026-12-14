@@ -1,22 +1,29 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+eyes-selftest:   FAIL p18-pinned-link-in-stage.html    expect PASS got HALT
+eyes-selftest:   SELF-TEST FAILED — 1/40 canaries misgraded.
+eyes-selftest:       expected PASS, got HALT
+eyes-selftest:         - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
+eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
 == STUDIO SENSES  ./review-cliche-city.html
-  SENSES CRAWL  review-cliche-city.html  md5 952e5fed07d78af6004e44c3f5928e04
-    states 3 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+  SENSES CRAWL  review-cliche-city.html  md5 de528ed535b4221f4e775d3581b3039a
+    states 4 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  2/2 screens reached: startScreen, overScreen
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-city/manifest.json
 -- ears
-  STUDIO EARS · LAYER 1  review-cliche-city.html  md5 952e5fed07d78af6004e44c3f5928e04
+  STUDIO EARS · LAYER 1  review-cliche-city.html  md5 de528ed535b4221f4e775d3581b3039a
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-cliche-city.html  md5 952e5fed07d78af6004e44c3f5928e04  (120 taps, 3 states)
+  STUDIO FINGERS · PLAY  review-cliche-city.html  md5 de528ed535b4221f4e775d3581b3039a  (120 taps, 4 states)
   VERDICT PASS
 -- feel
   FEEL PROBE  review-cliche-city.html
-    taps 6  answered 6  median first answer ~60 ms
-    frames 386  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    taps 5  answered 5  median first answer ~60 ms
+    frames 433  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under div#startScreen.screen in this state, so a tap cannot reach it
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
     == PASS
 -- top floor
   HALT ./review-cliche-city.html
@@ -24,23 +31,11 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
     HALT T1 iphone-se: 8 buried text: SPAN "Last updated December 14, 2026" under screen; se-version "· v16 75e938c" under screen
   TOP FLOOR: 0 pass, 1 halt, 0 retired (skipped)
 -- eyes
-       HALT — 13 defect(s):
-         CLIPPED_TEXT [default] a "‹ Cabinet" is cut off by 468px inside div (244px box holding 240px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [prefers-dark] a "‹ Cabinet" is cut off by 468px inside div (244px box holding 240px of content). Text that is laid out and then discarded is text nobody can read.
-         ESCAPED_TEXT [default x1.0] a "‹ Cabinet" leaves div by 452px on the Y axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x1.5] div.hud-item.nat "Landmarks" leaves div by 16px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x1.5] b "0" leaves div by 16px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x1.5] div.hud-item "Placed" leaves div by 87px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x1.5] b "0" leaves div by 87px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x1.5] a "‹ Cabinet" leaves div by 243px on the Y axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] div.hud-item.nat "Landmarks" leaves div by 81px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] b "0" leaves div by 81px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] div.hud-item "Placed" leaves div by 152px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] b "0" leaves div by 152px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] a "‹ Cabinet" leaves div by 146px on the Y axis. A word outside its box is a word the reader has to chase.
-    === 1 of 1 at HALT ===
+        expected PASS, got HALT
+          - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
+          - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
 -- personas
-  PERSONAS  review-cliche-city.html  md5 952e5fed07d78af6004e44c3f5928e04
-    sighted.md 149 lines · ear.md 152 lines · fingers-states.json: 0 under-floor targets across 3 states
+  PERSONAS  review-cliche-city.html  md5 de528ed535b4221f4e775d3581b3039a
+    sighted.md 156 lines · ear.md 157 lines · fingers-states.json: 0 under-floor targets across 4 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-city; they predict, the founder's play grades)
 exit=1

@@ -1,15 +1,16 @@
 {
  "build": "./review-cliche-city.html",
- "taps": 6,
- "answered": 6,
+ "taps": 5,
+ "answered": 5,
  "median_first_ms": 60,
- "frames": 386,
+ "frames": 433,
  "p50_ms": 16.7,
- "p95_ms": 16.8,
+ "p95_ms": 16.7,
  "longest_task_ms": 0,
  "halts": [],
  "warns": [
-  "COVERED canvas#game \"\" sits under div#startScreen.screen in this state, so a tap cannot reach it"
+  "COVERED canvas#game \"\" sits under div#startScreen.screen in this state, so a tap cannot reach it",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
  ],
  "rows": [
   {
@@ -39,12 +40,6 @@
   {
    "control": "button",
    "label": "DROP",
-   "first_ms": 60,
-   "ambient": 0.0
-  },
-  {
-   "control": "button",
-   "label": "\u00d7",
    "first_ms": 60,
    "ambient": 0.0
   }

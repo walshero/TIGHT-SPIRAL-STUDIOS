@@ -1,5 +1,9 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+eyes-selftest:   FAIL p18-pinned-link-in-stage.html    expect PASS got HALT
+eyes-selftest:   SELF-TEST FAILED — 1/40 canaries misgraded.
+eyes-selftest:       expected PASS, got HALT
+eyes-selftest:         - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
+eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
 == STUDIO SENSES  ./review-cliche-cowpaths.html
   SENSES CRAWL  review-cliche-cowpaths.html  md5 0376b52db669e216ab1d97e157d99c71
     states 1 · steps 1 · audio sources 0 · page errors 0 · external requests 0
@@ -16,16 +20,15 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
 -- feel
   FEEL PROBE  review-cliche-cowpaths.html
     taps 0  answered 0  median first answer ~None ms
-    frames 104  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 103  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./review-cliche-cowpaths.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 2 defect(s):
-         ESCAPED_TEXT [default x1.5] div.studio "Tight Spiral Studios" leaves div.marquee by 47px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] div.studio "Tight Spiral Studios" leaves div.marquee by 112px on the X axis. A word outside its box is a word the reader has to chase.
-    === 1 of 1 at HALT ===
+        expected PASS, got HALT
+          - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
+          - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
 -- personas
   PERSONAS  review-cliche-cowpaths.html  md5 0376b52db669e216ab1d97e157d99c71
     sighted.md 15 lines · ear.md 23 lines · fingers-states.json: 0 under-floor targets across 1 states

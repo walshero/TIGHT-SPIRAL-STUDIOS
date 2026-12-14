@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-course-river.html
 
-build review-course-river.html · md5 b4142cd7947a900d31b8617eab601ea8 · crawled 2026-12-14T17:48:29+0000 · viewport 400x840
+build review-course-river.html · md5 4e799349759d44fcc228e9179e577d3c · crawled 2026-12-14T18:05:04+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

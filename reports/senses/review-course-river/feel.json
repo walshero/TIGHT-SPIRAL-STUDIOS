@@ -28,13 +28,13 @@
    "control": "button",
    "label": "W3",
    "first_ms": 120,
-   "ambient": 0.3287
+   "ambient": 0.3659
   },
   {
    "control": "button",
    "label": "W4",
    "first_ms": 60,
-   "ambient": 0.1928
+   "ambient": 0.0
   },
   {
    "control": "button",

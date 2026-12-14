@@ -1,16 +1,20 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+eyes-selftest:   FAIL p18-pinned-link-in-stage.html    expect PASS got HALT
+eyes-selftest:   SELF-TEST FAILED — 1/40 canaries misgraded.
+eyes-selftest:       expected PASS, got HALT
+eyes-selftest:         - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
+eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
 == STUDIO SENSES  ./review-dad-energy.html
-  SENSES CRAWL  review-dad-energy.html  md5 7206efccbf3122c32f8c305c80d27b3b
+  SENSES CRAWL  review-dad-energy.html  md5 554e1cd75dfa4869c32e2a15ddeeaad4
     states 12 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-dad-energy/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  review-dad-energy.html  md5 7206efccbf3122c32f8c305c80d27b3b
+  STUDIO EARS · LAYER 1  review-dad-energy.html  md5 554e1cd75dfa4869c32e2a15ddeeaad4
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-dad-energy.html  md5 7206efccbf3122c32f8c305c80d27b3b  (120 taps, 12 states)
+  STUDIO FINGERS · PLAY  review-dad-energy.html  md5 554e1cd75dfa4869c32e2a15ddeeaad4  (120 taps, 12 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
@@ -22,17 +26,11 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
   PASS ./review-dad-energy.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 7 defect(s):
-         FOCUS [default] button has no visible focus ring
-         IMAGE_FLOOR [default] first screen is 0% image (floor 50). 1 scene element(s): svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
-         ESCAPED_TEXT [default x1.5] h1.arcade-title "DAD" leaves div.arcade by 14px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 36px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] p.arcade-tag "Tight Spiral Studios present" leaves div.arcade by 7px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] h1.arcade-title "DAD" leaves div.arcade by 79px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] button.arcade-start "▶ Press start" leaves div.arcade by 7px on the X axis. A word outside its box is a word the reader has to chase.
-    === 1 of 1 at HALT ===
+        expected PASS, got HALT
+          - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
+          - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
 -- personas
-  PERSONAS  review-dad-energy.html  md5 7206efccbf3122c32f8c305c80d27b3b
+  PERSONAS  review-dad-energy.html  md5 554e1cd75dfa4869c32e2a15ddeeaad4
     sighted.md 212 lines · ear.md 198 lines · fingers-states.json: 0 under-floor targets across 12 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-dad-energy; they predict, the founder's play grades)
 exit=1

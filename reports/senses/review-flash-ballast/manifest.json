@@ -1,12 +1,12 @@
 {
  "build": "review-flash-ballast.html",
- "md5": "8233dcc64d3dc145598093e20da739d5",
- "sha256": "add477713b3e11ce0397d5f5e590bfab14563a870fdbe47a909c82f05d2c1d70",
+ "md5": "f32a8aa545c60bd2204864cc96477301",
+ "sha256": "80739869cc156cdecf4dd70af91e580b632c9383950f1ab34473a50aef9016bb",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T17:48:20+0000",
+ "crawled": "2026-12-14T18:08:41+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -5378,7 +5378,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 1812,
+   "t_click": 1772,
    "box": [
     13,
     392,
@@ -5399,7 +5399,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2501,
+   "t_click": 2436,
    "box": [
     150,
     549,
@@ -5424,7 +5424,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3060,
+   "t_click": 2994,
    "box": [
     179,
     549,
@@ -5449,7 +5449,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 3616,
+   "t_click": 3550,
    "box": [
     213,
     549,
@@ -5474,7 +5474,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4292,
+   "t_click": 4167,
    "box": [
     266,
     549,
@@ -5499,7 +5499,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4948,
+   "t_click": 4785,
    "box": [
     88,
     592,
@@ -5524,7 +5524,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5601,
+   "t_click": 5400,
    "box": [
     199,
     592,
@@ -5549,7 +5549,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6248,
+   "t_click": 6017,
    "box": [
     305,
     592,
@@ -5574,7 +5574,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6900,
+   "t_click": 6633,
    "box": [
     137,
     635,
@@ -5599,7 +5599,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 7549,
+   "t_click": 7250,
    "box": [
     181,
     635,
@@ -5624,7 +5624,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 8199,
+   "t_click": 7865,
    "box": [
     290,
     635,
@@ -5649,7 +5649,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 8848,
+   "t_click": 8482,
    "box": [
     130,
     678,
@@ -5674,7 +5674,7 @@
    "to": 11,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 9498,
+   "t_click": 9098,
    "box": [
     169,
     678,
@@ -5699,7 +5699,7 @@
    "to": 12,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 10148,
+   "t_click": 9714,
    "box": [
     87,
     720,
@@ -5724,7 +5724,7 @@
    "to": 13,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 10798,
+   "t_click": 10333,
    "box": [
     272,
     720,
@@ -5749,7 +5749,7 @@
    "to": 14,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 11449,
+   "t_click": 10948,
    "box": [
     211,
     763,
@@ -5774,7 +5774,7 @@
    "to": 15,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 12082,
+   "t_click": 11581,
    "box": [
     249,
     763,
@@ -5799,7 +5799,7 @@
    "to": 16,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 13087,
+   "t_click": 12553,
    "box": [
     13,
     383,
@@ -5824,7 +5824,7 @@
    "to": 17,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 13735,
+   "t_click": 13183,
    "box": [
     206,
     352,
@@ -5845,7 +5845,7 @@
    "to": 18,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 14741,
+   "t_click": 14173,
    "box": [
     29,
     392,
@@ -5866,7 +5866,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15382,
+   "t_click": 14799,
    "box": [
     29,
     639,
@@ -5889,7 +5889,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15936,
+   "t_click": 15352,
    "box": [
     13,
     768,
@@ -5914,7 +5914,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16494,
+   "t_click": 15907,
    "box": [
     150,
     549,
@@ -5939,7 +5939,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17049,
+   "t_click": 16460,
    "box": [
     179,
     549,
@@ -5964,7 +5964,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17605,
+   "t_click": 17013,
    "box": [
     213,
     549,
@@ -5989,7 +5989,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18161,
+   "t_click": 17566,
    "box": [
     266,
     549,
@@ -6014,7 +6014,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18716,
+   "t_click": 18118,
    "box": [
     88,
     592,
@@ -6039,7 +6039,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19272,
+   "t_click": 18671,
    "box": [
     199,
     592,
@@ -6064,7 +6064,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19827,
+   "t_click": 19224,
    "box": [
     305,
     592,
@@ -6089,7 +6089,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20382,
+   "t_click": 19777,
    "box": [
     137,
     635,
@@ -6114,7 +6114,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20937,
+   "t_click": 20331,
    "box": [
     181,
     635,
@@ -6139,7 +6139,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21492,
+   "t_click": 20884,
    "box": [
     290,
     635,
@@ -6164,7 +6164,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22047,
+   "t_click": 21436,
    "box": [
     130,
     678,
@@ -6189,7 +6189,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22602,
+   "t_click": 21990,
    "box": [
     169,
     678,
@@ -6214,7 +6214,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23157,
+   "t_click": 22542,
    "box": [
     87,
     720,
@@ -6239,7 +6239,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23712,
+   "t_click": 23094,
    "box": [
     272,
     720,
@@ -6264,7 +6264,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 24266,
+   "t_click": 23647,
    "box": [
     211,
     763,
@@ -6289,7 +6289,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 24820,
+   "t_click": 24198,
    "box": [
     249,
     763,
@@ -6314,7 +6314,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 25728,
+   "t_click": 25104,
    "box": [
     13,
     383,
@@ -6339,7 +6339,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26283,
+   "t_click": 25656,
    "box": [
     206,
     352,
@@ -6360,7 +6360,7 @@
    "to": 19,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 27200,
+   "t_click": 26569,
    "box": [
     29,
     392,
@@ -6383,7 +6383,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27849,
+   "t_click": 27182,
    "box": [
     13,
     511,
@@ -6408,7 +6408,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28406,
+   "t_click": 27734,
    "box": [
     150,
     549,
@@ -6433,7 +6433,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28962,
+   "t_click": 28288,
    "box": [
     179,
     549,
@@ -6458,7 +6458,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29517,
+   "t_click": 28842,
    "box": [
     213,
     549,
@@ -6483,7 +6483,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 30074,
+   "t_click": 29395,
    "box": [
     266,
     549,
@@ -6508,7 +6508,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 30630,
+   "t_click": 29948,
    "box": [
     88,
     592,
@@ -6533,7 +6533,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31186,
+   "t_click": 30499,
    "box": [
     199,
     592,
@@ -6558,7 +6558,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31741,
+   "t_click": 31051,
    "box": [
     305,
     592,
@@ -6583,7 +6583,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 32297,
+   "t_click": 31603,
    "box": [
     137,
     635,
@@ -6608,7 +6608,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 32855,
+   "t_click": 32154,
    "box": [
     181,
     635,
@@ -6633,7 +6633,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33412,
+   "t_click": 32706,
    "box": [
     290,
     635,
@@ -6658,7 +6658,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33967,
+   "t_click": 33260,
    "box": [
     130,
     678,
@@ -6683,7 +6683,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34522,
+   "t_click": 33812,
    "box": [
     169,
     678,
@@ -6708,7 +6708,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35076,
+   "t_click": 34364,
    "box": [
     87,
     720,
@@ -6733,7 +6733,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35631,
+   "t_click": 34916,
    "box": [
     272,
     720,
@@ -6758,7 +6758,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36187,
+   "t_click": 35468,
    "box": [
     211,
     763,
@@ -6783,7 +6783,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36742,
+   "t_click": 36019,
    "box": [
     249,
     763,
@@ -6808,7 +6808,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 37652,
+   "t_click": 36925,
    "box": [
     13,
     383,
@@ -6833,7 +6833,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38206,
+   "t_click": 37477,
    "box": [
     206,
     352,
@@ -6854,7 +6854,7 @@
    "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 39116,
+   "t_click": 38382,
    "box": [
     29,
     392,
@@ -6875,7 +6875,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39670,
+   "t_click": 38934,
    "box": [
     13,
     511,
@@ -6900,7 +6900,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40226,
+   "t_click": 39487,
    "box": [
     150,
     549,
@@ -6925,7 +6925,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40782,
+   "t_click": 40040,
    "box": [
     179,
     549,
@@ -6950,7 +6950,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41339,
+   "t_click": 40593,
    "box": [
     213,
     549,
@@ -6975,7 +6975,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41895,
+   "t_click": 41145,
    "box": [
     266,
     549,
@@ -7000,7 +7000,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42450,
+   "t_click": 41697,
    "box": [
     88,
     592,
@@ -7025,7 +7025,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43005,
+   "t_click": 42249,
    "box": [
     199,
     592,
@@ -7050,7 +7050,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43560,
+   "t_click": 42800,
    "box": [
     305,
     592,
@@ -7075,7 +7075,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44116,
+   "t_click": 43353,
    "box": [
     137,
     635,
@@ -7100,7 +7100,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44671,
+   "t_click": 43905,
    "box": [
     181,
     635,
@@ -7125,7 +7125,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45225,
+   "t_click": 44458,
    "box": [
     290,
     635,
@@ -7150,7 +7150,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45780,
+   "t_click": 45010,
    "box": [
     130,
     678,
@@ -7175,7 +7175,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46334,
+   "t_click": 45561,
    "box": [
     169,
     678,
@@ -7200,7 +7200,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46888,
+   "t_click": 46113,
    "box": [
     87,
     720,
@@ -7225,7 +7225,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47443,
+   "t_click": 46665,
    "box": [
     272,
     720,
@@ -7250,7 +7250,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47997,
+   "t_click": 47217,
    "box": [
     211,
     763,
@@ -7275,7 +7275,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48551,
+   "t_click": 47769,
    "box": [
     249,
     763,
@@ -7300,7 +7300,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 49460,
+   "t_click": 48674,
    "box": [
     13,
     383,
@@ -7325,7 +7325,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50014,
+   "t_click": 49224,
    "box": [
     206,
     352,
@@ -7346,7 +7346,7 @@
    "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 50923,
+   "t_click": 50130,
    "box": [
     29,
     392,
@@ -7367,7 +7367,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51477,
+   "t_click": 50680,
    "box": [
     13,
     511,
@@ -7392,7 +7392,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52033,
+   "t_click": 51234,
    "box": [
     150,
     549,
@@ -7417,7 +7417,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52590,
+   "t_click": 51786,
    "box": [
     179,
     549,
@@ -7442,7 +7442,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53146,
+   "t_click": 52338,
    "box": [
     213,
     549,
@@ -7467,7 +7467,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53704,
+   "t_click": 52890,
    "box": [
     266,
     549,
@@ -7492,7 +7492,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54260,
+   "t_click": 53442,
    "box": [
     88,
     592,
@@ -7517,7 +7517,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54816,
+   "t_click": 53994,
    "box": [
     199,
     592,
@@ -7542,7 +7542,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55373,
+   "t_click": 54546,
    "box": [
     305,
     592,
@@ -7567,7 +7567,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55930,
+   "t_click": 55096,
    "box": [
     137,
     635,
@@ -7592,7 +7592,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56486,
+   "t_click": 55648,
    "box": [
     181,
     635,
@@ -7617,7 +7617,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57042,
+   "t_click": 56200,
    "box": [
     290,
     635,
@@ -7642,7 +7642,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57596,
+   "t_click": 56750,
    "box": [
     130,
     678,
@@ -7667,7 +7667,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58151,
+   "t_click": 57302,
    "box": [
     169,
     678,
@@ -7692,7 +7692,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58706,
+   "t_click": 57854,
    "box": [
     87,
     720,
@@ -7717,7 +7717,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59260,
+   "t_click": 58406,
    "box": [
     272,
     720,
@@ -7742,7 +7742,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59814,
+   "t_click": 58957,
    "box": [
     211,
     763,
@@ -7767,7 +7767,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60369,
+   "t_click": 59508,
    "box": [
     249,
     763,
@@ -7792,7 +7792,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 61279,
+   "t_click": 60413,
    "box": [
     13,
     383,
@@ -7817,7 +7817,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61834,
+   "t_click": 60965,
    "box": [
     206,
     352,
@@ -7838,7 +7838,7 @@
    "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 62744,
+   "t_click": 61871,
    "box": [
     29,
     392,
@@ -7859,7 +7859,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63299,
+   "t_click": 62422,
    "box": [
     13,
     511,
@@ -7884,7 +7884,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63856,
+   "t_click": 62974,
    "box": [
     150,
     549,
@@ -7909,7 +7909,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64412,
+   "t_click": 63527,
    "box": [
     179,
     549,
@@ -7934,7 +7934,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64968,
+   "t_click": 64078,
    "box": [
     213,
     549,
@@ -7959,7 +7959,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 65523,
+   "t_click": 64630,
    "box": [
     266,
     549,
@@ -7984,7 +7984,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66077,
+   "t_click": 65182,
    "box": [
     88,
     592,
@@ -8009,7 +8009,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66632,
+   "t_click": 65734,
    "box": [
     199,
     592,
@@ -8034,7 +8034,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67187,
+   "t_click": 66284,
    "box": [
     305,
     592,
@@ -8059,7 +8059,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67742,
+   "t_click": 66836,
    "box": [
     137,
     635,
@@ -8084,7 +8084,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68297,
+   "t_click": 67387,
    "box": [
     181,
     635,
@@ -8109,7 +8109,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68852,
+   "t_click": 67938,
    "box": [
     290,
     635,
@@ -8134,7 +8134,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69407,
+   "t_click": 68491,
    "box": [
     130,
     678,
@@ -8159,7 +8159,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69961,
+   "t_click": 69041,
    "box": [
     169,
     678,
@@ -8184,7 +8184,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70516,
+   "t_click": 69592,
    "box": [
     87,
     720,
@@ -8209,7 +8209,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71071,
+   "t_click": 70149,
    "box": [
     272,
     720,
@@ -8234,7 +8234,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71625,
+   "t_click": 70727,
    "box": [
     211,
     763,
@@ -8259,7 +8259,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 72180,
+   "t_click": 71304,
    "box": [
     249,
     763,
@@ -8284,7 +8284,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 73090,
+   "t_click": 72242,
    "box": [
     13,
     383,
@@ -8309,7 +8309,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 73644,
+   "t_click": 72798,
    "box": [
     206,
     352,
@@ -8518,7 +8518,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1814.1000000000058,
+  "first_gesture_ms": 1773.9000000000233,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

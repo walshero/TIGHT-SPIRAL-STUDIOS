@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-dad-energy.html
 
-build review-dad-energy.html · md5 7206efccbf3122c32f8c305c80d27b3b · crawled 2026-12-14T17:53:19+0000 · viewport 400x840
+build review-dad-energy.html · md5 554e1cd75dfa4869c32e2a15ddeeaad4 · crawled 2026-12-14T18:05:14+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

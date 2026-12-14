@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-how-an-idea-travels.html
 
-build review-how-an-idea-travels.html · md5 db5996949d6e2eeb24a36528028d893b · crawled 2026-12-14T17:51:40+0000 · viewport 400x840
+build review-how-an-idea-travels.html · md5 8e3905da9631b4d84b8555e854df89b5 · crawled 2026-12-14T18:08:50+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

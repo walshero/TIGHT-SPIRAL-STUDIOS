@@ -1,16 +1,20 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+eyes-selftest:   FAIL p18-pinned-link-in-stage.html    expect PASS got HALT
+eyes-selftest:   SELF-TEST FAILED — 1/40 canaries misgraded.
+eyes-selftest:       expected PASS, got HALT
+eyes-selftest:         - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
+eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
 == STUDIO SENSES  ./review-course-river.html
-  SENSES CRAWL  review-course-river.html  md5 b4142cd7947a900d31b8617eab601ea8
+  SENSES CRAWL  review-course-river.html  md5 4e799349759d44fcc228e9179e577d3c
     states 10 · steps 18 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  1/1 screens reached: river
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-course-river/manifest.json
 -- ears
-  STUDIO EARS · LAYER 1  review-course-river.html  md5 b4142cd7947a900d31b8617eab601ea8
+  STUDIO EARS · LAYER 1  review-course-river.html  md5 4e799349759d44fcc228e9179e577d3c
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-course-river.html  md5 b4142cd7947a900d31b8617eab601ea8  (18 taps, 10 states)
+  STUDIO FINGERS · PLAY  review-course-river.html  md5 4e799349759d44fcc228e9179e577d3c  (18 taps, 10 states)
   VERDICT PASS
 -- feel
   FEEL PROBE  review-course-river.html
@@ -22,13 +26,11 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
   PASS ./review-course-river.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
-         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 40px on the X axis. A word outside its box is a word the reader has to chase.
-       ADAPTIVITY — 27 advisory (not a HALT; OS §3.1 selectable profiles):
-         ... +17 more
-    === 1 of 1 at HALT ===
+        expected PASS, got HALT
+          - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
+          - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
 -- personas
-  PERSONAS  review-course-river.html  md5 b4142cd7947a900d31b8617eab601ea8
+  PERSONAS  review-course-river.html  md5 4e799349759d44fcc228e9179e577d3c
     sighted.md 96 lines · ear.md 85 lines · fingers-states.json: 0 under-floor targets across 10 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-course-river; they predict, the founder's play grades)
 exit=1

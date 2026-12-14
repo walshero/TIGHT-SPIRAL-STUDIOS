@@ -1,12 +1,12 @@
 {
  "build": "review-course-river.html",
- "md5": "b4142cd7947a900d31b8617eab601ea8",
- "sha256": "d71813b920813de6451bf691e579f374cde3d44b0ea681d68792a1591cd40b03",
+ "md5": "4e799349759d44fcc228e9179e577d3c",
+ "sha256": "8647d10863f40908f01e444d6d98db33f7cb4c7383bddcd1d3db4a0489597a48",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T17:48:29+0000",
+ "crawled": "2026-12-14T18:05:04+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -5738,7 +5738,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1443,
+   "t_click": 1449,
    "box": [
     24,
     513,
@@ -5759,7 +5759,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2082,
+   "t_click": 2104,
    "box": [
     95,
     76,
@@ -5780,7 +5780,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2698,
+   "t_click": 2754,
    "box": [
     167,
     76,
@@ -5801,7 +5801,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 3314,
+   "t_click": 3385,
    "box": [
     239,
     76,
@@ -5822,7 +5822,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 3930,
+   "t_click": 4018,
    "box": [
     310,
     76,
@@ -5843,7 +5843,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4548,
+   "t_click": 4656,
    "box": [
     24,
     128,
@@ -5864,7 +5864,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5164,
+   "t_click": 5284,
    "box": [
     24,
     76,
@@ -5885,7 +5885,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5778,
+   "t_click": 5916,
    "box": [
     95,
     287,
@@ -5906,7 +5906,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6412,
+   "t_click": 6551,
    "box": [
     167,
     76,
@@ -5927,7 +5927,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7031,
+   "t_click": 7187,
    "box": [
     239,
     76,
@@ -5948,7 +5948,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7586,
+   "t_click": 7744,
    "box": [
     310,
     76,
@@ -5969,7 +5969,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8141,
+   "t_click": 8299,
    "box": [
     24,
     128,
@@ -5990,7 +5990,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8695,
+   "t_click": 8856,
    "box": [
     24,
     76,
@@ -6011,7 +6011,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9250,
+   "t_click": 9412,
    "box": [
     95,
     287,
@@ -6032,7 +6032,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9803,
+   "t_click": 9969,
    "box": [
     167,
     76,
@@ -6053,7 +6053,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10360,
+   "t_click": 10526,
    "box": [
     239,
     76,
@@ -6074,7 +6074,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10914,
+   "t_click": 11081,
    "box": [
     310,
     76,
@@ -6095,7 +6095,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11469,
+   "t_click": 11636,
    "box": [
     24,
     128,
@@ -6318,7 +6318,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1444.7999999999884,
+  "first_gesture_ms": 1451.5999999999767,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

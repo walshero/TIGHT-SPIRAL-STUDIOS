@@ -1,5 +1,5 @@
 {
- "stamp": "build review-choose-your-leader-v7.html \u00b7 md5 d5457da9c52f607eb9f31a8760135287 \u00b7 crawled 2026-12-14T17:48:18+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-choose-your-leader-v7.html \u00b7 md5 d5457da9c52f607eb9f31a8760135287 \u00b7 crawled 2026-12-14T18:04:57+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -86,60 +86,30 @@
   },
   {
    "state": 13,
-   "controls_in_view": 6,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 14,
-   "controls_in_view": 6,
+   "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 15,
-   "controls_in_view": 6,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 16,
-   "controls_in_view": 6,
+   "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 17,
-   "controls_in_view": 6,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 18,
-   "controls_in_view": 11,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 19,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 20,
-   "controls_in_view": 11,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 21,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 22,
    "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": []
@@ -166,12 +136,7 @@
   "The shift Ask for the hours you need": 20,
   "The back room Touch the thing you were f": 21,
   "The shelf Get this week's groceries": 22,
-  "Back to the set": 24,
-  "The bulletin": 25,
-  "The wall map": 26,
-  "The clock": 27,
-  "The radio": 28,
-  "Mostly": 41,
-  "Fully": 42
+  "Mostly": 32,
+  "Fully": 33
  }
 }

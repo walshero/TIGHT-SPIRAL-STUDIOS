@@ -1,16 +1,16 @@
 {
  "build": "./review-cliche-line.html",
- "taps": 5,
- "answered": 5,
+ "taps": 4,
+ "answered": 4,
  "median_first_ms": 60,
- "frames": 344,
+ "frames": 400,
  "p50_ms": 16.7,
  "p95_ms": 16.7,
  "longest_task_ms": 0,
  "halts": [],
  "warns": [
   "COVERED canvas#game \"\" sits under div#startScreen.screen in this state, so a tap cannot reach it",
-  "F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)"
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
  ],
  "rows": [
   {
@@ -29,17 +29,11 @@
    "control": "button",
    "label": "\u25b6",
    "first_ms": 60,
-   "ambient": 0.0001
-  },
-  {
-   "control": "button",
-   "label": "FIRE",
-   "first_ms": 60,
    "ambient": 0.0002
   },
   {
    "control": "button",
-   "label": "\u00d7",
+   "label": "FIRE",
    "first_ms": 60,
    "ambient": 0.0002
   }

@@ -1,8 +1,12 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+eyes-selftest:   FAIL p18-pinned-link-in-stage.html    expect PASS got HALT
+eyes-selftest:   SELF-TEST FAILED — 1/40 canaries misgraded.
+eyes-selftest:       expected PASS, got HALT
+eyes-selftest:         - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
+eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
 == STUDIO SENSES  ./review-choose-your-leader-v7.html
   SENSES CRAWL  review-choose-your-leader-v7.html  md5 d5457da9c52f607eb9f31a8760135287
-    states 23 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    states 18 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage SHALLOW  6/8 screens reached: s-entry, s-room, s-address, s-record, s-drop, s-walk  (never reached: s-shift, s-arc)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-choose-your-leader-v7/manifest.json
 -- ears
@@ -10,7 +14,7 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-choose-your-leader-v7.html  md5 d5457da9c52f607eb9f31a8760135287  (120 taps, 23 states)
+  STUDIO FINGERS · PLAY  review-choose-your-leader-v7.html  md5 d5457da9c52f607eb9f31a8760135287  (120 taps, 18 states)
   HALT  P2 path in view: 'The room goes quiet. Listen.' (s-room -> s-address) needed a scroll
   HALT  P2 path in view: 'Not much' (s-address -> s-record) needed a scroll
   HALT  P2 path in view: 'Some' (s-record -> s-drop) needed a scroll
@@ -19,15 +23,17 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
 -- feel
   FEEL PROBE  review-choose-your-leader-v7.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 234  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 226  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./review-choose-your-leader-v7.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-    === 0 of 1 at HALT ===
+        expected PASS, got HALT
+          - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
+          - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
 -- personas
   PERSONAS  review-choose-your-leader-v7.html  md5 d5457da9c52f607eb9f31a8760135287
-    sighted.md 289 lines · ear.md 253 lines · fingers-states.json: 0 under-floor targets across 23 states
+    sighted.md 254 lines · ear.md 228 lines · fingers-states.json: 0 under-floor targets across 18 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-choose-your-leader-v7; they predict, the founder's play grades)
 exit=1
