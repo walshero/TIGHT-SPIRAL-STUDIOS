@@ -214,5 +214,17 @@
   "expect": "HALT",
   "code": "CONTRAST",
   "why": "Twin of p16 with dark title ink. Measuring only the title's own words must still catch low contrast."
+ },
+ {
+  "file": "p17-svg-halo-word.html",
+  "expect": "PASS",
+  "code": null,
+  "why": "A thick stroke painted under SVG letters is their ground (Kireji Pond splash word, 2026-12-14)."
+ },
+ {
+  "file": "t21-svg-thin-outline-word.html",
+  "expect": "HALT",
+  "code": "CONTRAST",
+  "why": "Twin of p17 with a 1px outline: not a halo, so red on dark green must still HALT."
  }
 ]

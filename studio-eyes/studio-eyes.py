@@ -416,8 +416,17 @@ PROBE = r"""
     // glyph blanker never touched it, so the sampler saw its own red glyphs: 1.1:1.
     const isSvgText = !!el.closest('svg') && el instanceof SVGElement;
     const svgFill = isSvgText && /^rgba?\(/.test(cs.fill || '') ? cs.fill : null;
+    // 2026-12-14: a thick stroke painted UNDER the fill (paint-order: stroke) is a halo:
+    // it is the ground the reader sees right behind the letters. Kireji Pond's red
+    // splash word wears a 5px cream halo over the painted pond and read 2.9:1 against
+    // the pond, though every glyph sits on cream.
+    const haloW = parseFloat(cs.strokeWidth) || 0;
+    const halo = isSvgText && /^rgba?\(/.test(cs.stroke || '') && haloW >= 3 &&
+                 /^stroke/.test(cs.paintOrder || '') && (parseFloat(cs.strokeOpacity) || 1) >= 0.9
+                 ? cs.stroke : null;
     out.texts.push({
       svg: isSvgText,
+      halo: halo,
       closed: !!(el.closest('details:not([open])') && !el.closest('summary')),
       text: t.slice(0,40),
       sel: chain[0].sel,
@@ -779,6 +788,15 @@ def audit_page(page, path, mode_label):
 
         if t.get('closed'):
             continue  # inside a closed <details>: not painted, nothing to read yet
+
+        halo = parse_rgb(t['halo']) if t.get('halo') else None
+        if halo:  # the letters sit on their own painted-under stroke
+            hg = flatten(halo, ground) if len(halo) > 3 else halo
+            r = ratio(flatten(fg, hg), hg)
+            if r < floor:
+                halts.append(f"CONTRAST [{mode_label}] {t['sel']} \"{t['text'][:24]}\" "
+                             f"= {r:.1f}:1 on its own halo (floor {floor})")
+            continue
 
         if gimg:  # text sits on an image/gradient -> MEASURE THE PIXELS
             got = seen_ground(page, t['_i'])

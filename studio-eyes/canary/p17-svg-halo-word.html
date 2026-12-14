@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head>
+<!-- FALSE-POSITIVE TRAP (2026-12-14), cut from Kireji Pond. A red splash word in an SVG
+     scene wears a thick cream stroke painted UNDER its fill (paint-order: stroke), so
+     every glyph sits on cream (about 6:1) even though the painting behind is dark green.
+     The sampler blanked the stroke with the glyphs and read red on green: 2.9:1, HALT.
+     Must PASS. Its twin t21 (a thin outline, no real halo) must HALT. -->
+<meta name="tsp:surface" content="fixture">
+<style>
+html,body{margin:0;background:#10140a;color:#f5eedb;font-family:system-ui}
+p{padding:16px;font-size:18px}
+#word{font-family:Georgia,serif;font-weight:800;font-size:34px;fill:#B23A2A;stroke:#F5EEDB;stroke-width:5px;paint-order:stroke}
+</style></head><body>
+<p>The frog jumps.</p>
+<svg viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#2F3A18"/>
+  <text id="word" x="200" y="120" text-anchor="middle"><tspan x="200" dy="0">ぽ</tspan><tspan x="200" dy="40">ちゃん</tspan></text>
+</svg>
+</body></html>
