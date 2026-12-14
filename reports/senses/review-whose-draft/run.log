@@ -6,22 +6,22 @@ feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./review-whose-draft.html
-  SENSES CRAWL  review-whose-draft.html  md5 950de5a7ed0b433ede9b3da5efdd6c12
+  SENSES CRAWL  review-whose-draft.html  md5 b87549671dc03fc4feb9975e9655908d
     states 18 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-whose-draft/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  review-whose-draft.html  md5 950de5a7ed0b433ede9b3da5efdd6c12
+  STUDIO EARS · LAYER 1  review-whose-draft.html  md5 b87549671dc03fc4feb9975e9655908d
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-whose-draft.html  md5 950de5a7ed0b433ede9b3da5efdd6c12  (120 taps, 18 states)
+  STUDIO FINGERS · PLAY  review-whose-draft.html  md5 b87549671dc03fc4feb9975e9655908d  (120 taps, 18 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-whose-draft.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 569  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 573  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -39,11 +39,9 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
   PASS ./review-whose-draft.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
-         TOKEN_ROLE --brass-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-whose-draft.html  md5 950de5a7ed0b433ede9b3da5efdd6c12
+  PERSONAS  review-whose-draft.html  md5 b87549671dc03fc4feb9975e9655908d
     sighted.md 254 lines · ear.md 227 lines · fingers-states.json: 0 under-floor targets across 18 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-whose-draft; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-whose-draft; they predict, the founder's play grades)
+exit=0

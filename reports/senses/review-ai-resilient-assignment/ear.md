@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-ai-resilient-assignment.html
 
-build review-ai-resilient-assignment.html · md5 a8d9c267df14015c6c2e08ade75023fc · crawled 2026-12-14T23:33:57+0000 · viewport 400x840
+build review-ai-resilient-assignment.html · md5 e81dd8c38922408908902b98213ff481 · crawled 2026-12-14T23:42:03+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

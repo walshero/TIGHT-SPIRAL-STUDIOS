@@ -6,22 +6,22 @@ feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./review-score-the-room.html
-  SENSES CRAWL  review-score-the-room.html  md5 c044504cb048f0e466f4f510863dbebb
+  SENSES CRAWL  review-score-the-room.html  md5 b6395e765ddf785654945cc812885f6a
     states 11 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-score-the-room/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  review-score-the-room.html  md5 c044504cb048f0e466f4f510863dbebb
+  STUDIO EARS · LAYER 1  review-score-the-room.html  md5 b6395e765ddf785654945cc812885f6a
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-score-the-room.html  md5 c044504cb048f0e466f4f510863dbebb  (120 taps, 11 states)
+  STUDIO FINGERS · PLAY  review-score-the-room.html  md5 b6395e765ddf785654945cc812885f6a  (120 taps, 11 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-score-the-room.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 668  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 660  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -42,11 +42,9 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
   PASS ./review-score-the-room.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
-         TOKEN_ROLE --brass-fill is BOTH text and decoration. Light may be dim; text may not. Split it.
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-score-the-room.html  md5 c044504cb048f0e466f4f510863dbebb
+  PERSONAS  review-score-the-room.html  md5 b6395e765ddf785654945cc812885f6a
     sighted.md 205 lines · ear.md 192 lines · fingers-states.json: 0 under-floor targets across 11 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-score-the-room; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-score-the-room; they predict, the founder's play grades)
+exit=0

@@ -6,31 +6,32 @@ feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./review-ai-resilient-assignment.html
-  SENSES CRAWL  review-ai-resilient-assignment.html  md5 a8d9c267df14015c6c2e08ade75023fc
+  SENSES CRAWL  review-ai-resilient-assignment.html  md5 e81dd8c38922408908902b98213ff481
     states 14 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-ai-resilient-assignment/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  review-ai-resilient-assignment.html  md5 a8d9c267df14015c6c2e08ade75023fc
+  STUDIO EARS · LAYER 1  review-ai-resilient-assignment.html  md5 e81dd8c38922408908902b98213ff481
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-ai-resilient-assignment.html  md5 a8d9c267df14015c6c2e08ade75023fc  (120 taps, 14 states)
+  STUDIO FINGERS · PLAY  review-ai-resilient-assignment.html  md5 e81dd8c38922408908902b98213ff481  (120 taps, 14 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-ai-resilient-assignment.html
     taps 26  answered 26  median first answer ~60 ms
-    frames 782  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 808  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./review-ai-resilient-assignment.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       ADAPTIVITY — 9 advisory (not a HALT; OS §3.1 selectable profiles):
+       ADAPTIVITY — 12 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +2 more
     === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-ai-resilient-assignment.html  md5 a8d9c267df14015c6c2e08ade75023fc
+  PERSONAS  review-ai-resilient-assignment.html  md5 e81dd8c38922408908902b98213ff481
     sighted.md 226 lines · ear.md 207 lines · fingers-states.json: 0 under-floor targets across 14 states
 == SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-ai-resilient-assignment; they predict, the founder's play grades)
 exit=0

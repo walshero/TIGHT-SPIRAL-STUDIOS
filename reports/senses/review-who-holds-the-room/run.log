@@ -6,22 +6,22 @@ feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./review-who-holds-the-room.html
-  SENSES CRAWL  review-who-holds-the-room.html  md5 6c21a44a5b8a3d122220c3710d031d44
+  SENSES CRAWL  review-who-holds-the-room.html  md5 d18be70c9079232164df43fea8675bc3
     states 23 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-who-holds-the-room/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  review-who-holds-the-room.html  md5 6c21a44a5b8a3d122220c3710d031d44
+  STUDIO EARS · LAYER 1  review-who-holds-the-room.html  md5 d18be70c9079232164df43fea8675bc3
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-who-holds-the-room.html  md5 6c21a44a5b8a3d122220c3710d031d44  (120 taps, 23 states)
+  STUDIO FINGERS · PLAY  review-who-holds-the-room.html  md5 d18be70c9079232164df43fea8675bc3  (120 taps, 23 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-who-holds-the-room.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 731  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 731  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -45,13 +45,9 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
   PASS ./review-who-holds-the-room.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 3 defect(s):
-         TOKEN_ROLE --brass-fill is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --brass-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --live-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-who-holds-the-room.html  md5 6c21a44a5b8a3d122220c3710d031d44
+  PERSONAS  review-who-holds-the-room.html  md5 d18be70c9079232164df43fea8675bc3
     sighted.md 289 lines · ear.md 252 lines · fingers-states.json: 0 under-floor targets across 23 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-who-holds-the-room; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-who-holds-the-room; they predict, the founder's play grades)
+exit=0
