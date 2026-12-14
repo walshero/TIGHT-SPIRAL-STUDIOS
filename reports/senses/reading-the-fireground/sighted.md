@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — reading-the-fireground.html
 
-build reading-the-fireground.html · md5 39a6ab845850fc415d34fb4fe476296f · crawled 2026-12-14T17:17:22+0000 · viewport 400x840
+build reading-the-fireground.html · md5 4e365216fb8e56ba16dee10af7d00d37 · crawled 2026-12-14T18:49:44+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -77,7 +77,7 @@ visible text (first 600 chars):
 ## State 10  (reached by: step 10: Commit and meet the record)
 screenshot: states/10.png
 headings: ['WHAT YOU CAN SEE RIGHT NOW', 'How sure are you?', 'What the moment actually held', 'Reviewer note (optional)']
-controls in view: ['The studio', 'The cabinet']
+controls in view: ['The studio', 'The cabinet', 'Very sure']
 visible text (first 600 chars):
 > Skip to content / Studio / Cabinet / LAB /  / Last updated December 14, 2026 / · v13 d701f4e /  / Decision 1 of 3 /  / Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move? /  / WHAT YOU CAN SEE RIGHT NOW / The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT / A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT / Live voices are audible in the debris close to that wall.HISTORICAL-FACT / Secondary-collapse probability for a leaning unsupported wall over the work area:PEND
 
@@ -182,7 +182,7 @@ visible text (first 600 chars):
 ## State 25  (reached by: step 29: Commit and meet the record)
 screenshot: states/25.png
 headings: ['WHAT YOU CAN SEE RIGHT NOW', 'How sure are you?', 'What the moment actually held', 'Reviewer note (optional)']
-controls in view: ['The studio', 'The cabinet']
+controls in view: ['The studio', 'The cabinet', 'Very sure']
 visible text (first 600 chars):
 > Skip to content / Studio / Cabinet / LAB /  / Last updated December 14, 2026 / · v13 d701f4e /  / Decision 2 of 3 /  / You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now? /  / WHAT YOU CAN SEE RIGHT NOW / A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT / The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT / Shoring the void before entry requires cutting and placin
 
@@ -280,7 +280,7 @@ visible text (first 600 chars):
 ## State 39  (reached by: step 47: Commit and meet the record)
 screenshot: states/39.png
 headings: ['WHAT YOU CAN SEE RIGHT NOW', 'How sure are you?', 'What the moment actually held', 'Reviewer note (optional)']
-controls in view: ['The studio', 'The cabinet']
+controls in view: ['The studio', 'The cabinet', 'Very sure']
 visible text (first 600 chars):
 > Skip to content / Studio / Cabinet / LAB /  / Last updated December 14, 2026 / · v13 d701f4e /  / Decision 3 of 3 /  / Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do? /  / WHAT YOU CAN SEE RIGHT NOW / Multiple crews are now working the pile independently.HISTORICAL-FACT / There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT / INSARAG worksite-marking and coordination methodology exists 
 

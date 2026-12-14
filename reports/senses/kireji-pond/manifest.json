@@ -1,21 +1,58 @@
 {
  "build": "kireji-pond.html",
- "md5": "e7897fa24ae3649ff93cb296931cea6e",
- "sha256": "3dc7d3493d8c90239ea626f0e48604d4bfc31a92e84cf1a550b0f3d1e38ee0c1",
+ "md5": "d834123a1797b70442fff6185e55c55c",
+ "sha256": "1d5f0f820f6249a9813cfe8d339883aa29918b6a8cbfd52f1e851ba2c6229179",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-09-26T11:54:10-0400",
- "tool": "senses-crawl.py v1",
+ "crawled": "2026-12-14T18:49:11+0000",
+ "tool": "senses-crawl.py v2.1",
  "states": [
   {
    "n": 0,
-   "sig": "6c3329c60d6b",
+   "sig": "04a769153f67",
    "reached_by": "cold load",
    "png": "states/00.png",
    "aria": "states/00.aria.txt",
+   "screen": "",
    "controls": [
+    {
+     "name": "Mode: Day. Tap for Night.",
+     "visible": "",
+     "tag": "button",
+     "id": "lite",
+     "cls": "litebtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
+     "tag": "button",
+     "id": "hfOpen",
+     "cls": "hfbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
     {
      "name": "Tap for sound",
      "visible": "Tap for sound",
@@ -24,6 +61,8 @@
      "cls": "sndbtn ask",
      "pressed": "true",
      "href": "",
+     "chrome": false,
+     "scrollable": false,
      "x": 31,
      "y": 31,
      "w": 36,
@@ -40,11 +79,13 @@
      "cls": "primary",
      "pressed": null,
      "href": "",
-     "x": 238,
-     "y": 621,
-     "w": 88,
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 619,
+     "w": 120,
      "h": 55,
-     "hw": 88,
+     "hw": 120,
      "hh": 55,
      "inView": true
     },
@@ -56,18 +97,20 @@
      "cls": "tskip",
      "pressed": null,
      "href": "",
+     "chrome": false,
+     "scrollable": false,
      "x": 101,
-     "y": 686,
+     "y": 684,
      "w": 182,
-     "h": 39,
+     "h": 44,
      "hw": 182,
-     "hh": 39,
+     "hh": 44,
      "inView": true
     }
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\nTap for sound\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nMATSUO BASH\u014c \u00b7 1686\n\nBefore the leap, stillness.\n\n\u53e4\u6c60\u3084\n\u86d9\u98db\u3073\u8fbc\u3080\n\u6c34\u306e\u97f3\n\nfuru ike ya\nkawazu tobikomu\nmizu no oto\n\nold pond \u2014 ya\na frog jumps in\nwater's sound\n\n1 of 4\n\nNext\nSkip to the stream",
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nTap for sound\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nMATSUO BASH\u014c \u00b7 1686\n\nBefore the leap, stillness.\n\n\u53e4\u6c60\u3084\n\u86d9\u98db\u3073\u8fbc\u3080\n\u6c34\u306e\u97f3\n\nfuru ike ya\nkawazu tobikomu\nmizu no oto\n\nold pond \u2014 ya\na frog jumps in\nwater's sound\n\n1 of 4\n\nNext\nSkip to the stream",
    "headings": [
-    "Kireji Pond",
+    "Kireji Pond v5.18 In build",
     "Before the leap, stillness.",
     "",
     "",
@@ -76,11 +119,48 @@
   },
   {
    "n": 1,
-   "sig": "38ab2a08563b",
-   "reached_by": "step 0: Next",
+   "sig": "ff35be376d63",
+   "reached_by": "step 0: Mode: Day. Tap for Night.",
    "png": "states/01.png",
    "aria": "states/01.aria.txt",
+   "screen": "",
    "controls": [
+    {
+     "name": "Mode: Night. Tap for Sharp, high contrast.",
+     "visible": "",
+     "tag": "button",
+     "id": "lite",
+     "cls": "litebtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
+     "tag": "button",
+     "id": "hfOpen",
+     "cls": "hfbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
     {
      "name": "Sound on",
      "visible": "Sound on",
@@ -89,6 +169,8 @@
      "cls": "sndbtn",
      "pressed": "true",
      "href": "",
+     "chrome": false,
+     "scrollable": false,
      "x": 31,
      "y": 31,
      "w": 36,
@@ -105,11 +187,13 @@
      "cls": "primary",
      "pressed": null,
      "href": "",
-     "x": 238,
-     "y": 621,
-     "w": 88,
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 619,
+     "w": 120,
      "h": 55,
-     "hw": 88,
+     "hw": 120,
      "hh": 55,
      "inView": true
     },
@@ -121,18 +205,20 @@
      "cls": "tskip",
      "pressed": null,
      "href": "",
+     "chrome": false,
+     "scrollable": false,
      "x": 101,
-     "y": 686,
+     "y": 684,
      "w": 182,
-     "h": 39,
+     "h": 44,
      "hw": 182,
-     "hh": 39,
+     "hh": 44,
      "inView": true
     }
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nMATSUO BASH\u014c \u00b7 1686\n\nBefore the leap, stillness.\n\n\u53e4\u6c60\u3084\n\u86d9\u98db\u3073\u8fbc\u3080\n\u6c34\u306e\u97f3\n\nfuru ike ya\nkawazu tobikomu\nmizu no oto\n\nold pond \u2014 ya\na frog jumps in\nwater's sound\n\n1 of 4\n\nNext\nSkip to the stream",
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nMATSUO BASH\u014c \u00b7 1686\n\nBefore the leap, stillness.\n\n\u53e4\u6c60\u3084\n\u86d9\u98db\u3073\u8fbc\u3080\n\u6c34\u306e\u97f3\n\nfuru ike ya\nkawazu tobikomu\nmizu no oto\n\nold pond \u2014 ya\na frog jumps in\nwater's sound\n\n1 of 4\n\nNext\nSkip to the stream",
    "headings": [
-    "Kireji Pond",
+    "Kireji Pond v5.18 In build",
     "Before the leap, stillness.",
     "",
     "",
@@ -141,89 +227,46 @@
   },
   {
    "n": 2,
-   "sig": "c8a46d860b5c",
-   "reached_by": "step 1: Skip to the stream",
+   "sig": "5645c11d6cf1",
+   "reached_by": "step 1: Mode: Night. Tap for Sharp, high contrast.",
    "png": "states/02.png",
    "aria": "states/02.aria.txt",
+   "screen": "",
    "controls": [
     {
-     "name": "swallows stitch the river\u2019s edge, 7 syllables. Tap to catch ",
-     "visible": "swallows stitch the river\u2019s edge",
+     "name": "Mode: Sharp, high contrast. Tap for Day.",
+     "visible": "",
      "tag": "button",
-     "id": "",
-     "cls": "in",
+     "id": "lite",
+     "cls": "litebtn",
      "pressed": null,
      "href": "",
-     "x": 89,
-     "y": 63,
-     "w": 109,
-     "h": 22,
-     "hw": 109,
-     "hh": 22,
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
      "inView": true
     },
     {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
      "tag": "button",
-     "id": "",
-     "cls": "in",
+     "id": "hfOpen",
+     "cls": "hfbtn",
      "pressed": null,
      "href": "",
-     "x": 51,
-     "y": 72,
-     "w": 167,
-     "h": 37,
-     "hw": 167,
-     "hh": 37,
-     "inView": true
-    },
-    {
-     "name": "a picture-perfect morning, 7 syllables. Tap to catch or smas",
-     "visible": "a picture-perfect morning",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 48,
-     "y": 87,
-     "w": 223,
-     "h": 48,
-     "hw": 223,
-     "hh": 48,
-     "inView": true
-    },
-    {
-     "name": "a sparrow \u2014 and gone, 5 syllables. Tap to catch or smash.",
-     "visible": "a sparrow \u2014 and gone",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 36,
-     "y": 148,
-     "w": 199,
-     "h": 51,
-     "hw": 199,
-     "hh": 51,
-     "inView": true
-    },
-    {
-     "name": "plum blossoms, still wet, 5 syllables. Tap to catch or smash",
-     "visible": "plum blossoms, still wet",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 211,
-     "w": 206,
-     "h": 49,
-     "hw": 206,
-     "hh": 49,
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
      "inView": true
     },
     {
@@ -234,6 +277,8 @@
      "cls": "sndbtn",
      "pressed": "true",
      "href": "",
+     "chrome": false,
+     "scrollable": false,
      "x": 31,
      "y": 31,
      "w": 36,
@@ -243,145 +288,93 @@
      "inView": true
     },
     {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
+     "name": "Next",
+     "visible": "Next",
      "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
+     "id": "tNext",
+     "cls": "primary",
+     "pressed": null,
      "href": "",
-     "x": 31,
-     "y": 784,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 619,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
      "inView": true
     },
     {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
      "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
+     "id": "tSkip",
+     "cls": "tskip",
+     "pressed": null,
      "href": "",
-     "x": 204,
-     "y": 784,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 684,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
      "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 868,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
     }
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\nswallows stitch the river\u2019s edge\ngreen shoots through the ash\na picture-perfect morning\na sparrow \u2014 and gone\nplum blossoms, still wet\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 3 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nSpring. Tap a phrase to stop it: Catch it, Smash it as a clich\u00e9, or Let it go.\n\nPause streamP\nShow turn marks\nStill water",
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nMATSUO BASH\u014c \u00b7 1686\n\nBefore the leap, stillness.\n\n\u53e4\u6c60\u3084\n\u86d9\u98db\u3073\u8fbc\u3080\n\u6c34\u306e\u97f3\n\nfuru ike ya\nkawazu tobikomu\nmizu no oto\n\nold pond \u2014 ya\na frog jumps in\nwater's sound\n\n1 of 4\n\nNext\nSkip to the stream",
    "headings": [
-    "Kireji Pond",
-    "Catch a poem"
+    "Kireji Pond v5.18 In build",
+    "Before the leap, stillness.",
+    "",
+    "",
+    ""
    ]
   },
   {
    "n": 3,
-   "sig": "594ea913214a",
-   "reached_by": "step 2: swallows stitch the river\u2019s edge, 7 syllables. Tap to catch ",
+   "sig": "277c91778ff4",
+   "reached_by": "step 2: Mode: Sharp, high contrast. Tap for Day.",
    "png": "states/03.png",
    "aria": "states/03.aria.txt",
+   "screen": "",
    "controls": [
     {
-     "name": "swallows stitch the river\u2019s edge, 7 syllables. Tap to catch ",
-     "visible": "swallows stitch the river\u2019s edge",
+     "name": "Mode: Day. Tap for Night.",
+     "visible": "",
      "tag": "button",
-     "id": "",
-     "cls": "in",
+     "id": "lite",
+     "cls": "litebtn",
      "pressed": null,
      "href": "",
-     "x": 27,
-     "y": 50,
-     "w": 262,
-     "h": 52,
-     "hw": 262,
-     "hh": 52,
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
      "inView": true
     },
     {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
      "tag": "button",
-     "id": "",
-     "cls": "in",
+     "id": "hfOpen",
+     "cls": "hfbtn",
      "pressed": null,
      "href": "",
-     "x": 29,
-     "y": 77,
-     "w": 204,
-     "h": 45,
-     "hw": 204,
-     "hh": 45,
-     "inView": true
-    },
-    {
-     "name": "a picture-perfect morning, 7 syllables. Tap to catch or smas",
-     "visible": "a picture-perfect morning",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 48,
-     "y": 105,
-     "w": 223,
-     "h": 48,
-     "hw": 223,
-     "hh": 48,
-     "inView": true
-    },
-    {
-     "name": "a sparrow \u2014 and gone, 5 syllables. Tap to catch or smash.",
-     "visible": "a sparrow \u2014 and gone",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 36,
-     "y": 165,
-     "w": 199,
-     "h": 51,
-     "hw": 199,
-     "hh": 51,
-     "inView": true
-    },
-    {
-     "name": "plum blossoms, still wet, 5 syllables. Tap to catch or smash",
-     "visible": "plum blossoms, still wet",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 229,
-     "w": 206,
-     "h": 49,
-     "hw": 206,
-     "hh": 49,
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
      "inView": true
     },
     {
@@ -392,6 +385,8 @@
      "cls": "sndbtn",
      "pressed": "true",
      "href": "",
+     "chrome": false,
+     "scrollable": false,
      "x": 31,
      "y": 31,
      "w": 36,
@@ -401,161 +396,93 @@
      "inView": true
     },
     {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
+     "name": "Next",
+     "visible": "Next",
      "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 784,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 784,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 868,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    },
-    {
-     "name": "Catch line",
-     "visible": "Catch line",
-     "tag": "button",
-     "id": "",
-     "cls": "c-catch",
+     "id": "tNext",
+     "cls": "primary",
      "pressed": null,
      "href": "",
-     "x": 12,
-     "y": 98,
-     "w": 129,
-     "h": 47,
-     "hw": 129,
-     "hh": 47,
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 619,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
      "inView": true
     },
     {
-     "name": "Smash clich\u00e9",
-     "visible": "Smash clich\u00e9",
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
      "tag": "button",
-     "id": "",
-     "cls": "c-smash",
+     "id": "tSkip",
+     "cls": "tskip",
      "pressed": null,
      "href": "",
-     "x": 147,
-     "y": 98,
-     "w": 160,
-     "h": 47,
-     "hw": 160,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Let it go",
-     "visible": "Let it go",
-     "tag": "button",
-     "id": "",
-     "cls": "c-go",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 151,
-     "w": 113,
-     "h": 47,
-     "hw": 113,
-     "hh": 47,
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 684,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
      "inView": true
     }
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\nswallows stitch the river\u2019s edge\ngreen shoots through the ash\na picture-perfect morning\na sparrow \u2014 and gone\nplum blossoms, still wet\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 3 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nSpring. Tap a phrase to stop it: Catch it, Smash it as a clich\u00e9, or Let it go.\n\nPause streamP\nShow turn marks\nStill water\nCatch line\nSmash clich\u00e9\nLet it go",
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nMATSUO BASH\u014c \u00b7 1686\n\nBefore the leap, stillness.\n\n\u53e4\u6c60\u3084\n\u86d9\u98db\u3073\u8fbc\u3080\n\u6c34\u306e\u97f3\n\nfuru ike ya\nkawazu tobikomu\nmizu no oto\n\nold pond \u2014 ya\na frog jumps in\nwater's sound\n\n1 of 4\n\nNext\nSkip to the stream",
    "headings": [
-    "Kireji Pond",
-    "Catch a poem"
+    "Kireji Pond v5.18 In build",
+    "Before the leap, stillness.",
+    "",
+    "",
+    ""
    ]
   },
   {
    "n": 4,
-   "sig": "562b5a70c41a",
-   "reached_by": "step 3: green shoots through the ash, 5 syllables. Tap to catch or s",
+   "sig": "66c6c4bf999c",
+   "reached_by": "step 3: Haiku fridge: 0 of 12 collected",
    "png": "states/04.png",
    "aria": "states/04.aria.txt",
+   "screen": "",
    "controls": [
     {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
+     "name": "Mode: Day. Tap for Night.",
+     "visible": "",
      "tag": "button",
-     "id": "",
-     "cls": "in",
+     "id": "lite",
+     "cls": "litebtn",
      "pressed": null,
      "href": "",
-     "x": 26,
-     "y": 82,
-     "w": 244,
-     "h": 54,
-     "hw": 244,
-     "hh": 54,
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
      "inView": true
     },
     {
-     "name": "a picture-perfect morning, 7 syllables. Tap to catch or smas",
-     "visible": "a picture-perfect morning",
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
      "tag": "button",
-     "id": "",
-     "cls": "in",
+     "id": "hfOpen",
+     "cls": "hfbtn",
      "pressed": null,
      "href": "",
-     "x": 49,
-     "y": 121,
-     "w": 223,
-     "h": 48,
-     "hw": 223,
-     "hh": 48,
-     "inView": true
-    },
-    {
-     "name": "a sparrow \u2014 and gone, 5 syllables. Tap to catch or smash.",
-     "visible": "a sparrow \u2014 and gone",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 37,
-     "y": 181,
-     "w": 199,
-     "h": 51,
-     "hw": 199,
-     "hh": 51,
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
      "inView": true
     },
     {
@@ -566,6 +493,8 @@
      "cls": "sndbtn",
      "pressed": "true",
      "href": "",
+     "chrome": false,
+     "scrollable": false,
      "x": 31,
      "y": 31,
      "w": 36,
@@ -575,129 +504,112 @@
      "inView": true
     },
     {
-     "name": "Remove",
-     "visible": "Remove",
+     "name": "Next",
+     "visible": "Next",
      "tag": "button",
-     "id": "",
-     "cls": "rm",
+     "id": "tNext",
+     "cls": "primary",
      "pressed": null,
      "href": "",
-     "x": 71,
-     "y": 613,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 619,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
      "inView": true
     },
     {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
      "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
+     "id": "tSkip",
+     "cls": "tskip",
+     "pressed": null,
      "href": "",
-     "x": 31,
-     "y": 798,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 684,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
      "inView": true
     },
     {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
+     "name": "Close",
+     "visible": "Close",
      "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
+     "id": "hfClose",
+     "cls": "hfclose",
+     "pressed": null,
      "href": "",
-     "x": 204,
-     "y": 798,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
+     "chrome": false,
+     "scrollable": false,
+     "x": 282,
+     "y": 36,
+     "w": 87,
+     "h": 44,
+     "hw": 87,
+     "hh": 44,
      "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 882,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
     }
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\ngreen shoots through the ash\na picture-perfect morning\na sparrow \u2014 and gone\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 3 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nswallows stitch the river\u2019s edge\nRemove\n5\nLine 3 \u00b7 five syllables\n\nCaught: \u201cswallows stitch the river\u2019s edge.\u201d\n\nPause streamP\nShow turn marks\nStill water",
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nMATSUO BASH\u014c \u00b7 1686\n\nBefore the leap, stillness.\n\n\u53e4\u6c60\u3084\n\u86d9\u98db\u3073\u8fbc\u3080\n\u6c34\u306e\u97f3\n\nfuru ike ya\nkawazu tobikomu\nmizu no oto\n\nold pond \u2014 ya\na frog jumps in\nwater's sound\n\n1 of 4\n\nNext\nSkip to the stream\nThe haiku fridge\n0 of 12 collected\nClose\n\nRebuild a haiku from Clich\u00e9 Creek in its poet\u2019s order and it goes up here.\n\nHaiku 1: not yet\n\nHaiku 2: not yet\n\nHaiku 3: not yet\n\nHaiku 4: not yet\n\nHaiku 5: not yet\n\nHaiku 6: not yet\n\nHaiku 7: not yet\n\nHaiku 8: not yet\n\nHaiku 9: not yet\n\nHaiku 10: not yet\n\nHaiku 11: not yet\n\nHaiku 12: not yet",
    "headings": [
-    "Kireji Pond",
-    "Catch a poem"
+    "Kireji Pond v5.18 In build",
+    "Before the leap, stillness.",
+    "",
+    "",
+    "",
+    "The haiku fridge\n0 of 12 collected"
    ]
   },
   {
    "n": 5,
-   "sig": "a1e1f6c5f4b3",
-   "reached_by": "step 4: a picture-perfect morning, 7 syllables. Tap to catch or smas",
+   "sig": "0ea5c917bf09",
+   "reached_by": "step 5: Next",
    "png": "states/05.png",
    "aria": "states/05.aria.txt",
+   "screen": "",
    "controls": [
     {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
+     "name": "Mode: Day. Tap for Night.",
+     "visible": "",
      "tag": "button",
-     "id": "",
-     "cls": "in",
+     "id": "lite",
+     "cls": "litebtn",
      "pressed": null,
      "href": "",
-     "x": 26,
-     "y": 98,
-     "w": 246,
-     "h": 54,
-     "hw": 246,
-     "hh": 54,
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
      "inView": true
     },
     {
-     "name": "a picture-perfect morning, 7 syllables. Tap to catch or smas",
-     "visible": "a picture-perfect morning",
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
      "tag": "button",
-     "id": "",
-     "cls": "in",
+     "id": "hfOpen",
+     "cls": "hfbtn",
      "pressed": null,
      "href": "",
-     "x": 49,
-     "y": 126,
-     "w": 223,
-     "h": 48,
-     "hw": 223,
-     "hh": 48,
-     "inView": true
-    },
-    {
-     "name": "a sparrow \u2014 and gone, 5 syllables. Tap to catch or smash.",
-     "visible": "a sparrow \u2014 and gone",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 37,
-     "y": 197,
-     "w": 199,
-     "h": 51,
-     "hw": 199,
-     "hh": 51,
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
      "inView": true
     },
     {
@@ -708,6 +620,8 @@
      "cls": "sndbtn",
      "pressed": "true",
      "href": "",
+     "chrome": false,
+     "scrollable": false,
      "x": 31,
      "y": 31,
      "w": 36,
@@ -717,177 +631,111 @@
      "inView": true
     },
     {
-     "name": "Remove",
-     "visible": "Remove",
+     "name": "Back",
+     "visible": "Back",
      "tag": "button",
-     "id": "",
-     "cls": "rm",
+     "id": "tBack",
+     "cls": "ghost",
      "pressed": null,
      "href": "",
-     "x": 71,
-     "y": 613,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 798,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 798,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 882,
-     "w": 338,
+     "chrome": false,
+     "scrollable": false,
+     "x": 60,
+     "y": 768,
+     "w": 81,
      "h": 49,
-     "hw": 338,
+     "hw": 81,
      "hh": 49,
-     "inView": false
-    },
-    {
-     "name": "Catch line",
-     "visible": "Catch line",
-     "tag": "button",
-     "id": "",
-     "cls": "c-catch",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 184,
-     "w": 129,
-     "h": 47,
-     "hw": 129,
-     "hh": 47,
      "inView": true
     },
     {
-     "name": "Smash clich\u00e9",
-     "visible": "Smash clich\u00e9",
+     "name": "Next",
+     "visible": "Next",
      "tag": "button",
-     "id": "",
-     "cls": "c-smash",
+     "id": "tNext",
+     "cls": "primary",
      "pressed": null,
      "href": "",
-     "x": 147,
-     "y": 184,
-     "w": 160,
-     "h": 47,
-     "hw": 160,
-     "hh": 47,
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 765,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
      "inView": true
     },
     {
-     "name": "Let it go",
-     "visible": "Let it go",
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
      "tag": "button",
-     "id": "",
-     "cls": "c-go",
+     "id": "tSkip",
+     "cls": "tskip",
      "pressed": null,
      "href": "",
-     "x": 12,
-     "y": 237,
-     "w": 113,
-     "h": 47,
-     "hw": 113,
-     "hh": 47,
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 830,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
      "inView": true
     }
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\ngreen shoots through the ash\na picture-perfect morning\na sparrow \u2014 and gone\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 3 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nswallows stitch the river\u2019s edge\nRemove\n5\nLine 3 \u00b7 five syllables\n\nCaught: \u201cswallows stitch the river\u2019s edge.\u201d\n\nPause streamP\nShow turn marks\nStill water\nCatch line\nSmash clich\u00e9\nLet it go",
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nTHE PRINCIPLE \u00b7 \u5207\u5b57\n\nThe cut.\nold pond\nya\na frog jumps in\nwater's sound\n\nYa is a kireji, a cutting word. It splits the poem in two: an old, quiet pond on one side, a frog and a sound on the other.\n\nThe poem lives in the gap you leap across.\n\nEnglish has no cutting words, so we cut with a turn: a dash, a shift, a surprise.\n\nBack\n\n2 of 4\n\nNext\nSkip to the stream",
    "headings": [
-    "Kireji Pond",
-    "Catch a poem"
+    "Kireji Pond v5.18 In build",
+    "",
+    "The cut.",
+    "",
+    ""
    ]
   },
   {
    "n": 6,
-   "sig": "e8aab8a7204e",
-   "reached_by": "step 5: Catch line",
+   "sig": "36758b4883af",
+   "reached_by": "step 8: Mode: Day. Tap for Night.",
    "png": "states/06.png",
    "aria": "states/06.aria.txt",
+   "screen": "",
    "controls": [
     {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
+     "name": "Mode: Night. Tap for Sharp, high contrast.",
+     "visible": "",
      "tag": "button",
-     "id": "",
-     "cls": "in",
+     "id": "lite",
+     "cls": "litebtn",
      "pressed": null,
      "href": "",
-     "x": 26,
-     "y": 113,
-     "w": 246,
-     "h": 54,
-     "hw": 246,
-     "hh": 54,
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
      "inView": true
     },
     {
-     "name": "a sparrow \u2014 and gone, 5 syllables. Tap to catch or smash.",
-     "visible": "a sparrow \u2014 and gone",
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
      "tag": "button",
-     "id": "",
-     "cls": "in",
+     "id": "hfOpen",
+     "cls": "hfbtn",
      "pressed": null,
      "href": "",
-     "x": 37,
-     "y": 213,
-     "w": 199,
-     "h": 51,
-     "hw": 199,
-     "hh": 51,
-     "inView": true
-    },
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 123,
-     "y": 54,
-     "w": 49,
-     "h": 16,
-     "hw": 49,
-     "hh": 16,
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
      "inView": true
     },
     {
@@ -898,6 +746,8 @@
      "cls": "sndbtn",
      "pressed": "true",
      "href": "",
+     "chrome": false,
+     "scrollable": false,
      "x": 31,
      "y": 31,
      "w": 36,
@@ -907,129 +757,111 @@
      "inView": true
     },
     {
-     "name": "Remove",
-     "visible": "Remove",
+     "name": "Back",
+     "visible": "Back",
      "tag": "button",
-     "id": "",
-     "cls": "rm",
+     "id": "tBack",
+     "cls": "ghost",
      "pressed": null,
      "href": "",
-     "x": 71,
-     "y": 613,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 798,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 798,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 882,
-     "w": 338,
+     "chrome": false,
+     "scrollable": false,
+     "x": 60,
+     "y": 768,
+     "w": 81,
      "h": 49,
-     "hw": 338,
+     "hw": 81,
      "hh": 49,
-     "inView": false
+     "inView": true
+    },
+    {
+     "name": "Next",
+     "visible": "Next",
+     "tag": "button",
+     "id": "tNext",
+     "cls": "primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 765,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
+     "inView": true
+    },
+    {
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
+     "tag": "button",
+     "id": "tSkip",
+     "cls": "tskip",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 830,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
+     "inView": true
     }
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\ngreen shoots through the ash\na picture-perfect morning\na sparrow \u2014 and gone\na kite in the pines\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 2 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nswallows stitch the river\u2019s edge\nRemove\n5\nLine 3 \u00b7 five syllables\n\n\u201ca picture-perfect morning\u201d \u2014 heard that one before. Let it drift.\n\nPause streamP\nShow turn marks\nStill water",
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nTHE PRINCIPLE \u00b7 \u5207\u5b57\n\nThe cut.\nold pond\nya\na frog jumps in\nwater's sound\n\nYa is a kireji, a cutting word. It splits the poem in two: an old, quiet pond on one side, a frog and a sound on the other.\n\nThe poem lives in the gap you leap across.\n\nEnglish has no cutting words, so we cut with a turn: a dash, a shift, a surprise.\n\nBack\n\n2 of 4\n\nNext\nSkip to the stream",
    "headings": [
-    "Kireji Pond",
-    "Catch a poem"
+    "Kireji Pond v5.18 In build",
+    "",
+    "The cut.",
+    "",
+    ""
    ]
   },
   {
    "n": 7,
-   "sig": "62ff7c5313c8",
-   "reached_by": "step 6: a kite in the pines, 5 syllables. Tap to catch or smash.",
+   "sig": "d27081ee58fa",
+   "reached_by": "step 9: Haiku fridge: 0 of 12 collected",
    "png": "states/07.png",
    "aria": "states/07.aria.txt",
+   "screen": "",
    "controls": [
     {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
+     "name": "Mode: Night. Tap for Sharp, high contrast.",
+     "visible": "",
      "tag": "button",
-     "id": "",
-     "cls": "in",
+     "id": "lite",
+     "cls": "litebtn",
      "pressed": null,
      "href": "",
-     "x": 26,
-     "y": 130,
-     "w": 246,
-     "h": 54,
-     "hw": 246,
-     "hh": 54,
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
      "inView": true
     },
     {
-     "name": "a sparrow \u2014 and gone, 5 syllables. Tap to catch or smash.",
-     "visible": "a sparrow \u2014 and gone",
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
      "tag": "button",
-     "id": "",
-     "cls": "in",
+     "id": "hfOpen",
+     "cls": "hfbtn",
      "pressed": null,
      "href": "",
-     "x": 37,
-     "y": 230,
-     "w": 199,
-     "h": 51,
-     "hw": 199,
-     "hh": 51,
-     "inView": true
-    },
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 72,
-     "y": 39,
-     "w": 160,
-     "h": 52,
-     "hw": 160,
-     "hh": 52,
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
      "inView": true
     },
     {
@@ -1040,6 +872,8 @@
      "cls": "sndbtn",
      "pressed": "true",
      "href": "",
+     "chrome": false,
+     "scrollable": false,
      "x": 31,
      "y": 31,
      "w": 36,
@@ -1049,3260 +883,6080 @@
      "inView": true
     },
     {
-     "name": "Remove",
-     "visible": "Remove",
+     "name": "Back",
+     "visible": "Back",
      "tag": "button",
-     "id": "",
-     "cls": "rm",
+     "id": "tBack",
+     "cls": "ghost",
      "pressed": null,
      "href": "",
-     "x": 71,
-     "y": 613,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 798,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 798,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 882,
-     "w": 338,
+     "chrome": false,
+     "scrollable": false,
+     "x": 60,
+     "y": 768,
+     "w": 81,
      "h": 49,
-     "hw": 338,
+     "hw": 81,
      "hh": 49,
-     "inView": false
-    },
-    {
-     "name": "Catch line",
-     "visible": "Catch line",
-     "tag": "button",
-     "id": "",
-     "cls": "c-catch",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 83,
-     "w": 129,
-     "h": 47,
-     "hw": 129,
-     "hh": 47,
      "inView": true
     },
     {
-     "name": "Smash clich\u00e9",
-     "visible": "Smash clich\u00e9",
+     "name": "Next",
+     "visible": "Next",
      "tag": "button",
-     "id": "",
-     "cls": "c-smash",
+     "id": "tNext",
+     "cls": "primary",
      "pressed": null,
      "href": "",
-     "x": 147,
-     "y": 83,
-     "w": 160,
-     "h": 47,
-     "hw": 160,
-     "hh": 47,
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 765,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
      "inView": true
     },
     {
-     "name": "Let it go",
-     "visible": "Let it go",
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
      "tag": "button",
-     "id": "",
-     "cls": "c-go",
+     "id": "tSkip",
+     "cls": "tskip",
      "pressed": null,
      "href": "",
-     "x": 12,
-     "y": 136,
-     "w": 113,
-     "h": 47,
-     "hw": 113,
-     "hh": 47,
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 830,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Close",
+     "visible": "Close",
+     "tag": "button",
+     "id": "hfClose",
+     "cls": "hfclose",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 282,
+     "y": 36,
+     "w": 87,
+     "h": 44,
+     "hw": 87,
+     "hh": 44,
      "inView": true
     }
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\ngreen shoots through the ash\na sparrow \u2014 and gone\na kite in the pines\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 2 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nswallows stitch the river\u2019s edge\nRemove\n5\nLine 3 \u00b7 five syllables\n\n\u201ca picture-perfect morning\u201d \u2014 heard that one before. Let it drift.\n\nPause streamP\nShow turn marks\nStill water\nCatch line\nSmash clich\u00e9\nLet it go",
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nTHE PRINCIPLE \u00b7 \u5207\u5b57\n\nThe cut.\nold pond\nya\na frog jumps in\nwater's sound\n\nYa is a kireji, a cutting word. It splits the poem in two: an old, quiet pond on one side, a frog and a sound on the other.\n\nThe poem lives in the gap you leap across.\n\nEnglish has no cutting words, so we cut with a turn: a dash, a shift, a surprise.\n\nBack\n\n2 of 4\n\nNext\nSkip to the stream\nThe haiku fridge\n0 of 12 collected\nClose\n\nRebuild a haiku from Clich\u00e9 Creek in its poet\u2019s order and it goes up here.\n\nHaiku 1: not yet\n\nHaiku 2: not yet\n\nHaiku 3: not yet\n\nHaiku 4: not yet\n\nHaiku 5: not yet\n\nHaiku 6: not yet\n\nHaiku 7: not yet\n\nHaiku 8: not yet\n\nHaiku 9: not yet\n\nHaiku 10: not yet\n\nHaiku 11: not yet\n\nHaiku 12: not yet",
    "headings": [
-    "Kireji Pond",
-    "Catch a poem"
+    "Kireji Pond v5.18 In build",
+    "",
+    "The cut.",
+    "",
+    "",
+    "The haiku fridge\n0 of 12 collected"
    ]
+  }
+ ],
+ "steps": [
+  {
+   "n": 0,
+   "label": "Mode: Day. Tap for Night.",
+   "from": 0,
+   "to": 1,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 1866,
+   "box": [
+    79,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 1,
+   "label": "Mode: Night. Tap for Sharp, high contrast.",
+   "from": 1,
+   "to": 2,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 2805,
+   "box": [
+    79,
+    31,
+    36,
+    36
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 2,
+   "label": "Mode: Sharp, high contrast. Tap for Day.",
+   "from": 2,
+   "to": 3,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 3620,
+   "box": [
+    79,
+    31,
+    36,
+    36
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 3,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 3,
+   "to": 4,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 4545,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 4,
+   "label": "Close",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 5502,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 5,
+   "label": "Next",
+   "from": 3,
+   "to": 5,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 6070,
+   "box": [
+    205,
+    619,
+    120,
+    55
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "2 of 4"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 6,
+   "label": "Back",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 6970,
+   "box": [
+    60,
+    768,
+    81,
+    49
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 7,
+   "label": "Skip to the stream",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 7892,
+   "box": [
+    101,
+    830,
+    182,
+    44
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 8,
-   "sig": "8092ffe433fd",
-   "reached_by": "step 7: Smash clich\u00e9",
-   "png": "states/08.png",
-   "aria": "states/08.aria.txt",
-   "controls": [
-    {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 26,
-     "y": 146,
-     "w": 246,
-     "h": 54,
-     "hw": 246,
-     "hh": 54,
-     "inView": true
-    },
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 119,
-     "y": 59,
-     "w": 56,
-     "h": 18,
-     "hw": 56,
-     "hh": 18,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Remove",
-     "visible": "Remove",
-     "tag": "button",
-     "id": "",
-     "cls": "rm",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 613,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 825,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 825,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 909,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Mode: Day. Tap for Night.",
+   "from": 5,
+   "to": 6,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 8455,
+   "box": [
+    79,
+    31,
+    36,
+    36
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\ngreen shoots through the ash\na kite in the pines\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nswallows stitch the river\u2019s edge\nRemove\n5\nLine 3 \u00b7 five syllables\n\n\u201ca kite in the pines\u201d is fresh, not a clich\u00e9. It survives, and the water clouds.\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 9,
-   "sig": "1c6490819c52",
-   "reached_by": "step 8: Remove",
-   "png": "states/09.png",
-   "aria": "states/09.aria.txt",
-   "controls": [
-    {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 26,
-     "y": 162,
-     "w": 246,
-     "h": 54,
-     "hw": 246,
-     "hh": 54,
-     "inView": true
-    },
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 114,
-     "y": 63,
-     "w": 65,
-     "h": 21,
-     "hw": 65,
-     "hh": 21,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 841,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 9414,
+   "box": [
+    127,
+    31,
+    36,
+    36
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\ngreen shoots through the ash\na kite in the pines\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\n\u201cswallows stitch the river\u2019s edge\u201d goes back to the stream.\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 10,
-   "sig": "29c36a703fa8",
-   "reached_by": "step 9: Pause streamP",
-   "png": "states/10.png",
-   "aria": "states/10.aria.txt",
-   "controls": [
-    {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 26,
-     "y": 168,
-     "w": 246,
-     "h": 54,
-     "hw": 246,
-     "hh": 54,
-     "inView": true
-    },
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 112,
-     "y": 64,
-     "w": 69,
-     "h": 22,
-     "hw": 69,
-     "hh": 22,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Resume streamP",
-     "visible": "Resume streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 841,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 10280,
+   "box": [
+    282,
+    36,
+    87,
+    44
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\ngreen shoots through the ash\na kite in the pines\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\n\u201cswallows stitch the river\u2019s edge\u201d goes back to the stream.\n\nResume streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 11,
-   "sig": "e4391a6c0d43",
-   "reached_by": "step 10: Resume streamP",
-   "png": "states/11.png",
-   "aria": "states/11.aria.txt",
-   "controls": [
-    {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 26,
-     "y": 178,
-     "w": 246,
-     "h": 54,
-     "hw": 246,
-     "hh": 54,
-     "inView": true
-    },
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 107,
-     "y": 67,
-     "w": 77,
-     "h": 25,
-     "hw": 77,
-     "hh": 25,
-     "inView": true
-    },
-    {
-     "name": "swallows stitch the river\u2019s edge, 7 syllables. Tap to catch ",
-     "visible": "swallows stitch the river\u2019s edge",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 103,
-     "y": 56,
-     "w": 82,
-     "h": 15,
-     "hw": 82,
-     "hh": 15,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 841,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Next",
+   "from": 6,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 10851,
+   "box": [
+    205,
+    765,
+    120,
+    55
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\ngreen shoots through the ash\na kite in the pines\nswallows stitch the river\u2019s edge\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\n\u201cswallows stitch the river\u2019s edge\u201d goes back to the stream.\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 12,
-   "sig": "309c9ead52e0",
-   "reached_by": "step 11: Show turn marks",
-   "png": "states/12.png",
-   "aria": "states/12.aria.txt",
-   "controls": [
-    {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 26,
-     "y": 194,
-     "w": 246,
-     "h": 54,
-     "hw": 246,
-     "hh": 54,
-     "inView": true
-    },
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 99,
-     "y": 71,
-     "w": 91,
-     "h": 30,
-     "hw": 91,
-     "hh": 30,
-     "inView": true
-    },
-    {
-     "name": "swallows stitch the river\u2019s edge, 7 syllables. Tap to catch ",
-     "visible": "swallows stitch the river\u2019s edge",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 97,
-     "y": 60,
-     "w": 94,
-     "h": 18,
-     "hw": 94,
-     "hh": 18,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "true",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 841,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 11410,
+   "box": [
+    127,
+    31,
+    36,
+    36
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\ngreen shoots through the ash\na kite in the pines\nswallows stitch the river\u2019s edge\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\n\u201cswallows stitch the river\u2019s edge\u201d goes back to the stream.\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 13,
-   "sig": "cad0b4d543c9",
-   "reached_by": "step 12: swallows stitch the river\u2019s edge, 7 syllables. Tap to catch ",
-   "png": "states/13.png",
-   "aria": "states/13.aria.txt",
-   "controls": [
-    {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 26,
-     "y": 209,
-     "w": 246,
-     "h": 54,
-     "hw": 246,
-     "hh": 54,
-     "inView": true
-    },
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 90,
-     "y": 75,
-     "w": 108,
-     "h": 35,
-     "hw": 108,
-     "hh": 35,
-     "inView": true
-    },
-    {
-     "name": "swallows stitch the river\u2019s edge, 7 syllables. Tap to catch ",
-     "visible": "swallows stitch the river\u2019s edge",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 46,
-     "w": 262,
-     "h": 49,
-     "hw": 262,
-     "hh": 49,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "true",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 841,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    },
-    {
-     "name": "Catch line",
-     "visible": "Catch line",
-     "tag": "button",
-     "id": "",
-     "cls": "c-catch",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 90,
-     "w": 129,
-     "h": 47,
-     "hw": 129,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Smash clich\u00e9",
-     "visible": "Smash clich\u00e9",
-     "tag": "button",
-     "id": "",
-     "cls": "c-smash",
-     "pressed": null,
-     "href": "",
-     "x": 147,
-     "y": 90,
-     "w": 160,
-     "h": 47,
-     "hw": 160,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Let it go",
-     "visible": "Let it go",
-     "tag": "button",
-     "id": "",
-     "cls": "c-go",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 143,
-     "w": 113,
-     "h": 47,
-     "hw": 113,
-     "hh": 47,
-     "inView": true
-    }
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 11976,
+   "box": [
+    282,
+    36,
+    87,
+    44
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\ngreen shoots through the ash\na kite in the pines\nswallows stitch the river\u2019s edge\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\n\u201cswallows stitch the river\u2019s edge\u201d goes back to the stream.\n\nPause streamP\nShow turn marks\nStill water\nCatch line\nSmash clich\u00e9\nLet it go",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 14,
-   "sig": "7d4aaae9ee97",
-   "reached_by": "step 13: Let it go",
-   "png": "states/14.png",
-   "aria": "states/14.aria.txt",
-   "controls": [
-    {
-     "name": "green shoots through the ash, 5 syllables. Tap to catch or s",
-     "visible": "green shoots through the ash",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 26,
-     "y": 226,
-     "w": 246,
-     "h": 54,
-     "hw": 246,
-     "hh": 54,
-     "inView": true
-    },
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 79,
-     "y": 79,
-     "w": 129,
-     "h": 42,
-     "hw": 129,
-     "hh": 42,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "true",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 841,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 12545,
+   "box": [
+    127,
+    31,
+    36,
+    36
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\ngreen shoots through the ash\na kite in the pines\nswallows stitch the river\u2019s edge\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nLet go: \u201cswallows stitch the river\u2019s edge\u201d rushes downstream.\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 15,
-   "sig": "5b010d6fb81a",
-   "reached_by": "step 14: a kite in the pines, 5 syllables. Tap to catch or smash.",
-   "png": "states/15.png",
-   "aria": "states/15.aria.txt",
-   "controls": [
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 64,
-     "y": 77,
-     "w": 160,
-     "h": 52,
-     "hw": 160,
-     "hh": 52,
-     "inView": true
-    },
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 98,
-     "y": 53,
-     "w": 90,
-     "h": 15,
-     "hw": 100,
-     "hh": 29,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "true",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 841,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    },
-    {
-     "name": "Catch line",
-     "visible": "Catch line",
-     "tag": "button",
-     "id": "",
-     "cls": "c-catch",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 135,
-     "w": 129,
-     "h": 47,
-     "hw": 129,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Smash clich\u00e9",
-     "visible": "Smash clich\u00e9",
-     "tag": "button",
-     "id": "",
-     "cls": "c-smash",
-     "pressed": null,
-     "href": "",
-     "x": 147,
-     "y": 135,
-     "w": 160,
-     "h": 47,
-     "hw": 160,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Let it go",
-     "visible": "Let it go",
-     "tag": "button",
-     "id": "",
-     "cls": "c-go",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 188,
-     "w": 113,
-     "h": 47,
-     "hw": 113,
-     "hh": 47,
-     "inView": true
-    }
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 13112,
+   "box": [
+    282,
+    36,
+    87,
+    44
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\na kite in the pines\nswallows stitch the river\u2019s edge\nrain stops. Somewhere, a flute plays\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nLet go: \u201cswallows stitch the river\u2019s edge\u201d rushes downstream.\n\nPause streamP\nShow turn marks\nStill water\nCatch line\nSmash clich\u00e9\nLet it go",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 16,
-   "sig": "7586929aaa35",
-   "reached_by": "step 16: rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-   "png": "states/16.png",
-   "aria": "states/16.aria.txt",
-   "controls": [
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 80,
-     "y": 90,
-     "w": 160,
-     "h": 52,
-     "hw": 160,
-     "hh": 52,
-     "inView": true
-    },
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 92,
-     "y": 57,
-     "w": 100,
-     "h": 16,
-     "hw": 110,
-     "hh": 30,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "true",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 841,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 13679,
+   "box": [
+    127,
+    31,
+    36,
+    36
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\na kite in the pines\nrain stops. Somewhere, a flute plays\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nLet go: \u201cswallows stitch the river\u2019s edge\u201d rushes downstream.\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 17,
-   "sig": "49a6490446f4",
-   "reached_by": "step 17: Pause streamP",
-   "png": "states/17.png",
-   "aria": "states/17.aria.txt",
-   "controls": [
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 80,
-     "y": 96,
-     "w": 160,
-     "h": 52,
-     "hw": 160,
-     "hh": 52,
-     "inView": true
-    },
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 89,
-     "y": 59,
-     "w": 105,
-     "h": 17,
-     "hw": 115,
-     "hh": 31,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Resume streamP",
-     "visible": "Resume streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "true",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 841,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 14244,
+   "box": [
+    282,
+    36,
+    87,
+    44
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\na kite in the pines\nrain stops. Somewhere, a flute plays\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nLet go: \u201cswallows stitch the river\u2019s edge\u201d rushes downstream.\n\nResume streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 18,
-   "sig": "4c5907b9674a",
-   "reached_by": "step 19: Show turn marks",
-   "png": "states/18.png",
-   "aria": "states/18.aria.txt",
-   "controls": [
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 80,
-     "y": 117,
-     "w": 160,
-     "h": 52,
-     "hw": 160,
-     "hh": 52,
-     "inView": true
-    },
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 76,
-     "y": 64,
-     "w": 128,
-     "h": 21,
-     "hw": 128,
-     "hh": 21,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 841,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 14810,
+   "box": [
+    127,
+    31,
+    36,
+    36
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\na kite in the pines\nrain stops. Somewhere, a flute plays\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nLet go: \u201cswallows stitch the river\u2019s edge\u201d rushes downstream.\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 19,
-   "sig": "265b2c24a710",
-   "reached_by": "step 20: rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-   "png": "states/19.png",
-   "aria": "states/19.aria.txt",
-   "controls": [
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 80,
-     "y": 133,
-     "w": 160,
-     "h": 52,
-     "hw": 160,
-     "hh": 52,
-     "inView": true
-    },
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 51,
-     "w": 299,
-     "h": 49,
-     "hw": 299,
-     "hh": 49,
-     "inView": true
-    },
-    {
-     "name": "rice sprouts in a row, 5 syllables. Tap to catch or smash.",
-     "visible": "rice sprouts in a row",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 117,
-     "y": 57,
-     "w": 60,
-     "h": 17,
-     "hw": 60,
-     "hh": 17,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 841,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    },
-    {
-     "name": "Catch line",
-     "visible": "Catch line",
-     "tag": "button",
-     "id": "",
-     "cls": "c-catch",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 97,
-     "w": 129,
-     "h": 47,
-     "hw": 129,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Smash clich\u00e9",
-     "visible": "Smash clich\u00e9",
-     "tag": "button",
-     "id": "",
-     "cls": "c-smash",
-     "pressed": null,
-     "href": "",
-     "x": 147,
-     "y": 97,
-     "w": 160,
-     "h": 47,
-     "hw": 160,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Let it go",
-     "visible": "Let it go",
-     "tag": "button",
-     "id": "",
-     "cls": "c-go",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 150,
-     "w": 113,
-     "h": 47,
-     "hw": 113,
-     "hh": 47,
-     "inView": true
-    }
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 15384,
+   "box": [
+    282,
+    36,
+    87,
+    44
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\na kite in the pines\nrain stops. Somewhere, a flute plays\nrice sprouts in a row\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nLet go: \u201cswallows stitch the river\u2019s edge\u201d rushes downstream.\n\nPause streamP\nShow turn marks\nStill water\nCatch line\nSmash clich\u00e9\nLet it go",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 20,
-   "sig": "a79f2138d250",
-   "reached_by": "step 21: rice sprouts in a row, 5 syllables. Tap to catch or smash.",
-   "png": "states/20.png",
-   "aria": "states/20.aria.txt",
-   "controls": [
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 80,
-     "y": 149,
-     "w": 160,
-     "h": 52,
-     "hw": 160,
-     "hh": 52,
-     "inView": true
-    },
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 62,
-     "y": 68,
-     "w": 153,
-     "h": 25,
-     "hw": 153,
-     "hh": 25,
-     "inView": true
-    },
-    {
-     "name": "rice sprouts in a row, 5 syllables. Tap to catch or smash.",
-     "visible": "rice sprouts in a row",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 112,
-     "y": 61,
-     "w": 69,
-     "h": 19,
-     "hw": 69,
-     "hh": 19,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 841,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 15948,
+   "box": [
+    127,
+    31,
+    36,
+    36
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\na kite in the pines\nrain stops. Somewhere, a flute plays\nrice sprouts in a row\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nLet go: \u201cswallows stitch the river\u2019s edge\u201d rushes downstream.\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 21,
-   "sig": "0a12fe7d1f86",
-   "reached_by": "step 23: Catch line",
-   "png": "states/21.png",
-   "aria": "states/21.aria.txt",
-   "controls": [
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 80,
-     "y": 176,
-     "w": 160,
-     "h": 52,
-     "hw": 160,
-     "hh": 52,
-     "inView": true
-    },
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 32,
-     "y": 74,
-     "w": 205,
-     "h": 34,
-     "hw": 205,
-     "hh": 34,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Move to bottom",
-     "visible": "Move to bottom",
-     "tag": "button",
-     "id": "",
-     "cls": "mv",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 558,
-     "w": 183,
-     "h": 39,
-     "hw": 183,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Remove",
-     "visible": "Remove",
-     "tag": "button",
-     "id": "",
-     "cls": "rm",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 605,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 818,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 818,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 902,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 16512,
+   "box": [
+    282,
+    36,
+    87,
+    44
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\na kite in the pines\nrain stops. Somewhere, a flute plays\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nrice sprouts in a row\nMove to bottom\nRemove\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nCaught: \u201crice sprouts in a row.\u201d\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 22,
-   "sig": "e7d03f51c9c8",
-   "reached_by": "step 24: Move to bottom",
-   "png": "states/22.png",
-   "aria": "states/22.aria.txt",
-   "controls": [
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 80,
-     "y": 192,
-     "w": 160,
-     "h": 52,
-     "hw": 160,
-     "hh": 52,
-     "inView": true
-    },
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 78,
-     "w": 245,
-     "h": 40,
-     "hw": 245,
-     "hh": 40,
-     "inView": true
-    },
-    {
-     "name": "Mother Nature\u2019s gentle touch, 7 syllables. Tap to catch or s",
-     "visible": "Mother Nature\u2019s gentle touch",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 107,
-     "y": 54,
-     "w": 76,
-     "h": 15,
-     "hw": 76,
-     "hh": 15,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Move to top",
-     "visible": "Move to top",
-     "tag": "button",
-     "id": "",
-     "cls": "mv",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 668,
-     "w": 144,
-     "h": 39,
-     "hw": 144,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Remove",
-     "visible": "Remove",
-     "tag": "button",
-     "id": "",
-     "cls": "rm",
-     "pressed": null,
-     "href": "",
-     "x": 223,
-     "y": 668,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 771,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 771,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 855,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 17077,
+   "box": [
+    127,
+    31,
+    36,
+    36
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\na kite in the pines\nrain stops. Somewhere, a flute plays\nMother Nature\u2019s gentle touch\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nrice sprouts in a row\nMove to top\nRemove\n\nMoved to line 3.\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 23,
-   "sig": "16971d9e1009",
-   "reached_by": "step 25: Mother Nature\u2019s gentle touch, 7 syllables. Tap to catch or s",
-   "png": "states/23.png",
-   "aria": "states/23.aria.txt",
-   "controls": [
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 80,
-     "y": 207,
-     "w": 160,
-     "h": 52,
-     "hw": 160,
-     "hh": 52,
-     "inView": true
-    },
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 83,
-     "w": 293,
-     "h": 48,
-     "hw": 293,
-     "hh": 48,
-     "inView": true
-    },
-    {
-     "name": "Mother Nature\u2019s gentle touch, 7 syllables. Tap to catch or s",
-     "visible": "Mother Nature\u2019s gentle touch",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 38,
-     "w": 251,
-     "h": 50,
-     "hw": 251,
-     "hh": 50,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Move to top",
-     "visible": "Move to top",
-     "tag": "button",
-     "id": "",
-     "cls": "mv",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 668,
-     "w": 144,
-     "h": 39,
-     "hw": 144,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Remove",
-     "visible": "Remove",
-     "tag": "button",
-     "id": "",
-     "cls": "rm",
-     "pressed": null,
-     "href": "",
-     "x": 223,
-     "y": 668,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 771,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 771,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 855,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    },
-    {
-     "name": "Catch line",
-     "visible": "Catch line",
-     "tag": "button",
-     "id": "",
-     "cls": "c-catch",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 81,
-     "w": 129,
-     "h": 47,
-     "hw": 129,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Smash clich\u00e9",
-     "visible": "Smash clich\u00e9",
-     "tag": "button",
-     "id": "",
-     "cls": "c-smash",
-     "pressed": null,
-     "href": "",
-     "x": 147,
-     "y": 81,
-     "w": 160,
-     "h": 47,
-     "hw": 160,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Let it go",
-     "visible": "Let it go",
-     "tag": "button",
-     "id": "",
-     "cls": "c-go",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 134,
-     "w": 113,
-     "h": 47,
-     "hw": 113,
-     "hh": 47,
-     "inView": true
-    }
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 17644,
+   "box": [
+    282,
+    36,
+    87,
+    44
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\na kite in the pines\nrain stops. Somewhere, a flute plays\nMother Nature\u2019s gentle touch\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nrice sprouts in a row\nMove to top\nRemove\n\nMoved to line 3.\n\nPause streamP\nShow turn marks\nStill water\nCatch line\nSmash clich\u00e9\nLet it go",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 24,
-   "sig": "e47f11dbd3c7",
-   "reached_by": "step 26: Move to top",
-   "png": "states/24.png",
-   "aria": "states/24.aria.txt",
-   "controls": [
-    {
-     "name": "a kite in the pines, 5 syllables. Tap to catch or smash.",
-     "visible": "a kite in the pines",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 81,
-     "y": 222,
-     "w": 160,
-     "h": 52,
-     "hw": 160,
-     "hh": 52,
-     "inView": true
-    },
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 99,
-     "w": 299,
-     "h": 49,
-     "hw": 299,
-     "hh": 49,
-     "inView": true
-    },
-    {
-     "name": "Mother Nature\u2019s gentle touch, 7 syllables. Tap to catch or s",
-     "visible": "Mother Nature\u2019s gentle touch",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 38,
-     "w": 251,
-     "h": 50,
-     "hw": 251,
-     "hh": 50,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Move to bottom",
-     "visible": "Move to bottom",
-     "tag": "button",
-     "id": "",
-     "cls": "mv",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 558,
-     "w": 183,
-     "h": 39,
-     "hw": 183,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Remove",
-     "visible": "Remove",
-     "tag": "button",
-     "id": "",
-     "cls": "rm",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 605,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 818,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 818,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 902,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    },
-    {
-     "name": "Catch line",
-     "visible": "Catch line",
-     "tag": "button",
-     "id": "",
-     "cls": "c-catch",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 81,
-     "w": 129,
-     "h": 47,
-     "hw": 129,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Smash clich\u00e9",
-     "visible": "Smash clich\u00e9",
-     "tag": "button",
-     "id": "",
-     "cls": "c-smash",
-     "pressed": null,
-     "href": "",
-     "x": 147,
-     "y": 81,
-     "w": 160,
-     "h": 47,
-     "hw": 160,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Let it go",
-     "visible": "Let it go",
-     "tag": "button",
-     "id": "",
-     "cls": "c-go",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 134,
-     "w": 113,
-     "h": 47,
-     "hw": 113,
-     "hh": 47,
-     "inView": true
-    }
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 18211,
+   "box": [
+    127,
+    31,
+    36,
+    36
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\na kite in the pines\nrain stops. Somewhere, a flute plays\nMother Nature\u2019s gentle touch\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nrice sprouts in a row\nMove to bottom\nRemove\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nMoved to line 1.\n\nPause streamP\nShow turn marks\nStill water\nCatch line\nSmash clich\u00e9\nLet it go",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 25,
-   "sig": "30dcf82d3cf0",
-   "reached_by": "step 27: Mother Nature\u2019s gentle touch, 7 syllables. Tap to catch or s",
-   "png": "states/25.png",
-   "aria": "states/25.aria.txt",
-   "controls": [
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 115,
-     "w": 299,
-     "h": 49,
-     "hw": 299,
-     "hh": 49,
-     "inView": true
-    },
-    {
-     "name": "Mother Nature\u2019s gentle touch, 7 syllables. Tap to catch or s",
-     "visible": "Mother Nature\u2019s gentle touch",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 102,
-     "y": 58,
-     "w": 85,
-     "h": 17,
-     "hw": 85,
-     "hh": 17,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Move to bottom",
-     "visible": "Move to bottom",
-     "tag": "button",
-     "id": "",
-     "cls": "mv",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 558,
-     "w": 183,
-     "h": 39,
-     "hw": 183,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Remove",
-     "visible": "Remove",
-     "tag": "button",
-     "id": "",
-     "cls": "rm",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 605,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 818,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 818,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 902,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 18777,
+   "box": [
+    282,
+    36,
+    87,
+    44
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\nrain stops. Somewhere, a flute plays\nMother Nature\u2019s gentle touch\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nrice sprouts in a row\nMove to bottom\nRemove\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nMoved to line 1.\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 26,
-   "sig": "9b25ec167826",
-   "reached_by": "step 28: Move to bottom",
-   "png": "states/26.png",
-   "aria": "states/26.aria.txt",
-   "controls": [
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 19342,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [
     {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 131,
-     "w": 299,
-     "h": 49,
-     "hw": 299,
-     "hh": 49,
-     "inView": true
+     "k": "src",
+     "t": 19735.199999999997,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.05000000000000071
     },
     {
-     "name": "Mother Nature\u2019s gentle touch, 7 syllables. Tap to catch or s",
-     "visible": "Mother Nature\u2019s gentle touch",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 95,
-     "y": 62,
-     "w": 98,
-     "h": 20,
-     "hw": 98,
-     "hh": 20,
-     "inView": true
+     "k": "src",
+     "t": 19735.300000000003,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.05000000000000071
     },
     {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
+     "k": "src",
+     "t": 19735.40000000001,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.3000000000000007
     },
     {
-     "name": "Move to top",
-     "visible": "Move to top",
-     "tag": "button",
-     "id": "",
-     "cls": "mv",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 668,
-     "w": 144,
-     "h": 39,
-     "hw": 144,
-     "hh": 39,
-     "inView": true
+     "k": "src",
+     "t": 19735.40000000001,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.3000000000000007
     },
     {
-     "name": "Remove",
-     "visible": "Remove",
-     "tag": "button",
-     "id": "",
-     "cls": "rm",
-     "pressed": null,
-     "href": "",
-     "x": 223,
-     "y": 668,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
-     "inView": true
+     "k": "src",
+     "t": 19735.40000000001,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.4299999999999997
     },
     {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 771,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
+     "k": "src",
+     "t": 19735.40000000001,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.4299999999999997
     },
     {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 771,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
+     "k": "src",
+     "t": 19735.40000000001,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.5700000000000003
     },
     {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 855,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
+     "k": "src",
+     "t": 19735.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.5700000000000003
     }
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\nrain stops. Somewhere, a flute plays\nMother Nature\u2019s gentle touch\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nLine 1 \u00b7 five syllables\n7\nLine 2 \u00b7 seven syllables\n5\nrice sprouts in a row\nMove to top\nRemove\n\nMoved to line 3.\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 27,
-   "sig": "fbad8748049b",
-   "reached_by": "step 29: Move to top",
-   "png": "states/27.png",
-   "aria": "states/27.aria.txt",
-   "controls": [
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 147,
-     "w": 299,
-     "h": 49,
-     "hw": 299,
-     "hh": 49,
-     "inView": true
-    },
-    {
-     "name": "Mother Nature\u2019s gentle touch, 7 syllables. Tap to catch or s",
-     "visible": "Mother Nature\u2019s gentle touch",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 84,
-     "y": 66,
-     "w": 116,
-     "h": 23,
-     "hw": 116,
-     "hh": 23,
-     "inView": true
-    },
-    {
-     "name": "fog on the paddies, 5 syllables. Tap to catch or smash.",
-     "visible": "fog on the paddies",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 116,
-     "y": 56,
-     "w": 53,
-     "h": 16,
-     "hw": 53,
-     "hh": 16,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Move to bottom",
-     "visible": "Move to bottom",
-     "tag": "button",
-     "id": "",
-     "cls": "mv",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 558,
-     "w": 183,
-     "h": 39,
-     "hw": 183,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Remove",
-     "visible": "Remove",
-     "tag": "button",
-     "id": "",
-     "cls": "rm",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 605,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 818,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 818,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 902,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    }
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 21582,
+   "box": [
+    282,
+    36,
+    87,
+    44
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\nrain stops. Somewhere, a flute plays\nMother Nature\u2019s gentle touch\nfog on the paddies\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nrice sprouts in a row\nMove to bottom\nRemove\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nMoved to line 1.\n\nPause streamP\nShow turn marks\nStill water",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 28,
-   "sig": "e29d0fd34e9d",
-   "reached_by": "step 30: fog on the paddies, 5 syllables. Tap to catch or smash.",
-   "png": "states/28.png",
-   "aria": "states/28.aria.txt",
-   "controls": [
-    {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 163,
-     "w": 299,
-     "h": 49,
-     "hw": 299,
-     "hh": 49,
-     "inView": true
-    },
-    {
-     "name": "Mother Nature\u2019s gentle touch, 7 syllables. Tap to catch or s",
-     "visible": "Mother Nature\u2019s gentle touch",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 72,
-     "y": 70,
-     "w": 138,
-     "h": 28,
-     "hw": 138,
-     "hh": 28,
-     "inView": true
-    },
-    {
-     "name": "fog on the paddies, 5 syllables. Tap to catch or smash.",
-     "visible": "fog on the paddies",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 55,
-     "y": 41,
-     "w": 164,
-     "h": 49,
-     "hw": 164,
-     "hh": 49,
-     "inView": true
-    },
-    {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Move to bottom",
-     "visible": "Move to bottom",
-     "tag": "button",
-     "id": "",
-     "cls": "mv",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 558,
-     "w": 183,
-     "h": 39,
-     "hw": 183,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Remove",
-     "visible": "Remove",
-     "tag": "button",
-     "id": "",
-     "cls": "rm",
-     "pressed": null,
-     "href": "",
-     "x": 71,
-     "y": 605,
-     "w": 103,
-     "h": 39,
-     "hw": 103,
-     "hh": 39,
-     "inView": true
-    },
-    {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 818,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 818,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
-    },
-    {
-     "name": "Still water",
-     "visible": "Still water",
-     "tag": "button",
-     "id": "still",
-     "cls": "ghost lever",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 902,
-     "w": 338,
-     "h": 49,
-     "hw": 338,
-     "hh": 49,
-     "inView": false
-    },
-    {
-     "name": "Catch line",
-     "visible": "Catch line",
-     "tag": "button",
-     "id": "",
-     "cls": "c-catch",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 84,
-     "w": 129,
-     "h": 47,
-     "hw": 129,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Smash clich\u00e9",
-     "visible": "Smash clich\u00e9",
-     "tag": "button",
-     "id": "",
-     "cls": "c-smash",
-     "pressed": null,
-     "href": "",
-     "x": 147,
-     "y": 84,
-     "w": 160,
-     "h": 47,
-     "hw": 160,
-     "hh": 47,
-     "inView": true
-    },
-    {
-     "name": "Let it go",
-     "visible": "Let it go",
-     "tag": "button",
-     "id": "",
-     "cls": "c-go",
-     "pressed": null,
-     "href": "",
-     "x": 12,
-     "y": 137,
-     "w": 113,
-     "h": 47,
-     "hw": 113,
-     "hh": 47,
-     "inView": true
-    }
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 22148,
+   "box": [
+    127,
+    31,
+    36,
+    36
    ],
-   "text": "Kireji Pond\n\u307d\u3061\u3083\u3093\nrain stops. Somewhere, a flute plays\nMother Nature\u2019s gentle touch\nfog on the paddies\nSound on\n\u5207\n\u6c60\n\nSPRING \u00b7 \u6625\n\nCatch a poem\n\u6625\n\u590f\n\u79cb\nClear water: 1 of 3\nSmashed: 0\n5\nrice sprouts in a row\nMove to bottom\nRemove\n7\nLine 2 \u00b7 seven syllables\n5\nLine 3 \u00b7 five syllables\n\nMoved to line 1.\n\nPause streamP\nShow turn marks\nStill water\nCatch line\nSmash clich\u00e9\nLet it go",
-   "headings": [
-    "Kireji Pond",
-    "Catch a poem"
-   ]
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   },
   {
    "n": 29,
-   "sig": "38ff1e50a7dd",
-   "reached_by": "step 32: Remove",
-   "png": "states/29.png",
-   "aria": "states/29.aria.txt",
-   "controls": [
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 22713,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 30,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 23276,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 31,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 23842,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 32,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 24404,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 33,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 24969,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 34,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 25533,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 35,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 26099,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 36,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 26663,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 37,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 27228,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 38,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 27794,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 39,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 28364,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 40,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 28934,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 41,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 29501,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 42,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30067,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 43,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30632,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 44,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 31196,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 45,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 31762,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 46,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 32326,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 47,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 32894,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 48,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 33460,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 49,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 34027,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 50,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 34598,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 51,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35166,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 52,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35731,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 53,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 36295,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 54,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 36860,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 55,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 37429,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 56,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 37992,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [
     {
-     "name": "rain stops. Somewhere, a flute plays, 7 syllables. Tap to ca",
-     "visible": "rain stops. Somewhere, a flute plays",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 27,
-     "y": 189,
-     "w": 299,
-     "h": 49,
-     "hw": 299,
-     "hh": 49,
-     "inView": true
+     "k": "src",
+     "t": 38135.000000000015,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.04999999999999716
     },
     {
-     "name": "Mother Nature\u2019s gentle touch, 7 syllables. Tap to catch or s",
-     "visible": "Mother Nature\u2019s gentle touch",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 46,
-     "y": 77,
-     "w": 184,
-     "h": 37,
-     "hw": 184,
-     "hh": 37,
-     "inView": true
+     "k": "src",
+     "t": 38135.000000000015,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.04999999999999716
     },
     {
-     "name": "fog on the paddies, 5 syllables. Tap to catch or smash.",
-     "visible": "fog on the paddies",
-     "tag": "button",
-     "id": "",
-     "cls": "in",
-     "pressed": null,
-     "href": "",
-     "x": 107,
-     "y": 63,
-     "w": 67,
-     "h": 20,
-     "hw": 67,
-     "hh": 20,
-     "inView": true
+     "k": "src",
+     "t": 38135.09999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.30999999999999517
     },
     {
-     "name": "Sound on",
-     "visible": "Sound on",
-     "tag": "button",
-     "id": "snd",
-     "cls": "sndbtn",
-     "pressed": "true",
-     "href": "",
-     "x": 31,
-     "y": 31,
-     "w": 36,
-     "h": 36,
-     "hw": 46,
-     "hh": 46,
-     "inView": true
+     "k": "src",
+     "t": 38135.09999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.30999999999999517
     },
     {
-     "name": "Pause streamP",
-     "visible": "Pause streamP",
-     "tag": "button",
-     "id": "pause",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 31,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
+     "k": "src",
+     "t": 38135.2,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.5700000000000003
     },
     {
-     "name": "Show turn marks",
-     "visible": "Show turn marks",
-     "tag": "button",
-     "id": "marks",
-     "cls": "ghost",
-     "pressed": "false",
-     "href": "",
-     "x": 204,
-     "y": 757,
-     "w": 165,
-     "h": 76,
-     "hw": 165,
-     "hh": 76,
-     "inView": true
+     "k": "src",
+     "t": 38135.2,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.5700000000000003
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 57,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 38560,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 58,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 39131,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 59,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 39699,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 60,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 40263,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 61,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 40827,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 62,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 41393,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 63,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 41961,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 64,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 42526,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 65,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 43093,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 66,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 43658,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 43735.000000000015,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.04999999999999716
     },
     {
-     "name": "Still water",
-     "visible": "Still water",
+     "k": "src",
+     "t": 43735.09999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.04999999999999716
+    },
+    {
+     "k": "src",
+     "t": 43735.09999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.2999999999999972
+    },
+    {
+     "k": "src",
+     "t": 43735.2,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.2999999999999972
+    },
+    {
+     "k": "src",
+     "t": 43735.2,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.4299999999999997
+    },
+    {
+     "k": "src",
+     "t": 43735.2,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.4299999999999997
+    },
+    {
+     "k": "src",
+     "t": 43735.2,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.5700000000000003
+    },
+    {
+     "k": "src",
+     "t": 43735.2,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.5700000000000003
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 67,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 44226,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 68,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 44790,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 69,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 45352,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 70,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 45916,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 71,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 46483,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 72,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 47046,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 73,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 47613,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 74,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 48178,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 75,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 48745,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 76,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 49310,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 77,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 49875,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 78,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 50436,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 79,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 51001,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 80,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 51563,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 81,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 52127,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 82,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 52693,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 83,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 53260,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 84,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 53826,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 85,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 54392,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 86,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 54959,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 87,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 55525,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 88,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 56086,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 89,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 56648,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 90,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 57214,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 91,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 57780,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 92,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 58348,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 93,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 58917,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 94,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 59483,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 95,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 60047,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 96,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 60611,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 97,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 61176,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 98,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 61741,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 99,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 62311,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 100,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 62878,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 101,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 63444,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 102,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 64010,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 103,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 64577,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 104,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 65141,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 105,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 65707,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 65735.09999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.04999999999999716
+    },
+    {
+     "k": "src",
+     "t": 65735.09999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.04999999999999716
+    },
+    {
+     "k": "src",
+     "t": 65735.09999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.3000000000000043
+    },
+    {
+     "k": "src",
+     "t": 65735.2,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.3000000000000043
+    },
+    {
+     "k": "src",
+     "t": 65735.2,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.4299999999999997
+    },
+    {
+     "k": "src",
+     "t": 65735.3,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.4299999999999997
+    },
+    {
+     "k": "src",
+     "t": 65735.3,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.5700000000000003
+    },
+    {
+     "k": "src",
+     "t": 65735.3,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.5700000000000003
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 106,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 66277,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 107,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 66843,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 108,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 67413,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 109,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 67981,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 110,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 68544,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 111,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 69108,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 112,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 69673,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 113,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 70237,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 114,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 70800,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 115,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 71373,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 116,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 71941,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 117,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 72507,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 118,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 73073,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 119,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 73634,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  }
+ ],
+ "tab_walk": [
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Tap for sound",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  },
+  {
+   "name": "Skip to the stream",
+   "tag": "button",
+   "id": "tSkip"
+  },
+  null,
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Tap for sound",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  },
+  {
+   "name": "Skip to the stream",
+   "tag": "button",
+   "id": "tSkip"
+  },
+  null,
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Tap for sound",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  },
+  {
+   "name": "Skip to the stream",
+   "tag": "button",
+   "id": "tSkip"
+  },
+  null,
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Tap for sound",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  },
+  {
+   "name": "Skip to the stream",
+   "tag": "button",
+   "id": "tSkip"
+  },
+  null,
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  },
+  {
+   "name": "Skip to the stream",
+   "tag": "button",
+   "id": "tSkip"
+  },
+  null,
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  },
+  {
+   "name": "Skip to the stream",
+   "tag": "button",
+   "id": "tSkip"
+  },
+  null,
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  }
+ ],
+ "external_requests": [],
+ "screens_seen": [],
+ "mute_test_oneshot": {
+  "found": true,
+  "control": "Sound on",
+  "kind": "oneshot",
+  "action": "Haiku fridge: 0 of 12 collected",
+  "before_dbfs": -29.4,
+  "after_press_dbfs": -29.6,
+  "action_spent": true,
+  "after_second_press_dbfs": -29.7
+ },
+ "left_build": [],
+ "mute_test": {
+  "found": true,
+  "control": "Sound on",
+  "before_dbfs": -36,
+  "after_press_dbfs": -76.7,
+  "label_after": "Sound off",
+  "after_second_press_dbfs": -35
+ },
+ "audio": {
+  "first_gesture_ms": 1867.699999999997,
+  "contexts": 1,
+  "peak_linear": 0.1278,
+  "rms_max_dbfs": -28.9,
+  "level_windows": [
+   [
+    16408,
+    -33.1,
+    0.078
+   ],
+   [
+    16508,
+    -33.4,
+    0.069
+   ],
+   [
+    16608,
+    -33.1,
+    0.071
+   ],
+   [
+    16708,
+    -33.4,
+    0.083
+   ],
+   [
+    16808,
+    -33.5,
+    0.075
+   ],
+   [
+    16908,
+    -33.1,
+    0.076
+   ],
+   [
+    17008,
+    -33,
+    0.073
+   ],
+   [
+    17108,
+    -33.1,
+    0.08
+   ],
+   [
+    17208,
+    -32.7,
+    0.083
+   ],
+   [
+    17308,
+    -32.7,
+    0.085
+   ],
+   [
+    17408,
+    -33.4,
+    0.076
+   ],
+   [
+    17508,
+    -33,
+    0.067
+   ],
+   [
+    17608,
+    -33.6,
+    0.063
+   ],
+   [
+    17708,
+    -33,
+    0.065
+   ],
+   [
+    17808,
+    -33.4,
+    0.082
+   ],
+   [
+    17908,
+    -33.1,
+    0.084
+   ],
+   [
+    18008,
+    -33.4,
+    0.074
+   ],
+   [
+    18108,
+    -33.2,
+    0.085
+   ],
+   [
+    18209,
+    -33.1,
+    0.078
+   ],
+   [
+    18308,
+    -33.1,
+    0.067
+   ],
+   [
+    18408,
+    -33.7,
+    0.07
+   ],
+   [
+    18508,
+    -32.8,
+    0.084
+   ],
+   [
+    18608,
+    -33.6,
+    0.081
+   ],
+   [
+    18708,
+    -33,
+    0.074
+   ],
+   [
+    18808,
+    -33.5,
+    0.074
+   ],
+   [
+    18908,
+    -33.6,
+    0.065
+   ],
+   [
+    19008,
+    -34.1,
+    0.057
+   ],
+   [
+    19108,
+    -34.1,
+    0.076
+   ],
+   [
+    19208,
+    -33.9,
+    0.071
+   ],
+   [
+    19308,
+    -33.7,
+    0.066
+   ],
+   [
+    19408,
+    -33.7,
+    0.083
+   ],
+   [
+    19508,
+    -34.1,
+    0.061
+   ],
+   [
+    19608,
+    -33.8,
+    0.063
+   ],
+   [
+    19708,
+    -33.9,
+    0.06
+   ],
+   [
+    19808,
+    -33.2,
+    0.075
+   ],
+   [
+    19922,
+    -29.6,
+    0.099
+   ],
+   [
+    20008,
+    -29.4,
+    0.093
+   ],
+   [
+    20108,
+    -29.6,
+    0.082
+   ],
+   [
+    20208,
+    -29.4,
+    0.095
+   ],
+   [
+    20308,
+    -29.6,
+    0.084
+   ],
+   [
+    20408,
+    -29,
+    0.094
+   ],
+   [
+    20508,
+    -29.6,
+    0.097
+   ],
+   [
+    20608,
+    -29.6,
+    0.09
+   ],
+   [
+    20708,
+    -31.5,
+    0.077
+   ],
+   [
+    20808,
+    -34.2,
+    0.071
+   ],
+   [
+    20908,
+    -34.7,
+    0.055
+   ],
+   [
+    21008,
+    -34.7,
+    0.061
+   ],
+   [
+    21108,
+    -30.7,
+    0.077
+   ],
+   [
+    21208,
+    -31.6,
+    0.093
+   ],
+   [
+    21308,
+    -34.7,
+    0.06
+   ],
+   [
+    21408,
+    -29.9,
+    0.083
+   ],
+   [
+    21508,
+    -29.7,
+    0.092
+   ],
+   [
+    21608,
+    -29.9,
+    0.083
+   ],
+   [
+    21708,
+    -35.4,
+    0.054
+   ],
+   [
+    21808,
+    -35.8,
+    0.052
+   ],
+   [
+    21908,
+    -35.4,
+    0.055
+   ],
+   [
+    22008,
+    -35.7,
+    0.057
+   ],
+   [
+    22108,
+    -35.5,
+    0.056
+   ],
+   [
+    22208,
+    -35.7,
+    0.06
+   ],
+   [
+    22308,
+    -35.5,
+    0.054
+   ],
+   [
+    22408,
+    -36.4,
+    0.047
+   ],
+   [
+    22508,
+    -35.5,
+    0.056
+   ],
+   [
+    22608,
+    -36.2,
+    0.06
+   ],
+   [
+    22709,
+    -36,
+    0.051
+   ],
+   [
+    22808,
+    -36.1,
+    0.049
+   ],
+   [
+    22908,
+    -36.1,
+    0.048
+   ],
+   [
+    23008,
+    -36.9,
+    0.048
+   ],
+   [
+    23108,
+    -36.9,
+    0.048
+   ],
+   [
+    23208,
+    -36.5,
+    0.052
+   ],
+   [
+    23308,
+    -36.3,
+    0.05
+   ],
+   [
+    23408,
+    -36.4,
+    0.048
+   ],
+   [
+    23508,
+    -36.6,
+    0.047
+   ],
+   [
+    23608,
+    -36.3,
+    0.051
+   ],
+   [
+    23708,
+    -36.5,
+    0.051
+   ],
+   [
+    23808,
+    -36.1,
+    0.06
+   ],
+   [
+    23908,
+    -35.8,
+    0.052
+   ],
+   [
+    24008,
+    -35.9,
+    0.055
+   ],
+   [
+    24108,
+    -36.4,
+    0.044
+   ],
+   [
+    24208,
+    -36.3,
+    0.055
+   ],
+   [
+    24308,
+    -36.2,
+    0.047
+   ],
+   [
+    24423,
+    -35.6,
+    0.05
+   ],
+   [
+    24508,
+    -36.4,
+    0.053
+   ],
+   [
+    24608,
+    -35.9,
+    0.051
+   ],
+   [
+    24708,
+    -36.2,
+    0.053
+   ],
+   [
+    24808,
+    -36.4,
+    0.051
+   ],
+   [
+    24908,
+    -35.9,
+    0.058
+   ],
+   [
+    25009,
+    -35.8,
+    0.06
+   ],
+   [
+    25108,
+    -35.8,
+    0.059
+   ],
+   [
+    25208,
+    -35.6,
+    0.061
+   ],
+   [
+    25308,
+    -35.5,
+    0.063
+   ],
+   [
+    25408,
+    -35.8,
+    0.054
+   ],
+   [
+    25508,
+    -35.4,
+    0.053
+   ],
+   [
+    25608,
+    -35.9,
+    0.053
+   ],
+   [
+    25708,
+    -35.2,
+    0.06
+   ],
+   [
+    25808,
+    -35.5,
+    0.055
+   ],
+   [
+    25908,
+    -35.3,
+    0.059
+   ],
+   [
+    26008,
+    -35.4,
+    0.056
+   ],
+   [
+    26108,
+    -35.2,
+    0.066
+   ],
+   [
+    26208,
+    -34.9,
+    0.063
+   ],
+   [
+    26308,
+    -34.6,
+    0.055
+   ],
+   [
+    26408,
+    -35.3,
+    0.053
+   ],
+   [
+    26508,
+    -34.3,
+    0.072
+   ],
+   [
+    26608,
+    -35,
+    0.058
+   ],
+   [
+    26708,
+    -34.3,
+    0.063
+   ],
+   [
+    26808,
+    -34.8,
+    0.057
+   ],
+   [
+    26908,
+    -34.5,
+    0.059
+   ],
+   [
+    27008,
+    -35.2,
+    0.059
+   ],
+   [
+    27108,
+    -35,
+    0.062
+   ],
+   [
+    27208,
+    -34.6,
+    0.072
+   ],
+   [
+    27308,
+    -34.5,
+    0.071
+   ],
+   [
+    27408,
+    -34.2,
+    0.075
+   ],
+   [
+    27508,
+    -34.4,
+    0.056
+   ],
+   [
+    27608,
+    -33.9,
+    0.055
+   ],
+   [
+    27708,
+    -34,
+    0.063
+   ],
+   [
+    27808,
+    -33.5,
+    0.078
+   ],
+   [
+    27908,
+    -33.5,
+    0.061
+   ],
+   [
+    28008,
+    -33.3,
+    0.075
+   ],
+   [
+    28108,
+    -33.8,
+    0.065
+   ],
+   [
+    28208,
+    -33.6,
+    0.066
+   ],
+   [
+    28308,
+    -33.6,
+    0.067
+   ],
+   [
+    28408,
+    -33,
+    0.069
+   ],
+   [
+    28508,
+    -33.6,
+    0.085
+   ],
+   [
+    28608,
+    -33.1,
+    0.072
+   ],
+   [
+    28708,
+    -33.6,
+    0.078
+   ],
+   [
+    28808,
+    -33.7,
+    0.082
+   ],
+   [
+    28908,
+    -33.3,
+    0.074
+   ],
+   [
+    29008,
+    -33.2,
+    0.071
+   ],
+   [
+    29108,
+    -33.3,
+    0.092
+   ],
+   [
+    29208,
+    -32.9,
+    0.078
+   ],
+   [
+    29308,
+    -32.8,
+    0.079
+   ],
+   [
+    29408,
+    -33.2,
+    0.086
+   ],
+   [
+    29513,
+    -33.1,
+    0.071
+   ],
+   [
+    29608,
+    -33.8,
+    0.074
+   ],
+   [
+    29708,
+    -32.9,
+    0.08
+   ],
+   [
+    29808,
+    -33.5,
+    0.083
+   ],
+   [
+    29908,
+    -33.3,
+    0.074
+   ],
+   [
+    30008,
+    -33.4,
+    0.069
+   ],
+   [
+    30109,
+    -33.1,
+    0.083
+   ],
+   [
+    30208,
+    -33,
+    0.071
+   ],
+   [
+    30308,
+    -32.8,
+    0.071
+   ],
+   [
+    30408,
+    -33.6,
+    0.063
+   ],
+   [
+    30508,
+    -32.7,
+    0.076
+   ],
+   [
+    30608,
+    -33.3,
+    0.089
+   ],
+   [
+    30708,
+    -32.8,
+    0.079
+   ],
+   [
+    30808,
+    -33.4,
+    0.066
+   ],
+   [
+    30908,
+    -33.3,
+    0.067
+   ],
+   [
+    31008,
+    -34.2,
+    0.07
+   ],
+   [
+    31108,
+    -34.1,
+    0.075
+   ],
+   [
+    31208,
+    -33.6,
+    0.069
+   ],
+   [
+    31308,
+    -33.8,
+    0.076
+   ],
+   [
+    31408,
+    -33.2,
+    0.083
+   ],
+   [
+    31508,
+    -33.6,
+    0.071
+   ],
+   [
+    31608,
+    -33.5,
+    0.067
+   ],
+   [
+    31708,
+    -33.6,
+    0.06
+   ],
+   [
+    31808,
+    -33.4,
+    0.082
+   ],
+   [
+    31908,
+    -33.2,
+    0.071
+   ],
+   [
+    32008,
+    -33.3,
+    0.077
+   ],
+   [
+    32108,
+    -34,
+    0.066
+   ],
+   [
+    32208,
+    -34,
+    0.067
+   ],
+   [
+    32308,
+    -33.8,
+    0.066
+   ],
+   [
+    32408,
+    -33.6,
+    0.07
+   ],
+   [
+    32508,
+    -34.3,
+    0.07
+   ],
+   [
+    32608,
+    -34,
+    0.056
+   ],
+   [
+    32708,
+    -34.3,
+    0.064
+   ],
+   [
+    32808,
+    -34.8,
+    0.076
+   ],
+   [
+    32908,
+    -34.2,
+    0.069
+   ],
+   [
+    33008,
+    -34.4,
+    0.058
+   ],
+   [
+    33108,
+    -34.8,
+    0.065
+   ],
+   [
+    33208,
+    -34.2,
+    0.065
+   ],
+   [
+    33308,
+    -34.3,
+    0.07
+   ],
+   [
+    33408,
+    -34.9,
+    0.066
+   ],
+   [
+    33508,
+    -34.7,
+    0.06
+   ],
+   [
+    33608,
+    -35.3,
+    0.058
+   ],
+   [
+    33708,
+    -34.6,
+    0.071
+   ],
+   [
+    33808,
+    -35.2,
+    0.057
+   ],
+   [
+    33908,
+    -35.2,
+    0.06
+   ],
+   [
+    34008,
+    -35.5,
+    0.056
+   ],
+   [
+    34108,
+    -35.1,
+    0.065
+   ],
+   [
+    34208,
+    -35.3,
+    0.054
+   ],
+   [
+    34308,
+    -35.3,
+    0.057
+   ],
+   [
+    34408,
+    -36,
+    0.055
+   ],
+   [
+    34508,
+    -35.2,
+    0.063
+   ],
+   [
+    34613,
+    -35.7,
+    0.059
+   ],
+   [
+    34708,
+    -35.4,
+    0.056
+   ],
+   [
+    34808,
+    -36,
+    0.048
+   ],
+   [
+    34908,
+    -35.9,
+    0.048
+   ],
+   [
+    35008,
+    -36.6,
+    0.054
+   ],
+   [
+    35108,
+    -36.6,
+    0.058
+   ],
+   [
+    35208,
+    -36.1,
+    0.053
+   ],
+   [
+    35308,
+    -36.3,
+    0.053
+   ],
+   [
+    35408,
+    -36.1,
+    0.059
+   ],
+   [
+    35508,
+    -36.5,
+    0.051
+   ],
+   [
+    35608,
+    -36.2,
+    0.049
+   ],
+   [
+    35708,
+    -36.3,
+    0.046
+   ],
+   [
+    35808,
+    -36,
+    0.064
+   ],
+   [
+    35908,
+    -35.8,
+    0.045
+   ],
+   [
+    36008,
+    -35.8,
+    0.051
+   ],
+   [
+    36108,
+    -36.4,
+    0.046
+   ],
+   [
+    36208,
+    -36.4,
+    0.057
+   ],
+   [
+    36308,
+    -36.2,
+    0.055
+   ],
+   [
+    36408,
+    -35.9,
+    0.051
+   ],
+   [
+    36508,
+    -36.7,
+    0.053
+   ],
+   [
+    36608,
+    -36.2,
+    0.051
+   ],
+   [
+    36708,
+    -36.4,
+    0.051
+   ],
+   [
+    36808,
+    -36.6,
+    0.059
+   ],
+   [
+    36908,
+    -36,
+    0.055
+   ],
+   [
+    37008,
+    -36,
+    0.05
+   ],
+   [
+    37108,
+    -36.2,
+    0.057
+   ],
+   [
+    37208,
+    -35.8,
+    0.052
+   ],
+   [
+    37308,
+    -35.7,
+    0.068
+   ],
+   [
+    37408,
+    -36.2,
+    0.052
+   ],
+   [
+    37508,
+    -35.9,
+    0.051
+   ],
+   [
+    37608,
+    -36.1,
+    0.054
+   ],
+   [
+    37708,
+    -35.7,
+    0.049
+   ],
+   [
+    37808,
+    -35.8,
+    0.052
+   ],
+   [
+    37908,
+    -35.7,
+    0.056
+   ],
+   [
+    38008,
+    -35.7,
+    0.059
+   ],
+   [
+    38108,
+    -35.3,
+    0.057
+   ],
+   [
+    38208,
+    -33.3,
+    0.128
+   ],
+   [
+    38308,
+    -35.3,
+    0.051
+   ],
+   [
+    38408,
+    -35.9,
+    0.055
+   ],
+   [
+    38508,
+    -34,
+    0.068
+   ],
+   [
+    38608,
+    -35.3,
+    0.074
+   ],
+   [
+    38708,
+    -34.8,
+    0.06
+   ],
+   [
+    38808,
+    -35,
+    0.062
+   ],
+   [
+    38908,
+    -34.9,
+    0.054
+   ],
+   [
+    39008,
+    -35.5,
+    0.063
+   ],
+   [
+    39108,
+    -35.4,
+    0.065
+   ],
+   [
+    39208,
+    -34.8,
+    0.067
+   ],
+   [
+    39308,
+    -35,
+    0.065
+   ],
+   [
+    39408,
+    -34.4,
+    0.079
+   ],
+   [
+    39508,
+    -34.7,
+    0.057
+   ],
+   [
+    39608,
+    -34.5,
+    0.056
+   ],
+   [
+    39709,
+    -34.1,
+    0.062
+   ],
+   [
+    39808,
+    -33.9,
+    0.089
+   ],
+   [
+    39908,
+    -33.7,
+    0.068
+   ],
+   [
+    40008,
+    -33.8,
+    0.067
+   ],
+   [
+    40108,
+    -34.3,
+    0.06
+   ],
+   [
+    40208,
+    -34,
+    0.073
+   ],
+   [
+    40308,
+    -33.7,
+    0.074
+   ],
+   [
+    40408,
+    -33.4,
+    0.077
+   ],
+   [
+    40508,
+    -34,
+    0.069
+   ],
+   [
+    40608,
+    -33.6,
+    0.061
+   ],
+   [
+    40708,
+    -33.7,
+    0.065
+   ],
+   [
+    40808,
+    -33.9,
+    0.079
+   ],
+   [
+    40908,
+    -33.4,
+    0.069
+   ],
+   [
+    41008,
+    -33.4,
+    0.071
+   ],
+   [
+    41108,
+    -33.5,
+    0.085
+   ],
+   [
+    41208,
+    -33.1,
+    0.073
+   ],
+   [
+    41308,
+    -33,
+    0.076
+   ],
+   [
+    41408,
+    -33.6,
+    0.083
+   ],
+   [
+    41508,
+    -33.2,
+    0.069
+   ],
+   [
+    41608,
+    -33.7,
+    0.07
+   ],
+   [
+    41708,
+    -33.1,
+    0.077
+   ],
+   [
+    41808,
+    -33.3,
+    0.07
+   ],
+   [
+    41908,
+    -33.2,
+    0.08
+   ],
+   [
+    42008,
+    -33.3,
+    0.07
+   ],
+   [
+    42108,
+    -32.9,
+    0.074
+   ],
+   [
+    42208,
+    -33.1,
+    0.075
+   ],
+   [
+    42308,
+    -33.1,
+    0.068
+   ],
+   [
+    42408,
+    -33.8,
+    0.073
+   ],
+   [
+    42508,
+    -32.5,
+    0.085
+   ],
+   [
+    42608,
+    -33.4,
+    0.073
+   ],
+   [
+    42708,
+    -32.8,
+    0.078
+   ],
+   [
+    42808,
+    -33.1,
+    0.081
+   ],
+   [
+    42908,
+    -33.2,
+    0.07
+   ],
+   [
+    43008,
+    -33.8,
+    0.066
+   ],
+   [
+    43108,
+    -33.6,
+    0.075
+   ],
+   [
+    43208,
+    -33.5,
+    0.062
+   ],
+   [
+    43308,
+    -33.7,
+    0.068
+   ],
+   [
+    43408,
+    -33.2,
+    0.066
+   ],
+   [
+    43508,
+    -33.6,
+    0.067
+   ],
+   [
+    43608,
+    -33.5,
+    0.063
+   ],
+   [
+    43708,
+    -33.5,
+    0.07
+   ],
+   [
+    43808,
+    -32.5,
+    0.091
+   ],
+   [
+    43908,
+    -29.2,
+    0.098
+   ],
+   [
+    44008,
+    -29.4,
+    0.097
+   ],
+   [
+    44108,
+    -29.3,
+    0.093
+   ],
+   [
+    44208,
+    -29.5,
+    0.095
+   ],
+   [
+    44308,
+    -29.4,
+    0.106
+   ],
+   [
+    44408,
+    -29.4,
+    0.105
+   ],
+   [
+    44508,
+    -29.5,
+    0.089
+   ],
+   [
+    44608,
+    -29.6,
+    0.088
+   ],
+   [
+    44708,
+    -31.7,
+    0.082
+   ],
+   [
+    44808,
+    -33.7,
+    0.069
+   ],
+   [
+    44908,
+    -33.9,
+    0.069
+   ],
+   [
+    45008,
+    -33.9,
+    0.061
+   ],
+   [
+    45108,
+    -30.4,
+    0.102
+   ],
+   [
+    45208,
+    -31.1,
+    0.088
+   ],
+   [
+    45308,
+    -34,
+    0.067
+   ],
+   [
+    45408,
+    -30,
+    0.091
+   ],
+   [
+    45508,
+    -30,
+    0.097
+   ],
+   [
+    45608,
+    -30,
+    0.093
+   ],
+   [
+    45708,
+    -34.5,
+    0.053
+   ],
+   [
+    45808,
+    -34.9,
+    0.078
+   ],
+   [
+    45909,
+    -34.7,
+    0.066
+   ],
+   [
+    46008,
+    -35,
+    0.055
+   ],
+   [
+    46108,
+    -34.8,
+    0.068
+   ],
+   [
+    46208,
+    -34.8,
+    0.064
+   ],
+   [
+    46308,
+    -34.9,
+    0.054
+   ],
+   [
+    46408,
+    -35.9,
+    0.056
+   ],
+   [
+    46508,
+    -34.9,
+    0.055
+   ],
+   [
+    46608,
+    -35.4,
+    0.065
+   ],
+   [
+    46708,
+    -35.2,
+    0.053
+   ],
+   [
+    46808,
+    -35.7,
+    0.052
+   ],
+   [
+    46908,
+    -35.6,
+    0.049
+   ],
+   [
+    47008,
+    -36.4,
+    0.055
+   ],
+   [
+    47108,
+    -36.3,
+    0.058
+   ],
+   [
+    47208,
+    -36,
+    0.053
+   ],
+   [
+    47308,
+    -36.4,
+    0.057
+   ],
+   [
+    47408,
+    -35.8,
+    0.059
+   ],
+   [
+    47508,
+    -36.2,
+    0.055
+   ],
+   [
+    47610,
+    -36,
+    0.05
+   ],
+   [
+    47708,
+    -36.1,
+    0.051
+   ],
+   [
+    47808,
+    -35.8,
+    0.066
+   ],
+   [
+    47908,
+    -35.5,
+    0.056
+   ],
+   [
+    48008,
+    -35.7,
+    0.055
+   ],
+   [
+    48108,
+    -36.5,
+    0.048
+   ],
+   [
+    48208,
+    -36.4,
+    0.051
+   ],
+   [
+    48308,
+    -36.2,
+    0.058
+   ],
+   [
+    48408,
+    -35.9,
+    0.053
+   ],
+   [
+    48508,
+    -36.4,
+    0.052
+   ],
+   [
+    48608,
+    -36.2,
+    0.049
+   ],
+   [
+    48708,
+    -36.5,
+    0.047
+   ],
+   [
+    48808,
+    -36.5,
+    0.056
+   ],
+   [
+    48908,
+    -36.2,
+    0.061
+   ],
+   [
+    49008,
+    -36,
+    0.054
+   ],
+   [
+    49108,
+    -36.2,
+    0.054
+   ],
+   [
+    49208,
+    -35.9,
+    0.053
+   ],
+   [
+    49308,
+    -35.8,
+    0.057
+   ],
+   [
+    49408,
+    -36.4,
+    0.053
+   ],
+   [
+    49508,
+    -35.9,
+    0.05
+   ],
+   [
+    49608,
+    -36.6,
+    0.048
+   ],
+   [
+    49708,
+    -36,
+    0.048
+   ],
+   [
+    49808,
+    -36.1,
+    0.056
+   ],
+   [
+    49908,
+    -35.9,
+    0.057
+   ],
+   [
+    50008,
+    -36,
+    0.049
+   ],
+   [
+    50108,
+    -35.7,
+    0.059
+   ],
+   [
+    50208,
+    -35.6,
+    0.056
+   ],
+   [
+    50308,
+    -35.6,
+    0.054
+   ],
+   [
+    50408,
+    -36.2,
+    0.052
+   ],
+   [
+    50508,
+    -35.4,
+    0.051
+   ],
+   [
+    50608,
+    -35.7,
+    0.07
+   ],
+   [
+    50708,
+    -35.2,
+    0.059
+   ],
+   [
+    50808,
+    -35.5,
+    0.06
+   ],
+   [
+    50908,
+    -35.5,
+    0.052
+   ],
+   [
+    51011,
+    -36,
+    0.053
+   ],
+   [
+    51108,
+    -35.6,
+    0.068
+   ],
+   [
+    51208,
+    -35.4,
+    0.051
+   ],
+   [
+    51308,
+    -35.3,
+    0.059
+   ],
+   [
+    51408,
+    -35,
+    0.066
+   ],
+   [
+    51508,
+    -35.2,
+    0.059
+   ],
+   [
+    51608,
+    -34.8,
+    0.055
+   ],
+   [
+    51708,
+    -34.7,
+    0.058
+   ],
+   [
+    51808,
+    -34.3,
+    0.07
+   ],
+   [
+    51908,
+    -33.9,
+    0.059
+   ],
+   [
+    52008,
+    -34,
+    0.07
+   ],
+   [
+    52108,
+    -34.7,
+    0.054
+   ],
+   [
+    52208,
+    -34.4,
+    0.068
+   ],
+   [
+    52308,
+    -34.2,
+    0.062
+   ],
+   [
+    52408,
+    -33.6,
+    0.069
+   ],
+   [
+    52508,
+    -34.3,
+    0.061
+   ],
+   [
+    52608,
+    -33.8,
+    0.064
+   ],
+   [
+    52708,
+    -34,
+    0.063
+   ],
+   [
+    52808,
+    -34.2,
+    0.078
+   ],
+   [
+    52908,
+    -33.7,
+    0.083
+   ],
+   [
+    53008,
+    -33.9,
+    0.067
+   ],
+   [
+    53108,
+    -33.7,
+    0.077
+   ],
+   [
+    53208,
+    -33.3,
+    0.08
+   ],
+   [
+    53308,
+    -33.3,
+    0.072
+   ],
+   [
+    53408,
+    -33.7,
+    0.076
+   ],
+   [
+    53508,
+    -33.5,
+    0.074
+   ],
+   [
+    53608,
+    -34,
+    0.065
+   ],
+   [
+    53708,
+    -33.3,
+    0.065
+   ],
+   [
+    53808,
+    -33.6,
+    0.071
+   ],
+   [
+    53908,
+    -33.2,
+    0.071
+   ],
+   [
+    54008,
+    -33.4,
+    0.067
+   ],
+   [
+    54108,
+    -33.2,
+    0.087
+   ],
+   [
+    54208,
+    -33.1,
+    0.08
+   ],
+   [
+    54308,
+    -32.9,
+    0.066
+   ],
+   [
+    54408,
+    -33.6,
+    0.074
+   ],
+   [
+    54508,
+    -32.6,
+    0.075
+   ],
+   [
+    54608,
+    -33.3,
+    0.083
+   ],
+   [
+    54708,
+    -32.8,
+    0.077
+   ],
+   [
+    54808,
+    -33.2,
+    0.071
+   ],
+   [
+    54908,
+    -33.2,
+    0.071
+   ],
+   [
+    55008,
+    -34,
+    0.071
+   ],
+   [
+    55108,
+    -33.7,
+    0.07
+   ],
+   [
+    55208,
+    -33.3,
+    0.069
+   ],
+   [
+    55308,
+    -33.3,
+    0.082
+   ],
+   [
+    55408,
+    -33.3,
+    0.079
+   ],
+   [
+    55508,
+    -33.5,
+    0.069
+   ],
+   [
+    55608,
+    -33,
+    0.068
+   ],
+   [
+    55708,
+    -33.2,
+    0.066
+   ],
+   [
+    55808,
+    -33,
+    0.083
+   ],
+   [
+    55908,
+    -32.7,
+    0.064
+   ],
+   [
+    56008,
+    -32.8,
+    0.08
+   ],
+   [
+    56108,
+    -33.5,
+    0.072
+   ],
+   [
+    56208,
+    -33.5,
+    0.075
+   ],
+   [
+    56308,
+    -33.4,
+    0.073
+   ],
+   [
+    56408,
+    -32.9,
+    0.075
+   ],
+   [
+    56508,
+    -33.6,
+    0.075
+   ],
+   [
+    56608,
+    -33.3,
+    0.07
+   ],
+   [
+    56708,
+    -33.8,
+    0.078
+   ],
+   [
+    56808,
+    -33.8,
+    0.08
+   ],
+   [
+    56908,
+    -33.6,
+    0.085
+   ],
+   [
+    57008,
+    -33.6,
+    0.069
+   ],
+   [
+    57108,
+    -33.6,
+    0.077
+   ],
+   [
+    57208,
+    -33.5,
+    0.063
+   ],
+   [
+    57308,
+    -33.6,
+    0.077
+   ],
+   [
+    57408,
+    -34.2,
+    0.065
+   ],
+   [
+    57508,
+    -34,
+    0.064
+   ],
+   [
+    57608,
+    -34.6,
+    0.062
+   ],
+   [
+    57708,
+    -34.1,
+    0.065
+   ],
+   [
+    57808,
+    -34.6,
+    0.075
+   ],
+   [
+    57908,
+    -34.4,
+    0.066
+   ],
+   [
+    58008,
+    -34.5,
+    0.07
+   ],
+   [
+    58108,
+    -34.5,
+    0.072
+   ],
+   [
+    58208,
+    -34.6,
+    0.066
+   ],
+   [
+    58308,
+    -34.4,
+    0.065
+   ],
+   [
+    58408,
+    -35.2,
+    0.052
+   ],
+   [
+    58508,
+    -34.4,
+    0.068
+   ],
+   [
+    58608,
+    -35.1,
+    0.058
+   ],
+   [
+    58708,
+    -34.6,
+    0.061
+   ],
+   [
+    58808,
+    -35.2,
+    0.051
+   ],
+   [
+    58908,
+    -35.1,
+    0.059
+   ],
+   [
+    59008,
+    -35.8,
+    0.057
+   ],
+   [
+    59108,
+    -35.9,
+    0.053
+   ],
+   [
+    59208,
+    -35.8,
+    0.056
+   ],
+   [
+    59308,
+    -35.6,
+    0.061
+   ],
+   [
+    59408,
+    -35.5,
+    0.064
+   ],
+   [
+    59508,
+    -35.9,
+    0.054
+   ],
+   [
+    59608,
+    -35.6,
+    0.052
+   ],
+   [
+    59708,
+    -35.9,
+    0.046
+   ],
+   [
+    59808,
+    -35.4,
+    0.062
+   ],
+   [
+    59908,
+    -35.6,
+    0.053
+   ],
+   [
+    60008,
+    -35.5,
+    0.05
+   ],
+   [
+    60108,
+    -36.4,
+    0.053
+   ],
+   [
+    60208,
+    -36,
+    0.05
+   ],
+   [
+    60308,
+    -36,
+    0.05
+   ],
+   [
+    60408,
+    -35.6,
+    0.056
+   ],
+   [
+    60508,
+    -36.3,
+    0.053
+   ],
+   [
+    60608,
+    -35.9,
+    0.055
+   ],
+   [
+    60708,
+    -36.4,
+    0.059
+   ],
+   [
+    60808,
+    -36.7,
+    0.054
+   ],
+   [
+    60908,
+    -36.2,
+    0.059
+   ],
+   [
+    61008,
+    -36.1,
+    0.052
+   ],
+   [
+    61108,
+    -36.2,
+    0.058
+   ],
+   [
+    61208,
+    -35.9,
+    0.051
+   ],
+   [
+    61308,
+    -35.9,
+    0.057
+   ],
+   [
+    61408,
+    -36.3,
+    0.051
+   ],
+   [
+    61508,
+    -36.1,
+    0.051
+   ],
+   [
+    61608,
+    -36.8,
+    0.047
+   ],
+   [
+    61708,
+    -35.8,
+    0.06
+   ],
+   [
+    61808,
+    -36.3,
+    0.051
+   ],
+   [
+    61908,
+    -36.2,
+    0.056
+   ],
+   [
+    62008,
+    -36.3,
+    0.053
+   ],
+   [
+    62108,
+    -36.2,
+    0.057
+   ],
+   [
+    62209,
+    -36,
+    0.058
+   ],
+   [
+    62308,
+    -35.8,
+    0.052
+   ],
+   [
+    62408,
+    -36.5,
+    0.047
+   ],
+   [
+    62508,
+    -35.5,
+    0.05
+   ],
+   [
+    62608,
+    -36,
+    0.053
+   ],
+   [
+    62708,
+    -35.5,
+    0.056
+   ],
+   [
+    62808,
+    -35.7,
+    0.054
+   ],
+   [
+    62908,
+    -35.7,
+    0.052
+   ],
+   [
+    63008,
+    -36.4,
+    0.056
+   ],
+   [
+    63108,
+    -36.2,
+    0.054
+   ],
+   [
+    63208,
+    -35.7,
+    0.047
+   ],
+   [
+    63308,
+    -35.7,
+    0.062
+   ],
+   [
+    63408,
+    -35.2,
+    0.06
+   ],
+   [
+    63508,
+    -35.5,
+    0.054
+   ],
+   [
+    63608,
+    -35.3,
+    0.058
+   ],
+   [
+    63708,
+    -35.1,
+    0.06
+   ],
+   [
+    63808,
+    -34.8,
+    0.074
+   ],
+   [
+    63908,
+    -34.4,
+    0.054
+   ],
+   [
+    64008,
+    -34.4,
+    0.069
+   ],
+   [
+    64108,
+    -35,
+    0.057
+   ],
+   [
+    64208,
+    -34.9,
+    0.072
+   ],
+   [
+    64308,
+    -34.4,
+    0.063
+   ],
+   [
+    64408,
+    -34.1,
+    0.063
+   ],
+   [
+    64508,
+    -34.7,
+    0.06
+   ],
+   [
+    64608,
+    -34.1,
+    0.06
+   ],
+   [
+    64708,
+    -34.4,
+    0.062
+   ],
+   [
+    64808,
+    -34.6,
+    0.069
+   ],
+   [
+    64908,
+    -33.9,
+    0.06
+   ],
+   [
+    65008,
+    -33.8,
+    0.065
+   ],
+   [
+    65108,
+    -33.9,
+    0.066
+   ],
+   [
+    65208,
+    -33.6,
+    0.071
+   ],
+   [
+    65308,
+    -33.5,
+    0.072
+   ],
+   [
+    65408,
+    -33.9,
+    0.076
+   ],
+   [
+    65508,
+    -33.5,
+    0.063
+   ],
+   [
+    65608,
+    -34.2,
+    0.074
+   ],
+   [
+    65722,
+    -33.5,
+    0.077
+   ],
+   [
+    65808,
+    -33.3,
+    0.081
+   ],
+   [
+    65908,
+    -29.4,
+    0.099
+   ],
+   [
+    66008,
+    -29.1,
+    0.094
+   ],
+   [
+    66108,
+    -28.9,
+    0.089
+   ],
+   [
+    66208,
+    -29.4,
+    0.095
+   ],
+   [
+    66308,
+    -29,
+    0.104
+   ],
+   [
+    66408,
+    -29.3,
+    0.092
+   ],
+   [
+    66508,
+    -29,
+    0.094
+   ],
+   [
+    66608,
+    -29.8,
+    0.098
+   ],
+   [
+    66708,
+    -30.1,
+    0.086
+   ],
+   [
+    66808,
+    -32.8,
+    0.07
+   ],
+   [
+    66908,
+    -33.3,
+    0.069
+   ],
+   [
+    67008,
+    -33.8,
+    0.071
+   ],
+   [
+    67108,
+    -30,
+    0.099
+   ],
+   [
+    67208,
+    -30.7,
+    0.087
+   ],
+   [
+    67308,
+    -33.4,
+    0.079
+   ],
+   [
+    67408,
+    -28.9,
+    0.099
+   ],
+   [
+    67508,
+    -29.1,
+    0.105
+   ],
+   [
+    67608,
+    -29.2,
+    0.092
+   ],
+   [
+    67708,
+    -33.1,
+    0.066
+   ],
+   [
+    67808,
+    -32.7,
+    0.089
+   ],
+   [
+    67908,
+    -32.8,
+    0.071
+   ],
+   [
+    68008,
+    -32.8,
+    0.075
+   ],
+   [
+    68108,
+    -33.3,
+    0.071
+   ],
+   [
+    68208,
+    -33.4,
+    0.072
+   ],
+   [
+    68308,
+    -33.1,
+    0.07
+   ],
+   [
+    68408,
+    -32.8,
+    0.076
+   ],
+   [
+    68508,
+    -33.6,
+    0.066
+   ],
+   [
+    68608,
+    -33.3,
+    0.072
+   ],
+   [
+    68708,
+    -33.4,
+    0.066
+   ],
+   [
+    68808,
+    -33.7,
+    0.07
+   ],
+   [
+    68908,
+    -33.3,
+    0.069
+   ],
+   [
+    69008,
+    -33.5,
+    0.07
+   ],
+   [
+    69108,
+    -33.6,
+    0.084
+   ],
+   [
+    69208,
+    -33.1,
+    0.067
+   ],
+   [
+    69308,
+    -33.3,
+    0.074
+   ],
+   [
+    69408,
+    -33.9,
+    0.081
+   ],
+   [
+    69508,
+    -33.5,
+    0.063
+   ],
+   [
+    69608,
+    -34.2,
+    0.064
+   ],
+   [
+    69708,
+    -33.7,
+    0.061
+   ],
+   [
+    69808,
+    -34.3,
+    0.066
+   ],
+   [
+    69908,
+    -34.1,
+    0.063
+   ],
+   [
+    70008,
+    -34.3,
+    0.067
+   ],
+   [
+    70108,
+    -34,
+    0.068
+   ],
+   [
+    70208,
+    -34,
+    0.069
+   ],
+   [
+    70308,
+    -34.2,
+    0.061
+   ],
+   [
+    70408,
+    -35,
+    0.055
+   ],
+   [
+    70508,
+    -34,
+    0.073
+   ],
+   [
+    70608,
+    -34.8,
+    0.07
+   ],
+   [
+    70708,
+    -34.2,
+    0.061
+   ],
+   [
+    70810,
+    -34.7,
+    0.058
+   ],
+   [
+    70908,
+    -34.8,
+    0.055
+   ],
+   [
+    71008,
+    -35.6,
+    0.06
+   ],
+   [
+    71108,
+    -35.6,
+    0.059
+   ],
+   [
+    71208,
+    -35.2,
+    0.055
+   ],
+   [
+    71308,
+    -35.4,
+    0.063
+   ],
+   [
+    71408,
+    -35.1,
+    0.06
+   ],
+   [
+    71508,
+    -35.7,
+    0.056
+   ],
+   [
+    71608,
+    -35.3,
+    0.053
+   ],
+   [
+    71708,
+    -35.5,
+    0.05
+   ],
+   [
+    71808,
+    -35,
+    0.066
+   ],
+   [
+    71908,
+    -35.1,
+    0.056
+   ],
+   [
+    72008,
+    -35.4,
+    0.054
+   ],
+   [
+    72108,
+    -35.8,
+    0.049
+   ],
+   [
+    72208,
+    -35.8,
+    0.053
+   ],
+   [
+    72308,
+    -35.8,
+    0.063
+   ],
+   [
+    72408,
+    -35.4,
+    0.056
+   ],
+   [
+    72508,
+    -36,
+    0.056
+   ],
+   [
+    72608,
+    -36,
+    0.051
+   ],
+   [
+    72708,
+    -36.2,
+    0.05
+   ],
+   [
+    72808,
+    -36.5,
+    0.057
+   ],
+   [
+    72908,
+    -36,
+    0.057
+   ],
+   [
+    73008,
+    -35.9,
+    0.053
+   ],
+   [
+    73108,
+    -36.2,
+    0.048
+   ],
+   [
+    73208,
+    -36,
+    0.054
+   ],
+   [
+    73308,
+    -35.8,
+    0.055
+   ],
+   [
+    73408,
+    -36.7,
+    0.052
+   ],
+   [
+    73508,
+    -36.1,
+    0.049
+   ],
+   [
+    73608,
+    -36.7,
+    0.049
+   ],
+   [
+    73708,
+    -36.2,
+    0.047
+   ],
+   [
+    73808,
+    -36.6,
+    0.059
+   ],
+   [
+    73908,
+    -36.3,
+    0.05
+   ],
+   [
+    74008,
+    -36.5,
+    0.048
+   ],
+   [
+    74110,
+    -36,
+    0.059
+   ],
+   [
+    74208,
+    -36.3,
+    0.057
+   ],
+   [
+    74308,
+    -36.1,
+    0.049
+   ],
+   [
+    74408,
+    -36.5,
+    0.051
+   ],
+   [
+    74508,
+    -35.9,
+    0.058
+   ],
+   [
+    74608,
+    -44.5,
+    0.022
+   ],
+   [
+    74708,
+    -54.7,
+    0.007
+   ],
+   [
+    74808,
+    -65.9,
+    0.002
+   ],
+   [
+    74908,
+    -76.7,
+    0.001
+   ],
+   [
+    75008,
+    -88,
+    0
+   ],
+   [
+    75108,
+    -98.8,
+    0
+   ],
+   [
+    75208,
+    -109.1,
+    0
+   ],
+   [
+    75308,
+    -121.1,
+    0
+   ],
+   [
+    75408,
+    -180,
+    0
+   ],
+   [
+    75508,
+    -44.9,
+    0.023
+   ],
+   [
+    75608,
+    -39.1,
+    0.039
+   ],
+   [
+    75708,
+    -37,
+    0.046
+   ],
+   [
+    75808,
+    -35.8,
+    0.059
+   ],
+   [
+    75908,
+    -35.1,
+    0.049
+   ],
+   [
+    76008,
+    -35.1,
+    0.062
+   ],
+   [
+    76108,
+    -35.4,
+    0.053
+   ],
+   [
+    76208,
+    -35.2,
+    0.061
+   ],
+   [
+    76308,
+    -35,
+    0.068
+   ]
+  ],
+  "pre_gesture_sources": [
+   {
+    "k": "src",
+    "t": 134.6999999999971,
+    "node": "OscillatorNode",
+    "loop": false,
+    "state": "suspended",
+    "ahead": 0
+   }
+  ],
+  "sources_total": 45,
+  "media_total": 0
+ },
+ "page_errors": [],
+ "screens_secondary": [],
+ "screens_total": []
+}  "visible": "Still water",
      "tag": "button",
      "id": "still",
      "cls": "ghost lever",

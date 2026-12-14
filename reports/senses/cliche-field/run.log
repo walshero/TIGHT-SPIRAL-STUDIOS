@@ -1,49 +1,33 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
 == STUDIO SENSES  ./cliche-field.html
-  SENSES CRAWL  cliche-field.html  md5 f31fef6a01542952515881f792a469ff
-    states 2 · steps 22 · audio sources 0 · page errors 0 · external requests 0
-    coverage SHALLOW  1/3 screens reached: startScreen  (never reached: winScreen, overScreen)
+  SENSES CRAWL  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f
+    states 3 · steps 29 · audio sources 0 · page errors 0 · external requests 0
+    coverage SHALLOW  2/3 screens reached: startScreen, winScreen  (never reached: overScreen)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-field/manifest.json
 -- ears
-  STUDIO EARS · LAYER 1  cliche-field.html  md5 f31fef6a01542952515881f792a469ff
+  STUDIO EARS · LAYER 1  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  cliche-field.html  md5 f31fef6a01542952515881f792a469ff  (22 taps, 2 states)
-  HALT  P3 shallow: never reached winScreen, overScreen
+  STUDIO FINGERS · PLAY  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f  (29 taps, 3 states)
+  HALT  P3 shallow: never reached overScreen
   VERDICT HALT
 -- feel
   FEEL PROBE  cliche-field.html
-    taps 8  answered 8  median first answer ~60 ms
-    frames 434  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    taps 7  answered 7  median first answer ~60 ms
+    frames 411  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under p.rules in this state, so a tap cannot reach it
+    WARN F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)
+    WARN F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)
     == PASS
 -- top floor
-  HALT ./cliche-field.html
-    HALT T1 iphone: 1 buried text: SPAN "75e938c" under rk
-    HALT T1 iphone-se: 5 buried text: SPAN "75e938c" under rk; kicker "Tight Spiral Studios" under tsp-rot
-  TOP FLOOR: 0 pass, 1 halt, 0 retired (skipped)
+  PASS ./cliche-field.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 54 defect(s):
-         CLIPPED_TEXT [default] div.hud-item "Cleared" is cut off by 139px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] b "0" is cut off by 139px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] div.hud-item.gold "Story" is cut off by 139px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] b "0/6" is cut off by 139px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] div.hud-item.good.meterwrap "Shields" is cut off by 136px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] div.kicker "Tight Spiral Studios" is cut off by 303px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] h1 "Cliché" is cut off by 273px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] span.strike "Field" is cut off by 278px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] span.tsp-lab "Lab" is cut off by 266px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] p.lede "Everything drifting out ther" is cut off by 220px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] p.rules "Think it's a" is cut off by 134px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] span.h "cliché" is cut off by 131px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] b "Fire" is cut off by 131px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         CLIPPED_TEXT [default] span.g "living line" is cut off by 87px inside div (250px box holding 397px of content). Text that is laid out and then discarded is text nobody can read.
-         ... +40 more
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  cliche-field.html  md5 f31fef6a01542952515881f792a469ff
-    sighted.md 44 lines · ear.md 49 lines · fingers-states.json: 0 under-floor targets across 2 states
+  PERSONAS  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f
+    sighted.md 58 lines · ear.md 61 lines · fingers-states.json: 0 under-floor targets across 3 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-field; they predict, the founder's play grades)
 exit=1

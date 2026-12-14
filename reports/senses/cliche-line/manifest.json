@@ -1,21 +1,21 @@
 {
  "build": "cliche-line.html",
- "md5": "7840a83cf0e2ea857a9e258ff94c4b28",
- "sha256": "a21746c0fd487276a31e3b5cf3e48b5ba431744ed13823035832e22c1c229b4e",
+ "md5": "80ed25f21c7806bc249ff35651aa3581",
+ "sha256": "968cd16df91311787984620d7b10d3d1830f7c145bea750bd13eec4364d59521",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T17:00:37+0000",
+ "crawled": "2026-12-14T18:49:19+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
    "n": 0,
-   "sig": "ceebd576eaca",
+   "sig": "231f9f12d2e7",
    "reached_by": "cold load",
    "png": "states/00.png",
    "aria": "states/00.aria.txt",
-   "screen": "startScreen",
+   "screen": "",
    "controls": [
     {
      "name": "The studio",
@@ -64,7 +64,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 101,
-     "y": 359,
+     "y": 567,
      "w": 198,
      "h": 44,
      "hw": 198,
@@ -81,11 +81,11 @@
      "href": "cliche-cowpaths.html",
      "chrome": false,
      "scrollable": false,
-     "x": 36,
-     "y": 273,
-     "w": 90,
+     "x": 12,
+     "y": 784,
+     "w": 92,
      "h": 44,
-     "hw": 90,
+     "hw": 92,
      "hh": 44,
      "inView": true
     },
@@ -178,38 +178,20 @@
      "hw": 82,
      "hh": 82,
      "inView": true
-    },
-    {
-     "name": "Dismiss",
-     "visible": "\u00d7",
-     "tag": "button",
-     "id": "",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 280,
-     "y": 79,
-     "w": 44,
-     "h": 44,
-     "hw": 44,
-     "hh": 44,
-     "inView": true
     }
    ],
-   "text": "STUDIO\nCABINET\nCUT0\nLINE1\nCONTROL\nLIVES3\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Line LAB\n\nA real sentence locks behind a force field. You get a few seconds to read it and find the clich\u00e9. Then the field drops \u2014 and the sentence starts falling toward print.\n\nField up: read only. You can move, but you cannot fire yet.\nField down: the line marches. Cut the hot clich\u00e9 before it reaches press.\nNever shoot a pale word \u2014 it doesn't die, it stays wounded, and Control drops.\n\nMove \u2190\u2192\nFire Space (after field drops)\nHOLD THE LINE\n\nRead while the field holds. Fire only when it's down.\n\nTIGHT SPIRAL STUDIOS \u00b7 CONTROL BUILD\n\u2039 CABINET\nBACK\nHOME\n\nLast updated December 14, 2026\n\n\u25c0\n\u25b6\nFIRE\n\u21bb\nTurn sideways for more room\n\u00d7",
+   "text": "STUDIO\nCABINET\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Line LAB\n\nA real sentence locks behind a force field. You get a few seconds to read it and find the clich\u00e9. Then the field drops \u2014 and the sentence starts falling toward print.\n\nField up: read only. You can move, but you cannot fire yet.\nField down: the line marches. Cut the hot clich\u00e9 before it reaches press.\nNever shoot a pale word \u2014 it doesn't die, it stays wounded, and Control drops.\n\nMove \u2190\u2192\nFire Space (after field drops)\nHOLD THE LINE\n\nRead while the field holds. Fire only when it's down.\n\n\u2039 CABINET\nBACK\nHOME\n\nLast updated December 14, 2026\n\n\u25c0\n\u25b6\nFIRE",
    "headings": [
     "Clich\u00e9 Line LAB"
    ]
   },
   {
    "n": 1,
-   "sig": "44a959ac8cbe",
-   "reached_by": "step 0: Dismiss",
+   "sig": "a7398c4ee9a6",
+   "reached_by": "step 0: HOLD THE LINE",
    "png": "states/01.png",
    "aria": "states/01.aria.txt",
-   "screen": "startScreen",
+   "screen": "",
    "controls": [
     {
      "name": "The studio",
@@ -244,24 +226,6 @@
      "w": 92,
      "h": 44,
      "hw": 92,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "HOLD THE LINE",
-     "visible": "HOLD THE LINE",
-     "tag": "button",
-     "id": "startBtn",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 101,
-     "y": 359,
-     "w": 198,
-     "h": 44,
-     "hw": 198,
      "hh": 44,
      "inView": true
     },
@@ -374,25 +338,23 @@
      "inView": true
     }
    ],
-   "text": "STUDIO\nCABINET\nCUT0\nLINE1\nCONTROL\nLIVES3\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Line LAB\n\nA real sentence locks behind a force field. You get a few seconds to read it and find the clich\u00e9. Then the field drops \u2014 and the sentence starts falling toward print.\n\nField up: read only. You can move, but you cannot fire yet.\nField down: the line marches. Cut the hot clich\u00e9 before it reaches press.\nNever shoot a pale word \u2014 it doesn't die, it stays wounded, and Control drops.\n\nMove \u2190\u2192\nFire Space (after field drops)\nHOLD THE LINE\n\nRead while the field holds. Fire only when it's down.\n\nTIGHT SPIRAL STUDIOS \u00b7 CONTROL BUILD\n\u2039 CABINET\nBACK\nHOME\n\nLast updated December 14, 2026\n\n\u25c0\n\u25b6\nFIRE",
-   "headings": [
-    "Clich\u00e9 Line LAB"
-   ]
+   "text": "STUDIO\nCABINET\nCUT0\nLINE1\nCONTROL\nLIVES3\nLine under revision \u2014 M. Walsh, \u201cLudic Pedagogy,\u201d Sabbatical Report, MassBay, 2012\nTIGHT SPIRAL STUDIOS \u00b7 CONTROL BUILD\n\u2039 CABINET\nBACK\nHOME\n\nLast updated December 14, 2026\n\n\u25c0\n\u25b6\nFIRE",
+   "headings": []
   }
  ],
  "steps": [
   {
    "n": 0,
-   "label": "Dismiss",
+   "label": "HOLD THE LINE",
    "from": 0,
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1545,
+   "t_click": 1427,
    "box": [
-    280,
-    79,
-    44,
+    101,
+    567,
+    198,
     44
    ],
    "text_changed": true,
@@ -404,33 +366,12 @@
   },
   {
    "n": 1,
-   "label": "HOLD THE LINE",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 2210,
-   "box": [
-    101,
-    359,
-    198,
-    44
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 2,
    "label": "Move left",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2780,
+   "t_click": 2074,
    "box": [
     14,
     742,
@@ -445,15 +386,36 @@
    "vibrate": []
   },
   {
-   "n": 3,
+   "n": 2,
    "label": "Move right",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3337,
+   "t_click": 2643,
    "box": [
     108,
+    742,
+    82,
+    82
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 3,
+   "label": "Fire",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 3199,
+   "box": [
+    304,
     742,
     82,
     82
@@ -472,10 +434,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3892,
+   "t_click": 3751,
    "box": [
     304,
-    742,
+    741,
     82,
     82
    ],
@@ -488,17 +450,17 @@
   },
   {
    "n": 5,
-   "label": "HOLD THE LINE",
+   "label": "Move left",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4447,
+   "t_click": 4304,
    "box": [
-    101,
-    359,
-    198,
-    44
+    14,
+    742,
+    82,
+    82
    ],
    "text_changed": false,
    "oneshot_sounds": [],
@@ -509,19 +471,19 @@
   },
   {
    "n": 6,
-   "label": "Move left",
+   "label": "Move right",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5002,
+   "t_click": 4857,
    "box": [
-    14,
+    108,
     742,
     82,
     82
    ],
-   "text_changed": false,
+   "text_changed": true,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -535,10 +497,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5557,
+   "t_click": 5410,
    "box": [
     108,
-    742,
+    741,
     82,
     82
    ],
@@ -551,54 +513,12 @@
   },
   {
    "n": 8,
-   "label": "Fire",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 6112,
-   "box": [
-    304,
-    742,
-    82,
-    82
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 9,
-   "label": "HOLD THE LINE",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 6666,
-   "box": [
-    101,
-    359,
-    198,
-    44
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 10,
    "label": "Move left",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7221,
+   "t_click": 5965,
    "box": [
     14,
     742,
@@ -613,15 +533,15 @@
    "vibrate": []
   },
   {
-   "n": 11,
-   "label": "Move right",
+   "n": 9,
+   "label": "Fire",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7774,
+   "t_click": 6518,
    "box": [
-    108,
+    304,
     742,
     82,
     82
@@ -634,15 +554,15 @@
    "vibrate": []
   },
   {
-   "n": 12,
-   "label": "Fire",
+   "n": 10,
+   "label": "Move right",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8328,
+   "t_click": 7071,
    "box": [
-    304,
+    108,
     742,
     82,
     82
@@ -701,8 +621,49 @@
    "tag": "button",
    "id": ""
   },
+  null,
   {
-   "name": "Dismiss",
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "HOLD THE LINE",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  {
+   "name": "\u2039 CABINET",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Back to the Cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Move left",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Move right",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Fire",
    "tag": "button",
    "id": ""
   },
@@ -752,11 +713,6 @@
    "tag": "button",
    "id": ""
   },
-  {
-   "name": "Dismiss",
-   "tag": "button",
-   "id": ""
-  },
   null,
   {
    "name": "The studio",
@@ -803,47 +759,7 @@
    "tag": "button",
    "id": ""
   },
-  {
-   "name": "Dismiss",
-   "tag": "button",
-   "id": ""
-  },
-  null,
-  {
-   "name": "The studio",
-   "tag": "a",
-   "id": ""
-  },
-  {
-   "name": "The cabinet",
-   "tag": "a",
-   "id": ""
-  },
-  {
-   "name": "HOLD THE LINE",
-   "tag": "button",
-   "id": "startBtn"
-  },
-  {
-   "name": "\u2039 CABINET",
-   "tag": "a",
-   "id": ""
-  },
-  {
-   "name": "Back to the Cabinet",
-   "tag": "a",
-   "id": ""
-  },
-  {
-   "name": "Home",
-   "tag": "a",
-   "id": ""
-  },
-  {
-   "name": "Move left",
-   "tag": "button",
-   "id": ""
-  }
+  null
  ],
  "external_requests": [],
  "screens_seen": [
@@ -855,7 +771,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1547,
+  "first_gesture_ms": 1429.1999999999534,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

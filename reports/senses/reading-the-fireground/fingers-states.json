@@ -1,5 +1,5 @@
 {
- "stamp": "build reading-the-fireground.html \u00b7 md5 39a6ab845850fc415d34fb4fe476296f \u00b7 crawled 2026-12-14T17:17:22+0000 \u00b7 viewport 400x840",
+ "stamp": "build reading-the-fireground.html \u00b7 md5 4e365216fb8e56ba16dee10af7d00d37 \u00b7 crawled 2026-12-14T18:49:44+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -194,7 +194,7 @@
   },
   {
    "state": 10,
-   "controls_in_view": 2,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -204,6 +204,10 @@
     [
      "The cabinet",
      9
+    ],
+    [
+     "Very sure",
+     -17
     ]
    ]
   },
@@ -683,7 +687,7 @@
   },
   {
    "state": 25,
-   "controls_in_view": 2,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -693,6 +697,10 @@
     [
      "The cabinet",
      9
+    ],
+    [
+     "Very sure",
+     -17
     ]
    ]
   },
@@ -1153,7 +1161,7 @@
   },
   {
    "state": 39,
-   "controls_in_view": 2,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1163,6 +1171,10 @@
     [
      "The cabinet",
      9
+    ],
+    [
+     "Very sure",
+     -17
     ]
    ]
   },

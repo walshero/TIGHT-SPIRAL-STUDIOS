@@ -1,5 +1,5 @@
 {
- "stamp": "build cliche-city.html \u00b7 md5 c535a1383b1786975e699fc28c3c56a9 \u00b7 crawled 2026-12-14T17:00:53+0000 \u00b7 viewport 400x840",
+ "stamp": "build cliche-city.html \u00b7 md5 25538605bae2b0766c0be6bfe74beb1f \u00b7 crawled 2026-12-14T18:49:17+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -8,7 +8,7 @@
  "per_state": [
   {
    "state": 0,
-   "controls_in_view": 11,
+   "controls_in_view": 10,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -18,15 +18,26 @@
     [
      "The cabinet",
      9
-    ],
-    [
-     "Dismiss",
-     79
     ]
    ]
   },
   {
    "state": 1,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 2,
    "controls_in_view": 10,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -42,11 +53,11 @@
   }
  ],
  "taps_to_first_press_of": {
-  "Dismiss": 1,
-  "BREAK GROUND": 2,
-  "Rotate": 3,
-  "Move left": 4,
-  "Move right": 5,
-  "Drop / place": 6
+  "BREAK GROUND": 1,
+  "Rotate": 2,
+  "Move left": 3,
+  "Move right": 4,
+  "Drop / place": 5,
+  "REZONE": 16
  }
 }
