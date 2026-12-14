@@ -14,7 +14,7 @@ for log in sorted(root.glob('*/run.log')):
         if line.startswith('== SENSES:'): verdict = line.split()[2]
         t = line.strip()
         if re.match(r'^HALT (\.?/|\u2014)', t): continue   # section headers, not findings
-        if t.startswith('HALT ') or t.startswith('HALT\t') or re.match(r'^(CONTRAST|CLIP|NONTEXT|OBSCURED) ', t):
+        if t.startswith('HALT ') or t.startswith('HALT\t') or re.match(r'^(CONTRAST|CLIP\w*|NONTEXT|OBSCURED|EMOJI|ESCAPED_TEXT|FOCUS|IMAGE_FLOOR|OFFLINE|OPENING_WALL|STOP_SEPARATION|TOKEN_ROLE|TOUCH_TARGET)\b', t):
             counts[sense] = counts.get(sense, 0) + 1
             first.setdefault(sense, t[:110])
     rows.append((sum(counts.values()), log.parent.name, verdict, counts, first))
