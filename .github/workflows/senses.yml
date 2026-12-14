@@ -74,3 +74,41 @@ jobs:
           name: senses-${{ matrix.build }}
           path: reports/senses/
           retention-days: 14
+  collect:
+    # Artifacts cannot be downloaded from a Duet session, so the text of every bundle
+    # (no screenshots) and one ranked SUMMARY.md go to the senses-reports branch.
+    needs: senses
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: senses-reports
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: canon
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: senses-*
+          merge-multiple: true
+          path: bundles
+      - name: Rank the findings
+        run: python3 canon/studio-senses/senses-summary.py bundles > SUMMARY.md && cat SUMMARY.md
+      - name: Publish text bundles to the senses-reports branch
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          git clone --quiet --no-checkout "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" out
+          cd out
+          if git ls-remote --exit-code --heads origin senses-reports >/dev/null; then
+            git fetch --quiet --depth=1 origin senses-reports && git checkout --quiet -B senses-reports FETCH_HEAD
+          else
+            git checkout --quiet --orphan senses-reports && git rm -rqf . || true
+          fi
+          mkdir -p reports/senses
+          (cd ../bundles && find . -type f \( -name '*.json' -o -name '*.md' -o -name '*.log' -o -name '*.md5' \) -print0 | xargs -0 -I{} cp --parents {} ../out/reports/senses/)
+          cp ../SUMMARY.md reports/senses/SUMMARY.md
+          git add -A reports
+          git -c user.name="studio-senses" -c user.email="noreply@github.com" commit --quiet -m "Senses run: $RUN_URL" || echo "nothing new"
+          git push --quiet origin senses-reports

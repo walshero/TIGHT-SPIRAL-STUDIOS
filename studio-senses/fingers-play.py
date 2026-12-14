@@ -76,7 +76,12 @@ def judge(m, secondary=()):
     tot = m.get('screens_total') or []
     got = set(m.get('screens_seen') or [])
     miss = [x for x in tot if x not in got]
-    if not tot: halts.append("P3 shallow: the bundle predates crawl v2 (no screen census); re-crawl")
+    # 2026-12-14: a v2 crawl of a single-scene build has an empty census by design
+    # (senses-run prints "coverage not judged"). Only a pre-v2 bundle is shallow here;
+    # v1 halted every single-scene game, so the HALT stopped meaning anything.
+    v2 = str(m.get('tool', '')).startswith('senses-crawl.py v2')
+    if not tot and not v2: halts.append("P3 shallow: the bundle predates crawl v2 (no screen census); re-crawl")
+    elif not tot: warns.append("P3 single-scene build: no .screen census, coverage not judged")
     elif miss: halts.append(f"P3 shallow: never reached {', '.join(miss)}")
     # P4
     run, last = 0, None
@@ -106,6 +111,8 @@ def self_test():
     verb = dict(base, steps=[dict(s, needs_scroll=(s['label'] == 'Boost')) for s in good['steps']])
     nxt = dict(base, steps=[dict(s, needs_scroll=(s['label'] == 'Next')) for s in good['steps']])
     shallow = dict(good, screens_seen=["sc-a"])
+    v1_scene = dict(good, screens_total=[], screens_seen=[])
+    v2_scene = dict(v1_scene, tool="senses-crawl.py v2.1")
     st2 = [st(0, "sc-a"), dict(st(1, "sc-a"), controls=[{"name": "Next"}]), st(2, "sc-b")]
     after = dict(base, states=st2, steps=[{"label": "Boost", "from": 0, "to": 1, "text_changed": True},
                                           {"label": "Boost", "from": 1, "to": 1, "text_changed": True, "needs_scroll": True},
@@ -113,6 +120,7 @@ def self_test():
     once = dict(base, steps=[dict(good['steps'][0], needs_scroll=True)] + good['steps'][1:])
     cases = [("clean play", good, False), ("verb below fold (Flok v25)", verb, True),
              ("win button below fold (Flok v27)", nxt, True), ("shallow crawl (crawl v1)", shallow, True),
+             ("no census, pre-v2 bundle", v1_scene, True), ("single-scene build, v2 crawl", v2_scene, False),
              ("verb tapped after the win, off screen", after, False),
              ("one scroll to the verb, then it stays (Flok v33 brief-first)", once, False)]
     ok = True
