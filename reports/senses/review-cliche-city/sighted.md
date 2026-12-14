@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-cliche-city.html
 
-build review-cliche-city.html · md5 6f4aa58ab4802a467e0e0a3f6b498382 · crawled 2026-12-14T17:42:40+0000 · viewport 400x840
+build review-cliche-city.html · md5 952e5fed07d78af6004e44c3f5928e04 · crawled 2026-12-14T17:48:21+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -18,12 +18,12 @@ controls in view: ['The studio', 'The cabinet', '‹ CABINET', 'Back to the Clic
 visible text (first 600 chars):
 > Studio / Cabinet /  / Last updated December 14, 2026 / · v16 75e938c /  / SCORE0 / FLOORS0 / LANDMARKS0 / PLACED0 / TIGHT SPIRAL STUDIOS · CITY BUILD / ‹ CABINET / Back / Home / ◀ / ▶ / ROTATE / DROP / ↻ / Turn sideways for more room / ×
 
-## State 2  (reached by: step 14: Drop / place)
+## State 2  (reached by: step 18: Drop / place)
 screenshot: states/02.png
 headings: ['Game over']
 controls in view: ['The studio', 'The cabinet', 'REZONE', '‹ CABINET', 'Back to the Cliché cabinet', 'Home', 'Move left', 'Move right', 'Rotate', 'Drop / place', 'Dismiss']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 14, 2026 / · v16 75e938c /  / SCORE0 / FLOORS0 / LANDMARKS0 / PLACED9 / URBAN SPRAWL / Game over /  / You raised 0 floors and 0 landmarks — score 0. /  / Sprawl got ahead of you. Rotate more, zone tighter, and the floors will come. /  / REZONE / ‹ CABINET / Back / Home / ◀ / ▶ / ROTATE / DROP / ↻ / Turn sideways for more room / ×
+> Studio / Cabinet /  / Last updated December 14, 2026 / · v16 75e938c /  / SCORE0 / FLOORS0 / LANDMARKS0 / PLACED13 / URBAN SPRAWL / Game over /  / You raised 0 floors and 0 landmarks — score 0. /  / Sprawl got ahead of you. Rotate more, zone tighter, and the floors will come. /  / REZONE / ‹ CABINET / Back / Home / ◀ / ▶ / ROTATE / DROP / ↻ / Turn sideways for more room / ×
 
 ## Steps (what was tapped, where it led)
 
@@ -41,12 +41,12 @@ visible text (first 600 chars):
 - step 11: tap "Drop / place" at y=742 -> state 1
 - step 12: tap "Drop / place" at y=742 -> state 1
 - step 13: tap "Drop / place" at y=742 -> state 1
-- step 14: tap "Drop / place" at y=742 -> state 2 (new)
-- step 15: tap "REZONE" at y=494 -> state 1
+- step 14: tap "Drop / place" at y=742 -> state 1
+- step 15: tap "Drop / place" at y=742 -> state 1
 - step 16: tap "Drop / place" at y=742 -> state 1
 - step 17: tap "Drop / place" at y=742 -> state 1
-- step 18: tap "Drop / place" at y=742 -> state 1
-- step 19: tap "Drop / place" at y=742 -> state 1
+- step 18: tap "Drop / place" at y=742 -> state 2 (new)
+- step 19: tap "REZONE" at y=494 -> state 1
 - step 20: tap "Drop / place" at y=742 -> state 1
 - step 21: tap "Drop / place" at y=742 -> state 1
 - step 22: tap "Drop / place" at y=742 -> state 1
@@ -56,12 +56,12 @@ visible text (first 600 chars):
 - step 26: tap "Drop / place" at y=742 -> state 1
 - step 27: tap "Drop / place" at y=742 -> state 1
 - step 28: tap "Drop / place" at y=742 -> state 1
-- step 29: tap "Drop / place" at y=742 -> state 2
-- step 30: tap "REZONE" at y=494 -> state 1
+- step 29: tap "Drop / place" at y=742 -> state 1
+- step 30: tap "Drop / place" at y=742 -> state 1
 - step 31: tap "Drop / place" at y=742 -> state 1
 - step 32: tap "Drop / place" at y=742 -> state 1
-- step 33: tap "Drop / place" at y=742 -> state 1
-- step 34: tap "Drop / place" at y=742 -> state 1
+- step 33: tap "Drop / place" at y=742 -> state 2
+- step 34: tap "REZONE" at y=494 -> state 1
 - step 35: tap "Drop / place" at y=742 -> state 1
 - step 36: tap "Drop / place" at y=742 -> state 1
 - step 37: tap "Drop / place" at y=742 -> state 1
@@ -71,12 +71,12 @@ visible text (first 600 chars):
 - step 41: tap "Drop / place" at y=742 -> state 1
 - step 42: tap "Drop / place" at y=742 -> state 1
 - step 43: tap "Drop / place" at y=742 -> state 1
-- step 44: tap "Drop / place" at y=742 -> state 2
-- step 45: tap "REZONE" at y=494 -> state 1
+- step 44: tap "Drop / place" at y=742 -> state 1
+- step 45: tap "Drop / place" at y=742 -> state 1
 - step 46: tap "Drop / place" at y=742 -> state 1
 - step 47: tap "Drop / place" at y=742 -> state 1
-- step 48: tap "Drop / place" at y=742 -> state 1
-- step 49: tap "Drop / place" at y=742 -> state 1
+- step 48: tap "Drop / place" at y=742 -> state 2
+- step 49: tap "REZONE" at y=494 -> state 1
 - step 50: tap "Drop / place" at y=742 -> state 1
 - step 51: tap "Drop / place" at y=742 -> state 1
 - step 52: tap "Drop / place" at y=742 -> state 1
@@ -86,12 +86,12 @@ visible text (first 600 chars):
 - step 56: tap "Drop / place" at y=742 -> state 1
 - step 57: tap "Drop / place" at y=742 -> state 1
 - step 58: tap "Drop / place" at y=742 -> state 1
-- step 59: tap "Drop / place" at y=742 -> state 2
-- step 60: tap "REZONE" at y=494 -> state 1
+- step 59: tap "Drop / place" at y=742 -> state 1
+- step 60: tap "Drop / place" at y=742 -> state 1
 - step 61: tap "Drop / place" at y=742 -> state 1
 - step 62: tap "Drop / place" at y=742 -> state 1
-- step 63: tap "Drop / place" at y=742 -> state 1
-- step 64: tap "Drop / place" at y=742 -> state 1
+- step 63: tap "Drop / place" at y=742 -> state 2
+- step 64: tap "REZONE" at y=494 -> state 1
 - step 65: tap "Drop / place" at y=742 -> state 1
 - step 66: tap "Drop / place" at y=742 -> state 1
 - step 67: tap "Drop / place" at y=742 -> state 1
@@ -101,12 +101,12 @@ visible text (first 600 chars):
 - step 71: tap "Drop / place" at y=742 -> state 1
 - step 72: tap "Drop / place" at y=742 -> state 1
 - step 73: tap "Drop / place" at y=742 -> state 1
-- step 74: tap "Drop / place" at y=742 -> state 2
-- step 75: tap "REZONE" at y=494 -> state 1
+- step 74: tap "Drop / place" at y=742 -> state 1
+- step 75: tap "Drop / place" at y=742 -> state 1
 - step 76: tap "Drop / place" at y=742 -> state 1
 - step 77: tap "Drop / place" at y=742 -> state 1
-- step 78: tap "Drop / place" at y=742 -> state 1
-- step 79: tap "Drop / place" at y=742 -> state 1
+- step 78: tap "Drop / place" at y=742 -> state 2
+- step 79: tap "REZONE" at y=494 -> state 1
 - step 80: tap "Drop / place" at y=742 -> state 1
 - step 81: tap "Drop / place" at y=742 -> state 1
 - step 82: tap "Drop / place" at y=742 -> state 1
@@ -116,12 +116,12 @@ visible text (first 600 chars):
 - step 86: tap "Drop / place" at y=742 -> state 1
 - step 87: tap "Drop / place" at y=742 -> state 1
 - step 88: tap "Drop / place" at y=742 -> state 1
-- step 89: tap "Drop / place" at y=742 -> state 2
-- step 90: tap "REZONE" at y=494 -> state 1
+- step 89: tap "Drop / place" at y=742 -> state 1
+- step 90: tap "Drop / place" at y=742 -> state 1
 - step 91: tap "Drop / place" at y=742 -> state 1
 - step 92: tap "Drop / place" at y=742 -> state 1
-- step 93: tap "Drop / place" at y=742 -> state 1
-- step 94: tap "Drop / place" at y=742 -> state 1
+- step 93: tap "Drop / place" at y=742 -> state 2
+- step 94: tap "REZONE" at y=494 -> state 1
 - step 95: tap "Drop / place" at y=742 -> state 1
 - step 96: tap "Drop / place" at y=742 -> state 1
 - step 97: tap "Drop / place" at y=742 -> state 1
@@ -131,12 +131,12 @@ visible text (first 600 chars):
 - step 101: tap "Drop / place" at y=742 -> state 1
 - step 102: tap "Drop / place" at y=742 -> state 1
 - step 103: tap "Drop / place" at y=742 -> state 1
-- step 104: tap "Drop / place" at y=742 -> state 2
-- step 105: tap "REZONE" at y=494 -> state 1
+- step 104: tap "Drop / place" at y=742 -> state 1
+- step 105: tap "Drop / place" at y=742 -> state 1
 - step 106: tap "Drop / place" at y=742 -> state 1
 - step 107: tap "Drop / place" at y=742 -> state 1
-- step 108: tap "Drop / place" at y=742 -> state 1
-- step 109: tap "Drop / place" at y=742 -> state 1
+- step 108: tap "Drop / place" at y=742 -> state 2
+- step 109: tap "REZONE" at y=494 -> state 1
 - step 110: tap "Drop / place" at y=742 -> state 1
 - step 111: tap "Drop / place" at y=742 -> state 1
 - step 112: tap "Drop / place" at y=742 -> state 1
@@ -146,4 +146,4 @@ visible text (first 600 chars):
 - step 116: tap "Drop / place" at y=742 -> state 1
 - step 117: tap "Drop / place" at y=742 -> state 1
 - step 118: tap "Drop / place" at y=742 -> state 1
-- step 119: tap "Drop / place" at y=742 -> state 2
+- step 119: tap "Drop / place" at y=742 -> state 1

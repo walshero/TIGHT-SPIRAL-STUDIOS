@@ -1,5 +1,5 @@
 {
- "stamp": "build review-cliche-city.html \u00b7 md5 6f4aa58ab4802a467e0e0a3f6b498382 \u00b7 crawled 2026-12-14T17:42:40+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-cliche-city.html \u00b7 md5 952e5fed07d78af6004e44c3f5928e04 \u00b7 crawled 2026-12-14T17:48:21+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -71,6 +71,6 @@
   "Move left": 4,
   "Move right": 5,
   "Drop / place": 6,
-  "REZONE": 16
+  "REZONE": 20
  }
 }

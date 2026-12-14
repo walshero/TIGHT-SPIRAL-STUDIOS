@@ -1,0 +1,1284 @@
+{
+ "stamp": "build review-sandbags.html \u00b7 md5 9cf9eddba2b116783f8d9a8ddc690aec \u00b7 crawled 2026-12-14T17:53:02+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 57,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 58,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 55,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 54,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 58,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 56,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 57,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 57,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 63,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 55,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 59,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 61,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 64,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 57,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 56,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 18,
+   "controls_in_view": 56,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 19,
+   "controls_in_view": 67,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 20,
+   "controls_in_view": 70,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "drop the word We",
+     297
+    ],
+    [
+     "drop the word talked",
+     297
+    ],
+    [
+     "drop the word about",
+     297
+    ],
+    [
+     "drop the word moving",
+     297
+    ],
+    [
+     "drop the word again",
+     297
+    ],
+    [
+     "drop the word My",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 21,
+   "controls_in_view": 60,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 22,
+   "controls_in_view": 64,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "drop the word A",
+     297
+    ],
+    [
+     "drop the word heavy",
+     297
+    ],
+    [
+     "drop the word rain",
+     297
+    ],
+    [
+     "drop the word fell",
+     297
+    ],
+    [
+     "drop the word and",
+     297
+    ],
+    [
+     "drop the word the",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 23,
+   "controls_in_view": 72,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "drop the word We",
+     248
+    ],
+    [
+     "drop the word talked",
+     248
+    ],
+    [
+     "drop the word about",
+     248
+    ],
+    [
+     "drop the word moving",
+     248
+    ],
+    [
+     "drop the word again",
+     248
+    ],
+    [
+     "drop the word My",
+     248
+    ],
+    [
+     "drop the word wife",
+     297
+    ],
+    [
+     "drop the word even",
+     297
+    ],
+    [
+     "drop the word made",
+     297
+    ],
+    [
+     "drop the word me",
+     297
+    ],
+    [
+     "drop the word sleep",
+     297
+    ],
+    [
+     "drop the word down",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 24,
+   "controls_in_view": 71,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "drop the word We",
+     248
+    ],
+    [
+     "drop the word talked",
+     248
+    ],
+    [
+     "drop the word about",
+     248
+    ],
+    [
+     "drop the word moving",
+     248
+    ],
+    [
+     "drop the word again",
+     248
+    ],
+    [
+     "drop the word My",
+     248
+    ],
+    [
+     "drop the word wife",
+     297
+    ],
+    [
+     "drop the word even",
+     297
+    ],
+    [
+     "drop the word made",
+     297
+    ],
+    [
+     "drop the word me",
+     297
+    ],
+    [
+     "drop the word sleep",
+     297
+    ],
+    [
+     "drop the word down",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 25,
+   "controls_in_view": 59,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "drop the word We",
+     297
+    ],
+    [
+     "drop the word were",
+     297
+    ],
+    [
+     "drop the word just",
+     297
+    ],
+    [
+     "drop the word standing",
+     297
+    ],
+    [
+     "drop the word around",
+     297
+    ],
+    [
+     "drop the word by",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 26,
+   "controls_in_view": 64,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "drop the word A",
+     199
+    ],
+    [
+     "drop the word heavy",
+     199
+    ],
+    [
+     "drop the word rain",
+     199
+    ],
+    [
+     "drop the word fell",
+     199
+    ],
+    [
+     "drop the word and",
+     199
+    ],
+    [
+     "drop the word the",
+     199
+    ],
+    [
+     "drop the word villagers",
+     248
+    ],
+    [
+     "drop the word slowly",
+     248
+    ],
+    [
+     "drop the word opened",
+     248
+    ],
+    [
+     "drop the word their",
+     248
+    ],
+    [
+     "drop the word umbrellas",
+     297
+    ],
+    [
+     "drop the word The",
+     297
+    ],
+    [
+     "drop the word rainstorm",
+     297
+    ],
+    [
+     "drop the word completely",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 27,
+   "controls_in_view": 63,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "drop the word A",
+     199
+    ],
+    [
+     "drop the word heavy",
+     199
+    ],
+    [
+     "drop the word rain",
+     199
+    ],
+    [
+     "drop the word fell",
+     199
+    ],
+    [
+     "drop the word and",
+     199
+    ],
+    [
+     "drop the word the",
+     199
+    ],
+    [
+     "drop the word villagers",
+     248
+    ],
+    [
+     "drop the word slowly",
+     248
+    ],
+    [
+     "drop the word opened",
+     248
+    ],
+    [
+     "drop the word their",
+     248
+    ],
+    [
+     "drop the word umbrellas",
+     297
+    ],
+    [
+     "drop the word The",
+     297
+    ],
+    [
+     "drop the word rainstorm",
+     297
+    ],
+    [
+     "drop the word completely",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 28,
+   "controls_in_view": 64,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "drop the word A",
+     199
+    ],
+    [
+     "drop the word heavy",
+     199
+    ],
+    [
+     "drop the word rain",
+     199
+    ],
+    [
+     "drop the word fell",
+     199
+    ],
+    [
+     "drop the word and",
+     199
+    ],
+    [
+     "drop the word the",
+     199
+    ],
+    [
+     "drop the word villagers",
+     248
+    ],
+    [
+     "drop the word slowly",
+     248
+    ],
+    [
+     "drop the word opened",
+     248
+    ],
+    [
+     "drop the word their",
+     248
+    ],
+    [
+     "drop the word umbrellas",
+     297
+    ],
+    [
+     "drop the word The",
+     297
+    ],
+    [
+     "drop the word rainstorm",
+     297
+    ],
+    [
+     "drop the word completely",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 29,
+   "controls_in_view": 55,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 30,
+   "controls_in_view": 54,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 31,
+   "controls_in_view": 71,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "drop the word We",
+     199
+    ],
+    [
+     "drop the word talked",
+     199
+    ],
+    [
+     "drop the word about",
+     199
+    ],
+    [
+     "drop the word moving",
+     199
+    ],
+    [
+     "drop the word again",
+     199
+    ],
+    [
+     "drop the word My",
+     199
+    ],
+    [
+     "drop the word wife",
+     248
+    ],
+    [
+     "drop the word even",
+     248
+    ],
+    [
+     "drop the word made",
+     248
+    ],
+    [
+     "drop the word me",
+     248
+    ],
+    [
+     "drop the word sleep",
+     248
+    ],
+    [
+     "drop the word down",
+     248
+    ],
+    [
+     "drop the word by",
+     297
+    ],
+    [
+     "drop the word the",
+     297
+    ],
+    [
+     "drop the word cellar",
+     297
+    ],
+    [
+     "drop the word door",
+     297
+    ],
+    [
+     "drop the word The",
+     297
+    ],
+    [
+     "drop the word kids",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 32,
+   "controls_in_view": 70,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "drop the word We",
+     199
+    ],
+    [
+     "drop the word talked",
+     199
+    ],
+    [
+     "drop the word about",
+     199
+    ],
+    [
+     "drop the word moving",
+     199
+    ],
+    [
+     "drop the word again",
+     199
+    ],
+    [
+     "drop the word My",
+     199
+    ],
+    [
+     "drop the word wife",
+     248
+    ],
+    [
+     "drop the word even",
+     248
+    ],
+    [
+     "drop the word made",
+     248
+    ],
+    [
+     "drop the word me",
+     248
+    ],
+    [
+     "drop the word sleep",
+     248
+    ],
+    [
+     "drop the word down",
+     248
+    ],
+    [
+     "drop the word by",
+     297
+    ],
+    [
+     "drop the word the",
+     297
+    ],
+    [
+     "drop the word cellar",
+     297
+    ],
+    [
+     "drop the word door",
+     297
+    ],
+    [
+     "drop the word The",
+     297
+    ],
+    [
+     "drop the word kids",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 33,
+   "controls_in_view": 71,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "drop the word We",
+     151
+    ],
+    [
+     "drop the word talked",
+     151
+    ],
+    [
+     "drop the word about",
+     151
+    ],
+    [
+     "drop the word moving",
+     151
+    ],
+    [
+     "drop the word again",
+     151
+    ],
+    [
+     "drop the word My",
+     151
+    ],
+    [
+     "drop the word wife",
+     200
+    ],
+    [
+     "drop the word even",
+     200
+    ],
+    [
+     "drop the word made",
+     200
+    ],
+    [
+     "drop the word me",
+     200
+    ],
+    [
+     "drop the word sleep",
+     200
+    ],
+    [
+     "drop the word down",
+     200
+    ],
+    [
+     "drop the word by",
+     249
+    ],
+    [
+     "drop the word the",
+     249
+    ],
+    [
+     "drop the word cellar",
+     249
+    ],
+    [
+     "drop the word door",
+     249
+    ],
+    [
+     "drop the word The",
+     249
+    ],
+    [
+     "drop the word kids",
+     249
+    ],
+    [
+     "drop the word wanted",
+     298
+    ],
+    [
+     "drop the word their",
+     298
+    ],
+    [
+     "drop the word toys",
+     298
+    ],
+    [
+     "drop the word back",
+     298
+    ],
+    [
+     "drop the word but",
+     298
+    ],
+    [
+     "drop the word the",
+     298
+    ]
+   ]
+  },
+  {
+   "state": 34,
+   "controls_in_view": 64,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "drop the word A",
+     151
+    ],
+    [
+     "drop the word heavy",
+     151
+    ],
+    [
+     "drop the word rain",
+     151
+    ],
+    [
+     "drop the word fell",
+     151
+    ],
+    [
+     "drop the word and",
+     151
+    ],
+    [
+     "drop the word the",
+     151
+    ],
+    [
+     "drop the word villagers",
+     200
+    ],
+    [
+     "drop the word slowly",
+     200
+    ],
+    [
+     "drop the word opened",
+     200
+    ],
+    [
+     "drop the word their",
+     200
+    ],
+    [
+     "drop the word umbrellas",
+     249
+    ],
+    [
+     "drop the word The",
+     249
+    ],
+    [
+     "drop the word rainstorm",
+     249
+    ],
+    [
+     "drop the word completely",
+     249
+    ],
+    [
+     "drop the word consumed",
+     298
+    ],
+    [
+     "drop the word me",
+     298
+    ],
+    [
+     "drop the word but",
+     298
+    ],
+    [
+     "drop the word I",
+     298
+    ],
+    [
+     "drop the word just",
+     298
+    ],
+    [
+     "drop the word stood",
+     298
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "drop the word A": 1,
+  "drop the word heavy": 2,
+  "drop the word rain": 3,
+  "drop the word fell": 4,
+  "Put the last word back": 5,
+  "Try a different piece": 6,
+  "drop the word My": 7,
+  "drop the word father": 8,
+  "drop the word slowly": 9,
+  "drop the word reached": 10,
+  "Fly the next piece": 11,
+  "drop the word We": 12,
+  "drop the word talked": 13,
+  "Fly this one again": 14,
+  "drop the word about": 15,
+  "drop the word moving": 16,
+  "drop the word were": 18,
+  "drop the word just": 19,
+  "drop the word standing": 20,
+  "drop the word and": 22,
+  "drop the word the": 23,
+  "drop the word villagers": 25,
+  "drop the word opened": 26,
+  "drop the word out": 28,
+  "drop the word for": 29,
+  "drop the word my": 30,
+  "drop the word again": 32,
+  "drop the word wife": 33,
+  "drop the word even": 34,
+  "drop the word made": 35,
+  "drop the word me": 37,
+  "drop the word sleep": 38,
+  "drop the word around": 40,
+  "drop the word by": 41,
+  "drop the word old": 42,
+  "drop the word payphones": 43,
+  "drop the word their": 45,
+  "drop the word umbrellas": 46,
+  "drop the word The": 48,
+  "drop the word rainstorm": 49,
+  "drop the word hand": 51,
+  "drop the word as": 52,
+  "drop the word down": 54,
+  "drop the word cellar": 55,
+  "drop the word door": 56,
+  "drop the word kids": 58,
+  "drop the word wanted": 59,
+  "drop the word across": 61,
+  "drop the word from": 62,
+  "drop the word completely": 64,
+  "drop the word consumed": 65,
+  "drop the word but": 66,
+  "drop the word I": 68,
+  "drop the word stood": 69,
+  "drop the word we": 71,
+  "drop the word stepped": 72,
+  "drop the word toys": 74,
+  "drop the word back": 75,
+  "drop the word hives": 76,
+  "drop the word on": 78,
+  "drop the word hands": 79,
+  "drop the word Sparr's": 81,
+  "drop the word patiently": 82,
+  "drop the word waiting": 83,
+  "drop the word there": 85,
+  "drop the word quickly": 86,
+  "drop the word ran": 87,
+  "drop the word to": 88,
+  "drop the word a": 90,
+  "drop the word small": 91,
+  "drop the word noodle": 92,
+  "drop the word right": 94,
+  "drop the word very": 95,
+  "drop the word edge": 96,
+  "drop the word of": 97,
+  "drop the word only": 99,
+  "drop the word got": 100,
+  "drop the word much": 101,
+  "drop the word worse": 102,
+  "drop the word when": 104,
+  "drop the word really": 105,
+  "drop the word thought": 106,
+  "drop the word 39": 108,
+  "drop the word bus": 109,
+  "drop the word shop": 111,
+  "drop the word with": 112,
+  "drop the word big": 114,
+  "drop the word bowls": 115,
+  "drop the word plastic": 116,
+  "drop the word curb": 118,
+  "drop the word though": 119
+ }
+}

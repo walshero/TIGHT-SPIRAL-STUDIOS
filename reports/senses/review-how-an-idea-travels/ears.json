@@ -1,0 +1,10 @@
+{
+ "build": "review-how-an-idea-travels.html",
+ "md5": "db5996949d6e2eeb24a36528028d893b",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

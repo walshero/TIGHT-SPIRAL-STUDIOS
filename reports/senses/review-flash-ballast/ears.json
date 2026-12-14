@@ -1,0 +1,10 @@
+{
+ "build": "review-flash-ballast.html",
+ "md5": "8233dcc64d3dc145598093e20da739d5",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

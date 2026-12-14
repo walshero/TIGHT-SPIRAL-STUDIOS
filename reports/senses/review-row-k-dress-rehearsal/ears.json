@@ -1,0 +1,34 @@
+{
+ "build": "review-row-k-dress-rehearsal.html",
+ "md5": "b60e7de7f0b49c1b24fcf9d73991eda9",
+ "halt": [],
+ "warn": [
+  "E2 MUTE RESTORE  second press gave -88.5 dBFS against -70.3 before muting.",
+  "E4 SOUND ALONE  step 0 \"HOME\": sound, no visible change, no announcement. [CITED] XAG 104.",
+  "E5 SIGHT ALONE  13 of 39 state changes carry no sound, vibration or announcement: step 2 \"Dark mode\"; step 4 \"EXTENDED RUN: 6 MORE\"; step 6 \"TO THE STAGE\"; step 9 \"NEXT\"; step 13 \"Kevin feels his stomach drop\"; step 19 \"NEXT\" .... [CITED] XAG 103."
+ ],
+ "facts": {
+  "mute": {
+   "found": true,
+   "control": "Sound",
+   "kind": "oneshot",
+   "action": "HOME",
+   "before_dbfs": -70.3,
+   "after_press_dbfs": -85.1,
+   "action_spent": false,
+   "after_second_press_dbfs": -88.5
+  },
+  "channels": {
+   "state_changes": 39,
+   "with_sound": 2,
+   "with_vibration": 0,
+   "with_announcement": 24,
+   "sight_only": 13
+  },
+  "level": {
+   "peak_linear": 0.1801,
+   "rms_max_dbfs": -30.3
+  }
+ },
+ "verdict": "PASS"
+}

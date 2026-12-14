@@ -1,0 +1,10 @@
+{
+ "build": "review-score-the-room.html",
+ "md5": "2e52a8954d0de130ae46cdf6d94620ad",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

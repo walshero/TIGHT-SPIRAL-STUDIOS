@@ -1,0 +1,35 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+== STUDIO SENSES  ./review-how-an-idea-travels.html
+  SENSES CRAWL  review-how-an-idea-travels.html  md5 db5996949d6e2eeb24a36528028d893b
+    states 1 · steps 1 · audio sources 0 · page errors 0 · external requests 0
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-how-an-idea-travels/manifest.json
+  (no .screen census: single-scene build, coverage not judged)
+-- ears
+  STUDIO EARS · LAYER 1  review-how-an-idea-travels.html  md5 db5996949d6e2eeb24a36528028d893b
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-how-an-idea-travels.html  md5 db5996949d6e2eeb24a36528028d893b  (1 taps, 1 states)
+  WARN  P3 single-scene build: no .screen census, coverage not judged
+  VERDICT PASS
+-- feel
+  FEEL PROBE  review-how-an-idea-travels.html
+    taps 1  answered 1  median first answer ~60 ms
+    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./review-how-an-idea-travels.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 3 defect(s):
+         CONTRAST [default] text "?" = 1.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] text "?" = 1.0:1 on IMAGE/GRADIENT (floor 4.5)
+         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 40px on the X axis. A word outside its box is a word the reader has to chase.
+       ADAPTIVITY — 5 advisory (not a HALT; OS §3.1 selectable profiles):
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  review-how-an-idea-travels.html  md5 db5996949d6e2eeb24a36528028d893b
+    sighted.md 15 lines · ear.md 23 lines · fingers-states.json: 0 under-floor targets across 1 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-how-an-idea-travels; they predict, the founder's play grades)
+exit=1

@@ -1,0 +1,33 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+== STUDIO SENSES  ./review-workshop-wall.html
+  SENSES CRAWL  review-workshop-wall.html  md5 bb10e37e430608887a6b376dc3a4b294
+    states 2 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage FULL  1/1 screens reached: wall
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-workshop-wall/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  review-workshop-wall.html  md5 bb10e37e430608887a6b376dc3a4b294
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-workshop-wall.html  md5 bb10e37e430608887a6b376dc3a4b294  (120 taps, 2 states)
+  VERDICT PASS
+-- feel
+  FEEL PROBE  review-workshop-wall.html
+    taps 7  answered 7  median first answer ~60 ms
+    frames 303  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./review-workshop-wall.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 3 defect(s):
+         ESCAPED_TEXT [default x2.0] div.name "Implication" leaves div.head by 12px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] div.name "Compression" leaves div.head by 25px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] div.name "The Unflinching Line" leaves div.head by 14px on the X axis. A word outside its box is a word the reader has to chase.
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  review-workshop-wall.html  md5 bb10e37e430608887a6b376dc3a4b294
+    sighted.md 142 lines · ear.md 147 lines · fingers-states.json: 0 under-floor targets across 2 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-workshop-wall; they predict, the founder's play grades)
+exit=1

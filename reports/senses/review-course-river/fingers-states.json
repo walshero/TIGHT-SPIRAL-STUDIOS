@@ -1,0 +1,412 @@
+{
+ "stamp": "build review-course-river.html \u00b7 md5 b4142cd7947a900d31b8617eab601ea8 \u00b7 crawled 2026-12-14T17:48:29+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Jump to Week 1",
+     76
+    ],
+    [
+     "Jump to Week 2",
+     76
+    ],
+    [
+     "Jump to Week 3",
+     76
+    ],
+    [
+     "Jump to Week 4",
+     76
+    ],
+    [
+     "Jump to Week 5",
+     76
+    ],
+    [
+     "Jump to Week 6",
+     128
+    ],
+    [
+     "Add Get set up + start the cur",
+     141
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Jump to Week 1",
+     76
+    ],
+    [
+     "Jump to Week 2",
+     76
+    ],
+    [
+     "Jump to Week 3",
+     76
+    ],
+    [
+     "Jump to Week 4",
+     76
+    ],
+    [
+     "Jump to Week 5",
+     76
+    ],
+    [
+     "Jump to Week 6",
+     128
+    ],
+    [
+     "Add Reading as a writer + Disc",
+     161
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Jump to Week 1",
+     76
+    ],
+    [
+     "Jump to Week 2",
+     76
+    ],
+    [
+     "Jump to Week 3",
+     76
+    ],
+    [
+     "Jump to Week 4",
+     76
+    ],
+    [
+     "Jump to Week 5",
+     76
+    ],
+    [
+     "Jump to Week 6",
+     128
+    ],
+    [
+     "Add WORKSHOP 1 \u2014 respond to yo",
+     207
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Jump to Week 1",
+     76
+    ],
+    [
+     "Jump to Week 2",
+     76
+    ],
+    [
+     "Jump to Week 3",
+     76
+    ],
+    [
+     "Jump to Week 4",
+     76
+    ],
+    [
+     "Jump to Week 5",
+     76
+    ],
+    [
+     "Jump to Week 6",
+     128
+    ],
+    [
+     "Add Draft: Free Verse poem (no",
+     111
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Jump to Week 1",
+     76
+    ],
+    [
+     "Jump to Week 2",
+     76
+    ],
+    [
+     "Jump to Week 3",
+     76
+    ],
+    [
+     "Jump to Week 4",
+     76
+    ],
+    [
+     "Jump to Week 5",
+     76
+    ],
+    [
+     "Jump to Week 6",
+     128
+    ],
+    [
+     "Add Read 3 short plays + Discu",
+     69
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Jump to Week 1",
+     76
+    ],
+    [
+     "Jump to Week 2",
+     76
+    ],
+    [
+     "Jump to Week 3",
+     76
+    ],
+    [
+     "Jump to Week 4",
+     76
+    ],
+    [
+     "Jump to Week 5",
+     76
+    ],
+    [
+     "Jump to Week 6",
+     128
+    ],
+    [
+     "Add WORKSHOP 3 \u2014 respond to yo",
+     134
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Jump to Week 1",
+     287
+    ],
+    [
+     "Jump to Week 2",
+     287
+    ],
+    [
+     "Jump to Week 3",
+     287
+    ],
+    [
+     "Jump to Week 4",
+     287
+    ],
+    [
+     "Jump to Week 5",
+     287
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Jump to Week 1",
+     76
+    ],
+    [
+     "Jump to Week 2",
+     76
+    ],
+    [
+     "Jump to Week 3",
+     76
+    ],
+    [
+     "Jump to Week 4",
+     76
+    ],
+    [
+     "Jump to Week 5",
+     76
+    ],
+    [
+     "Jump to Week 6",
+     128
+    ],
+    [
+     "Add Read into Creative Nonfict",
+     115
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Jump to Week 1",
+     76
+    ],
+    [
+     "Jump to Week 2",
+     76
+    ],
+    [
+     "Jump to Week 3",
+     76
+    ],
+    [
+     "Jump to Week 4",
+     76
+    ],
+    [
+     "Jump to Week 5",
+     76
+    ],
+    [
+     "Jump to Week 6",
+     128
+    ],
+    [
+     "Add Draft: Moving Images to yo",
+     91
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Jump to Week 1": 1,
+  "Jump to Week 2": 2,
+  "Jump to Week 3": 3,
+  "Jump to Week 4": 4,
+  "Jump to Week 5": 5,
+  "Jump to Week 6": 6
+ }
+}

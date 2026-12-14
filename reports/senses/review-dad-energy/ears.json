@@ -1,0 +1,10 @@
+{
+ "build": "review-dad-energy.html",
+ "md5": "7206efccbf3122c32f8c305c80d27b3b",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

@@ -1,0 +1,34 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+== STUDIO SENSES  ./review-cliche-hunter.html
+  SENSES CRAWL  review-cliche-hunter.html  md5 b36414dfc87c04b8ff82d551d97c6a3f
+    states 109 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage SHALLOW  5/6 screens reached: s-entry, play, s-form, s-set, s-print  (never reached: s-done)
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-hunter/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  review-cliche-hunter.html  md5 b36414dfc87c04b8ff82d551d97c6a3f
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-cliche-hunter.html  md5 b36414dfc87c04b8ff82d551d97c6a3f  (120 taps, 109 states)
+  HALT  P2 path in view: 'Take the impression' (s-set -> s-print) needed a scroll
+  HALT  P3 shallow: never reached s-done
+  VERDICT HALT
+-- feel
+  FEEL PROBE  review-cliche-hunter.html
+    taps 1  answered 1  median first answer ~60 ms
+    frames 131  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./review-cliche-hunter.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 1 defect(s):
+         ESCAPED_TEXT [default x2.0] p.kick "Six poems came back from the" leaves div.stage by 120px on the Y axis. A word outside its box is a word the reader has to chase.
+       ADAPTIVITY — 2 advisory (not a HALT; OS §3.1 selectable profiles):
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  review-cliche-hunter.html  md5 b36414dfc87c04b8ff82d551d97c6a3f
+    sighted.md 891 lines · ear.md 683 lines · fingers-states.json: 0 under-floor targets across 109 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-hunter; they predict, the founder's play grades)
+exit=1

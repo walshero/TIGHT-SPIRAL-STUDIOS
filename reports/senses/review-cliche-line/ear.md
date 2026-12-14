@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-cliche-line.html
 
-build review-cliche-line.html · md5 7322b35594efc16cd37910a732446197 · crawled 2026-12-14T17:42:22+0000 · viewport 400x840
+build review-cliche-line.html · md5 7322b35594efc16cd37910a732446197 · crawled 2026-12-14T17:48:12+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

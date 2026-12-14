@@ -1,0 +1,38 @@
+{
+ "build": "./review-row-k-dress-rehearsal.html",
+ "taps": 4,
+ "answered": 4,
+ "median_first_ms": 60,
+ "frames": 217,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [],
+ "rows": [
+  {
+   "control": "button#homeBtn",
+   "label": "HOME",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#backBtn",
+   "label": "BACK",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#soundBtn",
+   "label": "Sound",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#darkBtn",
+   "label": "Dark mode",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

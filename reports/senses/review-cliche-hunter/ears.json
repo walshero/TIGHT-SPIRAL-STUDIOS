@@ -1,0 +1,10 @@
+{
+ "build": "review-cliche-hunter.html",
+ "md5": "b36414dfc87c04b8ff82d551d97c6a3f",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

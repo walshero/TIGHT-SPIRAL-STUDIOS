@@ -1,0 +1,42 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+== STUDIO SENSES  ./review-ai-resilient-assignment.html
+  SENSES CRAWL  review-ai-resilient-assignment.html  md5 6152fa538be6497ee6568fcd704671bd
+    states 15 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-ai-resilient-assignment/manifest.json
+  (no .screen census: single-scene build, coverage not judged)
+-- ears
+  STUDIO EARS · LAYER 1  review-ai-resilient-assignment.html  md5 6152fa538be6497ee6568fcd704671bd
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-ai-resilient-assignment.html  md5 6152fa538be6497ee6568fcd704671bd  (120 taps, 15 states)
+  WARN  P3 single-scene build: no .screen census, coverage not judged
+  VERDICT PASS
+-- feel
+  FEEL PROBE  review-ai-resilient-assignment.html
+    taps 26  answered 26  median first answer ~60 ms
+    frames 819  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./review-ai-resilient-assignment.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 9 defect(s):
+         TOUCH_TARGET [default] input 308x37px (floor 44)
+         TOUCH_TARGET [default] button 134x34px (floor 44)
+         TOUCH_TARGET [default] button 276x34px (floor 44)
+         TOUCH_TARGET [default] button.btn 152x37px (floor 44)
+         TOUCH_TARGET [default] button.btn 173x39px (floor 44)
+         IMAGE_FLOOR [default] first screen is 1% image (floor 50). 2 scene element(s): svg, svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
+         ESCAPED_TEXT [default x1.0] pre "AI-RESILIENT ASSIGNMENT — AU" leaves div.stage by 66px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x1.5] pre "AI-RESILIENT ASSIGNMENT — AU" leaves div.stage by 209px on the Y axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] pre "AI-RESILIENT ASSIGNMENT — AU" leaves div.stage by 788px on the Y axis. A word outside its box is a word the reader has to chase.
+       ADAPTIVITY — 12 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +2 more
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  review-ai-resilient-assignment.html  md5 6152fa538be6497ee6568fcd704671bd
+    sighted.md 233 lines · ear.md 212 lines · fingers-states.json: 90 under-floor targets across 15 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-ai-resilient-assignment; they predict, the founder's play grades)
+exit=1

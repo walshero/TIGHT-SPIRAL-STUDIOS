@@ -1,0 +1,1570 @@
+{
+ "stamp": "build review-found.html \u00b7 md5 14682ac9090eafc8c6357a557c6db7f7 \u00b7 crawled 2026-12-14T17:51:38+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "Deal me three",
+     216
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "Deal me three",
+     216
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "Deal me three",
+     216
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "3 PDResearch On the Origin of ",
+     -130
+    ],
+    [
+     "PDEssay The Souls of Black Fol",
+     94
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "PDOratory The Gettysburg Addre",
+     -139
+    ],
+    [
+     "STUDIOLetter Letter Home, Thir",
+     83
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOAdvice column Ask the Co",
+     7
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOAdvice column Ask the Co",
+     7
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOAdvice column Ask the Co",
+     7
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     -227
+    ],
+    [
+     "STUDIOResearch Abstract: Sleep",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     -227
+    ],
+    [
+     "STUDIOResearch Abstract: Sleep",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     -227
+    ],
+    [
+     "STUDIOResearch Abstract: Sleep",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOWorkshop comment End Com",
+     -241
+    ],
+    [
+     "STUDIOFound material Corkboard",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOWorkshop comment End Com",
+     -241
+    ],
+    [
+     "STUDIOFound material Corkboard",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOWorkshop comment End Com",
+     -241
+    ],
+    [
+     "STUDIOFound material Corkboard",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOObituary Notice, Deaths ",
+     -228
+    ],
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     18
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOObituary Notice, Deaths ",
+     -228
+    ],
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     18
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOObituary Notice, Deaths ",
+     -228
+    ],
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     18
+    ]
+   ]
+  },
+  {
+   "state": 18,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOPatent Application for a",
+     -252
+    ],
+    [
+     "STUDIOCatalogue Seed Catalogue",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 19,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOPatent Application for a",
+     -252
+    ],
+    [
+     "STUDIOCatalogue Seed Catalogue",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 20,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOPatent Application for a",
+     -252
+    ],
+    [
+     "STUDIOCatalogue Seed Catalogue",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 21,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOManual Field Repair Manu",
+     -176
+    ],
+    [
+     "STUDIOBulletin Coastal Weather",
+     95
+    ]
+   ]
+  },
+  {
+   "state": 22,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOManual Field Repair Manu",
+     -176
+    ],
+    [
+     "STUDIOBulletin Coastal Weather",
+     95
+    ]
+   ]
+  },
+  {
+   "state": 23,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOManual Field Repair Manu",
+     -176
+    ],
+    [
+     "STUDIOBulletin Coastal Weather",
+     95
+    ]
+   ]
+  },
+  {
+   "state": 24,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOManual Field Repair Manu",
+     -176
+    ],
+    [
+     "STUDIOBulletin Coastal Weather",
+     95
+    ]
+   ]
+  },
+  {
+   "state": 25,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "Deal me three",
+     200
+    ]
+   ]
+  },
+  {
+   "state": 26,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "PDEssay The Souls of Black Fol",
+     -128
+    ],
+    [
+     "PDOratory The Gettysburg Addre",
+     93
+    ]
+   ]
+  },
+  {
+   "state": 27,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOPatent Application for a",
+     -253
+    ],
+    [
+     "STUDIOCatalogue Seed Catalogue",
+     18
+    ]
+   ]
+  },
+  {
+   "state": 28,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOObituary Notice, Deaths ",
+     -228
+    ],
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     18
+    ]
+   ]
+  },
+  {
+   "state": 29,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOObituary Notice, Deaths ",
+     -228
+    ],
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     18
+    ]
+   ]
+  },
+  {
+   "state": 30,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOWorkshop comment End Com",
+     -241
+    ],
+    [
+     "STUDIOFound material Corkboard",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 31,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOWorkshop comment End Com",
+     -241
+    ],
+    [
+     "STUDIOFound material Corkboard",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 32,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     -227
+    ],
+    [
+     "STUDIOResearch Abstract: Sleep",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 33,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     -227
+    ],
+    [
+     "STUDIOResearch Abstract: Sleep",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 34,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     -227
+    ],
+    [
+     "2 STUDIOResearch Abstract: Sle",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 35,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     -227
+    ],
+    [
+     "STUDIOResearch Abstract: Sleep",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 36,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "Deal me three",
+     200
+    ]
+   ]
+  },
+  {
+   "state": 37,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "Deal me three",
+     200
+    ]
+   ]
+  },
+  {
+   "state": 38,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOFound material Corkboard",
+     -227
+    ],
+    [
+     "STUDIOObituary Notice, Deaths ",
+     44
+    ]
+   ]
+  },
+  {
+   "state": 39,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOFound material Corkboard",
+     -227
+    ],
+    [
+     "STUDIOObituary Notice, Deaths ",
+     44
+    ]
+   ]
+  },
+  {
+   "state": 40,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     -253
+    ],
+    [
+     "STUDIOPatent Application for a",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 41,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     -253
+    ],
+    [
+     "STUDIOPatent Application for a",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 42,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     -253
+    ],
+    [
+     "STUDIOPatent Application for a",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 43,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOCatalogue Seed Catalogue",
+     -226
+    ],
+    [
+     "STUDIOManual Field Repair Manu",
+     45
+    ]
+   ]
+  },
+  {
+   "state": 44,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOCatalogue Seed Catalogue",
+     -226
+    ],
+    [
+     "STUDIOManual Field Repair Manu",
+     45
+    ]
+   ]
+  },
+  {
+   "state": 45,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOCatalogue Seed Catalogue",
+     -226
+    ],
+    [
+     "STUDIOManual Field Repair Manu",
+     45
+    ]
+   ]
+  },
+  {
+   "state": 46,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOBulletin Coastal Weather",
+     -138
+    ],
+    [
+     "STUDIOWall label Museum Label,",
+     83
+    ]
+   ]
+  },
+  {
+   "state": 47,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOBulletin Coastal Weather",
+     -138
+    ],
+    [
+     "STUDIOWall label Museum Label,",
+     83
+    ]
+   ]
+  },
+  {
+   "state": 48,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOResearch Abstract: Sleep",
+     -253
+    ],
+    [
+     "STUDIOWorkshop comment End Com",
+     18
+    ]
+   ]
+  },
+  {
+   "state": 49,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOResearch Abstract: Sleep",
+     -253
+    ],
+    [
+     "STUDIOWorkshop comment End Com",
+     18
+    ]
+   ]
+  },
+  {
+   "state": 50,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOAdvice column Ask the Co",
+     -252
+    ],
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     44
+    ]
+   ]
+  },
+  {
+   "state": 51,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOAdvice column Ask the Co",
+     -252
+    ],
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     44
+    ]
+   ]
+  },
+  {
+   "state": 52,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOAdvice column Ask the Co",
+     -252
+    ],
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     44
+    ]
+   ]
+  },
+  {
+   "state": 53,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "Deal me three",
+     216
+    ]
+   ]
+  },
+  {
+   "state": 54,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOAdvice column Ask the Co",
+     6
+    ]
+   ]
+  },
+  {
+   "state": 55,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "Deal me three",
+     -49
+    ],
+    [
+     "PDResearch On the Origin of Sp",
+     92
+    ]
+   ]
+  },
+  {
+   "state": 56,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOBulletin Coastal Weather",
+     -139
+    ],
+    [
+     "STUDIOWall label Museum Label,",
+     82
+    ]
+   ]
+  },
+  {
+   "state": 57,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOBulletin Coastal Weather",
+     -139
+    ],
+    [
+     "1 STUDIOWall label Museum Labe",
+     82
+    ]
+   ]
+  },
+  {
+   "state": 58,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOBulletin Coastal Weather",
+     -139
+    ],
+    [
+     "STUDIOWall label Museum Label,",
+     82
+    ]
+   ]
+  },
+  {
+   "state": 59,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "Deal me three",
+     216
+    ]
+   ]
+  },
+  {
+   "state": 60,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOWorkshop comment End Com",
+     -241
+    ],
+    [
+     "STUDIOFound material Corkboard",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 61,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOWorkshop comment End Com",
+     -241
+    ],
+    [
+     "STUDIOFound material Corkboard",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 62,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOObituary Notice, Deaths ",
+     -228
+    ],
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     18
+    ]
+   ]
+  },
+  {
+   "state": 63,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOObituary Notice, Deaths ",
+     -228
+    ],
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     18
+    ]
+   ]
+  },
+  {
+   "state": 64,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOPatent Application for a",
+     -252
+    ],
+    [
+     "STUDIOCatalogue Seed Catalogue",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 65,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOPatent Application for a",
+     -252
+    ],
+    [
+     "STUDIOCatalogue Seed Catalogue",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 66,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     -227
+    ],
+    [
+     "STUDIOResearch Abstract: Sleep",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 67,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     -227
+    ],
+    [
+     "STUDIOResearch Abstract: Sleep",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 68,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     -227
+    ],
+    [
+     "1 STUDIOResearch Abstract: Sle",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 69,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOBlog Blog Post, Untitled",
+     -227
+    ],
+    [
+     "STUDIOResearch Abstract: Sleep",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 70,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "Deal me three",
+     216
+    ]
+   ]
+  },
+  {
+   "state": 71,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOLetter Letter Home, Thir",
+     -188
+    ],
+    [
+     "STUDIOLetter Letter to a Landl",
+     32
+    ]
+   ]
+  },
+  {
+   "state": 72,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "Deal me three",
+     -49
+    ],
+    [
+     "PDResearch On the Origin of Sp",
+     92
+    ]
+   ]
+  },
+  {
+   "state": 73,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOResearch Abstract: Sleep",
+     -254
+    ],
+    [
+     "STUDIOWorkshop comment End Com",
+     17
+    ]
+   ]
+  },
+  {
+   "state": 74,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOFound material Corkboard",
+     -227
+    ],
+    [
+     "STUDIOObituary Notice, Deaths ",
+     44
+    ]
+   ]
+  },
+  {
+   "state": 75,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOFound material Corkboard",
+     -227
+    ],
+    [
+     "STUDIOObituary Notice, Deaths ",
+     44
+    ]
+   ]
+  },
+  {
+   "state": 76,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     -253
+    ],
+    [
+     "STUDIOPatent Application for a",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 77,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     -253
+    ],
+    [
+     "STUDIOPatent Application for a",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 78,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIORecipe To Keep Fruit Thr",
+     -253
+    ],
+    [
+     "STUDIOPatent Application for a",
+     19
+    ]
+   ]
+  },
+  {
+   "state": 79,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOCatalogue Seed Catalogue",
+     -226
+    ],
+    [
+     "STUDIOManual Field Repair Manu",
+     45
+    ]
+   ]
+  },
+  {
+   "state": 80,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "STUDIOCatalogue Seed Catalogue",
+     -226
+    ],
+    [
+     "STUDIOManual Field Repair Manu",
+     45
+    ]
+   ]
+  },
+  {
+   "state": 81,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "STUDIOCatalogue Seed Catalogue",
+     -226
+    ],
+    [
+     "STUDIOManual Field Repair Manu",
+     45
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Open the shelf": 1,
+  "Deal me three": 2,
+  "3 PDResearch On the Origin of Species Ch": 3,
+  "PDResearch On the Origin of Species Char": 4,
+  "PDEssay The Souls of Black Folk W. E. B.": 5,
+  "PDOratory The Gettysburg Address Abraham": 6,
+  "STUDIOLetter Letter Home, Third Week wri": 7,
+  "STUDIOLetter Letter to a Landlord, Secon": 8,
+  "STUDIOAdvice column Ask the Column: Worr": 9,
+  "Skip to the game": 10,
+  "STUDIOBlog Blog Post, Untitled, Posted a": 11,
+  "2 STUDIOResearch Abstract: Sleep Duratio": 12,
+  "STUDIOResearch Abstract: Sleep Duration ": 13,
+  "3 STUDIOResearch Abstract: Sleep Duratio": 14,
+  "STUDIOWorkshop comment End Comment on a ": 15,
+  "3 STUDIOWorkshop comment End Comment on ": 16,
+  "STUDIOFound material Corkboard, Communit": 17,
+  "3 STUDIOFound material Corkboard, Commun": 18,
+  "STUDIOObituary Notice, Deaths Column wri": 19,
+  "3 STUDIOObituary Notice, Deaths Column w": 20,
+  "STUDIORecipe To Keep Fruit Through the W": 21,
+  "3 STUDIORecipe To Keep Fruit Through the": 22,
+  "STUDIOPatent Application for a Device fo": 23,
+  "3 STUDIOPatent Application for a Device ": 24,
+  "STUDIOCatalogue Seed Catalogue, Spring L": 25,
+  "3 STUDIOCatalogue Seed Catalogue, Spring": 26,
+  "STUDIOManual Field Repair Manual, Sectio": 27,
+  "3 STUDIOManual Field Repair Manual, Sect": 28,
+  "STUDIOBulletin Coastal Weather Bulletin ": 29,
+  "3 STUDIOBulletin Coastal Weather Bulleti": 30,
+  "STUDIOWall label Museum Label, Case 4 wr": 31,
+  "3 STUDIOWall label Museum Label, Case 4 ": 32,
+  "1 STUDIOTerms of service Terms of Servic": 33,
+  "STUDIOTerms of service Terms of Service,": 34,
+  "2 STUDIOTerms of service Terms of Servic": 35,
+  "1 PDResearch On the Origin of Species Ch": 36,
+  "2 STUDIOLetter Letter Home, Third Week w": 38,
+  "2 STUDIOManual Field Repair Manual, Sect": 39,
+  "2 STUDIOPatent Application for a Device ": 41,
+  "2 STUDIOObituary Notice, Deaths Column w": 43,
+  "2 STUDIOWorkshop comment End Comment on ": 45,
+  "2 STUDIOFound material Corkboard, Commun": 49,
+  "2 PDEssay The Souls of Black Folk W. E. ": 53,
+  "2 STUDIORecipe To Keep Fruit Through the": 55,
+  "2 STUDIOCatalogue Seed Catalogue, Spring": 57,
+  "2 STUDIOBulletin Coastal Weather Bulleti": 61,
+  "2 STUDIOWall label Museum Label, Case 4 ": 63,
+  "3 STUDIOBlog Blog Post, Untitled, Posted": 79,
+  "1 STUDIOWall label Museum Label, Case 4 ": 83,
+  "1 PDEssay The Souls of Black Folk W. E. ": 89,
+  "1 STUDIOObituary Notice, Deaths Column w": 91,
+  "1 STUDIOPatent Application for a Device ": 93,
+  "1 STUDIOManual Field Repair Manual, Sect": 95,
+  "1 STUDIOWorkshop comment End Comment on ": 101,
+  "1 STUDIOResearch Abstract: Sleep Duratio": 103,
+  "1 STUDIOFound material Corkboard, Commun": 105,
+  "2 STUDIOAdvice column Ask the Column: Wo": 107,
+  "1 STUDIORecipe To Keep Fruit Through the": 111,
+  "1 STUDIOCatalogue Seed Catalogue, Spring": 113,
+  "1 STUDIOBulletin Coastal Weather Bulleti": 117
+ }
+}

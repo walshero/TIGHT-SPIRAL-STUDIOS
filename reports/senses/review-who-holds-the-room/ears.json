@@ -1,0 +1,10 @@
+{
+ "build": "review-who-holds-the-room.html",
+ "md5": "e0eb79bde509a0b152ece99e05a8ad25",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

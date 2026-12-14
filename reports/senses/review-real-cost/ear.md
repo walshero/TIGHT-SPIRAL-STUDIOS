@@ -1,0 +1,558 @@
+# EAR TRANSCRIPT — review-real-cost.html
+
+build review-real-cost.html · md5 d85918570b8f4f90feb7434dcd70f7d5 · crawled 2026-12-14T17:52:42+0000 · viewport 400x840
+
+You cannot see the screen. You play with a screen reader and your ears.
+You get the accessibility tree (what a screen reader would read), what was announced aloud,
+and a plain description of every sound. There are no pictures in this transcript on purpose.
+
+## Cold keyboard walk from load (Tab, Tab, Tab...)
+
+Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THREE The Book -> FOUR The Whole Bill -> Cost per round trip -> Meetings per week -> Weeks -> Your guess -> Show me the total -> Next: the hours › -> Back to the iSLO Suite -> Home — studio front door -> (focus on page body) -> The studio ...
+
+## State 0  (reached by: cold load)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+  - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
+    - text: Real cost —
+    - emphasis: the small number, at the size of a whole semester.
+  - paragraph: A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around.
+  - paragraph: You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.
+  - paragraph: Guess · Do the arithmetic · See what it hid · Say it plainly
+  - tablist "Four numbers":
+    - tab "One The Commute"
+    - tab "Two The Hours"
+    - tab "Three The Book"
+    - tab "Four The Whole Bill"
+  - paragraph: Number one · showing up
+  - heading "The Commute" [level=2]
+  - paragraph: Getting to campus costs a little each day. That "little," times every time you show up, is a number worth seeing whole — because it's the cost of consistency, and you're already paying it.
+  - paragraph: One round trip to campus (your example)
+  - text: $8.00
+  - paragraph: Gas + parking, or a transit fare — set it to yours.
+  - paragraph: Cost per round trip
+  - slider "Cost per round trip": "8"
+  - text: $8.00
+  - paragraph: Class meetings you travel to per week
+  - slider "Meetings per week": "3"
+  - text: "3"
+  - paragraph: Weeks you're counting
+  - paragraph: 15 is one semester. Slide to 60 to see a two-year degree.
+  - slider "Weeks": "15"
+  - text: "15"
+  - paragraph: Before the arithmetic — what does showing up add to over that time?
+  - spinbutton "Your guess"
+  - button "Show me the total"
+  - 'button "Next: the hours ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio front door":
+    - /url:
+```
+
+## State 1  (reached by: step 1: TWO The Hours)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+  - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
+    - text: Real cost —
+    - emphasis: the small number, at the size of a whole semester.
+  - paragraph: A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around.
+  - paragraph: You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.
+  - paragraph: Guess · Do the arithmetic · See what it hid · Say it plainly
+  - tablist "Four numbers":
+    - tab "One The Commute"
+    - tab "Two The Hours"
+    - tab "Three The Book"
+    - tab "Four The Whole Bill"
+  - paragraph: Number two · what you're already giving
+  - heading "The Hours" [level=2]
+  - paragraph: A course has a price in dollars. It also has a price in hours — most of them the wrap-around no syllabus counts. Here's the whole investment you're already making, and what one hour of it is worth against the credential.
+  - paragraph: Hours one 3-credit course asks of a term (your example)
+  - text: "135"
+  - paragraph: Seat, study, commute, childcare — the real total.
+  - paragraph: Seat + study hours per week
+  - slider "Study hours": "6"
+  - text: "6"
+  - paragraph: Commute + childcare hours per week
+  - paragraph: The invisible wrap-around — the labor that gets you to the seat.
+  - slider "Wrap-around hours": "3"
+  - text: "3"
+  - paragraph: Weeks in the term
+  - slider "Weeks": "15"
+  - text: "15"
+  - paragraph: What finishing this course is worth to you
+  - paragraph: Toward the degree, the job, the transfer — your number, not a market price.
+  - slider "Value of finishing": "3500"
+  - text: $3,500
+  - paragraph: Before the arithmetic — how many total hours does the 
+```
+
+## State 2  (reached by: step 2: THREE The Book)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+  - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
+    - text: Real cost —
+    - emphasis: the small number, at the size of a whole semester.
+  - paragraph: A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around.
+  - paragraph: You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.
+  - paragraph: Guess · Do the arithmetic · See what it hid · Say it plainly
+  - tablist "Four numbers":
+    - tab "One The Commute"
+    - tab "Two The Hours"
+    - tab "Three The Book"
+    - tab "Four The Whole Bill"
+  - paragraph: Number three · cost per use
+  - heading "The Book" [level=2]
+  - paragraph: The sticker on a textbook is one number. What it actually costs you each time it does its job is another — and the smart path you chose is a number the sticker never shows.
+  - paragraph: A textbook's list price (your example)
+  - text: $220
+  - paragraph: Set the sticker, then the path you actually took.
+  - paragraph: Sticker (new) price
+  - slider "Sticker price": "220"
+  - text: $220
+  - paragraph: What your path actually cost
+  - paragraph: Used, rental, OER, or the library reserve — slide to $0 if it was free.
+  - slider "Actual price": "45"
+  - text: $45
+  - paragraph: Times you'll open it this term
+  - slider "Times opened": "40"
+  - text: "40"
+  - paragraph: Before the arithmetic — what does it cost each time you open it?
+  - spinbutton "Your guess"
+  - button "Show me cost per use"
+  - 'button "‹ Back: the hours"'
+  - 'button "Next: the whole bill ›"'
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — 
+```
+
+## State 3  (reached by: step 3: FOUR The Whole Bill)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+  - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
+    - text: Real cost —
+    - emphasis: the small number, at the size of a whole semester.
+  - paragraph: A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around.
+  - paragraph: You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.
+  - paragraph: Guess · Do the arithmetic · See what it hid · Say it plainly
+  - tablist "Four numbers":
+    - tab "One The Commute"
+    - tab "Two The Hours"
+    - tab "Three The Book"
+    - tab "Four The Whole Bill"
+  - paragraph: Number four · the whole number
+  - heading "The Whole Bill" [level=2]
+  - paragraph: A tuition line is rarely the whole number. Fees and materials get added later; aid comes off. Put every piece on screen at once and you see the real total early enough to plan for it — which is the whole point.
+  - paragraph: A course's tuition line (your example)
+  - text: $1,050
+  - paragraph: Then the add-ons, then the aid.
+  - paragraph: Tuition line you were quoted
+  - slider "Tuition": "1050"
+  - text: $1,050
+  - paragraph: Add-ons nobody names up front
+  - paragraph: Lab fee, materials, course fee.
+  - slider "Add-ons": "180"
+  - text: $180
+  - paragraph: Aid / scholarship applied to this course
+  - slider "Aid": "600"
+  - text: $600
+  - paragraph: Before the arithmetic — what's the real total, before aid?
+  - spinbutton "Your guess"
+  - button "Show me the whole number"
+  - 'button "‹ Back: the book"'
+  - button "See what you read ›"
+- navigation "Page navigation":
+  - link "Back to the iSLO Suite":
+    - /url: islo-hub.html
+    - text: Back
+  - link "Home — studio fron
+```
+
+## State 4  (reached by: step 4: Show me the whole number)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+  - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
+    - text: Real cost —
+    - emphasis: the small number, at the size of a whole semester.
+  - paragraph: A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around.
+  - paragraph: You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.
+  - paragraph: Guess · Do the arithmetic · See what it hid · Say it plainly
+  - tablist "Four numbers":
+    - tab "One The Commute"
+    - tab "Two The Hours"
+    - tab "Three The Book"
+    - tab "Four · read The Whole Bill"
+  - paragraph: Number four · the whole number
+  - heading "The Whole Bill" [level=2]
+  - paragraph: A tuition line is rarely the whole number. Fees and materials get added later; aid comes off. Put every piece on screen at once and you see the real total early enough to plan for it — which is the whole point.
+  - paragraph: A course's tuition line (your example)
+  - text: $1,050
+  - paragraph: Then the add-ons, then the aid.
+  - paragraph: Tuition line you were quoted
+  - slider "Tuition": "1050"
+  - text: $1,050
+  - paragraph: Add-ons nobody names up front
+  - paragraph: Lab fee, materials, course fee.
+  - slider "Add-ons": "180"
+  - text: $180
+  - paragraph: Aid / scholarship applied to this course
+  - slider "Aid": "600"
+  - text: $600
+  - paragraph: Before the arithmetic — what's the real total, before aid?
+  - spinbutton "Your guess"
+  - button "Show me the whole number"
+  - paragraph: The whole number — what you pay, and what aid already covers
+  - text: The gap after aid Aid, already working for you
+  - paragraph: The reading
+  - paragraph: The whole number is $
+```
+
+## State 5  (reached by: step 6: Show me cost per use)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+  - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
+    - text: Real cost —
+    - emphasis: the small number, at the size of a whole semester.
+  - paragraph: A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around.
+  - paragraph: You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.
+  - paragraph: Guess · Do the arithmetic · See what it hid · Say it plainly
+  - tablist "Four numbers":
+    - tab "One The Commute"
+    - tab "Two The Hours"
+    - tab "Three · read The Book"
+    - tab "Four · read The Whole Bill"
+  - paragraph: Number three · cost per use
+  - heading "The Book" [level=2]
+  - paragraph: The sticker on a textbook is one number. What it actually costs you each time it does its job is another — and the smart path you chose is a number the sticker never shows.
+  - paragraph: A textbook's list price (your example)
+  - text: $220
+  - paragraph: Set the sticker, then the path you actually took.
+  - paragraph: Sticker (new) price
+  - slider "Sticker price": "220"
+  - text: $220
+  - paragraph: What your path actually cost
+  - paragraph: Used, rental, OER, or the library reserve — slide to $0 if it was free.
+  - slider "Actual price": "45"
+  - text: $45
+  - paragraph: Times you'll open it this term
+  - slider "Times opened": "40"
+  - text: "40"
+  - paragraph: Before the arithmetic — what does it cost each time you open it?
+  - spinbutton "Your guess"
+  - button "Show me cost per use"
+  - paragraph: The sticker, and what your resourcefulness kept
+  - text: What the path actually cost What smart sourcing kept in your pocket
+  - paragraph: The reading
+  - paragraph: I
+```
+
+## State 6  (reached by: step 8: Show me the hours)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+  - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
+    - text: Real cost —
+    - emphasis: the small number, at the size of a whole semester.
+  - paragraph: A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around.
+  - paragraph: You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.
+  - paragraph: Guess · Do the arithmetic · See what it hid · Say it plainly
+  - tablist "Four numbers":
+    - tab "One The Commute"
+    - tab "Two · read The Hours"
+    - tab "Three · read The Book"
+    - tab "Four · read The Whole Bill"
+  - paragraph: Number two · what you're already giving
+  - heading "The Hours" [level=2]
+  - paragraph: A course has a price in dollars. It also has a price in hours — most of them the wrap-around no syllabus counts. Here's the whole investment you're already making, and what one hour of it is worth against the credential.
+  - paragraph: Hours one 3-credit course asks of a term (your example)
+  - text: "135"
+  - paragraph: Seat, study, commute, childcare — the real total.
+  - paragraph: Seat + study hours per week
+  - slider "Study hours": "6"
+  - text: "6"
+  - paragraph: Commute + childcare hours per week
+  - paragraph: The invisible wrap-around — the labor that gets you to the seat.
+  - slider "Wrap-around hours": "3"
+  - text: "3"
+  - paragraph: Weeks in the term
+  - slider "Weeks": "15"
+  - text: "15"
+  - paragraph: What finishing this course is worth to you
+  - paragraph: Toward the degree, the job, the transfer — your number, not a market price.
+  - slider "Value of finishing": "3500"
+  - text: $3,500
+  - paragraph: Before the arithmetic — how many 
+```
+
+## State 7  (reached by: step 10: Show me the total)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+  - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
+    - text: Real cost —
+    - emphasis: the small number, at the size of a whole semester.
+  - paragraph: A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around.
+  - paragraph: You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.
+  - paragraph: Guess · Do the arithmetic · See what it hid · Say it plainly
+  - tablist "Four numbers":
+    - tab "One · read The Commute"
+    - tab "Two · read The Hours"
+    - tab "Three · read The Book"
+    - tab "Four · read The Whole Bill"
+  - paragraph: Number one · showing up
+  - heading "The Commute" [level=2]
+  - paragraph: Getting to campus costs a little each day. That "little," times every time you show up, is a number worth seeing whole — because it's the cost of consistency, and you're already paying it.
+  - paragraph: One round trip to campus (your example)
+  - text: $8.00
+  - paragraph: Gas + parking, or a transit fare — set it to yours.
+  - paragraph: Cost per round trip
+  - slider "Cost per round trip": "8"
+  - text: $8.00
+  - paragraph: Class meetings you travel to per week
+  - slider "Meetings per week": "3"
+  - text: "3"
+  - paragraph: Weeks you're counting
+  - paragraph: 15 is one semester. Slide to 60 to see a two-year degree.
+  - slider "Weeks": "15"
+  - text: "15"
+  - paragraph: Before the arithmetic — what does showing up add to over that time?
+  - spinbutton "Your guess"
+  - button "Show me the total"
+  - paragraph: One trip vs. every other trip you make
+  - text: The trip you see today The trips the day doesn't show
+  - paragraph: The reading
+  - paragraph: It 
+```
+
+## State 8  (reached by: step 14: See what you read ›)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- main:
+  - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
+  - heading "Real cost — the small number, at the size of a whole semester." [level=1]:
+    - text: Real cost —
+    - emphasis: the small number, at the size of a whole semester.
+  - paragraph: A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around.
+  - paragraph: You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.
+  - paragraph: Guess · Do the arithmetic · See what it hid · Say it plainly
+  - tablist "Four numbers":
+    - tab "One · read The Commute"
+    - tab "Two · read The Hours"
+    - tab "Three · read The Book"
+    - tab "Four · read The Whole Bill"
+  - paragraph: Your real-cost reading
+  - heading "Four small numbers, four real ones." [level=2]
+  - paragraph: "Every one of these was already true about your life — the arithmetic just made it visible and plannable. Change any control and it re-reads: the numbers follow you, not the other way around."
+  - text: "The Commute The commute: $8.00/trip × 45 trips = $360 (+~38 hrs). The Hours The hours: 135 hrs (45 uncounted) · ~$25.93/hr. The Book The book: $45 ÷ 40 uses = $1.13/use ($175 kept). The Whole Bill The bill: $1,230 whole − $600 aid = $630 gap."
+  - heading "The one move, four times" [level=3]
+  - paragraph: "Take the number they show you. Ask what it really is — times how often, over how long, out of what whole. The answer is almost never the headline, and seeing it isn't bad news: it's the difference between a surprise and a plan. Your time, your resourcefulness, and the aid already working for you are assets on this ledger — name them, and the whole number stops being scary and starts being yours."
+  - paragraph: "Method, not market. Ev
+```
+
+## Steps: what you pressed, what you heard
+
+- step 0: pressed "ONE The Commute" -> state 0. Heard: no sound. Announced: nothing announced
+- step 1: pressed "TWO The Hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 2: pressed "THREE The Book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 3: pressed "FOUR The Whole Bill" -> state 3. Heard: no sound. Announced: nothing announced
+- step 4: pressed "Show me the whole number" -> state 4. Heard: no sound. Announced: nothing announced
+- step 5: pressed "‹ Back: the book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 6: pressed "Show me cost per use" -> state 5. Heard: no sound. Announced: nothing announced
+- step 7: pressed "‹ Back: the hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 8: pressed "Show me the hours" -> state 6. Heard: no sound. Announced: nothing announced
+- step 9: pressed "‹ Back: the commute" -> state 0. Heard: no sound. Announced: nothing announced
+- step 10: pressed "Show me the total" -> state 7. Heard: no sound. Announced: nothing announced
+- step 11: pressed "Next: the hours ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 12: pressed "Next: the book ›" -> state 2. Heard: no sound. Announced: nothing announced
+- step 13: pressed "Next: the whole bill ›" -> state 3. Heard: no sound. Announced: nothing announced
+- step 14: pressed "See what you read ›" -> state 8. Heard: no sound. Announced: nothing announced
+- step 15: pressed "TWO The Hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 16: pressed "THREE The Book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 17: pressed "FOUR The Whole Bill" -> state 3. Heard: no sound. Announced: nothing announced
+- step 18: pressed "Show me the whole number" -> state 4. Heard: no sound. Announced: nothing announced
+- step 19: pressed "‹ Back: the book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 20: pressed "Show me cost per use" -> state 5. Heard: no sound. Announced: nothing announced
+- step 21: pressed "‹ Back: the hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 22: pressed "Show me the hours" -> state 6. Heard: no sound. Announced: nothing announced
+- step 23: pressed "‹ Back: the commute" -> state 0. Heard: no sound. Announced: nothing announced
+- step 24: pressed "Show me the total" -> state 7. Heard: no sound. Announced: nothing announced
+- step 25: pressed "Next: the hours ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 26: pressed "Next: the book ›" -> state 2. Heard: no sound. Announced: nothing announced
+- step 27: pressed "Next: the whole bill ›" -> state 3. Heard: no sound. Announced: nothing announced
+- step 28: pressed "See what you read ›" -> state 8. Heard: no sound. Announced: nothing announced
+- step 29: pressed "TWO The Hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 30: pressed "THREE The Book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 31: pressed "FOUR The Whole Bill" -> state 3. Heard: no sound. Announced: nothing announced
+- step 32: pressed "‹ Back: the book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 33: pressed "‹ Back: the hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 34: pressed "‹ Back: the commute" -> state 0. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Next: the hours ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Next: the book ›" -> state 2. Heard: no sound. Announced: nothing announced
+- step 37: pressed "Next: the whole bill ›" -> state 3. Heard: no sound. Announced: nothing announced
+- step 38: pressed "See what you read ›" -> state 8. Heard: no sound. Announced: nothing announced
+- step 39: pressed "TWO The Hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 40: pressed "THREE The Book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 41: pressed "FOUR The Whole Bill" -> state 3. Heard: no sound. Announced: nothing announced
+- step 42: pressed "‹ Back: the book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 43: pressed "‹ Back: the hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 44: pressed "‹ Back: the commute" -> state 0. Heard: no sound. Announced: nothing announced
+- step 45: pressed "Next: the hours ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 46: pressed "Next: the book ›" -> state 2. Heard: no sound. Announced: nothing announced
+- step 47: pressed "Next: the whole bill ›" -> state 3. Heard: no sound. Announced: nothing announced
+- step 48: pressed "See what you read ›" -> state 8. Heard: no sound. Announced: nothing announced
+- step 49: pressed "TWO The Hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 50: pressed "THREE The Book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 51: pressed "FOUR The Whole Bill" -> state 3. Heard: no sound. Announced: nothing announced
+- step 52: pressed "‹ Back: the book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 53: pressed "‹ Back: the hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 54: pressed "‹ Back: the commute" -> state 0. Heard: no sound. Announced: nothing announced
+- step 55: pressed "Next: the hours ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 56: pressed "Next: the book ›" -> state 2. Heard: no sound. Announced: nothing announced
+- step 57: pressed "Next: the whole bill ›" -> state 3. Heard: no sound. Announced: nothing announced
+- step 58: pressed "See what you read ›" -> state 8. Heard: no sound. Announced: nothing announced
+- step 59: pressed "TWO The Hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 60: pressed "THREE The Book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 61: pressed "FOUR The Whole Bill" -> state 3. Heard: no sound. Announced: nothing announced
+- step 62: pressed "‹ Back: the book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 63: pressed "‹ Back: the hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 64: pressed "‹ Back: the commute" -> state 0. Heard: no sound. Announced: nothing announced
+- step 65: pressed "Next: the hours ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 66: pressed "Next: the book ›" -> state 2. Heard: no sound. Announced: nothing announced
+- step 67: pressed "Next: the whole bill ›" -> state 3. Heard: no sound. Announced: nothing announced
+- step 68: pressed "See what you read ›" -> state 8. Heard: no sound. Announced: nothing announced
+- step 69: pressed "TWO The Hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 70: pressed "THREE The Book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 71: pressed "FOUR The Whole Bill" -> state 3. Heard: no sound. Announced: nothing announced
+- step 72: pressed "‹ Back: the book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 73: pressed "‹ Back: the hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 74: pressed "‹ Back: the commute" -> state 0. Heard: no sound. Announced: nothing announced
+- step 75: pressed "Next: the hours ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 76: pressed "Next: the book ›" -> state 2. Heard: no sound. Announced: nothing announced
+- step 77: pressed "Next: the whole bill ›" -> state 3. Heard: no sound. Announced: nothing announced
+- step 78: pressed "See what you read ›" -> state 8. Heard: no sound. Announced: nothing announced
+- step 79: pressed "TWO The Hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 80: pressed "THREE The Book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 81: pressed "FOUR The Whole Bill" -> state 3. Heard: no sound. Announced: nothing announced
+- step 82: pressed "‹ Back: the book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 83: pressed "‹ Back: the hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 84: pressed "‹ Back: the commute" -> state 0. Heard: no sound. Announced: nothing announced
+- step 85: pressed "Next: the hours ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 86: pressed "Next: the book ›" -> state 2. Heard: no sound. Announced: nothing announced
+- step 87: pressed "Next: the whole bill ›" -> state 3. Heard: no sound. Announced: nothing announced
+- step 88: pressed "See what you read ›" -> state 8. Heard: no sound. Announced: nothing announced
+- step 89: pressed "TWO The Hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 90: pressed "THREE The Book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 91: pressed "FOUR The Whole Bill" -> state 3. Heard: no sound. Announced: nothing announced
+- step 92: pressed "‹ Back: the book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 93: pressed "‹ Back: the hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 94: pressed "‹ Back: the commute" -> state 0. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Next: the hours ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Next: the book ›" -> state 2. Heard: no sound. Announced: nothing announced
+- step 97: pressed "Next: the whole bill ›" -> state 3. Heard: no sound. Announced: nothing announced
+- step 98: pressed "See what you read ›" -> state 8. Heard: no sound. Announced: nothing announced
+- step 99: pressed "TWO The Hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 100: pressed "THREE The Book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 101: pressed "FOUR The Whole Bill" -> state 3. Heard: no sound. Announced: nothing announced
+- step 102: pressed "‹ Back: the book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 103: pressed "‹ Back: the hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 104: pressed "‹ Back: the commute" -> state 0. Heard: no sound. Announced: nothing announced
+- step 105: pressed "Next: the hours ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 106: pressed "Next: the book ›" -> state 2. Heard: no sound. Announced: nothing announced
+- step 107: pressed "Next: the whole bill ›" -> state 3. Heard: no sound. Announced: nothing announced
+- step 108: pressed "See what you read ›" -> state 8. Heard: no sound. Announced: nothing announced
+- step 109: pressed "TWO The Hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 110: pressed "THREE The Book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 111: pressed "FOUR The Whole Bill" -> state 3. Heard: no sound. Announced: nothing announced
+- step 112: pressed "‹ Back: the book" -> state 2. Heard: no sound. Announced: nothing announced
+- step 113: pressed "‹ Back: the hours" -> state 1. Heard: no sound. Announced: nothing announced
+- step 114: pressed "‹ Back: the commute" -> state 0. Heard: no sound. Announced: nothing announced
+- step 115: pressed "Next: the hours ›" -> state 1. Heard: no sound. Announced: nothing announced
+- step 116: pressed "Next: the book ›" -> state 2. Heard: no sound. Announced: nothing announced
+- step 117: pressed "Next: the whole bill ›" -> state 3. Heard: no sound. Announced: nothing announced
+- step 118: pressed "See what you read ›" -> state 8. Heard: no sound. Announced: nothing announced
+- step 119: pressed "TWO The Hours" -> state 1. Heard: no sound. Announced: nothing announced
+
+## Studio Ears Layer 1 verdict on this build
+VERDICT SILENT

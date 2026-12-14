@@ -1,0 +1,3782 @@
+# EAR TRANSCRIPT — review-writerly-moves-deck.html
+
+build review-writerly-moves-deck.html · md5 07b8a10b799ac754b9b97a6b4bf69209 · crawled 2026-12-14T17:56:31+0000 · viewport 400x840
+
+You cannot see the screen. You play with a screen reader and your ears.
+You get the accessibility tree (what a screen reader would read), what was announced aloud,
+and a plain description of every sound. There are no pictures in this transcript on purpose.
+
+## Cold keyboard walk from load (Tab, Tab, Tab...)
+
+Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Edit Move name -> Edit One-line hook -> Turn over -> Previous card -> Next card -> All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft -> Browse -> Pencils on -> Shuffle -> Deck tools -> Back to the arcade -> (focus on page body) -> The cabinet ...
+
+## State 0  (reached by: cold load)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, front of card":
+    - img "Cut-paper picture for First Domino"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "First Domino" [level=2]
+    - button "Edit Move name"
+    - paragraph: The small first action that makes everything after it inevitable
+    - button "Edit One-line hook"
+    - text: No. 01 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status
+```
+
+## State 1  (reached by: step 0: Change the picture)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "Choose a picture":
+    - heading "Pick a picture for First Domino" [level=2]
+    - paragraph: Tap a picture. It saves right away and takes you back to the card.
+    - button "First Domino" [pressed]
+    - button "Character North Star"
+    - button "Misbelief Engine"
+    - button "Frictive Want"
+    - button "Kishōtenketsu Turn"
+    - button "The Mind's Eye"
+    - button "The Disclosure Map"
+    - button "Start After the Storm"
+    - button "Residue Beat"
+    - button "Retroactive Setup"
+    - button "Status Drift"
+    - button "Honne & Tatemae"
+    - button "Anchor in Reality"
+    - button "Character Hunger"
+    - button "Friction / Obstacle"
+    - button "Micro-Tension"
+    - button "World Detail That Matters"
+    - button "Interior Weather"
+    - button "Stakes Signal"
+    - button "Turn / Shift"
+    - button "Overpacked Suitcase"
+    - button "Floating Camera"
+    - button "Dropped Thread"
+    - button "Stock Footage Moment"
+    - button "Driving Too Fast"
+    - button "Noticeable Info Dump"
+    - button "First Thought, Fourth Try"
+    - button "Make the Familiar Strange"
+    - button "Concrete Over Cloudy"
+    - button "Body Knows Best"
+    - button "Back to the card"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status
+```
+
+## State 2  (reached by: step 1: Browse)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "One card"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "All cards in this group":
+    - button "First Domino Core Craft"
+    - button "Character North Star Core Craft"
+    - button "Misbelief Engine Core Craft"
+    - button "Frictive Want Core Craft"
+    - button "Kishōtenketsu Turn Core Craft"
+    - button "The Mind's Eye Core Craft"
+    - button "The Disclosure Map Core Craft"
+    - button "Start After the Storm Core Craft"
+    - button "Residue Beat Core Craft"
+    - button "Retroactive Setup Core Craft"
+    - button "Status Drift Core Craft"
+    - button "Honne & Tatemae Core Craft"
+    - button "Anchor in Reality Workshop Diagnostic"
+    - button "Character Hunger Workshop Diagnostic"
+    - button "Friction / Obstacle Workshop Diagnostic"
+    - button "Micro-Tension Workshop Diagnostic"
+    - button "World Detail That Matters Workshop Diagnostic"
+    - button "Interior Weather Workshop Diagnostic"
+    - button "Stakes Signal Workshop Diagnostic"
+    - button "Turn / Shift Workshop Diagnostic"
+    - button "Overpacked Suitcase Drafty Air"
+    - button "Floating Camera Drafty Air"
+    - button "Dropped Thread Drafty Air"
+    - button "Stock Footage Moment Drafty Air"
+    - button "Driving Too Fast Drafty Air"
+    - button "Noticeable Info Dump Drafty Air"
+    - button "First Thought, Fourth Try Cliché Clinic"
+    - button "Make the Familiar Strange Cliché Clinic"
+    - button "Concrete Over Cloudy Cliché Clinic"
+    - button "Body Knows Best Cliché Clinic"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- sta
+```
+
+## State 3  (reached by: step 3: Edit Move name)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, front of card":
+    - img "Cut-paper picture for First Domino"
+    - text: Core Craft
+    - button "Change the picture"
+    - text: Move name
+    - textbox "Move name": First Domino
+    - button "Done"
+    - button "Cancel"
+    - paragraph: The small first action that makes everything after it inevitable
+    - button "Edit One-line hook"
+    - text: No. 01 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status
+```
+
+## State 4  (reached by: step 5: Edit One-line hook)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, front of card":
+    - img "Cut-paper picture for First Domino"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "First Domino" [level=2]
+    - button "Edit Move name"
+    - text: One-line hook
+    - textbox "One-line hook": The small first action that makes everything after it inevitable
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 01 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 5  (reached by: step 6: Cancel)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, front of card":
+    - img "Cut-paper picture for First Domino"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "First Domino" [level=2]
+    - button "Edit Move name"
+    - paragraph: The small first action that makes everything after it inevitable
+    - button "Edit One-line hook"
+    - text: No. 01 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 6  (reached by: step 7: Turn over)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, back of card":
+    - img "Small picture for First Domino"
+    - paragraph: Core Craft
+    - heading "First Domino" [level=2]
+    - paragraph: What it is
+    - paragraph: The first concrete choice a character makes that quietly removes their other options. After it, the story is consequence, not coincidence.
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: Write the smallest thing your character does on page one, then list three doors it just closed.
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 01 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 7  (reached by: step 8: Edit What it is)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, back of card":
+    - img "Small picture for First Domino"
+    - paragraph: Core Craft
+    - heading "First Domino" [level=2]
+    - text: What it is
+    - textbox "What it is": The first concrete choice a character makes that quietly removes their other options. After it, the story is consequence, not coincidence.
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - paragraph: Try this
+    - paragraph: Write the smallest thing your character does on page one, then list three doors it just closed.
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 01 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 8  (reached by: step 9: Clear this field)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, back of card":
+    - img "Small picture for First Domino"
+    - paragraph: Core Craft
+    - heading "First Domino" [level=2]
+    - paragraph: What it is
+    - paragraph: Add a definition
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: Write the smallest thing your character does on page one, then list three doors it just closed.
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 01 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 9  (reached by: step 10: Edit Try this)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, back of card":
+    - img "Small picture for First Domino"
+    - paragraph: Core Craft
+    - heading "First Domino" [level=2]
+    - paragraph: What it is
+    - paragraph: Add a definition
+    - button "Edit What it is"
+    - text: Try this
+    - textbox "Try this": Write the smallest thing your character does on page one, then list three doors it just closed.
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 01 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 10  (reached by: step 11: Edit Literary lens (quote; use " / " between lines))
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, back of card":
+    - img "Small picture for First Domino"
+    - paragraph: Core Craft
+    - heading "First Domino" [level=2]
+    - paragraph: What it is
+    - paragraph: Add a definition
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: Write the smallest thing your character does on page one, then list three doors it just closed.
+    - button "Edit Try this"
+    - text: Literary lens (quote; use " / " between lines)
+    - textbox "Literary lens (quote; use \" / \" between lines)"
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 01 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 11  (reached by: step 13: Previous card)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Body Knows Best, front of card":
+    - img "Cut-paper picture for Body Knows Best"
+    - text: Cliché Clinic
+    - button "Change the picture"
+    - heading "Body Knows Best" [level=2]
+    - button "Edit Move name"
+    - paragraph: Embodied emotion, not named emotion
+    - button "Edit One-line hook"
+    - text: No. 30 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 12  (reached by: step 15: Pencils on)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, front of card":
+    - img "Cut-paper picture for First Domino"
+    - text: Core Craft
+    - heading "First Domino" [level=2]
+    - paragraph: The small first action that makes everything after it inevitable
+    - text: No. 01 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils off"
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 13  (reached by: step 17: Shuffle)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Residue Beat, front of card":
+    - img "Cut-paper picture for Residue Beat"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Residue Beat" [level=2]
+    - button "Edit Move name"
+    - paragraph: Stay one beat longer after the event lands
+    - button "Edit One-line hook"
+    - text: No. 09 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Shuffled
+```
+
+## State 14  (reached by: step 18: Deck tools)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "Deck tools":
+    - heading "This card" [level=2]
+    - paragraph: Residue Beat
+    - paragraph:
+      - text: Group
+      - combobox "Group":
+        - option "Core Craft" [selected]
+        - option "Workshop Diagnostic"
+        - option "Drafty Air"
+        - option "Cliché Clinic"
+    - button "Edit the small note under the hook"
+    - button "Duplicate this card"
+    - button "Undo my edits on this card"
+    - button "Delete this card"
+    - heading "The deck" [level=2]
+    - paragraph: 30 cards · 1 edited or new. Edits stay in this browser as you go.
+    - button "Add a new card"
+    - button "Start over from the original 30"
+    - heading "Send it to the studio" [level=2]
+    - paragraph: Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it in the repo from there.
+    - paragraph: Downloads work when this page is opened from the arcade in Safari or Chrome. Inside the Claude app they are blocked, so use Copy.
+    - button "Copy edited deck file"
+    - button "Download edited deck"
+    - button "Copy cards as text"
+    - heading "How this deck works" [level=2]
+    - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
+    - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads cle
+```
+
+## State 15  (reached by: step 19: Edit the small note under the hook)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Residue Beat, front of card":
+    - img "Cut-paper picture for Residue Beat"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Residue Beat" [level=2]
+    - button "Edit Move name"
+    - paragraph: Stay one beat longer after the event lands
+    - button "Edit One-line hook"
+    - text: Small note under the hook
+    - textbox "Small note under the hook"
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 09 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Shuffled
+```
+
+## State 16  (reached by: step 20: Change the picture)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "Choose a picture":
+    - heading "Pick a picture for Residue Beat" [level=2]
+    - paragraph: Tap a picture. It saves right away and takes you back to the card.
+    - button "First Domino"
+    - button "Character North Star"
+    - button "Misbelief Engine"
+    - button "Frictive Want"
+    - button "Kishōtenketsu Turn"
+    - button "The Mind's Eye"
+    - button "The Disclosure Map"
+    - button "Start After the Storm"
+    - button "Residue Beat" [pressed]
+    - button "Retroactive Setup"
+    - button "Status Drift"
+    - button "Honne & Tatemae"
+    - button "Anchor in Reality"
+    - button "Character Hunger"
+    - button "Friction / Obstacle"
+    - button "Micro-Tension"
+    - button "World Detail That Matters"
+    - button "Interior Weather"
+    - button "Stakes Signal"
+    - button "Turn / Shift"
+    - button "Overpacked Suitcase"
+    - button "Floating Camera"
+    - button "Dropped Thread"
+    - button "Stock Footage Moment"
+    - button "Driving Too Fast"
+    - button "Noticeable Info Dump"
+    - button "First Thought, Fourth Try"
+    - button "Make the Familiar Strange"
+    - button "Concrete Over Cloudy"
+    - button "Body Knows Best"
+    - button "Back to the card"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Shuffled
+```
+
+## State 17  (reached by: step 21: First Domino)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Residue Beat, front of card":
+    - img "Cut-paper picture for Residue Beat"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Residue Beat" [level=2]
+    - button "Edit Move name"
+    - paragraph: Stay one beat longer after the event lands
+    - button "Edit One-line hook"
+    - text: No. 09 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Picture changed
+```
+
+## State 18  (reached by: step 22: Edit Move name)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Residue Beat, front of card":
+    - img "Cut-paper picture for Residue Beat"
+    - text: Core Craft
+    - button "Change the picture"
+    - text: Move name
+    - textbox "Move name": Residue Beat
+    - button "Done"
+    - button "Cancel"
+    - paragraph: Stay one beat longer after the event lands
+    - button "Edit One-line hook"
+    - text: No. 09 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Picture changed
+```
+
+## State 19  (reached by: step 24: Edit One-line hook)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Residue Beat, front of card":
+    - img "Cut-paper picture for Residue Beat"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Residue Beat" [level=2]
+    - button "Edit Move name"
+    - text: One-line hook
+    - textbox "One-line hook": Stay one beat longer after the event lands
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 09 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 20  (reached by: step 26: Turn over)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Residue Beat, back of card":
+    - img "Small picture for Residue Beat"
+    - paragraph: Core Craft
+    - heading "Residue Beat" [level=2]
+    - paragraph: What it is
+    - paragraph: Linger one beat past the event, where the real feeling actually lives.
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: After the scene "ends," write the ten seconds most writers cut.
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 09 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 21  (reached by: step 27: Edit What it is)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Residue Beat, back of card":
+    - img "Small picture for Residue Beat"
+    - paragraph: Core Craft
+    - heading "Residue Beat" [level=2]
+    - text: What it is
+    - textbox "What it is": Linger one beat past the event, where the real feeling actually lives.
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - paragraph: Try this
+    - paragraph: After the scene "ends," write the ten seconds most writers cut.
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 09 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 22  (reached by: step 29: Edit Try this)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Residue Beat, back of card":
+    - img "Small picture for Residue Beat"
+    - paragraph: Core Craft
+    - heading "Residue Beat" [level=2]
+    - paragraph: What it is
+    - paragraph: Add a definition
+    - button "Edit What it is"
+    - text: Try this
+    - textbox "Try this": After the scene "ends," write the ten seconds most writers cut.
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 09 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 23  (reached by: step 30: Edit Literary lens (quote; use " / " between lines))
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Residue Beat, back of card":
+    - img "Small picture for Residue Beat"
+    - paragraph: Core Craft
+    - heading "Residue Beat" [level=2]
+    - paragraph: What it is
+    - paragraph: Add a definition
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: After the scene "ends," write the ten seconds most writers cut.
+    - button "Edit Try this"
+    - text: Literary lens (quote; use " / " between lines)
+    - textbox "Literary lens (quote; use \" / \" between lines)"
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 09 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 24  (reached by: step 31: Turn back)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Residue Beat, front of card":
+    - img "Cut-paper picture for Residue Beat"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Residue Beat" [level=2]
+    - button "Edit Move name"
+    - paragraph: Stay one beat longer after the event lands
+    - button "Edit One-line hook"
+    - text: No. 09 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 25  (reached by: step 32: Previous card)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Dropped Thread, front of card":
+    - img "Cut-paper picture for Dropped Thread"
+    - text: Drafty Air
+    - button "Change the picture"
+    - heading "Dropped Thread" [level=2]
+    - button "Edit Move name"
+    - paragraph: A setup that never pays off
+    - button "Edit One-line hook"
+    - text: No. 23 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 26  (reached by: step 34: Browse)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "One card"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "All cards in this group":
+    - button "Residue Beat Core Craft · edited"
+    - button "Misbelief Engine Core Craft"
+    - button "Make the Familiar Strange Cliché Clinic"
+    - button "Turn / Shift Workshop Diagnostic"
+    - button "Friction / Obstacle Workshop Diagnostic"
+    - button "Start After the Storm Core Craft"
+    - button "Stakes Signal Workshop Diagnostic"
+    - button "Status Drift Core Craft"
+    - button "Character North Star Core Craft"
+    - button "Honne & Tatemae Core Craft"
+    - button "Body Knows Best Cliché Clinic"
+    - button "Interior Weather Workshop Diagnostic"
+    - button "Retroactive Setup Core Craft"
+    - button "Noticeable Info Dump Drafty Air"
+    - button "The Mind's Eye Core Craft"
+    - button "The Disclosure Map Core Craft"
+    - button "First Thought, Fourth Try Cliché Clinic"
+    - button "Frictive Want Core Craft"
+    - button "Overpacked Suitcase Drafty Air"
+    - button "Character Hunger Workshop Diagnostic"
+    - button "Concrete Over Cloudy Cliché Clinic"
+    - button "World Detail That Matters Workshop Diagnostic"
+    - button "Kishōtenketsu Turn Core Craft"
+    - button "Anchor in Reality Workshop Diagnostic"
+    - button "First Domino Core Craft · edited"
+    - button "Floating Camera Drafty Air"
+    - button "Driving Too Fast Drafty Air"
+    - button "Stock Footage Moment Drafty Air"
+    - button "Micro-Tension Workshop Diagnostic"
+    - button "Dropped Thread Drafty Air"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Not
+```
+
+## State 27  (reached by: step 36: Pencils on)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Residue Beat, front of card":
+    - img "Cut-paper picture for Residue Beat"
+    - text: Core Craft
+    - heading "Residue Beat" [level=2]
+    - paragraph: Stay one beat longer after the event lands
+    - text: No. 09 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils off"
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 28  (reached by: step 38: Shuffle)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Start After the Storm, front of card":
+    - img "Cut-paper picture for Start After the Storm"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Start After the Storm" [level=2]
+    - button "Edit Move name"
+    - paragraph: Cut the throat-clearing; enter the scene late
+    - button "Edit One-line hook"
+    - text: No. 08 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Shuffled
+```
+
+## State 29  (reached by: step 40: Duplicate this card)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Start After the Storm (copy), front of card":
+    - img "Cut-paper picture for Start After the Storm (copy)"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Start After the Storm (copy)" [level=2]
+    - button "Edit Move name"
+    - paragraph: Cut the throat-clearing; enter the scene late
+    - button "Edit One-line hook"
+    - text: No. 09 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Duplicated
+```
+
+## State 30  (reached by: step 41: Change the picture)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "Choose a picture":
+    - heading "Pick a picture for Start After the Storm (copy)" [level=2]
+    - paragraph: Tap a picture. It saves right away and takes you back to the card.
+    - button "First Domino"
+    - button "Character North Star"
+    - button "Misbelief Engine"
+    - button "Frictive Want"
+    - button "Kishōtenketsu Turn"
+    - button "The Mind's Eye"
+    - button "The Disclosure Map"
+    - button "Start After the Storm" [pressed]
+    - button "Residue Beat"
+    - button "Retroactive Setup"
+    - button "Status Drift"
+    - button "Honne & Tatemae"
+    - button "Anchor in Reality"
+    - button "Character Hunger"
+    - button "Friction / Obstacle"
+    - button "Micro-Tension"
+    - button "World Detail That Matters"
+    - button "Interior Weather"
+    - button "Stakes Signal"
+    - button "Turn / Shift"
+    - button "Overpacked Suitcase"
+    - button "Floating Camera"
+    - button "Dropped Thread"
+    - button "Stock Footage Moment"
+    - button "Driving Too Fast"
+    - button "Noticeable Info Dump"
+    - button "First Thought, Fourth Try"
+    - button "Make the Familiar Strange"
+    - button "Concrete Over Cloudy"
+    - button "Body Knows Best"
+    - button "Back to the card"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Duplicated
+```
+
+## State 31  (reached by: step 43: Edit Move name)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Start After the Storm (copy), front of card":
+    - img "Cut-paper picture for Start After the Storm (copy)"
+    - text: Core Craft
+    - button "Change the picture"
+    - text: Move name
+    - textbox "Move name": Start After the Storm (copy)
+    - button "Done"
+    - button "Cancel"
+    - paragraph: Cut the throat-clearing; enter the scene late
+    - button "Edit One-line hook"
+    - text: No. 09 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Picture changed
+```
+
+## State 32  (reached by: step 45: Edit One-line hook)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Start After the Storm (copy), front of card":
+    - img "Cut-paper picture for Start After the Storm (copy)"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Start After the Storm (copy)" [level=2]
+    - button "Edit Move name"
+    - text: One-line hook
+    - textbox "One-line hook": Cut the throat-clearing; enter the scene late
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 09 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 33  (reached by: step 46: Cancel)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Start After the Storm (copy), front of card":
+    - img "Cut-paper picture for Start After the Storm (copy)"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Start After the Storm (copy)" [level=2]
+    - button "Edit Move name"
+    - paragraph: Cut the throat-clearing; enter the scene late
+    - button "Edit One-line hook"
+    - text: No. 09 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 34  (reached by: step 47: Turn over)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Start After the Storm (copy), back of card":
+    - img "Small picture for Start After the Storm (copy)"
+    - paragraph: Core Craft
+    - heading "Start After the Storm (copy)" [level=2]
+    - paragraph: What it is
+    - paragraph: Begin as late as possible, already in motion, trusting the reader to infer the runway.
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: Delete your first three paragraphs; start on the first sentence where something changes.
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: Mrs. Dalloway said she would buy the flowers herself.
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - paragraph: Virginia Woolf, Mrs Dalloway
+    - button "Edit Lens source"
+    - text: No. 09 / 31
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 35  (reached by: step 48: Edit Lens source)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Start After the Storm (copy), back of card":
+    - img "Small picture for Start After the Storm (copy)"
+    - paragraph: Core Craft
+    - heading "Start After the Storm (copy)" [level=2]
+    - paragraph: What it is
+    - paragraph: Begin as late as possible, already in motion, trusting the reader to infer the runway.
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: Delete your first three paragraphs; start on the first sentence where something changes.
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: Mrs. Dalloway said she would buy the flowers herself.
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: Lens source
+    - textbox "Lens source": Virginia Woolf, Mrs Dalloway
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 09 / 31
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 36  (reached by: step 49: Edit Try this)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Start After the Storm (copy), back of card":
+    - img "Small picture for Start After the Storm (copy)"
+    - paragraph: Core Craft
+    - heading "Start After the Storm (copy)" [level=2]
+    - paragraph: What it is
+    - paragraph: Begin as late as possible, already in motion, trusting the reader to infer the runway.
+    - button "Edit What it is"
+    - text: Try this
+    - textbox "Try this": Delete your first three paragraphs; start on the first sentence where something changes.
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - paragraph: Literary lens
+    - paragraph: Mrs. Dalloway said she would buy the flowers herself.
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - paragraph: Virginia Woolf, Mrs Dalloway
+    - button "Edit Lens source"
+    - text: No. 09 / 31
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 37  (reached by: step 51: Edit Literary lens (quote; use " / " between lines))
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Start After the Storm (copy), back of card":
+    - img "Small picture for Start After the Storm (copy)"
+    - paragraph: Core Craft
+    - heading "Start After the Storm (copy)" [level=2]
+    - paragraph: What it is
+    - paragraph: Begin as late as possible, already in motion, trusting the reader to infer the runway.
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: Delete your first three paragraphs; start on the first sentence where something changes.
+    - button "Edit Try this"
+    - text: Literary lens (quote; use " / " between lines)
+    - textbox "Literary lens (quote; use \" / \" between lines)": Mrs. Dalloway said she would buy the flowers herself.
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - paragraph: Virginia Woolf, Mrs Dalloway
+    - button "Edit Lens source"
+    - text: No. 09 / 31
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 38  (reached by: step 52: Clear this field)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Start After the Storm (copy), back of card":
+    - img "Small picture for Start After the Storm (copy)"
+    - paragraph: Core Craft
+    - heading "Start After the Storm (copy)" [level=2]
+    - paragraph: What it is
+    - paragraph: Begin as late as possible, already in motion, trusting the reader to infer the runway.
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: Delete your first three paragraphs; start on the first sentence where something changes.
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 09 / 31
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 39  (reached by: step 53: Edit What it is)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Start After the Storm (copy), back of card":
+    - img "Small picture for Start After the Storm (copy)"
+    - paragraph: Core Craft
+    - heading "Start After the Storm (copy)" [level=2]
+    - text: What it is
+    - textbox "What it is": Begin as late as possible, already in motion, trusting the reader to infer the runway.
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - paragraph: Try this
+    - paragraph: Delete your first three paragraphs; start on the first sentence where something changes.
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 09 / 31
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 40  (reached by: step 55: Previous card)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Start After the Storm, front of card":
+    - img "Cut-paper picture for Start After the Storm"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Start After the Storm" [level=2]
+    - button "Edit Move name"
+    - paragraph: Cut the throat-clearing; enter the scene late
+    - button "Edit One-line hook"
+    - text: No. 08 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 41  (reached by: step 57: Browse)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "One card"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "All cards in this group":
+    - button "First Domino Core Craft · edited"
+    - button "Character North Star Core Craft"
+    - button "Misbelief Engine Core Craft"
+    - button "Frictive Want Core Craft"
+    - button "Kishōtenketsu Turn Core Craft"
+    - button "The Mind's Eye Core Craft"
+    - button "The Disclosure Map Core Craft"
+    - button "Start After the Storm Core Craft"
+    - button "Start After the Storm (copy) Core Craft · edited"
+    - button "Residue Beat Core Craft · edited"
+    - button "Retroactive Setup Core Craft"
+    - button "Status Drift Core Craft"
+    - button "Honne & Tatemae Core Craft"
+    - button "Anchor in Reality Workshop Diagnostic"
+    - button "Character Hunger Workshop Diagnostic"
+    - button "Friction / Obstacle Workshop Diagnostic"
+    - button "Micro-Tension Workshop Diagnostic"
+    - button "World Detail That Matters Workshop Diagnostic"
+    - button "Interior Weather Workshop Diagnostic"
+    - button "Stakes Signal Workshop Diagnostic"
+    - button "Turn / Shift Workshop Diagnostic"
+    - button "Overpacked Suitcase Drafty Air"
+    - button "Floating Camera Drafty Air"
+    - button "Dropped Thread Drafty Air"
+    - button "Stock Footage Moment Drafty Air"
+    - button "Driving Too Fast Drafty Air"
+    - button "Noticeable Info Dump Drafty Air"
+    - button "First Thought, Fourth Try Cliché Clinic"
+    - button "Make the Familiar Strange Cliché Clinic"
+    - button "Concrete Over Cloudy Cliché Clinic"
+    - button "Body Knows Best Cliché Clinic"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 
+```
+
+## State 42  (reached by: step 59: Pencils on)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, front of card":
+    - img "Cut-paper picture for First Domino"
+    - text: Core Craft
+    - heading "First Domino" [level=2]
+    - paragraph: The small first action that makes everything after it inevitable
+    - text: No. 01 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils off"
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 43  (reached by: step 60: Pencils off)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, front of card":
+    - img "Cut-paper picture for First Domino"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "First Domino" [level=2]
+    - button "Edit Move name"
+    - paragraph: The small first action that makes everything after it inevitable
+    - button "Edit One-line hook"
+    - text: No. 01 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 44  (reached by: step 61: Shuffle)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Floating Camera, front of card":
+    - img "Cut-paper picture for Floating Camera"
+    - text: Drafty Air
+    - button "Change the picture"
+    - heading "Floating Camera" [level=2]
+    - button "Edit Move name"
+    - paragraph: Lost POV or ungrounded space
+    - button "Edit One-line hook"
+    - text: No. 23 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Shuffled
+```
+
+## State 45  (reached by: step 62: Deck tools)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "Deck tools":
+    - heading "This card" [level=2]
+    - paragraph: Floating Camera
+    - paragraph:
+      - text: Group
+      - combobox "Group":
+        - option "Core Craft"
+        - option "Workshop Diagnostic"
+        - option "Drafty Air" [selected]
+        - option "Cliché Clinic"
+    - button "Edit the small note under the hook"
+    - button "Duplicate this card"
+    - button "Undo my edits on this card"
+    - button "Delete this card"
+    - heading "The deck" [level=2]
+    - paragraph: 31 cards · 3 edited or new. Edits stay in this browser as you go.
+    - button "Add a new card"
+    - button "Start over from the original 30"
+    - heading "Send it to the studio" [level=2]
+    - paragraph: Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it in the repo from there.
+    - paragraph: Downloads work when this page is opened from the arcade in Safari or Chrome. Inside the Claude app they are blocked, so use Copy.
+    - button "Copy edited deck file"
+    - button "Download edited deck"
+    - button "Copy cards as text"
+    - heading "How this deck works" [level=2]
+    - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
+    - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads 
+```
+
+## State 46  (reached by: step 64: Delete this card)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "Deck tools":
+    - heading "This card" [level=2]
+    - paragraph: Floating Camera
+    - paragraph:
+      - text: Group
+      - combobox "Group":
+        - option "Core Craft"
+        - option "Workshop Diagnostic"
+        - option "Drafty Air" [selected]
+        - option "Cliché Clinic"
+    - button "Edit the small note under the hook"
+    - button "Duplicate this card"
+    - button "Undo my edits on this card"
+    - button "Tap again to delete"
+    - heading "The deck" [level=2]
+    - paragraph: 31 cards · 3 edited or new. Edits stay in this browser as you go.
+    - button "Add a new card"
+    - button "Start over from the original 30"
+    - heading "Send it to the studio" [level=2]
+    - paragraph: Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it in the repo from there.
+    - paragraph: Downloads work when this page is opened from the arcade in Safari or Chrome. Inside the Claude app they are blocked, so use Copy.
+    - button "Copy edited deck file"
+    - button "Download edited deck"
+    - button "Copy cards as text"
+    - heading "How this deck works" [level=2]
+    - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
+    - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card rea
+```
+
+## State 47  (reached by: step 66: Add a new card)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "New Move, front of card":
+    - img "Cut-paper picture for New Move"
+    - text: Core Craft
+    - button "Change the picture"
+    - text: Move name
+    - textbox "Move name": New Move
+    - button "Done"
+    - button "Cancel"
+    - paragraph: Add a one-line hook
+    - button "Edit One-line hook"
+    - text: No. 31 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Deleted
+```
+
+## State 48  (reached by: step 67: Change the picture)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "Choose a picture":
+    - heading "Pick a picture for New Move" [level=2]
+    - paragraph: Tap a picture. It saves right away and takes you back to the card.
+    - button "First Domino"
+    - button "Character North Star"
+    - button "Misbelief Engine"
+    - button "Frictive Want"
+    - button "Kishōtenketsu Turn" [pressed]
+    - button "The Mind's Eye"
+    - button "The Disclosure Map"
+    - button "Start After the Storm"
+    - button "Residue Beat"
+    - button "Retroactive Setup"
+    - button "Status Drift"
+    - button "Honne & Tatemae"
+    - button "Anchor in Reality"
+    - button "Character Hunger"
+    - button "Friction / Obstacle"
+    - button "Micro-Tension"
+    - button "World Detail That Matters"
+    - button "Interior Weather"
+    - button "Stakes Signal"
+    - button "Turn / Shift"
+    - button "Overpacked Suitcase"
+    - button "Floating Camera"
+    - button "Dropped Thread"
+    - button "Stock Footage Moment"
+    - button "Driving Too Fast"
+    - button "Noticeable Info Dump"
+    - button "First Thought, Fourth Try"
+    - button "Make the Familiar Strange"
+    - button "Concrete Over Cloudy"
+    - button "Body Knows Best"
+    - button "Back to the card"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Deleted
+```
+
+## State 49  (reached by: step 68: Misbelief Engine)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "New Move, front of card":
+    - img "Cut-paper picture for New Move"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "New Move" [level=2]
+    - button "Edit Move name"
+    - paragraph: Add a one-line hook
+    - button "Edit One-line hook"
+    - text: No. 31 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Picture changed
+```
+
+## State 50  (reached by: step 71: Edit One-line hook)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "New Move, front of card":
+    - img "Cut-paper picture for New Move"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "New Move" [level=2]
+    - button "Edit Move name"
+    - text: One-line hook
+    - textbox "One-line hook"
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 31 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 51  (reached by: step 73: Turn over)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "New Move, back of card":
+    - img "Small picture for New Move"
+    - paragraph: Core Craft
+    - heading "New Move" [level=2]
+    - paragraph: What it is
+    - paragraph: Add a definition
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: Add an exercise
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 31 / 31
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 52  (reached by: step 74: Edit What it is)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "New Move, back of card":
+    - img "Small picture for New Move"
+    - paragraph: Core Craft
+    - heading "New Move" [level=2]
+    - text: What it is
+    - textbox "What it is"
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - paragraph: Try this
+    - paragraph: Add an exercise
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 31 / 31
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 53  (reached by: step 76: Edit Try this)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "New Move, back of card":
+    - img "Small picture for New Move"
+    - paragraph: Core Craft
+    - heading "New Move" [level=2]
+    - paragraph: What it is
+    - paragraph: Add a definition
+    - button "Edit What it is"
+    - text: Try this
+    - textbox "Try this"
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 31 / 31
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 54  (reached by: step 77: Edit Literary lens (quote; use " / " between lines))
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "New Move, back of card":
+    - img "Small picture for New Move"
+    - paragraph: Core Craft
+    - heading "New Move" [level=2]
+    - paragraph: What it is
+    - paragraph: Add a definition
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: Add an exercise
+    - button "Edit Try this"
+    - text: Literary lens (quote; use " / " between lines)
+    - textbox "Literary lens (quote; use \" / \" between lines)"
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 31 / 31
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 55  (reached by: step 78: Turn back)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "New Move, front of card":
+    - img "Cut-paper picture for New Move"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "New Move" [level=2]
+    - button "Edit Move name"
+    - paragraph: Add a one-line hook
+    - button "Edit One-line hook"
+    - text: No. 31 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 56  (reached by: step 79: Previous card)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Body Knows Best, front of card":
+    - img "Cut-paper picture for Body Knows Best"
+    - text: Cliché Clinic
+    - button "Change the picture"
+    - heading "Body Knows Best" [level=2]
+    - button "Edit Move name"
+    - paragraph: Embodied emotion, not named emotion
+    - button "Edit One-line hook"
+    - text: No. 30 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 57  (reached by: step 81: Browse)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "One card"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "All cards in this group":
+    - button "First Domino Core Craft · edited"
+    - button "Character North Star Core Craft"
+    - button "Misbelief Engine Core Craft"
+    - button "Frictive Want Core Craft"
+    - button "Kishōtenketsu Turn Core Craft"
+    - button "The Mind's Eye Core Craft"
+    - button "The Disclosure Map Core Craft"
+    - button "Start After the Storm Core Craft"
+    - button "Start After the Storm (copy) Core Craft · edited"
+    - button "Residue Beat Core Craft · edited"
+    - button "Retroactive Setup Core Craft"
+    - button "Status Drift Core Craft"
+    - button "Honne & Tatemae Core Craft"
+    - button "Anchor in Reality Workshop Diagnostic"
+    - button "Character Hunger Workshop Diagnostic"
+    - button "Friction / Obstacle Workshop Diagnostic"
+    - button "Micro-Tension Workshop Diagnostic"
+    - button "World Detail That Matters Workshop Diagnostic"
+    - button "Interior Weather Workshop Diagnostic"
+    - button "Stakes Signal Workshop Diagnostic"
+    - button "Turn / Shift Workshop Diagnostic"
+    - button "Overpacked Suitcase Drafty Air"
+    - button "Dropped Thread Drafty Air"
+    - button "Stock Footage Moment Drafty Air"
+    - button "Driving Too Fast Drafty Air"
+    - button "Noticeable Info Dump Drafty Air"
+    - button "First Thought, Fourth Try Cliché Clinic"
+    - button "Make the Familiar Strange Cliché Clinic"
+    - button "Concrete Over Cloudy Cliché Clinic"
+    - button "Body Knows Best Cliché Clinic"
+    - button "New Move Core Craft · edited"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.
+```
+
+## State 58  (reached by: step 82: Character North Star Core Craft)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Character North Star, front of card":
+    - img "Cut-paper picture for Character North Star"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Character North Star" [level=2]
+    - button "Edit Move name"
+    - paragraph: The value the character steers by
+    - button "Edit One-line hook"
+    - paragraph: was Volitional Torque
+    - button "Edit Small note under the hook"
+    - text: No. 02 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 59  (reached by: step 83: Edit Small note under the hook)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Character North Star, front of card":
+    - img "Cut-paper picture for Character North Star"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Character North Star" [level=2]
+    - button "Edit Move name"
+    - paragraph: The value the character steers by
+    - button "Edit One-line hook"
+    - text: Small note under the hook
+    - textbox "Small note under the hook": was Volitional Torque
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 02 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 60  (reached by: step 84: Pencils on)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Character North Star, front of card":
+    - img "Cut-paper picture for Character North Star"
+    - text: Core Craft
+    - heading "Character North Star" [level=2]
+    - paragraph: The value the character steers by
+    - paragraph: was Volitional Torque
+    - text: No. 02 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils off"
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 61  (reached by: step 85: Pencils off)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Character North Star, front of card":
+    - img "Cut-paper picture for Character North Star"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Character North Star" [level=2]
+    - button "Edit Move name"
+    - paragraph: The value the character steers by
+    - button "Edit One-line hook"
+    - paragraph: was Volitional Torque
+    - button "Edit Small note under the hook"
+    - text: No. 02 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 62  (reached by: step 86: Edit Small note under the hook)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Character North Star, front of card":
+    - img "Cut-paper picture for Character North Star"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Character North Star" [level=2]
+    - button "Edit Move name"
+    - paragraph: The value the character steers by
+    - button "Edit One-line hook"
+    - text: Small note under the hook
+    - textbox "Small note under the hook": was Volitional Torque
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 02 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 63  (reached by: step 87: Shuffle)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "The Mind's Eye, front of card":
+    - img "Cut-paper picture for The Mind's Eye"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "The Mind's Eye" [level=2]
+    - button "Edit Move name"
+    - paragraph: The concrete sensory image that transports the reader
+    - button "Edit One-line hook"
+    - text: No. 06 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Shuffled
+```
+
+## State 64  (reached by: step 88: Deck tools)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "Deck tools":
+    - heading "This card" [level=2]
+    - paragraph: The Mind's Eye
+    - paragraph:
+      - text: Group
+      - combobox "Group":
+        - option "Core Craft" [selected]
+        - option "Workshop Diagnostic"
+        - option "Drafty Air"
+        - option "Cliché Clinic"
+    - button "Edit the small note under the hook"
+    - button "Duplicate this card"
+    - button "Undo my edits on this card"
+    - button "Delete this card"
+    - heading "The deck" [level=2]
+    - paragraph: 31 cards · 4 edited or new. Edits stay in this browser as you go.
+    - button "Add a new card"
+    - button "Start over from the original 30"
+    - heading "Send it to the studio" [level=2]
+    - paragraph: Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it in the repo from there.
+    - paragraph: Downloads work when this page is opened from the arcade in Safari or Chrome. Inside the Claude app they are blocked, so use Copy.
+    - button "Copy edited deck file"
+    - button "Download edited deck"
+    - button "Copy cards as text"
+    - heading "How this deck works" [level=2]
+    - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
+    - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads c
+```
+
+## State 65  (reached by: step 89: Start over from the original 30)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "Deck tools":
+    - heading "This card" [level=2]
+    - paragraph: The Mind's Eye
+    - paragraph:
+      - text: Group
+      - combobox "Group":
+        - option "Core Craft" [selected]
+        - option "Workshop Diagnostic"
+        - option "Drafty Air"
+        - option "Cliché Clinic"
+    - button "Edit the small note under the hook"
+    - button "Duplicate this card"
+    - button "Undo my edits on this card"
+    - button "Delete this card"
+    - heading "The deck" [level=2]
+    - paragraph: 31 cards · 4 edited or new. Edits stay in this browser as you go.
+    - button "Add a new card"
+    - button "Tap again to erase every edit"
+    - heading "Send it to the studio" [level=2]
+    - paragraph: Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it in the repo from there.
+    - paragraph: Downloads work when this page is opened from the arcade in Safari or Chrome. Inside the Claude app they are blocked, so use Copy.
+    - button "Copy edited deck file"
+    - button "Download edited deck"
+    - button "Copy cards as text"
+    - heading "How this deck works" [level=2]
+    - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
+    - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads cle
+```
+
+## State 66  (reached by: step 90: Tap again to erase every edit)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "Deck tools":
+    - heading "This card" [level=2]
+    - paragraph: First Domino
+    - paragraph:
+      - text: Group
+      - combobox "Group":
+        - option "Core Craft" [selected]
+        - option "Workshop Diagnostic"
+        - option "Drafty Air"
+        - option "Cliché Clinic"
+    - button "Edit the small note under the hook"
+    - button "Duplicate this card"
+    - button "Undo my edits on this card"
+    - button "Delete this card"
+    - heading "The deck" [level=2]
+    - paragraph: 30 cards · 0 edited or new. Edits stay in this browser as you go.
+    - button "Add a new card"
+    - button "Start over from the original 30"
+    - heading "Send it to the studio" [level=2]
+    - paragraph: Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it in the repo from there.
+    - paragraph: Downloads work when this page is opened from the arcade in Safari or Chrome. Inside the Claude app they are blocked, so use Copy.
+    - button "Copy edited deck file"
+    - button "Download edited deck"
+    - button "Copy cards as text"
+    - heading "How this deck works" [level=2]
+    - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
+    - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads cle
+```
+
+## State 67  (reached by: step 92: Download edited deck)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (14)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (5)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "Deck tools":
+    - heading "This card" [level=2]
+    - paragraph: First Domino
+    - paragraph:
+      - text: Group
+      - combobox "Group":
+        - option "Core Craft" [selected]
+        - option "Workshop Diagnostic"
+        - option "Drafty Air"
+        - option "Cliché Clinic"
+    - button "Edit the small note under the hook"
+    - button "Duplicate this card"
+    - button "Undo my edits on this card"
+    - button "Delete this card"
+    - heading "The deck" [level=2]
+    - paragraph: 30 cards · 0 edited or new. Edits stay in this browser as you go.
+    - button "Add a new card"
+    - button "Start over from the original 30"
+    - heading "Send it to the studio" [level=2]
+    - paragraph: Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it in the repo from there.
+    - paragraph: Downloads work when this page is opened from the arcade in Safari or Chrome. Inside the Claude app they are blocked, so use Copy.
+    - button "Copy edited deck file"
+    - button "Download edited deck"
+    - button "Copy cards as text"
+    - heading "How this deck works" [level=2]
+    - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
+    - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads cle
+```
+
+## State 68  (reached by: step 97: Edit Move name)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, front of card":
+    - img "Cut-paper picture for First Domino"
+    - text: Core Craft
+    - button "Change the picture"
+    - text: Move name
+    - textbox "Move name": First Domino
+    - button "Done"
+    - button "Cancel"
+    - paragraph: The small first action that makes everything after it inevitable
+    - button "Edit One-line hook"
+    - text: No. 01 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Picture changed
+```
+
+## State 69  (reached by: step 99: Edit One-line hook)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "First Domino, front of card":
+    - img "Cut-paper picture for First Domino"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "First Domino" [level=2]
+    - button "Edit Move name"
+    - text: One-line hook
+    - textbox "One-line hook": The small first action that makes everything after it inevitable
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 01 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Saved
+```
+
+## State 70  (reached by: step 109: Browse)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "One card"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "All cards in this group":
+    - button "First Domino Core Craft · edited"
+    - button "Character North Star Core Craft"
+    - button "Misbelief Engine Core Craft"
+    - button "Frictive Want Core Craft"
+    - button "Kishōtenketsu Turn Core Craft"
+    - button "The Mind's Eye Core Craft"
+    - button "The Disclosure Map Core Craft"
+    - button "Start After the Storm Core Craft"
+    - button "Residue Beat Core Craft"
+    - button "Retroactive Setup Core Craft"
+    - button "Status Drift Core Craft"
+    - button "Honne & Tatemae Core Craft"
+    - button "Anchor in Reality Workshop Diagnostic"
+    - button "Character Hunger Workshop Diagnostic"
+    - button "Friction / Obstacle Workshop Diagnostic"
+    - button "Micro-Tension Workshop Diagnostic"
+    - button "World Detail That Matters Workshop Diagnostic"
+    - button "Interior Weather Workshop Diagnostic"
+    - button "Stakes Signal Workshop Diagnostic"
+    - button "Turn / Shift Workshop Diagnostic"
+    - button "Overpacked Suitcase Drafty Air"
+    - button "Floating Camera Drafty Air"
+    - button "Dropped Thread Drafty Air"
+    - button "Stock Footage Moment Drafty Air"
+    - button "Driving Too Fast Drafty Air"
+    - button "Noticeable Info Dump Drafty Air"
+    - button "First Thought, Fourth Try Cliché Clinic"
+    - button "Make the Familiar Strange Cliché Clinic"
+    - button "Concrete Over Cloudy Cliché Clinic"
+    - button "Body Knows Best Cliché Clinic"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Desi
+```
+
+## State 71  (reached by: step 110: Misbelief Engine Core Craft)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Misbelief Engine, front of card":
+    - img "Cut-paper picture for Misbelief Engine"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Misbelief Engine" [level=2]
+    - button "Edit Move name"
+    - paragraph: The false survival rule that distorts every choice
+    - button "Edit One-line hook"
+    - text: No. 03 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 72  (reached by: step 111: Pencils on)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Misbelief Engine, front of card":
+    - img "Cut-paper picture for Misbelief Engine"
+    - text: Core Craft
+    - heading "Misbelief Engine" [level=2]
+    - paragraph: The false survival rule that distorts every choice
+    - text: No. 03 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils off"
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 73  (reached by: step 112: Pencils off)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Misbelief Engine, front of card":
+    - img "Cut-paper picture for Misbelief Engine"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Misbelief Engine" [level=2]
+    - button "Edit Move name"
+    - paragraph: The false survival rule that distorts every choice
+    - button "Edit One-line hook"
+    - text: No. 03 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 74  (reached by: step 113: Shuffle)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Concrete Over Cloudy, front of card":
+    - img "Cut-paper picture for Concrete Over Cloudy"
+    - text: Cliché Clinic
+    - button "Change the picture"
+    - heading "Concrete Over Cloudy" [level=2]
+    - button "Edit Move name"
+    - paragraph: Swap abstraction for sensory detail
+    - button "Edit One-line hook"
+    - text: No. 29 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Shuffled
+```
+
+## State 75  (reached by: step 115: Edit the small note under the hook)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Concrete Over Cloudy, front of card":
+    - img "Cut-paper picture for Concrete Over Cloudy"
+    - text: Cliché Clinic
+    - button "Change the picture"
+    - heading "Concrete Over Cloudy" [level=2]
+    - button "Edit Move name"
+    - paragraph: Swap abstraction for sensory detail
+    - button "Edit One-line hook"
+    - text: Small note under the hook
+    - textbox "Small note under the hook"
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 29 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Shuffled
+```
+
+## State 76  (reached by: step 116: Change the picture)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+  - region "Choose a picture":
+    - heading "Pick a picture for Concrete Over Cloudy" [level=2]
+    - paragraph: Tap a picture. It saves right away and takes you back to the card.
+    - button "First Domino"
+    - button "Character North Star"
+    - button "Misbelief Engine"
+    - button "Frictive Want"
+    - button "Kishōtenketsu Turn"
+    - button "The Mind's Eye"
+    - button "The Disclosure Map"
+    - button "Start After the Storm"
+    - button "Residue Beat"
+    - button "Retroactive Setup"
+    - button "Status Drift"
+    - button "Honne & Tatemae"
+    - button "Anchor in Reality"
+    - button "Character Hunger"
+    - button "Friction / Obstacle"
+    - button "Micro-Tension"
+    - button "World Detail That Matters"
+    - button "Interior Weather"
+    - button "Stakes Signal"
+    - button "Turn / Shift"
+    - button "Overpacked Suitcase"
+    - button "Floating Camera"
+    - button "Dropped Thread"
+    - button "Stock Footage Moment"
+    - button "Driving Too Fast"
+    - button "Noticeable Info Dump"
+    - button "First Thought, Fourth Try"
+    - button "Make the Familiar Strange"
+    - button "Concrete Over Cloudy" [pressed]
+    - button "Body Knows Best"
+    - button "Back to the card"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Shuffled
+```
+
+## State 77  (reached by: step 118: Edit Move name)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Concrete Over Cloudy, front of card":
+    - img "Cut-paper picture for Concrete Over Cloudy"
+    - text: Cliché Clinic
+    - button "Change the picture"
+    - text: Move name
+    - textbox "Move name": Concrete Over Cloudy
+    - button "Done"
+    - button "Cancel"
+    - paragraph: Swap abstraction for sensory detail
+    - button "Edit One-line hook"
+    - text: No. 29 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Picture changed
+```
+
+## Steps: what you pressed, what you heard
+
+- step 0: pressed "Change the picture" -> state 1. Heard: no sound. Announced: nothing announced
+- step 1: pressed "Browse" -> state 2. Heard: no sound. Announced: nothing announced
+- step 2: pressed "One card" -> state 0. Heard: no sound. Announced: nothing announced
+- step 3: pressed "Edit Move name" -> state 3. Heard: no sound. Announced: Core Craft Move name DoneCancel The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 4: pressed "Done" -> state 0. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card | Saved
+- step 5: pressed "Edit One-line hook" -> state 4. Heard: no sound. Announced: Core Craft First Domino One-line hook The small first action that makes everything after it inevitable DoneCancel Clear this field No. 01 / 30Turn over Back Next card
+- step 6: pressed "Cancel" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 7: pressed "Turn over" -> state 6. Heard: no sound. Announced: Core CraftFirst Domino What it isThe first concrete choice a character makes that quietly removes their other options. After it, the story is consequence, not coincidence. Try thisWrite the smallest t
+- step 8: pressed "Edit What it is" -> state 7. Heard: no sound. Announced: Core CraftFirst Domino What it is The first concrete choice a character makes that quietly removes their other options. After it, the story is consequence, not coincidence. DoneCancel Clear this field
+- step 9: pressed "Clear this field" -> state 8. Heard: no sound. Announced: Core CraftFirst Domino What it isAdd a definition Try thisWrite the smallest thing your character does on page one, then list three doors it just closed. Literary lensNo lens yet No. 01 / 30Turn back  | Cleared
+- step 10: pressed "Edit Try this" -> state 9. Heard: no sound. Announced: Core CraftFirst Domino What it isAdd a definition Try this Write the smallest thing your character does on page one, then list three doors it just closed. DoneCancel Clear this field Literary lensNo l
+- step 11: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 10. Heard: no sound. Announced: Core CraftFirst Domino What it isAdd a definition Try thisWrite the smallest thing your character does on page one, then list three doors it just closed. Literary lens (quote; use " / " between lines)
+- step 12: pressed "Turn back" -> state 0. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 13: pressed "Previous card" -> state 11. Heard: no sound. Announced: Cliché Clinic Body Knows Best Embodied emotion, not named emotion No. 30 / 30Turn over Back Next card
+- step 14: pressed "Next card" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 15: pressed "Pencils on" -> state 12. Heard: no sound. Announced: nothing announced
+- step 16: pressed "Pencils off" -> state 5. Heard: no sound. Announced: nothing announced
+- step 17: pressed "Shuffle" -> state 13. Heard: no sound. Announced: Core Craft Residue Beat Stay one beat longer after the event lands No. 09 / 30Turn over Back Next card | Shuffled
+- step 18: pressed "Deck tools" -> state 14. Heard: no sound. Announced: nothing announced
+- step 19: pressed "Edit the small note under the hook" -> state 15. Heard: no sound. Announced: Core Craft Residue Beat Stay one beat longer after the event lands Small note under the hook DoneCancel Clear this field No. 09 / 30Turn over Back Next card
+- step 20: pressed "Change the picture" -> state 16. Heard: no sound. Announced: nothing announced
+- step 21: pressed "First Domino" -> state 17. Heard: no sound. Announced: Core Craft Residue Beat Stay one beat longer after the event lands No. 09 / 30Turn over Back Next card | Picture changed
+- step 22: pressed "Edit Move name" -> state 18. Heard: no sound. Announced: Core Craft Move name DoneCancel Stay one beat longer after the event lands No. 09 / 30Turn over Back Next card
+- step 23: pressed "Done" -> state 17. Heard: no sound. Announced: Core Craft Residue Beat Stay one beat longer after the event lands No. 09 / 30Turn over Back Next card | Saved
+- step 24: pressed "Edit One-line hook" -> state 19. Heard: no sound. Announced: Core Craft Residue Beat One-line hook Stay one beat longer after the event lands DoneCancel Clear this field No. 09 / 30Turn over Back Next card
+- step 25: pressed "Cancel" -> state 13. Heard: no sound. Announced: Core Craft Residue Beat Stay one beat longer after the event lands No. 09 / 30Turn over Back Next card
+- step 26: pressed "Turn over" -> state 20. Heard: no sound. Announced: Core CraftResidue Beat What it isLinger one beat past the event, where the real feeling actually lives. Try thisAfter the scene "ends," write the ten seconds most writers cut. Literary lensNo lens yet
+- step 27: pressed "Edit What it is" -> state 21. Heard: no sound. Announced: Core CraftResidue Beat What it is Linger one beat past the event, where the real feeling actually lives. DoneCancel Clear this field Try thisAfter the scene "ends," write the ten seconds most writers 
+- step 28: pressed "Clear this field" -> state 20. Heard: no sound. Announced: Core CraftResidue Beat What it isAdd a definition Try thisAfter the scene "ends," write the ten seconds most writers cut. Literary lensNo lens yet No. 09 / 30Turn back Back Next card | Cleared
+- step 29: pressed "Edit Try this" -> state 22. Heard: no sound. Announced: Core CraftResidue Beat What it isAdd a definition Try this After the scene "ends," write the ten seconds most writers cut. DoneCancel Clear this field Literary lensNo lens yet No. 09 / 30Turn back Bac
+- step 30: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 23. Heard: no sound. Announced: Core CraftResidue Beat What it isAdd a definition Try thisAfter the scene "ends," write the ten seconds most writers cut. Literary lens (quote; use " / " between lines) DoneCancel Clear this field No.
+- step 31: pressed "Turn back" -> state 24. Heard: no sound. Announced: Core Craft Residue Beat Stay one beat longer after the event lands No. 09 / 30Turn over Back Next card
+- step 32: pressed "Previous card" -> state 25. Heard: no sound. Announced: Drafty Air Dropped Thread A setup that never pays off No. 23 / 30Turn over Back Next card
+- step 33: pressed "Next card" -> state 24. Heard: no sound. Announced: Core Craft Residue Beat Stay one beat longer after the event lands No. 09 / 30Turn over Back Next card
+- step 34: pressed "Browse" -> state 26. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Residue Beat Core Craft · edited" -> state 17. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Pencils on" -> state 27. Heard: no sound. Announced: nothing announced
+- step 37: pressed "Pencils off" -> state 13. Heard: no sound. Announced: nothing announced
+- step 38: pressed "Shuffle" -> state 28. Heard: no sound. Announced: Core Craft Start After the Storm Cut the throat-clearing; enter the scene late No. 08 / 30Turn over Back Next card | Shuffled
+- step 39: pressed "Deck tools" -> state 14. Heard: no sound. Announced: nothing announced
+- step 40: pressed "Duplicate this card" -> state 29. Heard: no sound. Announced: Core Craft Start After the Storm (copy) Cut the throat-clearing; enter the scene late No. 09 / 31Turn over Back Next card | Duplicated
+- step 41: pressed "Change the picture" -> state 30. Heard: no sound. Announced: nothing announced
+- step 42: pressed "Character North Star" -> state 29. Heard: no sound. Announced: Picture changed
+- step 43: pressed "Edit Move name" -> state 31. Heard: no sound. Announced: Core Craft Move name DoneCancel Cut the throat-clearing; enter the scene late No. 09 / 31Turn over Back Next card
+- step 44: pressed "Done" -> state 29. Heard: no sound. Announced: Core Craft Start After the Storm (copy) Cut the throat-clearing; enter the scene late No. 09 / 31Turn over Back Next card | Saved
+- step 45: pressed "Edit One-line hook" -> state 32. Heard: no sound. Announced: Core Craft Start After the Storm (copy) One-line hook Cut the throat-clearing; enter the scene late DoneCancel Clear this field No. 09 / 31Turn over Back Next card
+- step 46: pressed "Cancel" -> state 33. Heard: no sound. Announced: Core Craft Start After the Storm (copy) Cut the throat-clearing; enter the scene late No. 09 / 31Turn over Back Next card
+- step 47: pressed "Turn over" -> state 34. Heard: no sound. Announced: Core CraftStart After the Storm (copy) What it isBegin as late as possible, already in motion, trusting the reader to infer the runway. Try thisDelete your first three paragraphs; start on the first s
+- step 48: pressed "Edit Lens source" -> state 35. Heard: no sound. Announced: nothing announced
+- step 49: pressed "Edit Try this" -> state 36. Heard: no sound. Announced: Core CraftStart After the Storm (copy) What it isBegin as late as possible, already in motion, trusting the reader to infer the runway. Try this Delete your first three paragraphs; start on the first 
+- step 50: pressed "Edit Lens source" -> state 35. Heard: no sound. Announced: Core CraftStart After the Storm (copy) What it isBegin as late as possible, already in motion, trusting the reader to infer the runway. Try thisDelete your first three paragraphs; start on the first s
+- step 51: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 37. Heard: no sound. Announced: nothing announced
+- step 52: pressed "Clear this field" -> state 38. Heard: no sound. Announced: Cleared
+- step 53: pressed "Edit What it is" -> state 39. Heard: no sound. Announced: Core CraftStart After the Storm (copy) What it is Begin as late as possible, already in motion, trusting the reader to infer the runway. DoneCancel Clear this field Try thisDelete your first three par
+- step 54: pressed "Turn back" -> state 29. Heard: no sound. Announced: Core Craft Start After the Storm (copy) Cut the throat-clearing; enter the scene late No. 09 / 31Turn over Back Next card
+- step 55: pressed "Previous card" -> state 40. Heard: no sound. Announced: Core Craft Start After the Storm Cut the throat-clearing; enter the scene late No. 08 / 31Turn over Back Next card
+- step 56: pressed "Next card" -> state 33. Heard: no sound. Announced: Core Craft Start After the Storm (copy) Cut the throat-clearing; enter the scene late No. 09 / 31Turn over Back Next card
+- step 57: pressed "Browse" -> state 41. Heard: no sound. Announced: nothing announced
+- step 58: pressed "First Domino Core Craft · edited" -> state 0. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 31Turn over Back Next card
+- step 59: pressed "Pencils on" -> state 42. Heard: no sound. Announced: nothing announced
+- step 60: pressed "Pencils off" -> state 43. Heard: no sound. Announced: nothing announced
+- step 61: pressed "Shuffle" -> state 44. Heard: no sound. Announced: Drafty Air Floating Camera Lost POV or ungrounded space No. 23 / 31Turn over Back Next card | Shuffled
+- step 62: pressed "Deck tools" -> state 45. Heard: no sound. Announced: nothing announced
+- step 63: pressed "Undo my edits on this card" -> state 45. Heard: no sound. Announced: Card restored
+- step 64: pressed "Delete this card" -> state 46. Heard: no sound. Announced: nothing announced
+- step 65: pressed "Tap again to delete" -> state 45. Heard: no sound. Announced: Deleted
+- step 66: pressed "Add a new card" -> state 47. Heard: no sound. Announced: Core Craft Move name DoneCancel Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 67: pressed "Change the picture" -> state 48. Heard: no sound. Announced: nothing announced
+- step 68: pressed "Misbelief Engine" -> state 49. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card | Picture changed
+- step 69: pressed "Edit Move name" -> state 47. Heard: no sound. Announced: Core Craft Move name DoneCancel Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 70: pressed "Done" -> state 49. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card | Saved
+- step 71: pressed "Edit One-line hook" -> state 50. Heard: no sound. Announced: Core Craft New Move One-line hook DoneCancel Clear this field No. 31 / 31Turn over Back Next card
+- step 72: pressed "Cancel" -> state 49. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 73: pressed "Turn over" -> state 51. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card
+- step 74: pressed "Edit What it is" -> state 52. Heard: no sound. Announced: Core CraftNew Move What it is DoneCancel Clear this field Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card
+- step 75: pressed "Clear this field" -> state 51. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card | Cleared
+- step 76: pressed "Edit Try this" -> state 53. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try this DoneCancel Clear this field Literary lensNo lens yet No. 31 / 31Turn back Back Next card
+- step 77: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 54. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lens (quote; use " / " between lines) DoneCancel Clear this field No. 31 / 31Turn back Back Next card
+- step 78: pressed "Turn back" -> state 55. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 79: pressed "Previous card" -> state 56. Heard: no sound. Announced: Cliché Clinic Body Knows Best Embodied emotion, not named emotion No. 30 / 31Turn over Back Next card
+- step 80: pressed "Next card" -> state 55. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 81: pressed "Browse" -> state 57. Heard: no sound. Announced: nothing announced
+- step 82: pressed "Character North Star Core Craft" -> state 58. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by was Volitional Torque No. 02 / 31Turn over Back Next card
+- step 83: pressed "Edit Small note under the hook" -> state 59. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by Small note under the hook DoneCancel Clear this field No. 02 / 31Turn over Back Next card
+- step 84: pressed "Pencils on" -> state 60. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by was Volitional Torque No. 02 / 31Turn over Back Next card
+- step 85: pressed "Pencils off" -> state 61. Heard: no sound. Announced: nothing announced
+- step 86: pressed "Edit Small note under the hook" -> state 62. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by Small note under the hook DoneCancel Clear this field No. 02 / 31Turn over Back Next card
+- step 87: pressed "Shuffle" -> state 63. Heard: no sound. Announced: Core Craft The Mind's Eye The concrete sensory image that transports the reader No. 06 / 31Turn over Back Next card | Shuffled
+- step 88: pressed "Deck tools" -> state 64. Heard: no sound. Announced: nothing announced
+- step 89: pressed "Start over from the original 30" -> state 65. Heard: no sound. Announced: nothing announced
+- step 90: pressed "Tap again to erase every edit" -> state 66. Heard: no sound. Announced: Back to the original 30
+- step 91: pressed "Copy edited deck file" -> state 66. Heard: no sound. Announced: Copy is blocked here. Use Download.
+- step 92: pressed "Download edited deck" -> state 67. Heard: no sound. Announced: Downloaded writerly-moves-deck-edited.html
+- step 93: pressed "Copy cards as text" -> state 67. Heard: no sound. Announced: Copy is blocked here. Use Download.
+- step 94: pressed "Back to the cards" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 95: pressed "Change the picture" -> state 1. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Frictive Want" -> state 5. Heard: no sound. Announced: Picture changed
+- step 97: pressed "Edit Move name" -> state 68. Heard: no sound. Announced: Core Craft Move name DoneCancel The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 98: pressed "Done" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card | Saved
+- step 99: pressed "Edit One-line hook" -> state 69. Heard: no sound. Announced: Core Craft First Domino One-line hook The small first action that makes everything after it inevitable DoneCancel Clear this field No. 01 / 30Turn over Back Next card
+- step 100: pressed "Cancel" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 101: pressed "Turn over" -> state 6. Heard: no sound. Announced: Core CraftFirst Domino What it isThe first concrete choice a character makes that quietly removes their other options. After it, the story is consequence, not coincidence. Try thisWrite the smallest t
+- step 102: pressed "Edit What it is" -> state 7. Heard: no sound. Announced: Core CraftFirst Domino What it is The first concrete choice a character makes that quietly removes their other options. After it, the story is consequence, not coincidence. DoneCancel Clear this field
+- step 103: pressed "Clear this field" -> state 8. Heard: no sound. Announced: Core CraftFirst Domino What it isAdd a definition Try thisWrite the smallest thing your character does on page one, then list three doors it just closed. Literary lensNo lens yet No. 01 / 30Turn back  | Cleared
+- step 104: pressed "Edit Try this" -> state 9. Heard: no sound. Announced: Core CraftFirst Domino What it isAdd a definition Try this Write the smallest thing your character does on page one, then list three doors it just closed. DoneCancel Clear this field Literary lensNo l
+- step 105: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 10. Heard: no sound. Announced: Core CraftFirst Domino What it isAdd a definition Try thisWrite the smallest thing your character does on page one, then list three doors it just closed. Literary lens (quote; use " / " between lines)
+- step 106: pressed "Turn back" -> state 0. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 107: pressed "Previous card" -> state 11. Heard: no sound. Announced: Cliché Clinic Body Knows Best Embodied emotion, not named emotion No. 30 / 30Turn over Back Next card
+- step 108: pressed "Next card" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 109: pressed "Browse" -> state 70. Heard: no sound. Announced: nothing announced
+- step 110: pressed "Misbelief Engine Core Craft" -> state 71. Heard: no sound. Announced: Core Craft Misbelief Engine The false survival rule that distorts every choice No. 03 / 30Turn over Back Next card
+- step 111: pressed "Pencils on" -> state 72. Heard: no sound. Announced: nothing announced
+- step 112: pressed "Pencils off" -> state 73. Heard: no sound. Announced: nothing announced
+- step 113: pressed "Shuffle" -> state 74. Heard: no sound. Announced: Cliché Clinic Concrete Over Cloudy Swap abstraction for sensory detail No. 29 / 30Turn over Back Next card | Shuffled
+- step 114: pressed "Deck tools" -> state 14. Heard: no sound. Announced: nothing announced
+- step 115: pressed "Edit the small note under the hook" -> state 75. Heard: no sound. Announced: Cliché Clinic Concrete Over Cloudy Swap abstraction for sensory detail Small note under the hook DoneCancel Clear this field No. 29 / 30Turn over Back Next card
+- step 116: pressed "Change the picture" -> state 76. Heard: no sound. Announced: nothing announced
+- step 117: pressed "Kishōtenketsu Turn" -> state 74. Heard: no sound. Announced: Cliché Clinic Concrete Over Cloudy Swap abstraction for sensory detail No. 29 / 30Turn over Back Next card | Picture changed
+- step 118: pressed "Edit Move name" -> state 77. Heard: no sound. Announced: Cliché Clinic Move name DoneCancel Swap abstraction for sensory detail No. 29 / 30Turn over Back Next card
+- step 119: pressed "Done" -> state 74. Heard: no sound. Announced: Cliché Clinic Concrete Over Cloudy Swap abstraction for sensory detail No. 29 / 30Turn over Back Next card | Saved
+
+## Studio Ears Layer 1 verdict on this build
+VERDICT SILENT

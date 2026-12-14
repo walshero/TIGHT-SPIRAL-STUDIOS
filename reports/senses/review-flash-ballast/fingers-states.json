@@ -1,0 +1,1066 @@
+{
+ "stamp": "build review-flash-ballast.html \u00b7 md5 8233dcc64d3dc145598093e20da739d5 \u00b7 crawled 2026-12-14T17:48:20+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 20,
+   "under_tap_floor": [
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word entire",
+     52,
+     41
+    ],
+    [
+     "drop the word night",
+     48,
+     41
+    ],
+    [
+     "drop the word slowly",
+     59,
+     41
+    ],
+    [
+     "drop the word just",
+     38,
+     41
+    ],
+    [
+     "drop the word finally",
+     58,
+     41
+    ],
+    [
+     "drop the word very",
+     44,
+     41
+    ],
+    [
+     "drop the word edge",
+     45,
+     41
+    ],
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word empty",
+     56,
+     41
+    ],
+    [
+     "drop the word had",
+     38,
+     41
+    ],
+    [
+     "drop the word actually",
+     67,
+     41
+    ],
+    [
+     "drop the word definitely",
+     78,
+     41
+    ],
+    [
+     "drop the word cold",
+     43,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 17,
+   "under_tap_floor": [
+    [
+     "drop the word night",
+     48,
+     41
+    ],
+    [
+     "drop the word slowly",
+     59,
+     41
+    ],
+    [
+     "drop the word just",
+     38,
+     41
+    ],
+    [
+     "drop the word finally",
+     58,
+     41
+    ],
+    [
+     "drop the word very",
+     44,
+     41
+    ],
+    [
+     "drop the word edge",
+     45,
+     41
+    ],
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word empty",
+     56,
+     41
+    ],
+    [
+     "drop the word had",
+     38,
+     41
+    ],
+    [
+     "drop the word actually",
+     67,
+     41
+    ],
+    [
+     "drop the word definitely",
+     78,
+     41
+    ],
+    [
+     "drop the word cold",
+     43,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 16,
+   "under_tap_floor": [
+    [
+     "drop the word slowly",
+     59,
+     41
+    ],
+    [
+     "drop the word just",
+     38,
+     41
+    ],
+    [
+     "drop the word finally",
+     58,
+     41
+    ],
+    [
+     "drop the word very",
+     44,
+     41
+    ],
+    [
+     "drop the word edge",
+     45,
+     41
+    ],
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word empty",
+     56,
+     41
+    ],
+    [
+     "drop the word had",
+     38,
+     41
+    ],
+    [
+     "drop the word actually",
+     67,
+     41
+    ],
+    [
+     "drop the word definitely",
+     78,
+     41
+    ],
+    [
+     "drop the word cold",
+     43,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 15,
+   "under_tap_floor": [
+    [
+     "drop the word just",
+     38,
+     41
+    ],
+    [
+     "drop the word finally",
+     58,
+     41
+    ],
+    [
+     "drop the word very",
+     44,
+     41
+    ],
+    [
+     "drop the word edge",
+     45,
+     41
+    ],
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word empty",
+     56,
+     41
+    ],
+    [
+     "drop the word had",
+     38,
+     41
+    ],
+    [
+     "drop the word actually",
+     67,
+     41
+    ],
+    [
+     "drop the word definitely",
+     78,
+     41
+    ],
+    [
+     "drop the word cold",
+     43,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 14,
+   "under_tap_floor": [
+    [
+     "drop the word finally",
+     58,
+     41
+    ],
+    [
+     "drop the word very",
+     44,
+     41
+    ],
+    [
+     "drop the word edge",
+     45,
+     41
+    ],
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word empty",
+     56,
+     41
+    ],
+    [
+     "drop the word had",
+     38,
+     41
+    ],
+    [
+     "drop the word actually",
+     67,
+     41
+    ],
+    [
+     "drop the word definitely",
+     78,
+     41
+    ],
+    [
+     "drop the word cold",
+     43,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 13,
+   "under_tap_floor": [
+    [
+     "drop the word very",
+     44,
+     41
+    ],
+    [
+     "drop the word edge",
+     45,
+     41
+    ],
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word empty",
+     56,
+     41
+    ],
+    [
+     "drop the word had",
+     38,
+     41
+    ],
+    [
+     "drop the word actually",
+     67,
+     41
+    ],
+    [
+     "drop the word definitely",
+     78,
+     41
+    ],
+    [
+     "drop the word cold",
+     43,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 12,
+   "under_tap_floor": [
+    [
+     "drop the word edge",
+     45,
+     41
+    ],
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word empty",
+     56,
+     41
+    ],
+    [
+     "drop the word had",
+     38,
+     41
+    ],
+    [
+     "drop the word actually",
+     67,
+     41
+    ],
+    [
+     "drop the word definitely",
+     78,
+     41
+    ],
+    [
+     "drop the word cold",
+     43,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 11,
+   "under_tap_floor": [
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word empty",
+     56,
+     41
+    ],
+    [
+     "drop the word had",
+     38,
+     41
+    ],
+    [
+     "drop the word actually",
+     67,
+     41
+    ],
+    [
+     "drop the word definitely",
+     78,
+     41
+    ],
+    [
+     "drop the word cold",
+     43,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 10,
+   "under_tap_floor": [
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word had",
+     38,
+     41
+    ],
+    [
+     "drop the word actually",
+     67,
+     41
+    ],
+    [
+     "drop the word definitely",
+     78,
+     41
+    ],
+    [
+     "drop the word cold",
+     43,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 9,
+   "under_tap_floor": [
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word actually",
+     67,
+     41
+    ],
+    [
+     "drop the word definitely",
+     78,
+     41
+    ],
+    [
+     "drop the word cold",
+     43,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 8,
+   "under_tap_floor": [
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word definitely",
+     78,
+     41
+    ],
+    [
+     "drop the word cold",
+     43,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 7,
+   "under_tap_floor": [
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word cold",
+     43,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 6,
+   "under_tap_floor": [
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word and",
+     38,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 5,
+   "under_tap_floor": [
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ],
+    [
+     "drop the word smaller",
+     63,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 4,
+   "under_tap_floor": [
+    [
+     "drop the word of",
+     28,
+     41
+    ],
+    [
+     "drop the word the",
+     34,
+     41
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 7,
+   "under_tap_floor": [
+    [
+     "walshero@gmail.com",
+     137,
+     15
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 18,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "",
+     154
+    ],
+    [
+     "",
+     292
+    ]
+   ]
+  },
+  {
+   "state": 19,
+   "controls_in_view": 8,
+   "under_tap_floor": [
+    [
+     "walshero@gmail.com",
+     137,
+     15
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "",
+     45
+    ],
+    [
+     "Build my record \u2192",
+     145
+    ],
+    [
+     "Your carry-out record",
+     216
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Walk up to the balloon \u2192": 1,
+  "drop the word of": 2,
+  "drop the word the": 3,
+  "drop the word entire": 4,
+  "drop the word night": 5,
+  "drop the word slowly": 6,
+  "drop the word just": 7,
+  "drop the word finally": 8,
+  "drop the word very": 9,
+  "drop the word edge": 10,
+  "drop the word empty": 11,
+  "drop the word had": 12,
+  "drop the word actually": 13,
+  "drop the word definitely": 14,
+  "drop the word cold": 15,
+  "drop the word and": 16,
+  "drop the word smaller": 17,
+  "Put the last word back": 18,
+  "See what flew \u2192": 19,
+  "Build my record \u2192": 20,
+  "Copy it": 21,
+  "Fly it again (new draft weight)": 22
+ }
+}

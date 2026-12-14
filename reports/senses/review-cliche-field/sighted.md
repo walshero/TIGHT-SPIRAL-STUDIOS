@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-cliche-field.html
 
-build review-cliche-field.html · md5 c77f1b7e52c2f517b2b7fbd418c6532d · crawled 2026-12-14T17:42:17+0000 · viewport 400x840
+build review-cliche-field.html · md5 a04334e2f4df19c4db0672ffd0e4be91 · crawled 2026-12-14T17:48:14+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -23,62 +23,36 @@ screenshot: states/02.png
 headings: []
 controls in view: ['The studio', 'The cabinet', '‹ CABINET', 'Back to the Cliché cabinet', 'Home', 'Turn left', 'Turn right', 'Beam · hold to keep', 'Thrust', 'Fire', 'Hyperspace']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 14, 2026 / · v15 75e938c /  / CLEARED100 / STORY5/6 / SHIELDS / TIGHT SPIRAL STUDIOS · RECOGNITION BUILD / ‹ CABINET / Back / Home / ↺ / ↻ / BEAM / THRUST / FIRE / HYPER
-
-## State 3  (reached by: step 5: Turn left)
-screenshot: states/03.png
-headings: ['You win']
-controls in view: ['The studio', 'The cabinet', 'PLAY AGAIN', '‹ CABINET', 'Back to the Cliché cabinet', 'Home', 'Turn left', 'Turn right', 'Beam · hold to keep', 'Thrust', 'Fire', 'Hyperspace']
-visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 14, 2026 / · v15 75e938c /  / CLEARED145 / STORY6/6 / SHIELDS / STORY RECOVERED / You win /  / “The bell rang. No one moved. She set down the chalk. One word waited on the board. A student read it twice. The room felt larger.” /  / You cleared 145 and kept 10 shields. Clichés piled: 1. /  / PLAY AGAIN / ‹ CABINET / Back / Home / ↺ / ↻ / BEAM / THRUST / FIRE / HYPER
-
-## State 4  (reached by: step 30: Thrust)
-screenshot: states/04.png
-headings: ['Game over']
-controls in view: ['The studio', 'The cabinet', 'RUN IT BACK', '‹ CABINET', 'Back to the Cliché cabinet', 'Home', 'Turn left', 'Turn right', 'Beam · hold to keep', 'Thrust', 'Fire', 'Hyperspace']
-visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 14, 2026 / · v15 75e938c /  / CLEARED155 / STORY5/6 / SHIELDS / SHIELDS DOWN / Game over /  / You recovered 5 of 6 lines before your shields gave out. /  / So close — the story was almost whole. Read a beat sooner and it's yours. /  / RUN IT BACK / ‹ CABINET / Back / Home / ↺ / ↻ / BEAM / THRUST / FIRE / HYPER
+> Studio / Cabinet /  / Last updated December 14, 2026 / · v15 75e938c /  / CLEARED60 / STORY3/6 / SHIELDS / TIGHT SPIRAL STUDIOS · RECOGNITION BUILD / ‹ CABINET / Back / Home / ↺ / ↻ / BEAM / THRUST / FIRE / HYPER
 
 ## Steps (what was tapped, where it led)
 
 - step 0: tap "Dismiss" at y=79 -> state 1 (new)
 - step 1: tap "Beam · hold to keep" at y=574 -> state 1 — screen text did not change
 - step 2: tap "ENTER THE FIELD" at y=593 -> state 2 (new)
-- step 3: tap "Thrust" at y=648 -> state 2 — screen text did not change
+- step 3: tap "Thrust" at y=648 -> state 2
 - step 4: tap "Fire" at y=742 -> state 2
-- step 5: tap "Turn left" at y=762 -> state 3 (new)
-- step 6: tap "PLAY AGAIN" at y=524 -> state 2
-- step 7: tap "Turn right" at y=762 -> state 2 — screen text did not change
-- step 8: tap "Hyperspace" at y=762 -> state 2 — screen text did not change
-- step 9: tap "Fire" at y=742 -> state 3
-- step 10: tap "PLAY AGAIN" at y=524 -> state 2
-- step 11: tap "Turn left" at y=762 -> state 2 — screen text did not change
-- step 12: tap "Fire" at y=742 -> state 2
-- step 13: tap "Fire" at y=741 -> state 2
-- step 14: tap "Fire" at y=741 -> state 3
-- step 15: tap "PLAY AGAIN" at y=524 -> state 2
-- step 16: tap "Fire" at y=742 -> state 2
-- step 17: tap "Fire" at y=741 -> state 2 — screen text did not change
-- step 18: tap "Beam · hold to keep" at y=574 -> state 2 — screen text did not change
-- step 19: tap "Thrust" at y=648 -> state 2
-- step 20: tap "Turn right" at y=762 -> state 2 — screen text did not change
-- step 21: tap "Hyperspace" at y=762 -> state 2 — screen text did not change
-- step 22: tap "Thrust" at y=648 -> state 2 — screen text did not change
-- step 23: tap "Turn left" at y=762 -> state 2 — screen text did not change
-- step 24: tap "Fire" at y=742 -> state 2
-- step 25: tap "Fire" at y=741 -> state 2
-- step 26: tap "Fire" at y=741 -> state 2 — screen text did not change
-- step 27: tap "Beam · hold to keep" at y=574 -> state 2 — screen text did not change
-- step 28: tap "Turn right" at y=762 -> state 2 — screen text did not change
-- step 29: tap "Hyperspace" at y=762 -> state 2 — screen text did not change
-- step 30: tap "Thrust" at y=648 -> state 4 (new)
-- step 31: tap "RUN IT BACK" at y=501 -> state 3
-- step 32: tap "PLAY AGAIN" at y=523 -> state 2
-- step 33: tap "Turn left" at y=762 -> state 2 — screen text did not change
-- step 34: tap "Thrust" at y=648 -> state 2 — screen text did not change
-- step 35: tap "Fire" at y=742 -> state 2
-- step 36: tap "Fire" at y=741 -> state 2
-- step 37: tap "Fire" at y=741 -> state 2
-- step 38: tap "Fire" at y=741 -> state 2
-- step 39: tap "Fire" at y=741 -> state 2
-- step 40: tap "Fire" at y=741 -> state 2 — screen text did not change
+- step 5: tap "Turn left" at y=762 -> state 2 — screen text did not change
+- step 6: tap "Turn right" at y=762 -> state 2 — screen text did not change
+- step 7: tap "Hyperspace" at y=762 -> state 2
+- step 8: tap "Thrust" at y=648 -> state 2 — screen text did not change
+- step 9: tap "Fire" at y=742 -> state 2
+- step 10: tap "Hyperspace" at y=762 -> state 2 — screen text did not change
+- step 11: tap "Fire" at y=742 -> state 2
+- step 12: tap "Fire" at y=741 -> state 2 — screen text did not change
+- step 13: tap "Beam · hold to keep" at y=574 -> state 2 — screen text did not change
+- step 14: tap "Turn left" at y=762 -> state 2 — screen text did not change
+- step 15: tap "Turn right" at y=762 -> state 2 — screen text did not change
+- step 16: tap "Thrust" at y=648 -> state 2 — screen text did not change
+- step 17: tap "Hyperspace" at y=762 -> state 2 — screen text did not change
+- step 18: tap "Fire" at y=742 -> state 2
+- step 19: tap "Fire" at y=741 -> state 2 — screen text did not change
+- step 20: tap "Beam · hold to keep" at y=574 -> state 2 — screen text did not change
+- step 21: tap "Turn left" at y=762 -> state 2
+- step 22: tap "Turn right" at y=762 -> state 2 — screen text did not change
+- step 23: tap "Thrust" at y=648 -> state 2 — screen text did not change
+- step 24: tap "Turn left" at y=762 -> state 2 — screen text did not change
+- step 25: tap "Hyperspace" at y=762 -> state 2 — screen text did not change
+- step 26: tap "Fire" at y=742 -> state 2
+- step 27: tap "Fire" at y=741 -> state 2
+- step 28: tap "Fire" at y=741 -> state 2 — screen text did not change

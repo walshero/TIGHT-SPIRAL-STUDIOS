@@ -1,0 +1,10 @@
+{
+ "build": "review-ai-resilient-assignment.html",
+ "md5": "6152fa538be6497ee6568fcd704671bd",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

@@ -1,0 +1,32 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+== STUDIO SENSES  ./review-flash-ballast.html
+  SENSES CRAWL  review-flash-ballast.html  md5 8233dcc64d3dc145598093e20da739d5
+    states 20 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage FULL  3/3 screens reached: scene, play, reveal
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-flash-ballast/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  review-flash-ballast.html  md5 8233dcc64d3dc145598093e20da739d5
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-flash-ballast.html  md5 8233dcc64d3dc145598093e20da739d5  (120 taps, 20 states)
+  HALT  P2 path in view: 'Walk up to the balloon →' (scene -> play) needed a scroll
+  VERDICT HALT
+-- feel
+  FEEL PROBE  review-flash-ballast.html
+    taps 2  answered 2  median first answer ~60 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./review-flash-ballast.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 1 defect(s):
+         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 40px on the X axis. A word outside its box is a word the reader has to chase.
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  review-flash-ballast.html  md5 8233dcc64d3dc145598093e20da739d5
+    sighted.md 268 lines · ear.md 238 lines · fingers-states.json: 139 under-floor targets across 20 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-flash-ballast; they predict, the founder's play grades)
+exit=1

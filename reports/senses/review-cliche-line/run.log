@@ -16,7 +16,7 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
 -- feel
   FEEL PROBE  review-cliche-line.html
     taps 5  answered 5  median first answer ~60 ms
-    frames 342  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 344  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under div#startScreen.screen in this state, so a tap cannot reach it
     WARN F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)
     == PASS

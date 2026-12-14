@@ -1,0 +1,10 @@
+{
+ "build": "review-writerly-moves-deck.html",
+ "md5": "07b8a10b799ac754b9b97a6b4bf69209",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

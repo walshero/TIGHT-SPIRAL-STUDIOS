@@ -1,0 +1,617 @@
+{
+ "stamp": "build review-who-holds-the-room.html \u00b7 md5 e0eb79bde509a0b152ece99e05a8ad25 \u00b7 crawled 2026-12-14T17:55:01+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 10,
+   "under_tap_floor": [
+    [
+     "See what that move does",
+     231,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ ONE Who holds power",
+     -4
+    ],
+    [
+     "READ TWO How it lands",
+     -4
+    ],
+    [
+     "READ THREE The move",
+     62
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 10,
+   "under_tap_floor": [
+    [
+     "See what that move does",
+     231,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ ONE Who holds power",
+     -4
+    ],
+    [
+     "READ TWO How it lands",
+     -4
+    ],
+    [
+     "READ THREE The move",
+     62
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 10,
+   "under_tap_floor": [
+    [
+     "See what that move does",
+     231,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ ONE Who holds power",
+     -4
+    ],
+    [
+     "READ TWO How it lands",
+     -4
+    ],
+    [
+     "READ THREE The move",
+     62
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 10,
+   "under_tap_floor": [
+    [
+     "See what that move does",
+     231,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ ONE Who holds power",
+     -4
+    ],
+    [
+     "READ TWO How it lands",
+     -4
+    ],
+    [
+     "READ THREE The move",
+     62
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 5,
+   "under_tap_floor": [
+    [
+     "See what that move does",
+     231,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Suggest the group use a shared",
+     -66
+    ],
+    [
+     "Say it to the group: let's bui",
+     39
+    ],
+    [
+     "See what that move does",
+     193
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ ONE Who holds power",
+     26
+    ],
+    [
+     "READ TWO How it lands",
+     26
+    ],
+    [
+     "READ THREE The move",
+     92
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 11,
+   "under_tap_floor": [
+    [
+     "\u2039 Read one",
+     124,
+     42
+    ],
+    [
+     "Read three: the move \u203a",
+     214,
+     42
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ ONE Who holds power",
+     26
+    ],
+    [
+     "READ TWO How it lands",
+     26
+    ],
+    [
+     "READ THREE The move",
+     92
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ ONE Who holds power",
+     26
+    ],
+    [
+     "READ TWO How it lands",
+     26
+    ],
+    [
+     "READ THREE The move",
+     92
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ ONE Who holds power",
+     26
+    ],
+    [
+     "READ TWO How it lands",
+     26
+    ],
+    [
+     "READ THREE The move",
+     92
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 9,
+   "under_tap_floor": [
+    [
+     "Read the structure",
+     181,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ THREE The move",
+     -29
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 9,
+   "under_tap_floor": [
+    [
+     "Read the structure",
+     181,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ THREE The move",
+     -29
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 9,
+   "under_tap_floor": [
+    [
+     "Read the structure",
+     181,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ THREE The move",
+     -29
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 9,
+   "under_tap_floor": [
+    [
+     "Read the structure",
+     181,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ THREE The move",
+     -29
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 9,
+   "under_tap_floor": [
+    [
+     "Read the structure",
+     181,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ THREE The move",
+     -29
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 4,
+   "under_tap_floor": [
+    [
+     "Read the structure",
+     181,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "can organize a group without h",
+     -60
+    ],
+    [
+     "Read the structure",
+     22
+    ]
+   ]
+  },
+  {
+   "state": 18,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 19,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 20,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ ONE Who holds power",
+     26
+    ],
+    [
+     "READ TWO How it lands",
+     26
+    ],
+    [
+     "READ THREE The move",
+     92
+    ]
+   ]
+  },
+  {
+   "state": 21,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "READ ONE Who holds power",
+     26
+    ],
+    [
+     "READ TWO How it lands",
+     26
+    ],
+    [
+     "READ THREE The move",
+     92
+    ]
+   ]
+  },
+  {
+   "state": 22,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "READ ONE Who holds power": 1,
+  "READ TWO How it lands": 2,
+  "READ THREE The move": 3,
+  "Say nothing. Everyone's an adult; managi": 4,
+  "Quietly message the professor afterward ": 5,
+  "Suggest the group use a shared doc and r": 6,
+  "Say it to the group: let's build the wor": 7,
+  "See what that move does": 8,
+  "\u2039 Read two": 9,
+  "MarisolCarrying a 32-hour week on top of": 10,
+  "DennisParenting two kids; class is his s": 12,
+  "AigerimSecond year in the U.S.; strong w": 14,
+  "TylerLives on campus, car, no job this t": 15,
+  "\u2039 Read one": 16,
+  "has reliable transportation and can get ": 17,
+  "has hours free of paid work whenever the": 18,
+  "has no children or family members depend": 19,
+  "is confident speaking up and negotiating": 20,
+  "can organize a group without having been": 21,
+  "Read the structure": 22,
+  "Read two: how it lands \u203a": 23,
+  "Read three: the move \u203a": 24,
+  "See the whole rubric \u203a": 25
+ }
+}

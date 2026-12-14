@@ -1,0 +1,32 @@
+{
+ "build": "./review-choose-your-leader-v7.html",
+ "taps": 3,
+ "answered": 3,
+ "median_first_ms": 60,
+ "frames": 234,
+ "p50_ms": 16.7,
+ "p95_ms": 16.8,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [],
+ "rows": [
+  {
+   "control": "button#enter",
+   "label": "Sit down",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#homeBtn",
+   "label": "Home",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#comfortBtn",
+   "label": "Comfort",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

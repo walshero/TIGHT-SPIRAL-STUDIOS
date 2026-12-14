@@ -1,0 +1,1607 @@
+{
+ "stamp": "build review-writerly-moves-deck.html \u00b7 md5 07b8a10b799ac754b9b97a6b4bf69209 \u00b7 crawled 2026-12-14T17:56:31+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (30) Core Craft (12)",
+     148
+    ],
+    [
+     "Browse",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (30) Core Craft (12)",
+     148
+    ],
+    [
+     "One card",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     -45
+    ],
+    [
+     "Edit Try this",
+     124
+    ],
+    [
+     "Edit Literary lens (quote; use",
+     264
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "Edit What it is",
+     283
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "Edit What it is",
+     283
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "Edit What it is",
+     283
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 13,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (30) Core Craft (12)",
+     148
+    ],
+    [
+     "Browse",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (30) Core Craft (12)",
+     148
+    ],
+    [
+     "Browse",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 18,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 19,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 20,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     42
+    ],
+    [
+     "Edit Try this",
+     153
+    ],
+    [
+     "Edit Literary lens (quote; use",
+     264
+    ]
+   ]
+  },
+  {
+   "state": 21,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Linger one beat past the event",
+     69
+    ],
+    [
+     "Done",
+     203
+    ],
+    [
+     "Cancel",
+     203
+    ],
+    [
+     "Clear this field",
+     203
+    ],
+    [
+     "Edit Try this",
+     283
+    ]
+   ]
+  },
+  {
+   "state": 22,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     69
+    ],
+    [
+     "After the scene \"ends,\" write ",
+     180
+    ]
+   ]
+  },
+  {
+   "state": 23,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     69
+    ],
+    [
+     "Edit Try this",
+     153
+    ]
+   ]
+  },
+  {
+   "state": 24,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     257
+    ]
+   ]
+  },
+  {
+   "state": 25,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     257
+    ]
+   ]
+  },
+  {
+   "state": 26,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (30) Core Craft (12)",
+     148
+    ],
+    [
+     "One card",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 27,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 28,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 29,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 30,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (31) Core Craft (13)",
+     148
+    ],
+    [
+     "Browse",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 31,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 32,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 33,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     82
+    ],
+    [
+     "Edit Move name",
+     203
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 34,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit Try this",
+     34
+    ],
+    [
+     "Edit Literary lens (quote; use",
+     203
+    ],
+    [
+     "Edit Lens source",
+     292
+    ]
+   ]
+  },
+  {
+   "state": 35,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit Try this",
+     34
+    ],
+    [
+     "Edit Literary lens (quote; use",
+     203
+    ]
+   ]
+  },
+  {
+   "state": 36,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Delete your first three paragr",
+     61
+    ],
+    [
+     "Done",
+     195
+    ],
+    [
+     "Cancel",
+     195
+    ],
+    [
+     "Clear this field",
+     255
+    ]
+   ]
+  },
+  {
+   "state": 37,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit Try this",
+     34
+    ],
+    [
+     "Mrs. Dalloway said she would b",
+     251
+    ]
+   ]
+  },
+  {
+   "state": 38,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     -45
+    ],
+    [
+     "Edit Try this",
+     95
+    ],
+    [
+     "Edit Literary lens (quote; use",
+     264
+    ]
+   ]
+  },
+  {
+   "state": 39,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 40,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 41,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (31) Core Craft (13)",
+     148
+    ],
+    [
+     "One card",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 42,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 43,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 44,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 45,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (31) Core Craft (13)",
+     148
+    ],
+    [
+     "Browse",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 46,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (31) Core Craft (13)",
+     148
+    ],
+    [
+     "Browse",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 47,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     -2
+    ],
+    [
+     "New Move",
+     146
+    ],
+    [
+     "Done",
+     210
+    ],
+    [
+     "Cancel",
+     210
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 48,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (31) Core Craft (14)",
+     148
+    ],
+    [
+     "Browse",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 49,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 50,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ]
+   ]
+  },
+  {
+   "state": 51,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     96
+    ],
+    [
+     "Edit Try this",
+     180
+    ],
+    [
+     "Edit Literary lens (quote; use",
+     264
+    ]
+   ]
+  },
+  {
+   "state": 52,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "",
+     123
+    ],
+    [
+     "Done",
+     257
+    ],
+    [
+     "Cancel",
+     257
+    ],
+    [
+     "Clear this field",
+     257
+    ]
+   ]
+  },
+  {
+   "state": 53,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     96
+    ],
+    [
+     "",
+     207
+    ]
+   ]
+  },
+  {
+   "state": 54,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     96
+    ],
+    [
+     "Edit Try this",
+     180
+    ]
+   ]
+  },
+  {
+   "state": 55,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     284
+    ]
+   ]
+  },
+  {
+   "state": 56,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     284
+    ]
+   ]
+  },
+  {
+   "state": 57,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (31) Core Craft (14)",
+     148
+    ],
+    [
+     "One card",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 58,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 59,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 60,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 61,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     21
+    ],
+    [
+     "Edit Move name",
+     142
+    ],
+    [
+     "Edit One-line hook",
+     206
+    ],
+    [
+     "Edit Small note under the hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 62,
+   "controls_in_view": 16,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     21
+    ],
+    [
+     "Edit Move name",
+     142
+    ],
+    [
+     "Edit One-line hook",
+     206
+    ],
+    [
+     "was Volitional Torque",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 63,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 64,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (31) Core Craft (14)",
+     148
+    ],
+    [
+     "Browse",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 65,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit the small note under the ",
+     -48
+    ],
+    [
+     "Duplicate this card",
+     12
+    ],
+    [
+     "Undo my edits on this card",
+     72
+    ],
+    [
+     "Delete this card",
+     132
+    ]
+   ]
+  },
+  {
+   "state": 66,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit the small note under the ",
+     -48
+    ],
+    [
+     "Duplicate this card",
+     12
+    ],
+    [
+     "Undo my edits on this card",
+     72
+    ],
+    [
+     "Delete this card",
+     132
+    ]
+   ]
+  },
+  {
+   "state": 67,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Start over from the original 3",
+     -49
+    ]
+   ]
+  },
+  {
+   "state": 68,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "First Domino",
+     233
+    ],
+    [
+     "Done",
+     297
+    ],
+    [
+     "Cancel",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 69,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ]
+   ]
+  },
+  {
+   "state": 70,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (30) Core Craft (12)",
+     148
+    ],
+    [
+     "One card",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 71,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 72,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 73,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 74,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 75,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 76,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ],
+    [
+     "All cards (30) Core Craft (12)",
+     148
+    ],
+    [
+     "Browse",
+     208
+    ],
+    [
+     "Pencils on",
+     208
+    ],
+    [
+     "Shuffle",
+     208
+    ],
+    [
+     "Deck tools",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 77,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Concrete Over Cloudy",
+     233
+    ],
+    [
+     "Done",
+     297
+    ],
+    [
+     "Cancel",
+     297
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Change the picture": 1,
+  "Browse": 2,
+  "One card": 3,
+  "Edit Move name": 4,
+  "Done": 5,
+  "Edit One-line hook": 6,
+  "Cancel": 7,
+  "Turn over": 8,
+  "Edit What it is": 9,
+  "Clear this field": 10,
+  "Edit Try this": 11,
+  "Edit Literary lens (quote; use \" / \" bet": 12,
+  "Turn back": 13,
+  "Previous card": 14,
+  "Next card": 15,
+  "Pencils on": 16,
+  "Pencils off": 17,
+  "Shuffle": 18,
+  "Deck tools": 19,
+  "Edit the small note under the hook": 20,
+  "First Domino": 22,
+  "Residue Beat Core Craft \u00b7 edited": 36,
+  "Duplicate this card": 41,
+  "Character North Star": 43,
+  "Edit Lens source": 49,
+  "First Domino Core Craft \u00b7 edited": 59,
+  "Undo my edits on this card": 64,
+  "Delete this card": 65,
+  "Tap again to delete": 66,
+  "Add a new card": 67,
+  "Misbelief Engine": 69,
+  "Character North Star Core Craft": 83,
+  "Edit Small note under the hook": 84,
+  "Start over from the original 30": 90,
+  "Tap again to erase every edit": 91,
+  "Copy edited deck file": 92,
+  "Download edited deck": 93,
+  "Copy cards as text": 94,
+  "Back to the cards": 95,
+  "Frictive Want": 97,
+  "Misbelief Engine Core Craft": 111,
+  "Kish\u014dtenketsu Turn": 118
+ }
+}

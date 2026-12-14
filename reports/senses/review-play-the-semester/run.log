@@ -1,0 +1,48 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+== STUDIO SENSES  ./review-play-the-semester.html
+  SENSES CRAWL  review-play-the-semester.html  md5 8b5e62b612766d9b7033a5e3c7b85009
+    states 5 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage FULL  5/5 screens reached: river, w1, w2, w3, w4
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-play-the-semester/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  review-play-the-semester.html  md5 8b5e62b612766d9b7033a5e3c7b85009
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-play-the-semester.html  md5 8b5e62b612766d9b7033a5e3c7b85009  (120 taps, 5 states)
+  HALT  P2 path in view: 'WORKSHOP 3 · WEEKS 4–5The 10-Minute PlayTension on a small s' (river -> w3) needed a scroll
+  HALT  P2 path in view: 'WORKSHOP 4 · WEEK 6 · YOU ARE HEREFlash FictionThe whole sto' (river -> w4) needed a scroll
+  VERDICT HALT
+-- feel
+  FEEL PROBE  review-play-the-semester.html
+    taps 2  answered 2  median first answer ~60 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    == PASS
+-- top floor
+  PASS ./review-play-the-semester.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 7 defect(s):
+         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 40px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.nm "Creative Nonfiction" leaves button.stn by 21px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.ds "The true thing, told with cr" leaves button.stn by 47px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.ds "Where I'm From, then free ve" leaves button.stn by 39px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.ds "Tension on a small stage. A " leaves button.stn by 14px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.nm "Flash Fiction" leaves button.stn.here by 9px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span.ds "The whole story in one breat" leaves button.stn.here by 13px on the X axis. A word outside its box is a word the reader has to chase.
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  review-play-the-semester.html  md5 8b5e62b612766d9b7033a5e3c7b85009
+    sighted.md 163 lines · ear.md 163 lines · fingers-states.json: 0 under-floor targets across 5 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-play-the-semester; they predict, the founder's play grades)
+exit=1

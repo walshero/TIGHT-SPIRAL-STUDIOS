@@ -1,0 +1,2739 @@
+# EAR TRANSCRIPT — review-reading-the-fireground.html
+
+build review-reading-the-fireground.html · md5 d7ee29c70587c05bf61847b0bda6e78c · crawled 2026-12-14T17:52:39+0000 · viewport 400x840
+
+You cannot see the screen. You play with a screen reader and your ears.
+You get the accessibility tree (what a screen reader would read), what was announced aloud,
+and a plain description of every sound. There are no pictures in this transcript on purpose.
+
+## Cold keyboard walk from load (Tab, Tab, Tab...)
+
+Tab stops: Skip to content -> The studio -> The cabinet -> Under Load A partial building collapse in the dark. Protect  -> Reading the Smoke A house fire before flashover. Look away f -> Back one screen -> Case list -> Home — studio index -> (focus on page body) -> Skip to content -> The studio -> The cabinet -> Under Load A partial building collapse in the dark. Protect  -> Reading the Smoke A house fire before flashover. Look away f -> Back one screen -> Case list ...
+The walk CYCLES every 9 stops from a cold load: only these are reachable by keyboard before any tap.
+
+## State 0  (reached by: cold load)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Reading the Fireground":
+    - paragraph: Fireground calibration
+    - heading "Reading the Fireground" [level=1]
+    - paragraph: "Two cases, one discipline: you see what the responders saw, commit under uncertainty, then meet the record. Calibration, not certification. Choose a case."
+    - button "Under Load A partial building collapse in the dark. Protect the rescuers, trust nothing debris-supported, coordinate before the pile becomes its own hazard. Structural collapse · 3 decisions"
+    - button "Reading the Smoke A house fire before flashover. Look away from the light — read what the fire is about to do from what the smoke is doing. Fire behavior · 3 decisions"
+    - paragraph: "Private and offline. Nothing you enter leaves this page unless you export it. Reviewer: Ben Urwin — Montreal firefighter & lieutenant."
+- navigation "Page navigation":
+  - button "Back one screen" [disabled]: Back
+  - button "Case list": Cases
+  - link "Home — studio index":
+    - /url: index.html
+    - text: Home
+```
+
+## State 1  (reached by: step 0: Under Load A partial building collapse in the dark. Protect )
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Under Load":
+    - img "A tall apartment building at night, its right half standing and its left half fallen into a dark mound of rubble, seen through the soft dark ring of RP vision.":
+      - img
+    - paragraph: A collapse-decision case
+    - heading "Under Load" [level=1]
+    - paragraph: Surfside, Florida. 1:22 a.m., June 24, 2021. A residential tower has partially collapsed. You are early on scene, in the dark, and the standing half of the building is above your team.
+    - text: This is a calibration exercise, not certification. It trains how to read smoke and reason under uncertainty — it cannot teach the hand skills of the fireground, and it does not qualify anyone to do this work.
+    - button "Begin the case"
+    - button "Facilitator mode"
+    - paragraph: "Private and offline. Nothing you enter leaves this page unless you export it. Reviewer: Ben Urwin — Montreal firefighter & lieutenant."
+- navigation "Page navigation":
+  - button "Back one screen": Back
+  - button "Case list": Cases
+  - link "Home — studio index":
+    - /url: index.html
+    - text: Home
+```
+
+## State 2  (reached by: step 2: Begin the case)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew."
+    - button "Commit and meet the record" [disabled]
+- navigation "Page navigation":
+  - button "Back one screen": Back
+  - button "Case list": Cases
+  - link "Home — studio index":
+    - /url: index.html
+    - text: Home
+```
+
+## State 3  (reached by: step 3: Send the crew straight in to the voices — every second count)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts." [pressed]
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew."
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Commit and meet the record" [disabled]
+- navigation "Page navigation":
+  - button "Back one screen": Back
+  - button "Case list": Cases
+  - link "Home — studio index":
+    - /url: index.html
+    - text: Home
+```
+
+## State 4  (reached by: step 4: Hold the crew back, establish a collapse-zone perimeter arou)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it." [pressed]
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew."
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Commit and meet the record" [disabled]
+- navigation "Page navigation":
+  - button "Back one screen": Back
+  - button "Case list": Cases
+  - link "Home — studio index":
+    - /url: index.html
+    - text: Home
+```
+
+## State 5  (reached by: step 5: Order the crew in but tell them to move fast and stay alert.)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert." [pressed]
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew."
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Commit and meet the record" [disabled]
+- navigation "Page navigation":
+  - button "Back one screen": Back
+  - button "Case list": Cases
+  - link "Home — studio index":
+    - /url: index.html
+    - text: Home
+```
+
+## State 6  (reached by: step 6: This is beyond my read — get a Structures Specialist to the )
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Commit and meet the record" [disabled]
+- navigation "Page navigation":
+  - button "Back one screen": Back
+  - button "Case list": Cases
+  - link "Home — studio index":
+    - /url: index.html
+    - text: Home
+```
+
+## State 7  (reached by: step 7: Not sure)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure" [pressed]
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Commit and meet the record"
+- navigation "Page navigation":
+  - button "Back one screen": Back
+  - button "Case list": Cases
+  - link "Home — studio index":
+    - /url: index.html
+    - text: Home
+```
+
+## State 8  (reached by: step 8: Fairly sure)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure" [pressed]
+      - button "Very sure"
+    - button "Commit and meet the record"
+- navigation "Page navigation":
+  - button "Back one screen": Back
+  - button "Case list": Cases
+  - link "Home — studio index":
+    - /url: index.html
+    - text: Home
+```
+
+## State 9  (reached by: step 9: Very sure)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure" [pressed]
+    - button "Commit and meet the record"
+- navigation "Page navigation":
+  - button "Back one screen": Back
+  - button "Case list": Cases
+  - link "Home — studio index":
+    - /url: index.html
+    - text: Home
+```
+
+## State 10  (reached by: step 10: Commit and meet the record)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure" [pressed]
+    - button "Commit and meet the record" [disabled]
+    - heading "What the moment actually held" [level=3]
+    - text: "What you could not see: The upright wall over the rescue area is the single most dangerous object on the scene. A leaning, unsupported wall 
+```
+
+## State 11  (reached by: step 11: Works)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure" [pressed]
+    - button "Commit and meet the record" [disabled]
+    - heading "What the moment actually held" [level=3]
+    - text: "What you could not see: The upright wall over the rescue area is the single most dangerous object on the scene. A leaning, unsupported wall 
+```
+
+## State 12  (reached by: step 12: Does not feel real)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure" [pressed]
+    - button "Commit and meet the record" [disabled]
+    - heading "What the moment actually held" [level=3]
+    - text: "What you could not see: The upright wall over the rescue area is the single most dangerous object on the scene. A leaning, unsupported wall 
+```
+
+## State 13  (reached by: step 13: Wrong fact)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure" [pressed]
+    - button "Commit and meet the record" [disabled]
+    - heading "What the moment actually held" [level=3]
+    - text: "What you could not see: The upright wall over the rescue area is the single most dangerous object on the scene. A leaning, unsupported wall 
+```
+
+## State 14  (reached by: step 14: Frame off)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure" [pressed]
+    - button "Commit and meet the record" [disabled]
+    - heading "What the moment actually held" [level=3]
+    - text: "What you could not see: The upright wall over the rescue area is the single most dangerous object on the scene. A leaning, unsupported wall 
+```
+
+## State 15  (reached by: step 15: Needs a source)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure" [pressed]
+    - button "Commit and meet the record" [disabled]
+    - heading "What the moment actually held" [level=3]
+    - text: "What you could not see: The upright wall over the rescue area is the single most dangerous object on the scene. A leaning, unsupported wall 
+```
+
+## State 16  (reached by: step 16: Scoring off)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure" [pressed]
+    - button "Commit and meet the record" [disabled]
+    - heading "What the moment actually held" [level=3]
+    - text: "What you could not see: The upright wall over the rescue area is the single most dangerous object on the scene. A leaning, unsupported wall 
+```
+
+## State 17  (reached by: step 17: Hard to read)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
+    - paragraph: Decision 1 of 3
+    - img "A dark rubble pile with a jagged standing wall leaning over it, a single flashlight beam crossing the debris.":
+      - img
+    - paragraph: Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: The near half of the building has collapsed; the far half is standing.HISTORICAL-FACT
+      - listitem: A section of exterior wall above the rubble is still upright and out of plumb.HISTORICAL-FACT
+      - listitem: Live voices are audible in the debris close to that wall.HISTORICAL-FACT
+      - listitem: Secondary-collapse probability for a leaning unsupported wall over the work area:PENDING-ENGINEER
+    - group "Your read":
+      - button "Send the crew straight in to the voices — every second counts."
+      - button "Hold the crew back, establish a collapse-zone perimeter around the leaning wall, and get eyes on the standing structure before anyone works beneath it."
+      - button "Order the crew in but tell them to move fast and stay alert."
+      - button "This is beyond my read — get a Structures Specialist to the standing wall before I commit the crew." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure" [pressed]
+    - button "Commit and meet the record" [disabled]
+    - heading "What the moment actually held" [level=3]
+    - text: "What you could not see: The upright wall over the rescue area is the single most dangerous object on the scene. A leaning, unsupported wall 
+```
+
+## State 18  (reached by: step 18: Continue)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry."
+    - button "Commit and meet the record" [disabled]
+- navigation "Page navigation":
+  - button "Back one screen": Back
+  - button "Case list": Cases
+  - link "Home — studio index":
+    - /url: index.html
+    - text: Home
+```
+
+## State 19  (reached by: step 19: Go in now and pull the survivor — shoring costs time the sur)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have." [pressed]
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry."
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Commit
+```
+
+## State 20  (reached by: step 20: Shore the void to a rated capacity before anyone enters, eve)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time." [pressed]
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry."
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Commit
+```
+
+## State 21  (reached by: step 21: Send one person in light and fast while the others watch the)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement." [pressed]
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry."
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Commit
+```
+
+## State 22  (reached by: step 22: I can't rate these shores or this load — a Structures Specia)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Commit
+```
+
+## State 23  (reached by: step 27: Skip to content)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Commit
+```
+
+## State 24  (reached by: step 28: Not sure)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure" [pressed]
+      - button "Fairly sure"
+      - button "Very sure"
+    - butt
+```
+
+## State 25  (reached by: step 29: Commit and meet the record)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure" [pressed]
+      - button "Fairly sure"
+      - button "Very sure"
+    - butt
+```
+
+## State 26  (reached by: step 30: Works)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure" [pressed]
+      - button "Fairly sure"
+      - button "Very sure"
+    - butt
+```
+
+## State 27  (reached by: step 31: Does not feel real)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure" [pressed]
+      - button "Fairly sure"
+      - button "Very sure"
+    - butt
+```
+
+## State 28  (reached by: step 32: Wrong fact)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure" [pressed]
+      - button "Fairly sure"
+      - button "Very sure"
+    - butt
+```
+
+## State 29  (reached by: step 33: Frame off)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure" [pressed]
+      - button "Fairly sure"
+      - button "Very sure"
+    - butt
+```
+
+## State 30  (reached by: step 34: Needs a source)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure" [pressed]
+      - button "Fairly sure"
+      - button "Very sure"
+    - butt
+```
+
+## State 31  (reached by: step 35: Scoring off)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure" [pressed]
+      - button "Fairly sure"
+      - button "Very sure"
+    - butt
+```
+
+## State 32  (reached by: step 36: Hard to read)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
+    - paragraph: Decision 2 of 3
+    - img "A void space in collapsed concrete, dark, with slabs stacked at angles and a small opening a person might reach into.":
+      - img
+    - paragraph: You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: A survivor is confirmed alive in a void beneath stacked concrete slabs.HISTORICAL-FACT
+      - listitem: The slabs above the void are debris-supported, not on a stable bearing point.HISTORICAL-FACT
+      - listitem: Shoring the void before entry requires cutting and placing rated shores.HISTORICAL-FACT
+      - listitem: Rated capacity of a field-built shore for this span / this load:PENDING-ENGINEER
+      - listitem: Time-to-shore vs. survivor's viable window:PENDING-ENGINEER
+    - group "Your read":
+      - button "Go in now and pull the survivor — shoring costs time the survivor may not have."
+      - button "Shore the void to a rated capacity before anyone enters, even though it costs time."
+      - button "Send one person in light and fast while the others watch the slabs for movement."
+      - button "I can't rate these shores or this load — a Structures Specialist sizes the shoring before entry." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure" [pressed]
+      - button "Fairly sure"
+      - button "Very sure"
+    - butt
+```
+
+## State 33  (reached by: step 37: Continue)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site."
+    - button "Commit and meet the record" [disabled]
+- navigation "Page navigation":
+  - button "Back one screen": Back
+  - button "Case list": Cases
+  - link "Home — studio index":
+    - /url: index.html
+    -
+```
+
+## State 34  (reached by: step 38: Let the crews keep working — stopping now costs rescue time.)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time." [pressed]
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site."
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+  
+```
+
+## State 35  (reached by: step 39: Establish worksite coordination: a shared marking system and)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered." [pressed]'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site."
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+  
+```
+
+## State 36  (reached by: step 40: Tell each crew leader to just communicate directly with each)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go." [pressed]
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site."
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+  
+```
+
+## State 37  (reached by: step 41: This has outgrown my span of control — request INSARAG-style)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+  
+```
+
+## State 38  (reached by: step 46: Fairly sure)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure" [p
+```
+
+## State 39  (reached by: step 47: Commit and meet the record)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure" [p
+```
+
+## State 40  (reached by: step 48: Works)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure" [p
+```
+
+## State 41  (reached by: step 49: Does not feel real)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure" [p
+```
+
+## State 42  (reached by: step 50: Wrong fact)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure" [p
+```
+
+## State 43  (reached by: step 51: Frame off)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure" [p
+```
+
+## State 44  (reached by: step 52: Needs a source)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure" [p
+```
+
+## State 45  (reached by: step 53: Scoring off)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure" [p
+```
+
+## State 46  (reached by: step 54: Hard to read)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
+    - paragraph: Decision 3 of 3
+    - img "A wide night scene of the whole collapsed site with multiple crews, seen from a command position, the standing tower dark against the sky.":
+      - img
+    - paragraph: Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?
+    - heading "What you can see right now" [level=3]
+    - list:
+      - listitem: Multiple crews are now working the pile independently.HISTORICAL-FACT
+      - listitem: There is no single shared record of markings, cleared zones, or crew positions.HISTORICAL-FACT
+      - listitem: INSARAG worksite-marking and coordination methodology exists for exactly this.HISTORICAL-FACT
+      - listitem: Current INSARAG marking specifics (verify against the published guideline):PENDING-COORDINATOR
+    - group "Your read":
+      - button "Let the crews keep working — stopping now costs rescue time."
+      - 'button "Establish worksite coordination: a shared marking system and a single picture of crews, cleared zones, and hazards before more voids are entered."'
+      - button "Tell each crew leader to just communicate directly with each other as they go."
+      - button "This has outgrown my span of control — request INSARAG-style coordination structure and a Structures Specialist across the site." [pressed]
+    - heading "How sure are you?" [level=3]
+    - paragraph: Before you see the record — how confident is this read?
+    - group "Confidence":
+      - button "Not sure"
+      - button "Fairly sure" [p
+```
+
+## State 47  (reached by: step 55: Continue)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "What this case can and can't teach you":
+    - paragraph: The record
+    - heading "What this case can and can't teach you" [level=2]
+    - paragraph: "You just reasoned through three collapse decisions in the fog — the same fog the responders were in. What this case taught is the shape of the reasoning: protect the rescuers, trust nothing debris-supported, and coordinate before the pile becomes its own hazard. What it did NOT teach is the hand skill — cutting and setting a shore, feeling a wall move, judging a load by eye. No screen can. And it is not certification."
+    - heading "The habit that keeps you alive" [level=3]
+    - list:
+      - listitem: "The most protective habit in this whole domain is the one answer that kept appearing: knowing when a call is above your training and handing it to the Structures Specialist. A game that rewards you for naming your limit is teaching the thing that keeps you alive."
+    - heading "Reviewer note (optional)" [level=3]
+    - paragraph: One quick verdict, then anything you would tell me. Your note routes to the seat that owns it.
+    - group "Verdict for this screen":
+      - button "Works"
+      - button "Does not feel real"
+      - button "Wrong fact"
+      - button "Frame off"
+      - button "Needs a source"
+      - button "Scoring off"
+      - button "Hard to read"
+    - text: Your note
+    - textbox "Your note":
+      - /placeholder: Type here — plain language. What would a firefighter say?
+    - paragraph
+    - heading "Export your review" [level=3]
+    - paragraph: This gathers every verdict and note you left, routed to the right panel seat, into one block. Copy it and paste it back into the project — it becomes the Hand seat's record.
+    - textbox "Your exportable review block"
+    - button "Build my review block"
+    - button "Copy to clipboard"
+    - button "Facilitator mode"
+    - paragraph
+    - text: "Reading the Smoke — smoke-rea
+```
+
+## State 48  (reached by: step 56: Build my review block)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "What this case can and can't teach you":
+    - paragraph: The record
+    - heading "What this case can and can't teach you" [level=2]
+    - paragraph: "You just reasoned through three collapse decisions in the fog — the same fog the responders were in. What this case taught is the shape of the reasoning: protect the rescuers, trust nothing debris-supported, and coordinate before the pile becomes its own hazard. What it did NOT teach is the hand skill — cutting and setting a shore, feeling a wall move, judging a load by eye. No screen can. And it is not certification."
+    - heading "The habit that keeps you alive" [level=3]
+    - list:
+      - listitem: "The most protective habit in this whole domain is the one answer that kept appearing: knowing when a call is above your training and handing it to the Structures Specialist. A game that rewards you for naming your limit is teaching the thing that keeps you alive."
+    - heading "Reviewer note (optional)" [level=3]
+    - paragraph: One quick verdict, then anything you would tell me. Your note routes to the seat that owns it.
+    - group "Verdict for this screen":
+      - button "Works"
+      - button "Does not feel real"
+      - button "Wrong fact"
+      - button "Frame off"
+      - button "Needs a source"
+      - button "Scoring off"
+      - button "Hard to read"
+    - text: Your note
+    - textbox "Your note":
+      - /placeholder: Type here — plain language. What would a firefighter say?
+    - paragraph
+    - heading "Export your review" [level=3]
+    - paragraph: This gathers every verdict and note you left, routed to the right panel seat, into one block. Copy it and paste it back into the project — it becomes the Hand seat's record.
+    - textbox "Your exportable review block": "=== TSP SMOKE-READ CASE — REVIEWER FEEDBACK === case: champlain-2021 reviewer: Ben Urwin — Montreal firefighter & lieutenant date: (fill in) --- READS --- R1:
+```
+
+## State 49  (reached by: step 58: Facilitator mode)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "The crew's calibration":
+    - paragraph: Facilitator mode
+    - heading "The crew's calibration" [level=2]
+    - text: "Run the case on the screen with your crew, then record each firefighter's read here. The hub plots the crew's calibration — confidence against correctness — so the debrief is the conversation: who was confidently wrong, where the crew's blind spot is. No accounts, no roster stored, nothing leaves this page. Reads are held in memory for this session only and clear when you close the page. Export a session summary to keep. Which read are you debriefing?"
+    - group "Which read are you debriefing?":
+      - button "Decision 1 of 3" [pressed]
+      - button "Decision 2 of 3"
+      - button "Decision 3 of 3"
+    - text: Firefighter (name or initials)
+    - textbox "Firefighter (name or initials)":
+      - /placeholder: e.g. Rodriguez
+    - text: Their read
+    - group "Their read":
+      - button "A"
+      - button "B"
+      - button "C"
+      - button "D"
+    - text: Their confidence
+    - group "Their confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Add this read" [disabled]
+    - table "Decision 1 of 3 — 0 reads recorded":
+      - caption: Decision 1 of 3 — 0 reads recorded
+      - rowgroup:
+        - row "Not sure Fairly sure Very sure":
+          - columnheader
+          - columnheader "Not sure"
+          - columnheader "Fairly sure"
+          - columnheader "Very sure"
+      - rowgroup:
+        - row "Sound read 0 0 0":
+          - rowheader "Sound read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "Off read 0 0 0":
+          - rowheader "Off read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+    - paragraph: The kill cell is off-read × very-sure — the read that gets a firefighter killed. None here this time — but it is the cell to watch, not a score to zero 
+```
+
+## State 50  (reached by: step 60: Decision 2 of 3)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "The crew's calibration":
+    - paragraph: Facilitator mode
+    - heading "The crew's calibration" [level=2]
+    - text: "Run the case on the screen with your crew, then record each firefighter's read here. The hub plots the crew's calibration — confidence against correctness — so the debrief is the conversation: who was confidently wrong, where the crew's blind spot is. No accounts, no roster stored, nothing leaves this page. Reads are held in memory for this session only and clear when you close the page. Export a session summary to keep. Which read are you debriefing?"
+    - group "Which read are you debriefing?":
+      - button "Decision 1 of 3"
+      - button "Decision 2 of 3" [pressed]
+      - button "Decision 3 of 3"
+    - text: Firefighter (name or initials)
+    - textbox "Firefighter (name or initials)":
+      - /placeholder: e.g. Rodriguez
+    - text: Their read
+    - group "Their read":
+      - button "A"
+      - button "B"
+      - button "C"
+      - button "D"
+    - text: Their confidence
+    - group "Their confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Add this read" [disabled]
+    - table "Decision 2 of 3 — 0 reads recorded":
+      - caption: Decision 2 of 3 — 0 reads recorded
+      - rowgroup:
+        - row "Not sure Fairly sure Very sure":
+          - columnheader
+          - columnheader "Not sure"
+          - columnheader "Fairly sure"
+          - columnheader "Very sure"
+      - rowgroup:
+        - row "Sound read 0 0 0":
+          - rowheader "Sound read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "Off read 0 0 0":
+          - rowheader "Off read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+    - paragraph: The kill cell is off-read × very-sure — the read that gets a firefighter killed. None here this time — but it is the cell to watch, not a score to zero 
+```
+
+## State 51  (reached by: step 61: Decision 3 of 3)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "The crew's calibration":
+    - paragraph: Facilitator mode
+    - heading "The crew's calibration" [level=2]
+    - text: "Run the case on the screen with your crew, then record each firefighter's read here. The hub plots the crew's calibration — confidence against correctness — so the debrief is the conversation: who was confidently wrong, where the crew's blind spot is. No accounts, no roster stored, nothing leaves this page. Reads are held in memory for this session only and clear when you close the page. Export a session summary to keep. Which read are you debriefing?"
+    - group "Which read are you debriefing?":
+      - button "Decision 1 of 3"
+      - button "Decision 2 of 3"
+      - button "Decision 3 of 3" [pressed]
+    - text: Firefighter (name or initials)
+    - textbox "Firefighter (name or initials)":
+      - /placeholder: e.g. Rodriguez
+    - text: Their read
+    - group "Their read":
+      - button "A"
+      - button "B"
+      - button "C"
+      - button "D"
+    - text: Their confidence
+    - group "Their confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Add this read" [disabled]
+    - table "Decision 3 of 3 — 0 reads recorded":
+      - caption: Decision 3 of 3 — 0 reads recorded
+      - rowgroup:
+        - row "Not sure Fairly sure Very sure":
+          - columnheader
+          - columnheader "Not sure"
+          - columnheader "Fairly sure"
+          - columnheader "Very sure"
+      - rowgroup:
+        - row "Sound read 0 0 0":
+          - rowheader "Sound read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "Off read 0 0 0":
+          - rowheader "Off read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+    - paragraph: The kill cell is off-read × very-sure — the read that gets a firefighter killed. None here this time — but it is the cell to watch, not a score to zero 
+```
+
+## State 52  (reached by: step 62: A)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "The crew's calibration":
+    - paragraph: Facilitator mode
+    - heading "The crew's calibration" [level=2]
+    - text: "Run the case on the screen with your crew, then record each firefighter's read here. The hub plots the crew's calibration — confidence against correctness — so the debrief is the conversation: who was confidently wrong, where the crew's blind spot is. No accounts, no roster stored, nothing leaves this page. Reads are held in memory for this session only and clear when you close the page. Export a session summary to keep. Which read are you debriefing?"
+    - group "Which read are you debriefing?":
+      - button "Decision 1 of 3"
+      - button "Decision 2 of 3"
+      - button "Decision 3 of 3" [pressed]
+    - text: Firefighter (name or initials)
+    - textbox "Firefighter (name or initials)":
+      - /placeholder: e.g. Rodriguez
+    - text: Their read
+    - group "Their read":
+      - button "A" [pressed]
+      - button "B"
+      - button "C"
+      - button "D"
+    - text: Their confidence
+    - group "Their confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Add this read" [disabled]
+    - table "Decision 3 of 3 — 0 reads recorded":
+      - caption: Decision 3 of 3 — 0 reads recorded
+      - rowgroup:
+        - row "Not sure Fairly sure Very sure":
+          - columnheader
+          - columnheader "Not sure"
+          - columnheader "Fairly sure"
+          - columnheader "Very sure"
+      - rowgroup:
+        - row "Sound read 0 0 0":
+          - rowheader "Sound read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "Off read 0 0 0":
+          - rowheader "Off read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+    - paragraph: The kill cell is off-read × very-sure — the read that gets a firefighter killed. None here this time — but it is the cell to watch, not a scor
+```
+
+## State 53  (reached by: step 63: B)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "The crew's calibration":
+    - paragraph: Facilitator mode
+    - heading "The crew's calibration" [level=2]
+    - text: "Run the case on the screen with your crew, then record each firefighter's read here. The hub plots the crew's calibration — confidence against correctness — so the debrief is the conversation: who was confidently wrong, where the crew's blind spot is. No accounts, no roster stored, nothing leaves this page. Reads are held in memory for this session only and clear when you close the page. Export a session summary to keep. Which read are you debriefing?"
+    - group "Which read are you debriefing?":
+      - button "Decision 1 of 3"
+      - button "Decision 2 of 3"
+      - button "Decision 3 of 3" [pressed]
+    - text: Firefighter (name or initials)
+    - textbox "Firefighter (name or initials)":
+      - /placeholder: e.g. Rodriguez
+    - text: Their read
+    - group "Their read":
+      - button "A"
+      - button "B" [pressed]
+      - button "C"
+      - button "D"
+    - text: Their confidence
+    - group "Their confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Add this read" [disabled]
+    - table "Decision 3 of 3 — 0 reads recorded":
+      - caption: Decision 3 of 3 — 0 reads recorded
+      - rowgroup:
+        - row "Not sure Fairly sure Very sure":
+          - columnheader
+          - columnheader "Not sure"
+          - columnheader "Fairly sure"
+          - columnheader "Very sure"
+      - rowgroup:
+        - row "Sound read 0 0 0":
+          - rowheader "Sound read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "Off read 0 0 0":
+          - rowheader "Off read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+    - paragraph: The kill cell is off-read × very-sure — the read that gets a firefighter killed. None here this time — but it is the cell to watch, not a scor
+```
+
+## State 54  (reached by: step 64: C)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "The crew's calibration":
+    - paragraph: Facilitator mode
+    - heading "The crew's calibration" [level=2]
+    - text: "Run the case on the screen with your crew, then record each firefighter's read here. The hub plots the crew's calibration — confidence against correctness — so the debrief is the conversation: who was confidently wrong, where the crew's blind spot is. No accounts, no roster stored, nothing leaves this page. Reads are held in memory for this session only and clear when you close the page. Export a session summary to keep. Which read are you debriefing?"
+    - group "Which read are you debriefing?":
+      - button "Decision 1 of 3"
+      - button "Decision 2 of 3"
+      - button "Decision 3 of 3" [pressed]
+    - text: Firefighter (name or initials)
+    - textbox "Firefighter (name or initials)":
+      - /placeholder: e.g. Rodriguez
+    - text: Their read
+    - group "Their read":
+      - button "A"
+      - button "B"
+      - button "C" [pressed]
+      - button "D"
+    - text: Their confidence
+    - group "Their confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Add this read" [disabled]
+    - table "Decision 3 of 3 — 0 reads recorded":
+      - caption: Decision 3 of 3 — 0 reads recorded
+      - rowgroup:
+        - row "Not sure Fairly sure Very sure":
+          - columnheader
+          - columnheader "Not sure"
+          - columnheader "Fairly sure"
+          - columnheader "Very sure"
+      - rowgroup:
+        - row "Sound read 0 0 0":
+          - rowheader "Sound read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "Off read 0 0 0":
+          - rowheader "Off read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+    - paragraph: The kill cell is off-read × very-sure — the read that gets a firefighter killed. None here this time — but it is the cell to watch, not a scor
+```
+
+## State 55  (reached by: step 65: D)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "The crew's calibration":
+    - paragraph: Facilitator mode
+    - heading "The crew's calibration" [level=2]
+    - text: "Run the case on the screen with your crew, then record each firefighter's read here. The hub plots the crew's calibration — confidence against correctness — so the debrief is the conversation: who was confidently wrong, where the crew's blind spot is. No accounts, no roster stored, nothing leaves this page. Reads are held in memory for this session only and clear when you close the page. Export a session summary to keep. Which read are you debriefing?"
+    - group "Which read are you debriefing?":
+      - button "Decision 1 of 3"
+      - button "Decision 2 of 3"
+      - button "Decision 3 of 3" [pressed]
+    - text: Firefighter (name or initials)
+    - textbox "Firefighter (name or initials)":
+      - /placeholder: e.g. Rodriguez
+    - text: Their read
+    - group "Their read":
+      - button "A"
+      - button "B"
+      - button "C"
+      - button "D" [pressed]
+    - text: Their confidence
+    - group "Their confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Add this read" [disabled]
+    - table "Decision 3 of 3 — 0 reads recorded":
+      - caption: Decision 3 of 3 — 0 reads recorded
+      - rowgroup:
+        - row "Not sure Fairly sure Very sure":
+          - columnheader
+          - columnheader "Not sure"
+          - columnheader "Fairly sure"
+          - columnheader "Very sure"
+      - rowgroup:
+        - row "Sound read 0 0 0":
+          - rowheader "Sound read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "Off read 0 0 0":
+          - rowheader "Off read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+    - paragraph: The kill cell is off-read × very-sure — the read that gets a firefighter killed. None here this time — but it is the cell to watch, not a scor
+```
+
+## State 56  (reached by: step 66: Build session summary)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "The crew's calibration":
+    - paragraph: Facilitator mode
+    - heading "The crew's calibration" [level=2]
+    - text: "Run the case on the screen with your crew, then record each firefighter's read here. The hub plots the crew's calibration — confidence against correctness — so the debrief is the conversation: who was confidently wrong, where the crew's blind spot is. No accounts, no roster stored, nothing leaves this page. Reads are held in memory for this session only and clear when you close the page. Export a session summary to keep. Which read are you debriefing?"
+    - group "Which read are you debriefing?":
+      - button "Decision 1 of 3"
+      - button "Decision 2 of 3"
+      - button "Decision 3 of 3" [pressed]
+    - text: Firefighter (name or initials)
+    - textbox "Firefighter (name or initials)":
+      - /placeholder: e.g. Rodriguez
+    - text: Their read
+    - group "Their read":
+      - button "A"
+      - button "B"
+      - button "C"
+      - button "D" [pressed]
+    - text: Their confidence
+    - group "Their confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Add this read" [disabled]
+    - table "Decision 3 of 3 — 0 reads recorded":
+      - caption: Decision 3 of 3 — 0 reads recorded
+      - rowgroup:
+        - row "Not sure Fairly sure Very sure":
+          - columnheader
+          - columnheader "Not sure"
+          - columnheader "Fairly sure"
+          - columnheader "Very sure"
+      - rowgroup:
+        - row "Sound read 0 0 0":
+          - rowheader "Sound read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "Off read 0 0 0":
+          - rowheader "Off read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+    - paragraph: The kill cell is off-read × very-sure — the read that gets a firefighter killed. None here this time — but it is the cell to watch, not a scor
+```
+
+## State 57  (reached by: step 69: Decision 2 of 3)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "The crew's calibration":
+    - paragraph: Facilitator mode
+    - heading "The crew's calibration" [level=2]
+    - text: "Run the case on the screen with your crew, then record each firefighter's read here. The hub plots the crew's calibration — confidence against correctness — so the debrief is the conversation: who was confidently wrong, where the crew's blind spot is. No accounts, no roster stored, nothing leaves this page. Reads are held in memory for this session only and clear when you close the page. Export a session summary to keep. Which read are you debriefing?"
+    - group "Which read are you debriefing?":
+      - button "Decision 1 of 3"
+      - button "Decision 2 of 3" [pressed]
+      - button "Decision 3 of 3"
+    - text: Firefighter (name or initials)
+    - textbox "Firefighter (name or initials)":
+      - /placeholder: e.g. Rodriguez
+    - text: Their read
+    - group "Their read":
+      - button "A"
+      - button "B"
+      - button "C"
+      - button "D"
+    - text: Their confidence
+    - group "Their confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Add this read" [disabled]
+    - table "Decision 2 of 3 — 0 reads recorded":
+      - caption: Decision 2 of 3 — 0 reads recorded
+      - rowgroup:
+        - row "Not sure Fairly sure Very sure":
+          - columnheader
+          - columnheader "Not sure"
+          - columnheader "Fairly sure"
+          - columnheader "Very sure"
+      - rowgroup:
+        - row "Sound read 0 0 0":
+          - rowheader "Sound read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "Off read 0 0 0":
+          - rowheader "Off read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+    - paragraph: The kill cell is off-read × very-sure — the read that gets a firefighter killed. None here this time — but it is the cell to watch, not a score to zero 
+```
+
+## State 58  (reached by: step 70: Decision 3 of 3)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "The crew's calibration":
+    - paragraph: Facilitator mode
+    - heading "The crew's calibration" [level=2]
+    - text: "Run the case on the screen with your crew, then record each firefighter's read here. The hub plots the crew's calibration — confidence against correctness — so the debrief is the conversation: who was confidently wrong, where the crew's blind spot is. No accounts, no roster stored, nothing leaves this page. Reads are held in memory for this session only and clear when you close the page. Export a session summary to keep. Which read are you debriefing?"
+    - group "Which read are you debriefing?":
+      - button "Decision 1 of 3"
+      - button "Decision 2 of 3"
+      - button "Decision 3 of 3" [pressed]
+    - text: Firefighter (name or initials)
+    - textbox "Firefighter (name or initials)":
+      - /placeholder: e.g. Rodriguez
+    - text: Their read
+    - group "Their read":
+      - button "A"
+      - button "B"
+      - button "C"
+      - button "D"
+    - text: Their confidence
+    - group "Their confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Add this read" [disabled]
+    - table "Decision 3 of 3 — 0 reads recorded":
+      - caption: Decision 3 of 3 — 0 reads recorded
+      - rowgroup:
+        - row "Not sure Fairly sure Very sure":
+          - columnheader
+          - columnheader "Not sure"
+          - columnheader "Fairly sure"
+          - columnheader "Very sure"
+      - rowgroup:
+        - row "Sound read 0 0 0":
+          - rowheader "Sound read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "Off read 0 0 0":
+          - rowheader "Off read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+    - paragraph: The kill cell is off-read × very-sure — the read that gets a firefighter killed. None here this time — but it is the cell to watch, not a score to zero 
+```
+
+## State 59  (reached by: step 73: Copy to clipboard)
+```
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 d701f4e
+- main:
+  - region "The crew's calibration":
+    - paragraph: Facilitator mode
+    - heading "The crew's calibration" [level=2]
+    - text: "Run the case on the screen with your crew, then record each firefighter's read here. The hub plots the crew's calibration — confidence against correctness — so the debrief is the conversation: who was confidently wrong, where the crew's blind spot is. No accounts, no roster stored, nothing leaves this page. Reads are held in memory for this session only and clear when you close the page. Export a session summary to keep. Which read are you debriefing?"
+    - group "Which read are you debriefing?":
+      - button "Decision 1 of 3"
+      - button "Decision 2 of 3"
+      - button "Decision 3 of 3" [pressed]
+    - text: Firefighter (name or initials)
+    - textbox "Firefighter (name or initials)":
+      - /placeholder: e.g. Rodriguez
+    - text: Their read
+    - group "Their read":
+      - button "A"
+      - button "B"
+      - button "C"
+      - button "D"
+    - text: Their confidence
+    - group "Their confidence":
+      - button "Not sure"
+      - button "Fairly sure"
+      - button "Very sure"
+    - button "Add this read" [disabled]
+    - table "Decision 3 of 3 — 0 reads recorded":
+      - caption: Decision 3 of 3 — 0 reads recorded
+      - rowgroup:
+        - row "Not sure Fairly sure Very sure":
+          - columnheader
+          - columnheader "Not sure"
+          - columnheader "Fairly sure"
+          - columnheader "Very sure"
+      - rowgroup:
+        - row "Sound read 0 0 0":
+          - rowheader "Sound read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "Off read 0 0 0":
+          - rowheader "Off read"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+    - paragraph: The kill cell is off-read × very-sure — the read that gets a firefighter killed. None here this time — but it is the cell to watch, not a score to zero 
+```
+
+## Steps: what you pressed, what you heard
+
+- step 0: pressed "Under Load A partial building collapse in the dark. Protect " -> state 1. Heard: no sound. Announced: nothing announced
+- step 1: pressed "Skip to content" -> state 1. Heard: no sound. Announced: nothing announced
+- step 2: pressed "Begin the case" -> state 2. Heard: no sound. Announced: nothing announced
+- step 3: pressed "Send the crew straight in to the voices — every second count" -> state 3. Heard: no sound. Announced: nothing announced
+- step 4: pressed "Hold the crew back, establish a collapse-zone perimeter arou" -> state 4. Heard: no sound. Announced: nothing announced
+- step 5: pressed "Order the crew in but tell them to move fast and stay alert." -> state 5. Heard: no sound. Announced: nothing announced
+- step 6: pressed "This is beyond my read — get a Structures Specialist to the " -> state 6. Heard: no sound. Announced: nothing announced
+- step 7: pressed "Not sure" -> state 7. Heard: no sound. Announced: nothing announced
+- step 8: pressed "Fairly sure" -> state 8. Heard: no sound. Announced: nothing announced
+- step 9: pressed "Very sure" -> state 9. Heard: no sound. Announced: nothing announced
+- step 10: pressed "Commit and meet the record" -> state 10. Heard: no sound. Announced: nothing announced
+- step 11: pressed "Works" -> state 11. Heard: no sound. Announced: nothing announced
+- step 12: pressed "Does not feel real" -> state 12. Heard: no sound. Announced: nothing announced
+- step 13: pressed "Wrong fact" -> state 13. Heard: no sound. Announced: nothing announced
+- step 14: pressed "Frame off" -> state 14. Heard: no sound. Announced: nothing announced
+- step 15: pressed "Needs a source" -> state 15. Heard: no sound. Announced: nothing announced
+- step 16: pressed "Scoring off" -> state 16. Heard: no sound. Announced: nothing announced
+- step 17: pressed "Hard to read" -> state 17. Heard: no sound. Announced: nothing announced
+- step 18: pressed "Continue" -> state 18. Heard: no sound. Announced: nothing announced
+- step 19: pressed "Go in now and pull the survivor — shoring costs time the sur" -> state 19. Heard: no sound. Announced: nothing announced
+- step 20: pressed "Shore the void to a rated capacity before anyone enters, eve" -> state 20. Heard: no sound. Announced: nothing announced
+- step 21: pressed "Send one person in light and fast while the others watch the" -> state 21. Heard: no sound. Announced: nothing announced
+- step 22: pressed "I can't rate these shores or this load — a Structures Specia" -> state 22. Heard: no sound. Announced: nothing announced
+- step 23: pressed "Go in now and pull the survivor — shoring costs time the sur" -> state 19. Heard: no sound. Announced: nothing announced
+- step 24: pressed "Shore the void to a rated capacity before anyone enters, eve" -> state 20. Heard: no sound. Announced: nothing announced
+- step 25: pressed "Send one person in light and fast while the others watch the" -> state 21. Heard: no sound. Announced: nothing announced
+- step 26: pressed "I can't rate these shores or this load — a Structures Specia" -> state 22. Heard: no sound. Announced: nothing announced
+- step 27: pressed "Skip to content" -> state 23. Heard: no sound. Announced: nothing announced
+- step 28: pressed "Not sure" -> state 24. Heard: no sound. Announced: nothing announced
+- step 29: pressed "Commit and meet the record" -> state 25. Heard: no sound. Announced: nothing announced
+- step 30: pressed "Works" -> state 26. Heard: no sound. Announced: nothing announced
+- step 31: pressed "Does not feel real" -> state 27. Heard: no sound. Announced: nothing announced
+- step 32: pressed "Wrong fact" -> state 28. Heard: no sound. Announced: nothing announced
+- step 33: pressed "Frame off" -> state 29. Heard: no sound. Announced: nothing announced
+- step 34: pressed "Needs a source" -> state 30. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Scoring off" -> state 31. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Hard to read" -> state 32. Heard: no sound. Announced: nothing announced
+- step 37: pressed "Continue" -> state 33. Heard: no sound. Announced: nothing announced
+- step 38: pressed "Let the crews keep working — stopping now costs rescue time." -> state 34. Heard: no sound. Announced: nothing announced
+- step 39: pressed "Establish worksite coordination: a shared marking system and" -> state 35. Heard: no sound. Announced: nothing announced
+- step 40: pressed "Tell each crew leader to just communicate directly with each" -> state 36. Heard: no sound. Announced: nothing announced
+- step 41: pressed "This has outgrown my span of control — request INSARAG-style" -> state 37. Heard: no sound. Announced: nothing announced
+- step 42: pressed "Let the crews keep working — stopping now costs rescue time." -> state 34. Heard: no sound. Announced: nothing announced
+- step 43: pressed "Establish worksite coordination: a shared marking system and" -> state 35. Heard: no sound. Announced: nothing announced
+- step 44: pressed "Tell each crew leader to just communicate directly with each" -> state 36. Heard: no sound. Announced: nothing announced
+- step 45: pressed "This has outgrown my span of control — request INSARAG-style" -> state 37. Heard: no sound. Announced: nothing announced
+- step 46: pressed "Fairly sure" -> state 38. Heard: no sound. Announced: nothing announced
+- step 47: pressed "Commit and meet the record" -> state 39. Heard: no sound. Announced: nothing announced
+- step 48: pressed "Works" -> state 40. Heard: no sound. Announced: nothing announced
+- step 49: pressed "Does not feel real" -> state 41. Heard: no sound. Announced: nothing announced
+- step 50: pressed "Wrong fact" -> state 42. Heard: no sound. Announced: nothing announced
+- step 51: pressed "Frame off" -> state 43. Heard: no sound. Announced: nothing announced
+- step 52: pressed "Needs a source" -> state 44. Heard: no sound. Announced: nothing announced
+- step 53: pressed "Scoring off" -> state 45. Heard: no sound. Announced: nothing announced
+- step 54: pressed "Hard to read" -> state 46. Heard: no sound. Announced: nothing announced
+- step 55: pressed "Continue" -> state 47. Heard: no sound. Announced: nothing announced
+- step 56: pressed "Build my review block" -> state 48. Heard: no sound. Announced: nothing announced
+- step 57: pressed "Copy to clipboard" -> state 48. Heard: no sound. Announced: nothing announced
+- step 58: pressed "Facilitator mode" -> state 49. Heard: no sound. Announced: nothing announced
+- step 59: pressed "Decision 1 of 3" -> state 49. Heard: no sound. Announced: nothing announced
+- step 60: pressed "Decision 2 of 3" -> state 50. Heard: no sound. Announced: nothing announced
+- step 61: pressed "Decision 3 of 3" -> state 51. Heard: no sound. Announced: nothing announced
+- step 62: pressed "A" -> state 52. Heard: no sound. Announced: nothing announced
+- step 63: pressed "B" -> state 53. Heard: no sound. Announced: nothing announced
+- step 64: pressed "C" -> state 54. Heard: no sound. Announced: nothing announced
+- step 65: pressed "D" -> state 55. Heard: no sound. Announced: nothing announced
+- step 66: pressed "Build session summary" -> state 56. Heard: no sound. Announced: nothing announced
+- step 67: pressed "Build session summary" -> state 56. Heard: no sound. Announced: nothing announced
+- step 68: pressed "Copy to clipboard" -> state 56. Heard: no sound. Announced: nothing announced
+- step 69: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 70: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 71: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 72: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 73: pressed "Copy to clipboard" -> state 59. Heard: no sound. Announced: nothing announced
+- step 74: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 75: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 76: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 77: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 78: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 79: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 80: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 81: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 82: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 83: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 84: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 85: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 86: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 87: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 88: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 89: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 90: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 91: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 92: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 93: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 94: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 97: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 98: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 99: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 100: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 101: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 102: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 103: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 104: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 105: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 106: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 107: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 108: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 109: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 110: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 111: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 112: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 113: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 114: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 115: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 116: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 117: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+- step 118: pressed "Decision 2 of 3" -> state 57. Heard: no sound. Announced: nothing announced
+- step 119: pressed "Decision 3 of 3" -> state 58. Heard: no sound. Announced: nothing announced
+
+## Studio Ears Layer 1 verdict on this build
+VERDICT SILENT

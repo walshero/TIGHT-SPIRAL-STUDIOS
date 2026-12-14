@@ -1,0 +1,5000 @@
+# EAR TRANSCRIPT — review-cliche-hunter.html
+
+build review-cliche-hunter.html · md5 b36414dfc87c04b8ff82d551d97c6a3f · crawled 2026-12-14T17:48:09+0000 · viewport 400x840
+
+You cannot see the screen. You play with a screen reader and your ears.
+You get the accessibility tree (what a screen reader would read), what was announced aloud,
+and a plain description of every sound. There are no pictures in this transcript on purpose.
+
+## Cold keyboard walk from load (Tab, Tab, Tab...)
+
+Tab stops: Skip to the game -> Studio -> Cabinet -> Open the first form -> (focus on page body) -> Skip to the game -> Studio -> Cabinet -> Open the first form -> (focus on page body) -> Skip to the game -> Studio -> Cabinet -> Open the first form -> (focus on page body) -> Skip to the game ...
+The walk CYCLES every 5 stops from a cold load: only these are reachable by keyboard before any tap.
+
+## State 0  (reached by: cold load)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status
+- main:
+  - region "Start":
+    - img "A composing room at night. A wall of type cases, a bench with a form of set type, and a hand press under one lamp."
+    - heading "Cliché Hunter v1.1 Lab" [level=1]
+    - paragraph: Six poems came back from the plate room with lines that are not theirs. Pull the plates. Set the real type back.
+    - button "Open the first form"
+```
+
+## State 1  (reached by: step 0: Open the first form)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status
+- main:
+  - region "The form":
+    - paragraph: The Red Wheelbarrow William Carlos Williams, Spring and All, 1923. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Nothing in this poem is decorated. That is the whole poem. A plate will sound like it is trying.
+    - button "so much depends"
+    - button "upon"
+    - button "a red wheel"
+    - button "barrow"
+    - button "shining like a diamond"
+    - button "water"
+    - button "beside the white"
+    - button "chickens"
+    - button "Pull nothing, take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 2  (reached by: step 1: so much depends)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: so much depends"
+- main:
+  - region "The form":
+    - paragraph: The Red Wheelbarrow William Carlos Williams, Spring and All, 1923. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Nothing in this poem is decorated. That is the whole poem. A plate will sound like it is trying.
+    - button "so much depends" [pressed]
+    - button "upon"
+    - button "a red wheel"
+    - button "barrow"
+    - button "shining like a diamond"
+    - button "water"
+    - button "beside the white"
+    - button "chickens"
+    - button "Pull 1 line"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 3  (reached by: step 2: upon)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: upon"
+- main:
+  - region "The form":
+    - paragraph: The Red Wheelbarrow William Carlos Williams, Spring and All, 1923. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Nothing in this poem is decorated. That is the whole poem. A plate will sound like it is trying.
+    - button "so much depends" [pressed]
+    - button "upon" [pressed]
+    - button "a red wheel"
+    - button "barrow"
+    - button "shining like a diamond"
+    - button "water"
+    - button "beside the white"
+    - button "chickens"
+    - button "Pull 2 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 4  (reached by: step 3: a red wheel)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: a red wheel"
+- main:
+  - region "The form":
+    - paragraph: The Red Wheelbarrow William Carlos Williams, Spring and All, 1923. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Nothing in this poem is decorated. That is the whole poem. A plate will sound like it is trying.
+    - button "so much depends" [pressed]
+    - button "upon" [pressed]
+    - button "a red wheel" [pressed]
+    - button "barrow"
+    - button "shining like a diamond"
+    - button "water"
+    - button "beside the white"
+    - button "chickens"
+    - button "Pull 3 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 5  (reached by: step 4: barrow)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: barrow"
+- main:
+  - region "The form":
+    - paragraph: The Red Wheelbarrow William Carlos Williams, Spring and All, 1923. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Nothing in this poem is decorated. That is the whole poem. A plate will sound like it is trying.
+    - button "so much depends" [pressed]
+    - button "upon" [pressed]
+    - button "a red wheel" [pressed]
+    - button "barrow" [pressed]
+    - button "shining like a diamond"
+    - button "water"
+    - button "beside the white"
+    - button "chickens"
+    - button "Pull 4 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 6  (reached by: step 5: shining like a diamond)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: shining like a diamond"
+- main:
+  - region "The form":
+    - paragraph: The Red Wheelbarrow William Carlos Williams, Spring and All, 1923. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Nothing in this poem is decorated. That is the whole poem. A plate will sound like it is trying.
+    - button "so much depends" [pressed]
+    - button "upon" [pressed]
+    - button "a red wheel" [pressed]
+    - button "barrow" [pressed]
+    - button "shining like a diamond" [pressed]
+    - button "water"
+    - button "beside the white"
+    - button "chickens"
+    - button "Pull 5 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 7  (reached by: step 6: water)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: water"
+- main:
+  - region "The form":
+    - paragraph: The Red Wheelbarrow William Carlos Williams, Spring and All, 1923. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Nothing in this poem is decorated. That is the whole poem. A plate will sound like it is trying.
+    - button "so much depends" [pressed]
+    - button "upon" [pressed]
+    - button "a red wheel" [pressed]
+    - button "barrow" [pressed]
+    - button "shining like a diamond" [pressed]
+    - button "water" [pressed]
+    - button "beside the white"
+    - button "chickens"
+    - button "Pull 6 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 8  (reached by: step 7: beside the white)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: beside the white"
+- main:
+  - region "The form":
+    - paragraph: The Red Wheelbarrow William Carlos Williams, Spring and All, 1923. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Nothing in this poem is decorated. That is the whole poem. A plate will sound like it is trying.
+    - button "so much depends" [pressed]
+    - button "upon" [pressed]
+    - button "a red wheel" [pressed]
+    - button "barrow" [pressed]
+    - button "shining like a diamond" [pressed]
+    - button "water" [pressed]
+    - button "beside the white" [pressed]
+    - button "chickens"
+    - button "Pull 7 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 9  (reached by: step 8: chickens)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: chickens"
+- main:
+  - region "The form":
+    - paragraph: The Red Wheelbarrow William Carlos Williams, Spring and All, 1923. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Nothing in this poem is decorated. That is the whole poem. A plate will sound like it is trying.
+    - button "so much depends" [pressed]
+    - button "upon" [pressed]
+    - button "a red wheel" [pressed]
+    - button "barrow" [pressed]
+    - button "shining like a diamond" [pressed]
+    - button "water" [pressed]
+    - button "beside the white" [pressed]
+    - button "chickens" [pressed]
+    - button "Pull 8 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 10  (reached by: step 9: Pull 8 lines)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: chickens"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "so much depends"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: upon"
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - button "upon"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: a red wheel"
+    - button "when all is said and done"
+    - button "a red wheel"
+    - button "in the still of the night"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: barrow"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "barrow"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: shining like a diamond"
+    - button "glazed with rain"
+    - button "washed by the rain"
+    - button "sparkling in the sun"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: water"
+    - button "water"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: beside the white"
+    - button "in the still of the night"
+    - button "beside the white"
+    - button "when all is said and done"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: chickens"
+    - button "and time will heal it all in the end"
+    - button "chickens"
+    - button "against all odds, come what may"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here
+```
+
+## State 11  (reached by: step 10: and time will heal it all in the end)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: and time will heal it all in the end"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "so much depends"
+    - button "and time will heal it all in the end" [pressed]
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: upon"
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - button "upon"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: a red wheel"
+    - button "when all is said and done"
+    - button "a red wheel"
+    - button "in the still of the night"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: barrow"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "barrow"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: shining like a diamond"
+    - button "glazed with rain"
+    - button "washed by the rain"
+    - button "sparkling in the sun"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: water"
+    - button "water"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: beside the white"
+    - button "in the still of the night"
+    - button "beside the white"
+    - button "when all is said and done"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: chickens"
+    - button "and time will heal it all in the end"
+    - button "chickens"
+    - button "against all odds, come what may"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published betw
+```
+
+## State 12  (reached by: step 11: against all odds, come what may)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: against all odds, come what may"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "so much depends"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may" [pressed]
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: upon"
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - button "upon"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: a red wheel"
+    - button "when all is said and done"
+    - button "a red wheel"
+    - button "in the still of the night"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: barrow"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "barrow"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: shining like a diamond"
+    - button "glazed with rain"
+    - button "washed by the rain"
+    - button "sparkling in the sun"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: water"
+    - button "water"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: beside the white"
+    - button "in the still of the night"
+    - button "beside the white"
+    - button "when all is said and done"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: chickens"
+    - button "and time will heal it all in the end"
+    - button "chickens"
+    - button "against all odds, come what may"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1
+```
+
+## State 13  (reached by: step 12: as sure as the sun will rise again)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: as sure as the sun will rise again"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "so much depends"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may" [pressed]
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: upon"
+    - button "as sure as the sun will rise again" [pressed]
+    - button "a heart as good as gold"
+    - button "upon"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: a red wheel"
+    - button "when all is said and done"
+    - button "a red wheel"
+    - button "in the still of the night"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: barrow"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "barrow"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: shining like a diamond"
+    - button "glazed with rain"
+    - button "washed by the rain"
+    - button "sparkling in the sun"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: water"
+    - button "water"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: beside the white"
+    - button "in the still of the night"
+    - button "beside the white"
+    - button "when all is said and done"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: chickens"
+    - button "and time will heal it all in the end"
+    - button "chickens"
+    - button "against all odds, come what may"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, publis
+```
+
+## State 14  (reached by: step 13: a heart as good as gold)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: a heart as good as gold"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "so much depends"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may" [pressed]
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: upon"
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold" [pressed]
+    - button "upon"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: a red wheel"
+    - button "when all is said and done"
+    - button "a red wheel"
+    - button "in the still of the night"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: barrow"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "barrow"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: shining like a diamond"
+    - button "glazed with rain"
+    - button "washed by the rain"
+    - button "sparkling in the sun"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: water"
+    - button "water"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: beside the white"
+    - button "in the still of the night"
+    - button "beside the white"
+    - button "when all is said and done"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: chickens"
+    - button "and time will heal it all in the end"
+    - button "chickens"
+    - button "against all odds, come what may"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between
+```
+
+## State 15  (reached by: step 15: when all is said and done)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: when all is said and done"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "so much depends"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may" [pressed]
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: upon"
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold" [pressed]
+    - button "upon"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: a red wheel"
+    - button "when all is said and done" [pressed]
+    - button "a red wheel"
+    - button "in the still of the night"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: barrow"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "barrow"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: shining like a diamond"
+    - button "glazed with rain"
+    - button "washed by the rain"
+    - button "sparkling in the sun"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: water"
+    - button "water"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: beside the white"
+    - button "in the still of the night"
+    - button "beside the white"
+    - button "when all is said and done"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: chickens"
+    - button "and time will heal it all in the end"
+    - button "chickens"
+    - button "against all odds, come what may"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, publi
+```
+
+## State 16  (reached by: step 16: in the still of the night)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: in the still of the night"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "so much depends"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may" [pressed]
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: upon"
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold" [pressed]
+    - button "upon"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: a red wheel"
+    - button "when all is said and done"
+    - button "a red wheel"
+    - button "in the still of the night" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: barrow"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "barrow"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: shining like a diamond"
+    - button "glazed with rain"
+    - button "washed by the rain"
+    - button "sparkling in the sun"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: water"
+    - button "water"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: beside the white"
+    - button "in the still of the night"
+    - button "beside the white"
+    - button "when all is said and done"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: chickens"
+    - button "and time will heal it all in the end"
+    - button "chickens"
+    - button "against all odds, come what may"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, publi
+```
+
+## State 17  (reached by: step 17: glazed with rain)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: glazed with rain"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "so much depends"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may" [pressed]
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: upon"
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold" [pressed]
+    - button "upon"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: a red wheel"
+    - button "when all is said and done"
+    - button "a red wheel"
+    - button "in the still of the night" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: barrow"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "barrow"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: shining like a diamond"
+    - button "glazed with rain" [pressed]
+    - button "washed by the rain"
+    - button "sparkling in the sun"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: water"
+    - button "water"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: beside the white"
+    - button "in the still of the night"
+    - button "beside the white"
+    - button "when all is said and done"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: chickens"
+    - button "and time will heal it all in the end"
+    - button "chickens"
+    - button "against all odds, come what may"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, publ
+```
+
+## State 18  (reached by: step 18: washed by the rain)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: washed by the rain"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "so much depends"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may" [pressed]
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: upon"
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold" [pressed]
+    - button "upon"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: a red wheel"
+    - button "when all is said and done"
+    - button "a red wheel"
+    - button "in the still of the night" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: barrow"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "barrow"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: shining like a diamond"
+    - button "glazed with rain"
+    - button "washed by the rain" [pressed]
+    - button "sparkling in the sun"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: water"
+    - button "water"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: beside the white"
+    - button "in the still of the night"
+    - button "beside the white"
+    - button "when all is said and done"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: chickens"
+    - button "and time will heal it all in the end"
+    - button "chickens"
+    - button "against all odds, come what may"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, pu
+```
+
+## State 19  (reached by: step 19: sparkling in the sun)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: sparkling in the sun"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "so much depends"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may" [pressed]
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: upon"
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold" [pressed]
+    - button "upon"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: a red wheel"
+    - button "when all is said and done"
+    - button "a red wheel"
+    - button "in the still of the night" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: barrow"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "barrow"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: shining like a diamond"
+    - button "glazed with rain"
+    - button "washed by the rain"
+    - button "sparkling in the sun" [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: water"
+    - button "water"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: beside the white"
+    - button "in the still of the night"
+    - button "beside the white"
+    - button "when all is said and done"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: chickens"
+    - button "and time will heal it all in the end"
+    - button "chickens"
+    - button "against all odds, come what may"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, 
+```
+
+## State 20  (reached by: step 20: Take the impression)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: The impression is printed. 1 of 1 plates found.
+- main:
+  - region "The impression":
+    - heading "The impression" [level=2]
+    - paragraph: Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied.
+    - paragraph: against all odds, come what may
+    - paragraph: "This line was never a plate. You pulled Williams out and set a plate in: so much depends"
+    - paragraph: a heart as good as gold
+    - paragraph: "This line was never a plate. You pulled Williams out and set a plate in: upon"
+    - paragraph: in the still of the night
+    - paragraph: "This line was never a plate. You pulled Williams out and set a plate in: a red wheel"
+    - paragraph
+    - paragraph: You pulled this one and set nothing back. The channel printed empty.
+    - paragraph: sparkling in the sun
+    - paragraph: "You found the plate and set another plate in its place. Williams wrote: glazed with rain"
+    - paragraph
+    - paragraph: You pulled this one and set nothing back. The channel printed empty.
+    - paragraph
+    - paragraph: You pulled this one and set nothing back. The channel printed empty.
+    - paragraph
+    - paragraph: You pulled this one and set nothing back. The channel printed empty.
+    - text: 1 of 1 plates found 0 printed anyway 7 of the poet’s lines disturbed
+    - heading "In the drawer (1)" [level=3]
+    - text: shining like a diamond
+    - button "Next form"
+    - button "Set this one again"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 21  (reached by: step 21: Next form)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: The impression is printed. 1 of 1 plates found.
+- main:
+  - region "The form":
+    - paragraph: Fog Carl Sandburg, Chicago Poems, 1916. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: One animal, held for six lines. Watch for a line that lets go of it.
+    - button "The fog comes"
+    - button "on little cat feet."
+    - button "It sits there, large as life,"
+    - button "over harbor and city"
+    - button "as quiet as a mouse"
+    - button "and then moves on."
+    - button "Pull nothing, take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 22  (reached by: step 22: The fog comes)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: The fog comes"
+- main:
+  - region "The form":
+    - paragraph: Fog Carl Sandburg, Chicago Poems, 1916. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: One animal, held for six lines. Watch for a line that lets go of it.
+    - button "The fog comes" [pressed]
+    - button "on little cat feet."
+    - button "It sits there, large as life,"
+    - button "over harbor and city"
+    - button "as quiet as a mouse"
+    - button "and then moves on."
+    - button "Pull 1 line"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 23  (reached by: step 23: on little cat feet.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: on little cat feet."
+- main:
+  - region "The form":
+    - paragraph: Fog Carl Sandburg, Chicago Poems, 1916. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: One animal, held for six lines. Watch for a line that lets go of it.
+    - button "The fog comes" [pressed]
+    - button "on little cat feet." [pressed]
+    - button "It sits there, large as life,"
+    - button "over harbor and city"
+    - button "as quiet as a mouse"
+    - button "and then moves on."
+    - button "Pull 2 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 24  (reached by: step 24: It sits there, large as life,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: It sits there, large as life,"
+- main:
+  - region "The form":
+    - paragraph: Fog Carl Sandburg, Chicago Poems, 1916. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: One animal, held for six lines. Watch for a line that lets go of it.
+    - button "The fog comes" [pressed]
+    - button "on little cat feet." [pressed]
+    - button "It sits there, large as life," [pressed]
+    - button "over harbor and city"
+    - button "as quiet as a mouse"
+    - button "and then moves on."
+    - button "Pull 3 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 25  (reached by: step 25: over harbor and city)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: over harbor and city"
+- main:
+  - region "The form":
+    - paragraph: Fog Carl Sandburg, Chicago Poems, 1916. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: One animal, held for six lines. Watch for a line that lets go of it.
+    - button "The fog comes" [pressed]
+    - button "on little cat feet." [pressed]
+    - button "It sits there, large as life," [pressed]
+    - button "over harbor and city" [pressed]
+    - button "as quiet as a mouse"
+    - button "and then moves on."
+    - button "Pull 4 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 26  (reached by: step 26: as quiet as a mouse)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: as quiet as a mouse"
+- main:
+  - region "The form":
+    - paragraph: Fog Carl Sandburg, Chicago Poems, 1916. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: One animal, held for six lines. Watch for a line that lets go of it.
+    - button "The fog comes" [pressed]
+    - button "on little cat feet." [pressed]
+    - button "It sits there, large as life," [pressed]
+    - button "over harbor and city" [pressed]
+    - button "as quiet as a mouse" [pressed]
+    - button "and then moves on."
+    - button "Pull 5 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 27  (reached by: step 27: and then moves on.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: and then moves on."
+- main:
+  - region "The form":
+    - paragraph: Fog Carl Sandburg, Chicago Poems, 1916. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: One animal, held for six lines. Watch for a line that lets go of it.
+    - button "The fog comes" [pressed]
+    - button "on little cat feet." [pressed]
+    - button "It sits there, large as life," [pressed]
+    - button "over harbor and city" [pressed]
+    - button "as quiet as a mouse" [pressed]
+    - button "and then moves on." [pressed]
+    - button "Pull 6 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 28  (reached by: step 28: Pull 6 lines)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: and then moves on."
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world"
+    - button "still as a statue"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 29  (reached by: step 29: It sits as still as death)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: It sits as still as death"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death" [pressed]
+    - button "It sits looking"
+    - button "It sits and bides its time"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world"
+    - button "still as a statue"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url:
+```
+
+## State 30  (reached by: step 30: It sits looking)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: It sits looking"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking" [pressed]
+    - button "It sits and bides its time"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world"
+    - button "still as a statue"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.htm
+```
+
+## State 31  (reached by: step 31: It sits and bides its time)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: It sits and bides its time"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world"
+    - button "still as a statue"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url
+```
+
+## State 32  (reached by: step 32: on silent haunches)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: on silent haunches"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches" [pressed]
+    - button "without a care in the world"
+    - button "still as a statue"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /u
+```
+
+## State 33  (reached by: step 33: without a care in the world)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: without a care in the world"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world" [pressed]
+    - button "still as a statue"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+```
+
+## State 34  (reached by: step 34: still as a statue)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: still as a statue"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world"
+    - button "still as a statue" [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /ur
+```
+
+## State 35  (reached by: step 35: over harbor and city)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: over harbor and city"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city" [pressed]
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world"
+    - button "still as a statue" [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Hom
+```
+
+## State 36  (reached by: step 36: when all is said and done)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: when all is said and done"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done" [pressed]
+    - button "in the still of the night"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world"
+    - button "still as a statue" [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link
+```
+
+## State 37  (reached by: step 37: in the still of the night)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: in the still of the night"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world"
+    - button "still as a statue" [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link
+```
+
+## State 38  (reached by: step 38: on silent haunches)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: on silent haunches"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches" [pressed]
+    - button "without a care in the world"
+    - button "still as a statue"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home"
+```
+
+## State 39  (reached by: step 39: without a care in the world)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: without a care in the world"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world" [pressed]
+    - button "still as a statue"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - li
+```
+
+## State 40  (reached by: step 41: against all odds, come what may)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: against all odds, come what may"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world"
+    - button "still as a statue" [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may" [pressed]
+    - button "and then moves on."
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arca
+```
+
+## State 41  (reached by: step 42: and then moves on.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: and then moves on."
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world"
+    - button "still as a statue" [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on." [pressed]
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - l
+```
+
+## State 42  (reached by: step 43: and time will heal it all in the end)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: and then moves on."
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "The fog comes"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "on little cat feet."
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits looking"
+    - button "It sits and bides its time" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "over harbor and city"
+    - button "when all is said and done"
+    - button "in the still of the night" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "on silent haunches"
+    - button "without a care in the world"
+    - button "still as a statue" [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and then moves on." [pressed]
+    - button "and time will heal it all in the end"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - l
+```
+
+## State 43  (reached by: step 44: Take the impression)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: The impression is printed. 2 of 2 plates found.
+- main:
+  - region "The impression":
+    - heading "The impression" [level=2]
+    - paragraph: Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied.
+    - paragraph
+    - paragraph: You pulled this one and set nothing back. The channel printed empty.
+    - paragraph
+    - paragraph: You pulled this one and set nothing back. The channel printed empty.
+    - paragraph: It sits and bides its time
+    - paragraph: "You found the plate and set another plate in its place. Sandburg wrote: It sits looking"
+    - paragraph: in the still of the night
+    - paragraph: "This line was never a plate. You pulled Sandburg out and set a plate in: over harbor and city"
+    - paragraph: still as a statue
+    - paragraph: "You found the plate and set another plate in its place. Sandburg wrote: on silent haunches"
+    - paragraph: and then moves on.
+    - paragraph: You pulled the poet’s own line and set it straight back. No harm done.
+    - text: 2 of 2 plates found 0 printed anyway 3 of the poet’s lines disturbed
+    - heading "In the drawer (3)" [level=3]
+    - text: shining like a diamond It sits there, large as life, as quiet as a mouse
+    - button "Next form"
+    - button "Set this one again"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 44  (reached by: step 47: Next form)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: The impression is printed. 0 of 2 plates found.
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground,"
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night,"
+    - button "And trees decked out in their Sunday white;"
+    - button "Robins will wear their feathery fire,"
+    - button "Whistling their whims on a low fence-wire;"
+    - button "And not one will know of the war, not one"
+    - button "Will care at last when it is done."
+    - button "Not one would mind, neither bird nor tree,"
+    - button "If mankind perished utterly;"
+    - button "And Spring herself, when she woke at dawn,"
+    - button "Would scarcely know that we were gone."
+    - button "Pull nothing, take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 45  (reached by: step 48: There will come soft rains and the smell of the ground,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: There will come soft rains and the smell of the ground,"
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night,"
+    - button "And trees decked out in their Sunday white;"
+    - button "Robins will wear their feathery fire,"
+    - button "Whistling their whims on a low fence-wire;"
+    - button "And not one will know of the war, not one"
+    - button "Will care at last when it is done."
+    - button "Not one would mind, neither bird nor tree,"
+    - button "If mankind perished utterly;"
+    - button "And Spring herself, when she woke at dawn,"
+    - button "Would scarcely know that we were gone."
+    - button "Pull 1 line"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 46  (reached by: step 49: And frogs in the pools singing at night,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: And frogs in the pools singing at night,"
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "And trees decked out in their Sunday white;"
+    - button "Robins will wear their feathery fire,"
+    - button "Whistling their whims on a low fence-wire;"
+    - button "And not one will know of the war, not one"
+    - button "Will care at last when it is done."
+    - button "Not one would mind, neither bird nor tree,"
+    - button "If mankind perished utterly;"
+    - button "And Spring herself, when she woke at dawn,"
+    - button "Would scarcely know that we were gone."
+    - button "Pull 2 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 47  (reached by: step 50: And trees decked out in their Sunday white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: And trees decked out in their Sunday white;"
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "And trees decked out in their Sunday white;" [pressed]
+    - button "Robins will wear their feathery fire,"
+    - button "Whistling their whims on a low fence-wire;"
+    - button "And not one will know of the war, not one"
+    - button "Will care at last when it is done."
+    - button "Not one would mind, neither bird nor tree,"
+    - button "If mankind perished utterly;"
+    - button "And Spring herself, when she woke at dawn,"
+    - button "Would scarcely know that we were gone."
+    - button "Pull 3 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 48  (reached by: step 51: Robins will wear their feathery fire,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: Robins will wear their feathery fire,"
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "And trees decked out in their Sunday white;" [pressed]
+    - button "Robins will wear their feathery fire," [pressed]
+    - button "Whistling their whims on a low fence-wire;"
+    - button "And not one will know of the war, not one"
+    - button "Will care at last when it is done."
+    - button "Not one would mind, neither bird nor tree,"
+    - button "If mankind perished utterly;"
+    - button "And Spring herself, when she woke at dawn,"
+    - button "Would scarcely know that we were gone."
+    - button "Pull 4 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 49  (reached by: step 52: Whistling their whims on a low fence-wire;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: Whistling their whims on a low fence-wire;"
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "And trees decked out in their Sunday white;" [pressed]
+    - button "Robins will wear their feathery fire," [pressed]
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - button "And not one will know of the war, not one"
+    - button "Will care at last when it is done."
+    - button "Not one would mind, neither bird nor tree,"
+    - button "If mankind perished utterly;"
+    - button "And Spring herself, when she woke at dawn,"
+    - button "Would scarcely know that we were gone."
+    - button "Pull 5 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 50  (reached by: step 53: And not one will know of the war, not one)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: And not one will know of the war, not one"
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "And trees decked out in their Sunday white;" [pressed]
+    - button "Robins will wear their feathery fire," [pressed]
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - button "And not one will know of the war, not one" [pressed]
+    - button "Will care at last when it is done."
+    - button "Not one would mind, neither bird nor tree,"
+    - button "If mankind perished utterly;"
+    - button "And Spring herself, when she woke at dawn,"
+    - button "Would scarcely know that we were gone."
+    - button "Pull 6 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 51  (reached by: step 54: Will care at last when it is done.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: Will care at last when it is done."
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "And trees decked out in their Sunday white;" [pressed]
+    - button "Robins will wear their feathery fire," [pressed]
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - button "And not one will know of the war, not one" [pressed]
+    - button "Will care at last when it is done." [pressed]
+    - button "Not one would mind, neither bird nor tree,"
+    - button "If mankind perished utterly;"
+    - button "And Spring herself, when she woke at dawn,"
+    - button "Would scarcely know that we were gone."
+    - button "Pull 7 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 52  (reached by: step 55: Not one would mind, neither bird nor tree,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: Not one would mind, neither bird nor tree,"
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "And trees decked out in their Sunday white;" [pressed]
+    - button "Robins will wear their feathery fire," [pressed]
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - button "And not one will know of the war, not one" [pressed]
+    - button "Will care at last when it is done." [pressed]
+    - button "Not one would mind, neither bird nor tree," [pressed]
+    - button "If mankind perished utterly;"
+    - button "And Spring herself, when she woke at dawn,"
+    - button "Would scarcely know that we were gone."
+    - button "Pull 8 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 53  (reached by: step 56: If mankind perished utterly;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: If mankind perished utterly;"
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "And trees decked out in their Sunday white;" [pressed]
+    - button "Robins will wear their feathery fire," [pressed]
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - button "And not one will know of the war, not one" [pressed]
+    - button "Will care at last when it is done." [pressed]
+    - button "Not one would mind, neither bird nor tree," [pressed]
+    - button "If mankind perished utterly;" [pressed]
+    - button "And Spring herself, when she woke at dawn,"
+    - button "Would scarcely know that we were gone."
+    - button "Pull 9 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 54  (reached by: step 57: And Spring herself, when she woke at dawn,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: And Spring herself, when she woke at dawn,"
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "And trees decked out in their Sunday white;" [pressed]
+    - button "Robins will wear their feathery fire," [pressed]
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - button "And not one will know of the war, not one" [pressed]
+    - button "Will care at last when it is done." [pressed]
+    - button "Not one would mind, neither bird nor tree," [pressed]
+    - button "If mankind perished utterly;" [pressed]
+    - button "And Spring herself, when she woke at dawn," [pressed]
+    - button "Would scarcely know that we were gone."
+    - button "Pull 10 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 55  (reached by: step 58: Would scarcely know that we were gone.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: Would scarcely know that we were gone."
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "And trees decked out in their Sunday white;" [pressed]
+    - button "Robins will wear their feathery fire," [pressed]
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - button "And not one will know of the war, not one" [pressed]
+    - button "Will care at last when it is done." [pressed]
+    - button "Not one would mind, neither bird nor tree," [pressed]
+    - button "If mankind perished utterly;" [pressed]
+    - button "And Spring herself, when she woke at dawn," [pressed]
+    - button "Would scarcely know that we were gone." [pressed]
+    - button "Pull 11 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 56  (reached by: step 59: Pull 11 lines)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: Would scarcely know that we were gone."
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground,"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: Will care at last when 
+```
+
+## State 57  (reached by: step 60: And blossoms pure as the driven white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And blossoms pure as the driven white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground,"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;" [pressed]
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: Will care at las
+```
+
+## State 58  (reached by: step 61: And wild plum trees in tremulous white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And wild plum trees in tremulous white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground,"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;" [pressed]
+    - button "And trees all dressed in their purest white;"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: Will care at la
+```
+
+## State 59  (reached by: step 62: And trees all dressed in their purest white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And trees all dressed in their purest white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground,"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: Will care 
+```
+
+## State 60  (reached by: step 63: a heart as good as gold)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: a heart as good as gold"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground,"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold" [pressed]
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: Will care at last whe
+```
+
+## State 61  (reached by: step 64: And frogs in the pools singing at night,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And frogs in the pools singing at night,"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground,"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: Will
+```
+
+## State 62  (reached by: step 65: as sure as the sun will rise again)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: as sure as the sun will rise again"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground,"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: Will care 
+```
+
+## State 63  (reached by: step 66: And blossoms pure as the driven white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And blossoms pure as the driven white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground,"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;" [pressed]
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: Will c
+```
+
+## State 64  (reached by: step 67: And wild plum trees in tremulous white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And wild plum trees in tremulous white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground,"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;" [pressed]
+    - button "And trees all dressed in their purest white;"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: Will 
+```
+
+## State 65  (reached by: step 69: There will come soft rains and the smell of the ground,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: There will come soft rains and the smell of the ground,"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one"
+    - heading "Empty channel, line 8" [level=3]
+    - par
+```
+
+## State 66  (reached by: step 70: Robins will wear their feathery fire,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: Robins will wear their feathery fire,"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: 
+```
+
+## State 67  (reached by: step 71: Whistling their whims on a low fence-wire;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: Whistling their whims on a low fence-wire;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one"
+    - heading "Empty channel, line 8" [level=3]
+  
+```
+
+## State 68  (reached by: step 72: And not one will know of the war, not one)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And not one will know of the war, not one"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [le
+```
+
+## State 69  (reached by: step 73: Will care at last when it is done.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: Will care at last when it is done."
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [level=3]
+
+```
+
+## State 70  (reached by: step 74: Not one would mind, neither bird nor tree,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: Not one would mind, neither bird nor tree,"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [l
+```
+
+## State 71  (reached by: step 75: If mankind perished utterly;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: If mankind perished utterly;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [level=3]
+    - 
+```
+
+## State 72  (reached by: step 76: And Spring herself, when she woke at dawn,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And Spring herself, when she woke at dawn,"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [l
+```
+
+## State 73  (reached by: step 77: Would scarcely know that we were gone.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: Would scarcely know that we were gone."
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [level
+```
+
+## State 74  (reached by: step 79: as sure as the sun will rise again)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: as sure as the sun will rise again"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [level=3]
+
+```
+
+## State 75  (reached by: step 80: in the still of the night)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: in the still of the night"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [level=3]
+    - par
+```
+
+## State 76  (reached by: step 81: when all is said and done)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: when all is said and done"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [level=3]
+    - par
+```
+
+## State 77  (reached by: step 84: against all odds, come what may)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: against all odds, come what may"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [level=3]
+   
+```
+
+## State 78  (reached by: step 85: There will come soft rains and the smell of the ground,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: There will come soft rains and the smell of the ground,"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channe
+```
+
+## State 79  (reached by: step 86: a heart as good as gold)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: a heart as good as gold"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold" [pressed]
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [level=3]
+    - parag
+```
+
+## State 80  (reached by: step 87: And frogs in the pools singing at night,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And frogs in the pools singing at night,"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [lev
+```
+
+## State 81  (reached by: step 88: And blossoms pure as the driven white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And blossoms pure as the driven white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;" [pressed]
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [level
+```
+
+## State 82  (reached by: step 89: And wild plum trees in tremulous white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And wild plum trees in tremulous white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;" [pressed]
+    - button "And trees all dressed in their purest white;"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [leve
+```
+
+## State 83  (reached by: step 90: And trees all dressed in their purest white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And trees all dressed in their purest white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" 
+```
+
+## State 84  (reached by: step 91: Robins will wear their feathery fire,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: Robins will wear their feathery fire,"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [level=
+```
+
+## State 85  (reached by: step 93: And not one will know of the war, not one)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And not one will know of the war, not one"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [le
+```
+
+## State 86  (reached by: step 95: Not one would mind, neither bird nor tree,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: Not one would mind, neither bird nor tree,"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "There will come soft rains and the smell of the ground," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "a heart as good as gold"
+    - button "And frogs in the pools singing at night," [pressed]
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "in the still of the night"
+    - button "when all is said and done"
+    - button "Robins will wear their feathery fire," [pressed]
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "Whistling their whims on a low fence-wire;" [pressed]
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "And not one will know of the war, not one" [pressed]
+    - heading "Empty channel, line 8" [l
+```
+
+## State 87  (reached by: step 96: Take the impression)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: The impression is printed. 1 of 2 plates found.
+- main:
+  - region "The impression":
+    - heading "The impression" [level=2]
+    - paragraph: Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied.
+    - paragraph: There will come soft rains and the smell of the ground,
+    - paragraph: You pulled the poet’s own line and set it straight back. No harm done.
+    - paragraph: And songbirds singing their beautiful sound;
+    - paragraph: "This one is a plate and it printed. It could have gone in any poem, which is what a plate is. The line here is: And swallows circling with their shimmering sound;"
+    - paragraph: And frogs in the pools singing at night,
+    - paragraph: You pulled the poet’s own line and set it straight back. No harm done.
+    - paragraph: And trees all dressed in their purest white;
+    - paragraph: "You found the plate and set another plate in its place. Teasdale wrote: And wild plum trees in tremulous white;"
+    - paragraph: Robins will wear their feathery fire,
+    - paragraph: You pulled the poet’s own line and set it straight back. No harm done.
+    - paragraph: Whistling their whims on a low fence-wire;
+    - paragraph: You pulled the poet’s own line and set it straight back. No harm done.
+    - paragraph: And not one will know of the war, not one
+    - paragraph: You pulled the poet’s own line and set it straight back. No harm done.
+    - paragraph: Will care at last when it is done.
+    - paragraph: You pulled the poet’s own line and set it straight back. No harm done.
+    - paragraph: Not one would mind, neither bird nor tree,
+    - paragraph: You pulled the poet’s own line and set it straight back. No harm done.
+    - paragraph: as sure as the sun will rise again
+    - paragraph: "This line was never a plate. You pulled Teasdale out and set a plate in: If mankind perished utterly;"
+    - paragraph: And Spring herself, when she woke at dawn,
+    - paragraph: You pulled the poet’s own line and set it straight back.
+```
+
+## State 88  (reached by: step 98: And trees decked out in their Sunday white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: And trees decked out in their Sunday white;"
+- main:
+  - region "The form":
+    - paragraph: There Will Come Soft Rains Sara Teasdale, Flame and Shadow, 1920. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here.
+    - button "There will come soft rains and the smell of the ground,"
+    - button "And songbirds singing their beautiful sound;"
+    - button "And frogs in the pools singing at night,"
+    - button "And trees decked out in their Sunday white;" [pressed]
+    - button "Robins will wear their feathery fire,"
+    - button "Whistling their whims on a low fence-wire;"
+    - button "And not one will know of the war, not one"
+    - button "Will care at last when it is done."
+    - button "Not one would mind, neither bird nor tree,"
+    - button "If mankind perished utterly;"
+    - button "And Spring herself, when she woke at dawn,"
+    - button "Would scarcely know that we were gone."
+    - button "Pull 1 line"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 89  (reached by: step 99: Pull 1 line)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: And trees decked out in their Sunday white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And trees all dressed in their purest white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 90  (reached by: step 100: And blossoms pure as the driven white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And blossoms pure as the driven white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;" [pressed]
+    - button "And trees all dressed in their purest white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 91  (reached by: step 101: And trees all dressed in their purest white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And trees all dressed in their purest white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - button "And wild plum trees in tremulous white;"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 92  (reached by: step 102: And wild plum trees in tremulous white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And wild plum trees in tremulous white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And trees all dressed in their purest white;"
+    - button "And wild plum trees in tremulous white;" [pressed]
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 93  (reached by: step 104: Next form)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: The impression is printed. 1 of 2 plates found.
+- main:
+  - region "The form":
+    - paragraph: In the Desert Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up.
+    - button "In the desert"
+    - button "I saw a creature, ugly as sin,"
+    - button "Who, squatting upon the ground,"
+    - button "Held his heart in his hands,"
+    - button "And ate of it."
+    - button "I said, \"Is it good, friend?\""
+    - button "\"It is a bitter pill,\" he answered;"
+    - button "\"But I like it"
+    - button "Because it is bitter,"
+    - button "And because it is my heart.\""
+    - button "Pull nothing, take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 94  (reached by: step 105: In the desert)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: In the desert"
+- main:
+  - region "The form":
+    - paragraph: In the Desert Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up.
+    - button "In the desert" [pressed]
+    - button "I saw a creature, ugly as sin,"
+    - button "Who, squatting upon the ground,"
+    - button "Held his heart in his hands,"
+    - button "And ate of it."
+    - button "I said, \"Is it good, friend?\""
+    - button "\"It is a bitter pill,\" he answered;"
+    - button "\"But I like it"
+    - button "Because it is bitter,"
+    - button "And because it is my heart.\""
+    - button "Pull 1 line"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 95  (reached by: step 106: I saw a creature, ugly as sin,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: I saw a creature, ugly as sin,"
+- main:
+  - region "The form":
+    - paragraph: In the Desert Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up.
+    - button "In the desert" [pressed]
+    - button "I saw a creature, ugly as sin," [pressed]
+    - button "Who, squatting upon the ground,"
+    - button "Held his heart in his hands,"
+    - button "And ate of it."
+    - button "I said, \"Is it good, friend?\""
+    - button "\"It is a bitter pill,\" he answered;"
+    - button "\"But I like it"
+    - button "Because it is bitter,"
+    - button "And because it is my heart.\""
+    - button "Pull 2 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 96  (reached by: step 107: Who, squatting upon the ground,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: Who, squatting upon the ground,"
+- main:
+  - region "The form":
+    - paragraph: In the Desert Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up.
+    - button "In the desert" [pressed]
+    - button "I saw a creature, ugly as sin," [pressed]
+    - button "Who, squatting upon the ground," [pressed]
+    - button "Held his heart in his hands,"
+    - button "And ate of it."
+    - button "I said, \"Is it good, friend?\""
+    - button "\"It is a bitter pill,\" he answered;"
+    - button "\"But I like it"
+    - button "Because it is bitter,"
+    - button "And because it is my heart.\""
+    - button "Pull 3 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 97  (reached by: step 108: Held his heart in his hands,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: Held his heart in his hands,"
+- main:
+  - region "The form":
+    - paragraph: In the Desert Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up.
+    - button "In the desert" [pressed]
+    - button "I saw a creature, ugly as sin," [pressed]
+    - button "Who, squatting upon the ground," [pressed]
+    - button "Held his heart in his hands," [pressed]
+    - button "And ate of it."
+    - button "I said, \"Is it good, friend?\""
+    - button "\"It is a bitter pill,\" he answered;"
+    - button "\"But I like it"
+    - button "Because it is bitter,"
+    - button "And because it is my heart.\""
+    - button "Pull 4 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 98  (reached by: step 109: And ate of it.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: And ate of it."
+- main:
+  - region "The form":
+    - paragraph: In the Desert Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up.
+    - button "In the desert" [pressed]
+    - button "I saw a creature, ugly as sin," [pressed]
+    - button "Who, squatting upon the ground," [pressed]
+    - button "Held his heart in his hands," [pressed]
+    - button "And ate of it." [pressed]
+    - button "I said, \"Is it good, friend?\""
+    - button "\"It is a bitter pill,\" he answered;"
+    - button "\"But I like it"
+    - button "Because it is bitter,"
+    - button "And because it is my heart.\""
+    - button "Pull 5 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 99  (reached by: step 110: I said, "Is it good, friend?")
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: I said, \"Is it good, friend?\""
+- main:
+  - region "The form":
+    - paragraph: In the Desert Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up.
+    - button "In the desert" [pressed]
+    - button "I saw a creature, ugly as sin," [pressed]
+    - button "Who, squatting upon the ground," [pressed]
+    - button "Held his heart in his hands," [pressed]
+    - button "And ate of it." [pressed]
+    - button "I said, \"Is it good, friend?\"" [pressed]
+    - button "\"It is a bitter pill,\" he answered;"
+    - button "\"But I like it"
+    - button "Because it is bitter,"
+    - button "And because it is my heart.\""
+    - button "Pull 6 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 100  (reached by: step 111: "It is a bitter pill," he answered;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: \"It is a bitter pill,\" he answered;"
+- main:
+  - region "The form":
+    - paragraph: In the Desert Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up.
+    - button "In the desert" [pressed]
+    - button "I saw a creature, ugly as sin," [pressed]
+    - button "Who, squatting upon the ground," [pressed]
+    - button "Held his heart in his hands," [pressed]
+    - button "And ate of it." [pressed]
+    - button "I said, \"Is it good, friend?\"" [pressed]
+    - button "\"It is a bitter pill,\" he answered;" [pressed]
+    - button "\"But I like it"
+    - button "Because it is bitter,"
+    - button "And because it is my heart.\""
+    - button "Pull 7 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 101  (reached by: step 112: "But I like it)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: \"But I like it"
+- main:
+  - region "The form":
+    - paragraph: In the Desert Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up.
+    - button "In the desert" [pressed]
+    - button "I saw a creature, ugly as sin," [pressed]
+    - button "Who, squatting upon the ground," [pressed]
+    - button "Held his heart in his hands," [pressed]
+    - button "And ate of it." [pressed]
+    - button "I said, \"Is it good, friend?\"" [pressed]
+    - button "\"It is a bitter pill,\" he answered;" [pressed]
+    - button "\"But I like it" [pressed]
+    - button "Because it is bitter,"
+    - button "And because it is my heart.\""
+    - button "Pull 8 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 102  (reached by: step 113: Because it is bitter,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: Because it is bitter,"
+- main:
+  - region "The form":
+    - paragraph: In the Desert Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up.
+    - button "In the desert" [pressed]
+    - button "I saw a creature, ugly as sin," [pressed]
+    - button "Who, squatting upon the ground," [pressed]
+    - button "Held his heart in his hands," [pressed]
+    - button "And ate of it." [pressed]
+    - button "I said, \"Is it good, friend?\"" [pressed]
+    - button "\"It is a bitter pill,\" he answered;" [pressed]
+    - button "\"But I like it" [pressed]
+    - button "Because it is bitter," [pressed]
+    - button "And because it is my heart.\""
+    - button "Pull 9 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 103  (reached by: step 114: And because it is my heart.")
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: And because it is my heart.\""
+- main:
+  - region "The form":
+    - paragraph: In the Desert Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain.
+    - heading "Which lines are plates?" [level=2]
+    - paragraph: A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up.
+    - button "In the desert" [pressed]
+    - button "I saw a creature, ugly as sin," [pressed]
+    - button "Who, squatting upon the ground," [pressed]
+    - button "Held his heart in his hands," [pressed]
+    - button "And ate of it." [pressed]
+    - button "I said, \"Is it good, friend?\"" [pressed]
+    - button "\"It is a bitter pill,\" he answered;" [pressed]
+    - button "\"But I like it" [pressed]
+    - button "Because it is bitter," [pressed]
+    - button "And because it is my heart.\"" [pressed]
+    - button "Pull 10 lines"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 104  (reached by: step 115: Pull 10 lines)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Pulled: And because it is my heart.\""
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: In the desert"
+    - button "and time will heal it all in the end"
+    - button "In the desert"
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: I saw a creature, ugly as sin,"
+    - button "I saw a creature, mean as a snake,"
+    - button "I saw a creature, naked, bestial,"
+    - button "I saw a creature, wild and free,"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: Who, squatting upon the ground,"
+    - button "as sure as the sun will rise again"
+    - button "Who, squatting upon the ground,"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: Held his heart in his hands,"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - button "Held his heart in his hands,"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: And ate of it."
+    - button "and time will heal it all in the end"
+    - button "And ate of it."
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: I said, \"Is it good, friend?\""
+    - button "I said, \"Is it good, friend?\""
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: \"It is a bitter pill,\" he answered;"
+    - button "\"It is a taste of my own medicine,\" he answered;"
+    - button "\"It is hard to swallow,\" he answered;"
+    - button "\"It is bitter—bitter,\" he answered;"
+    - heading "Empty channel, line 8" [level=3]
+  
+```
+
+## State 105  (reached by: step 116: I saw a creature, mean as a snake,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: I saw a creature, mean as a snake,"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: In the desert"
+    - button "and time will heal it all in the end"
+    - button "In the desert"
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: I saw a creature, ugly as sin,"
+    - button "I saw a creature, mean as a snake," [pressed]
+    - button "I saw a creature, naked, bestial,"
+    - button "I saw a creature, wild and free,"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: Who, squatting upon the ground,"
+    - button "as sure as the sun will rise again"
+    - button "Who, squatting upon the ground,"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: Held his heart in his hands,"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - button "Held his heart in his hands,"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: And ate of it."
+    - button "and time will heal it all in the end"
+    - button "And ate of it."
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: I said, \"Is it good, friend?\""
+    - button "I said, \"Is it good, friend?\""
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: \"It is a bitter pill,\" he answered;"
+    - button "\"It is a taste of my own medicine,\" he answered;"
+    - button "\"It is hard to swallow,\" he answered;"
+    - button "\"It is bitter—bitter,\" he answered;"
+    - heading "Empty channel, line 8" 
+```
+
+## State 106  (reached by: step 117: I saw a creature, naked, bestial,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: I saw a creature, naked, bestial,"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: In the desert"
+    - button "and time will heal it all in the end"
+    - button "In the desert"
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: I saw a creature, ugly as sin,"
+    - button "I saw a creature, mean as a snake,"
+    - button "I saw a creature, naked, bestial," [pressed]
+    - button "I saw a creature, wild and free,"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: Who, squatting upon the ground,"
+    - button "as sure as the sun will rise again"
+    - button "Who, squatting upon the ground,"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: Held his heart in his hands,"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - button "Held his heart in his hands,"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: And ate of it."
+    - button "and time will heal it all in the end"
+    - button "And ate of it."
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: I said, \"Is it good, friend?\""
+    - button "I said, \"Is it good, friend?\""
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: \"It is a bitter pill,\" he answered;"
+    - button "\"It is a taste of my own medicine,\" he answered;"
+    - button "\"It is hard to swallow,\" he answered;"
+    - button "\"It is bitter—bitter,\" he answered;"
+    - heading "Empty channel, line 8" [
+```
+
+## State 107  (reached by: step 118: I saw a creature, wild and free,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: I saw a creature, wild and free,"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: In the desert"
+    - button "and time will heal it all in the end"
+    - button "In the desert"
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: I saw a creature, ugly as sin,"
+    - button "I saw a creature, mean as a snake,"
+    - button "I saw a creature, naked, bestial,"
+    - button "I saw a creature, wild and free," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: Who, squatting upon the ground,"
+    - button "as sure as the sun will rise again"
+    - button "Who, squatting upon the ground,"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: Held his heart in his hands,"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - button "Held his heart in his hands,"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: And ate of it."
+    - button "and time will heal it all in the end"
+    - button "And ate of it."
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: I said, \"Is it good, friend?\""
+    - button "I said, \"Is it good, friend?\""
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: \"It is a bitter pill,\" he answered;"
+    - button "\"It is a taste of my own medicine,\" he answered;"
+    - button "\"It is hard to swallow,\" he answered;"
+    - button "\"It is bitter—bitter,\" he answered;"
+    - heading "Empty channel, line 8" [l
+```
+
+## State 108  (reached by: step 119: "It is a taste of my own medicine," he answered;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: \"It is a taste of my own medicine,\" he answered;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: In the desert"
+    - button "and time will heal it all in the end"
+    - button "In the desert"
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: I saw a creature, ugly as sin,"
+    - button "I saw a creature, mean as a snake,"
+    - button "I saw a creature, naked, bestial,"
+    - button "I saw a creature, wild and free," [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: Who, squatting upon the ground,"
+    - button "as sure as the sun will rise again"
+    - button "Who, squatting upon the ground,"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: Held his heart in his hands,"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - button "Held his heart in his hands,"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: And ate of it."
+    - button "and time will heal it all in the end"
+    - button "And ate of it."
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: I said, \"Is it good, friend?\""
+    - button "I said, \"Is it good, friend?\""
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: \"It is a bitter pill,\" he answered;"
+    - button "\"It is a taste of my own medicine,\" he answered;" [pressed]
+    - button "\"It is hard to swallow,\" he answered;"
+    - button "\"It is bitter—bitter,\" he answered;"
+    - headin
+```
+
+## Steps: what you pressed, what you heard
+
+- step 0: pressed "Open the first form" -> state 1. Heard: no sound. Announced: nothing announced
+- step 1: pressed "so much depends" -> state 2. Heard: no sound. Announced: Pulled: so much depends
+- step 2: pressed "upon" -> state 3. Heard: no sound. Announced: Pulled: upon
+- step 3: pressed "a red wheel" -> state 4. Heard: no sound. Announced: Pulled: a red wheel
+- step 4: pressed "barrow" -> state 5. Heard: no sound. Announced: Pulled: barrow
+- step 5: pressed "shining like a diamond" -> state 6. Heard: no sound. Announced: Pulled: shining like a diamond
+- step 6: pressed "water" -> state 7. Heard: no sound. Announced: Pulled: water
+- step 7: pressed "beside the white" -> state 8. Heard: no sound. Announced: Pulled: beside the white
+- step 8: pressed "chickens" -> state 9. Heard: no sound. Announced: Pulled: chickens
+- step 9: pressed "Pull 8 lines" -> state 10. Heard: no sound. Announced: nothing announced
+- step 10: pressed "and time will heal it all in the end" -> state 11. Heard: no sound. Announced: Set: and time will heal it all in the end
+- step 11: pressed "against all odds, come what may" -> state 12. Heard: no sound. Announced: Set: against all odds, come what may
+- step 12: pressed "as sure as the sun will rise again" -> state 13. Heard: no sound. Announced: Set: as sure as the sun will rise again
+- step 13: pressed "a heart as good as gold" -> state 14. Heard: no sound. Announced: Set: a heart as good as gold
+- step 14: pressed "Skip to the game" -> state 14. Heard: no sound. Announced: nothing announced
+- step 15: pressed "when all is said and done" -> state 15. Heard: no sound. Announced: Set: when all is said and done
+- step 16: pressed "in the still of the night" -> state 16. Heard: no sound. Announced: Set: in the still of the night
+- step 17: pressed "glazed with rain" -> state 17. Heard: no sound. Announced: Set: glazed with rain
+- step 18: pressed "washed by the rain" -> state 18. Heard: no sound. Announced: Set: washed by the rain
+- step 19: pressed "sparkling in the sun" -> state 19. Heard: no sound. Announced: Set: sparkling in the sun
+- step 20: pressed "Take the impression" -> state 20. Heard: no sound. Announced: The impression is printed. 1 of 1 plates found.
+- step 21: pressed "Next form" -> state 21. Heard: no sound. Announced: nothing announced
+- step 22: pressed "The fog comes" -> state 22. Heard: no sound. Announced: Pulled: The fog comes
+- step 23: pressed "on little cat feet." -> state 23. Heard: no sound. Announced: Pulled: on little cat feet.
+- step 24: pressed "It sits there, large as life," -> state 24. Heard: no sound. Announced: Pulled: It sits there, large as life,
+- step 25: pressed "over harbor and city" -> state 25. Heard: no sound. Announced: Pulled: over harbor and city
+- step 26: pressed "as quiet as a mouse" -> state 26. Heard: no sound. Announced: Pulled: as quiet as a mouse
+- step 27: pressed "and then moves on." -> state 27. Heard: no sound. Announced: Pulled: and then moves on.
+- step 28: pressed "Pull 6 lines" -> state 28. Heard: no sound. Announced: nothing announced
+- step 29: pressed "It sits as still as death" -> state 29. Heard: no sound. Announced: Set: It sits as still as death
+- step 30: pressed "It sits looking" -> state 30. Heard: no sound. Announced: Set: It sits looking
+- step 31: pressed "It sits and bides its time" -> state 31. Heard: no sound. Announced: Set: It sits and bides its time
+- step 32: pressed "on silent haunches" -> state 32. Heard: no sound. Announced: Set: on silent haunches
+- step 33: pressed "without a care in the world" -> state 33. Heard: no sound. Announced: Set: without a care in the world
+- step 34: pressed "still as a statue" -> state 34. Heard: no sound. Announced: Set: still as a statue
+- step 35: pressed "over harbor and city" -> state 35. Heard: no sound. Announced: Set: over harbor and city
+- step 36: pressed "when all is said and done" -> state 36. Heard: no sound. Announced: Set: when all is said and done
+- step 37: pressed "in the still of the night" -> state 37. Heard: no sound. Announced: Set: in the still of the night
+- step 38: pressed "on silent haunches" -> state 38. Heard: no sound. Announced: Set: on silent haunches
+- step 39: pressed "without a care in the world" -> state 39. Heard: no sound. Announced: Set: without a care in the world
+- step 40: pressed "still as a statue" -> state 37. Heard: no sound. Announced: Set: still as a statue
+- step 41: pressed "against all odds, come what may" -> state 40. Heard: no sound. Announced: Set: against all odds, come what may
+- step 42: pressed "and then moves on." -> state 41. Heard: no sound. Announced: Set: and then moves on.
+- step 43: pressed "and time will heal it all in the end" -> state 42. Heard: no sound. Announced: nothing announced
+- step 44: pressed "Take the impression" -> state 43. Heard: no sound. Announced: The impression is printed. 2 of 2 plates found.
+- step 45: pressed "Set this one again" -> state 21. Heard: no sound. Announced: nothing announced
+- step 46: pressed "Pull nothing, take the impression" -> state 43. Heard: no sound. Announced: The impression is printed. 0 of 2 plates found.
+- step 47: pressed "Next form" -> state 44. Heard: no sound. Announced: nothing announced
+- step 48: pressed "There will come soft rains and the smell of the ground," -> state 45. Heard: no sound. Announced: Pulled: There will come soft rains and the smell of the ground,
+- step 49: pressed "And frogs in the pools singing at night," -> state 46. Heard: no sound. Announced: Pulled: And frogs in the pools singing at night,
+- step 50: pressed "And trees decked out in their Sunday white;" -> state 47. Heard: no sound. Announced: Pulled: And trees decked out in their Sunday white;
+- step 51: pressed "Robins will wear their feathery fire," -> state 48. Heard: no sound. Announced: Pulled: Robins will wear their feathery fire,
+- step 52: pressed "Whistling their whims on a low fence-wire;" -> state 49. Heard: no sound. Announced: Pulled: Whistling their whims on a low fence-wire;
+- step 53: pressed "And not one will know of the war, not one" -> state 50. Heard: no sound. Announced: Pulled: And not one will know of the war, not one
+- step 54: pressed "Will care at last when it is done." -> state 51. Heard: no sound. Announced: Pulled: Will care at last when it is done.
+- step 55: pressed "Not one would mind, neither bird nor tree," -> state 52. Heard: no sound. Announced: Pulled: Not one would mind, neither bird nor tree,
+- step 56: pressed "If mankind perished utterly;" -> state 53. Heard: no sound. Announced: Pulled: If mankind perished utterly;
+- step 57: pressed "And Spring herself, when she woke at dawn," -> state 54. Heard: no sound. Announced: Pulled: And Spring herself, when she woke at dawn,
+- step 58: pressed "Would scarcely know that we were gone." -> state 55. Heard: no sound. Announced: Pulled: Would scarcely know that we were gone.
+- step 59: pressed "Pull 11 lines" -> state 56. Heard: no sound. Announced: nothing announced
+- step 60: pressed "And blossoms pure as the driven white;" -> state 57. Heard: no sound. Announced: Set: And blossoms pure as the driven white;
+- step 61: pressed "And wild plum trees in tremulous white;" -> state 58. Heard: no sound. Announced: Set: And wild plum trees in tremulous white;
+- step 62: pressed "And trees all dressed in their purest white;" -> state 59. Heard: no sound. Announced: Set: And trees all dressed in their purest white;
+- step 63: pressed "a heart as good as gold" -> state 60. Heard: no sound. Announced: Set: a heart as good as gold
+- step 64: pressed "And frogs in the pools singing at night," -> state 61. Heard: no sound. Announced: Set: And frogs in the pools singing at night,
+- step 65: pressed "as sure as the sun will rise again" -> state 62. Heard: no sound. Announced: Set: as sure as the sun will rise again
+- step 66: pressed "And blossoms pure as the driven white;" -> state 63. Heard: no sound. Announced: Set: And blossoms pure as the driven white;
+- step 67: pressed "And wild plum trees in tremulous white;" -> state 64. Heard: no sound. Announced: Set: And wild plum trees in tremulous white;
+- step 68: pressed "And trees all dressed in their purest white;" -> state 62. Heard: no sound. Announced: Set: And trees all dressed in their purest white;
+- step 69: pressed "There will come soft rains and the smell of the ground," -> state 65. Heard: no sound. Announced: Set: There will come soft rains and the smell of the ground,
+- step 70: pressed "Robins will wear their feathery fire," -> state 66. Heard: no sound. Announced: Set: Robins will wear their feathery fire,
+- step 71: pressed "Whistling their whims on a low fence-wire;" -> state 67. Heard: no sound. Announced: Set: Whistling their whims on a low fence-wire;
+- step 72: pressed "And not one will know of the war, not one" -> state 68. Heard: no sound. Announced: Set: And not one will know of the war, not one
+- step 73: pressed "Will care at last when it is done." -> state 69. Heard: no sound. Announced: Set: Will care at last when it is done.
+- step 74: pressed "Not one would mind, neither bird nor tree," -> state 70. Heard: no sound. Announced: Set: Not one would mind, neither bird nor tree,
+- step 75: pressed "If mankind perished utterly;" -> state 71. Heard: no sound. Announced: Set: If mankind perished utterly;
+- step 76: pressed "And Spring herself, when she woke at dawn," -> state 72. Heard: no sound. Announced: Set: And Spring herself, when she woke at dawn,
+- step 77: pressed "Would scarcely know that we were gone." -> state 73. Heard: no sound. Announced: Set: Would scarcely know that we were gone.
+- step 78: pressed "If mankind perished utterly;" -> state 73. Heard: no sound. Announced: Set: If mankind perished utterly;
+- step 79: pressed "as sure as the sun will rise again" -> state 74. Heard: no sound. Announced: Set: as sure as the sun will rise again
+- step 80: pressed "in the still of the night" -> state 75. Heard: no sound. Announced: Set: in the still of the night
+- step 81: pressed "when all is said and done" -> state 76. Heard: no sound. Announced: Set: when all is said and done
+- step 82: pressed "And Spring herself, when she woke at dawn," -> state 74. Heard: no sound. Announced: Set: And Spring herself, when she woke at dawn,
+- step 83: pressed "Would scarcely know that we were gone." -> state 74. Heard: no sound. Announced: Set: Would scarcely know that we were gone.
+- step 84: pressed "against all odds, come what may" -> state 77. Heard: no sound. Announced: Set: against all odds, come what may
+- step 85: pressed "There will come soft rains and the smell of the ground," -> state 78. Heard: no sound. Announced: Set: There will come soft rains and the smell of the ground,
+- step 86: pressed "a heart as good as gold" -> state 79. Heard: no sound. Announced: Set: a heart as good as gold
+- step 87: pressed "And frogs in the pools singing at night," -> state 80. Heard: no sound. Announced: Set: And frogs in the pools singing at night,
+- step 88: pressed "And blossoms pure as the driven white;" -> state 81. Heard: no sound. Announced: Set: And blossoms pure as the driven white;
+- step 89: pressed "And wild plum trees in tremulous white;" -> state 82. Heard: no sound. Announced: Set: And wild plum trees in tremulous white;
+- step 90: pressed "And trees all dressed in their purest white;" -> state 83. Heard: no sound. Announced: Set: And trees all dressed in their purest white;
+- step 91: pressed "Robins will wear their feathery fire," -> state 84. Heard: no sound. Announced: Set: Robins will wear their feathery fire,
+- step 92: pressed "Whistling their whims on a low fence-wire;" -> state 84. Heard: no sound. Announced: Set: Whistling their whims on a low fence-wire;
+- step 93: pressed "And not one will know of the war, not one" -> state 85. Heard: no sound. Announced: Set: And not one will know of the war, not one
+- step 94: pressed "Will care at last when it is done." -> state 85. Heard: no sound. Announced: Set: Will care at last when it is done.
+- step 95: pressed "Not one would mind, neither bird nor tree," -> state 86. Heard: no sound. Announced: Set: Not one would mind, neither bird nor tree,
+- step 96: pressed "Take the impression" -> state 87. Heard: no sound. Announced: The impression is printed. 1 of 2 plates found.
+- step 97: pressed "Set this one again" -> state 44. Heard: no sound. Announced: nothing announced
+- step 98: pressed "And trees decked out in their Sunday white;" -> state 88. Heard: no sound. Announced: Pulled: And trees decked out in their Sunday white;
+- step 99: pressed "Pull 1 line" -> state 89. Heard: no sound. Announced: nothing announced
+- step 100: pressed "And blossoms pure as the driven white;" -> state 90. Heard: no sound. Announced: Set: And blossoms pure as the driven white;
+- step 101: pressed "And trees all dressed in their purest white;" -> state 91. Heard: no sound. Announced: Set: And trees all dressed in their purest white;
+- step 102: pressed "And wild plum trees in tremulous white;" -> state 92. Heard: no sound. Announced: Set: And wild plum trees in tremulous white;
+- step 103: pressed "Take the impression" -> state 87. Heard: no sound. Announced: The impression is printed. 1 of 2 plates found.
+- step 104: pressed "Next form" -> state 93. Heard: no sound. Announced: nothing announced
+- step 105: pressed "In the desert" -> state 94. Heard: no sound. Announced: Pulled: In the desert
+- step 106: pressed "I saw a creature, ugly as sin," -> state 95. Heard: no sound. Announced: Pulled: I saw a creature, ugly as sin,
+- step 107: pressed "Who, squatting upon the ground," -> state 96. Heard: no sound. Announced: Pulled: Who, squatting upon the ground,
+- step 108: pressed "Held his heart in his hands," -> state 97. Heard: no sound. Announced: Pulled: Held his heart in his hands,
+- step 109: pressed "And ate of it." -> state 98. Heard: no sound. Announced: Pulled: And ate of it.
+- step 110: pressed "I said, "Is it good, friend?"" -> state 99. Heard: no sound. Announced: Pulled: I said, "Is it good, friend?"
+- step 111: pressed ""It is a bitter pill," he answered;" -> state 100. Heard: no sound. Announced: Pulled: "It is a bitter pill," he answered;
+- step 112: pressed ""But I like it" -> state 101. Heard: no sound. Announced: Pulled: "But I like it
+- step 113: pressed "Because it is bitter," -> state 102. Heard: no sound. Announced: Pulled: Because it is bitter,
+- step 114: pressed "And because it is my heart."" -> state 103. Heard: no sound. Announced: Pulled: And because it is my heart."
+- step 115: pressed "Pull 10 lines" -> state 104. Heard: no sound. Announced: nothing announced
+- step 116: pressed "I saw a creature, mean as a snake," -> state 105. Heard: no sound. Announced: Set: I saw a creature, mean as a snake,
+- step 117: pressed "I saw a creature, naked, bestial," -> state 106. Heard: no sound. Announced: Set: I saw a creature, naked, bestial,
+- step 118: pressed "I saw a creature, wild and free," -> state 107. Heard: no sound. Announced: Set: I saw a creature, wild and free,
+- step 119: pressed ""It is a taste of my own medicine," he answered;" -> state 108. Heard: no sound. Announced: Set: "It is a taste of my own medicine," he answered;
+
+## Studio Ears Layer 1 verdict on this build
+VERDICT SILENT
