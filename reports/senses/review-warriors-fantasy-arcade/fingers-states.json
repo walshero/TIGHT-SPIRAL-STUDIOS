@@ -1,0 +1,480 @@
+{
+ "stamp": "build review-warriors-fantasy-arcade.html \u00b7 md5 dcd94bb65c8c5a663bb9a585514fbf5f \u00b7 crawled 2026-12-14T18:24:37+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 17,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     295
+    ],
+    [
+     "Talk: Bold move",
+     295
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 16,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     295
+    ],
+    [
+     "Talk: Bold move",
+     295
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     295
+    ],
+    [
+     "Talk: Bold move",
+     295
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     295
+    ],
+    [
+     "Talk: Bold move",
+     295
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     295
+    ],
+    [
+     "Talk: Bold move",
+     295
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     295
+    ],
+    [
+     "Talk: Bold move",
+     295
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     295
+    ],
+    [
+     "Talk: Bold move",
+     295
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     295
+    ],
+    [
+     "Talk: Bold move",
+     295
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     295
+    ],
+    [
+     "Talk: Bold move",
+     295
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Jalen Hurts QB \u00b7 $30",
+     110
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     265
+    ],
+    [
+     "Talk: Bold move",
+     265
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     138
+    ],
+    [
+     "Talk: Bold move",
+     138
+    ],
+    [
+     "Talk: Enjoy that",
+     190
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     138
+    ],
+    [
+     "Talk: Bold move",
+     138
+    ],
+    [
+     "Talk: Enjoy that",
+     190
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 19,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     237
+    ],
+    [
+     "Talk: Bold move",
+     237
+    ],
+    [
+     "Talk: Enjoy that",
+     289
+    ]
+   ]
+  },
+  {
+   "state": 18,
+   "controls_in_view": 21,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Talk: Nice pick",
+     110
+    ],
+    [
+     "Talk: Bold move",
+     110
+    ],
+    [
+     "Talk: Enjoy that",
+     162
+    ],
+    [
+     "Patrick Mahomes QB \u00b7 $38",
+     259
+    ],
+    [
+     "Josh Allen QB \u00b7 $36",
+     259
+    ]
+   ]
+  },
+  {
+   "state": 19,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Talk: Nice pick": 1,
+  "Talk: Bold move": 2,
+  "Talk: Enjoy that": 3,
+  "Patrick Mahomes QB \u00b7 $38": 4,
+  "+ $1": 5,
+  "+ $5": 6,
+  "Pass": 7,
+  "Josh Allen QB \u00b7 $36": 8,
+  "Jalen Hurts QB \u00b7 $30": 10,
+  "Christian McCaffrey RB \u00b7 $44": 11,
+  "Bijan Robinson RB \u00b7 $40": 20,
+  "Saquon Barkley RB \u00b7 $38": 27,
+  "Jahmyr Gibbs RB \u00b7 $34": 34,
+  "Breece Hall RB \u00b7 $26": 41,
+  "De'Von Achane RB \u00b7 $24 \u00b7 SLEEPER": 48,
+  "Kyren Williams RB \u00b7 $20": 53,
+  "Rookie RB (upside swing) RB \u00b7 $8 \u00b7 SLEEP": 54,
+  "Veteran RB (the fall guy) RB \u00b7 $12": 55,
+  "Justin Jefferson WR \u00b7 $44": 56,
+  "CeeDee Lamb WR \u00b7 $40": 65,
+  "Ja'Marr Chase WR \u00b7 $40": 72,
+  "Amon-Ra St. Brown WR \u00b7 $34": 79,
+  "Run it back": 84,
+  "Puka Nacua WR \u00b7 $28 \u00b7 SLEEPER": 85,
+  "Nico Collins WR \u00b7 $22 \u00b7 SLEEPER": 94,
+  "Slot WR (target vacuum) WR \u00b7 $10 \u00b7 SLEEP": 101,
+  "Deep-threat WR (boom/bust) WR \u00b7 $9": 108,
+  "Travis Kelce TE \u00b7 $22": 115
+ }
+}

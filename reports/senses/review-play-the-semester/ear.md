@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-play-the-semester.html
 
-build review-play-the-semester.html · md5 8b5e62b612766d9b7033a5e3c7b85009 · crawled 2026-12-14T17:51:38+0000 · viewport 400x840
+build review-play-the-semester.html · md5 546cdcbd9e016286422dd72c8cf21ab3 · crawled 2026-12-14T18:19:02+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

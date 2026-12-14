@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-cliche-hunter.html
 
-build review-cliche-hunter.html · md5 b36414dfc87c04b8ff82d551d97c6a3f · crawled 2026-12-14T18:05:07+0000 · viewport 400x840
+build review-cliche-hunter.html · md5 b36414dfc87c04b8ff82d551d97c6a3f · crawled 2026-12-14T18:14:10+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -358,14 +358,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "against all odds, come what may"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "as sure as the sun will rise again"
     - button "upon"
     - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
-    - button "when all is said and done"
-    - button "a red wheel"
     - button "in the still of the night"
+    - button "a red wheel"
+    - button "when all is said and done"
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: barrow"
     - button "against all odds, come what may"
@@ -378,19 +378,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "glazed with rain"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: water"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - button "water"
-    - button "a heart as good as gold"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: beside the white"
-    - button "beside the white"
     - button "when all is said and done"
+    - button "beside the white"
     - button "in the still of the night"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: chickens"
-    - button "chickens"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "chickens"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here
 ```
@@ -417,14 +417,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "against all odds, come what may"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "as sure as the sun will rise again"
     - button "upon"
     - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
-    - button "when all is said and done"
-    - button "a red wheel"
     - button "in the still of the night"
+    - button "a red wheel"
+    - button "when all is said and done"
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: barrow"
     - button "against all odds, come what may"
@@ -437,19 +437,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "glazed with rain"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: water"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - button "water"
-    - button "a heart as good as gold"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: beside the white"
-    - button "beside the white"
     - button "when all is said and done"
+    - button "beside the white"
     - button "in the still of the night"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: chickens"
-    - button "chickens"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "chickens"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published betw
 ```
@@ -476,14 +476,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "against all odds, come what may" [pressed]
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "as sure as the sun will rise again"
     - button "upon"
     - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
-    - button "when all is said and done"
-    - button "a red wheel"
     - button "in the still of the night"
+    - button "a red wheel"
+    - button "when all is said and done"
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: barrow"
     - button "against all odds, come what may"
@@ -496,83 +496,24 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "glazed with rain"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: water"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - button "water"
-    - button "a heart as good as gold"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: beside the white"
-    - button "beside the white"
     - button "when all is said and done"
+    - button "beside the white"
     - button "in the still of the night"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: chickens"
-    - button "chickens"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "chickens"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1
 ```
 
-## State 13  (reached by: step 12: as sure as the sun will rise again)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: as sure as the sun will rise again"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 1" [level=3]
-    - paragraph: "You pulled: so much depends"
-    - button "so much depends"
-    - button "and time will heal it all in the end"
-    - button "against all odds, come what may" [pressed]
-    - heading "Empty channel, line 2" [level=3]
-    - paragraph: "You pulled: upon"
-    - button "as sure as the sun will rise again" [pressed]
-    - button "upon"
-    - button "a heart as good as gold"
-    - heading "Empty channel, line 3" [level=3]
-    - paragraph: "You pulled: a red wheel"
-    - button "when all is said and done"
-    - button "a red wheel"
-    - button "in the still of the night"
-    - heading "Empty channel, line 4" [level=3]
-    - paragraph: "You pulled: barrow"
-    - button "against all odds, come what may"
-    - button "barrow"
-    - button "and time will heal it all in the end"
-    - heading "Empty channel, line 5" [level=3]
-    - paragraph: "You pulled: shining like a diamond"
-    - button "washed by the rain"
-    - button "sparkling in the sun"
-    - button "glazed with rain"
-    - heading "Empty channel, line 6" [level=3]
-    - paragraph: "You pulled: water"
-    - button "as sure as the sun will rise again"
-    - button "water"
-    - button "a heart as good as gold"
-    - heading "Empty channel, line 7" [level=3]
-    - paragraph: "You pulled: beside the white"
-    - button "beside the white"
-    - button "when all is said and done"
-    - button "in the still of the night"
-    - heading "Empty channel, line 8" [level=3]
-    - paragraph: "You pulled: chickens"
-    - button "chickens"
-    - button "and time will heal it all in the end"
-    - button "against all odds, come what may"
-    - button "Take the impression"
-  - paragraph: All six poems are United States public domain, publis
-```
-
-## State 14  (reached by: step 13: a heart as good as gold)
+## State 13  (reached by: step 12: a heart as good as gold)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -594,14 +535,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "against all odds, come what may" [pressed]
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "as sure as the sun will rise again"
     - button "upon"
     - button "a heart as good as gold" [pressed]
+    - button "as sure as the sun will rise again"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
-    - button "when all is said and done"
-    - button "a red wheel"
     - button "in the still of the night"
+    - button "a red wheel"
+    - button "when all is said and done"
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: barrow"
     - button "against all odds, come what may"
@@ -614,24 +555,24 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "glazed with rain"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: water"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - button "water"
-    - button "a heart as good as gold"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: beside the white"
-    - button "beside the white"
     - button "when all is said and done"
+    - button "beside the white"
     - button "in the still of the night"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: chickens"
-    - button "chickens"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "chickens"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between
 ```
 
-## State 15  (reached by: step 15: when all is said and done)
+## State 14  (reached by: step 13: as sure as the sun will rise again)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -641,7 +582,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Set: when all is said and done"
+- status: "Set: as sure as the sun will rise again"
 - main:
   - region "Setting new type":
     - heading "Set the type back" [level=2]
@@ -653,14 +594,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "against all odds, come what may" [pressed]
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "as sure as the sun will rise again"
     - button "upon"
-    - button "a heart as good as gold" [pressed]
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again" [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
-    - button "when all is said and done" [pressed]
-    - button "a red wheel"
     - button "in the still of the night"
+    - button "a red wheel"
+    - button "when all is said and done"
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: barrow"
     - button "against all odds, come what may"
@@ -673,24 +614,24 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "glazed with rain"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: water"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - button "water"
-    - button "a heart as good as gold"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: beside the white"
-    - button "beside the white"
     - button "when all is said and done"
+    - button "beside the white"
     - button "in the still of the night"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: chickens"
-    - button "chickens"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "chickens"
     - button "Take the impression"
-  - paragraph: All six poems are United States public domain, publi
+  - paragraph: All six poems are United States public domain, publis
 ```
 
-## State 16  (reached by: step 16: in the still of the night)
+## State 15  (reached by: step 15: in the still of the night)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -712,14 +653,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "against all odds, come what may" [pressed]
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "as sure as the sun will rise again"
     - button "upon"
-    - button "a heart as good as gold" [pressed]
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again" [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
-    - button "when all is said and done"
-    - button "a red wheel"
     - button "in the still of the night" [pressed]
+    - button "a red wheel"
+    - button "when all is said and done"
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: barrow"
     - button "against all odds, come what may"
@@ -732,19 +673,78 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "glazed with rain"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: water"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - button "water"
-    - button "a heart as good as gold"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: beside the white"
-    - button "beside the white"
     - button "when all is said and done"
+    - button "beside the white"
     - button "in the still of the night"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: chickens"
-    - button "chickens"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "chickens"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, publi
+```
+
+## State 16  (reached by: step 16: when all is said and done)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: when all is said and done"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "so much depends"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may" [pressed]
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: upon"
+    - button "upon"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again" [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: a red wheel"
+    - button "in the still of the night"
+    - button "a red wheel"
+    - button "when all is said and done" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: barrow"
+    - button "against all odds, come what may"
+    - button "barrow"
+    - button "and time will heal it all in the end"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: shining like a diamond"
+    - button "washed by the rain"
+    - button "sparkling in the sun"
+    - button "glazed with rain"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: water"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - button "water"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: beside the white"
+    - button "when all is said and done"
+    - button "beside the white"
+    - button "in the still of the night"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: chickens"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - button "chickens"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, publi
 ```
@@ -771,14 +771,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "against all odds, come what may" [pressed]
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "as sure as the sun will rise again"
     - button "upon"
-    - button "a heart as good as gold" [pressed]
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again" [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
-    - button "when all is said and done"
+    - button "in the still of the night"
     - button "a red wheel"
-    - button "in the still of the night" [pressed]
+    - button "when all is said and done" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: barrow"
     - button "against all odds, come what may"
@@ -791,19 +791,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "glazed with rain"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: water"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - button "water"
-    - button "a heart as good as gold"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: beside the white"
-    - button "beside the white"
     - button "when all is said and done"
+    - button "beside the white"
     - button "in the still of the night"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: chickens"
-    - button "chickens"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "chickens"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, pu
 ```
@@ -830,14 +830,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "against all odds, come what may" [pressed]
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "as sure as the sun will rise again"
     - button "upon"
-    - button "a heart as good as gold" [pressed]
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again" [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
-    - button "when all is said and done"
+    - button "in the still of the night"
     - button "a red wheel"
-    - button "in the still of the night" [pressed]
+    - button "when all is said and done" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: barrow"
     - button "against all odds, come what may"
@@ -850,19 +850,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "glazed with rain"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: water"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - button "water"
-    - button "a heart as good as gold"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: beside the white"
-    - button "beside the white"
     - button "when all is said and done"
+    - button "beside the white"
     - button "in the still of the night"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: chickens"
-    - button "chickens"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "chickens"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, 
 ```
@@ -889,14 +889,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "against all odds, come what may" [pressed]
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "as sure as the sun will rise again"
     - button "upon"
-    - button "a heart as good as gold" [pressed]
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again" [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
-    - button "when all is said and done"
+    - button "in the still of the night"
     - button "a red wheel"
-    - button "in the still of the night" [pressed]
+    - button "when all is said and done" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: barrow"
     - button "against all odds, come what may"
@@ -909,19 +909,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "glazed with rain" [pressed]
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: water"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - button "water"
-    - button "a heart as good as gold"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: beside the white"
-    - button "beside the white"
     - button "when all is said and done"
+    - button "beside the white"
     - button "in the still of the night"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: chickens"
-    - button "chickens"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "chickens"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, publ
 ```
@@ -943,9 +943,9 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied.
     - paragraph: against all odds, come what may
     - paragraph: "This line was never a plate. You pulled Williams out and set a plate in: so much depends"
-    - paragraph: a heart as good as gold
+    - paragraph: as sure as the sun will rise again
     - paragraph: "This line was never a plate. You pulled Williams out and set a plate in: upon"
-    - paragraph: in the still of the night
+    - paragraph: when all is said and done
     - paragraph: "This line was never a plate. You pulled Williams out and set a plate in: a red wheel"
     - paragraph
     - paragraph: You pulled this one and set nothing back. The channel printed empty.
@@ -1212,19 +1212,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
     - button "It sits as still as death"
     - button "It sits looking"
-    - button "It sits and bides its time"
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done"
@@ -1250,117 +1250,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 29  (reached by: step 29: It sits as still as death)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: It sits as still as death"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 1" [level=3]
-    - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
-    - button "against all odds, come what may"
-    - button "The fog comes"
-    - heading "Empty channel, line 2" [level=3]
-    - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
-    - button "on little cat feet."
-    - button "a heart as good as gold"
-    - heading "Empty channel, line 3" [level=3]
-    - paragraph: "You pulled: It sits there, large as life,"
-    - button "It sits as still as death" [pressed]
-    - button "It sits looking"
-    - button "It sits and bides its time"
-    - heading "Empty channel, line 4" [level=3]
-    - paragraph: "You pulled: over harbor and city"
-    - button "when all is said and done"
-    - button "over harbor and city"
-    - button "in the still of the night"
-    - heading "Empty channel, line 5" [level=3]
-    - paragraph: "You pulled: as quiet as a mouse"
-    - button "still as a statue"
-    - button "without a care in the world"
-    - button "on silent haunches"
-    - heading "Empty channel, line 6" [level=3]
-    - paragraph: "You pulled: and then moves on."
-    - button "against all odds, come what may"
-    - button "and time will heal it all in the end"
-    - button "and then moves on."
-    - button "Take the impression"
-  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
-- navigation "Page navigation":
-  - button "Back"
-  - link "EN195 Arcade":
-    - /url: en195-arcade.html
-  - link "Home":
-    - /url:
-```
-
-## State 30  (reached by: step 30: It sits looking)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: It sits looking"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 1" [level=3]
-    - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
-    - button "against all odds, come what may"
-    - button "The fog comes"
-    - heading "Empty channel, line 2" [level=3]
-    - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
-    - button "on little cat feet."
-    - button "a heart as good as gold"
-    - heading "Empty channel, line 3" [level=3]
-    - paragraph: "You pulled: It sits there, large as life,"
-    - button "It sits as still as death"
-    - button "It sits looking" [pressed]
-    - button "It sits and bides its time"
-    - heading "Empty channel, line 4" [level=3]
-    - paragraph: "You pulled: over harbor and city"
-    - button "when all is said and done"
-    - button "over harbor and city"
-    - button "in the still of the night"
-    - heading "Empty channel, line 5" [level=3]
-    - paragraph: "You pulled: as quiet as a mouse"
-    - button "still as a statue"
-    - button "without a care in the world"
-    - button "on silent haunches"
-    - heading "Empty channel, line 6" [level=3]
-    - paragraph: "You pulled: and then moves on."
-    - button "against all odds, come what may"
-    - button "and time will heal it all in the end"
-    - button "and then moves on."
-    - button "Take the impression"
-  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
-- navigation "Page navigation":
-  - button "Back"
-  - link "EN195 Arcade":
-    - /url: en195-arcade.html
-  - link "Home":
-    - /url: index.htm
-```
-
-## State 31  (reached by: step 31: It sits and bides its time)
+## State 29  (reached by: step 29: It sits and bides its time)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1377,19 +1267,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time" [pressed]
     - button "It sits as still as death"
     - button "It sits looking"
-    - button "It sits and bides its time" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done"
@@ -1415,6 +1305,116 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url
 ```
 
+## State 30  (reached by: step 30: It sits as still as death)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: It sits as still as death"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "The fog comes"
+    - button "and time will heal it all in the end"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "on little cat feet."
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
+    - button "It sits as still as death" [pressed]
+    - button "It sits looking"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "when all is said and done"
+    - button "over harbor and city"
+    - button "in the still of the night"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "still as a statue"
+    - button "without a care in the world"
+    - button "on silent haunches"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "and then moves on."
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url:
+```
+
+## State 31  (reached by: step 31: It sits looking)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: It sits looking"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "against all odds, come what may"
+    - button "The fog comes"
+    - button "and time will heal it all in the end"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "on little cat feet."
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
+    - button "It sits as still as death"
+    - button "It sits looking" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: over harbor and city"
+    - button "when all is said and done"
+    - button "over harbor and city"
+    - button "in the still of the night"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: as quiet as a mouse"
+    - button "still as a statue"
+    - button "without a care in the world"
+    - button "on silent haunches"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: and then moves on."
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "and then moves on."
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.htm
+```
+
 ## State 32  (reached by: step 32: still as a statue)
 ```
 - link "Skip to the game":
@@ -1432,19 +1432,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
     - button "It sits as still as death"
-    - button "It sits looking"
-    - button "It sits and bides its time" [pressed]
+    - button "It sits looking" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done"
@@ -1487,19 +1487,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
     - button "It sits as still as death"
-    - button "It sits looking"
-    - button "It sits and bides its time" [pressed]
+    - button "It sits looking" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done"
@@ -1541,19 +1541,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
     - button "It sits as still as death"
-    - button "It sits looking"
-    - button "It sits and bides its time" [pressed]
+    - button "It sits looking" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done"
@@ -1596,19 +1596,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
     - button "It sits as still as death"
-    - button "It sits looking"
-    - button "It sits and bides its time" [pressed]
+    - button "It sits looking" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done" [pressed]
@@ -1650,19 +1650,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
     - button "It sits as still as death"
-    - button "It sits looking"
-    - button "It sits and bides its time" [pressed]
+    - button "It sits looking" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done"
@@ -1704,19 +1704,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
     - button "It sits as still as death"
-    - button "It sits looking"
-    - button "It sits and bides its time" [pressed]
+    - button "It sits looking" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done"
@@ -1758,19 +1758,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
     - button "It sits as still as death"
-    - button "It sits looking"
-    - button "It sits and bides its time" [pressed]
+    - button "It sits looking" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done"
@@ -1812,19 +1812,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
     - button "It sits as still as death"
-    - button "It sits looking"
-    - button "It sits and bides its time" [pressed]
+    - button "It sits looking" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done"
@@ -1866,19 +1866,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
     - button "It sits as still as death"
-    - button "It sits looking"
-    - button "It sits and bides its time" [pressed]
+    - button "It sits looking" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done"
@@ -1919,19 +1919,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
     - button "It sits as still as death"
-    - button "It sits looking"
-    - button "It sits and bides its time" [pressed]
+    - button "It sits looking" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done"
@@ -1972,19 +1972,19 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
     - button "The fog comes"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits and bides its time"
     - button "It sits as still as death"
-    - button "It sits looking"
-    - button "It sits and bides its time" [pressed]
+    - button "It sits looking" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: over harbor and city"
     - button "when all is said and done"
@@ -2028,8 +2028,8 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: You pulled this one and set nothing back. The channel printed empty.
     - paragraph
     - paragraph: You pulled this one and set nothing back. The channel printed empty.
-    - paragraph: It sits and bides its time
-    - paragraph: "You found the plate and set another plate in its place. Sandburg wrote: It sits looking"
+    - paragraph: It sits looking
+    - paragraph: Plate pulled, type set. This is the line Sandburg wrote.
     - paragraph: in the still of the night
     - paragraph: "This line was never a plate. You pulled Sandburg out and set a plate in: over harbor and city"
     - paragraph: on silent haunches
@@ -2523,88 +2523,39 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground,"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground,"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night,"
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;"
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire,"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: Will care at last when 
 ```
 
-## State 57  (reached by: step 60: And wild plum trees in tremulous white;)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: And wild plum trees in tremulous white;"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 1" [level=3]
-    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
-    - button "and time will heal it all in the end"
-    - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground,"
-    - heading "Empty channel, line 3" [level=3]
-    - paragraph: "You pulled: And frogs in the pools singing at night,"
-    - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night,"
-    - heading "Empty channel, line 4" [level=3]
-    - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;" [pressed]
-    - button "And blossoms pure as the driven white;"
-    - button "And trees all dressed in their purest white;"
-    - heading "Empty channel, line 5" [level=3]
-    - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
-    - button "when all is said and done"
-    - button "Robins will wear their feathery fire,"
-    - heading "Empty channel, line 6" [level=3]
-    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
-    - button "Whistling their whims on a low fence-wire;"
-    - button "and time will heal it all in the end"
-    - button "against all odds, come what may"
-    - heading "Empty channel, line 7" [level=3]
-    - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
-    - button "And not one will know of the war, not one"
-    - button "as sure as the sun will rise again"
-    - heading "Empty channel, line 8" [level=3]
-    - paragraph: "You pulled: Will care at la
-```
-
-## State 58  (reached by: step 61: And blossoms pure as the driven white;)
+## State 57  (reached by: step 60: And blossoms pure as the driven white;)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2621,36 +2572,85 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground,"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground,"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night,"
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;" [pressed]
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;"
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire,"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: Will care at las
+```
+
+## State 58  (reached by: step 61: And wild plum trees in tremulous white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And wild plum trees in tremulous white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;" [pressed]
+    - button "And trees all dressed in their purest white;"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "Whistling their whims on a low fence-wire;"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: Will care at la
 ```
 
 ## State 59  (reached by: step 62: And trees all dressed in their purest white;)
@@ -2670,137 +2670,39 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground,"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground,"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night,"
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire,"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: Will care 
 ```
 
-## State 60  (reached by: step 63: as sure as the sun will rise again)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: as sure as the sun will rise again"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 1" [level=3]
-    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
-    - button "and time will heal it all in the end"
-    - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground,"
-    - heading "Empty channel, line 3" [level=3]
-    - paragraph: "You pulled: And frogs in the pools singing at night,"
-    - button "as sure as the sun will rise again" [pressed]
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night,"
-    - heading "Empty channel, line 4" [level=3]
-    - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
-    - button "And blossoms pure as the driven white;"
-    - button "And trees all dressed in their purest white;" [pressed]
-    - heading "Empty channel, line 5" [level=3]
-    - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
-    - button "when all is said and done"
-    - button "Robins will wear their feathery fire,"
-    - heading "Empty channel, line 6" [level=3]
-    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
-    - button "Whistling their whims on a low fence-wire;"
-    - button "and time will heal it all in the end"
-    - button "against all odds, come what may"
-    - heading "Empty channel, line 7" [level=3]
-    - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
-    - button "And not one will know of the war, not one"
-    - button "as sure as the sun will rise again"
-    - heading "Empty channel, line 8" [level=3]
-    - paragraph: "You pulled: Will care 
-```
-
-## State 61  (reached by: step 64: a heart as good as gold)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: a heart as good as gold"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 1" [level=3]
-    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
-    - button "and time will heal it all in the end"
-    - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground,"
-    - heading "Empty channel, line 3" [level=3]
-    - paragraph: "You pulled: And frogs in the pools singing at night,"
-    - button "as sure as the sun will rise again"
-    - button "a heart as good as gold" [pressed]
-    - button "And frogs in the pools singing at night,"
-    - heading "Empty channel, line 4" [level=3]
-    - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
-    - button "And blossoms pure as the driven white;"
-    - button "And trees all dressed in their purest white;" [pressed]
-    - heading "Empty channel, line 5" [level=3]
-    - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
-    - button "when all is said and done"
-    - button "Robins will wear their feathery fire,"
-    - heading "Empty channel, line 6" [level=3]
-    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
-    - button "Whistling their whims on a low fence-wire;"
-    - button "and time will heal it all in the end"
-    - button "against all odds, come what may"
-    - heading "Empty channel, line 7" [level=3]
-    - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
-    - button "And not one will know of the war, not one"
-    - button "as sure as the sun will rise again"
-    - heading "Empty channel, line 8" [level=3]
-    - paragraph: "You pulled: Will care at last whe
-```
-
-## State 62  (reached by: step 65: And frogs in the pools singing at night,)
+## State 60  (reached by: step 63: And frogs in the pools singing at night,)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2817,39 +2719,39 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground,"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground,"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night," [pressed]
     - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire,"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: Will
 ```
 
-## State 63  (reached by: step 66: And wild plum trees in tremulous white;)
+## State 61  (reached by: step 64: as sure as the sun will rise again)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2859,46 +2761,95 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Set: And wild plum trees in tremulous white;"
+- status: "Set: as sure as the sun will rise again"
 - main:
   - region "Setting new type":
     - heading "Set the type back" [level=2]
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground,"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground,"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
-    - button "as sure as the sun will rise again"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again" [pressed]
     - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;" [pressed]
     - button "And blossoms pure as the driven white;"
-    - button "And trees all dressed in their purest white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire,"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [level=3]
-    - paragraph: "You pulled: Will 
+    - paragraph: "You pulled: Will care 
 ```
 
-## State 64  (reached by: step 67: And blossoms pure as the driven white;)
+## State 62  (reached by: step 65: a heart as good as gold)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: a heart as good as gold"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
+    - button "And trees all dressed in their purest white;" [pressed]
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "Whistling their whims on a low fence-wire;"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: Will care at last whe
+```
+
+## State 63  (reached by: step 66: And blossoms pure as the driven white;)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2915,36 +2866,85 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground,"
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground,"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
+    - button "a heart as good as gold" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;" [pressed]
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;"
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire,"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: "You pulled: Will c
+```
+
+## State 64  (reached by: step 67: And wild plum trees in tremulous white;)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: And wild plum trees in tremulous white;"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground,"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold" [pressed]
+    - heading "Empty channel, line 4" [level=3]
+    - paragraph: "You pulled: And trees decked out in their Sunday white;"
+    - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;" [pressed]
+    - button "And trees all dressed in their purest white;"
+    - heading "Empty channel, line 5" [level=3]
+    - paragraph: "You pulled: Robins will wear their feathery fire,"
+    - button "when all is said and done"
+    - button "in the still of the night"
+    - button "Robins will wear their feathery fire,"
+    - heading "Empty channel, line 6" [level=3]
+    - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
+    - button "Whistling their whims on a low fence-wire;"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - heading "Empty channel, line 7" [level=3]
+    - paragraph: "You pulled: And not one will know of the war, not one"
+    - button "And not one will know of the war, not one"
+    - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
+    - heading "Empty channel, line 8" [level=3]
+    - paragraph: "You pulled: Will 
 ```
 
 ## State 65  (reached by: step 69: There will come soft rains and the smell of the ground,)
@@ -2964,33 +2964,33 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground," [pressed]
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground," [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
+    - button "a heart as good as gold" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire,"
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [level=3]
     - par
@@ -3013,33 +3013,33 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground," [pressed]
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground," [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
+    - button "a heart as good as gold" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire," [pressed]
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;"
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [level=3]
     - paragraph: 
@@ -3062,33 +3062,33 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground," [pressed]
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground," [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
+    - button "a heart as good as gold" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire," [pressed]
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;" [pressed]
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one"
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [level=3]
   
@@ -3111,33 +3111,33 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground," [pressed]
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground," [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
+    - button "a heart as good as gold" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire," [pressed]
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;" [pressed]
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one" [pressed]
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [le
 ```
@@ -3159,33 +3159,33 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground," [pressed]
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground," [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
+    - button "a heart as good as gold" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire," [pressed]
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;" [pressed]
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one" [pressed]
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [level=3]
 
@@ -3208,33 +3208,33 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground," [pressed]
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground," [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
+    - button "a heart as good as gold" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire," [pressed]
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;" [pressed]
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one" [pressed]
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [l
 ```
@@ -3256,33 +3256,33 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground," [pressed]
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground," [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
+    - button "a heart as good as gold" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire," [pressed]
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;" [pressed]
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one" [pressed]
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [level=3]
     - 
@@ -3305,33 +3305,33 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground," [pressed]
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground," [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
+    - button "a heart as good as gold" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire," [pressed]
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;" [pressed]
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one" [pressed]
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [l
 ```
@@ -3353,33 +3353,33 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground," [pressed]
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground," [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
+    - button "a heart as good as gold" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire," [pressed]
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;" [pressed]
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one" [pressed]
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [level
 ```
@@ -3401,33 +3401,33 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: There will come soft rains and the smell of the ground,"
+    - button "There will come soft rains and the smell of the ground," [pressed]
     - button "and time will heal it all in the end"
     - button "against all odds, come what may"
-    - button "There will come soft rains and the smell of the ground," [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: And frogs in the pools singing at night,"
+    - button "And frogs in the pools singing at night,"
     - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
-    - button "And frogs in the pools singing at night," [pressed]
+    - button "a heart as good as gold" [pressed]
     - heading "Empty channel, line 4" [level=3]
     - paragraph: "You pulled: And trees decked out in their Sunday white;"
-    - button "And wild plum trees in tremulous white;"
     - button "And blossoms pure as the driven white;"
+    - button "And wild plum trees in tremulous white;"
     - button "And trees all dressed in their purest white;" [pressed]
     - heading "Empty channel, line 5" [level=3]
     - paragraph: "You pulled: Robins will wear their feathery fire,"
-    - button "in the still of the night"
     - button "when all is said and done"
+    - button "in the still of the night"
     - button "Robins will wear their feathery fire," [pressed]
     - heading "Empty channel, line 6" [level=3]
     - paragraph: "You pulled: Whistling their whims on a low fence-wire;"
     - button "Whistling their whims on a low fence-wire;" [pressed]
-    - button "and time will heal it all in the end"
     - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
     - heading "Empty channel, line 7" [level=3]
     - paragraph: "You pulled: And not one will know of the war, not one"
-    - button "a heart as good as gold"
     - button "And not one will know of the war, not one" [pressed]
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
     - heading "Empty channel, line 8" [l
 ```
@@ -3449,9 +3449,9 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: so much depends"
+    - button "against all odds, come what may"
     - button "and time will heal it all in the end"
     - button "so much depends"
-    - button "against all odds, come what may"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -3462,67 +3462,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 76  (reached by: step 83: and time will heal it all in the end)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: and time will heal it all in the end"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 1" [level=3]
-    - paragraph: "You pulled: so much depends"
-    - button "and time will heal it all in the end" [pressed]
-    - button "so much depends"
-    - button "against all odds, come what may"
-    - button "Take the impression"
-  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
-- navigation "Page navigation":
-  - button "Back"
-  - link "EN195 Arcade":
-    - /url: en195-arcade.html
-  - link "Home":
-    - /url: index.html
-```
-
-## State 77  (reached by: step 84: so much depends)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: so much depends"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 1" [level=3]
-    - paragraph: "You pulled: so much depends"
-    - button "and time will heal it all in the end"
-    - button "so much depends" [pressed]
-    - button "against all odds, come what may"
-    - button "Take the impression"
-  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
-- navigation "Page navigation":
-  - button "Back"
-  - link "EN195 Arcade":
-    - /url: en195-arcade.html
-  - link "Home":
-    - /url: index.html
-```
-
-## State 78  (reached by: step 85: against all odds, come what may)
+## State 76  (reached by: step 83: against all odds, come what may)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3539,9 +3479,69 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: so much depends"
+    - button "against all odds, come what may" [pressed]
     - button "and time will heal it all in the end"
     - button "so much depends"
-    - button "against all odds, come what may" [pressed]
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 77  (reached by: step 84: and time will heal it all in the end)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: and time will heal it all in the end"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end" [pressed]
+    - button "so much depends"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 78  (reached by: step 85: so much depends)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: so much depends"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: so much depends"
+    - button "against all odds, come what may"
+    - button "and time will heal it all in the end"
+    - button "so much depends" [pressed]
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -3567,8 +3567,8 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
   - region "The impression":
     - heading "The impression" [level=2]
     - paragraph: Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied.
-    - paragraph: against all odds, come what may
-    - paragraph: "This line was never a plate. You pulled Williams out and set a plate in: so much depends"
+    - paragraph: so much depends
+    - paragraph: You pulled the poet’s own line and set it straight back. No harm done.
     - paragraph: upon
     - paragraph: a red wheel
     - paragraph: barrow
@@ -3577,7 +3577,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: water
     - paragraph: beside the white
     - paragraph: chickens
-    - text: 0 of 1 plates found 1 printed anyway 1 of the poet’s lines disturbed
+    - text: 0 of 1 plates found 1 printed anyway 0 of the poet’s lines disturbed
     - heading "In the drawer (0)" [level=3]
     - paragraph: Nothing pulled yet.
     - button "Next form"
@@ -3676,14 +3676,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "against all odds, come what may"
     - button "upon"
     - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
     - button "a red wheel"
-    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -3711,14 +3711,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "against all odds, come what may"
     - button "upon" [pressed]
     - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
     - button "a red wheel"
-    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -3746,14 +3746,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "against all odds, come what may"
     - button "upon" [pressed]
     - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
     - button "a red wheel" [pressed]
+    - button "a heart as good as gold"
     - button "as sure as the sun will rise again"
-    - button "a heart as good as gold"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -3764,42 +3764,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 85  (reached by: step 93: as sure as the sun will rise again)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: as sure as the sun will rise again"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 2" [level=3]
-    - paragraph: "You pulled: upon"
-    - button "against all odds, come what may"
-    - button "upon" [pressed]
-    - button "and time will heal it all in the end"
-    - heading "Empty channel, line 3" [level=3]
-    - paragraph: "You pulled: a red wheel"
-    - button "a red wheel"
-    - button "as sure as the sun will rise again" [pressed]
-    - button "a heart as good as gold"
-    - button "Take the impression"
-  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
-- navigation "Page navigation":
-  - button "Back"
-  - link "EN195 Arcade":
-    - /url: en195-arcade.html
-  - link "Home":
-    - /url: index.html
-```
-
-## State 86  (reached by: step 94: a heart as good as gold)
+## State 85  (reached by: step 93: a heart as good as gold)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3816,14 +3781,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "against all odds, come what may"
     - button "upon" [pressed]
     - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
     - button "a red wheel"
-    - button "as sure as the sun will rise again"
     - button "a heart as good as gold" [pressed]
+    - button "as sure as the sun will rise again"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -3834,42 +3799,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 87  (reached by: step 95: against all odds, come what may)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: against all odds, come what may"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 2" [level=3]
-    - paragraph: "You pulled: upon"
-    - button "against all odds, come what may" [pressed]
-    - button "upon"
-    - button "and time will heal it all in the end"
-    - heading "Empty channel, line 3" [level=3]
-    - paragraph: "You pulled: a red wheel"
-    - button "a red wheel"
-    - button "as sure as the sun will rise again"
-    - button "a heart as good as gold" [pressed]
-    - button "Take the impression"
-  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
-- navigation "Page navigation":
-  - button "Back"
-  - link "EN195 Arcade":
-    - /url: en195-arcade.html
-  - link "Home":
-    - /url: index.html
-```
-
-## State 88  (reached by: step 97: and time will heal it all in the end)
+## State 86  (reached by: step 95: and time will heal it all in the end)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3886,14 +3816,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "against all odds, come what may"
     - button "upon"
     - button "and time will heal it all in the end" [pressed]
+    - button "against all odds, come what may"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
     - button "a red wheel"
-    - button "as sure as the sun will rise again"
     - button "a heart as good as gold" [pressed]
+    - button "as sure as the sun will rise again"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -3904,7 +3834,42 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 89  (reached by: step 98: a red wheel)
+## State 87  (reached by: step 96: against all odds, come what may)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: against all odds, come what may"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: upon"
+    - button "upon"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may" [pressed]
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: a red wheel"
+    - button "a red wheel"
+    - button "a heart as good as gold" [pressed]
+    - button "as sure as the sun will rise again"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 88  (reached by: step 97: a red wheel)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3921,14 +3886,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "against all odds, come what may"
     - button "upon"
-    - button "and time will heal it all in the end" [pressed]
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may" [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
     - button "a red wheel" [pressed]
-    - button "as sure as the sun will rise again"
     - button "a heart as good as gold"
+    - button "as sure as the sun will rise again"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -3939,7 +3904,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 90  (reached by: step 99: as sure as the sun will rise again)
+## State 89  (reached by: step 99: as sure as the sun will rise again)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3956,14 +3921,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: upon"
-    - button "against all odds, come what may"
     - button "upon"
-    - button "and time will heal it all in the end" [pressed]
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may" [pressed]
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: a red wheel"
     - button "a red wheel"
-    - button "as sure as the sun will rise again" [pressed]
     - button "a heart as good as gold"
+    - button "as sure as the sun will rise again" [pressed]
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -3974,7 +3939,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 91  (reached by: step 106: Pull 3 lines)
+## State 90  (reached by: step 105: Pull 3 lines)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3992,18 +3957,18 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
     - button "The fog comes"
-    - button "against all odds, come what may"
     - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "a heart as good as gold"
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits and bides its time"
     - button "It sits looking"
-    - button "It sits as still as death"
-    - button "It sits and bides its time"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -4014,47 +3979,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 92  (reached by: step 107: It sits looking)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: It sits looking"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 1" [level=3]
-    - paragraph: "You pulled: The fog comes"
-    - button "The fog comes"
-    - button "against all odds, come what may"
-    - button "and time will heal it all in the end"
-    - heading "Empty channel, line 2" [level=3]
-    - paragraph: "You pulled: on little cat feet."
-    - button "a heart as good as gold"
-    - button "as sure as the sun will rise again"
-    - button "on little cat feet."
-    - heading "Empty channel, line 3" [level=3]
-    - paragraph: "You pulled: It sits there, large as life,"
-    - button "It sits looking" [pressed]
-    - button "It sits as still as death"
-    - button "It sits and bides its time"
-    - button "Take the impression"
-  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
-- navigation "Page navigation":
-  - button "Back"
-  - link "EN195 Arcade":
-    - /url: en195-arcade.html
-  - link "Home":
-    - /url: index.html
-```
-
-## State 93  (reached by: step 108: It sits as still as death)
+## State 91  (reached by: step 106: It sits as still as death)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4072,18 +3997,18 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
     - button "The fog comes"
-    - button "against all odds, come what may"
     - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "a heart as good as gold"
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
-    - button "It sits looking"
     - button "It sits as still as death" [pressed]
     - button "It sits and bides its time"
+    - button "It sits looking"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -4094,7 +4019,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 94  (reached by: step 109: It sits and bides its time)
+## State 92  (reached by: step 107: It sits and bides its time)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4112,18 +4037,18 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
     - button "The fog comes"
-    - button "against all odds, come what may"
     - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "a heart as good as gold"
-    - button "as sure as the sun will rise again"
     - button "on little cat feet."
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
-    - button "It sits looking"
     - button "It sits as still as death"
     - button "It sits and bides its time" [pressed]
+    - button "It sits looking"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -4134,7 +4059,47 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 95  (reached by: step 110: on little cat feet.)
+## State 93  (reached by: step 108: It sits looking)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: It sits looking"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "The fog comes"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "on little cat feet."
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits and bides its time"
+    - button "It sits looking" [pressed]
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 94  (reached by: step 109: on little cat feet.)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4152,58 +4117,18 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
     - button "The fog comes"
-    - button "against all odds, come what may"
     - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "a heart as good as gold"
-    - button "as sure as the sun will rise again"
     - button "on little cat feet." [pressed]
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
-    - button "It sits looking"
-    - button "It sits as still as death"
-    - button "It sits and bides its time" [pressed]
-    - button "Take the impression"
-  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
-- navigation "Page navigation":
-  - button "Back"
-  - link "EN195 Arcade":
-    - /url: en195-arcade.html
-  - link "Home":
-    - /url: index.html
-```
-
-## State 96  (reached by: step 111: It sits looking)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: It sits looking"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 1" [level=3]
-    - paragraph: "You pulled: The fog comes"
-    - button "The fog comes"
-    - button "against all odds, come what may"
-    - button "and time will heal it all in the end"
-    - heading "Empty channel, line 2" [level=3]
-    - paragraph: "You pulled: on little cat feet."
-    - button "a heart as good as gold"
-    - button "as sure as the sun will rise again"
-    - button "on little cat feet." [pressed]
-    - heading "Empty channel, line 3" [level=3]
-    - paragraph: "You pulled: It sits there, large as life,"
-    - button "It sits looking" [pressed]
     - button "It sits as still as death"
     - button "It sits and bides its time"
+    - button "It sits looking" [pressed]
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -4214,7 +4139,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 97  (reached by: step 112: It sits as still as death)
+## State 95  (reached by: step 110: It sits as still as death)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4232,18 +4157,18 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
     - button "The fog comes"
-    - button "against all odds, come what may"
     - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "a heart as good as gold"
-    - button "as sure as the sun will rise again"
     - button "on little cat feet." [pressed]
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
-    - button "It sits looking"
     - button "It sits as still as death" [pressed]
     - button "It sits and bides its time"
+    - button "It sits looking"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -4254,7 +4179,47 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 98  (reached by: step 114: The fog comes)
+## State 96  (reached by: step 111: It sits and bides its time)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: It sits and bides its time"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "The fog comes"
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "on little cat feet." [pressed]
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits and bides its time" [pressed]
+    - button "It sits looking"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 97  (reached by: step 113: The fog comes)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4272,58 +4237,18 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
     - button "The fog comes" [pressed]
-    - button "against all odds, come what may"
     - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "a heart as good as gold"
-    - button "as sure as the sun will rise again"
     - button "on little cat feet." [pressed]
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
-    - button "It sits looking"
-    - button "It sits as still as death"
-    - button "It sits and bides its time" [pressed]
-    - button "Take the impression"
-  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
-- navigation "Page navigation":
-  - button "Back"
-  - link "EN195 Arcade":
-    - /url: en195-arcade.html
-  - link "Home":
-    - /url: index.html
-```
-
-## State 99  (reached by: step 117: It sits looking)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Cliche Hunter
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Set: It sits looking"
-- main:
-  - region "Setting new type":
-    - heading "Set the type back" [level=2]
-    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
-    - heading "Empty channel, line 1" [level=3]
-    - paragraph: "You pulled: The fog comes"
-    - button "The fog comes" [pressed]
-    - button "against all odds, come what may"
-    - button "and time will heal it all in the end"
-    - heading "Empty channel, line 2" [level=3]
-    - paragraph: "You pulled: on little cat feet."
-    - button "a heart as good as gold"
-    - button "as sure as the sun will rise again"
-    - button "on little cat feet." [pressed]
-    - heading "Empty channel, line 3" [level=3]
-    - paragraph: "You pulled: It sits there, large as life,"
-    - button "It sits looking" [pressed]
     - button "It sits as still as death"
     - button "It sits and bides its time"
+    - button "It sits looking" [pressed]
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -4334,7 +4259,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 100  (reached by: step 118: It sits as still as death)
+## State 98  (reached by: step 116: It sits as still as death)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4352,18 +4277,18 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
     - button "The fog comes" [pressed]
-    - button "against all odds, come what may"
     - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "a heart as good as gold"
-    - button "as sure as the sun will rise again"
     - button "on little cat feet." [pressed]
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
-    - button "It sits looking"
     - button "It sits as still as death" [pressed]
     - button "It sits and bides its time"
+    - button "It sits looking"
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -4374,7 +4299,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 101  (reached by: step 119: It sits and bides its time)
+## State 99  (reached by: step 117: It sits and bides its time)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4392,18 +4317,58 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Empty channel, line 1" [level=3]
     - paragraph: "You pulled: The fog comes"
     - button "The fog comes" [pressed]
-    - button "against all odds, come what may"
     - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
     - heading "Empty channel, line 2" [level=3]
     - paragraph: "You pulled: on little cat feet."
-    - button "a heart as good as gold"
-    - button "as sure as the sun will rise again"
     - button "on little cat feet." [pressed]
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
     - heading "Empty channel, line 3" [level=3]
     - paragraph: "You pulled: It sits there, large as life,"
-    - button "It sits looking"
     - button "It sits as still as death"
     - button "It sits and bides its time" [pressed]
+    - button "It sits looking"
+    - button "Take the impression"
+  - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
+- navigation "Page navigation":
+  - button "Back"
+  - link "EN195 Arcade":
+    - /url: en195-arcade.html
+  - link "Home":
+    - /url: index.html
+```
+
+## State 100  (reached by: step 118: It sits looking)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Cliche Hunter
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Set: It sits looking"
+- main:
+  - region "Setting new type":
+    - heading "Set the type back" [level=2]
+    - paragraph: One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates.
+    - heading "Empty channel, line 1" [level=3]
+    - paragraph: "You pulled: The fog comes"
+    - button "The fog comes" [pressed]
+    - button "and time will heal it all in the end"
+    - button "against all odds, come what may"
+    - heading "Empty channel, line 2" [level=3]
+    - paragraph: "You pulled: on little cat feet."
+    - button "on little cat feet." [pressed]
+    - button "as sure as the sun will rise again"
+    - button "a heart as good as gold"
+    - heading "Empty channel, line 3" [level=3]
+    - paragraph: "You pulled: It sits there, large as life,"
+    - button "It sits as still as death"
+    - button "It sits and bides its time"
+    - button "It sits looking" [pressed]
     - button "Take the impression"
   - paragraph: All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.
 - navigation "Page navigation":
@@ -4428,11 +4393,11 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
 - step 9: pressed "Pull 8 lines" -> state 10. Heard: no sound. Announced: nothing announced
 - step 10: pressed "and time will heal it all in the end" -> state 11. Heard: no sound. Announced: Set: and time will heal it all in the end
 - step 11: pressed "against all odds, come what may" -> state 12. Heard: no sound. Announced: Set: against all odds, come what may
-- step 12: pressed "as sure as the sun will rise again" -> state 13. Heard: no sound. Announced: Set: as sure as the sun will rise again
-- step 13: pressed "a heart as good as gold" -> state 14. Heard: no sound. Announced: Set: a heart as good as gold
+- step 12: pressed "a heart as good as gold" -> state 13. Heard: no sound. Announced: Set: a heart as good as gold
+- step 13: pressed "as sure as the sun will rise again" -> state 14. Heard: no sound. Announced: Set: as sure as the sun will rise again
 - step 14: pressed "Skip to the game" -> state 14. Heard: no sound. Announced: nothing announced
-- step 15: pressed "when all is said and done" -> state 15. Heard: no sound. Announced: Set: when all is said and done
-- step 16: pressed "in the still of the night" -> state 16. Heard: no sound. Announced: Set: in the still of the night
+- step 15: pressed "in the still of the night" -> state 15. Heard: no sound. Announced: Set: in the still of the night
+- step 16: pressed "when all is said and done" -> state 16. Heard: no sound. Announced: Set: when all is said and done
 - step 17: pressed "washed by the rain" -> state 17. Heard: no sound. Announced: Set: washed by the rain
 - step 18: pressed "sparkling in the sun" -> state 18. Heard: no sound. Announced: Set: sparkling in the sun
 - step 19: pressed "glazed with rain" -> state 19. Heard: no sound. Announced: Set: glazed with rain
@@ -4445,9 +4410,9 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
 - step 26: pressed "as quiet as a mouse" -> state 26. Heard: no sound. Announced: Pulled: as quiet as a mouse
 - step 27: pressed "and then moves on." -> state 27. Heard: no sound. Announced: Pulled: and then moves on.
 - step 28: pressed "Pull 6 lines" -> state 28. Heard: no sound. Announced: nothing announced
-- step 29: pressed "It sits as still as death" -> state 29. Heard: no sound. Announced: Set: It sits as still as death
-- step 30: pressed "It sits looking" -> state 30. Heard: no sound. Announced: Set: It sits looking
-- step 31: pressed "It sits and bides its time" -> state 31. Heard: no sound. Announced: Set: It sits and bides its time
+- step 29: pressed "It sits and bides its time" -> state 29. Heard: no sound. Announced: Set: It sits and bides its time
+- step 30: pressed "It sits as still as death" -> state 30. Heard: no sound. Announced: Set: It sits as still as death
+- step 31: pressed "It sits looking" -> state 31. Heard: no sound. Announced: Set: It sits looking
 - step 32: pressed "still as a statue" -> state 32. Heard: no sound. Announced: Set: still as a statue
 - step 33: pressed "without a care in the world" -> state 33. Heard: no sound. Announced: Set: without a care in the world
 - step 34: pressed "on silent haunches" -> state 34. Heard: no sound. Announced: Set: on silent haunches
@@ -4476,14 +4441,14 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
 - step 57: pressed "And Spring herself, when she woke at dawn," -> state 54. Heard: no sound. Announced: Pulled: And Spring herself, when she woke at dawn,
 - step 58: pressed "Would scarcely know that we were gone." -> state 55. Heard: no sound. Announced: Pulled: Would scarcely know that we were gone.
 - step 59: pressed "Pull 11 lines" -> state 56. Heard: no sound. Announced: nothing announced
-- step 60: pressed "And wild plum trees in tremulous white;" -> state 57. Heard: no sound. Announced: Set: And wild plum trees in tremulous white;
-- step 61: pressed "And blossoms pure as the driven white;" -> state 58. Heard: no sound. Announced: Set: And blossoms pure as the driven white;
+- step 60: pressed "And blossoms pure as the driven white;" -> state 57. Heard: no sound. Announced: Set: And blossoms pure as the driven white;
+- step 61: pressed "And wild plum trees in tremulous white;" -> state 58. Heard: no sound. Announced: Set: And wild plum trees in tremulous white;
 - step 62: pressed "And trees all dressed in their purest white;" -> state 59. Heard: no sound. Announced: Set: And trees all dressed in their purest white;
-- step 63: pressed "as sure as the sun will rise again" -> state 60. Heard: no sound. Announced: Set: as sure as the sun will rise again
-- step 64: pressed "a heart as good as gold" -> state 61. Heard: no sound. Announced: Set: a heart as good as gold
-- step 65: pressed "And frogs in the pools singing at night," -> state 62. Heard: no sound. Announced: Set: And frogs in the pools singing at night,
-- step 66: pressed "And wild plum trees in tremulous white;" -> state 63. Heard: no sound. Announced: Set: And wild plum trees in tremulous white;
-- step 67: pressed "And blossoms pure as the driven white;" -> state 64. Heard: no sound. Announced: Set: And blossoms pure as the driven white;
+- step 63: pressed "And frogs in the pools singing at night," -> state 60. Heard: no sound. Announced: Set: And frogs in the pools singing at night,
+- step 64: pressed "as sure as the sun will rise again" -> state 61. Heard: no sound. Announced: Set: as sure as the sun will rise again
+- step 65: pressed "a heart as good as gold" -> state 62. Heard: no sound. Announced: Set: a heart as good as gold
+- step 66: pressed "And blossoms pure as the driven white;" -> state 63. Heard: no sound. Announced: Set: And blossoms pure as the driven white;
+- step 67: pressed "And wild plum trees in tremulous white;" -> state 64. Heard: no sound. Announced: Set: And wild plum trees in tremulous white;
 - step 68: pressed "And trees all dressed in their purest white;" -> state 62. Heard: no sound. Announced: Set: And trees all dressed in their purest white;
 - step 69: pressed "There will come soft rains and the smell of the ground," -> state 65. Heard: no sound. Announced: Set: There will come soft rains and the smell of the ground,
 - step 70: pressed "Robins will wear their feathery fire," -> state 66. Heard: no sound. Announced: Set: Robins will wear their feathery fire,
@@ -4495,13 +4460,13 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
 - step 76: pressed "And Spring herself, when she woke at dawn," -> state 72. Heard: no sound. Announced: Set: And Spring herself, when she woke at dawn,
 - step 77: pressed "Would scarcely know that we were gone." -> state 73. Heard: no sound. Announced: Set: Would scarcely know that we were gone.
 - step 78: pressed "And Spring herself, when she woke at dawn," -> state 74. Heard: no sound. Announced: Set: And Spring herself, when she woke at dawn,
-- step 79: pressed "If mankind perished utterly;" -> state 0. Heard: no sound. Announced: nothing announced
+- step 79: pressed "as sure as the sun will rise again" -> state 0. Heard: no sound. Announced: nothing announced
 - step 80: pressed "Open the first form" -> state 1. Heard: no sound. Announced: nothing announced
 - step 81: pressed "so much depends" -> state 2. Heard: no sound. Announced: Pulled: so much depends
 - step 82: pressed "Pull 1 line" -> state 75. Heard: no sound. Announced: nothing announced
-- step 83: pressed "and time will heal it all in the end" -> state 76. Heard: no sound. Announced: Set: and time will heal it all in the end
-- step 84: pressed "so much depends" -> state 77. Heard: no sound. Announced: Set: so much depends
-- step 85: pressed "against all odds, come what may" -> state 78. Heard: no sound. Announced: Set: against all odds, come what may
+- step 83: pressed "against all odds, come what may" -> state 76. Heard: no sound. Announced: Set: against all odds, come what may
+- step 84: pressed "and time will heal it all in the end" -> state 77. Heard: no sound. Announced: Set: and time will heal it all in the end
+- step 85: pressed "so much depends" -> state 78. Heard: no sound. Announced: Set: so much depends
 - step 86: pressed "Take the impression" -> state 79. Heard: no sound. Announced: The impression is printed. 0 of 1 plates found.
 - step 87: pressed "Set this one again" -> state 1. Heard: no sound. Announced: nothing announced
 - step 88: pressed "upon" -> state 80. Heard: no sound. Announced: Pulled: upon
@@ -4509,33 +4474,33 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
 - step 90: pressed "Pull 2 lines" -> state 82. Heard: no sound. Announced: nothing announced
 - step 91: pressed "upon" -> state 83. Heard: no sound. Announced: Set: upon
 - step 92: pressed "a red wheel" -> state 84. Heard: no sound. Announced: Set: a red wheel
-- step 93: pressed "as sure as the sun will rise again" -> state 85. Heard: no sound. Announced: Set: as sure as the sun will rise again
-- step 94: pressed "a heart as good as gold" -> state 86. Heard: no sound. Announced: Set: a heart as good as gold
-- step 95: pressed "against all odds, come what may" -> state 87. Heard: no sound. Announced: Set: against all odds, come what may
-- step 96: pressed "upon" -> state 86. Heard: no sound. Announced: Set: upon
-- step 97: pressed "and time will heal it all in the end" -> state 88. Heard: no sound. Announced: Set: and time will heal it all in the end
-- step 98: pressed "a red wheel" -> state 89. Heard: no sound. Announced: Set: a red wheel
-- step 99: pressed "as sure as the sun will rise again" -> state 90. Heard: no sound. Announced: Set: as sure as the sun will rise again
-- step 100: pressed "a heart as good as gold" -> state 88. Heard: no sound. Announced: Set: a heart as good as gold
-- step 101: pressed "Take the impression" -> state 79. Heard: no sound. Announced: The impression is printed. 0 of 1 plates found.
-- step 102: pressed "Next form" -> state 21. Heard: no sound. Announced: nothing announced
-- step 103: pressed "The fog comes" -> state 22. Heard: no sound. Announced: Pulled: The fog comes
-- step 104: pressed "on little cat feet." -> state 23. Heard: no sound. Announced: Pulled: on little cat feet.
-- step 105: pressed "It sits there, large as life," -> state 24. Heard: no sound. Announced: Pulled: It sits there, large as life,
-- step 106: pressed "Pull 3 lines" -> state 91. Heard: no sound. Announced: nothing announced
-- step 107: pressed "It sits looking" -> state 92. Heard: no sound. Announced: Set: It sits looking
-- step 108: pressed "It sits as still as death" -> state 93. Heard: no sound. Announced: Set: It sits as still as death
-- step 109: pressed "It sits and bides its time" -> state 94. Heard: no sound. Announced: Set: It sits and bides its time
-- step 110: pressed "on little cat feet." -> state 95. Heard: no sound. Announced: Set: on little cat feet.
-- step 111: pressed "It sits looking" -> state 96. Heard: no sound. Announced: Set: It sits looking
-- step 112: pressed "It sits as still as death" -> state 97. Heard: no sound. Announced: Set: It sits as still as death
-- step 113: pressed "It sits and bides its time" -> state 95. Heard: no sound. Announced: Set: It sits and bides its time
-- step 114: pressed "The fog comes" -> state 98. Heard: no sound. Announced: Set: The fog comes
-- step 115: pressed "The fog comes" -> state 98. Heard: no sound. Announced: nothing announced
-- step 116: pressed "on little cat feet." -> state 98. Heard: no sound. Announced: Set: on little cat feet.
-- step 117: pressed "It sits looking" -> state 99. Heard: no sound. Announced: Set: It sits looking
-- step 118: pressed "It sits as still as death" -> state 100. Heard: no sound. Announced: Set: It sits as still as death
-- step 119: pressed "It sits and bides its time" -> state 101. Heard: no sound. Announced: Set: It sits and bides its time
+- step 93: pressed "a heart as good as gold" -> state 85. Heard: no sound. Announced: Set: a heart as good as gold
+- step 94: pressed "upon" -> state 85. Heard: no sound. Announced: Set: upon
+- step 95: pressed "and time will heal it all in the end" -> state 86. Heard: no sound. Announced: Set: and time will heal it all in the end
+- step 96: pressed "against all odds, come what may" -> state 87. Heard: no sound. Announced: Set: against all odds, come what may
+- step 97: pressed "a red wheel" -> state 88. Heard: no sound. Announced: Set: a red wheel
+- step 98: pressed "a heart as good as gold" -> state 87. Heard: no sound. Announced: Set: a heart as good as gold
+- step 99: pressed "as sure as the sun will rise again" -> state 89. Heard: no sound. Announced: Set: as sure as the sun will rise again
+- step 100: pressed "Take the impression" -> state 79. Heard: no sound. Announced: The impression is printed. 0 of 1 plates found.
+- step 101: pressed "Next form" -> state 21. Heard: no sound. Announced: nothing announced
+- step 102: pressed "The fog comes" -> state 22. Heard: no sound. Announced: Pulled: The fog comes
+- step 103: pressed "on little cat feet." -> state 23. Heard: no sound. Announced: Pulled: on little cat feet.
+- step 104: pressed "It sits there, large as life," -> state 24. Heard: no sound. Announced: Pulled: It sits there, large as life,
+- step 105: pressed "Pull 3 lines" -> state 90. Heard: no sound. Announced: nothing announced
+- step 106: pressed "It sits as still as death" -> state 91. Heard: no sound. Announced: Set: It sits as still as death
+- step 107: pressed "It sits and bides its time" -> state 92. Heard: no sound. Announced: Set: It sits and bides its time
+- step 108: pressed "It sits looking" -> state 93. Heard: no sound. Announced: Set: It sits looking
+- step 109: pressed "on little cat feet." -> state 94. Heard: no sound. Announced: Set: on little cat feet.
+- step 110: pressed "It sits as still as death" -> state 95. Heard: no sound. Announced: Set: It sits as still as death
+- step 111: pressed "It sits and bides its time" -> state 96. Heard: no sound. Announced: Set: It sits and bides its time
+- step 112: pressed "It sits looking" -> state 94. Heard: no sound. Announced: Set: It sits looking
+- step 113: pressed "The fog comes" -> state 97. Heard: no sound. Announced: Set: The fog comes
+- step 114: pressed "The fog comes" -> state 97. Heard: no sound. Announced: nothing announced
+- step 115: pressed "on little cat feet." -> state 97. Heard: no sound. Announced: Set: on little cat feet.
+- step 116: pressed "It sits as still as death" -> state 98. Heard: no sound. Announced: Set: It sits as still as death
+- step 117: pressed "It sits and bides its time" -> state 99. Heard: no sound. Announced: Set: It sits and bides its time
+- step 118: pressed "It sits looking" -> state 100. Heard: no sound. Announced: Set: It sits looking
+- step 119: pressed "on little cat feet." -> state 100. Heard: no sound. Announced: Set: on little cat feet.
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

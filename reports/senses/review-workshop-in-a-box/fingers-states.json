@@ -1,0 +1,90 @@
+{
+ "stamp": "build review-workshop-in-a-box.html \u00b7 md5 a6cfd5e5c2e68f0f467a548feecd7e50 \u00b7 crawled 2026-12-14T18:25:17+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Start over",
+     159
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Start over",
+     159
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Start over",
+     159
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Begin": 1,
+  "Start over": 2,
+  "Back": 4,
+  "Read the warm-up piece": 6,
+  "I've read it \u2014 let me respond": 7,
+  "Back to the piece": 8
+ }
+}

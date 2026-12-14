@@ -5,7 +5,7 @@
  "median_first_ms": 60,
  "frames": 213,
  "p50_ms": 16.7,
- "p95_ms": 16.8,
+ "p95_ms": 16.7,
  "longest_task_ms": 0,
  "halts": [],
  "warns": [],

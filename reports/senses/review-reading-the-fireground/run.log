@@ -1,22 +1,22 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
 == STUDIO SENSES  ./review-reading-the-fireground.html
-  SENSES CRAWL  review-reading-the-fireground.html  md5 d7ee29c70587c05bf61847b0bda6e78c
+  SENSES CRAWL  review-reading-the-fireground.html  md5 1a7b4027791d2be06673ea8723eb4fa0
     states 60 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-reading-the-fireground/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  review-reading-the-fireground.html  md5 d7ee29c70587c05bf61847b0bda6e78c
+  STUDIO EARS · LAYER 1  review-reading-the-fireground.html  md5 1a7b4027791d2be06673ea8723eb4fa0
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-reading-the-fireground.html  md5 d7ee29c70587c05bf61847b0bda6e78c  (120 taps, 60 states)
+  STUDIO FINGERS · PLAY  review-reading-the-fireground.html  md5 1a7b4027791d2be06673ea8723eb4fa0  (120 taps, 60 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-reading-the-fireground.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 248  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 247  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -25,18 +25,11 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
   PASS ./review-reading-the-fireground.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 8 defect(s):
-         OBSCURED [default] focused a "Skip to content" is more than half hidden under header (SC 2.4.11). Add scroll-padding.
+       HALT — 1 defect(s):
          ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 60px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] span.ch3 "Under Load" leaves button.casecard by 3px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] span.cp "A partial building collapse " leaves button.casecard by 21px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] span.cmeta "Structural collapse · 3 deci" leaves button.casecard by 23px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] span.ch3 "Reading the Smoke" leaves button.casecard by 23px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] span.cp "A house fire before flashove" leaves button.casecard by 18px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] span.cmeta "Fire behavior · 3 decisions" leaves button.casecard by 15px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
-  PERSONAS  review-reading-the-fireground.html  md5 d7ee29c70587c05bf61847b0bda6e78c
+  PERSONAS  review-reading-the-fireground.html  md5 1a7b4027791d2be06673ea8723eb4fa0
     sighted.md 548 lines · ear.md 438 lines · fingers-states.json: 183 under-floor targets across 60 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-reading-the-fireground; they predict, the founder's play grades)
 exit=1

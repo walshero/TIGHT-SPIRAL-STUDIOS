@@ -1,36 +1,30 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   FAIL p18-pinned-link-in-stage.html    expect PASS got HALT
-eyes-selftest:   SELF-TEST FAILED — 1/40 canaries misgraded.
-eyes-selftest:       expected PASS, got HALT
-eyes-selftest:         - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
-eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
 == STUDIO SENSES  ./review-cliche-cowpaths.html
-  SENSES CRAWL  review-cliche-cowpaths.html  md5 0376b52db669e216ab1d97e157d99c71
+  SENSES CRAWL  review-cliche-cowpaths.html  md5 1b75c768b1ec068bb148c77ac2401ff1
     states 1 · steps 1 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-cowpaths/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  review-cliche-cowpaths.html  md5 0376b52db669e216ab1d97e157d99c71
+  STUDIO EARS · LAYER 1  review-cliche-cowpaths.html  md5 1b75c768b1ec068bb148c77ac2401ff1
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-cliche-cowpaths.html  md5 0376b52db669e216ab1d97e157d99c71  (1 taps, 1 states)
+  STUDIO FINGERS · PLAY  review-cliche-cowpaths.html  md5 1b75c768b1ec068bb148c77ac2401ff1  (1 taps, 1 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-cliche-cowpaths.html
     taps 0  answered 0  median first answer ~None ms
-    frames 103  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 104  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./review-cliche-cowpaths.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-        expected PASS, got HALT
-          - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
-          - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-cliche-cowpaths.html  md5 0376b52db669e216ab1d97e157d99c71
+  PERSONAS  review-cliche-cowpaths.html  md5 1b75c768b1ec068bb148c77ac2401ff1
     sighted.md 15 lines · ear.md 23 lines · fingers-states.json: 0 under-floor targets across 1 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-cowpaths; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-cowpaths; they predict, the founder's play grades)
+exit=0

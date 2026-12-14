@@ -1,5 +1,5 @@
 {
- "stamp": "build review-funny-boneys-factory.html \u00b7 md5 70bf5d1c5e1d49076c89b965c693faa1 \u00b7 crawled 2026-12-14T18:08:46+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-funny-boneys-factory.html \u00b7 md5 70bf5d1c5e1d49076c89b965c693faa1 \u00b7 crawled 2026-12-14T18:18:43+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -375,7 +375,7 @@
   },
   {
    "state": 9,
-   "controls_in_view": 2,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -390,8 +390,14 @@
   },
   {
    "state": 10,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
+   "controls_in_view": 8,
+   "under_tap_floor": [
+    [
+     "Show the engine underneath",
+     220,
+     33
+    ]
+   ],
    "above_thumb_arc": [
     [
      "The studio",
@@ -405,8 +411,14 @@
   },
   {
    "state": 11,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
+   "controls_in_view": 8,
+   "under_tap_floor": [
+    [
+     "Show the engine underneath",
+     220,
+     33
+    ]
+   ],
    "above_thumb_arc": [
     [
      "The studio",
@@ -420,6 +432,27 @@
   },
   {
    "state": 12,
+   "controls_in_view": 8,
+   "under_tap_floor": [
+    [
+     "Show the engine underneath",
+     220,
+     33
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 13,
    "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -434,74 +467,9 @@
    ]
   },
   {
-   "state": 13,
-   "controls_in_view": 12,
-   "under_tap_floor": [
-    [
-     "One sleepy cat",
-     122,
-     33
-    ],
-    [
-     "A room of kids",
-     118,
-     33
-    ],
-    [
-     "Tired grown-ups",
-     129,
-     33
-    ],
-    [
-     "Strangers online",
-     131,
-     33
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "The studio",
-     9
-    ],
-    [
-     "The cabinet",
-     9
-    ],
-    [
-     "The Clumsy Hero our marble tri",
-     142
-    ],
-    [
-     "The Traitor Pail the bucket ev",
-     142
-    ]
-   ]
-  },
-  {
    "state": 14,
-   "controls_in_view": 12,
-   "under_tap_floor": [
-    [
-     "One sleepy cat",
-     122,
-     33
-    ],
-    [
-     "A room of kids",
-     118,
-     33
-    ],
-    [
-     "Tired grown-ups",
-     129,
-     33
-    ],
-    [
-     "Strangers online",
-     131,
-     33
-    ]
-   ],
+   "controls_in_view": 7,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -510,42 +478,13 @@
     [
      "The cabinet",
      9
-    ],
-    [
-     "The Clumsy Hero our marble tri",
-     140
-    ],
-    [
-     "The Traitor Pail the bucket ev",
-     142
     ]
    ]
   },
   {
    "state": 15,
-   "controls_in_view": 12,
-   "under_tap_floor": [
-    [
-     "One sleepy cat",
-     122,
-     33
-    ],
-    [
-     "A room of kids",
-     118,
-     33
-    ],
-    [
-     "Tired grown-ups",
-     129,
-     33
-    ],
-    [
-     "Strangers online",
-     131,
-     33
-    ]
-   ],
+   "controls_in_view": 7,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -554,14 +493,6 @@
     [
      "The cabinet",
      9
-    ],
-    [
-     "The Clumsy Hero our marble tri",
-     142
-    ],
-    [
-     "The Traitor Pail the bucket ev",
-     140
     ]
    ]
   },
@@ -611,8 +542,29 @@
   },
   {
    "state": 17,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
+   "controls_in_view": 12,
+   "under_tap_floor": [
+    [
+     "One sleepy cat",
+     122,
+     33
+    ],
+    [
+     "A room of kids",
+     118,
+     33
+    ],
+    [
+     "Tired grown-ups",
+     129,
+     33
+    ],
+    [
+     "Strangers online",
+     131,
+     33
+    ]
+   ],
    "above_thumb_arc": [
     [
      "The studio",
@@ -621,13 +573,42 @@
     [
      "The cabinet",
      9
+    ],
+    [
+     "The Clumsy Hero our marble tri",
+     140
+    ],
+    [
+     "The Traitor Pail the bucket ev",
+     142
     ]
    ]
   },
   {
    "state": 18,
-   "controls_in_view": 2,
-   "under_tap_floor": [],
+   "controls_in_view": 12,
+   "under_tap_floor": [
+    [
+     "One sleepy cat",
+     122,
+     33
+    ],
+    [
+     "A room of kids",
+     118,
+     33
+    ],
+    [
+     "Tired grown-ups",
+     129,
+     33
+    ],
+    [
+     "Strangers online",
+     131,
+     33
+    ]
+   ],
    "above_thumb_arc": [
     [
      "The studio",
@@ -636,16 +617,39 @@
     [
      "The cabinet",
      9
+    ],
+    [
+     "The Clumsy Hero our marble tri",
+     142
+    ],
+    [
+     "The Traitor Pail the bucket ev",
+     140
     ]
    ]
   },
   {
    "state": 19,
-   "controls_in_view": 8,
+   "controls_in_view": 12,
    "under_tap_floor": [
     [
-     "Show the engine underneath",
-     220,
+     "One sleepy cat",
+     122,
+     33
+    ],
+    [
+     "A room of kids",
+     118,
+     33
+    ],
+    [
+     "Tired grown-ups",
+     129,
+     33
+    ],
+    [
+     "Strangers online",
+     131,
      33
     ]
    ],
@@ -657,19 +661,21 @@
     [
      "The cabinet",
      9
+    ],
+    [
+     "The Clumsy Hero our marble tri",
+     142
+    ],
+    [
+     "The Traitor Pail the bucket ev",
+     142
     ]
    ]
   },
   {
    "state": 20,
-   "controls_in_view": 8,
-   "under_tap_floor": [
-    [
-     "Show the engine underneath",
-     220,
-     33
-    ]
-   ],
+   "controls_in_view": 3,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -683,7 +689,7 @@
   },
   {
    "state": 21,
-   "controls_in_view": 8,
+   "controls_in_view": 10,
    "under_tap_floor": [
     [
      "Show the engine underneath",
@@ -699,13 +705,27 @@
     [
      "The cabinet",
      9
+    ],
+    [
+     "\"Was that funny?\" \u2014 yes / no O",
+     189
+    ],
+    [
+     "Count the real laughs Measure ",
+     267
     ]
    ]
   },
   {
    "state": 22,
-   "controls_in_view": 2,
-   "under_tap_floor": [],
+   "controls_in_view": 5,
+   "under_tap_floor": [
+    [
+     "Hide the engine",
+     136,
+     33
+    ]
+   ],
    "above_thumb_arc": [
     [
      "The studio",
@@ -714,6 +734,18 @@
     [
      "The cabinet",
      9
+    ],
+    [
+     "Recalibrate & go again",
+     -6
+    ],
+    [
+     "Carry this out",
+     54
+    ],
+    [
+     "Hide the engine",
+     123
     ]
    ]
   },
@@ -738,21 +770,21 @@
     ],
     [
      "\"Was that funny?\" \u2014 yes / no O",
-     188
+     189
     ],
     [
      "Count the real laughs Measure ",
-     266
+     267
     ]
    ]
   },
   {
    "state": 24,
-   "controls_in_view": 5,
+   "controls_in_view": 10,
    "under_tap_floor": [
     [
-     "Hide the engine",
-     136,
+     "Show the engine underneath",
+     220,
      33
     ]
    ],
@@ -766,29 +798,19 @@
      9
     ],
     [
-     "Recalibrate & go again",
-     -7
+     "\"Was that funny?\" \u2014 yes / no O",
+     189
     ],
     [
-     "Carry this out",
-     53
-    ],
-    [
-     "Hide the engine",
-     122
+     "Count the real laughs Measure ",
+     267
     ]
    ]
   },
   {
    "state": 25,
-   "controls_in_view": 10,
-   "under_tap_floor": [
-    [
-     "Show the engine underneath",
-     220,
-     33
-    ]
-   ],
+   "controls_in_view": 7,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -797,49 +819,12 @@
     [
      "The cabinet",
      9
-    ],
-    [
-     "\"Was that funny?\" \u2014 yes / no O",
-     189
-    ],
-    [
-     "Count the real laughs Measure ",
-     267
     ]
    ]
   },
   {
    "state": 26,
-   "controls_in_view": 10,
-   "under_tap_floor": [
-    [
-     "Show the engine underneath",
-     220,
-     33
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "The studio",
-     9
-    ],
-    [
-     "The cabinet",
-     9
-    ],
-    [
-     "\"Was that funny?\" \u2014 yes / no O",
-     189
-    ],
-    [
-     "Count the real laughs Measure ",
-     267
-    ]
-   ]
-  },
-  {
-   "state": 27,
-   "controls_in_view": 3,
+   "controls_in_view": 2,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -864,22 +849,22 @@
   "Tired grown-ups": 8,
   "Strangers online": 9,
   "Show the crowd": 10,
-  "How this plays": 11,
-  "Spellcaster": 12,
-  "Coder": 13,
-  "Storyteller": 14,
-  "Got it \u2014 let me play": 15,
-  "The Clumsy Hero our marble trips at the ": 16,
-  "The Traitor Pail the bucket everyone tru": 17,
-  "The Sudden Chicken nobody wrote a chicke": 18,
-  "The Floor Rebels even the ground has had": 19,
-  "Back to the scene": 20,
-  "\"Was that funny?\" \u2014 yes / no One blunt q": 23,
-  "Count the real laughs Measure what bodie": 24,
-  "Adaptive: ask, then follow up Ask, then ": 25,
-  "Recalibrate & go again": 26,
-  "Carry this out": 31,
-  "Show the engine underneath": 32,
-  "Hide the engine": 33
+  "\"Was that funny?\" \u2014 yes / no One blunt q": 11,
+  "Count the real laughs Measure what bodie": 12,
+  "Adaptive: ask, then follow up Ask, then ": 13,
+  "Recalibrate & go again": 14,
+  "Back to the scene": 15,
+  "How this plays": 16,
+  "Spellcaster": 17,
+  "Coder": 18,
+  "Storyteller": 19,
+  "Got it \u2014 let me play": 20,
+  "The Clumsy Hero our marble trips at the ": 21,
+  "The Traitor Pail the bucket everyone tru": 22,
+  "The Sudden Chicken nobody wrote a chicke": 23,
+  "The Floor Rebels even the ground has had": 24,
+  "Carry this out": 26,
+  "Show the engine underneath": 27,
+  "Hide the engine": 28
  }
 }

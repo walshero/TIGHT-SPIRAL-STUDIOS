@@ -1,0 +1,20 @@
+{
+ "build": "./review-the-tell.html",
+ "taps": 1,
+ "answered": 1,
+ "median_first_ms": 60,
+ "frames": 134,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [],
+ "rows": [
+  {
+   "control": "button#toLens",
+   "label": "Pick your lens \u2192",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

@@ -1,36 +1,33 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   FAIL p18-pinned-link-in-stage.html    expect PASS got HALT
-eyes-selftest:   SELF-TEST FAILED — 1/40 canaries misgraded.
-eyes-selftest:       expected PASS, got HALT
-eyes-selftest:         - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
-eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
 == STUDIO SENSES  ./review-close-the-loop.html
-  SENSES CRAWL  review-close-the-loop.html  md5 42c0ec84aefb7c4fcb07f0ac1f7b145d
-    states 11 · steps 33 · audio sources 0 · page errors 0 · external requests 0
+  SENSES CRAWL  review-close-the-loop.html  md5 c97c3ed2e892032117addc379e937686
+    states 11 · steps 34 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-close-the-loop/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  review-close-the-loop.html  md5 42c0ec84aefb7c4fcb07f0ac1f7b145d
+  STUDIO EARS · LAYER 1  review-close-the-loop.html  md5 c97c3ed2e892032117addc379e937686
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-close-the-loop.html  md5 42c0ec84aefb7c4fcb07f0ac1f7b145d  (33 taps, 11 states)
+  STUDIO FINGERS · PLAY  review-close-the-loop.html  md5 c97c3ed2e892032117addc379e937686  (34 taps, 11 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-close-the-loop.html
     taps 6  answered 6  median first answer ~60 ms
-    frames 261  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 272  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./review-close-the-loop.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-        expected PASS, got HALT
-          - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
-          - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
+       HALT — 1 defect(s):
+         IMAGE_FLOOR [default] first screen is 0% image (floor 50). 1 scene element(s): svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
+       ADAPTIVITY — 4 advisory (not a HALT; OS §3.1 selectable profiles):
+    === 1 of 1 at HALT ===
 -- personas
-  PERSONAS  review-close-the-loop.html  md5 42c0ec84aefb7c4fcb07f0ac1f7b145d
-    sighted.md 118 lines · ear.md 105 lines · fingers-states.json: 0 under-floor targets across 11 states
+  PERSONAS  review-close-the-loop.html  md5 c97c3ed2e892032117addc379e937686
+    sighted.md 119 lines · ear.md 106 lines · fingers-states.json: 0 under-floor targets across 11 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-close-the-loop; they predict, the founder's play grades)
 exit=1

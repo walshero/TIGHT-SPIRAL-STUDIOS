@@ -1,12 +1,12 @@
 {
  "build": "review-cliche-city.html",
- "md5": "de528ed535b4221f4e775d3581b3039a",
- "sha256": "75139a2481feb3eeb3e7cce8b04e66225f09fcd1f7b872f8498cc8d92506a419",
+ "md5": "481cb53823ba3cded47c7baba70c7d1e",
+ "sha256": "8bfd374f373941ee52e07d6eec83ecdf2ac14f399d042f02afb4574d1d0ad0ed",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T18:04:52+0000",
+ "crawled": "2026-12-14T18:14:07+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -592,7 +592,7 @@
   {
    "n": 3,
    "sig": "fc854e42c3c0",
-   "reached_by": "step 17: Drop / place",
+   "reached_by": "step 15: Drop / place",
    "png": "states/03.png",
    "aria": "states/03.aria.txt",
    "screen": "",
@@ -778,7 +778,7 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v16 75e938c\n\nSCORE0\nFLOORS0\nLANDMARKS0\nPLACED12\nURBAN SPRAWL\nGame over\n\nYou raised 0 floors and 0 landmarks \u2014 score 0.\n\nSprawl got ahead of you. Rotate more, zone tighter, and the floors will come.\n\nREZONE\n\u2039 CABINET\nBack\nHome\n\u25c0\n\u25b6\nROTATE\nDROP",
+   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v16 75e938c\n\nSCORE0\nFLOORS0\nLANDMARKS0\nPLACED10\nURBAN SPRAWL\nGame over\n\nYou raised 0 floors and 0 landmarks \u2014 score 0.\n\nSprawl got ahead of you. Rotate more, zone tighter, and the floors will come.\n\nREZONE\n\u2039 CABINET\nBack\nHome\n\u25c0\n\u25b6\nROTATE\nDROP",
    "headings": [
     "Game over"
    ]
@@ -792,7 +792,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1470,
+   "t_click": 1435,
    "box": [
     280,
     79,
@@ -813,7 +813,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2110,
+   "t_click": 2060,
    "box": [
     96,
     548,
@@ -834,7 +834,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2774,
+   "t_click": 2701,
    "box": [
     294,
     668,
@@ -855,7 +855,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3331,
+   "t_click": 3253,
    "box": [
     14,
     742,
@@ -876,7 +876,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3886,
+   "t_click": 3804,
    "box": [
     108,
     742,
@@ -897,7 +897,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4442,
+   "t_click": 4358,
    "box": [
     304,
     742,
@@ -918,7 +918,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4998,
+   "t_click": 4910,
    "box": [
     304,
     742,
@@ -939,7 +939,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5553,
+   "t_click": 5461,
    "box": [
     304,
     742,
@@ -960,7 +960,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6108,
+   "t_click": 6011,
    "box": [
     304,
     742,
@@ -981,7 +981,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6664,
+   "t_click": 6562,
    "box": [
     304,
     742,
@@ -1002,7 +1002,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7219,
+   "t_click": 7113,
    "box": [
     304,
     742,
@@ -1023,7 +1023,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7773,
+   "t_click": 7663,
    "box": [
     304,
     742,
@@ -1044,7 +1044,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8330,
+   "t_click": 8214,
    "box": [
     304,
     742,
@@ -1065,7 +1065,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8886,
+   "t_click": 8763,
    "box": [
     304,
     742,
@@ -1086,7 +1086,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9442,
+   "t_click": 9315,
    "box": [
     304,
     742,
@@ -1104,10 +1104,10 @@
    "n": 15,
    "label": "Drop / place",
    "from": 2,
-   "to": 2,
-   "new_state": false,
+   "to": 3,
+   "new_state": true,
    "needs_scroll": false,
-   "t_click": 9998,
+   "t_click": 9866,
    "box": [
     304,
     742,
@@ -1123,17 +1123,17 @@
   },
   {
    "n": 16,
-   "label": "Drop / place",
-   "from": 2,
+   "label": "REZONE",
+   "from": 3,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10554,
+   "t_click": 10482,
    "box": [
-    304,
-    742,
-    82,
-    82
+    131,
+    494,
+    138,
+    44
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1146,10 +1146,10 @@
    "n": 17,
    "label": "Drop / place",
    "from": 2,
-   "to": 3,
-   "new_state": true,
+   "to": 2,
+   "new_state": false,
    "needs_scroll": false,
-   "t_click": 11107,
+   "t_click": 11033,
    "box": [
     304,
     742,
@@ -1165,17 +1165,17 @@
   },
   {
    "n": 18,
-   "label": "REZONE",
-   "from": 3,
+   "label": "Drop / place",
+   "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11733,
+   "t_click": 11584,
    "box": [
-    131,
-    494,
-    138,
-    44
+    304,
+    742,
+    82,
+    82
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1191,7 +1191,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 12287,
+   "t_click": 12134,
    "box": [
     304,
     742,
@@ -1212,7 +1212,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 12842,
+   "t_click": 12684,
    "box": [
     304,
     742,
@@ -1233,7 +1233,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 13396,
+   "t_click": 13234,
    "box": [
     304,
     742,
@@ -1254,7 +1254,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 13953,
+   "t_click": 13784,
    "box": [
     304,
     742,
@@ -1275,7 +1275,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14507,
+   "t_click": 14334,
    "box": [
     304,
     742,
@@ -1296,7 +1296,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15064,
+   "t_click": 14883,
    "box": [
     304,
     742,
@@ -1317,7 +1317,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15619,
+   "t_click": 15434,
    "box": [
     304,
     742,
@@ -1338,7 +1338,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16174,
+   "t_click": 15986,
    "box": [
     304,
     742,
@@ -1359,7 +1359,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16732,
+   "t_click": 16537,
    "box": [
     304,
     742,
@@ -1380,7 +1380,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17286,
+   "t_click": 17089,
    "box": [
     304,
     742,
@@ -1401,7 +1401,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17840,
+   "t_click": 17640,
    "box": [
     304,
     742,
@@ -1419,10 +1419,10 @@
    "n": 30,
    "label": "Drop / place",
    "from": 2,
-   "to": 2,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18398,
+   "t_click": 18191,
    "box": [
     304,
     742,
@@ -1438,17 +1438,17 @@
   },
   {
    "n": 31,
-   "label": "Drop / place",
-   "from": 2,
+   "label": "REZONE",
+   "from": 3,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18953,
+   "t_click": 18742,
    "box": [
-    304,
-    742,
-    82,
-    82
+    131,
+    494,
+    138,
+    44
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1461,10 +1461,10 @@
    "n": 32,
    "label": "Drop / place",
    "from": 2,
-   "to": 3,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19507,
+   "t_click": 19292,
    "box": [
     304,
     742,
@@ -1480,17 +1480,17 @@
   },
   {
    "n": 33,
-   "label": "REZONE",
-   "from": 3,
+   "label": "Drop / place",
+   "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20065,
+   "t_click": 19841,
    "box": [
-    131,
-    494,
-    138,
-    44
+    304,
+    742,
+    82,
+    82
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1506,7 +1506,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20620,
+   "t_click": 20390,
    "box": [
     304,
     742,
@@ -1527,7 +1527,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21173,
+   "t_click": 20940,
    "box": [
     304,
     742,
@@ -1548,7 +1548,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21729,
+   "t_click": 21490,
    "box": [
     304,
     742,
@@ -1569,7 +1569,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22285,
+   "t_click": 22041,
    "box": [
     304,
     742,
@@ -1590,7 +1590,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22838,
+   "t_click": 22591,
    "box": [
     304,
     742,
@@ -1611,7 +1611,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23394,
+   "t_click": 23141,
    "box": [
     304,
     742,
@@ -1632,7 +1632,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23953,
+   "t_click": 23691,
    "box": [
     304,
     742,
@@ -1653,7 +1653,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 24508,
+   "t_click": 24241,
    "box": [
     304,
     742,
@@ -1674,7 +1674,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25064,
+   "t_click": 24791,
    "box": [
     304,
     742,
@@ -1695,7 +1695,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25620,
+   "t_click": 25340,
    "box": [
     304,
     742,
@@ -1716,7 +1716,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26176,
+   "t_click": 25891,
    "box": [
     304,
     742,
@@ -1734,10 +1734,10 @@
    "n": 45,
    "label": "Drop / place",
    "from": 2,
-   "to": 2,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26733,
+   "t_click": 26441,
    "box": [
     304,
     742,
@@ -1753,17 +1753,17 @@
   },
   {
    "n": 46,
-   "label": "Drop / place",
-   "from": 2,
+   "label": "REZONE",
+   "from": 3,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27287,
+   "t_click": 26992,
    "box": [
-    304,
-    742,
-    82,
-    82
+    131,
+    494,
+    138,
+    44
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1776,10 +1776,10 @@
    "n": 47,
    "label": "Drop / place",
    "from": 2,
-   "to": 3,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27843,
+   "t_click": 27542,
    "box": [
     304,
     742,
@@ -1795,17 +1795,17 @@
   },
   {
    "n": 48,
-   "label": "REZONE",
-   "from": 3,
+   "label": "Drop / place",
+   "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28404,
+   "t_click": 28093,
    "box": [
-    131,
-    494,
-    138,
-    44
+    304,
+    742,
+    82,
+    82
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1821,7 +1821,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28960,
+   "t_click": 28642,
    "box": [
     304,
     742,
@@ -1842,7 +1842,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29517,
+   "t_click": 29192,
    "box": [
     304,
     742,
@@ -1863,7 +1863,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 30071,
+   "t_click": 29743,
    "box": [
     304,
     742,
@@ -1884,7 +1884,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 30626,
+   "t_click": 30293,
    "box": [
     304,
     742,
@@ -1905,7 +1905,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31182,
+   "t_click": 30843,
    "box": [
     304,
     742,
@@ -1926,7 +1926,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31737,
+   "t_click": 31394,
    "box": [
     304,
     742,
@@ -1947,7 +1947,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 32292,
+   "t_click": 31943,
    "box": [
     304,
     742,
@@ -1968,7 +1968,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 32848,
+   "t_click": 32493,
    "box": [
     304,
     742,
@@ -1989,7 +1989,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33404,
+   "t_click": 33043,
    "box": [
     304,
     742,
@@ -2010,7 +2010,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33959,
+   "t_click": 33593,
    "box": [
     304,
     742,
@@ -2031,7 +2031,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34514,
+   "t_click": 34144,
    "box": [
     304,
     742,
@@ -2049,10 +2049,10 @@
    "n": 60,
    "label": "Drop / place",
    "from": 2,
-   "to": 2,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35071,
+   "t_click": 34694,
    "box": [
     304,
     742,
@@ -2068,17 +2068,17 @@
   },
   {
    "n": 61,
-   "label": "Drop / place",
-   "from": 2,
+   "label": "REZONE",
+   "from": 3,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35630,
+   "t_click": 35244,
    "box": [
-    304,
-    742,
-    82,
-    82
+    131,
+    494,
+    138,
+    44
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -2091,10 +2091,10 @@
    "n": 62,
    "label": "Drop / place",
    "from": 2,
-   "to": 3,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36186,
+   "t_click": 35794,
    "box": [
     304,
     742,
@@ -2110,17 +2110,17 @@
   },
   {
    "n": 63,
-   "label": "REZONE",
-   "from": 3,
+   "label": "Drop / place",
+   "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36742,
+   "t_click": 36345,
    "box": [
-    131,
-    494,
-    138,
-    44
+    304,
+    742,
+    82,
+    82
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -2136,7 +2136,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37296,
+   "t_click": 36895,
    "box": [
     304,
     742,
@@ -2157,7 +2157,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37854,
+   "t_click": 37445,
    "box": [
     304,
     742,
@@ -2178,7 +2178,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38406,
+   "t_click": 37995,
    "box": [
     304,
     742,
@@ -2199,7 +2199,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38963,
+   "t_click": 38546,
    "box": [
     304,
     742,
@@ -2220,7 +2220,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39518,
+   "t_click": 39096,
    "box": [
     304,
     742,
@@ -2241,7 +2241,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40071,
+   "t_click": 39648,
    "box": [
     304,
     742,
@@ -2262,7 +2262,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40625,
+   "t_click": 40199,
    "box": [
     304,
     742,
@@ -2283,7 +2283,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41179,
+   "t_click": 40749,
    "box": [
     304,
     742,
@@ -2304,7 +2304,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41734,
+   "t_click": 41299,
    "box": [
     304,
     742,
@@ -2325,7 +2325,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42288,
+   "t_click": 41849,
    "box": [
     304,
     742,
@@ -2346,7 +2346,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42846,
+   "t_click": 42398,
    "box": [
     304,
     742,
@@ -2364,10 +2364,10 @@
    "n": 75,
    "label": "Drop / place",
    "from": 2,
-   "to": 2,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43402,
+   "t_click": 42950,
    "box": [
     304,
     742,
@@ -2383,17 +2383,17 @@
   },
   {
    "n": 76,
-   "label": "Drop / place",
-   "from": 2,
+   "label": "REZONE",
+   "from": 3,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43955,
+   "t_click": 43499,
    "box": [
-    304,
-    742,
-    82,
-    82
+    131,
+    494,
+    138,
+    44
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -2406,10 +2406,10 @@
    "n": 77,
    "label": "Drop / place",
    "from": 2,
-   "to": 3,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44511,
+   "t_click": 44049,
    "box": [
     304,
     742,
@@ -2425,17 +2425,17 @@
   },
   {
    "n": 78,
-   "label": "REZONE",
-   "from": 3,
+   "label": "Drop / place",
+   "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45065,
+   "t_click": 44599,
    "box": [
-    131,
-    494,
-    138,
-    44
+    304,
+    742,
+    82,
+    82
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -2451,7 +2451,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45619,
+   "t_click": 45148,
    "box": [
     304,
     742,
@@ -2472,7 +2472,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46173,
+   "t_click": 45698,
    "box": [
     304,
     742,
@@ -2493,7 +2493,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46727,
+   "t_click": 46249,
    "box": [
     304,
     742,
@@ -2514,7 +2514,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47282,
+   "t_click": 46799,
    "box": [
     304,
     742,
@@ -2535,7 +2535,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47836,
+   "t_click": 47349,
    "box": [
     304,
     742,
@@ -2556,7 +2556,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48389,
+   "t_click": 47900,
    "box": [
     304,
     742,
@@ -2577,7 +2577,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48945,
+   "t_click": 48452,
    "box": [
     304,
     742,
@@ -2598,7 +2598,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 49499,
+   "t_click": 49003,
    "box": [
     304,
     742,
@@ -2619,7 +2619,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50056,
+   "t_click": 49554,
    "box": [
     304,
     742,
@@ -2640,7 +2640,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50613,
+   "t_click": 50103,
    "box": [
     304,
     742,
@@ -2661,7 +2661,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51168,
+   "t_click": 50655,
    "box": [
     304,
     742,
@@ -2679,10 +2679,10 @@
    "n": 90,
    "label": "Drop / place",
    "from": 2,
-   "to": 2,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51722,
+   "t_click": 51206,
    "box": [
     304,
     742,
@@ -2698,17 +2698,17 @@
   },
   {
    "n": 91,
-   "label": "Drop / place",
-   "from": 2,
+   "label": "REZONE",
+   "from": 3,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52279,
+   "t_click": 51757,
    "box": [
-    304,
-    742,
-    82,
-    82
+    131,
+    494,
+    138,
+    44
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -2721,10 +2721,10 @@
    "n": 92,
    "label": "Drop / place",
    "from": 2,
-   "to": 3,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52836,
+   "t_click": 52309,
    "box": [
     304,
     742,
@@ -2740,17 +2740,17 @@
   },
   {
    "n": 93,
-   "label": "REZONE",
-   "from": 3,
+   "label": "Drop / place",
+   "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53391,
+   "t_click": 52859,
    "box": [
-    131,
-    494,
-    138,
-    44
+    304,
+    742,
+    82,
+    82
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -2766,7 +2766,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53946,
+   "t_click": 53408,
    "box": [
     304,
     742,
@@ -2787,7 +2787,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54500,
+   "t_click": 53959,
    "box": [
     304,
     742,
@@ -2808,7 +2808,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55053,
+   "t_click": 54509,
    "box": [
     304,
     742,
@@ -2829,7 +2829,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55606,
+   "t_click": 55058,
    "box": [
     304,
     742,
@@ -2850,7 +2850,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56162,
+   "t_click": 55608,
    "box": [
     304,
     742,
@@ -2871,7 +2871,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56716,
+   "t_click": 56159,
    "box": [
     304,
     742,
@@ -2892,7 +2892,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57271,
+   "t_click": 56708,
    "box": [
     304,
     742,
@@ -2913,7 +2913,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57828,
+   "t_click": 57258,
    "box": [
     304,
     742,
@@ -2934,7 +2934,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58385,
+   "t_click": 57814,
    "box": [
     304,
     742,
@@ -2955,7 +2955,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58940,
+   "t_click": 58365,
    "box": [
     304,
     742,
@@ -2976,7 +2976,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59497,
+   "t_click": 58915,
    "box": [
     304,
     742,
@@ -2994,10 +2994,10 @@
    "n": 105,
    "label": "Drop / place",
    "from": 2,
-   "to": 2,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60051,
+   "t_click": 59466,
    "box": [
     304,
     742,
@@ -3013,17 +3013,17 @@
   },
   {
    "n": 106,
-   "label": "Drop / place",
-   "from": 2,
+   "label": "REZONE",
+   "from": 3,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60605,
+   "t_click": 60020,
    "box": [
-    304,
-    742,
-    82,
-    82
+    131,
+    494,
+    138,
+    44
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -3036,10 +3036,10 @@
    "n": 107,
    "label": "Drop / place",
    "from": 2,
-   "to": 3,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61164,
+   "t_click": 60571,
    "box": [
     304,
     742,
@@ -3055,17 +3055,17 @@
   },
   {
    "n": 108,
-   "label": "REZONE",
-   "from": 3,
+   "label": "Drop / place",
+   "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61718,
+   "t_click": 61121,
    "box": [
-    131,
-    494,
-    138,
-    44
+    304,
+    742,
+    82,
+    82
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -3081,7 +3081,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62275,
+   "t_click": 61672,
    "box": [
     304,
     742,
@@ -3102,7 +3102,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62830,
+   "t_click": 62222,
    "box": [
     304,
     742,
@@ -3123,7 +3123,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63383,
+   "t_click": 62771,
    "box": [
     304,
     742,
@@ -3144,7 +3144,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63938,
+   "t_click": 63321,
    "box": [
     304,
     742,
@@ -3165,7 +3165,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64493,
+   "t_click": 63872,
    "box": [
     304,
     742,
@@ -3186,7 +3186,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 65047,
+   "t_click": 64422,
    "box": [
     304,
     742,
@@ -3207,7 +3207,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 65605,
+   "t_click": 64972,
    "box": [
     304,
     742,
@@ -3228,7 +3228,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66162,
+   "t_click": 65523,
    "box": [
     304,
     742,
@@ -3249,7 +3249,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66718,
+   "t_click": 66073,
    "box": [
     304,
     742,
@@ -3270,7 +3270,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67272,
+   "t_click": 66622,
    "box": [
     304,
     742,
@@ -3291,7 +3291,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67828,
+   "t_click": 67172,
    "box": [
     304,
     742,
@@ -3507,7 +3507,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1471.699999999997,
+  "first_gesture_ms": 1436.5,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

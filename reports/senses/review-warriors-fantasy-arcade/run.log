@@ -1,0 +1,33 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
+== STUDIO SENSES  ./review-warriors-fantasy-arcade.html
+  SENSES CRAWL  review-warriors-fantasy-arcade.html  md5 dcd94bb65c8c5a663bb9a585514fbf5f
+    states 20 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage FULL  2/2 screens reached: draft, end
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-warriors-fantasy-arcade/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  review-warriors-fantasy-arcade.html  md5 dcd94bb65c8c5a663bb9a585514fbf5f
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-warriors-fantasy-arcade.html  md5 dcd94bb65c8c5a663bb9a585514fbf5f  (120 taps, 20 states)
+  VERDICT PASS
+-- feel
+  FEEL PROBE  review-warriors-fantasy-arcade.html
+    taps 5  answered 5  median first answer ~60 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./review-warriors-fantasy-arcade.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 3 defect(s):
+         TOKEN_ROLE --accent-strong is BOTH text and decoration. Light may be dim; text may not. Split it.
+         IMAGE_FLOOR [default] first screen is 0% image (floor 50). 1 scene element(s): svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
+         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 26px on the X axis. A word outside its box is a word the reader has to chase.
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  review-warriors-fantasy-arcade.html  md5 dcd94bb65c8c5a663bb9a585514fbf5f
+    sighted.md 268 lines · ear.md 237 lines · fingers-states.json: 0 under-floor targets across 20 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-warriors-fantasy-arcade; they predict, the founder's play grades)
+exit=1

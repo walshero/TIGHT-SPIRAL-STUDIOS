@@ -1,0 +1,1349 @@
+# EAR TRANSCRIPT — review-warriors-fantasy-arcade.html
+
+build review-warriors-fantasy-arcade.html · md5 dcd94bb65c8c5a663bb9a585514fbf5f · crawled 2026-12-14T18:24:37+0000 · viewport 400x840
+
+You cannot see the screen. You play with a screen reader and your ears.
+You get the accessibility tree (what a screen reader would read), what was announced aloud,
+and a plain description of every sound. There are no pictures in this transcript on purpose.
+
+## Cold keyboard walk from load (Tab, Tab, Tab...)
+
+Tab stops: The studio -> The cabinet -> Talk: Nice pick -> Talk: Bold move -> Talk: Enjoy that -> Patrick Mahomes QB · $38 -> Josh Allen QB · $36 -> Jalen Hurts QB · $30 -> Christian McCaffrey RB · $44 -> Bijan Robinson RB · $40 -> Saquon Barkley RB · $38 -> Jahmyr Gibbs RB · $34 -> Breece Hall RB · $26 -> De'Von Achane RB · $24 · SLEEPER -> Kyren Williams RB · $20 -> Rookie RB (upside swing) RB · $8 · SLEEPER ...
+
+## State 0  (reached by: cold load)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $100 Evan $100 Matt nominates first. Tap a player below to put them on the block. The room is quiet. Too quiet.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38"
+  - button "Josh Allen QB · $36"
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44"
+  - button "Bijan Robinson RB · $40"
+  - button "Saquon Barkley RB · $38"
+  - button "Jahmyr Gibbs RB · $34"
+  - button "Breece Hall RB · $26"
+  - button "De'Von Achane RB · $24 · SLEEPER"
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44"
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · open
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · open
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 1  (reached by: step 3: Patrick Mahomes QB · $38)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: "Matt $100 Evan $100 Evan: raise or pass on Patrick Mahomes."
+  - paragraph: QB · list price $38
+  - paragraph: Patrick Mahomes
+  - paragraph
+  - paragraph: "\"The market knows. The market always knows.\""
+  - paragraph: $1
+  - paragraph: Matt leads. Evan to act.
+  - button "+ $1"
+  - button "+ $5"
+  - button "Pass"
+  - text: Enjoy explaining that one at Thanksgiving.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30" [disabled]
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38" [disabled]
+  - button "Jahmyr Gibbs RB · $34" [disabled]
+  - button "Breece Hall RB · $26" [disabled]
+  - button "De'Von Achane RB · $24 · SLEEPER" [disabled]
+  - button "Kyren Williams RB · $20" [disabled]
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER" [disabled]
+  - button "Veteran RB (the fall guy) RB · $12" [disabled]
+  - button "Justin Jefferson WR · $44" [disabled]
+  - button "CeeDee Lamb WR · $40" [disabled]
+  - button "Ja'Marr Chase WR · $40" [disabled]
+  - button "Amon-Ra St. Brown WR · $34" [disabled]
+  - button "Puka Nacua WR · $28 · SLEEPER" [disabled]
+  - button "Nico Collins WR · $22 · SLEEPER" [disabled]
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER" [disabled]
+  - button "Deep-threat WR (boom/bust) WR · $9" [disabled]
+  - button "Travis Kelce TE · $22" [disabled]
+  - button "Sam LaPorta TE · $18" [disabled]
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER" [disabled]
+  - button "Steady TE (the floor) TE · $5" [disabled]
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · open
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - li
+```
+
+## State 2  (reached by: step 6: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $93 Evan $100 Evan nominates. Tap a player on the Big Board. SOLD. Patrick Mahomes to Matt for $7.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36"
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44"
+  - button "Bijan Robinson RB · $40"
+  - button "Saquon Barkley RB · $38"
+  - button "Jahmyr Gibbs RB · $34"
+  - button "Breece Hall RB · $26"
+  - button "De'Von Achane RB · $24 · SLEEPER"
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44"
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · open
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 3  (reached by: step 7: Josh Allen QB · $36)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: "Matt $93 Evan $100 Matt: raise or pass on Josh Allen."
+  - paragraph: QB · list price $36
+  - paragraph: Josh Allen
+  - paragraph
+  - paragraph: "\"Throws it far. Sometimes to his own team.\""
+  - paragraph: $1
+  - paragraph: Evan leads. Matt to act.
+  - button "+ $1" [disabled]
+  - button "+ $5" [disabled]
+  - button "Pass"
+  - text: No open slot for Matt here — pass is the only move.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30" [disabled]
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38" [disabled]
+  - button "Jahmyr Gibbs RB · $34" [disabled]
+  - button "Breece Hall RB · $26" [disabled]
+  - button "De'Von Achane RB · $24 · SLEEPER" [disabled]
+  - button "Kyren Williams RB · $20" [disabled]
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER" [disabled]
+  - button "Veteran RB (the fall guy) RB · $12" [disabled]
+  - button "Justin Jefferson WR · $44" [disabled]
+  - button "CeeDee Lamb WR · $40" [disabled]
+  - button "Ja'Marr Chase WR · $40" [disabled]
+  - button "Amon-Ra St. Brown WR · $34" [disabled]
+  - button "Puka Nacua WR · $28 · SLEEPER" [disabled]
+  - button "Nico Collins WR · $22 · SLEEPER" [disabled]
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER" [disabled]
+  - button "Deep-threat WR (boom/bust) WR · $9" [disabled]
+  - button "Travis Kelce TE · $22" [disabled]
+  - button "Sam LaPorta TE · $18" [disabled]
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER" [disabled]
+  - button "Steady TE (the floor) TE · $5" [disabled]
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+ 
+```
+
+## State 4  (reached by: step 8: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $93 Evan $99 Matt nominates. Tap a player on the Big Board. SOLD. Josh Allen to Evan for $1.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44"
+  - button "Bijan Robinson RB · $40"
+  - button "Saquon Barkley RB · $38"
+  - button "Jahmyr Gibbs RB · $34"
+  - button "Breece Hall RB · $26"
+  - button "De'Von Achane RB · $24 · SLEEPER"
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44"
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · Josh Allen $1
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 5  (reached by: step 18: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $80 Evan $99 Evan nominates. Tap a player on the Big Board. SOLD. Christian McCaffrey to Matt for $13.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40"
+  - button "Saquon Barkley RB · $38"
+  - button "Jahmyr Gibbs RB · $34"
+  - button "Breece Hall RB · $26"
+  - button "De'Von Achane RB · $24 · SLEEPER"
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44"
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · Christian McCaffrey $13
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · Josh Allen $1
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 6  (reached by: step 25: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $80 Evan $92 Matt nominates. Tap a player on the Big Board. SOLD. Bijan Robinson to Evan for $7.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38"
+  - button "Jahmyr Gibbs RB · $34"
+  - button "Breece Hall RB · $26"
+  - button "De'Von Achane RB · $24 · SLEEPER"
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44"
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · Christian McCaffrey $13
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · Josh Allen $1
+    - listitem: RB · Bijan Robinson $7
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 7  (reached by: step 32: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $73 Evan $92 Evan nominates. Tap a player on the Big Board. SOLD. Saquon Barkley to Matt for $7.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38" [disabled]
+  - button "Jahmyr Gibbs RB · $34"
+  - button "Breece Hall RB · $26"
+  - button "De'Von Achane RB · $24 · SLEEPER"
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44"
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · Christian McCaffrey $13
+    - listitem: RB · Saquon Barkley $7
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · Josh Allen $1
+    - listitem: RB · Bijan Robinson $7
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 8  (reached by: step 39: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $73 Evan $85 Matt nominates. Tap a player on the Big Board. SOLD. Jahmyr Gibbs to Evan for $7.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38" [disabled]
+  - button "Jahmyr Gibbs RB · $34" [disabled]
+  - button "Breece Hall RB · $26"
+  - button "De'Von Achane RB · $24 · SLEEPER"
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44"
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · Christian McCaffrey $13
+    - listitem: RB · Saquon Barkley $7
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · Josh Allen $1
+    - listitem: RB · Bijan Robinson $7
+    - listitem: RB · Jahmyr Gibbs $7
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 9  (reached by: step 46: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $66 Evan $85 Evan nominates. Tap a player on the Big Board. SOLD. Breece Hall to Matt for $7.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38" [disabled]
+  - button "Jahmyr Gibbs RB · $34" [disabled]
+  - button "Breece Hall RB · $26" [disabled]
+  - button "De'Von Achane RB · $24 · SLEEPER"
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44"
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · Christian McCaffrey $13
+    - listitem: RB · Saquon Barkley $7
+    - listitem: RB · Breece Hall $7
+    - listitem: WR · open
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · Josh Allen $1
+    - listitem: RB · Bijan Robinson $7
+    - listitem: RB · Jahmyr Gibbs $7
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 10  (reached by: step 51: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $66 Evan $84 Matt nominates. Tap a player on the Big Board. SOLD. De'Von Achane to Evan for $1.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38" [disabled]
+  - button "Jahmyr Gibbs RB · $34" [disabled]
+  - button "Breece Hall RB · $26" [disabled]
+  - button "De'Von Achane RB · $24 · SLEEPER" [disabled]
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44"
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · Christian McCaffrey $13
+    - listitem: RB · Saquon Barkley $7
+    - listitem: RB · Breece Hall $7
+    - listitem: WR · open
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · Josh Allen $1
+    - listitem: RB · Bijan Robinson $7
+    - listitem: RB · Jahmyr Gibbs $7
+    - listitem: RB · De'Von Achane $1
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 11  (reached by: step 53: Rookie RB (upside swing) RB · $8 · SLEEPER)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: "Matt $66 Evan $84 Matt nominates. Tap a player on the Big Board. The league office clears its throat: Matt has no slot for a RB."
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38" [disabled]
+  - button "Jahmyr Gibbs RB · $34" [disabled]
+  - button "Breece Hall RB · $26" [disabled]
+  - button "De'Von Achane RB · $24 · SLEEPER" [disabled]
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44"
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · Christian McCaffrey $13
+    - listitem: RB · Saquon Barkley $7
+    - listitem: RB · Breece Hall $7
+    - listitem: WR · open
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · Josh Allen $1
+    - listitem: RB · Bijan Robinson $7
+    - listitem: RB · Jahmyr Gibbs $7
+    - listitem: RB · De'Von Achane $1
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.ht
+```
+
+## State 12  (reached by: step 55: Justin Jefferson WR · $44)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: "Matt $66 Evan $84 Evan: raise or pass on Justin Jefferson."
+  - paragraph: WR · list price $44
+  - paragraph: Justin Jefferson
+  - paragraph
+  - paragraph: "\"Pay the man. Everyone else does.\""
+  - paragraph: $1
+  - paragraph: Matt leads. Evan to act.
+  - button "+ $1"
+  - button "+ $5"
+  - button "Pass"
+  - text: "The league office clears its throat: Matt has no slot for a RB."
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30" [disabled]
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38" [disabled]
+  - button "Jahmyr Gibbs RB · $34" [disabled]
+  - button "Breece Hall RB · $26" [disabled]
+  - button "De'Von Achane RB · $24 · SLEEPER" [disabled]
+  - button "Kyren Williams RB · $20" [disabled]
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER" [disabled]
+  - button "Veteran RB (the fall guy) RB · $12" [disabled]
+  - button "Justin Jefferson WR · $44" [disabled]
+  - button "CeeDee Lamb WR · $40" [disabled]
+  - button "Ja'Marr Chase WR · $40" [disabled]
+  - button "Amon-Ra St. Brown WR · $34" [disabled]
+  - button "Puka Nacua WR · $28 · SLEEPER" [disabled]
+  - button "Nico Collins WR · $22 · SLEEPER" [disabled]
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER" [disabled]
+  - button "Deep-threat WR (boom/bust) WR · $9" [disabled]
+  - button "Travis Kelce TE · $22" [disabled]
+  - button "Sam LaPorta TE · $18" [disabled]
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER" [disabled]
+  - button "Steady TE (the floor) TE · $5" [disabled]
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · Christian McCaffrey $13
+    - listitem: RB · Saquon Barkley $7
+ 
+```
+
+## State 13  (reached by: step 63: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $53 Evan $84 Evan nominates. Tap a player on the Big Board. SOLD. Justin Jefferson to Matt for $13.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38" [disabled]
+  - button "Jahmyr Gibbs RB · $34" [disabled]
+  - button "Breece Hall RB · $26" [disabled]
+  - button "De'Von Achane RB · $24 · SLEEPER" [disabled]
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44" [disabled]
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · Christian McCaffrey $13
+    - listitem: RB · Saquon Barkley $7
+    - listitem: RB · Breece Hall $7
+    - listitem: WR · Justin Jefferson $13
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · Josh Allen $1
+    - listitem: RB · Bijan Robinson $7
+    - listitem: RB · Jahmyr Gibbs $7
+    - listitem: RB · De'Von Achane $1
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.h
+```
+
+## State 14  (reached by: step 70: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $53 Evan $77 Matt nominates. Tap a player on the Big Board. SOLD. CeeDee Lamb to Evan for $7.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38" [disabled]
+  - button "Jahmyr Gibbs RB · $34" [disabled]
+  - button "Breece Hall RB · $26" [disabled]
+  - button "De'Von Achane RB · $24 · SLEEPER" [disabled]
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44" [disabled]
+  - button "CeeDee Lamb WR · $40" [disabled]
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · Christian McCaffrey $13
+    - listitem: RB · Saquon Barkley $7
+    - listitem: RB · Breece Hall $7
+    - listitem: WR · Justin Jefferson $13
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · Josh Allen $1
+    - listitem: RB · Bijan Robinson $7
+    - listitem: RB · Jahmyr Gibbs $7
+    - listitem: RB · De'Von Achane $1
+    - listitem: WR · CeeDee Lamb $7
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    
+```
+
+## State 15  (reached by: step 77: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $46 Evan $77 Evan nominates. Tap a player on the Big Board. SOLD. Ja'Marr Chase to Matt for $7.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38" [disabled]
+  - button "Jahmyr Gibbs RB · $34" [disabled]
+  - button "Breece Hall RB · $26" [disabled]
+  - button "De'Von Achane RB · $24 · SLEEPER" [disabled]
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44" [disabled]
+  - button "CeeDee Lamb WR · $40" [disabled]
+  - button "Ja'Marr Chase WR · $40" [disabled]
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER"
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: QB · Patrick Mahomes $7
+    - listitem: RB · Christian McCaffrey $13
+    - listitem: RB · Saquon Barkley $7
+    - listitem: RB · Breece Hall $7
+    - listitem: WR · Justin Jefferson $13
+    - listitem: WR · Ja'Marr Chase $7
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · Josh Allen $1
+    - listitem: RB · Bijan Robinson $7
+    - listitem: RB · Jahmyr Gibbs $7
+    - listitem: RB · De'Von Achane $1
+    - listitem: WR · CeeDee Lamb $7
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back
+```
+
+## State 16  (reached by: step 82: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Draft grades":
+  - paragraph: Matt takes the room — 227 points of true value.
+  - heading "Draft Grades" [level=1]
+  - paragraph: "Matt: $54 spent, 227 true value, efficiency +173"
+  - paragraph: "Evan: $24 spent, 220 true value, efficiency +196"
+  - paragraph: "Biggest Steal: Josh Allen to Evan ($1, worth 37)"
+  - paragraph: "The Overpay: Breece Hall to Matt ($7, worth 29)"
+  - paragraph: "Sleeper of the Night: De'Von Achane — the tag told the truth"
+  - paragraph: The lesson lives in the gap between the list price and the true value. That gap is the whole game — on this screen and on draft night.
+  - button "Run it back"
+  - group: How this was made
+  - text: Tight Spiral Productions · walshero@gmail.com · Play. Notice. Design. — Warriors Fantasy Arcade v1. Two players, one phone, one hundred dollars. No audio is recorded anywhere in this game.
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 17  (reached by: step 92: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $87 Evan $100 Evan nominates. Tap a player on the Big Board. SOLD. Puka Nacua to Matt for $13.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38"
+  - button "Josh Allen QB · $36"
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44"
+  - button "Bijan Robinson RB · $40"
+  - button "Saquon Barkley RB · $38"
+  - button "Jahmyr Gibbs RB · $34"
+  - button "Breece Hall RB · $26"
+  - button "De'Von Achane RB · $24 · SLEEPER"
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44"
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER" [disabled]
+  - button "Nico Collins WR · $22 · SLEEPER"
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: WR · Puka Nacua $13
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: QB · open
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 18  (reached by: step 99: Pass)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: Matt $87 Evan $93 Matt nominates. Tap a player on the Big Board. SOLD. Nico Collins to Evan for $7.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38"
+  - button "Josh Allen QB · $36"
+  - button "Jalen Hurts QB · $30"
+  - button "Christian McCaffrey RB · $44"
+  - button "Bijan Robinson RB · $40"
+  - button "Saquon Barkley RB · $38"
+  - button "Jahmyr Gibbs RB · $34"
+  - button "Breece Hall RB · $26"
+  - button "De'Von Achane RB · $24 · SLEEPER"
+  - button "Kyren Williams RB · $20"
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER"
+  - button "Veteran RB (the fall guy) RB · $12"
+  - button "Justin Jefferson WR · $44"
+  - button "CeeDee Lamb WR · $40"
+  - button "Ja'Marr Chase WR · $40"
+  - button "Amon-Ra St. Brown WR · $34"
+  - button "Puka Nacua WR · $28 · SLEEPER" [disabled]
+  - button "Nico Collins WR · $22 · SLEEPER" [disabled]
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER"
+  - button "Deep-threat WR (boom/bust) WR · $9"
+  - button "Travis Kelce TE · $22"
+  - button "Sam LaPorta TE · $18"
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER"
+  - button "Steady TE (the floor) TE · $5"
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: WR · Puka Nacua $13
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+  - heading "Evan's Warriors" [level=3]
+  - list:
+    - listitem: WR · Nico Collins $7
+    - listitem: RB · open
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: WR · open
+    - listitem: FLEX · open
+- navigation "Page navigation":
+  - button "Back"
+  - link "Home":
+    - /url: index.html
+```
+
+## State 19  (reached by: step 114: Travis Kelce TE · $22)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: LAB
+- paragraph: Last updated December 14, 2026 · v13 75e938c
+- region "Auction draft room":
+  - text: "Matt $80 Evan $86 Evan: raise or pass on Travis Kelce."
+  - paragraph: TE · list price $22
+  - paragraph: Travis Kelce
+  - paragraph
+  - paragraph: "\"Still famous. Check the tread.\""
+  - paragraph: $1
+  - paragraph: Matt leads. Evan to act.
+  - button "+ $1"
+  - button "+ $5"
+  - button "Pass"
+  - text: SOLD. Deep-threat WR (boom/bust) to Evan for $7.
+  - 'button "Talk: Nice pick"'
+  - 'button "Talk: Bold move"'
+  - 'button "Talk: Enjoy that"'
+  - heading "The Big Board" [level=2]
+  - button "Patrick Mahomes QB · $38" [disabled]
+  - button "Josh Allen QB · $36" [disabled]
+  - button "Jalen Hurts QB · $30" [disabled]
+  - button "Christian McCaffrey RB · $44" [disabled]
+  - button "Bijan Robinson RB · $40" [disabled]
+  - button "Saquon Barkley RB · $38" [disabled]
+  - button "Jahmyr Gibbs RB · $34" [disabled]
+  - button "Breece Hall RB · $26" [disabled]
+  - button "De'Von Achane RB · $24 · SLEEPER" [disabled]
+  - button "Kyren Williams RB · $20" [disabled]
+  - button "Rookie RB (upside swing) RB · $8 · SLEEPER" [disabled]
+  - button "Veteran RB (the fall guy) RB · $12" [disabled]
+  - button "Justin Jefferson WR · $44" [disabled]
+  - button "CeeDee Lamb WR · $40" [disabled]
+  - button "Ja'Marr Chase WR · $40" [disabled]
+  - button "Amon-Ra St. Brown WR · $34" [disabled]
+  - button "Puka Nacua WR · $28 · SLEEPER" [disabled]
+  - button "Nico Collins WR · $22 · SLEEPER" [disabled]
+  - button "Slot WR (target vacuum) WR · $10 · SLEEPER" [disabled]
+  - button "Deep-threat WR (boom/bust) WR · $9" [disabled]
+  - button "Travis Kelce TE · $22" [disabled]
+  - button "Sam LaPorta TE · $18" [disabled]
+  - button "Breakout TE (the leap year) TE · $7 · SLEEPER" [disabled]
+  - button "Steady TE (the floor) TE · $5" [disabled]
+  - heading "Matt's Warriors" [level=3]
+  - list:
+    - listitem: WR · Puka Nacua $13
+    - listitem: WR · Slot WR (target vacuum) $7
+    - listitem: RB · open
+    - listitem: WR · open
+    - listitem: 
+```
+
+## Steps: what you pressed, what you heard
+
+- step 0: pressed "Talk: Nice pick" -> state 0. Heard: no sound. Announced: nothing announced
+- step 1: pressed "Talk: Bold move" -> state 0. Heard: no sound. Announced: nothing announced
+- step 2: pressed "Talk: Enjoy that" -> state 0. Heard: no sound. Announced: nothing announced
+- step 3: pressed "Patrick Mahomes QB · $38" -> state 1. Heard: no sound. Announced: nothing announced
+- step 4: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 5: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 6: pressed "Pass" -> state 2. Heard: no sound. Announced: nothing announced
+- step 7: pressed "Josh Allen QB · $36" -> state 3. Heard: no sound. Announced: nothing announced
+- step 8: pressed "Pass" -> state 4. Heard: no sound. Announced: nothing announced
+- step 9: pressed "Jalen Hurts QB · $30" -> state 4. Heard: no sound. Announced: nothing announced
+- step 10: pressed "Christian McCaffrey RB · $44" -> state 1. Heard: no sound. Announced: nothing announced
+- step 11: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 12: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 13: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 14: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 15: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 16: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 17: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 18: pressed "Pass" -> state 5. Heard: no sound. Announced: nothing announced
+- step 19: pressed "Bijan Robinson RB · $40" -> state 1. Heard: no sound. Announced: nothing announced
+- step 20: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 21: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 22: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 23: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 24: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 25: pressed "Pass" -> state 6. Heard: no sound. Announced: nothing announced
+- step 26: pressed "Saquon Barkley RB · $38" -> state 1. Heard: no sound. Announced: nothing announced
+- step 27: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 28: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 29: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 30: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 31: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 32: pressed "Pass" -> state 7. Heard: no sound. Announced: nothing announced
+- step 33: pressed "Jahmyr Gibbs RB · $34" -> state 1. Heard: no sound. Announced: nothing announced
+- step 34: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 37: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 38: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 39: pressed "Pass" -> state 8. Heard: no sound. Announced: nothing announced
+- step 40: pressed "Breece Hall RB · $26" -> state 1. Heard: no sound. Announced: nothing announced
+- step 41: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 42: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 43: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 44: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 45: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 46: pressed "Pass" -> state 9. Heard: no sound. Announced: nothing announced
+- step 47: pressed "De'Von Achane RB · $24 · SLEEPER" -> state 3. Heard: no sound. Announced: nothing announced
+- step 48: pressed "Talk: Nice pick" -> state 3. Heard: no sound. Announced: nothing announced
+- step 49: pressed "Talk: Bold move" -> state 3. Heard: no sound. Announced: nothing announced
+- step 50: pressed "Talk: Enjoy that" -> state 3. Heard: no sound. Announced: nothing announced
+- step 51: pressed "Pass" -> state 10. Heard: no sound. Announced: nothing announced
+- step 52: pressed "Kyren Williams RB · $20" -> state 10. Heard: no sound. Announced: nothing announced
+- step 53: pressed "Rookie RB (upside swing) RB · $8 · SLEEPER" -> state 11. Heard: no sound. Announced: nothing announced
+- step 54: pressed "Veteran RB (the fall guy) RB · $12" -> state 11. Heard: no sound. Announced: nothing announced
+- step 55: pressed "Justin Jefferson WR · $44" -> state 12. Heard: no sound. Announced: nothing announced
+- step 56: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 57: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 58: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 59: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 60: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 61: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 62: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 63: pressed "Pass" -> state 13. Heard: no sound. Announced: nothing announced
+- step 64: pressed "CeeDee Lamb WR · $40" -> state 12. Heard: no sound. Announced: nothing announced
+- step 65: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 66: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 67: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 68: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 69: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 70: pressed "Pass" -> state 14. Heard: no sound. Announced: nothing announced
+- step 71: pressed "Ja'Marr Chase WR · $40" -> state 1. Heard: no sound. Announced: nothing announced
+- step 72: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 73: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 74: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 75: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 76: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 77: pressed "Pass" -> state 15. Heard: no sound. Announced: nothing announced
+- step 78: pressed "Amon-Ra St. Brown WR · $34" -> state 3. Heard: no sound. Announced: nothing announced
+- step 79: pressed "Talk: Nice pick" -> state 3. Heard: no sound. Announced: nothing announced
+- step 80: pressed "Talk: Bold move" -> state 3. Heard: no sound. Announced: nothing announced
+- step 81: pressed "Talk: Enjoy that" -> state 3. Heard: no sound. Announced: nothing announced
+- step 82: pressed "Pass" -> state 16. Heard: no sound. Announced: nothing announced
+- step 83: pressed "Run it back" -> state 0. Heard: no sound. Announced: nothing announced
+- step 84: pressed "Puka Nacua WR · $28 · SLEEPER" -> state 12. Heard: no sound. Announced: nothing announced
+- step 85: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 86: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 87: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 88: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 89: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 90: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 91: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 92: pressed "Pass" -> state 17. Heard: no sound. Announced: nothing announced
+- step 93: pressed "Nico Collins WR · $22 · SLEEPER" -> state 12. Heard: no sound. Announced: nothing announced
+- step 94: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 97: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 98: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 99: pressed "Pass" -> state 18. Heard: no sound. Announced: nothing announced
+- step 100: pressed "Slot WR (target vacuum) WR · $10 · SLEEPER" -> state 12. Heard: no sound. Announced: nothing announced
+- step 101: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 102: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 103: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 104: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 105: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 106: pressed "Pass" -> state 18. Heard: no sound. Announced: nothing announced
+- step 107: pressed "Deep-threat WR (boom/bust) WR · $9" -> state 12. Heard: no sound. Announced: nothing announced
+- step 108: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 109: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 110: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 111: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 112: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+- step 113: pressed "Pass" -> state 18. Heard: no sound. Announced: nothing announced
+- step 114: pressed "Travis Kelce TE · $22" -> state 19. Heard: no sound. Announced: nothing announced
+- step 115: pressed "Talk: Nice pick" -> state 1. Heard: no sound. Announced: nothing announced
+- step 116: pressed "Talk: Bold move" -> state 1. Heard: no sound. Announced: nothing announced
+- step 117: pressed "Talk: Enjoy that" -> state 1. Heard: no sound. Announced: nothing announced
+- step 118: pressed "+ $1" -> state 1. Heard: no sound. Announced: nothing announced
+- step 119: pressed "+ $5" -> state 1. Heard: no sound. Announced: nothing announced
+
+## Studio Ears Layer 1 verdict on this build
+VERDICT SILENT

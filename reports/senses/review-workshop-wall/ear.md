@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-workshop-wall.html
 
-build review-workshop-wall.html · md5 bb10e37e430608887a6b376dc3a4b294 · crawled 2026-12-14T17:56:21+0000 · viewport 400x840
+build review-workshop-wall.html · md5 bae72f5143d6227021bff8194e91b501 · crawled 2026-12-14T18:27:42+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

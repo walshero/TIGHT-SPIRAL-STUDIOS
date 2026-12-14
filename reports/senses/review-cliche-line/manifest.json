@@ -1,12 +1,12 @@
 {
  "build": "review-cliche-line.html",
- "md5": "60d3f8dea8a4815e54f792e22dc8d493",
- "sha256": "22523ea5e25242cc51ba9a0e70a4cf49fb0139e6cae657986cbfc4bd2fdcd879",
+ "md5": "36c37cc5eff20a313ea6fded4228dd09",
+ "sha256": "463cdfb3d60b7b3045b818f2c490942231471b6367edf8b83379e855b7452e53",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T18:05:25+0000",
+ "crawled": "2026-12-14T18:14:18+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -544,7 +544,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1461,
+   "t_click": 1499,
    "box": [
     280,
     79,
@@ -565,7 +565,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2081,
+   "t_click": 2150,
    "box": [
     101,
     549,
@@ -586,7 +586,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2725,
+   "t_click": 2815,
    "box": [
     14,
     742,
@@ -607,7 +607,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3277,
+   "t_click": 3371,
    "box": [
     108,
     742,
@@ -628,7 +628,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3829,
+   "t_click": 3926,
    "box": [
     304,
     742,
@@ -649,7 +649,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4382,
+   "t_click": 4484,
    "box": [
     304,
     741,
@@ -670,7 +670,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4935,
+   "t_click": 5039,
    "box": [
     14,
     742,
@@ -691,7 +691,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5489,
+   "t_click": 5593,
    "box": [
     108,
     742,
@@ -712,7 +712,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6042,
+   "t_click": 6151,
    "box": [
     108,
     741,
@@ -733,7 +733,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6594,
+   "t_click": 6705,
    "box": [
     14,
     742,
@@ -754,7 +754,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7146,
+   "t_click": 7260,
    "box": [
     304,
     742,
@@ -775,7 +775,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7698,
+   "t_click": 7816,
    "box": [
     108,
     742,
@@ -990,7 +990,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1462.5999999999913,
+  "first_gesture_ms": 1500.6000000000058,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

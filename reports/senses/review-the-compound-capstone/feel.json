@@ -1,0 +1,20 @@
+{
+ "build": "./review-the-compound-capstone.html",
+ "taps": 1,
+ "answered": 1,
+ "median_first_ms": 60,
+ "frames": 67,
+ "p50_ms": 16.7,
+ "p95_ms": 16.8,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [],
+ "rows": [
+  {
+   "control": "button#seBack",
+   "label": "Back",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

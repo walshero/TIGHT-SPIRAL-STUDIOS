@@ -1,0 +1,3518 @@
+{
+ "build": "review-workshop-in-a-box.html",
+ "md5": "a6cfd5e5c2e68f0f467a548feecd7e50",
+ "sha256": "a745c9226e68a37d57aec10f8b0813edf6dae7ef834fa5fc385a93a028f55ded",
+ "viewport": {
+  "width": 400,
+  "height": 840
+ },
+ "crawled": "2026-12-14T18:25:17+0000",
+ "tool": "senses-crawl.py v2.1",
+ "states": [
+  {
+   "n": 0,
+   "sig": "ea3a51af3758",
+   "reached_by": "cold load",
+   "png": "states/00.png",
+   "aria": "states/00.aria.txt",
+   "screen": "s0",
+   "controls": [
+    {
+     "name": "The studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 14,
+     "y": 9,
+     "w": 74,
+     "h": 44,
+     "hw": 74,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "The cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 159,
+     "y": 9,
+     "w": 81,
+     "h": 44,
+     "hw": 81,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Begin",
+     "visible": "Begin",
+     "tag": "button",
+     "id": "",
+     "cls": "btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 38,
+     "y": 769,
+     "w": 324,
+     "h": 52,
+     "hw": 324,
+     "hh": 52,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 117,
+     "y": 1086,
+     "w": 75,
+     "h": 44,
+     "hw": 75,
+     "hh": 44,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 202,
+     "y": 1086,
+     "w": 81,
+     "h": 44,
+     "hw": 81,
+     "hh": 44,
+     "inView": false
+    }
+   ],
+   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\nTIGHT SPIRAL STUDIOS \u00b7 WORKSHOP IN A BOX\nWELCOME\n\nWORKSHOP 4 \u00b7 FLASH FICTION \u00b7 PEER RESPONSE\n\nYou already know how to read.\nThis is where you learn to say what you saw.\n\nYou'll warm up on one short piece \u2014 read it, respond to it, then see where other readers landed. Then you'll do the real thing: respond to your partner's actual story and carry your response into the shared document.\n\nNo score in here. The responses you write are the work you take with you.\n\nBegin\n\nWorks offline. Nothing you type or load leaves this page \u2014 your work lives in the shared document once you paste it there.\n\nBack\nHome\nCopied",
+   "headings": [
+    "You already know how to read.\nThis is where you learn to say what you saw."
+   ]
+  },
+  {
+   "n": 1,
+   "sig": "770d4064fd6c",
+   "reached_by": "step 0: Begin",
+   "png": "states/01.png",
+   "aria": "states/01.aria.txt",
+   "screen": "s1",
+   "controls": [
+    {
+     "name": "The studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 14,
+     "y": 9,
+     "w": 74,
+     "h": 44,
+     "hw": 74,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "The cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 159,
+     "y": 9,
+     "w": 81,
+     "h": 44,
+     "hw": 81,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Start over",
+     "visible": "Start over",
+     "tag": "button",
+     "id": "restartLink",
+     "cls": "textlink",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 14,
+     "y": 159,
+     "w": 81,
+     "h": 52,
+     "hw": 81,
+     "hh": 52,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "",
+     "cls": "btn ghost",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 38,
+     "y": 1341,
+     "w": 324,
+     "h": 53,
+     "hw": 324,
+     "hh": 53,
+     "inView": false
+    },
+    {
+     "name": "Read the warm-up piece",
+     "visible": "Read the warm-up piece",
+     "tag": "button",
+     "id": "",
+     "cls": "btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 38,
+     "y": 1406,
+     "w": 324,
+     "h": 52,
+     "hw": 324,
+     "hh": 52,
+     "inView": false
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 117,
+     "y": 1628,
+     "w": 75,
+     "h": 44,
+     "hw": 75,
+     "hh": 44,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 202,
+     "y": 1628,
+     "w": 81,
+     "h": 44,
+     "hw": 81,
+     "hh": 44,
+     "inView": false
+    }
+   ],
+   "text": "Prepare\nStudio\nCabinet\n\nLast updated December 14, 2026\n\nTIGHT SPIRAL STUDIOS \u00b7 WORKSHOP IN A BOX\nStart over\nPREPARE\n\nPREPARE \u00b7 WHAT RESPONDING ACTUALLY IS\n\nFour things, then you're ready\nRespond, don't edit\n\nYou're not fixing commas or rewriting sentences. You're telling the writer what their story did to a real reader. Save the proofreading for someone else's job.\n\nBe specific \u2014 point to the page\n\n\"I liked it\" tells the writer nothing. \"The unheld hand in the second line \u2014 I felt the whole distance between you two right there\" tells them everything. Name the actual word, image, or moment.\n\nRead for the turn\n\nFlash fiction usually hides its meaning until late and lands it quiet. Find where the piece changes \u2014 where it stops being about what you thought it was about \u2014 and tell the writer what you found there.\n\nEnd with a real question\n\nNot \"was this good?\" A genuine one: what you wondered, what you wanted more of, what choice you noticed them make. A real question is a gift \u2014 it gives the writer somewhere to go.\n\nThe lens experienced readers use: What's it about, under the surface? What's at stake? What changed? Where's the energy? What did it make you feel \u2014 and exactly where?\nBack\nRead the warm-up piece\nBack\nHome\nCopied",
+   "headings": [
+    "Four things, then you're ready",
+    "Respond, don't edit",
+    "Be specific \u2014 point to the page",
+    "Read for the turn",
+    "End with a real question"
+   ]
+  },
+  {
+   "n": 2,
+   "sig": "4a71414108b3",
+   "reached_by": "step 5: Read the warm-up piece",
+   "png": "states/02.png",
+   "aria": "states/02.aria.txt",
+   "screen": "s2",
+   "controls": [
+    {
+     "name": "The studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 14,
+     "y": 9,
+     "w": 74,
+     "h": 44,
+     "hw": 74,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "The cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 159,
+     "y": 9,
+     "w": 81,
+     "h": 44,
+     "hw": 81,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Start over",
+     "visible": "Start over",
+     "tag": "button",
+     "id": "restartLink",
+     "cls": "textlink",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 14,
+     "y": 159,
+     "w": 81,
+     "h": 52,
+     "hw": 81,
+     "hh": 52,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "",
+     "cls": "btn ghost",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 38,
+     "y": 1966,
+     "w": 324,
+     "h": 53,
+     "hw": 324,
+     "hh": 53,
+     "inView": false
+    },
+    {
+     "name": "I've read it \u2014 let me respond",
+     "visible": "I've read it \u2014 let me respond",
+     "tag": "button",
+     "id": "",
+     "cls": "btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 38,
+     "y": 2031,
+     "w": 324,
+     "h": 52,
+     "hw": 324,
+     "hh": 52,
+     "inView": false
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 117,
+     "y": 2253,
+     "w": 75,
+     "h": 44,
+     "hw": 75,
+     "hh": 44,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 202,
+     "y": 2253,
+     "w": 81,
+     "h": 44,
+     "hw": 81,
+     "hh": 44,
+     "inView": false
+    }
+   ],
+   "text": "Read\nStudio\nCabinet\n\nLast updated December 14, 2026\n\nTIGHT SPIRAL STUDIOS \u00b7 WORKSHOP IN A BOX\nStart over\nREAD\n\nREAD ONCE FOR THE FEEL. THEN READ AGAIN WITH A PEN-HAND.\n\nBlack Spots on the Crosswalk\n\nWarm-up piece \u00b7 by Matt Walsh \u00b7 Tight Spiral Studios\n\nOn the day we went into the city to visit my mother, my father reached for my hand as we stepped to the edge of the curb, though I thought I was old enough that perhaps I didn't need to. That my father's hands were rough. That they held for utility and not for comfort.\n\n\"What are those black spots on the crosswalk?\" I asked him. They were quarter and half-dollar sized, faceless.\n\n\"Those are kids who didn't hold their parents' hands,\" he said, and I gasped. I pulled my hand away, angry, and afraid, and then angry, at how quickly the world could change because of something a grownup says, how it could become a world where the punishment for small-bodied autonomy was a lightning bolt from the sky that left nothing but a black dot on white paint. Or were the children consumed from the inside? Their dreams and mistakes and fingers and skin sucked into the center of themselves so quickly that a glowing red orb like a superball hovered in space momentarily, and then dropped?\n\n\"You're a bad parker,\" I said to my father, and he looked at me sideways, like the dog used to.\n\n\"What did you say?\" he said. He was smiling/not smiling.\n\n\"You can't park the car right at all, and you get the wrong mac and cheese.\"\n\nI wasn't walking anymore. I was standing in the crosswalk even though the numbers were running out and the ambulance was getting louder.\n\nTaking his hand then meant admitting something I wasn't quite prepared to admit. To feel something I wasn't ready for. And I wanted to scream at him for shrinking my soccer shirt in the dryer, for losing Madden on purpose, for making mom cry by herself in the laundry room, and for telling me that everything was going to be alright.\n\nBack\nI've read it \u2014 let me respond\nBack\nHome\nCopied",
+   "headings": [
+    "Black Spots on the Crosswalk"
+   ]
+  },
+  {
+   "n": 3,
+   "sig": "a71f81683e2e",
+   "reached_by": "step 6: I've read it \u2014 let me respond",
+   "png": "states/03.png",
+   "aria": "states/03.aria.txt",
+   "screen": "s3",
+   "controls": [
+    {
+     "name": "The studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 14,
+     "y": 9,
+     "w": 74,
+     "h": 44,
+     "hw": 74,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "The cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 159,
+     "y": 9,
+     "w": 81,
+     "h": 44,
+     "hw": 81,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Start over",
+     "visible": "Start over",
+     "tag": "button",
+     "id": "restartLink",
+     "cls": "textlink",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 14,
+     "y": 159,
+     "w": 81,
+     "h": 52,
+     "hw": 81,
+     "hh": 52,
+     "inView": true
+    },
+    {
+     "name": "",
+     "visible": "",
+     "tag": "textarea",
+     "id": "resp",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 38,
+     "y": 707,
+     "w": 324,
+     "h": 150,
+     "hw": 324,
+     "hh": 150,
+     "inView": true
+    },
+    {
+     "name": "Back to the piece",
+     "visible": "Back to the piece",
+     "tag": "button",
+     "id": "",
+     "cls": "btn ghost",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 38,
+     "y": 912,
+     "w": 324,
+     "h": 53,
+     "hw": 324,
+     "hh": 53,
+     "inView": false
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 117,
+     "y": 1199,
+     "w": 75,
+     "h": 44,
+     "hw": 75,
+     "hh": 44,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 202,
+     "y": 1199,
+     "w": 81,
+     "h": 44,
+     "hw": 81,
+     "hh": 44,
+     "inView": false
+    }
+   ],
+   "text": "Respond\nStudio\nCabinet\n\nLast updated December 14, 2026\n\nTIGHT SPIRAL STUDIOS \u00b7 WORKSHOP IN A BOX\nStart over\nRESPOND\n\nRESPOND FIRST. WE'LL SHOW YOU THE RUBRIC AFTER, NOT BEFORE.\n\nWhat did you notice?\n\nWrite to the writer. Point to an actual moment. You're not fixing the piece \u2014 you're telling them what landed and what you wondered.\n\nWhat's it about, underneath?\nWhat's at stake?\nWhat changed?\nWhat did you feel \u2014 and where?\nYour response to the writer\n0 words\nBack to the piece\nCommit my response\nBack\nHome\nCopied",
+   "headings": [
+    "What did you notice?"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "n": 0,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 1429,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 1,
+   "label": "Start over",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 2061,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 2,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 2623,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 3,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 3534,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 4,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 4087,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 5,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": true,
+   "needs_scroll": true,
+   "t_click": 4996,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 6,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": true,
+   "needs_scroll": true,
+   "t_click": 5980,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 7,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 6962,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 8,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 7515,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 9,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 8067,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 10,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 8973,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 11,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 9524,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 12,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 10432,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 13,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 11342,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 14,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 12248,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 15,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 12801,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 16,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 13352,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 17,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 14258,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 18,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 14810,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 19,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 15716,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 20,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 16621,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 21,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 17526,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 22,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 18077,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 23,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 18629,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 24,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 19534,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 25,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 20086,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 26,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 20990,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 27,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 21895,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 28,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 22800,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 29,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 23351,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 30,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 23903,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 31,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 24808,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 32,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 25358,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 33,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 26264,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 34,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 27171,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 35,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 28077,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 36,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 28629,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 37,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 29181,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 38,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 30090,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 39,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30646,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 40,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 31553,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 41,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 32460,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 42,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 33365,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 43,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 33917,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 44,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 34469,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 45,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 35376,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 46,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35927,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 47,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 36832,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 48,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 37738,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 49,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 38644,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 50,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 39196,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 51,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 39747,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 52,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 40655,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 53,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 41206,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 54,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 42111,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 55,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 43016,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 56,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 43921,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 57,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 44472,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 58,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 45023,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 59,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 45928,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 60,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 46479,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 61,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 47384,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 62,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 48289,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 63,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 49195,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 64,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 49751,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 65,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 50301,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 66,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 51206,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 67,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 51757,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 68,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 52662,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 69,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 53568,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 70,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 54472,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 71,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 55023,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 72,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 55573,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 73,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 56478,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 74,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 57028,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 75,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 57932,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 76,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 58838,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 77,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 59742,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 78,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 60293,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 79,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 60844,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 80,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 61748,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 81,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 62298,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 82,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 63202,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 83,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 64106,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 84,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 65011,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 85,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 65562,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 86,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 66113,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 87,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 67017,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 88,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 67568,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 89,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 68471,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 90,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 69376,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 91,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 70280,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 92,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 70831,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 93,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 71381,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 94,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 72286,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 95,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 72836,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 96,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 73741,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 97,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 74647,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 98,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 75552,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 99,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 76102,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 100,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 76654,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 101,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 77558,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 102,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 78109,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 103,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 79012,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 104,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 79917,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 105,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 80822,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 106,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 81371,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 107,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 81921,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 108,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 82825,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 109,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 83374,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 110,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 84278,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 111,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 85182,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 112,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 86087,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 113,
+   "label": "Start over",
+   "from": 2,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 86637,
+   "box": [
+    14,
+    159,
+    81,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 114,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 87187,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 115,
+   "label": "Back",
+   "from": 1,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 88090,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Welcome"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 116,
+   "label": "Begin",
+   "from": 0,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 88640,
+   "box": [
+    38,
+    769,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Prepare"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 117,
+   "label": "Read the warm-up piece",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 89544,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 118,
+   "label": "I've read it \u2014 let me respond",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 90448,
+   "box": [
+    38,
+    544,
+    324,
+    52
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Respond"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 119,
+   "label": "Back to the piece",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 91352,
+   "box": [
+    38,
+    479,
+    324,
+    53
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Read"
+   ],
+   "vibrate": []
+  }
+ ],
+ "tab_walk": [
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Begin",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Begin",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Begin",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Begin",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Begin",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Begin",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "The cabinet",
+   "tag": "a",
+   "id": ""
+  },
+  {
+   "name": "Begin",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": ""
+  }
+ ],
+ "external_requests": [],
+ "screens_seen": [
+  "s0",
+  "s1",
+  "s2",
+  "s3"
+ ],
+ "left_build": [],
+ "mute_test": {
+  "found": false,
+  "control": null
+ },
+ "audio": {
+  "first_gesture_ms": 1430.5,
+  "contexts": 0,
+  "peak_linear": 0,
+  "rms_max_dbfs": -120,
+  "level_windows": [],
+  "pre_gesture_sources": [],
+  "sources_total": 0,
+  "media_total": 0
+ },
+ "page_errors": [],
+ "screens_secondary": [],
+ "screens_total": [
+  "s0",
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8",
+  "s9",
+  "s10"
+ ]
+}

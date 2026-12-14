@@ -1,5 +1,5 @@
 {
- "stamp": "build review-cliche-field.html \u00b7 md5 bdc76b5ef13e35733834ecc481037ac8 \u00b7 crawled 2026-12-14T18:05:09+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-cliche-field.html \u00b7 md5 d1dde1a11c4fd9d53768becf31f0d4c4 \u00b7 crawled 2026-12-14T18:14:32+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -76,10 +76,10 @@
   "Beam \u00b7 hold to keep": 2,
   "ENTER THE FIELD": 3,
   "Thrust": 4,
-  "Fire": 5,
-  "Turn left": 6,
-  "Turn right": 7,
-  "PLAY AGAIN": 8,
+  "PLAY AGAIN": 5,
+  "Fire": 6,
+  "Turn left": 7,
+  "Turn right": 8,
   "Hyperspace": 9
  }
 }

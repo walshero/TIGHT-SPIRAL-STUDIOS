@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-flash-ballast.html
 
-build review-flash-ballast.html · md5 f32a8aa545c60bd2204864cc96477301 · crawled 2026-12-14T18:08:41+0000 · viewport 400x840
+build review-flash-ballast.html · md5 f32a8aa545c60bd2204864cc96477301 · crawled 2026-12-14T18:18:00+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

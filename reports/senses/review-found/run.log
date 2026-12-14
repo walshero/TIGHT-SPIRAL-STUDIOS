@@ -1,36 +1,32 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   FAIL p18-pinned-link-in-stage.html    expect PASS got HALT
-eyes-selftest:   SELF-TEST FAILED — 1/40 canaries misgraded.
-eyes-selftest:       expected PASS, got HALT
-eyes-selftest:         - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
-eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
 == STUDIO SENSES  ./review-found.html
   SENSES CRAWL  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7
-    states 67 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    states 63 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage SHALLOW  3/5 screens reached: s-entry, play, s-shelf  (never reached: s-table, s-poem)
+    left the build 1x and came back (a link escaped the filter)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-found/manifest.json
 -- ears
   STUDIO EARS · LAYER 1  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7  (120 taps, 67 states)
+  STUDIO FINGERS · PLAY  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7  (120 taps, 63 states)
   HALT  P3 shallow: never reached s-table, s-poem
   VERDICT HALT
 -- feel
   FEEL PROBE  review-found.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 132  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 131  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./review-found.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-        expected PASS, got HALT
-          - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
-          - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
+       ADAPTIVITY — 2 advisory (not a HALT; OS §3.1 selectable profiles):
+    === 0 of 1 at HALT ===
 -- personas
   PERSONAS  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7
-    sighted.md 597 lines · ear.md 473 lines · fingers-states.json: 0 under-floor targets across 67 states
+    sighted.md 569 lines · ear.md 453 lines · fingers-states.json: 0 under-floor targets across 63 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-found; they predict, the founder's play grades)
 exit=1

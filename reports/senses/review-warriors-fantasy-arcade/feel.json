@@ -1,0 +1,44 @@
+{
+ "build": "./review-warriors-fantasy-arcade.html",
+ "taps": 5,
+ "answered": 5,
+ "median_first_ms": 60,
+ "frames": 67,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [],
+ "rows": [
+  {
+   "control": "button#talk1",
+   "label": "Talk: Nice pick",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#talk2",
+   "label": "Talk: Bold move",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#talk3",
+   "label": "Talk: Enjoy that",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "Patrick Mahomes\nQB \u00b7 $38",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "Back",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

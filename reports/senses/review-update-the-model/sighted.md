@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-update-the-model.html
 
-build review-update-the-model.html · md5 b2517a9ab2e09a28b96e2796a116eb59 · crawled 2026-12-14T17:53:39+0000 · viewport 400x840
+build review-update-the-model.html · md5 b2517a9ab2e09a28b96e2796a116eb59 · crawled 2026-12-14T18:24:49+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

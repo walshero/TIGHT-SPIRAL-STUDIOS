@@ -1,0 +1,10 @@
+{
+ "build": "review-workshop-in-a-box.html",
+ "md5": "a6cfd5e5c2e68f0f467a548feecd7e50",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

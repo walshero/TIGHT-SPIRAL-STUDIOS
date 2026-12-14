@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-cliche-line.html
 
-build review-cliche-line.html · md5 60d3f8dea8a4815e54f792e22dc8d493 · crawled 2026-12-14T18:05:25+0000 · viewport 400x840
+build review-cliche-line.html · md5 36c37cc5eff20a313ea6fded4228dd09 · crawled 2026-12-14T18:14:18+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

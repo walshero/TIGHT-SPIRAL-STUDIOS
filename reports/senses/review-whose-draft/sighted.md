@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-whose-draft.html
 
-build review-whose-draft.html · md5 a8754b70b1daf8dd7ab1af7af0d67f47 · crawled 2026-12-14T18:16:43+0000 · viewport 400x840
+build review-whose-draft.html · md5 a8754b70b1daf8dd7ab1af7af0d67f47 · crawled 2026-12-14T18:25:01+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

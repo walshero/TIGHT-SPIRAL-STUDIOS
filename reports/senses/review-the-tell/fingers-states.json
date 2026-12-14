@@ -1,0 +1,270 @@
+{
+ "stamp": "build review-the-tell.html \u00b7 md5 9dfd854e7b2eb5c823aeb2b633ae692c \u00b7 crawled 2026-12-14T18:24:32+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 3,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 7,
+   "under_tap_floor": [
+    [
+     "walshero@gmail.com",
+     137,
+     15
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Writerly moves What craft move",
+     253
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 5,
+   "under_tap_floor": [
+    [
+     "A prior reader tagged this. Ca",
+     279,
+     24
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "A prior reader tagged this. Ca",
+     302
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Anchor in Reality who / where ",
+     48
+    ],
+    [
+     "Character Want what they are t",
+     120
+    ],
+    [
+     "Friction / Obstacle something ",
+     192
+    ],
+    [
+     "Micro-Tension a small itch of ",
+     264
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 7,
+   "under_tap_floor": [
+    [
+     "walshero@gmail.com",
+     137,
+     15
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "A prior reader tagged this. Ca",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 5,
+   "under_tap_floor": [
+    [
+     "A prior reader tagged this. Ca",
+     86,
+     24
+    ],
+    [
+     "A prior reader tagged this. Ca",
+     127,
+     24
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Overpacked Suitcase a detail t",
+     48
+    ],
+    [
+     "Floating Camera unsure where w",
+     120
+    ],
+    [
+     "Blurry Stakes unsure what is a",
+     192
+    ],
+    [
+     "Dropped Thread felt important,",
+     264
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 7,
+   "under_tap_floor": [
+    [
+     "A prior reader tagged this. Ca",
+     86,
+     24
+    ],
+    [
+     "A prior reader tagged this. Ca",
+     127,
+     24
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "A prior reader tagged this. Ca",
+     110
+    ],
+    [
+     "A prior reader tagged this. Ca",
+     142
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 7,
+   "under_tap_floor": [
+    [
+     "walshero@gmail.com",
+     137,
+     15
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "A prior reader tagged this. Ca",
+     25
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Pick your lens \u2192": 1,
+  "Writerly moves What craft move is workin": 2,
+  "A prior reader tagged this. Call the mov": 3,
+  "Anchor in Reality who / where / when, ma": 4,
+  "Character Want what they are trying to g": 5,
+  "Friction / Obstacle something in the way": 6,
+  "Micro-Tension a small itch of unease": 7,
+  "World Detail That Matters a detail that ": 8,
+  "Interior Weather the felt-state made vis": 9,
+  "Stakes Signal why it matters, what could": 10,
+  "Turn / Shift the moment it changes direc": 11,
+  "Not yet": 12,
+  "Read it the other way": 14,
+  "Overpacked Suitcase a detail that may no": 16,
+  "Floating Camera unsure where we are or w": 17,
+  "Blurry Stakes unsure what is at risk her": 18,
+  "Dropped Thread felt important, then vani": 19,
+  "Emotional Static feelings do not match t": 20,
+  "Stock Footage Moment generic, not specif": 21,
+  "Driving Too Fast an important beat feels": 22,
+  "Info Dump a block of info stalls momentu": 23
+ }
+}

@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-score-the-room.html
 
-build review-score-the-room.html · md5 2e52a8954d0de130ae46cdf6d94620ad · crawled 2026-12-14T17:53:18+0000 · viewport 400x840
+build review-score-the-room.html · md5 2e52a8954d0de130ae46cdf6d94620ad · crawled 2026-12-14T18:22:30+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

@@ -1,5 +1,5 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
 == STUDIO SENSES  ./review-score-the-room.html
   SENSES CRAWL  review-score-the-room.html  md5 2e52a8954d0de130ae46cdf6d94620ad
     states 11 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -16,7 +16,7 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
 -- feel
   FEEL PROBE  review-score-the-room.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 668  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 669  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -

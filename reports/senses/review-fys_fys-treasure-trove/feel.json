@@ -1,0 +1,86 @@
+{
+ "build": "./review-fys_fys-treasure-trove.html",
+ "taps": 12,
+ "answered": 12,
+ "median_first_ms": 60,
+ "frames": 1246,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [],
+ "rows": [
+  {
+   "control": "a",
+   "label": "The Compass\nWhat FYS is for \u2014 ",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "a",
+   "label": "The Workshop Vault\nTen field-t",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "a",
+   "label": "The Skills Constellation\nWhat ",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "a",
+   "label": "The Common Reading\nThe OneBook",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "a",
+   "label": "The Calendar Engine\nThe weekly",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "a",
+   "label": "The Evidence Chest\nStudent dat",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "a",
+   "label": "The Expansion Frontier\nWhere t",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "a",
+   "label": "The Quick-Start Lantern\nNew to",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "a",
+   "label": "The Logbook\nFaculty voices fro",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "summary",
+   "label": "Open the welcome-letter templa",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "a",
+   "label": "Back to the map legend",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "Back",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

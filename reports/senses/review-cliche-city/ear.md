@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-cliche-city.html
 
-build review-cliche-city.html · md5 de528ed535b4221f4e775d3581b3039a · crawled 2026-12-14T18:04:52+0000 · viewport 400x840
+build review-cliche-city.html · md5 481cb53823ba3cded47c7baba70c7d1e · crawled 2026-12-14T18:14:07+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -105,7 +105,7 @@ Tab stops: The studio -> The cabinet -> BREAK GROUND -> ‹ CABINET -> Back to t
 - button "Drop / place": DROP
 ```
 
-## State 3  (reached by: step 17: Drop / place)
+## State 3  (reached by: step 15: Drop / place)
 ```
 - banner:
   - link "The studio":
@@ -116,7 +116,7 @@ Tab stops: The studio -> The cabinet -> BREAK GROUND -> ‹ CABINET -> Back to t
     - text: Cabinet
 - paragraph: Last updated December 14, 2026 · v16 75e938c
 - main:
-  - text: Score0 Floors0 Landmarks0 Placed12 Urban sprawl
+  - text: Score0 Floors0 Landmarks0 Placed10 Urban sprawl
   - heading "Game over" [level=1]
   - paragraph: You raised 0 floors and 0 landmarks — score 0.
   - paragraph: Sprawl got ahead of you. Rotate more, zone tighter, and the floors will come.
@@ -152,10 +152,10 @@ Tab stops: The studio -> The cabinet -> BREAK GROUND -> ‹ CABINET -> Back to t
 - step 12: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 13: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 14: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 15: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 16: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 17: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
-- step 18: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 15: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
+- step 16: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 17: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 18: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 19: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 20: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 21: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
@@ -167,10 +167,10 @@ Tab stops: The studio -> The cabinet -> BREAK GROUND -> ‹ CABINET -> Back to t
 - step 27: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 28: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 29: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 30: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 31: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 32: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
-- step 33: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 30: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
+- step 31: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 32: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 33: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 34: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 35: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 36: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
@@ -182,10 +182,10 @@ Tab stops: The studio -> The cabinet -> BREAK GROUND -> ‹ CABINET -> Back to t
 - step 42: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 43: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 44: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 45: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 46: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 47: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
-- step 48: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 45: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
+- step 46: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 47: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 48: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 49: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 50: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 51: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
@@ -197,10 +197,10 @@ Tab stops: The studio -> The cabinet -> BREAK GROUND -> ‹ CABINET -> Back to t
 - step 57: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 58: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 59: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 60: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 61: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 62: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
-- step 63: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 60: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
+- step 61: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 62: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 63: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 64: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 65: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 66: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
@@ -212,10 +212,10 @@ Tab stops: The studio -> The cabinet -> BREAK GROUND -> ‹ CABINET -> Back to t
 - step 72: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 73: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 74: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 75: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 76: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 77: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
-- step 78: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 75: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
+- step 76: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 77: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 78: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 79: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 80: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 81: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
@@ -227,10 +227,10 @@ Tab stops: The studio -> The cabinet -> BREAK GROUND -> ‹ CABINET -> Back to t
 - step 87: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 88: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 89: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 90: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 91: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 92: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
-- step 93: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 90: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
+- step 91: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 92: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 93: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 94: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 95: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 96: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
@@ -242,10 +242,10 @@ Tab stops: The studio -> The cabinet -> BREAK GROUND -> ‹ CABINET -> Back to t
 - step 102: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 103: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 104: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 105: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 106: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 107: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
-- step 108: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 105: pressed "Drop / place" -> state 3. Heard: no sound. Announced: nothing announced
+- step 106: pressed "REZONE" -> state 2. Heard: no sound. Announced: nothing announced
+- step 107: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 108: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 109: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 110: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
 - step 111: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced

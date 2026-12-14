@@ -1,0 +1,456 @@
+{
+ "stamp": "build review-the-viscosity.html \u00b7 md5 c517de9a408f13cb2d9fd2fc63c58918 \u00b7 crawled 2026-12-14T18:24:27+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "The workplace Ask for the shif",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "The workplace Ask for the shif",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Honeycomb floor. Arrow keys or",
+     -304
+    ],
+    [
+     "Take the stairs down",
+     116
+    ],
+    [
+     "Read the book by the stairs",
+     172
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Honeycomb floor. Arrow keys or",
+     -2
+    ],
+    [
+     "The workplace Ask for the shif",
+     31
+    ],
+    [
+     "People not like you Sit with s",
+     191
+    ],
+    [
+     "The back room The part for the",
+     201
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Honeycomb floor. Arrow keys or",
+     -2
+    ],
+    [
+     "The workplace Ask for the shif",
+     5
+    ],
+    [
+     "People not like you Sit with s",
+     204
+    ],
+    [
+     "The back room The part for the",
+     214
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Honeycomb floor. Arrow keys or",
+     -2
+    ],
+    [
+     "The workplace Ask for the shif",
+     5
+    ],
+    [
+     "People not like you Sit with s",
+     204
+    ],
+    [
+     "The back room The part for the",
+     214
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Honeycomb floor. Arrow keys or",
+     -2
+    ],
+    [
+     "The workplace Ask for the shif",
+     5
+    ],
+    [
+     "People not like you Sit with s",
+     204
+    ],
+    [
+     "The back room The part for the",
+     214
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "The workplace Ask for the shif",
+     239
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "The workplace Ask for the shif",
+     239
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Honeycomb floor. Arrow keys or",
+     -304
+    ],
+    [
+     "People not like you Sit with s",
+     -98
+    ],
+    [
+     "Take the stairs down",
+     116
+    ],
+    [
+     "Read the book by the stairs",
+     172
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Honeycomb floor. Arrow keys or",
+     -2
+    ],
+    [
+     "The workplace Ask for the shif",
+     -24
+    ],
+    [
+     "People not like you Sit with s",
+     219
+    ],
+    [
+     "The back room The part for the",
+     228
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Honeycomb floor. Arrow keys or",
+     -2
+    ],
+    [
+     "The workplace Ask for the shif",
+     -24
+    ],
+    [
+     "People not like you Sit with s",
+     219
+    ],
+    [
+     "The back room The part for the",
+     228
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Honeycomb floor. Arrow keys or",
+     -2
+    ],
+    [
+     "The workplace Ask for the shif",
+     -24
+    ],
+    [
+     "People not like you Sit with s",
+     219
+    ],
+    [
+     "The back room The part for the",
+     228
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Honeycomb floor. Arrow keys or",
+     -2
+    ],
+    [
+     "The workplace Ask for the shif",
+     -24
+    ],
+    [
+     "People not like you Sit with s",
+     219
+    ],
+    [
+     "The back room The part for the",
+     228
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "The workplace Ask for the shif",
+     210
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "The workplace Ask for the shif",
+     210
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Honeycomb floor. Arrow keys or WASD to m": 1,
+  "The workplace Ask for the shift you need": 2,
+  "People not like you Sit with someone unf": 3,
+  "The back room The part for the train set": 4,
+  "Take the stairs down": 5,
+  "Read the book by the stairs": 6,
+  "I want to stop here": 7,
+  "Put it back": 8,
+  "Go back in": 9
+ }
+}

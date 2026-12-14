@@ -1,5 +1,5 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
 == STUDIO SENSES  ./review-whose-draft.html
   SENSES CRAWL  review-whose-draft.html  md5 a8754b70b1daf8dd7ab1af7af0d67f47
     states 18 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -16,7 +16,7 @@ eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
 -- feel
   FEEL PROBE  review-whose-draft.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 570  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 577  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -34,7 +34,8 @@ eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
   PASS ./review-whose-draft.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
+       HALT — 2 defect(s):
+         FOCUS [default] button.btn has no visible focus ring
          IMAGE_FLOOR [default] first screen is 3% image (floor 50). 2 scene element(s): svg, svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
     === 1 of 1 at HALT ===
 -- personas

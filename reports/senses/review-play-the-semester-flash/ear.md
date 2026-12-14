@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-play-the-semester-flash.html
 
-build review-play-the-semester-flash.html · md5 def986b32986f4ae5d6b734fb1d226ce · crawled 2026-12-14T17:51:31+0000 · viewport 400x840
+build review-play-the-semester-flash.html · md5 def986b32986f4ae5d6b734fb1d226ce · crawled 2026-12-14T18:20:32+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

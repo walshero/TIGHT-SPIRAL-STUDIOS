@@ -1,16 +1,16 @@
 {
  "build": "./review-course-river.html",
  "taps": 7,
- "answered": 7,
+ "answered": 6,
  "median_first_ms": 60,
  "frames": 67,
  "p50_ms": 16.7,
  "p95_ms": 16.7,
  "longest_task_ms": 0,
- "halts": [],
- "warns": [
-  "F2 SLOW_ANSWER button \"W3\" first answered at ~120 ms (aim under 100)"
+ "halts": [
+  "F1 DEAD_TAP button \"W4\" changed nothing on screen within 400 ms"
  ],
+ "warns": [],
  "rows": [
   {
    "control": "button",
@@ -27,14 +27,14 @@
   {
    "control": "button",
    "label": "W3",
-   "first_ms": 120,
-   "ambient": 0.3659
+   "first_ms": 60,
+   "ambient": 0.3152
   },
   {
    "control": "button",
    "label": "W4",
-   "first_ms": 60,
-   "ambient": 0.0
+   "first_ms": null,
+   "ambient": 0.3287
   },
   {
    "control": "button",

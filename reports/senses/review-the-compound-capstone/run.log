@@ -1,0 +1,35 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
+== STUDIO SENSES  ./review-the-compound-capstone.html
+  SENSES CRAWL  review-the-compound-capstone.html  md5 fe0d029864e624959e7971756596a1e7
+    states 21 · steps 106 · audio sources 0 · page errors 0 · external requests 0
+    coverage FULL  10/10 screens reached: veh, lens, compound, st1, st2, st3, st4, st5, st6, closeout
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-the-compound-capstone/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  review-the-compound-capstone.html  md5 fe0d029864e624959e7971756596a1e7
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-the-compound-capstone.html  md5 fe0d029864e624959e7971756596a1e7  (106 taps, 21 states)
+  HALT  P2 path in view: 'Set out →' (compound -> st1) needed a scroll
+  HALT  P2 path in view: 'Next station →' (st1 -> st2) needed a scroll
+  HALT  P2 path in view: 'Next station →' (st2 -> st3) needed a scroll
+  HALT  P2 path in view: 'Why a paper should work this way →' (st6 -> closeout) needed a scroll
+  VERDICT HALT
+-- feel
+  FEEL PROBE  review-the-compound-capstone.html
+    taps 1  answered 1  median first answer ~60 ms
+    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./review-the-compound-capstone.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       ADAPTIVITY — 12 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +2 more
+    === 0 of 1 at HALT ===
+-- personas
+  PERSONAS  review-the-compound-capstone.html  md5 fe0d029864e624959e7971756596a1e7
+    sighted.md 261 lines · ear.md 229 lines · fingers-states.json: 0 under-floor targets across 21 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-the-compound-capstone; they predict, the founder's play grades)
+exit=1

@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-funny-boneys-factory.html
 
-build review-funny-boneys-factory.html · md5 70bf5d1c5e1d49076c89b965c693faa1 · crawled 2026-12-14T18:08:46+0000 · viewport 400x840
+build review-funny-boneys-factory.html · md5 70bf5d1c5e1d49076c89b965c693faa1 · crawled 2026-12-14T18:18:43+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -443,18 +443,213 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
   - img
   - img
   - img
-  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
   - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 61% 6 points off — your calibration gap
+  - text: You predicted 55% They actually laughed 83% 28 points off — your calibration gap
   - heading "How did you ask them?" [level=3]
   - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
   - group "Polling method":
     - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy." [pressed]
     - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
-    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The t
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and the most work."'
+
 ```
 
-## State 10  (reached by: step 10: How this plays)
+## State 10  (reached by: step 10: "Was that funny?" — yes / no One blunt question. Cheap. Peop)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 77% 22 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy." [pressed]
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and the most work."'
+
+```
+
+## State 11  (reached by: step 11: Count the real laughs Measure what bodies did, not what mout)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 77% 22 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner." [pressed]
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and the most work."'
+  - button "Recalibra
+```
+
+## State 12  (reached by: step 12: Adaptive: ask, then follow up Ask, then ask the surprised on)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster" [pressed]
+    - button "Coder"
+    - button "Storyteller"
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 66% 11 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest sig
+```
+
+## State 13  (reached by: step 15: How this plays)
 ```
 - banner:
   - link "The studio":
@@ -488,7 +683,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: index.html
 ```
 
-## State 11  (reached by: step 12: Coder)
+## State 14  (reached by: step 17: Coder)
 ```
 - banner:
   - link "The studio":
@@ -522,7 +717,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: index.html
 ```
 
-## State 12  (reached by: step 13: Storyteller)
+## State 15  (reached by: step 18: Storyteller)
 ```
 - banner:
   - link "The studio":
@@ -556,7 +751,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: index.html
 ```
 
-## State 13  (reached by: step 14: Got it — let me play)
+## State 16  (reached by: step 19: Got it — let me play)
 ```
 - banner:
   - link "The studio":
@@ -600,7 +795,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: index.html
 ```
 
-## State 14  (reached by: step 15: The Clumsy Hero our marble trips at the worst moment You bet)
+## State 17  (reached by: step 20: The Clumsy Hero our marble trips at the worst moment You bet)
 ```
 - banner:
   - link "The studio":
@@ -644,7 +839,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: index.html
 ```
 
-## State 15  (reached by: step 16: The Traitor Pail the bucket everyone trusted turns You bet: )
+## State 18  (reached by: step 21: The Traitor Pail the bucket everyone trusted turns You bet: )
 ```
 - banner:
   - link "The studio":
@@ -688,7 +883,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: index.html
 ```
 
-## State 16  (reached by: step 17: The Sudden Chicken nobody wrote a chicken into this story Yo)
+## State 19  (reached by: step 22: The Sudden Chicken nobody wrote a chicken into this story Yo)
 ```
 - banner:
   - link "The studio":
@@ -732,7 +927,328 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: index.html
 ```
 
-## State 17  (reached by: step 19: Back to the scene)
+## State 20  (reached by: step 24: Show the crowd)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 66% 11 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest sig
+```
+
+## State 21  (reached by: step 25: Carry this out)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 66% 11 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest sig
+```
+
+## State 22  (reached by: step 26: Show the engine underneath)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 66% 11 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest sig
+```
+
+## State 23  (reached by: step 28: "Was that funny?" — yes / no One blunt question. Cheap. Peop)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You over-guessed. You thought it was funnier than strangers online did. The gap is the lesson: your taste isn't their taste. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 43% 12 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy." [pressed]
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal 
+```
+
+## State 24  (reached by: step 29: Count the real laughs Measure what bodies did, not what mout)
+```
+- banner:
+  - link "The studio":
+    - /url: index.html
+    - text: Studio
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
+- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
+- heading "Make the cat laugh." [level=1]
+- button "Step in"
+- button "How this plays"
+- region "Lens controls":
+  - text: Funny Boney's Factory
+  - group "Choose your lens":
+    - button "Spellcaster"
+    - button "Coder"
+    - button "Storyteller" [pressed]
+- text: Build Show Poll See the gap Recalibrate
+- region "What the crowd actually thought":
+  - heading "You showed it. Here is the room." [level=2]
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run."
+  - heading "Predicted vs. actual" [level=3]
+  - text: You predicted 55% They actually laughed 69% 14 points off — your calibration gap
+  - heading "How did you ask them?" [level=3]
+  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
+  - group "Polling method":
+    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
+    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner." [pressed]
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and the most work."'
+  - button "Recalibra
+```
+
+## State 25  (reached by: step 32: Back to the scene)
 ```
 - banner:
   - link "The studio":
@@ -759,264 +1275,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: index.html
 ```
 
-## State 18  (reached by: step 21: Show the crowd)
-```
-- banner:
-  - link "The studio":
-    - /url: index.html
-    - text: Studio
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
-- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
-- heading "Make the cat laugh." [level=1]
-- button "Step in"
-- button "How this plays"
-- region "Lens controls":
-  - text: Funny Boney's Factory
-  - group "Choose your lens":
-    - button "Spellcaster"
-    - button "Coder"
-    - button "Storyteller" [pressed]
-- text: Build Show Poll See the gap Recalibrate
-- region "What the crowd actually thought":
-  - heading "You showed it. Here is the room." [level=2]
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
-  - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 50% 5 points off — your calibration gap
-  - heading "How did you ask them?" [level=3]
-  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
-  - group "Polling method":
-    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy." [pressed]
-    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
-    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The t
-```
-
-## State 19  (reached by: step 22: "Was that funny?" — yes / no One blunt question. Cheap. Peop)
-```
-- banner:
-  - link "The studio":
-    - /url: index.html
-    - text: Studio
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
-- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
-- heading "Make the cat laugh." [level=1]
-- button "Step in"
-- button "How this plays"
-- region "Lens controls":
-  - text: Funny Boney's Factory
-  - group "Choose your lens":
-    - button "Spellcaster"
-    - button "Coder"
-    - button "Storyteller" [pressed]
-- text: Build Show Poll See the gap Recalibrate
-- region "What the crowd actually thought":
-  - heading "You showed it. Here is the room." [level=2]
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
-  - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 94% 39 points off — your calibration gap
-  - heading "How did you ask them?" [level=3]
-  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
-  - group "Polling method":
-    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy." [pressed]
-    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
-    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and the most work."'
-
-```
-
-## State 20  (reached by: step 23: Count the real laughs Measure what bodies did, not what mout)
-```
-- banner:
-  - link "The studio":
-    - /url: index.html
-    - text: Studio
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
-- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
-- heading "Make the cat laugh." [level=1]
-- button "Step in"
-- button "How this plays"
-- region "Lens controls":
-  - text: Funny Boney's Factory
-  - group "Choose your lens":
-    - button "Spellcaster"
-    - button "Coder"
-    - button "Storyteller" [pressed]
-- text: Build Show Poll See the gap Recalibrate
-- region "What the crowd actually thought":
-  - heading "You showed it. Here is the room." [level=2]
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run."
-  - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 58% 3 points off — your calibration gap
-  - heading "How did you ask them?" [level=3]
-  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
-  - group "Polling method":
-    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
-    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner." [pressed]
-    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and th
-```
-
-## State 21  (reached by: step 24: Adaptive: ask, then follow up Ask, then ask the surprised on)
-```
-- banner:
-  - link "The studio":
-    - /url: index.html
-    - text: Studio
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
-- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
-- heading "Make the cat laugh." [level=1]
-- button "Step in"
-- button "How this plays"
-- region "Lens controls":
-  - text: Funny Boney's Factory
-  - group "Choose your lens":
-    - button "Spellcaster"
-    - button "Coder"
-    - button "Storyteller" [pressed]
-- text: Build Show Poll See the gap Recalibrate
-- region "What the crowd actually thought":
-  - heading "You showed it. Here is the room." [level=2]
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
-  - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 65% 10 points off — your calibration gap
-  - heading "How did you ask them?" [level=3]
-  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
-  - group "Polling method":
-    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
-    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
-    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest sig
-```
-
-## State 22  (reached by: step 29: Show the crowd)
+## State 26  (reached by: step 36: Show the crowd)
 ```
 - banner:
   - link "The studio":
@@ -1071,334 +1330,13 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
   - img
   - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
   - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 61% 6 points off — your calibration gap
+  - text: You predicted 55% They actually laughed 60% 5 points off — your calibration gap
   - heading "How did you ask them?" [level=3]
   - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
   - group "Polling method":
     - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
     - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
     - 'button "Adaptive: ask, then follow up Ask, then ask th
-```
-
-## State 23  (reached by: step 30: Carry this out)
-```
-- banner:
-  - link "The studio":
-    - /url: index.html
-    - text: Studio
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
-- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
-- heading "Make the cat laugh." [level=1]
-- button "Step in"
-- button "How this plays"
-- region "Lens controls":
-  - text: Funny Boney's Factory
-  - group "Choose your lens":
-    - button "Spellcaster"
-    - button "Coder"
-    - button "Storyteller" [pressed]
-- text: Build Show Poll See the gap Recalibrate
-- region "What the crowd actually thought":
-  - heading "You showed it. Here is the room." [level=2]
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
-  - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 61% 6 points off — your calibration gap
-  - heading "How did you ask them?" [level=3]
-  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
-  - group "Polling method":
-    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
-    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
-    - 'button "Adaptive: ask, then follow up Ask, then ask th
-```
-
-## State 24  (reached by: step 31: Show the engine underneath)
-```
-- banner:
-  - link "The studio":
-    - /url: index.html
-    - text: Studio
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
-- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
-- heading "Make the cat laugh." [level=1]
-- button "Step in"
-- button "How this plays"
-- region "Lens controls":
-  - text: Funny Boney's Factory
-  - group "Choose your lens":
-    - button "Spellcaster"
-    - button "Coder"
-    - button "Storyteller" [pressed]
-- text: Build Show Poll See the gap Recalibrate
-- region "What the crowd actually thought":
-  - heading "You showed it. Here is the room." [level=2]
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
-  - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 61% 6 points off — your calibration gap
-  - heading "How did you ask them?" [level=3]
-  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
-  - group "Polling method":
-    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
-    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
-    - 'button "Adaptive: ask, then follow up Ask, then ask th
-```
-
-## State 25  (reached by: step 33: "Was that funny?" — yes / no One blunt question. Cheap. Peop)
-```
-- banner:
-  - link "The studio":
-    - /url: index.html
-    - text: Studio
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
-- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
-- heading "Make the cat laugh." [level=1]
-- button "Step in"
-- button "How this plays"
-- region "Lens controls":
-  - text: Funny Boney's Factory
-  - group "Choose your lens":
-    - button "Spellcaster"
-    - button "Coder"
-    - button "Storyteller" [pressed]
-- text: Build Show Poll See the gap Recalibrate
-- region "What the crowd actually thought":
-  - heading "You showed it. Here is the room." [level=2]
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
-  - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 91% 36 points off — your calibration gap
-  - heading "How did you ask them?" [level=3]
-  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
-  - group "Polling method":
-    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy." [pressed]
-    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
-    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and the most work."'
-
-```
-
-## State 26  (reached by: step 34: Count the real laughs Measure what bodies did, not what mout)
-```
-- banner:
-  - link "The studio":
-    - /url: index.html
-    - text: Studio
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
-- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
-- heading "Make the cat laugh." [level=1]
-- button "Step in"
-- button "How this plays"
-- region "Lens controls":
-  - text: Funny Boney's Factory
-  - group "Choose your lens":
-    - button "Spellcaster"
-    - button "Coder"
-    - button "Storyteller" [pressed]
-- text: Build Show Poll See the gap Recalibrate
-- region "What the crowd actually thought":
-  - heading "You showed it. Here is the room." [level=2]
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run."
-  - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 58% 3 points off — your calibration gap
-  - heading "How did you ask them?" [level=3]
-  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
-  - group "Polling method":
-    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
-    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner." [pressed]
-    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and th
-```
-
-## State 27  (reached by: step 41: Show the crowd)
-```
-- banner:
-  - link "The studio":
-    - /url: index.html
-    - text: Studio
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-- text: Tight Spiral Productions · Play. Notice. Design. Offline · nothing leaves this page v3 playable Last updated December 14, 2026 · v25 246aeaf
-- 'img "A tall Rube Goldberg machine mid-chain: a marble is about to roll down a ramp, tip a bucket, drop a rubber chicken onto a springboard, and fling it toward a sleeping cat below."'
-- heading "Make the cat laugh." [level=1]
-- button "Step in"
-- button "How this plays"
-- region "Lens controls":
-  - text: Funny Boney's Factory
-  - group "Choose your lens":
-    - button "Spellcaster"
-    - button "Coder"
-    - button "Storyteller" [pressed]
-- text: Build Show Poll See the gap Recalibrate
-- region "What the crowd actually thought":
-  - heading "You showed it. Here is the room." [level=2]
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - img
-  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
-  - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 68% 13 points off — your calibration gap
-  - heading "How did you ask them?" [level=3]
-  - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
-  - group "Polling method":
-    - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
-    - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
-    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest sig
 ```
 
 ## Steps: what you pressed, what you heard
@@ -1413,116 +1351,116 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
 - step 7: pressed "Tired grown-ups" -> state 7. Heard: no sound. Announced: nothing announced
 - step 8: pressed "Strangers online" -> state 8. Heard: no sound. Announced: nothing announced
 - step 9: pressed "Show the crowd" -> state 9. Heard: no sound. Announced: nothing announced
-- step 10: pressed "How this plays" -> state 10. Heard: no sound. Announced: nothing announced
-- step 11: pressed "Spellcaster" -> state 10. Heard: no sound. Announced: nothing announced
-- step 12: pressed "Coder" -> state 11. Heard: no sound. Announced: nothing announced
-- step 13: pressed "Storyteller" -> state 12. Heard: no sound. Announced: nothing announced
-- step 14: pressed "Got it — let me play" -> state 13. Heard: no sound. Announced: nothing announced
-- step 15: pressed "The Clumsy Hero our marble trips at the worst moment You bet" -> state 14. Heard: no sound. Announced: nothing announced
-- step 16: pressed "The Traitor Pail the bucket everyone trusted turns You bet: " -> state 15. Heard: no sound. Announced: nothing announced
-- step 17: pressed "The Sudden Chicken nobody wrote a chicken into this story Yo" -> state 16. Heard: no sound. Announced: nothing announced
-- step 18: pressed "The Floor Rebels even the ground has had enough You bet: 55%" -> state 13. Heard: no sound. Announced: nothing announced
-- step 19: pressed "Back to the scene" -> state 17. Heard: no sound. Announced: nothing announced
-- step 20: pressed "Step in" -> state 13. Heard: no sound. Announced: nothing announced
-- step 21: pressed "Show the crowd" -> state 18. Heard: no sound. Announced: nothing announced
-- step 22: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 19. Heard: no sound. Announced: nothing announced
-- step 23: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 20. Heard: no sound. Announced: nothing announced
-- step 24: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
-- step 25: pressed "Recalibrate & go again" -> state 13. Heard: no sound. Announced: nothing announced
-- step 26: pressed "Back to the scene" -> state 17. Heard: no sound. Announced: nothing announced
-- step 27: pressed "How this plays" -> state 12. Heard: no sound. Announced: nothing announced
-- step 28: pressed "Got it — let me play" -> state 13. Heard: no sound. Announced: nothing announced
-- step 29: pressed "Show the crowd" -> state 22. Heard: no sound. Announced: nothing announced
-- step 30: pressed "Carry this out" -> state 23. Heard: no sound. Announced: nothing announced
-- step 31: pressed "Show the engine underneath" -> state 24. Heard: no sound. Announced: nothing announced
-- step 32: pressed "Hide the engine" -> state 23. Heard: no sound. Announced: nothing announced
-- step 33: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 25. Heard: no sound. Announced: nothing announced
-- step 34: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 26. Heard: no sound. Announced: nothing announced
-- step 35: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 23. Heard: no sound. Announced: nothing announced
-- step 36: pressed "Recalibrate & go again" -> state 13. Heard: no sound. Announced: nothing announced
-- step 37: pressed "Back to the scene" -> state 17. Heard: no sound. Announced: nothing announced
-- step 38: pressed "Step in" -> state 13. Heard: no sound. Announced: nothing announced
-- step 39: pressed "How this plays" -> state 12. Heard: no sound. Announced: nothing announced
-- step 40: pressed "Got it — let me play" -> state 13. Heard: no sound. Announced: nothing announced
-- step 41: pressed "Show the crowd" -> state 27. Heard: no sound. Announced: nothing announced
-- step 42: pressed "Show the engine underneath" -> state 24. Heard: no sound. Announced: nothing announced
-- step 43: pressed "Hide the engine" -> state 23. Heard: no sound. Announced: nothing announced
-- step 44: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 25. Heard: no sound. Announced: nothing announced
-- step 45: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 26. Heard: no sound. Announced: nothing announced
-- step 46: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 23. Heard: no sound. Announced: nothing announced
-- step 47: pressed "Recalibrate & go again" -> state 13. Heard: no sound. Announced: nothing announced
-- step 48: pressed "Back to the scene" -> state 17. Heard: no sound. Announced: nothing announced
-- step 49: pressed "Step in" -> state 13. Heard: no sound. Announced: nothing announced
-- step 50: pressed "How this plays" -> state 12. Heard: no sound. Announced: nothing announced
-- step 51: pressed "Got it — let me play" -> state 13. Heard: no sound. Announced: nothing announced
-- step 52: pressed "Show the crowd" -> state 22. Heard: no sound. Announced: nothing announced
-- step 53: pressed "Show the engine underneath" -> state 24. Heard: no sound. Announced: nothing announced
-- step 54: pressed "Hide the engine" -> state 23. Heard: no sound. Announced: nothing announced
-- step 55: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 25. Heard: no sound. Announced: nothing announced
-- step 56: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 26. Heard: no sound. Announced: nothing announced
-- step 57: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 23. Heard: no sound. Announced: nothing announced
-- step 58: pressed "Recalibrate & go again" -> state 13. Heard: no sound. Announced: nothing announced
-- step 59: pressed "Back to the scene" -> state 17. Heard: no sound. Announced: nothing announced
-- step 60: pressed "Step in" -> state 13. Heard: no sound. Announced: nothing announced
-- step 61: pressed "How this plays" -> state 12. Heard: no sound. Announced: nothing announced
-- step 62: pressed "Got it — let me play" -> state 13. Heard: no sound. Announced: nothing announced
-- step 63: pressed "Show the crowd" -> state 27. Heard: no sound. Announced: nothing announced
-- step 64: pressed "Show the engine underneath" -> state 24. Heard: no sound. Announced: nothing announced
-- step 65: pressed "Hide the engine" -> state 23. Heard: no sound. Announced: nothing announced
-- step 66: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 25. Heard: no sound. Announced: nothing announced
-- step 67: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 26. Heard: no sound. Announced: nothing announced
-- step 68: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 23. Heard: no sound. Announced: nothing announced
-- step 69: pressed "Recalibrate & go again" -> state 13. Heard: no sound. Announced: nothing announced
-- step 70: pressed "Back to the scene" -> state 17. Heard: no sound. Announced: nothing announced
-- step 71: pressed "Step in" -> state 13. Heard: no sound. Announced: nothing announced
-- step 72: pressed "How this plays" -> state 12. Heard: no sound. Announced: nothing announced
-- step 73: pressed "Got it — let me play" -> state 13. Heard: no sound. Announced: nothing announced
-- step 74: pressed "Show the crowd" -> state 27. Heard: no sound. Announced: nothing announced
-- step 75: pressed "Show the engine underneath" -> state 24. Heard: no sound. Announced: nothing announced
-- step 76: pressed "Hide the engine" -> state 23. Heard: no sound. Announced: nothing announced
-- step 77: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 25. Heard: no sound. Announced: nothing announced
-- step 78: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 26. Heard: no sound. Announced: nothing announced
-- step 79: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 23. Heard: no sound. Announced: nothing announced
-- step 80: pressed "Recalibrate & go again" -> state 13. Heard: no sound. Announced: nothing announced
-- step 81: pressed "Back to the scene" -> state 17. Heard: no sound. Announced: nothing announced
-- step 82: pressed "Step in" -> state 13. Heard: no sound. Announced: nothing announced
-- step 83: pressed "How this plays" -> state 12. Heard: no sound. Announced: nothing announced
-- step 84: pressed "Got it — let me play" -> state 13. Heard: no sound. Announced: nothing announced
-- step 85: pressed "Show the crowd" -> state 22. Heard: no sound. Announced: nothing announced
-- step 86: pressed "Show the engine underneath" -> state 24. Heard: no sound. Announced: nothing announced
-- step 87: pressed "Hide the engine" -> state 23. Heard: no sound. Announced: nothing announced
-- step 88: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 25. Heard: no sound. Announced: nothing announced
-- step 89: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 26. Heard: no sound. Announced: nothing announced
-- step 90: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 23. Heard: no sound. Announced: nothing announced
-- step 91: pressed "Recalibrate & go again" -> state 13. Heard: no sound. Announced: nothing announced
-- step 92: pressed "Back to the scene" -> state 17. Heard: no sound. Announced: nothing announced
-- step 93: pressed "Step in" -> state 13. Heard: no sound. Announced: nothing announced
-- step 94: pressed "How this plays" -> state 12. Heard: no sound. Announced: nothing announced
-- step 95: pressed "Got it — let me play" -> state 13. Heard: no sound. Announced: nothing announced
-- step 96: pressed "Show the crowd" -> state 22. Heard: no sound. Announced: nothing announced
-- step 97: pressed "Show the engine underneath" -> state 24. Heard: no sound. Announced: nothing announced
-- step 98: pressed "Hide the engine" -> state 23. Heard: no sound. Announced: nothing announced
-- step 99: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 25. Heard: no sound. Announced: nothing announced
-- step 100: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 26. Heard: no sound. Announced: nothing announced
-- step 101: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 23. Heard: no sound. Announced: nothing announced
-- step 102: pressed "Recalibrate & go again" -> state 13. Heard: no sound. Announced: nothing announced
-- step 103: pressed "Back to the scene" -> state 17. Heard: no sound. Announced: nothing announced
-- step 104: pressed "Step in" -> state 13. Heard: no sound. Announced: nothing announced
-- step 105: pressed "How this plays" -> state 12. Heard: no sound. Announced: nothing announced
-- step 106: pressed "Got it — let me play" -> state 13. Heard: no sound. Announced: nothing announced
-- step 107: pressed "Show the crowd" -> state 27. Heard: no sound. Announced: nothing announced
-- step 108: pressed "Show the engine underneath" -> state 24. Heard: no sound. Announced: nothing announced
-- step 109: pressed "Hide the engine" -> state 23. Heard: no sound. Announced: nothing announced
-- step 110: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 25. Heard: no sound. Announced: nothing announced
-- step 111: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 26. Heard: no sound. Announced: nothing announced
-- step 112: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 23. Heard: no sound. Announced: nothing announced
-- step 113: pressed "Recalibrate & go again" -> state 13. Heard: no sound. Announced: nothing announced
-- step 114: pressed "Back to the scene" -> state 17. Heard: no sound. Announced: nothing announced
-- step 115: pressed "Step in" -> state 13. Heard: no sound. Announced: nothing announced
-- step 116: pressed "How this plays" -> state 12. Heard: no sound. Announced: nothing announced
-- step 117: pressed "Got it — let me play" -> state 13. Heard: no sound. Announced: nothing announced
-- step 118: pressed "Show the crowd" -> state 22. Heard: no sound. Announced: nothing announced
-- step 119: pressed "Show the engine underneath" -> state 24. Heard: no sound. Announced: nothing announced
+- step 10: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 10. Heard: no sound. Announced: nothing announced
+- step 11: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 11. Heard: no sound. Announced: nothing announced
+- step 12: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 12. Heard: no sound. Announced: nothing announced
+- step 13: pressed "Recalibrate & go again" -> state 8. Heard: no sound. Announced: nothing announced
+- step 14: pressed "Back to the scene" -> state 0. Heard: no sound. Announced: nothing announced
+- step 15: pressed "How this plays" -> state 13. Heard: no sound. Announced: nothing announced
+- step 16: pressed "Spellcaster" -> state 13. Heard: no sound. Announced: nothing announced
+- step 17: pressed "Coder" -> state 14. Heard: no sound. Announced: nothing announced
+- step 18: pressed "Storyteller" -> state 15. Heard: no sound. Announced: nothing announced
+- step 19: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 20: pressed "The Clumsy Hero our marble trips at the worst moment You bet" -> state 17. Heard: no sound. Announced: nothing announced
+- step 21: pressed "The Traitor Pail the bucket everyone trusted turns You bet: " -> state 18. Heard: no sound. Announced: nothing announced
+- step 22: pressed "The Sudden Chicken nobody wrote a chicken into this story Yo" -> state 19. Heard: no sound. Announced: nothing announced
+- step 23: pressed "The Floor Rebels even the ground has had enough You bet: 55%" -> state 16. Heard: no sound. Announced: nothing announced
+- step 24: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 25: pressed "Carry this out" -> state 21. Heard: no sound. Announced: nothing announced
+- step 26: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 27: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 28: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 29: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 30: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 31: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 32: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 33: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 34: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
+- step 37: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 38: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 39: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 40: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 41: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 42: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 43: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 44: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 45: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 46: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 47: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
+- step 48: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 49: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 50: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 51: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 52: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 53: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 54: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 55: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 56: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 57: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 58: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
+- step 59: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 60: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 61: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 62: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 63: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 64: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 65: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 66: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 67: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 68: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 69: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
+- step 70: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 71: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 72: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 73: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 74: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 75: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 76: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 77: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 78: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 79: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 80: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
+- step 81: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 82: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 83: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 84: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 85: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 86: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 87: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 88: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 89: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 90: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 91: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
+- step 92: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 93: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 94: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 97: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 98: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 99: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 100: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 101: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 102: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 103: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 104: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 105: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 106: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 107: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 108: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
+- step 109: pressed "Back to the scene" -> state 25. Heard: no sound. Announced: nothing announced
+- step 110: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
+- step 111: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
+- step 112: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
+- step 113: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 114: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
+- step 115: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
+- step 116: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
+- step 117: pressed "Count the real laughs Measure what bodies did, not what mout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 118: pressed "Adaptive: ask, then follow up Ask, then ask the surprised on" -> state 21. Heard: no sound. Announced: nothing announced
+- step 119: pressed "Recalibrate & go again" -> state 16. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

@@ -1,12 +1,8 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   FAIL p18-pinned-link-in-stage.html    expect PASS got HALT
-eyes-selftest:   SELF-TEST FAILED — 1/40 canaries misgraded.
-eyes-selftest:       expected PASS, got HALT
-eyes-selftest:         - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
-eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
 == STUDIO SENSES  ./review-funny-boneys-factory.html
   SENSES CRAWL  review-funny-boneys-factory.html  md5 70bf5d1c5e1d49076c89b965c693faa1
-    states 28 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    states 27 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-funny-boneys-factory/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
@@ -14,7 +10,7 @@ eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" lea
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-funny-boneys-factory.html  md5 70bf5d1c5e1d49076c89b965c693faa1  (120 taps, 28 states)
+  STUDIO FINGERS · PLAY  review-funny-boneys-factory.html  md5 70bf5d1c5e1d49076c89b965c693faa1  (120 taps, 27 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
@@ -26,11 +22,9 @@ eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" lea
   PASS ./review-funny-boneys-factory.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-        expected PASS, got HALT
-          - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
-          - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
+    === 0 of 1 at HALT ===
 -- personas
   PERSONAS  review-funny-boneys-factory.html  md5 70bf5d1c5e1d49076c89b965c693faa1
-    sighted.md 324 lines · ear.md 278 lines · fingers-states.json: 55 under-floor targets across 28 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-funny-boneys-factory; they predict, the founder's play grades)
-exit=1
+    sighted.md 317 lines · ear.md 273 lines · fingers-states.json: 55 under-floor targets across 27 states
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-funny-boneys-factory; they predict, the founder's play grades)
+exit=0

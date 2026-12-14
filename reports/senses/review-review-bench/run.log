@@ -1,0 +1,34 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
+== STUDIO SENSES  ./review-review-bench.html
+  SENSES CRAWL  review-review-bench.html  md5 6f5778679fb1bb40eb329899153e09b0
+    states 8 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage FULL  3/3 screens reached: scene, review, compare
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-review-bench/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  review-review-bench.html  md5 6f5778679fb1bb40eb329899153e09b0
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-review-bench.html  md5 6f5778679fb1bb40eb329899153e09b0  (120 taps, 8 states)
+  VERDICT PASS
+-- feel
+  FEEL PROBE  review-review-bench.html
+    taps 1  answered 1  median first answer ~60 ms
+    frames 132  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./review-review-bench.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+       HALT — 2 defect(s):
+         TOKEN_ROLE --accent-strong is BOTH text and decoration. Light may be dim; text may not. Split it.
+         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 40px on the X axis. A word outside its box is a word the reader has to chase.
+       ADAPTIVITY — 19 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +9 more
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  review-review-bench.html  md5 6f5778679fb1bb40eb329899153e09b0
+    sighted.md 184 lines · ear.md 178 lines · fingers-states.json: 2 under-floor targets across 8 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-review-bench; they predict, the founder's play grades)
+exit=1

@@ -3,14 +3,16 @@
  "taps": 7,
  "answered": 7,
  "median_first_ms": 60,
- "frames": 497,
+ "frames": 496,
  "p50_ms": 16.7,
  "p95_ms": 16.8,
  "longest_task_ms": 0,
  "halts": [],
  "warns": [
   "COVERED canvas#game \"\" sits under p.rules in this state, so a tap cannot reach it",
-  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)",
+  "F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)"
  ],
  "rows": [
   {
@@ -23,37 +25,37 @@
    "control": "button",
    "label": "\u21ba",
    "first_ms": 60,
-   "ambient": 0.0146
+   "ambient": 0.0156
   },
   {
    "control": "button",
    "label": "\u21bb",
    "first_ms": 60,
-   "ambient": 0.015
+   "ambient": 0.0246
   },
   {
    "control": "button",
    "label": "BEAM",
    "first_ms": 60,
-   "ambient": 0.0162
+   "ambient": 0.0107
   },
   {
    "control": "button",
    "label": "THRUST",
    "first_ms": 60,
-   "ambient": 0.0155
+   "ambient": 0.0084
   },
   {
    "control": "button",
    "label": "FIRE",
    "first_ms": 60,
-   "ambient": 0.0131
+   "ambient": 0.0214
   },
   {
    "control": "button",
    "label": "HYPER",
    "first_ms": 60,
-   "ambient": 0.0194
+   "ambient": 0.023
   }
  ]
 }

@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-course-river.html
 
-build review-course-river.html · md5 4e799349759d44fcc228e9179e577d3c · crawled 2026-12-14T18:05:04+0000 · viewport 400x840
+build review-course-river.html · md5 568d90b59073f3e2dce0b0cf02ea80ee · crawled 2026-12-14T18:14:18+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

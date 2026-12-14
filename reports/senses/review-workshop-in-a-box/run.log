@@ -1,0 +1,32 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
+== STUDIO SENSES  ./review-workshop-in-a-box.html
+  SENSES CRAWL  review-workshop-in-a-box.html  md5 a6cfd5e5c2e68f0f467a548feecd7e50
+    states 4 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage SHALLOW  4/11 screens reached: s0, s1, s2, s3  (never reached: s4, s5, s6, s7, s8, s9, s10)
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-workshop-in-a-box/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  review-workshop-in-a-box.html  md5 a6cfd5e5c2e68f0f467a548feecd7e50
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-workshop-in-a-box.html  md5 a6cfd5e5c2e68f0f467a548feecd7e50  (120 taps, 4 states)
+  HALT  P2 path in view: 'Read the warm-up piece' (s1 -> s2) needed a scroll
+  HALT  P2 path in view: 'I've read it — let me respond' (s2 -> s3) needed a scroll
+  HALT  P3 shallow: never reached s4, s5, s6, s7, s8, s9, s10
+  VERDICT HALT
+-- feel
+  FEEL PROBE  review-workshop-in-a-box.html
+    taps 2  answered 2  median first answer ~60 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    == PASS
+-- top floor
+  PASS ./review-workshop-in-a-box.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+    === 0 of 1 at HALT ===
+-- personas
+  PERSONAS  review-workshop-in-a-box.html  md5 a6cfd5e5c2e68f0f467a548feecd7e50
+    sighted.md 156 lines · ear.md 158 lines · fingers-states.json: 0 under-floor targets across 4 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-workshop-in-a-box; they predict, the founder's play grades)
+exit=1

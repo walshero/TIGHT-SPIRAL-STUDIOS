@@ -1,9 +1,5 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   FAIL p18-pinned-link-in-stage.html    expect PASS got HALT
-eyes-selftest:   SELF-TEST FAILED — 1/40 canaries misgraded.
-eyes-selftest:       expected PASS, got HALT
-eyes-selftest:         - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
-eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
 == STUDIO SENSES  ./review-flash-ballast.html
   SENSES CRAWL  review-flash-ballast.html  md5 f32a8aa545c60bd2204864cc96477301
     states 20 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -20,15 +16,15 @@ eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" lea
 -- feel
   FEEL PROBE  review-flash-ballast.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./review-flash-ballast.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-        expected PASS, got HALT
-          - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
-          - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
+       HALT — 1 defect(s):
+         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 40px on the X axis. A word outside its box is a word the reader has to chase.
+    === 1 of 1 at HALT ===
 -- personas
   PERSONAS  review-flash-ballast.html  md5 f32a8aa545c60bd2204864cc96477301
     sighted.md 268 lines · ear.md 238 lines · fingers-states.json: 139 under-floor targets across 20 states

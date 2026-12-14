@@ -1,25 +1,21 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   FAIL p18-pinned-link-in-stage.html    expect PASS got HALT
-eyes-selftest:   SELF-TEST FAILED — 1/40 canaries misgraded.
-eyes-selftest:       expected PASS, got HALT
-eyes-selftest:         - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
-eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
+eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
 == STUDIO SENSES  ./review-cliche-city.html
-  SENSES CRAWL  review-cliche-city.html  md5 de528ed535b4221f4e775d3581b3039a
+  SENSES CRAWL  review-cliche-city.html  md5 481cb53823ba3cded47c7baba70c7d1e
     states 4 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  2/2 screens reached: startScreen, overScreen
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-city/manifest.json
 -- ears
-  STUDIO EARS · LAYER 1  review-cliche-city.html  md5 de528ed535b4221f4e775d3581b3039a
+  STUDIO EARS · LAYER 1  review-cliche-city.html  md5 481cb53823ba3cded47c7baba70c7d1e
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-cliche-city.html  md5 de528ed535b4221f4e775d3581b3039a  (120 taps, 4 states)
+  STUDIO FINGERS · PLAY  review-cliche-city.html  md5 481cb53823ba3cded47c7baba70c7d1e  (120 taps, 4 states)
   VERDICT PASS
 -- feel
   FEEL PROBE  review-cliche-city.html
     taps 5  answered 5  median first answer ~60 ms
-    frames 433  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 426  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under div#startScreen.screen in this state, so a tap cannot reach it
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
@@ -31,11 +27,9 @@ eyes-selftest:         - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" lea
     HALT T1 iphone-se: 8 buried text: SPAN "Last updated December 14, 2026" under screen; se-version "· v16 75e938c" under screen
   TOP FLOOR: 0 pass, 1 halt, 0 retired (skipped)
 -- eyes
-        expected PASS, got HALT
-          - ESCAPED_TEXT [default x1.0] a "Back to the cabinet" leaves div.stage by 514px on the Y axis. A word outside its box is a word the reader has to chase.
-          - ESCAPED_TEXT [default x1.5] a "Back to the cabinet" leaves div.stage by 194px on the Y axis. A word outside its box is a word the reader has to chase.
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-cliche-city.html  md5 de528ed535b4221f4e775d3581b3039a
+  PERSONAS  review-cliche-city.html  md5 481cb53823ba3cded47c7baba70c7d1e
     sighted.md 156 lines · ear.md 157 lines · fingers-states.json: 0 under-floor targets across 4 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-city; they predict, the founder's play grades)
 exit=1

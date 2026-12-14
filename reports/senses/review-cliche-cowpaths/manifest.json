@@ -1,17 +1,17 @@
 {
  "build": "review-cliche-cowpaths.html",
- "md5": "0376b52db669e216ab1d97e157d99c71",
- "sha256": "919efc9577b1b323df8e2a0df47ab0831d3a8e80d3f7a3ebcdfe1491df68fad0",
+ "md5": "1b75c768b1ec068bb148c77ac2401ff1",
+ "sha256": "3bfe306fed6efa6ff3e7ec38247c9ece68c22e4a0219e6e7e0fa4b3eff9205ee",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T18:05:07+0000",
+ "crawled": "2026-12-14T18:14:45+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
    "n": 0,
-   "sig": "9faab802a6be",
+   "sig": "3672be92f2e9",
    "reached_by": "cold load",
    "png": "states/00.png",
    "aria": "states/00.aria.txt",
@@ -64,7 +64,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 20,
-     "y": 282,
+     "y": 325,
      "w": 360,
      "h": 247,
      "hw": 360,
@@ -82,7 +82,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 20,
-     "y": 544,
+     "y": 587,
      "w": 360,
      "h": 265,
      "hw": 360,
@@ -100,12 +100,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 20,
-     "y": 821,
+     "y": 864,
      "w": 360,
      "h": 247,
      "hw": 360,
      "hh": 247,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Back to the arcade",
@@ -118,7 +118,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 123,
-     "y": 1169,
+     "y": 1212,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -136,7 +136,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 202,
-     "y": 1169,
+     "y": 1212,
      "w": 74,
      "h": 48,
      "hw": 74,

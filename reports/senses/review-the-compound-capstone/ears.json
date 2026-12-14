@@ -1,0 +1,10 @@
+{
+ "build": "review-the-compound-capstone.html",
+ "md5": "fe0d029864e624959e7971756596a1e7",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}
