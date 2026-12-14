@@ -1,0 +1,50 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+== STUDIO SENSES  ./review-cliche-city.html
+  SENSES CRAWL  review-cliche-city.html  md5 6f4aa58ab4802a467e0e0a3f6b498382
+    states 3 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage FULL  2/2 screens reached: startScreen, overScreen
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-city/manifest.json
+-- ears
+  STUDIO EARS · LAYER 1  review-cliche-city.html  md5 6f4aa58ab4802a467e0e0a3f6b498382
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-cliche-city.html  md5 6f4aa58ab4802a467e0e0a3f6b498382  (120 taps, 3 states)
+  VERDICT PASS
+-- feel
+  FEEL PROBE  review-cliche-city.html
+    taps 6  answered 6  median first answer ~60 ms
+    frames 382  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    WARN COVERED canvas#game "" sits under div#startScreen.screen in this state, so a tap cannot reach it
+    WARN F1 KEY ArrowLeft held 300 ms changed nothing (keyboard play may be unwired)
+    WARN F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)
+    == PASS
+-- top floor
+  HALT ./review-cliche-city.html
+    HALT T1 iphone: 8 buried text: SPAN "Last updated December 14, 2026" under screen; se-version "· v16 75e938c" under screen
+    HALT T1 iphone-se: 8 buried text: SPAN "Last updated December 14, 2026" under screen; se-version "· v16 75e938c" under screen
+  TOP FLOOR: 0 pass, 1 halt, 0 retired (skipped)
+-- eyes
+       HALT — 15 defect(s):
+         CLIPPED_TEXT [default] a "‹ Cabinet" is cut off by 468px inside div (244px box holding 240px of content). Text that is laid out and then discarded is text nobody can read.
+         CLIPPED_TEXT [prefers-dark] a "‹ Cabinet" is cut off by 468px inside div (244px box holding 240px of content). Text that is laid out and then discarded is text nobody can read.
+         TOKEN_ROLE --gold is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --se-accent is BOTH text and decoration. Light may be dim; text may not. Split it.
+         ESCAPED_TEXT [default x1.0] a "‹ Cabinet" leaves div by 452px on the Y axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x1.5] div.hud-item.nat "Landmarks" leaves div by 16px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x1.5] b "0" leaves div by 16px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x1.5] div.hud-item "Placed" leaves div by 87px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x1.5] b "0" leaves div by 87px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x1.5] a "‹ Cabinet" leaves div by 243px on the Y axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] div.hud-item.nat "Landmarks" leaves div by 81px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] b "0" leaves div by 81px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] div.hud-item "Placed" leaves div by 152px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] b "0" leaves div by 152px on the X axis. A word outside its box is a word the reader has to chase.
+         ... +1 more
+    === 1 of 1 at HALT ===
+-- personas
+  PERSONAS  review-cliche-city.html  md5 6f4aa58ab4802a467e0e0a3f6b498382
+    sighted.md 149 lines · ear.md 152 lines · fingers-states.json: 0 under-floor targets across 3 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-city; they predict, the founder's play grades)
+exit=1

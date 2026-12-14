@@ -1,37 +1,25 @@
 # Studio Senses: play-lane run
 
-7 builds. 1 pass all senses.
+3 builds. 0 pass all senses.
 
 | Build | Verdict | Blocking findings | By sense |
 |---|---|---|---|
-| fys_fys-treasure-trove | HALT | 14 | eyes 14 |
-| kireji-pond | HALT | 8 | eyes 5, feel 3 |
-| cliche-hunter | HALT | 4 | eyes 2, fingers play 2 |
-| how-an-idea-travels | HALT | 4 | eyes 4 |
-| table-four | HALT | 3 | eyes 3 |
-| found | HALT | 2 | eyes 1, fingers play 1 |
-| mail-drop | PASS | 0 | none |
+| review-cliche-city | HALT | 16 | eyes 14, top floor 2 |
+| review-cliche-line | HALT | 11 | eyes 8, fingers play 1, top floor 2 |
+| review-cliche-field | HALT | 10 | eyes 8, top floor 2 |
 
 ## First blocking line per sense
 
-### fys_fys-treasure-trove
-- **eyes:** CONTRAST [default] text "EN090" = 1.5:1 on IMAGE/GRADIENT (floor 4.5)
+### review-cliche-city
+- **top floor:** HALT T1 iphone: 8 buried text: SPAN "Last updated December 14, 2026" under screen; se-version "· v16 75e938c" 
+- **eyes:** CLIPPED_TEXT [default] a "‹ Cabinet" is cut off by 468px inside div (244px box holding 240px of content). Text
 
-### kireji-pond
-- **feel:** HALT F5 BROKEN_MOTION escaped the page: ellipse at 813,583
-- **eyes:** CONTRAST [default] tspan "ち" = 2.9:1 on IMAGE/GRADIENT (floor 3.0)
+### review-cliche-line
+- **fingers play:** HALT  P3 shallow: never reached waveScreen, overScreen
+- **top floor:** HALT T1 iphone: 5 buried text: hud-item "Cut0" under screen; hud-item gold "Line1" under screen
+- **eyes:** CLIPPED_TEXT [default] a "‹ Cabinet" is cut off by 509px inside div (239px box holding 235px of content). Text
 
-### cliche-hunter
-- **fingers play:** HALT  P2 path in view: 'Take the impression' (s-set -> s-print) needed a scroll
-- **eyes:** TOKEN_ROLE --gold is BOTH text and decoration. Light may be dim; text may not. Split it.
-
-### how-an-idea-travels
-- **eyes:** CONTRAST [default] text "?" = 2.1:1 on IMAGE/GRADIENT (floor 4.5)
-
-### table-four
-- **eyes:** CONTRAST [default] text "BAR" = 1.0:1 on IMAGE/GRADIENT (floor 4.5)
-
-### found
-- **fingers play:** HALT  P3 shallow: never reached s-table, s-poem
-- **eyes:** TOKEN_ROLE --gold is BOTH text and decoration. Light may be dim; text may not. Split it.
+### review-cliche-field
+- **top floor:** HALT T1 iphone: 1 buried text: SPAN "75e938c" under rk
+- **eyes:** CLIPPED_TEXT [default] a "‹ Cabinet" is cut off by 268px inside div (250px box holding 246px of content). Text
 
