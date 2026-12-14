@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./course-river.html
   SENSES CRAWL  course-river.html  md5 88ea8b7e44d8837a21dcc50462221f5a
     states 10 · steps 18 · audio sources 0 · page errors 0 · external requests 0
@@ -12,10 +14,10 @@
   VERDICT PASS
 -- feel
   FEEL PROBE  course-river.html
-    taps 7  answered 6  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
-    HALT F1 DEAD_TAP button "W4" changed nothing on screen within 400 ms
-    == HALT
+    taps 7  answered 7  median first answer ~60 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    WARN F2 SLOW_ANSWER button "W3" first answered at ~120 ms (aim under 100)
+    == PASS
 -- top floor
   PASS ./course-river.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
@@ -23,8 +25,8 @@
        HALT — 2 defect(s):
          TOKEN_ROLE --accent-strong is BOTH text and decoration. Light may be dim; text may not. Split it.
          ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 40px on the X axis. A word outside its box is a word the reader has to chase.
-       ADAPTIVITY — 26 advisory (not a HALT; OS §3.1 selectable profiles):
-         ... +16 more
+       ADAPTIVITY — 27 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +17 more
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  course-river.html  md5 88ea8b7e44d8837a21dcc50462221f5a

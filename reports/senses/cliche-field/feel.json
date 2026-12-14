@@ -3,9 +3,9 @@
  "taps": 8,
  "answered": 8,
  "median_first_ms": 60,
- "frames": 459,
+ "frames": 434,
  "p50_ms": 16.7,
- "p95_ms": 16.7,
+ "p95_ms": 16.8,
  "longest_task_ms": 0,
  "halts": [],
  "warns": [
@@ -22,43 +22,43 @@
    "control": "button",
    "label": "\u21ba",
    "first_ms": 60,
-   "ambient": 0.0187
+   "ambient": 0.0077
   },
   {
    "control": "button",
    "label": "\u21bb",
    "first_ms": 60,
-   "ambient": 0.0091
+   "ambient": 0.0067
   },
   {
    "control": "button",
    "label": "BEAM",
    "first_ms": 60,
-   "ambient": 0.0136
+   "ambient": 0.0095
   },
   {
    "control": "button",
    "label": "THRUST",
    "first_ms": 60,
-   "ambient": 0.0201
+   "ambient": 0.0102
   },
   {
    "control": "button",
    "label": "FIRE",
    "first_ms": 60,
-   "ambient": 0.0163
+   "ambient": 0.0134
   },
   {
    "control": "button",
    "label": "HYPER",
    "first_ms": 60,
-   "ambient": 0.0193
+   "ambient": 0.0115
   },
   {
    "control": "button",
    "label": "\u00d7",
    "first_ms": 60,
-   "ambient": 0.017
+   "ambient": 0.0104
   }
  ]
 }

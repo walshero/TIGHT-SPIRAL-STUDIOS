@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — sticker-price.html
 
-build sticker-price.html · md5 0d272512aa6b204153af63385d2776f6 · crawled 2026-12-14T16:20:52+0000 · viewport 400x840
+build sticker-price.html · md5 0d272512aa6b204153af63385d2776f6 · crawled 2026-12-14T17:08:19+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

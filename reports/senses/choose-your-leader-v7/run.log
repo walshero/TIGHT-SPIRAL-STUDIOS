@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./choose-your-leader-v7.html
   SENSES CRAWL  choose-your-leader-v7.html  md5 98c3037f89d83a2e352fd6f0e3c46b77
     states 18 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -17,7 +19,7 @@
 -- feel
   FEEL PROBE  choose-your-leader-v7.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 212  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 211  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./choose-your-leader-v7.html

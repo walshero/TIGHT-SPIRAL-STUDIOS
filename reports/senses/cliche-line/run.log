@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./cliche-line.html
   SENSES CRAWL  cliche-line.html  md5 7840a83cf0e2ea857a9e258ff94c4b28
     states 2 · steps 13 · audio sources 0 · page errors 0 · external requests 0
@@ -14,7 +16,7 @@
 -- feel
   FEEL PROBE  cliche-line.html
     taps 5  answered 5  median first answer ~60 ms
-    frames 343  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 354  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under p.rules in this state, so a tap cannot reach it
     WARN F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)
     == PASS

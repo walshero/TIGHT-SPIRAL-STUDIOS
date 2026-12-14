@@ -1,25 +1,32 @@
 {
  "build": "xenos-mail-drop.html",
- "md5": "6db8587d3a41532918e980b1435ee994",
- "halt": [
-  "E2 MUTE WORKS  no sound control found. [CITED] WCAG 2.2 SC 1.4.2.",
-  "E3 MUTE REACHABLE  sound control not in view in state(s) [2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47]. [CITED] WCAG 1.4.2."
- ],
+ "md5": "e5b9a190925a554c3caf3409b7ba1fc2",
+ "halt": [],
  "warn": [
-  "E5 SIGHT ALONE  7 of 47 state changes carry no sound, vibration or announcement: step 4 \"Ready\"; step 6 \"2: Animal Nutritionist\"; step 20 \"2: Pizza Parlor\"; step 32 \"1: Dog Walker (you, saves th\"; step 41 \"2: Animal Nutritionist\"; step 56 \"3: Animal Nutritionist\" .... [CITED] XAG 103."
+  "E5 SIGHT ALONE  18 of 47 state changes carry no sound, vibration or announcement: step 2 \"Ready\"; step 15 \"4: Animal Nutritionist\"; step 16 \"Your inbox\"; step 39 \"3: Dog Walker\"; step 53 \"Read aloud\"; step 56 \"3: Dog Walker\" .... [CITED] XAG 103."
  ],
  "facts": {
+  "mute": {
+   "found": true,
+   "control": "Sound on",
+   "kind": "oneshot",
+   "action": "2: Animal Nutritionist",
+   "before_dbfs": -29.9,
+   "after_press_dbfs": -180,
+   "action_spent": false,
+   "after_second_press_dbfs": -23
+  },
   "channels": {
    "state_changes": 47,
-   "with_sound": 38,
+   "with_sound": 15,
    "with_vibration": 0,
    "with_announcement": 23,
-   "sight_only": 7
+   "sight_only": 18
   },
   "level": {
-   "peak_linear": 0.3017,
-   "rms_max_dbfs": -19.8
+   "peak_linear": 0.3131,
+   "rms_max_dbfs": -19.9
   }
  },
- "verdict": "HALT"
+ "verdict": "PASS"
 }

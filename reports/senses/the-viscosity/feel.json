@@ -24,7 +24,7 @@
    "control": "div",
    "label": "People not like you\nSit with s",
    "first_ms": 250,
-   "ambient": 0.0016
+   "ambient": 0.0024
   },
   {
    "control": "div",
@@ -42,7 +42,7 @@
    "control": "button#bookBtn",
    "label": "Read the book by the stairs",
    "first_ms": 60,
-   "ambient": 0.0019
+   "ambient": 0.002
   },
   {
    "control": "button",

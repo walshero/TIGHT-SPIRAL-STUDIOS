@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — cliche-cowpaths.html
 
-build cliche-cowpaths.html · md5 6d1af3c3cae07bac5f0d12907b13e7f4 · crawled 2026-12-14T16:15:21+0000 · viewport 400x840
+build cliche-cowpaths.html · md5 6d1af3c3cae07bac5f0d12907b13e7f4 · crawled 2026-12-14T17:00:41+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

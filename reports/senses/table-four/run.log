@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./table-four.html
   SENSES CRAWL  table-four.html  md5 1ddab6755c71e07670f74385e324fdb3
     states 9 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -14,15 +16,18 @@
 -- feel
   FEEL PROBE  table-four.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./table-four.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
+       HALT — 3 defect(s):
+         CONTRAST [default] text "BAR" = 1.0:1 on IMAGE/GRADIENT (floor 4.5)
          OBSCURED [default] focused a "Skip to the room" is more than half hidden under header (SC 2.4.11). Add scroll-padding.
-       ADAPTIVITY — 7 advisory (not a HALT; OS §3.1 selectable profiles):
+         CONTRAST [prefers-dark] text "BAR" = 1.0:1 on IMAGE/GRADIENT (floor 4.5)
+       ADAPTIVITY — 14 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +4 more
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  table-four.html  md5 1ddab6755c71e07670f74385e324fdb3

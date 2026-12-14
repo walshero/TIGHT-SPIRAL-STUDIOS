@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./cliche-city.html
   SENSES CRAWL  cliche-city.html  md5 c535a1383b1786975e699fc28c3c56a9
     states 2 · steps 16 · audio sources 0 · page errors 0 · external requests 0
@@ -14,10 +16,8 @@
 -- feel
   FEEL PROBE  cliche-city.html
     taps 6  answered 6  median first answer ~60 ms
-    frames 364  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 382  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under p.rules in this state, so a tap cannot reach it
-    WARN F1 KEY ArrowLeft held 300 ms changed nothing (keyboard play may be unwired)
-    WARN F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)
     == PASS
 -- top floor
   HALT ./cliche-city.html

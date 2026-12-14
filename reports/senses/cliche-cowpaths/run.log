@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./cliche-cowpaths.html
   SENSES CRAWL  cliche-cowpaths.html  md5 6d1af3c3cae07bac5f0d12907b13e7f4
     states 1 · steps 1 · audio sources 0 · page errors 0 · external requests 0
@@ -14,7 +16,7 @@
 -- feel
   FEEL PROBE  cliche-cowpaths.html
     taps 0  answered 0  median first answer ~None ms
-    frames 103  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 104  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./cliche-cowpaths.html

@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — funny-boneys-factory.html
 
-build funny-boneys-factory.html · md5 167a3511fa3f7bd3db05785b7238d1f3 · crawled 2026-12-14T16:17:09+0000 · viewport 400x840
+build funny-boneys-factory.html · md5 167a3511fa3f7bd3db05785b7238d1f3 · crawled 2026-12-14T17:03:48+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -445,7 +445,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
   - img
   - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
   - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 74% 19 points off — your calibration gap
+  - text: You predicted 55% They actually laughed 91% 36 points off — your calibration gap
   - heading "How did you ask them?" [level=3]
   - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
   - group "Polling method":
@@ -508,16 +508,15 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
   - img
   - img
   - img
-  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
+  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
   - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 97% 42 points off — your calibration gap
+  - text: You predicted 55% They actually laughed 58% 3 points off — your calibration gap
   - heading "How did you ask them?" [level=3]
   - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
   - group "Polling method":
     - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy." [pressed]
     - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
-    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and the most work."'
-
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The t
 ```
 
 ## State 11  (reached by: step 11: Count the real laughs Measure what bodies did, not what mout)
@@ -575,7 +574,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
   - img
   - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run."
   - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 78% 23 points off — your calibration gap
+  - text: You predicted 55% They actually laughed 68% 13 points off — your calibration gap
   - heading "How did you ask them?" [level=3]
   - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
   - group "Polling method":
@@ -638,15 +637,15 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
   - img
   - img
   - img
-  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
+  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
   - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 70% 15 points off — your calibration gap
+  - text: You predicted 55% They actually laughed 61% 6 points off — your calibration gap
   - heading "How did you ask them?" [level=3]
   - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
   - group "Polling method":
     - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
     - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
-    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest sig
+    - 'button "Adaptive: ask, then follow up Ask, then ask th
 ```
 
 ## State 13  (reached by: step 15: How this plays)
@@ -982,7 +981,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
   - img
   - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
   - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 69% 14 points off — your calibration gap
+  - text: You predicted 55% They actually laughed 65% 10 points off — your calibration gap
   - heading "How did you ask them?" [level=3]
   - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
   - group "Polling method":
@@ -1046,7 +1045,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
   - img
   - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
   - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 69% 14 points off — your calibration gap
+  - text: You predicted 55% They actually laughed 65% 10 points off — your calibration gap
   - heading "How did you ask them?" [level=3]
   - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
   - group "Polling method":
@@ -1110,7 +1109,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
   - img
   - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
   - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 69% 14 points off — your calibration gap
+  - text: You predicted 55% They actually laughed 65% 10 points off — your calibration gap
   - heading "How did you ask them?" [level=3]
   - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
   - group "Polling method":
@@ -1172,15 +1171,16 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
   - img
   - img
   - img
-  - text: "You over-guessed. You thought it was funnier than strangers online did. The gap is the lesson: your taste isn't their taste. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
+  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Yes/no is kind and cheap — people nod to be polite, so the number drifts high and jumps around. You are half-guessing."
   - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 45% 10 points off — your calibration gap
+  - text: You predicted 55% They actually laughed 98% 43 points off — your calibration gap
   - heading "How did you ask them?" [level=3]
   - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
   - group "Polling method":
     - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy." [pressed]
     - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner."
-    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal 
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and the most work."'
+
 ```
 
 ## State 24  (reached by: step 29: Count the real laughs Measure what bodies did, not what mout)
@@ -1236,16 +1236,15 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
   - img
   - img
   - img
-  - text: "You under-guessed. It landed harder than you bet. Strangers online found something you didn't expect. Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run."
+  - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Counting real laughs measures bodies, not manners. Much closer to the truth, steadier run to run."
   - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 77% 22 points off — your calibration gap
+  - text: You predicted 55% They actually laughed 60% 5 points off — your calibration gap
   - heading "How did you ask them?" [level=3]
   - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
   - group "Polling method":
     - button "\"Was that funny?\" — yes / no One blunt question. Cheap. People say yes to be kind. Noisy."
     - button "Count the real laughs Measure what bodies did, not what mouths said. Cleaner." [pressed]
-    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and the most work."'
-  - button "Recalibra
+    - 'button "Adaptive: ask, then follow up Ask, then ask the surprised ones why. The truest signal — and th
 ```
 
 ## State 25  (reached by: step 32: Back to the scene)
@@ -1330,7 +1329,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
   - img
   - text: "Dead-on read. Your guess and the room almost matched. You're calibrated to strangers online — for now. Change the crowd and watch it slip. Polling note: Asking, then following up with the surprised faces, gets you the real signal — the truest read, and the most work. This is what good designers actually do."
   - heading "Predicted vs. actual" [level=3]
-  - text: You predicted 55% They actually laughed 62% 7 points off — your calibration gap
+  - text: You predicted 55% They actually laughed 59% 4 points off — your calibration gap
   - heading "How did you ask them?" [level=3]
   - paragraph: "Here is the quiet lesson under the whole game: the way you poll decides what you learn. Ask a lazy question and you get a comforting number that isn't true. Ask well, and the crowd hands you a real signal you can design against. Switch it and watch your gap move."
   - group "Polling method":
@@ -1410,7 +1409,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
 - step 66: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
 - step 67: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
 - step 68: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
-- step 69: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 69: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
 - step 70: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
 - step 71: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
 - step 72: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
@@ -1421,7 +1420,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
 - step 77: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
 - step 78: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
 - step 79: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
-- step 80: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 80: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
 - step 81: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
 - step 82: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
 - step 83: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
@@ -1432,7 +1431,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
 - step 88: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
 - step 89: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
 - step 90: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
-- step 91: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 91: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
 - step 92: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
 - step 93: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
 - step 94: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced
@@ -1443,7 +1442,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
 - step 99: pressed "Step in" -> state 16. Heard: no sound. Announced: nothing announced
 - step 100: pressed "How this plays" -> state 15. Heard: no sound. Announced: nothing announced
 - step 101: pressed "Got it — let me play" -> state 16. Heard: no sound. Announced: nothing announced
-- step 102: pressed "Show the crowd" -> state 20. Heard: no sound. Announced: nothing announced
+- step 102: pressed "Show the crowd" -> state 26. Heard: no sound. Announced: nothing announced
 - step 103: pressed "Show the engine underneath" -> state 22. Heard: no sound. Announced: nothing announced
 - step 104: pressed "Hide the engine" -> state 21. Heard: no sound. Announced: nothing announced
 - step 105: pressed ""Was that funny?" — yes / no One blunt question. Cheap. Peop" -> state 23. Heard: no sound. Announced: nothing announced

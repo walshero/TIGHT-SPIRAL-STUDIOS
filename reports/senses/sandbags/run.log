@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./sandbags.html
   SENSES CRAWL  sandbags.html  md5 f459aa0f522cde888618a6c1cc9a203a
     states 35 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -14,7 +16,7 @@
 -- feel
   FEEL PROBE  sandbags.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 189  p50 16.7 ms  p95 16.8 ms  longest task 97 ms
+    frames 194  p50 16.7 ms  p95 16.8 ms  longest task 82 ms
     == PASS
 -- top floor
   PASS ./sandbags.html

@@ -1,76 +1,22 @@
 {
  "build": "xenos-triangulate.html",
- "md5": "abbb2d440b12e89566f8caa23084eaf1",
- "sha256": "986c592be9514c635bffe89c13c10fcbe9fb27c2ac40dd4c156dbc087f6b59c1",
+ "md5": "41c2fa66d25d5732a56b3b76b7dd602d",
+ "sha256": "6e9b4834e2f6eb6ebe2e2f6a4f40265a5dd36cf558b2362cb15ac9ff06aa4859",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T16:45:21+0000",
+ "crawled": "2026-12-14T17:14:38+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
    "n": 0,
-   "sig": "ec8550c430c8",
+   "sig": "450a0399799e",
    "reached_by": "cold load",
    "png": "states/00.png",
    "aria": "states/00.aria.txt",
    "screen": "",
    "controls": [
-    {
-     "name": "Hear again",
-     "visible": "Hear again",
-     "tag": "button",
-     "id": "hear",
-     "cls": "btn",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 159,
-     "y": 98,
-     "w": 121,
-     "h": 46,
-     "hw": 121,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Captions",
-     "visible": "Captions",
-     "tag": "button",
-     "id": "capBtn",
-     "cls": "btn",
-     "pressed": "false",
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 16,
-     "y": 151,
-     "w": 106,
-     "h": 46,
-     "hw": 106,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Slow ledges",
-     "visible": "Slow ledges",
-     "tag": "button",
-     "id": "slowBtn",
-     "cls": "btn",
-     "pressed": "false",
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 130,
-     "y": 151,
-     "w": 133,
-     "h": 46,
-     "hw": 133,
-     "hh": 46,
-     "inView": true
-    },
     {
      "name": "Triangulate board",
      "visible": "",
@@ -100,7 +46,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 88,
-     "y": 392,
+     "y": 315,
      "w": 162,
      "h": 46,
      "hw": 162,
@@ -118,7 +64,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 31,
-     "y": 446,
+     "y": 369,
      "w": 206,
      "h": 46,
      "hw": 206,
@@ -136,7 +82,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 88,
-     "y": 503,
+     "y": 426,
      "w": 75,
      "h": 46,
      "hw": 75,
@@ -154,7 +100,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 171,
-     "y": 503,
+     "y": 426,
      "w": 103,
      "h": 46,
      "hw": 103,
@@ -172,7 +118,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 31,
-     "y": 557,
+     "y": 480,
      "w": 241,
      "h": 46,
      "hw": 241,
@@ -190,7 +136,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 31,
-     "y": 614,
+     "y": 537,
      "w": 338,
      "h": 62,
      "hw": 338,
@@ -198,74 +144,20 @@
      "inView": true
     }
    ],
-   "text": "Triangulate\nTime 10:00\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTriangulate\n\nTap a stone to hear its word, then catch the match on the ledges.\n\nLevel\n1: hear the word\n2: hear what it means\nTopic\nFood\nAt home\nAround the neighborhood\nStart\nHow to play\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
+   "text": "Triangulate\n\nTap a stone to hear its word, then catch the match on the ledges.\n\nLevel\n1: hear the word\n2: hear what it means\nTopic\nFood\nAt home\nAround the neighborhood\nStart\nHow to play",
    "headings": [
-    "Triangulate",
+    "",
     "Triangulate"
    ]
   },
   {
    "n": 1,
-   "sig": "62dc7281a4fc",
-   "reached_by": "step 5: 2: hear what it means",
+   "sig": "8186b2691b33",
+   "reached_by": "step 2: 2: hear what it means",
    "png": "states/01.png",
    "aria": "states/01.aria.txt",
    "screen": "",
    "controls": [
-    {
-     "name": "Hear again",
-     "visible": "Hear again",
-     "tag": "button",
-     "id": "hear",
-     "cls": "btn",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 159,
-     "y": 98,
-     "w": 121,
-     "h": 46,
-     "hw": 121,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Captions",
-     "visible": "Captions",
-     "tag": "button",
-     "id": "capBtn",
-     "cls": "btn",
-     "pressed": "false",
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 16,
-     "y": 151,
-     "w": 106,
-     "h": 46,
-     "hw": 106,
-     "hh": 46,
-     "inView": true
-    },
-    {
-     "name": "Slow ledges",
-     "visible": "Slow ledges",
-     "tag": "button",
-     "id": "slowBtn",
-     "cls": "btn",
-     "pressed": "false",
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 130,
-     "y": 151,
-     "w": 133,
-     "h": 46,
-     "hw": 133,
-     "hh": 46,
-     "inView": true
-    },
     {
      "name": "Triangulate board",
      "visible": "",
@@ -295,7 +187,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 88,
-     "y": 419,
+     "y": 315,
      "w": 162,
      "h": 46,
      "hw": 162,
@@ -313,7 +205,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 31,
-     "y": 472,
+     "y": 369,
      "w": 206,
      "h": 46,
      "hw": 206,
@@ -331,7 +223,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 88,
-     "y": 530,
+     "y": 426,
      "w": 109,
      "h": 46,
      "hw": 109,
@@ -349,7 +241,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 205,
-     "y": 530,
+     "y": 426,
      "w": 140,
      "h": 46,
      "hw": 140,
@@ -367,7 +259,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 31,
-     "y": 587,
+     "y": 484,
      "w": 338,
      "h": 62,
      "hw": 338,
@@ -375,16 +267,16 @@
      "inView": true
     }
    ],
-   "text": "Triangulate\nTime 10:00\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTriangulate\n\nTap a stone to hear its word, then catch the match on the ledges.\n\nLevel\n1: hear the word\n2: hear what it means\nTopic\nTraveling\nAt the doctor\nStart\nHow to play\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
+   "text": "Triangulate\n\nTap a stone to hear its word, then catch the match on the ledges.\n\nLevel\n1: hear the word\n2: hear what it means\nTopic\nTraveling\nAt the doctor\nStart\nHow to play",
    "headings": [
-    "Triangulate",
+    "",
     "Triangulate"
    ]
   },
   {
    "n": 2,
    "sig": "b48c3dc17723",
-   "reached_by": "step 8: Start",
+   "reached_by": "step 5: Start",
    "png": "states/02.png",
    "aria": "states/02.aria.txt",
    "screen": "",
@@ -470,7 +362,7 @@
   {
    "n": 3,
    "sig": "9fc12b193f0b",
-   "reached_by": "step 10: Captions",
+   "reached_by": "step 7: Captions",
    "png": "states/03.png",
    "aria": "states/03.aria.txt",
    "screen": "",
@@ -556,7 +448,7 @@
   {
    "n": 4,
    "sig": "49c1256b035d",
-   "reached_by": "step 11: Slow ledges",
+   "reached_by": "step 8: Slow ledges",
    "png": "states/04.png",
    "aria": "states/04.aria.txt",
    "screen": "",
@@ -634,7 +526,7 @@
      "inView": true
     }
    ],
-   "text": "Triangulate\nTime 9:58\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
+   "text": "Triangulate\nTime 9:57\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
    "headings": [
     "Triangulate"
    ]
@@ -642,7 +534,7 @@
   {
    "n": 5,
    "sig": "8d439ac8da5f",
-   "reached_by": "step 13: Captions",
+   "reached_by": "step 28: Slow ledges",
    "png": "states/05.png",
    "aria": "states/05.aria.txt",
    "screen": "",
@@ -720,7 +612,7 @@
      "inView": true
     }
    ],
-   "text": "Triangulate\nTime 9:57\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\nto exercise to get stronger\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
+   "text": "Triangulate\nTime 9:43\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
    "headings": [
     "Triangulate"
    ]
@@ -729,75 +621,12 @@
  "steps": [
   {
    "n": 0,
-   "label": "Hear again",
-   "from": 0,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 1703,
-   "box": [
-    159,
-    98,
-    121,
-    46
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 1,
-   "label": "Captions",
-   "from": 0,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 2320,
-   "box": [
-    16,
-    151,
-    106,
-    46
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 2,
-   "label": "Slow ledges",
-   "from": 0,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 2904,
-   "box": [
-    130,
-    151,
-    133,
-    46
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 3,
    "label": "Triangulate board",
    "from": 0,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3488,
+   "t_click": 1747,
    "box": [
     16,
     207,
@@ -812,16 +641,16 @@
    "vibrate": []
   },
   {
-   "n": 4,
+   "n": 1,
    "label": "1: hear the word",
    "from": 0,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4087,
+   "t_click": 2361,
    "box": [
     88,
-    392,
+    315,
     162,
     46
    ],
@@ -833,16 +662,16 @@
    "vibrate": []
   },
   {
-   "n": 5,
+   "n": 2,
    "label": "2: hear what it means",
    "from": 0,
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4669,
+   "t_click": 2947,
    "box": [
     31,
-    446,
+    369,
     206,
     46
    ],
@@ -854,16 +683,16 @@
    "vibrate": []
   },
   {
-   "n": 6,
+   "n": 3,
    "label": "Traveling",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5438,
+   "t_click": 3698,
    "box": [
     88,
-    530,
+    426,
     109,
     46
    ],
@@ -875,16 +704,16 @@
    "vibrate": []
   },
   {
-   "n": 7,
+   "n": 4,
    "label": "At the doctor",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6019,
+   "t_click": 4298,
    "box": [
     205,
-    530,
+    426,
     140,
     46
    ],
@@ -896,16 +725,16 @@
    "vibrate": []
   },
   {
-   "n": 8,
+   "n": 5,
    "label": "Start",
    "from": 1,
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6586,
+   "t_click": 4897,
    "box": [
     31,
-    587,
+    484,
     338,
     62
    ],
@@ -917,38 +746,17 @@
    "vibrate": []
   },
   {
-   "n": 9,
+   "n": 6,
    "label": "Hear again",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7423,
+   "t_click": 5973,
    "box": [
     159,
     98,
     121,
-    46
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 10,
-   "label": "Captions",
-   "from": 2,
-   "to": 3,
-   "new_state": true,
-   "needs_scroll": false,
-   "t_click": 8039,
-   "box": [
-    16,
-    151,
-    106,
     46
    ],
    "text_changed": true,
@@ -959,13 +767,34 @@
    "vibrate": []
   },
   {
-   "n": 11,
+   "n": 7,
+   "label": "Captions",
+   "from": 2,
+   "to": 3,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 6676,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 8,
    "label": "Slow ledges",
    "from": 3,
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 8888,
+   "t_click": 7754,
    "box": [
     130,
     151,
@@ -980,18 +809,81 @@
    "vibrate": []
   },
   {
-   "n": 12,
-   "label": "Triangulate board",
+   "n": 9,
+   "label": "Hear again",
    "from": 4,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9705,
+   "t_click": 8696,
    "box": [
-    16,
-    282,
-    368,
-    236
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 10,
+   "label": "Slow ledges",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 9384,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 11,
+   "label": "Hear again",
+   "from": 3,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 10100,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 12,
+   "label": "Slow ledges",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 10806,
+   "box": [
+    130,
+    151,
+    133,
+    46
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1002,16 +894,16 @@
   },
   {
    "n": 13,
-   "label": "Captions",
+   "label": "Hear again",
    "from": 4,
-   "to": 5,
-   "new_state": true,
+   "to": 4,
+   "new_state": false,
    "needs_scroll": false,
-   "t_click": 10321,
+   "t_click": 11513,
    "box": [
-    16,
-    151,
-    106,
+    159,
+    98,
+    121,
     46
    ],
    "text_changed": false,
@@ -1024,11 +916,11 @@
   {
    "n": 14,
    "label": "Slow ledges",
-   "from": 5,
-   "to": 2,
+   "from": 4,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11222,
+   "t_click": 12234,
    "box": [
     130,
     151,
@@ -1044,17 +936,17 @@
   },
   {
    "n": 15,
-   "label": "Triangulate board",
-   "from": 2,
-   "to": 2,
+   "label": "Slow ledges",
+   "from": 3,
+   "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11822,
+   "t_click": 12931,
    "box": [
-    16,
-    282,
-    368,
-    236
+    130,
+    151,
+    133,
+    46
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1066,11 +958,11 @@
   {
    "n": 16,
    "label": "Slow ledges",
-   "from": 2,
-   "to": 5,
+   "from": 4,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 12455,
+   "t_click": 13654,
    "box": [
     130,
     151,
@@ -1086,17 +978,17 @@
   },
   {
    "n": 17,
-   "label": "Triangulate board",
-   "from": 5,
-   "to": 5,
+   "label": "Captions",
+   "from": 3,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 13072,
+   "t_click": 14354,
    "box": [
     16,
-    282,
-    368,
-    236
+    151,
+    106,
+    46
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1108,11 +1000,11 @@
   {
    "n": 18,
    "label": "Triangulate board",
-   "from": 5,
-   "to": 5,
+   "from": 2,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 13689,
+   "t_click": 15053,
    "box": [
     16,
     282,
@@ -1128,75 +1020,12 @@
   },
   {
    "n": 19,
-   "label": "Triangulate board",
-   "from": 5,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 14337,
-   "box": [
-    16,
-    282,
-    368,
-    236
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 20,
-   "label": "Hear again",
-   "from": 5,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 15020,
-   "box": [
-    159,
-    98,
-    121,
-    46
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 21,
-   "label": "Hear again",
-   "from": 5,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 15723,
-   "box": [
-    159,
-    98,
-    121,
-    46
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 22,
    "label": "Captions",
-   "from": 5,
-   "to": 4,
+   "from": 2,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16422,
+   "t_click": 15758,
    "box": [
     16,
     151,
@@ -1211,17 +1040,38 @@
    "vibrate": []
   },
   {
-   "n": 23,
-   "label": "Hear again",
-   "from": 4,
-   "to": 4,
+   "n": 20,
+   "label": "Triangulate board",
+   "from": 3,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17129,
+   "t_click": 16454,
    "box": [
-    159,
-    98,
-    121,
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 21,
+   "label": "Captions",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 17166,
+   "box": [
+    16,
+    151,
+    106,
     46
    ],
    "text_changed": true,
@@ -1232,13 +1082,55 @@
    "vibrate": []
   },
   {
-   "n": 24,
-   "label": "Captions",
-   "from": 4,
-   "to": 5,
+   "n": 22,
+   "label": "Triangulate board",
+   "from": 2,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17826,
+   "t_click": 17865,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 23,
+   "label": "Hear again",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 18572,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 24,
+   "label": "Captions",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 19269,
    "box": [
     16,
     151,
@@ -1254,17 +1146,17 @@
   },
   {
    "n": 25,
-   "label": "Slow ledges",
-   "from": 5,
-   "to": 2,
+   "label": "Triangulate board",
+   "from": 3,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18530,
+   "t_click": 19970,
    "box": [
-    130,
-    151,
-    133,
-    46
+    16,
+    282,
+    368,
+    236
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1275,19 +1167,19 @@
   },
   {
    "n": 26,
-   "label": "Hear again",
-   "from": 2,
+   "label": "Captions",
+   "from": 3,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19231,
+   "t_click": 20675,
    "box": [
-    159,
-    98,
-    121,
+    16,
+    151,
+    106,
     46
    ],
-   "text_changed": true,
+   "text_changed": false,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -1296,17 +1188,17 @@
   },
   {
    "n": 27,
-   "label": "Captions",
+   "label": "Triangulate board",
    "from": 2,
-   "to": 3,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19870,
+   "t_click": 21382,
    "box": [
     16,
-    151,
-    106,
-    46
+    282,
+    368,
+    236
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1318,11 +1210,11 @@
   {
    "n": 28,
    "label": "Slow ledges",
-   "from": 3,
-   "to": 4,
-   "new_state": false,
+   "from": 2,
+   "to": 5,
+   "new_state": true,
    "needs_scroll": false,
-   "t_click": 20472,
+   "t_click": 22086,
    "box": [
     130,
     151,
@@ -1338,17 +1230,17 @@
   },
   {
    "n": 29,
-   "label": "Hear again",
-   "from": 4,
-   "to": 4,
+   "label": "Triangulate board",
+   "from": 5,
+   "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21105,
+   "t_click": 23152,
    "box": [
-    159,
-    98,
-    121,
-    46
+    16,
+    282,
+    368,
+    236
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1359,16 +1251,16 @@
   },
   {
    "n": 30,
-   "label": "Captions",
-   "from": 4,
-   "to": 5,
+   "label": "Slow ledges",
+   "from": 5,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21721,
+   "t_click": 23850,
    "box": [
-    16,
+    130,
     151,
-    106,
+    133,
     46
    ],
    "text_changed": true,
@@ -1380,12 +1272,75 @@
   },
   {
    "n": 31,
+   "label": "Triangulate board",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 24559,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 32,
+   "label": "Slow ledges",
+   "from": 2,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 25266,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 33,
    "label": "Slow ledges",
    "from": 5,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22321,
+   "t_click": 25969,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 34,
+   "label": "Slow ledges",
+   "from": 2,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 26666,
    "box": [
     130,
     151,
@@ -1400,34 +1355,13 @@
    "vibrate": []
   },
   {
-   "n": 32,
-   "label": "Triangulate board",
-   "from": 2,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 22954,
-   "box": [
-    16,
-    282,
-    368,
-    236
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 33,
+   "n": 35,
    "label": "Hear again",
-   "from": 2,
-   "to": 2,
+   "from": 5,
+   "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23572,
+   "t_click": 27368,
    "box": [
     159,
     98,
@@ -1442,55 +1376,13 @@
    "vibrate": []
   },
   {
-   "n": 34,
-   "label": "Captions",
-   "from": 2,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 24254,
-   "box": [
-    16,
-    151,
-    106,
-    46
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 35,
-   "label": "Triangulate board",
-   "from": 3,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 24871,
-   "box": [
-    16,
-    282,
-    368,
-    236
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
    "n": 36,
    "label": "Hear again",
-   "from": 3,
-   "to": 3,
+   "from": 5,
+   "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25471,
+   "t_click": 28074,
    "box": [
     159,
     98,
@@ -1506,19 +1398,19 @@
   },
   {
    "n": 37,
-   "label": "Triangulate board",
-   "from": 3,
-   "to": 3,
+   "label": "Captions",
+   "from": 5,
+   "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26088,
+   "t_click": 28772,
    "box": [
     16,
-    282,
-    368,
-    236
+    151,
+    106,
+    46
    ],
-   "text_changed": false,
+   "text_changed": true,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -1528,11 +1420,11 @@
   {
    "n": 38,
    "label": "Hear again",
-   "from": 3,
-   "to": 3,
+   "from": 4,
+   "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26777,
+   "t_click": 29482,
    "box": [
     159,
     98,
@@ -1548,12 +1440,201 @@
   },
   {
    "n": 39,
+   "label": "Captions",
+   "from": 4,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30176,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 40,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30874,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 41,
+   "label": "Captions",
+   "from": 5,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 31571,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 42,
+   "label": "Triangulate board",
+   "from": 4,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 32266,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 43,
+   "label": "Hear again",
+   "from": 4,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 32963,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 44,
+   "label": "Triangulate board",
+   "from": 4,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 33668,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 45,
+   "label": "Hear again",
+   "from": 4,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 34366,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 46,
+   "label": "Hear again",
+   "from": 4,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35067,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 47,
+   "label": "Slow ledges",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35765,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 48,
    "label": "Hear again",
    "from": 3,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27404,
+   "t_click": 36472,
    "box": [
     159,
     98,
@@ -1566,24 +1647,113 @@
    "media": [],
    "live": [],
    "vibrate": []
+  },
+  {
+   "n": 49,
+   "label": "Slow ledges",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 37175,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 50,
+   "label": "Slow ledges",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 37879,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 51,
+   "label": "Slow ledges",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 38587,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
   }
  ],
  "tab_walk": [
   {
-   "name": "Hear again",
-   "tag": "button",
-   "id": "hear"
+   "name": "Triangulate board",
+   "tag": "canvas",
+   "id": "cv"
   },
   {
-   "name": "Captions",
+   "name": "1: hear the word",
    "tag": "button",
-   "id": "capBtn"
+   "id": "lv1"
   },
   {
-   "name": "Slow ledges",
+   "name": "2: hear what it means",
    "tag": "button",
-   "id": "slowBtn"
+   "id": "lv2"
   },
+  {
+   "name": "Food",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "At home",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Around the neighborhood",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Start",
+   "tag": "button",
+   "id": "start"
+  },
+  {
+   "name": "How to play",
+   "tag": "summary",
+   "id": ""
+  },
+  null,
   {
    "name": "Triangulate board",
    "tag": "canvas",
@@ -1626,20 +1796,46 @@
   },
   null,
   {
-   "name": "Hear again",
-   "tag": "button",
-   "id": "hear"
+   "name": "Triangulate board",
+   "tag": "canvas",
+   "id": "cv"
   },
   {
-   "name": "Captions",
+   "name": "1: hear the word",
    "tag": "button",
-   "id": "capBtn"
+   "id": "lv1"
   },
   {
-   "name": "Slow ledges",
+   "name": "2: hear what it means",
    "tag": "button",
-   "id": "slowBtn"
+   "id": "lv2"
   },
+  {
+   "name": "Food",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "At home",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Around the neighborhood",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Start",
+   "tag": "button",
+   "id": "start"
+  },
+  {
+   "name": "How to play",
+   "tag": "summary",
+   "id": ""
+  },
+  null,
   {
    "name": "Triangulate board",
    "tag": "canvas",
@@ -1682,21 +1878,6 @@
   },
   null,
   {
-   "name": "Hear again",
-   "tag": "button",
-   "id": "hear"
-  },
-  {
-   "name": "Captions",
-   "tag": "button",
-   "id": "capBtn"
-  },
-  {
-   "name": "Slow ledges",
-   "tag": "button",
-   "id": "slowBtn"
-  },
-  {
    "name": "Triangulate board",
    "tag": "canvas",
    "id": "cv"
@@ -1715,47 +1896,6 @@
    "name": "Food",
    "tag": "button",
    "id": ""
-  },
-  {
-   "name": "At home",
-   "tag": "button",
-   "id": ""
-  },
-  {
-   "name": "Around the neighborhood",
-   "tag": "button",
-   "id": ""
-  },
-  {
-   "name": "Start",
-   "tag": "button",
-   "id": "start"
-  },
-  {
-   "name": "How to play",
-   "tag": "summary",
-   "id": ""
-  },
-  null,
-  {
-   "name": "Hear again",
-   "tag": "button",
-   "id": "hear"
-  },
-  {
-   "name": "Captions",
-   "tag": "button",
-   "id": "capBtn"
-  },
-  {
-   "name": "Slow ledges",
-   "tag": "button",
-   "id": "slowBtn"
-  },
-  {
-   "name": "Triangulate board",
-   "tag": "canvas",
-   "id": "cv"
   }
  ],
  "external_requests": [],
@@ -1766,7 +1906,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1704.5,
+  "first_gesture_ms": 1761.800000000003,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

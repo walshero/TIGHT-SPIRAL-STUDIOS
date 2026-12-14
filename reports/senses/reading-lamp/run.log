@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./reading-lamp.html
   SENSES CRAWL  reading-lamp.html  md5 14ca3bb58e979a87ebd09480fe8bce10
     states 27 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -14,7 +16,7 @@
 -- feel
   FEEL PROBE  reading-lamp.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 140  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 142  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./reading-lamp.html
@@ -27,6 +29,6 @@
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  reading-lamp.html  md5 14ca3bb58e979a87ebd09480fe8bce10
-    sighted.md 317 lines · ear.md 273 lines · fingers-states.json: 54 under-floor targets across 27 states
+    sighted.md 317 lines · ear.md 273 lines · fingers-states.json: 62 under-floor targets across 27 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/reading-lamp; they predict, the founder's play grades)
 exit=1

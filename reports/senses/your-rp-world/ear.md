@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — your-rp-world.html
 
-build your-rp-world.html · md5 25c707ba4894fc49de15b087fc6ab2c1 · crawled 2026-12-14T16:26:54+0000 · viewport 400x840
+build your-rp-world.html · md5 25c707ba4894fc49de15b087fc6ab2c1 · crawled 2026-12-14T17:15:26+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./sticker-price.html
   SENSES CRAWL  sticker-price.html  md5 0d272512aa6b204153af63385d2776f6
     states 20 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -14,7 +16,7 @@
 -- feel
   FEEL PROBE  sticker-price.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 930  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 939  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap input#l-amt: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -

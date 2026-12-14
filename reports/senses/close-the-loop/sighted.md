@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — close-the-loop.html
 
-build close-the-loop.html · md5 b2a24b88e0d0b94df306525906730562 · crawled 2026-12-14T16:15:23+0000 · viewport 400x840
+build close-the-loop.html · md5 b2a24b88e0d0b94df306525906730562 · crawled 2026-12-14T17:00:44+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -67,17 +67,17 @@ controls in view: ['Home — studio front door', 'ISLO #1 Written & Oral Communi
 visible text (first 600 chars):
 > Home /  / Last updated December 14, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ASSESSMENT · MEASURE SIDE /  / Close the loop — turn a year's scores into the report the review team reads. /  / The scoring is done. Now the part that actually moves teaching: what the results say, and what you'll change. Fill this in, and it assembles a clean assessment report you can copy or print straight into your program review. /  / Pick the outcome and it loads the real rubric — the same dimensions your scoring team used — so results and analysis line up with what was actually measured. /  / Everything you type stays
 
-## State 9  (reached by: step 23: ISLO #1 Written & Oral Communication AAC&U Written Communica)
+## State 9  (reached by: step 24: ISLO #1 Written & Oral Communication AAC&U Written Communica)
 screenshot: states/09.png
 headings: ["Close the loop — turn a year's scores into the report the review team reads.", 'Program information', 'Outcome assessed', 'Assessment method', 'Benchmark / target', "Results — on the rubric's own dimensions", 'Analysis', 'Actions — closing the loop']
 controls in view: ['Home — studio front door', 'ISLO #1 Written & Oral Communication AAC&U Written Communica', 'ISLO #5 Diversity, Equity & Inclusion MassBay ISLO #5 Rubric', '', '']
 visible text (first 600 chars):
 > Home /  / Last updated December 14, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ASSESSMENT · MEASURE SIDE /  / Close the loop — turn a year's scores into the report the review team reads. /  / The scoring is done. Now the part that actually moves teaching: what the results say, and what you'll change. Fill this in, and it assembles a clean assessment report you can copy or print straight into your program review. /  / Pick the outcome and it loads the real rubric — the same dimensions your scoring team used — so results and analysis line up with what was actually measured. /  / Everything you type stays
 
-## State 10  (reached by: step 24: Direct — student work on a rubric)
+## State 10  (reached by: step 26: ISLO #5 Diversity, Equity & Inclusion MassBay ISLO #5 Rubric)
 screenshot: states/10.png
 headings: ["Close the loop — turn a year's scores into the report the review team reads.", 'Program information', 'Outcome assessed', 'Assessment method', 'Benchmark / target', "Results — on the rubric's own dimensions", 'Analysis', 'Actions — closing the loop']
-controls in view: ['Home — studio front door', '', '', '50', '', 'Direct — student work on a rubric', 'Indirect — survey / reflection', 'Team normed via WebEx workshop; inter-rater reliability prac', '75% of artifacts score at Milestone (3) or higher']
+controls in view: ['Home — studio front door', 'ISLO #1 Written & Oral Communication AAC&U Written Communica', 'ISLO #5 Diversity, Equity & Inclusion MassBay ISLO #5 Rubric', '', '']
 visible text (first 600 chars):
 > Home /  / Last updated December 14, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ASSESSMENT · MEASURE SIDE /  / Close the loop — turn a year's scores into the report the review team reads. /  / The scoring is done. Now the part that actually moves teaching: what the results say, and what you'll change. Fill this in, and it assembles a clean assessment report you can copy or print straight into your program review. /  / Pick the outcome and it loads the real rubric — the same dimensions your scoring team used — so results and analysis line up with what was actually measured. /  / Everything you type stays
 
@@ -99,20 +99,21 @@ visible text (first 600 chars):
 - step 13: tap "Copy report" at y=398 -> state 7
 - step 14: tap "ISLO #1 Written & Oral Communication AAC&U Written Communica" at y=365 -> state 6 — screen text did not change
 - step 15: tap "ISLO #5 Diversity, Equity & Inclusion MassBay ISLO #5 Rubric" at y=484 -> state 8 (new)
-- step 16: tap "Direct — student work on a rubric" at y=398 -> state 2 — screen text did not change
-- step 17: tap "Indirect — survey / reflection" at y=450 -> state 3
-- step 18: tap "ISLO #5 Diversity, Equity & Inclusion MassBay ISLO #5 Rubric" at y=365 -> state 5 — screen text did not change
-- step 19: tap "Copy report" at y=398 -> state 4
-- step 20: tap "Copy report" at y=398 -> state 4 — screen text did not change
-- step 21: tap "Indirect — survey / reflection" at y=398 -> state 3 — screen text did not change
-- step 22: tap "Print / save as PDF" at y=398 -> state 4 — screen text did not change
-- step 23: tap "ISLO #1 Written & Oral Communication AAC&U Written Communica" at y=365 -> state 9 (new)
-- step 24: tap "Direct — student work on a rubric" at y=398 -> state 10 (new)
-- step 25: tap "Direct — student work on a rubric" at y=398 -> state 10 — screen text did not change
-- step 26: tap "ISLO #1 Written & Oral Communication AAC&U Written Communica" at y=365 -> state 6 — screen text did not change
-- step 27: tap "ISLO #5 Diversity, Equity & Inclusion MassBay ISLO #5 Rubric" at y=484 -> state 8
-- step 28: tap "ISLO #5 Diversity, Equity & Inclusion MassBay ISLO #5 Rubric" at y=484 -> state 8 — screen text did not change
-- step 29: tap "Indirect — survey / reflection" at y=398 -> state 3
-- step 30: tap "Copy report" at y=398 -> state 4
-- step 31: tap "Copy report" at y=398 -> state 4 — screen text did not change
-- step 32: tap "Indirect — survey / reflection" at y=398 -> state 3 — screen text did not change
+- step 16: tap "Direct — student work on a rubric" at y=398 -> state 2
+- step 17: tap "Direct — student work on a rubric" at y=398 -> state 2 — screen text did not change
+- step 18: tap "Indirect — survey / reflection" at y=450 -> state 3
+- step 19: tap "ISLO #5 Diversity, Equity & Inclusion MassBay ISLO #5 Rubric" at y=365 -> state 5 — screen text did not change
+- step 20: tap "Copy report" at y=398 -> state 4
+- step 21: tap "Copy report" at y=398 -> state 4 — screen text did not change
+- step 22: tap "Indirect — survey / reflection" at y=398 -> state 3 — screen text did not change
+- step 23: tap "Print / save as PDF" at y=398 -> state 4 — screen text did not change
+- step 24: tap "ISLO #1 Written & Oral Communication AAC&U Written Communica" at y=365 -> state 9 (new)
+- step 25: tap "ISLO #1 Written & Oral Communication AAC&U Written Communica" at y=365 -> state 9 — screen text did not change
+- step 26: tap "ISLO #5 Diversity, Equity & Inclusion MassBay ISLO #5 Rubric" at y=484 -> state 10 (new)
+- step 27: tap "Direct — student work on a rubric" at y=398 -> state 2
+- step 28: tap "Direct — student work on a rubric" at y=398 -> state 2 — screen text did not change
+- step 29: tap "Indirect — survey / reflection" at y=450 -> state 3
+- step 30: tap "ISLO #5 Diversity, Equity & Inclusion MassBay ISLO #5 Rubric" at y=365 -> state 5 — screen text did not change
+- step 31: tap "Copy report" at y=398 -> state 4
+- step 32: tap "Copy report" at y=398 -> state 4 — screen text did not change
+- step 33: tap "Indirect — survey / reflection" at y=398 -> state 3 — screen text did not change

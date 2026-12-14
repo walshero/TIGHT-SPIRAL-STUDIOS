@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./your-rp-world.html
   SENSES CRAWL  your-rp-world.html  md5 25c707ba4894fc49de15b087fc6ab2c1
     states 50 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -23,7 +25,8 @@
   PASS ./your-rp-world.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       ADAPTIVITY — 10 advisory (not a HALT; OS §3.1 selectable profiles):
+       ADAPTIVITY — 11 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +1 more
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  your-rp-world.html  md5 25c707ba4894fc49de15b087fc6ab2c1

@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — trail-notes.html
 
-build trail-notes.html · md5 77d537197bb8eafbc2783b31f35c3673 · crawled 2026-12-14T16:23:29+0000 · viewport 400x840
+build trail-notes.html · md5 77d537197bb8eafbc2783b31f35c3673 · crawled 2026-12-14T17:11:23+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

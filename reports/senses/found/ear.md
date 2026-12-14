@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — found.html
 
-build found.html · md5 711873c207c6b4757f49aa637ba834c1 · crawled 2026-12-14T16:17:05+0000 · viewport 400x840
+build found.html · md5 711873c207c6b4757f49aa637ba834c1 · crawled 2026-12-14T17:03:46+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -69,198 +69,53 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Dealt three: Notice, Deaths Column, The Souls of Black Folk, Blog Post, Untitled, Posted at 2:14am"
+- status: "Dealt three: Ask the Column: Worried in the Suburbs, Abstract: Sleep Duration and Recall in Adults, Letter to a Landlord, Second Notice"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then The Souls of Black Folk then Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene." [pressed]
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course r
-```
-
-## State 3  (reached by: step 3: 2 PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cu)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: The Souls of Black Folk"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Co
-```
-
-## State 4  (reached by: step 4: PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutt)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: The Souls of Black Folk"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am then The Souls of Black Folk"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene." [pressed]
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - butt
-```
-
-## State 5  (reached by: step 6: PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am then The Gettysburg Address"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work." [pressed]
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button
-```
-
-## State 6  (reached by: step 7: 3 PDOratory The Gettysburg Address Abraham Lincoln · 1863 Wo)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: The Gettysburg Address"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Com
-```
-
-## State 7  (reached by: step 8: STUDIOLetter Letter Home, Third Week written for this game ·)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: Letter Home, Third Week"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am then Letter Home, Third Week"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it." [pressed]
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - butt
-```
-
-## State 8  (reached by: step 10: STUDIOLetter Letter to a Landlord, Second Notice written for)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: Letter to a Landlord, Second Notice"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am then Letter to a Landlord, Second Notice"
+    - paragraph: "In order: Ask the Column: Worried in the Suburbs then Abstract: Sleep Duration and Recall in Adults then Letter to a Landlord, Second Notice"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
     - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it." [pressed]'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this
 ```
 
-## State 9  (reached by: step 11: 3 STUDIOLetter Letter to a Landlord, Second Notice written f)
+## State 3  (reached by: step 5: PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: Three sources is the limit. Put one back first.
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Ask the Column: Worried in the Suburbs then Abstract: Sleep Duration and Recall in Adults then Letter to a Landlord, Second Notice"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it." [pressed]'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on
+```
+
+## State 4  (reached by: step 7: 3 STUDIOLetter Letter to a Landlord, Second Notice written f)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -276,48 +131,20 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material C
-```
-
-## State 10  (reached by: step 12: STUDIOAdvice column Ask the Column: Worried in the Suburbs w)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: Ask the Column: Worried in the Suburbs"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am then Ask the Column: Worried in the Suburbs"
+    - paragraph: "In order: Ask the Column: Worried in the Suburbs then Abstract: Sleep Duration and Recall in Adults"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
     - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it." [pressed]'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Rec
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+  
 ```
 
-## State 11  (reached by: step 15: 2 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f)
+## State 5  (reached by: step 8: STUDIOLetter Letter to a Landlord, Second Notice written for)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -327,13 +154,70 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Put back: Blog Post, Untitled, Posted at 2:14am"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column"
+    - paragraph: "In order: Ask the Column: Worried in the Suburbs then Abstract: Sleep Duration and Recall in Adults then Letter to a Landlord, Second Notice"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it." [pressed]'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on
+```
+
+## State 6  (reached by: step 9: 1 STUDIOAdvice column Ask the Column: Worried in the Suburbs)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Ask the Column: Worried in the Suburbs"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Letter to a Landlord, Second Notice"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+  
+```
+
+## State 7  (reached by: step 10: 2 STUDIOLetter Letter to a Landlord, Second Notice written f)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Letter to a Landlord, Second Notice"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -341,12 +225,40 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for thi
+    - button "STUDIO Found material Corkboard, Community
 ```
 
-## State 12  (reached by: step 16: STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for)
+## State 8  (reached by: step 11: STUDIOAdvice column Ask the Column: Worried in the Suburbs w)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 2: Ask the Column: Worried in the Suburbs"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Ask the Column: Worried in the Suburbs"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it." [pressed]'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+```
+
+## State 9  (reached by: step 13: STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -362,36 +274,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material
-```
-
-## State 13  (reached by: step 17: STUDIOResearch Abstract: Sleep Duration and Recall in Adults)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: Abstract: Sleep Duration and Recall in Adults"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am then Abstract: Sleep Duration and Recall in Adults"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Blog Post, Untitled, Posted at 2:14am"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -400,473 +283,11 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw
-```
-
-## State 14  (reached by: step 18: 3 STUDIOResearch Abstract: Sleep Duration and Recall in Adul)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Abstract: Sleep Duration and Recall in Adults"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found 
+ 
 ```
 
-## State 15  (reached by: step 19: STUDIOWorkshop comment End Comment on a Draft written for th)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: End Comment on a Draft"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am then End Comment on a Draft"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose." [pressed]
-    - button
-```
-
-## State 16  (reached by: step 20: 3 STUDIOWorkshop comment End Comment on a Draft written for )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: End Comment on a Draft"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Com
-```
-
-## State 17  (reached by: step 21: STUDIOFound material Corkboard, Community Centre Entrance wr)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: Corkboard, Community Centre Entrance"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Blog Post, Untitled, Posted at 2:14am then Corkboard, Community Centre Entrance"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purp
-```
-
-## State 18  (reached by: step 23: 1 STUDIOObituary Notice, Deaths Column written for this game)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Notice, Deaths Column"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance writt
-```
-
-## State 19  (reached by: step 24: STUDIOObituary Notice, Deaths Column written for this game ·)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Notice, Deaths Column"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am then Notice, Deaths Column"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Comm
-```
-
-## State 20  (reached by: step 26: STUDIORecipe To Keep Fruit Through the Winter written for th)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: To Keep Fruit Through the Winter"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am then To Keep Fruit Through the Winter"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found ma
-```
-
-## State 21  (reached by: step 28: STUDIOPatent Application for a Device for Retaining Heat wri)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Application for a Device for Retaining Heat"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am then Application for a Device for Retaining Heat"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - b
-```
-
-## State 22  (reached by: step 29: 2 STUDIOPatent Application for a Device for Retaining Heat w)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Application for a Device for Retaining Heat"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community
-```
-
-## State 23  (reached by: step 30: STUDIOCatalogue Seed Catalogue, Spring Listing written for t)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Seed Catalogue, Spring Listing"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am then Seed Catalogue, Spring Listing"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found materi
-```
-
-## State 24  (reached by: step 32: STUDIOManual Field Repair Manual, Section 7 written for this)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Field Repair Manual, Section 7"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am then Field Repair Manual, Section 7"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found materi
-```
-
-## State 25  (reached by: step 33: 2 STUDIOManual Field Repair Manual, Section 7 written for th)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Field Repair Manual, Section 7"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entra
-```
-
-## State 26  (reached by: step 34: STUDIOBulletin Coastal Weather Bulletin written for this gam)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Coastal Weather Bulletin"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am then Coastal Weather Bulletin"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard
-```
-
-## State 27  (reached by: step 36: STUDIOWall label Museum Label, Case 4 written for this game )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Museum Label, Case 4"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am then Museum Label, Case 4"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Commun
-```
-
-## State 28  (reached by: step 37: 2 STUDIOWall label Museum Label, Case 4 written for this gam)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Museum Label, Case 4"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance writte
-```
-
-## State 29  (reached by: step 38: STUDIOTerms of service Terms of Service, Section 9: Terminat)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Terms of Service, Section 9: Termination"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am then Terms of Service, Section 9: Termination"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button 
-```
-
-## State 30  (reached by: step 40: 1 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f)
+## State 10  (reached by: step 14: 2 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -882,6 +303,35 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material Corkboard, Communi
+```
+
+## State 11  (reached by: step 15: 1 STUDIOResearch Abstract: Sleep Duration and Recall in Adul)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Abstract: Sleep Duration and Recall in Adults"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
     - paragraph
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
@@ -892,68 +342,10 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned 
+    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of
 ```
 
-## State 31  (reached by: step 41: STUDIOAdvice column Ask the Column: Worried in the Suburbs w)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: Ask the Column: Worried in the Suburbs"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Ask the Column: Worried in the Suburbs"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it." [pressed]'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Cen
-```
-
-## State 32  (reached by: step 43: STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: Blog Post, Untitled, Posted at 2:14am"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centr
-```
-
-## State 33  (reached by: step 45: STUDIOResearch Abstract: Sleep Duration and Recall in Adults)
+## State 12  (reached by: step 16: STUDIOResearch Abstract: Sleep Duration and Recall in Adults)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -982,7 +374,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Found material Corkboard,
 ```
 
-## State 34  (reached by: step 47: STUDIOWorkshop comment End Comment on a Draft written for th)
+## State 13  (reached by: step 17: STUDIOWorkshop comment End Comment on a Draft written for th)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -992,13 +384,13 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: End Comment on a Draft"
+- status: "Chosen 2: End Comment on a Draft"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: End Comment on a Draft"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then End Comment on a Draft"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -1006,12 +398,12 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose." [pressed]
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this ga
+    - button "STUDIO Found mate
 ```
 
-## State 35  (reached by: step 48: 1 STUDIOWorkshop comment End Comment on a Draft written for )
+## State 14  (reached by: step 18: 2 STUDIOWorkshop comment End Comment on a Draft written for )
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1027,7 +419,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -1035,12 +427,12 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned notices Literal
+    - button "STUDIO Found material Corkboard, Community Centre Entra
 ```
 
-## State 36  (reached by: step 49: STUDIOFound material Corkboard, Community Centre Entrance wr)
+## State 15  (reached by: step 19: STUDIOFound material Corkboard, Community Centre Entrance wr)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1050,13 +442,13 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: Corkboard, Community Centre Entrance"
+- status: "Chosen 2: Corkboard, Community Centre Entrance"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Corkboard, Community Centre Entrance"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Corkboard, Community Centre Entrance"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -1064,12 +456,12 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance w
+    - button 
 ```
 
-## State 37  (reached by: step 51: STUDIOObituary Notice, Deaths Column written for this game ·)
+## State 16  (reached by: step 20: 2 STUDIOFound material Corkboard, Community Centre Entrance )
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1079,13 +471,13 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: Notice, Deaths Column"
+- status: "Put back: Corkboard, Community Centre Entrance"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -1093,12 +485,41 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the 
+    - button "STUDIO Found material Corkboard, Communit
 ```
 
-## State 38  (reached by: step 52: 1 STUDIOObituary Notice, Deaths Column written for this game)
+## State 17  (reached by: step 21: STUDIOObituary Notice, Deaths Column written for this game ·)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 2: Notice, Deaths Column"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Notice, Deaths Column"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material Corkboa
+```
+
+## State 18  (reached by: step 22: 2 STUDIOObituary Notice, Deaths Column written for this game)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1114,7 +535,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -1122,12 +543,12 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned notices Literall
+    - button "STUDIO Found material Corkboard, Community Centre Entran
 ```
 
-## State 39  (reached by: step 53: STUDIORecipe To Keep Fruit Through the Winter written for th)
+## State 19  (reached by: step 23: STUDIORecipe To Keep Fruit Through the Winter written for th)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1137,13 +558,13 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: To Keep Fruit Through the Winter"
+- status: "Chosen 2: To Keep Fruit Through the Winter"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: To Keep Fruit Through the Winter"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then To Keep Fruit Through the Winter"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -1151,12 +572,12 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written f
+    - button "STUDIO 
 ```
 
-## State 40  (reached by: step 55: STUDIOPatent Application for a Device for Retaining Heat wri)
+## State 20  (reached by: step 24: 2 STUDIORecipe To Keep Fruit Through the Winter written for )
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1166,13 +587,13 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: Application for a Device for Retaining Heat"
+- status: "Put back: To Keep Fruit Through the Winter"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Application for a Device for Retaining Heat"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -1180,12 +601,40 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Cen
+    - button "STUDIO Found material Corkboard, Community Ce
 ```
 
-## State 41  (reached by: step 56: 1 STUDIOPatent Application for a Device for Retaining Heat w)
+## State 21  (reached by: step 25: STUDIOPatent Application for a Device for Retaining Heat wri)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 2: Application for a Device for Retaining Heat"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Application for a Device for Retaining Heat"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+```
+
+## State 22  (reached by: step 26: 2 STUDIOPatent Application for a Device for Retaining Heat w)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1201,7 +650,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -1209,12 +658,12 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of p
+    - button "STUDIO Found material Corkboard, C
 ```
 
-## State 42  (reached by: step 57: STUDIOCatalogue Seed Catalogue, Spring Listing written for t)
+## State 23  (reached by: step 27: STUDIOCatalogue Seed Catalogue, Spring Listing written for t)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1224,13 +673,13 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: Seed Catalogue, Spring Listing"
+- status: "Chosen 2: Seed Catalogue, Spring Listing"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Seed Catalogue, Spring Listing"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Seed Catalogue, Spring Listing"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -1238,12 +687,12 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for t
+    - button "STUDIO Foun
 ```
 
-## State 43  (reached by: step 59: STUDIOManual Field Repair Manual, Section 7 written for this)
+## State 24  (reached by: step 29: STUDIOManual Field Repair Manual, Section 7 written for this)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1253,7 +702,496 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: Field Repair Manual, Section 7"
+- status: "Chosen 2: Field Repair Manual, Section 7"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Foun
+```
+
+## State 25  (reached by: step 30: 2 STUDIOManual Field Repair Manual, Section 7 written for th)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Field Repair Manual, Section 7"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material Corkboard, Community Cent
+```
+
+## State 26  (reached by: step 31: STUDIOBulletin Coastal Weather Bulletin written for this gam)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 2: Coastal Weather Bulletin"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Coastal Weather Bulletin"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material C
+```
+
+## State 27  (reached by: step 33: STUDIOWall label Museum Label, Case 4 written for this game )
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 2: Museum Label, Case 4"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Museum Label, Case 4"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material Corkboard
+```
+
+## State 28  (reached by: step 34: 2 STUDIOWall label Museum Label, Case 4 written for this gam)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Museum Label, Case 4"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material Corkboard, Community Centre Entranc
+```
+
+## State 29  (reached by: step 35: STUDIOTerms of service Terms of Service, Section 9: Terminat)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 2: Terms of Service, Section 9: Termination"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Terms of Service, Section 9: Termination"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    -
+```
+
+## State 30  (reached by: step 36: 2 STUDIOTerms of service Terms of Service, Section 9: Termin)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Terms of Service, Section 9: Termination"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material Corkboard, Comm
+```
+
+## State 31  (reached by: step 37: STUDIOManual Field Repair Manual, Section 7 written for this)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 2: Field Repair Manual, Section 7"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Foun
+```
+
+## State 32  (reached by: step 38: STUDIOPatent Application for a Device for Retaining Heat wri)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Application for a Device for Retaining Heat"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7 then Application for a Device for Retaining Heat"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into 
+```
+
+## State 33  (reached by: step 39: 3 STUDIOPatent Application for a Device for Retaining Heat w)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Application for a Device for Retaining Heat"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button
+```
+
+## State 34  (reached by: step 40: STUDIOObituary Notice, Deaths Column written for this game ·)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Notice, Deaths Column"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7 then Notice, Deaths Column"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - b
+```
+
+## State 35  (reached by: step 41: 3 STUDIOObituary Notice, Deaths Column written for this game)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Notice, Deaths Column"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found materia
+```
+
+## State 36  (reached by: step 42: STUDIOWorkshop comment End Comment on a Draft written for th)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: End Comment on a Draft"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7 then End Comment on a Draft"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose." [pres
+```
+
+## State 37  (reached by: step 43: 3 STUDIOWorkshop comment End Comment on a Draft written for )
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: End Comment on a Draft"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found materi
+```
+
+## State 38  (reached by: step 44: STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7 then Blog Post, Untitled, Posted at 2:14am"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into ra
+```
+
+## State 39  (reached by: step 45: 3 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUD
+```
+
+## State 40  (reached by: step 46: STUDIOAdvice column Ask the Column: Worried in the Suburbs w)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Ask the Column: Worried in the Suburbs"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7 then Ask the Column: Worried in the Suburbs"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it." [pressed]'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into 
+```
+
+## State 41  (reached by: step 48: 1 STUDIOResearch Abstract: Sleep Duration and Recall in Adul)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Abstract: Sleep Duration and Recall in Adults"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
@@ -1269,10 +1207,10 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for t
+    - button "STUDIO Found material Corkboard, Community Centre Entranc
 ```
 
-## State 44  (reached by: step 60: 1 STUDIOManual Field Repair Manual, Section 7 written for th)
+## State 42  (reached by: step 49: 1 STUDIOManual Field Repair Manual, Section 7 written for th)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1301,7 +1239,36 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned notices
 ```
 
-## State 45  (reached by: step 61: STUDIOBulletin Coastal Weather Bulletin written for this gam)
+## State 43  (reached by: step 50: STUDIOCatalogue Seed Catalogue, Spring Listing written for t)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 1: Seed Catalogue, Spring Listing"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Seed Catalogue, Spring Listing"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material Corkboard, Community Centre Entrance written for t
+```
+
+## State 44  (reached by: step 52: STUDIOBulletin Coastal Weather Bulletin written for this gam)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1330,7 +1297,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · i
 ```
 
-## State 46  (reached by: step 63: STUDIOWall label Museum Label, Case 4 written for this game )
+## State 45  (reached by: step 54: STUDIOWall label Museum Label, Case 4 written for this game )
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1359,7 +1326,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the re
 ```
 
-## State 47  (reached by: step 64: 1 STUDIOWall label Museum Label, Case 4 written for this gam)
+## State 46  (reached by: step 55: 1 STUDIOWall label Museum Label, Case 4 written for this gam)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1388,7 +1355,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned notices Literally
 ```
 
-## State 48  (reached by: step 65: STUDIOTerms of service Terms of Service, Section 9: Terminat)
+## State 47  (reached by: step 56: STUDIOTerms of service Terms of Service, Section 9: Terminat)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1417,7 +1384,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Found material Corkboard, Community Centre En
 ```
 
-## State 49  (reached by: step 67: Deal me three)
+## State 48  (reached by: step 58: Deal me three)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1427,54 +1394,112 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Dealt three: Letter to a Landlord, Second Notice, Corkboard, Community Centre Entrance, The Souls of Black Folk"
+- status: "Dealt three: The Souls of Black Folk, Coastal Weather Bulletin, Museum Label, Case 4"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Letter to a Landlord, Second Notice then Corkboard, Community Centre Entrance then The Souls of Black Folk"
+    - paragraph: "In order: The Souls of Black Folk then Coastal Weather Bulletin then Museum Label, Case 4"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene." [pressed]
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recurs
+```
+
+## State 49  (reached by: step 59: 1 PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cu)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: The Souls of Black Folk"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Coastal Weather Bulletin then Museum Label, Case 4"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material Corkboard, Community Centre Entrance 
+```
+
+## State 50  (reached by: step 60: PDResearch On the Origin of Species Charles Darwin · 1859 A )
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: On the Origin of Species"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Coastal Weather Bulletin then Museum Label, Case 4 then On the Origin of Species"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it." [pressed]
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found mater
+```
+
+## State 51  (reached by: step 62: STUDIOLetter Letter to a Landlord, Second Notice written for)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Coastal Weather Bulletin then Museum Label, Case 4 then Letter to a Landlord, Second Notice"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
     - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The re
-```
-
-## State 50  (reached by: step 68: 1 STUDIOLetter Letter to a Landlord, Second Notice written f)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Letter to a Landlord, Second Notice"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Corkboard, Community Centre Entrance then The Souls of Black Folk"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene." [pressed]
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material 
+    - butt
 ```
 
-## State 51  (reached by: step 69: PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word)
+## State 52  (reached by: step 63: Take these three to the table)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1484,117 +1509,85 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Corkboard, Community Centre Entrance then The Souls of Black Folk then The Gettysburg Address"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene." [pressed]
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work." [pressed]
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - butto
-```
-
-## State 52  (reached by: step 70: Take these three to the table)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 0 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST."
-      - button "Small"
-      - button "grey"
-      - button "cat,"
-      - button "answers"
-      - button "to"
-      - button "Mouse,"
-      - button "does"
-      - button "not"
-      - button "come"
-      - button "when"
-      - button "called."
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds"
+      - button "becoming"
+      - button "southerly"
+      - button "four"
+      - button "or"
+      - button "five,"
+      - button "occasionally"
+      - button "six"
+      - button "later."
+      - button "Visibility"
+      - button "moderate,"
+      - button "occasionally"
+      - button "poor"
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-      - button "lie"
-      - button "buried"
-      - button "many"
-      - button "things"
-      - button "which"
-      -
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,"
+      - button "approximately"
+      - button "1650"
+      - button "to"
+      - button "1700."
+      - button "The"
+  
 ```
 
-## State 53  (reached by: step 71: LOST.)
+## State 53  (reached by: step 64: Winds)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1604,87 +1597,84 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 1 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small"
-      - button "grey"
-      - button "cat,"
-      - button "answers"
-      - button "to"
-      - button "Mouse,"
-      - button "does"
-      - button "not"
-      - button "come"
-      - button "when"
-      - button "called."
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming"
+      - button "southerly"
+      - button "four"
+      - button "or"
+      - button "five,"
+      - button "occasionally"
+      - button "six"
+      - button "later."
+      - button "Visibility"
+      - button "moderate,"
+      - button "occasionally"
+      - button "poor"
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-      - button "lie"
-      - button "buried"
-      - button "many"
-      - button "things"
-      - button "whic
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,"
+      - button "approximately"
+      - button "1650"
+      - button "to"
+      - button "1700."
+      - butto
 ```
 
-## State 54  (reached by: step 72: Small)
+## State 54  (reached by: step 65: becoming)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1694,87 +1684,84 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 2 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey"
-      - button "cat,"
-      - button "answers"
-      - button "to"
-      - button "Mouse,"
-      - button "does"
-      - button "not"
-      - button "come"
-      - button "when"
-      - button "called."
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly"
+      - button "four"
+      - button "or"
+      - button "five,"
+      - button "occasionally"
+      - button "six"
+      - button "later."
+      - button "Visibility"
+      - button "moderate,"
+      - button "occasionally"
+      - button "poor"
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-      - button "lie"
-      - button "buried"
-      - button "many"
-      - button "things"
-      - bu
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,"
+      - button "approximately"
+      - button "1650"
+      - button "to"
+      - button "1700."
+   
 ```
 
-## State 55  (reached by: step 73: grey)
+## State 55  (reached by: step 66: southerly)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1784,87 +1771,83 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 3 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat,"
-      - button "answers"
-      - button "to"
-      - button "Mouse,"
-      - button "does"
-      - button "not"
-      - button "come"
-      - button "when"
-      - button "called."
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four"
+      - button "or"
+      - button "five,"
+      - button "occasionally"
+      - button "six"
+      - button "later."
+      - button "Visibility"
+      - button "moderate,"
+      - button "occasionally"
+      - button "poor"
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-      - button "lie"
-      - button "buried"
-      - button "many"
-      - button "things"
-
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,"
+      - button "approximately"
+      - button "1650"
+      - button "to"
+      - button "
 ```
 
-## State 56  (reached by: step 74: cat,)
+## State 56  (reached by: step 67: four)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1874,86 +1857,83 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 4 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers"
-      - button "to"
-      - button "Mouse,"
-      - button "does"
-      - button "not"
-      - button "come"
-      - button "when"
-      - button "called."
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or"
+      - button "five,"
+      - button "occasionally"
+      - button "six"
+      - button "later."
+      - button "Visibility"
+      - button "moderate,"
+      - button "occasionally"
+      - button "poor"
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-      - button "lie"
-      - button "buried"
-      - button "many"
-      - button
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,"
+      - button "approximately"
+      - button "1650"
+      - button "to"
+      
 ```
 
-## State 57  (reached by: step 75: answers)
+## State 57  (reached by: step 68: or)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1963,86 +1943,82 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 5 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to"
-      - button "Mouse,"
-      - button "does"
-      - button "not"
-      - button "come"
-      - button "when"
-      - button "called."
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five,"
+      - button "occasionally"
+      - button "six"
+      - button "later."
+      - button "Visibility"
+      - button "moderate,"
+      - button "occasionally"
+      - button "poor"
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-      - button "lie"
-      - button "buried"
-      - button "many"
-    
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,"
+      - button "approximately"
+      - button "1650"
+      - button "
 ```
 
-## State 58  (reached by: step 76: to)
+## State 58  (reached by: step 69: five,)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2052,85 +2028,82 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 6 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse,"
-      - button "does"
-      - button "not"
-      - button "come"
-      - button "when"
-      - button "called."
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally"
+      - button "six"
+      - button "later."
+      - button "Visibility"
+      - button "moderate,"
+      - button "occasionally"
+      - button "poor"
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-      - button "lie"
-      - button "buried"
-      - button "
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,"
+      - button "approximately"
+      - button "1650"
+      
 ```
 
-## State 59  (reached by: step 77: Mouse,)
+## State 59  (reached by: step 70: occasionally)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2140,85 +2113,81 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 7 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does"
-      - button "not"
-      - button "come"
-      - button "when"
-      - button "called."
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six"
+      - button "later."
+      - button "Visibility"
+      - button "moderate,"
+      - button "occasionally"
+      - button "poor"
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-      - button "lie"
-      - button "buried"
-      
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,"
+      - button "approximately"
+      - button "16
 ```
 
-## State 60  (reached by: step 78: does)
+## State 60  (reached by: step 71: six)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2228,84 +2197,81 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 8 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not"
-      - button "come"
-      - button "when"
-      - button "called."
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later."
+      - button "Visibility"
+      - button "moderate,"
+      - button "occasionally"
+      - button "poor"
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-      - button "lie"
-      - button "buri
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,"
+      - button "approximately"
+      - 
 ```
 
-## State 61  (reached by: step 79: not)
+## State 61  (reached by: step 72: later.)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2315,84 +2281,80 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 9 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come"
-      - button "when"
-      - button "called."
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility"
+      - button "moderate,"
+      - button "occasionally"
+      - button "poor"
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-      - button "lie"
-      - bu
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,"
+      - button "approximately
 ```
 
-## State 62  (reached by: step 80: come)
+## State 62  (reached by: step 73: Visibility)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2402,83 +2364,80 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 10 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when"
-      - button "called."
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate,"
+      - button "occasionally"
+      - button "poor"
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-      - button "lie"
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,"
+      - button "ap
 ```
 
-## State 63  (reached by: step 81: when)
+## State 63  (reached by: step 74: moderate,)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2488,83 +2447,80 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 11 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called."
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor"
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-      - bu
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,"
+      - 
 ```
 
-## State 64  (reached by: step 82: called.)
+## State 64  (reached by: step 75: poor)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2574,83 +2530,79 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 12 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last"
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button "Herein"
-
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - button "well,
 ```
 
-## State 65  (reached by: step 83: Last)
+## State 65  (reached by: step 76: in)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2660,82 +2612,79 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 13 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen"
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-      - button
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+      - but
 ```
 
-## State 66  (reached by: step 84: seen)
+## State 66  (reached by: step 77: the)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2745,82 +2694,79 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 14 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near"
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
+      - button "the" [pressed]
+      - button "north."
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
     - paragraph:
-    
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - button "a"
+ 
 ```
 
-## State 67  (reached by: step 85: near)
+## State 67  (reached by: step 78: north.)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2830,81 +2776,78 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 15 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
+      - button "the" [pressed]
+      - button "north." [pressed]
+      - button "Rain"
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
       - button "the"
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
-    - parag
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+      - bu
 ```
 
-## State 68  (reached by: step 86: the)
+## State 68  (reached by: step 79: Rain)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2914,81 +2857,78 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 16 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments."
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [level=3]
- 
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at"
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - button "of"
+
 ```
 
-## State 69  (reached by: step 87: allotments.)
+## State 69  (reached by: step 80: at)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2998,80 +2938,77 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 17 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM"
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Bois, 1903" [
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times,"
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+      - bu
 ```
 
-## State 70  (reached by: step 88: ROOM)
+## State 70  (reached by: step 81: times,)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3081,80 +3018,77 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 18 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE,"
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E. B. Du Boi
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy"
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - button "fill"
+
 ```
 
-## State 71  (reached by: step 89: AVAILABLE,)
+## State 71  (reached by: step 82: heavy)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3164,80 +3098,76 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 19 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet"
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black Folk W. E.
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places,"
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+      - butt
 ```
 
-## State 72  (reached by: step 90: quiet)
+## State 72  (reached by: step 83: places,)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3247,80 +3177,76 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 20 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house,"
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls of Black 
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing"
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - button "the"
+  
 ```
 
-## State 73  (reached by: step 91: house,)
+## State 73  (reached by: step 84: clearing)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3330,80 +3256,75 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 21 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no"
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2 The Souls
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from"
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+      - butto
 ```
 
-## State 74  (reached by: step 92: no)
+## State 74  (reached by: step 85: from)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3413,80 +3334,75 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 22 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers,"
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - heading "2
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west"
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - button "in"
+   
 ```
 
-## State 75  (reached by: step 93: smokers,)
+## State 75  (reached by: step 86: west)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3496,80 +3412,74 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 23 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must"
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycle."
-    - 
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by"
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+      - butto
 ```
 
-## State 76  (reached by: step 94: must)
+## State 76  (reached by: step 87: by)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3579,79 +3489,74 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 24 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like"
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - button "bicycl
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning."
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "Found"
+   
 ```
 
-## State 77  (reached by: step 95: like)
+## State 77  (reached by: step 88: morning.)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3661,79 +3566,73 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 25 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs."
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-      - butt
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea"
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      - button "
 ```
 
-## State 78  (reached by: step 96: dogs.)
+## State 78  (reached by: step 89: Sea)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3743,79 +3642,73 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 26 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO"
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button "this"
-  
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state"
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repair."
+      
 ```
 
-## State 79  (reached by: step 97: PIANO)
+## State 79  (reached by: step 90: state)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3825,78 +3718,72 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 27 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE"
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-      - button
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight,"
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - button "repai
 ```
 
-## State 80  (reached by: step 98: FREE)
+## State 80  (reached by: step 91: slight,)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3906,78 +3793,72 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 28 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO"
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "seen"
-    
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate."
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+      - but
 ```
 
-## State 81  (reached by: step 99: TO)
+## State 81  (reached by: step 92: moderate.)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -3987,77 +3868,72 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 29 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY"
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      - button "
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A"
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - button "a"
+ 
 ```
 
-## State 82  (reached by: step 100: ANY)
+## State 82  (reached by: step 93: A)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4067,77 +3943,71 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 30 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME"
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "you"
-      
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening"
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+      - bu
 ```
 
-## State 83  (reached by: step 101: HOME)
+## State 83  (reached by: step 94: weakening)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4147,76 +4017,71 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 31 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT"
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      - button "y
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front"
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - button "of"
+
 ```
 
-## State 84  (reached by: step 102: THAT)
+## State 84  (reached by: step 95: front)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4226,76 +4091,70 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 32 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL"
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Have"
-      -
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will"
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+      - bu
 ```
 
-## State 85  (reached by: step 103: WILL)
+## State 85  (reached by: step 96: will)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4305,75 +4164,70 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 33 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE"
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - button "Hav
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross"
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button "traces"
+
 ```
 
-## State 86  (reached by: step 104: TAKE)
+## State 86  (reached by: step 97: cross)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4383,75 +4237,69 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 34 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT,"
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
-      - b
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area"
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+      - button
 ```
 
-## State 87  (reached by: step 105: IT,)
+## State 87  (reached by: step 98: area)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4461,74 +4309,69 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 35 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you"
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - button "free."
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight."
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "with"
+    
 ```
 
-## State 88  (reached by: step 106: you)
+## State 88  (reached by: step 99: overnight.)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4538,74 +4381,68 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 36 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move"
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-      - butt
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further"
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      - button "
 ```
 
-## State 89  (reached by: step 107: move)
+## State 89  (reached by: step 100: Further)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4615,74 +4452,68 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 37 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it."
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - button "one"
-  
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:"
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenware,"
+      
 ```
 
-## State 90  (reached by: step 108: it.)
+## State 90  (reached by: step 101: outlook:)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4692,73 +4523,67 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 38 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it." [pressed]
-      - button "Bereavement"
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-      - butto
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little"
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "earthenwar
 ```
 
-## State 91  (reached by: step 109: Bereavement)
+## State 91  (reached by: step 102: little)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4768,73 +4593,67 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 39 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it." [pressed]
-      - button "Bereavement" [pressed]
-      - button "group"
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "first"
-   
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change"
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      - button "
 ```
 
-## State 92  (reached by: step 110: group)
+## State 92  (reached by: step 103: change)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4844,72 +4663,67 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 40 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it." [pressed]
-      - button "Bereavement" [pressed]
-      - button "group" [pressed]
-      - button "meets"
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      - button "
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected."
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bowl,"
+      
 ```
 
-## State 93  (reached by: step 111: meets)
+## State 93  (reached by: step 104: expected.)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4919,72 +4733,66 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 41 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it." [pressed]
-      - button "Bereavement" [pressed]
-      - button "group" [pressed]
-      - button "meets" [pressed]
-      - button "Thursdays,"
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "ages,"
-      
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
 ```
 
-## State 94  (reached by: step 112: Thursdays,)
+## State 94  (reached by: step 105: Bowl,)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -4994,71 +4802,66 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 42 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it." [pressed]
-      - button "Bereavement" [pressed]
-      - button "group" [pressed]
-      - button "meets" [pressed]
-      - button "Thursdays," [pressed]
-      - button "tea"
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - button "age
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
 ```
 
-## State 95  (reached by: step 113: tea)
+## State 95  (reached by: step 106: earthenware,)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -5068,71 +4871,66 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 43 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it." [pressed]
-      - button "Bereavement" [pressed]
-      - button "group" [pressed]
-      - button "meets" [pressed]
-      - button "Thursdays," [pressed]
-      - button "tea" [pressed]
-      - button "provided,"
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
-      - b
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
 ```
 
-## State 96  (reached by: step 114: provided,)
+## State 96  (reached by: step 107: with)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -5142,70 +4940,66 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 44 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it." [pressed]
-      - button "Bereavement" [pressed]
-      - button "group" [pressed]
-      - button "meets" [pressed]
-      - button "Thursdays," [pressed]
-      - button "tea" [pressed]
-      - button "provided," [pressed]
-      - button "no"
-      - button "need"
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - button "all"
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
 ```
 
-## State 97  (reached by: step 115: need)
+## State 97  (reached by: step 108: traces)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -5215,70 +5009,66 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 45 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it." [pressed]
-      - button "Bereavement" [pressed]
-      - button "group" [pressed]
-      - button "meets" [pressed]
-      - button "Thursdays," [pressed]
-      - button "tea" [pressed]
-      - button "provided," [pressed]
-      - button "no"
-      - button "need" [pressed]
-      - button "to"
-      - button "book."
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-      - bu
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
 ```
 
-## State 98  (reached by: step 116: book.)
+## State 98  (reached by: step 109: of)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -5288,70 +5078,66 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 46 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it." [pressed]
-      - button "Bereavement" [pressed]
-      - button "group" [pressed]
-      - button "meets" [pressed]
-      - button "Thursdays," [pressed]
-      - button "tea" [pressed]
-      - button "provided," [pressed]
-      - button "no"
-      - button "need" [pressed]
-      - button "to"
-      - button "book." [pressed]
-      - button "Guitar"
-      - button "lessons,"
-      - button "patient"
-      - button "teacher,"
-
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
 ```
 
-## State 99  (reached by: step 117: Guitar)
+## State 99  (reached by: step 110: a)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -5361,69 +5147,66 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 47 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it." [pressed]
-      - button "Bereavement" [pressed]
-      - button "group" [pressed]
-      - button "meets" [pressed]
-      - button "Thursdays," [pressed]
-      - button "tea" [pressed]
-      - button "provided," [pressed]
-      - button "no"
-      - button "need" [pressed]
-      - button "to"
-      - button "book." [pressed]
-      - button "Guitar" [pressed]
-      - button "lessons,"
-      - button "patient"
-      - button "
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
 ```
 
-## State 100  (reached by: step 118: lessons,)
+## State 100  (reached by: step 111: repair.)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -5433,69 +5216,66 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 48 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it." [pressed]
-      - button "Bereavement" [pressed]
-      - button "group" [pressed]
-      - button "meets" [pressed]
-      - button "Thursdays," [pressed]
-      - button "tea" [pressed]
-      - button "provided," [pressed]
-      - button "no"
-      - button "need" [pressed]
-      - button "to"
-      - button "book." [pressed]
-      - button "Guitar" [pressed]
-      - button "lessons," [pressed]
-      - button "patient"
-      
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
 ```
 
-## State 101  (reached by: step 119: patient)
+## State 101  (reached by: step 112: Found)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -5505,189 +5285,670 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
 - main:
   - region "The light table":
     - heading "Find the poem" [level=2]
     - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
     - text: 49 words kept
-    - heading "1 Corkboard, Community Centre Entrance written for this game, in the register of pinned notices" [level=3]
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
     - paragraph:
-      - button "LOST." [pressed]
-      - button "Small" [pressed]
-      - button "grey" [pressed]
-      - button "cat," [pressed]
-      - button "answers" [pressed]
-      - button "to" [pressed]
-      - button "Mouse," [pressed]
-      - button "does" [pressed]
-      - button "not" [pressed]
-      - button "come" [pressed]
-      - button "when" [pressed]
-      - button "called." [pressed]
-      - button "Last" [pressed]
-      - button "seen" [pressed]
-      - button "near" [pressed]
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
       - button "the" [pressed]
-      - button "allotments." [pressed]
-      - button "ROOM" [pressed]
-      - button "AVAILABLE," [pressed]
-      - button "quiet" [pressed]
-      - button "house," [pressed]
-      - button "no" [pressed]
-      - button "smokers," [pressed]
-      - button "must" [pressed]
-      - button "like" [pressed]
-      - button "dogs." [pressed]
-      - button "PIANO" [pressed]
-      - button "FREE" [pressed]
-      - button "TO" [pressed]
-      - button "ANY" [pressed]
-      - button "HOME" [pressed]
-      - button "THAT" [pressed]
-      - button "WILL" [pressed]
-      - button "TAKE" [pressed]
-      - button "IT," [pressed]
-      - button "you" [pressed]
-      - button "move" [pressed]
-      - button "it." [pressed]
-      - button "Bereavement" [pressed]
-      - button "group" [pressed]
-      - button "meets" [pressed]
-      - button "Thursdays," [pressed]
-      - button "tea" [pressed]
-      - button "provided," [pressed]
-      - button "no"
-      - button "need" [pressed]
-      - button "to"
-      - button "book." [pressed]
-      - button "Guitar" [pressed]
-      - button "lessons," [pressed]
-      - button "patient" [press
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
+```
+
+## State 102  (reached by: step 113: fill)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 50 words kept
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
+    - paragraph:
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
+      - button "the" [pressed]
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
+```
+
+## State 103  (reached by: step 114: well,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 51 words kept
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
+    - paragraph:
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
+      - button "the" [pressed]
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
+```
+
+## State 104  (reached by: step 115: approximately)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 52 words kept
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
+    - paragraph:
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
+      - button "the" [pressed]
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
+```
+
+## State 105  (reached by: step 116: 1650)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 53 words kept
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
+    - paragraph:
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
+      - button "the" [pressed]
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
+```
+
+## State 106  (reached by: step 117: to)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 54 words kept
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
+    - paragraph:
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
+      - button "the" [pressed]
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
+```
+
+## State 107  (reached by: step 118: 1700.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 55 words kept
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
+    - paragraph:
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
+      - button "the" [pressed]
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
+```
+
+## State 108  (reached by: step 119: The)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Letter to a Landlord, Second Notice"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 56 words kept
+    - heading "1 Coastal Weather Bulletin written for this game, in the register of a marine forecast" [level=3]
+    - paragraph:
+      - button "Winds" [pressed]
+      - button "becoming" [pressed]
+      - button "southerly" [pressed]
+      - button "four" [pressed]
+      - button "or" [pressed]
+      - button "five," [pressed]
+      - button "occasionally" [pressed]
+      - button "six" [pressed]
+      - button "later." [pressed]
+      - button "Visibility" [pressed]
+      - button "moderate," [pressed]
+      - button "occasionally"
+      - button "poor" [pressed]
+      - button "in" [pressed]
+      - button "the" [pressed]
+      - button "north." [pressed]
+      - button "Rain" [pressed]
+      - button "at" [pressed]
+      - button "times," [pressed]
+      - button "heavy" [pressed]
+      - button "in"
+      - button "places," [pressed]
+      - button "clearing" [pressed]
+      - button "from" [pressed]
+      - button "the"
+      - button "west" [pressed]
+      - button "by" [pressed]
+      - button "morning." [pressed]
+      - button "Sea" [pressed]
+      - button "state" [pressed]
+      - button "slight," [pressed]
+      - button "becoming"
+      - button "moderate." [pressed]
+      - button "A" [pressed]
+      - button "weakening" [pressed]
+      - button "front" [pressed]
+      - button "will" [pressed]
+      - button "cross" [pressed]
+      - button "the"
+      - button "area" [pressed]
+      - button "overnight." [pressed]
+      - button "Further" [pressed]
+      - button "outlook:" [pressed]
+      - button "little" [pressed]
+      - button "change" [pressed]
+      - button "expected." [pressed]
+    - heading "2 Museum Label, Case 4 written for this game, in the register of a museum wall label" [level=3]
+    - paragraph:
+      - button "Bow
 ```
 
 ## Steps: what you pressed, what you heard
 
 - step 0: pressed "Open the shelf" -> state 1. Heard: no sound. Announced: nothing announced
-- step 1: pressed "Deal me three" -> state 2. Heard: no sound. Announced: Dealt three: Notice, Deaths Column, The Souls of Black Folk, Blog Post, Untitled, Posted at 2:14am
+- step 1: pressed "Deal me three" -> state 2. Heard: no sound. Announced: Dealt three: Ask the Column: Worried in the Suburbs, Abstract: Sleep Duration and Recall in Adults, Letter to a Landlord, Second Notice
 - step 2: pressed "PDResearch On the Origin of Species Charles Darwin · 1859 A " -> state 2. Heard: no sound. Announced: Three sources is the limit. Put one back first.
-- step 3: pressed "2 PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cu" -> state 3. Heard: no sound. Announced: Put back: The Souls of Black Folk
-- step 4: pressed "PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutt" -> state 4. Heard: no sound. Announced: Chosen 3: The Souls of Black Folk
-- step 5: pressed "3 PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cu" -> state 3. Heard: no sound. Announced: Put back: The Souls of Black Folk
-- step 6: pressed "PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word" -> state 5. Heard: no sound. Announced: Chosen 3: The Gettysburg Address
-- step 7: pressed "3 PDOratory The Gettysburg Address Abraham Lincoln · 1863 Wo" -> state 6. Heard: no sound. Announced: Put back: The Gettysburg Address
-- step 8: pressed "STUDIOLetter Letter Home, Third Week written for this game ·" -> state 7. Heard: no sound. Announced: Chosen 3: Letter Home, Third Week
-- step 9: pressed "3 STUDIOLetter Letter Home, Third Week written for this game" -> state 6. Heard: no sound. Announced: Put back: Letter Home, Third Week
-- step 10: pressed "STUDIOLetter Letter to a Landlord, Second Notice written for" -> state 8. Heard: no sound. Announced: Chosen 3: Letter to a Landlord, Second Notice
-- step 11: pressed "3 STUDIOLetter Letter to a Landlord, Second Notice written f" -> state 9. Heard: no sound. Announced: Put back: Letter to a Landlord, Second Notice
-- step 12: pressed "STUDIOAdvice column Ask the Column: Worried in the Suburbs w" -> state 10. Heard: no sound. Announced: Chosen 3: Ask the Column: Worried in the Suburbs
-- step 13: pressed "3 STUDIOAdvice column Ask the Column: Worried in the Suburbs" -> state 9. Heard: no sound. Announced: Put back: Ask the Column: Worried in the Suburbs
-- step 14: pressed "Skip to the game" -> state 3. Heard: no sound. Announced: nothing announced
-- step 15: pressed "2 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f" -> state 11. Heard: no sound. Announced: Put back: Blog Post, Untitled, Posted at 2:14am
-- step 16: pressed "STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for" -> state 12. Heard: no sound. Announced: Chosen 2: Blog Post, Untitled, Posted at 2:14am
-- step 17: pressed "STUDIOResearch Abstract: Sleep Duration and Recall in Adults" -> state 13. Heard: no sound. Announced: Chosen 3: Abstract: Sleep Duration and Recall in Adults
-- step 18: pressed "3 STUDIOResearch Abstract: Sleep Duration and Recall in Adul" -> state 14. Heard: no sound. Announced: Put back: Abstract: Sleep Duration and Recall in Adults
-- step 19: pressed "STUDIOWorkshop comment End Comment on a Draft written for th" -> state 15. Heard: no sound. Announced: Chosen 3: End Comment on a Draft
-- step 20: pressed "3 STUDIOWorkshop comment End Comment on a Draft written for " -> state 16. Heard: no sound. Announced: Put back: End Comment on a Draft
-- step 21: pressed "STUDIOFound material Corkboard, Community Centre Entrance wr" -> state 17. Heard: no sound. Announced: Chosen 3: Corkboard, Community Centre Entrance
-- step 22: pressed "3 STUDIOFound material Corkboard, Community Centre Entrance " -> state 16. Heard: no sound. Announced: Put back: Corkboard, Community Centre Entrance
-- step 23: pressed "1 STUDIOObituary Notice, Deaths Column written for this game" -> state 18. Heard: no sound. Announced: Put back: Notice, Deaths Column
-- step 24: pressed "STUDIOObituary Notice, Deaths Column written for this game ·" -> state 19. Heard: no sound. Announced: Chosen 2: Notice, Deaths Column
-- step 25: pressed "2 STUDIOObituary Notice, Deaths Column written for this game" -> state 18. Heard: no sound. Announced: Put back: Notice, Deaths Column
-- step 26: pressed "STUDIORecipe To Keep Fruit Through the Winter written for th" -> state 20. Heard: no sound. Announced: Chosen 2: To Keep Fruit Through the Winter
-- step 27: pressed "2 STUDIORecipe To Keep Fruit Through the Winter written for " -> state 18. Heard: no sound. Announced: Put back: To Keep Fruit Through the Winter
-- step 28: pressed "STUDIOPatent Application for a Device for Retaining Heat wri" -> state 21. Heard: no sound. Announced: Chosen 2: Application for a Device for Retaining Heat
-- step 29: pressed "2 STUDIOPatent Application for a Device for Retaining Heat w" -> state 22. Heard: no sound. Announced: Put back: Application for a Device for Retaining Heat
-- step 30: pressed "STUDIOCatalogue Seed Catalogue, Spring Listing written for t" -> state 23. Heard: no sound. Announced: Chosen 2: Seed Catalogue, Spring Listing
-- step 31: pressed "2 STUDIOCatalogue Seed Catalogue, Spring Listing written for" -> state 22. Heard: no sound. Announced: Put back: Seed Catalogue, Spring Listing
-- step 32: pressed "STUDIOManual Field Repair Manual, Section 7 written for this" -> state 24. Heard: no sound. Announced: Chosen 2: Field Repair Manual, Section 7
-- step 33: pressed "2 STUDIOManual Field Repair Manual, Section 7 written for th" -> state 25. Heard: no sound. Announced: Put back: Field Repair Manual, Section 7
-- step 34: pressed "STUDIOBulletin Coastal Weather Bulletin written for this gam" -> state 26. Heard: no sound. Announced: Chosen 2: Coastal Weather Bulletin
-- step 35: pressed "2 STUDIOBulletin Coastal Weather Bulletin written for this g" -> state 25. Heard: no sound. Announced: Put back: Coastal Weather Bulletin
-- step 36: pressed "STUDIOWall label Museum Label, Case 4 written for this game " -> state 27. Heard: no sound. Announced: Chosen 2: Museum Label, Case 4
-- step 37: pressed "2 STUDIOWall label Museum Label, Case 4 written for this gam" -> state 28. Heard: no sound. Announced: Put back: Museum Label, Case 4
-- step 38: pressed "STUDIOTerms of service Terms of Service, Section 9: Terminat" -> state 29. Heard: no sound. Announced: Chosen 2: Terms of Service, Section 9: Termination
-- step 39: pressed "2 STUDIOTerms of service Terms of Service, Section 9: Termin" -> state 28. Heard: no sound. Announced: Put back: Terms of Service, Section 9: Termination
-- step 40: pressed "1 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f" -> state 30. Heard: no sound. Announced: Put back: Blog Post, Untitled, Posted at 2:14am
-- step 41: pressed "STUDIOAdvice column Ask the Column: Worried in the Suburbs w" -> state 31. Heard: no sound. Announced: Chosen 1: Ask the Column: Worried in the Suburbs
-- step 42: pressed "1 STUDIOAdvice column Ask the Column: Worried in the Suburbs" -> state 30. Heard: no sound. Announced: Put back: Ask the Column: Worried in the Suburbs
-- step 43: pressed "STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for" -> state 32. Heard: no sound. Announced: Chosen 1: Blog Post, Untitled, Posted at 2:14am
-- step 44: pressed "1 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f" -> state 30. Heard: no sound. Announced: Put back: Blog Post, Untitled, Posted at 2:14am
-- step 45: pressed "STUDIOResearch Abstract: Sleep Duration and Recall in Adults" -> state 33. Heard: no sound. Announced: Chosen 1: Abstract: Sleep Duration and Recall in Adults
-- step 46: pressed "1 STUDIOResearch Abstract: Sleep Duration and Recall in Adul" -> state 30. Heard: no sound. Announced: Put back: Abstract: Sleep Duration and Recall in Adults
-- step 47: pressed "STUDIOWorkshop comment End Comment on a Draft written for th" -> state 34. Heard: no sound. Announced: Chosen 1: End Comment on a Draft
-- step 48: pressed "1 STUDIOWorkshop comment End Comment on a Draft written for " -> state 35. Heard: no sound. Announced: Put back: End Comment on a Draft
-- step 49: pressed "STUDIOFound material Corkboard, Community Centre Entrance wr" -> state 36. Heard: no sound. Announced: Chosen 1: Corkboard, Community Centre Entrance
-- step 50: pressed "1 STUDIOFound material Corkboard, Community Centre Entrance " -> state 35. Heard: no sound. Announced: Put back: Corkboard, Community Centre Entrance
-- step 51: pressed "STUDIOObituary Notice, Deaths Column written for this game ·" -> state 37. Heard: no sound. Announced: Chosen 1: Notice, Deaths Column
-- step 52: pressed "1 STUDIOObituary Notice, Deaths Column written for this game" -> state 38. Heard: no sound. Announced: Put back: Notice, Deaths Column
-- step 53: pressed "STUDIORecipe To Keep Fruit Through the Winter written for th" -> state 39. Heard: no sound. Announced: Chosen 1: To Keep Fruit Through the Winter
-- step 54: pressed "1 STUDIORecipe To Keep Fruit Through the Winter written for " -> state 38. Heard: no sound. Announced: Put back: To Keep Fruit Through the Winter
-- step 55: pressed "STUDIOPatent Application for a Device for Retaining Heat wri" -> state 40. Heard: no sound. Announced: Chosen 1: Application for a Device for Retaining Heat
-- step 56: pressed "1 STUDIOPatent Application for a Device for Retaining Heat w" -> state 41. Heard: no sound. Announced: Put back: Application for a Device for Retaining Heat
-- step 57: pressed "STUDIOCatalogue Seed Catalogue, Spring Listing written for t" -> state 42. Heard: no sound. Announced: Chosen 1: Seed Catalogue, Spring Listing
-- step 58: pressed "1 STUDIOCatalogue Seed Catalogue, Spring Listing written for" -> state 41. Heard: no sound. Announced: Put back: Seed Catalogue, Spring Listing
-- step 59: pressed "STUDIOManual Field Repair Manual, Section 7 written for this" -> state 43. Heard: no sound. Announced: Chosen 1: Field Repair Manual, Section 7
-- step 60: pressed "1 STUDIOManual Field Repair Manual, Section 7 written for th" -> state 44. Heard: no sound. Announced: Put back: Field Repair Manual, Section 7
-- step 61: pressed "STUDIOBulletin Coastal Weather Bulletin written for this gam" -> state 45. Heard: no sound. Announced: Chosen 1: Coastal Weather Bulletin
-- step 62: pressed "1 STUDIOBulletin Coastal Weather Bulletin written for this g" -> state 44. Heard: no sound. Announced: Put back: Coastal Weather Bulletin
-- step 63: pressed "STUDIOWall label Museum Label, Case 4 written for this game " -> state 46. Heard: no sound. Announced: Chosen 1: Museum Label, Case 4
-- step 64: pressed "1 STUDIOWall label Museum Label, Case 4 written for this gam" -> state 47. Heard: no sound. Announced: Put back: Museum Label, Case 4
-- step 65: pressed "STUDIOTerms of service Terms of Service, Section 9: Terminat" -> state 48. Heard: no sound. Announced: Chosen 1: Terms of Service, Section 9: Termination
-- step 66: pressed "1 STUDIOTerms of service Terms of Service, Section 9: Termin" -> state 47. Heard: no sound. Announced: Put back: Terms of Service, Section 9: Termination
-- step 67: pressed "Deal me three" -> state 49. Heard: no sound. Announced: Dealt three: Letter to a Landlord, Second Notice, Corkboard, Community Centre Entrance, The Souls of Black Folk
-- step 68: pressed "1 STUDIOLetter Letter to a Landlord, Second Notice written f" -> state 50. Heard: no sound. Announced: Put back: Letter to a Landlord, Second Notice
-- step 69: pressed "PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word" -> state 51. Heard: no sound. Announced: Chosen 3: The Gettysburg Address
-- step 70: pressed "Take these three to the table" -> state 52. Heard: no sound. Announced: The poem so far Tap any word to lift it into the poem. Tap it again to end a line there.
-- step 71: pressed "LOST." -> state 53. Heard: no sound. Announced: The poem so far LOST.
-- step 72: pressed "Small" -> state 54. Heard: no sound. Announced: The poem so far LOST. Small
-- step 73: pressed "grey" -> state 55. Heard: no sound. Announced: The poem so far LOST. Small grey
-- step 74: pressed "cat," -> state 56. Heard: no sound. Announced: The poem so far LOST. Small grey cat,
-- step 75: pressed "answers" -> state 57. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers
-- step 76: pressed "to" -> state 58. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to
-- step 77: pressed "Mouse," -> state 59. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse,
-- step 78: pressed "does" -> state 60. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does
-- step 79: pressed "not" -> state 61. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not
-- step 80: pressed "come" -> state 62. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come
-- step 81: pressed "when" -> state 63. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when
-- step 82: pressed "called." -> state 64. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called.
-- step 83: pressed "Last" -> state 65. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last
-- step 84: pressed "seen" -> state 66. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen
-- step 85: pressed "near" -> state 67. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near
-- step 86: pressed "the" -> state 68. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the
-- step 87: pressed "allotments." -> state 69. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments.
-- step 88: pressed "ROOM" -> state 70. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM
-- step 89: pressed "AVAILABLE," -> state 71. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE,
-- step 90: pressed "quiet" -> state 72. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet
-- step 91: pressed "house," -> state 73. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house,
-- step 92: pressed "no" -> state 74. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house, no
-- step 93: pressed "smokers," -> state 75. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house, no smokers,
-- step 94: pressed "must" -> state 76. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house, no smokers, must
-- step 95: pressed "like" -> state 77. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house, no smokers, must like
-- step 96: pressed "dogs." -> state 78. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house, no smokers, must like dogs.
-- step 97: pressed "PIANO" -> state 79. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house, no smokers, must like dogs. PIANO
-- step 98: pressed "FREE" -> state 80. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house, no smokers, must like dogs. PIANO FREE
-- step 99: pressed "TO" -> state 81. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house, no smokers, must like dogs. PIANO FREE TO
-- step 100: pressed "ANY" -> state 82. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house, no smokers, must like dogs. PIANO FREE TO ANY
-- step 101: pressed "HOME" -> state 83. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house, no smokers, must like dogs. PIANO FREE TO ANY HOME
-- step 102: pressed "THAT" -> state 84. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house, no smokers, must like dogs. PIANO FREE TO ANY HOME THAT
-- step 103: pressed "WILL" -> state 85. Heard: no sound. Announced: The poem so far LOST. Small grey cat, answers to Mouse, does not come when called. Last seen near the allotments. ROOM AVAILABLE, quiet house, no smokers, must like dogs. PIANO FREE TO ANY HOME THAT W
-- step 104: pressed "TAKE" -> state 86. Heard: no sound. Announced: nothing announced
-- step 105: pressed "IT," -> state 87. Heard: no sound. Announced: nothing announced
-- step 106: pressed "you" -> state 88. Heard: no sound. Announced: nothing announced
-- step 107: pressed "move" -> state 89. Heard: no sound. Announced: nothing announced
-- step 108: pressed "it." -> state 90. Heard: no sound. Announced: nothing announced
-- step 109: pressed "Bereavement" -> state 91. Heard: no sound. Announced: nothing announced
-- step 110: pressed "group" -> state 92. Heard: no sound. Announced: nothing announced
-- step 111: pressed "meets" -> state 93. Heard: no sound. Announced: nothing announced
-- step 112: pressed "Thursdays," -> state 94. Heard: no sound. Announced: nothing announced
-- step 113: pressed "tea" -> state 95. Heard: no sound. Announced: nothing announced
-- step 114: pressed "provided," -> state 96. Heard: no sound. Announced: nothing announced
-- step 115: pressed "need" -> state 97. Heard: no sound. Announced: nothing announced
-- step 116: pressed "book." -> state 98. Heard: no sound. Announced: nothing announced
-- step 117: pressed "Guitar" -> state 99. Heard: no sound. Announced: nothing announced
-- step 118: pressed "lessons," -> state 100. Heard: no sound. Announced: nothing announced
-- step 119: pressed "patient" -> state 101. Heard: no sound. Announced: nothing announced
+- step 3: pressed "PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutt" -> state 2. Heard: no sound. Announced: nothing announced
+- step 4: pressed "Skip to the game" -> state 2. Heard: no sound. Announced: nothing announced
+- step 5: pressed "PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word" -> state 3. Heard: no sound. Announced: nothing announced
+- step 6: pressed "STUDIOLetter Letter Home, Third Week written for this game ·" -> state 3. Heard: no sound. Announced: nothing announced
+- step 7: pressed "3 STUDIOLetter Letter to a Landlord, Second Notice written f" -> state 4. Heard: no sound. Announced: Put back: Letter to a Landlord, Second Notice
+- step 8: pressed "STUDIOLetter Letter to a Landlord, Second Notice written for" -> state 5. Heard: no sound. Announced: Chosen 3: Letter to a Landlord, Second Notice
+- step 9: pressed "1 STUDIOAdvice column Ask the Column: Worried in the Suburbs" -> state 6. Heard: no sound. Announced: Put back: Ask the Column: Worried in the Suburbs
+- step 10: pressed "2 STUDIOLetter Letter to a Landlord, Second Notice written f" -> state 7. Heard: no sound. Announced: Put back: Letter to a Landlord, Second Notice
+- step 11: pressed "STUDIOAdvice column Ask the Column: Worried in the Suburbs w" -> state 8. Heard: no sound. Announced: Chosen 2: Ask the Column: Worried in the Suburbs
+- step 12: pressed "2 STUDIOAdvice column Ask the Column: Worried in the Suburbs" -> state 7. Heard: no sound. Announced: Put back: Ask the Column: Worried in the Suburbs
+- step 13: pressed "STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for" -> state 9. Heard: no sound. Announced: Chosen 2: Blog Post, Untitled, Posted at 2:14am
+- step 14: pressed "2 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f" -> state 10. Heard: no sound. Announced: Put back: Blog Post, Untitled, Posted at 2:14am
+- step 15: pressed "1 STUDIOResearch Abstract: Sleep Duration and Recall in Adul" -> state 11. Heard: no sound. Announced: Put back: Abstract: Sleep Duration and Recall in Adults
+- step 16: pressed "STUDIOResearch Abstract: Sleep Duration and Recall in Adults" -> state 12. Heard: no sound. Announced: Chosen 1: Abstract: Sleep Duration and Recall in Adults
+- step 17: pressed "STUDIOWorkshop comment End Comment on a Draft written for th" -> state 13. Heard: no sound. Announced: Chosen 2: End Comment on a Draft
+- step 18: pressed "2 STUDIOWorkshop comment End Comment on a Draft written for " -> state 14. Heard: no sound. Announced: Put back: End Comment on a Draft
+- step 19: pressed "STUDIOFound material Corkboard, Community Centre Entrance wr" -> state 15. Heard: no sound. Announced: Chosen 2: Corkboard, Community Centre Entrance
+- step 20: pressed "2 STUDIOFound material Corkboard, Community Centre Entrance " -> state 16. Heard: no sound. Announced: Put back: Corkboard, Community Centre Entrance
+- step 21: pressed "STUDIOObituary Notice, Deaths Column written for this game ·" -> state 17. Heard: no sound. Announced: Chosen 2: Notice, Deaths Column
+- step 22: pressed "2 STUDIOObituary Notice, Deaths Column written for this game" -> state 18. Heard: no sound. Announced: Put back: Notice, Deaths Column
+- step 23: pressed "STUDIORecipe To Keep Fruit Through the Winter written for th" -> state 19. Heard: no sound. Announced: Chosen 2: To Keep Fruit Through the Winter
+- step 24: pressed "2 STUDIORecipe To Keep Fruit Through the Winter written for " -> state 20. Heard: no sound. Announced: Put back: To Keep Fruit Through the Winter
+- step 25: pressed "STUDIOPatent Application for a Device for Retaining Heat wri" -> state 21. Heard: no sound. Announced: Chosen 2: Application for a Device for Retaining Heat
+- step 26: pressed "2 STUDIOPatent Application for a Device for Retaining Heat w" -> state 22. Heard: no sound. Announced: Put back: Application for a Device for Retaining Heat
+- step 27: pressed "STUDIOCatalogue Seed Catalogue, Spring Listing written for t" -> state 23. Heard: no sound. Announced: Chosen 2: Seed Catalogue, Spring Listing
+- step 28: pressed "2 STUDIOCatalogue Seed Catalogue, Spring Listing written for" -> state 22. Heard: no sound. Announced: Put back: Seed Catalogue, Spring Listing
+- step 29: pressed "STUDIOManual Field Repair Manual, Section 7 written for this" -> state 24. Heard: no sound. Announced: Chosen 2: Field Repair Manual, Section 7
+- step 30: pressed "2 STUDIOManual Field Repair Manual, Section 7 written for th" -> state 25. Heard: no sound. Announced: Put back: Field Repair Manual, Section 7
+- step 31: pressed "STUDIOBulletin Coastal Weather Bulletin written for this gam" -> state 26. Heard: no sound. Announced: Chosen 2: Coastal Weather Bulletin
+- step 32: pressed "2 STUDIOBulletin Coastal Weather Bulletin written for this g" -> state 25. Heard: no sound. Announced: Put back: Coastal Weather Bulletin
+- step 33: pressed "STUDIOWall label Museum Label, Case 4 written for this game " -> state 27. Heard: no sound. Announced: Chosen 2: Museum Label, Case 4
+- step 34: pressed "2 STUDIOWall label Museum Label, Case 4 written for this gam" -> state 28. Heard: no sound. Announced: Put back: Museum Label, Case 4
+- step 35: pressed "STUDIOTerms of service Terms of Service, Section 9: Terminat" -> state 29. Heard: no sound. Announced: Chosen 2: Terms of Service, Section 9: Termination
+- step 36: pressed "2 STUDIOTerms of service Terms of Service, Section 9: Termin" -> state 30. Heard: no sound. Announced: Put back: Terms of Service, Section 9: Termination
+- step 37: pressed "STUDIOManual Field Repair Manual, Section 7 written for this" -> state 31. Heard: no sound. Announced: Chosen 2: Field Repair Manual, Section 7
+- step 38: pressed "STUDIOPatent Application for a Device for Retaining Heat wri" -> state 32. Heard: no sound. Announced: Chosen 3: Application for a Device for Retaining Heat
+- step 39: pressed "3 STUDIOPatent Application for a Device for Retaining Heat w" -> state 33. Heard: no sound. Announced: Put back: Application for a Device for Retaining Heat
+- step 40: pressed "STUDIOObituary Notice, Deaths Column written for this game ·" -> state 34. Heard: no sound. Announced: Chosen 3: Notice, Deaths Column
+- step 41: pressed "3 STUDIOObituary Notice, Deaths Column written for this game" -> state 35. Heard: no sound. Announced: Put back: Notice, Deaths Column
+- step 42: pressed "STUDIOWorkshop comment End Comment on a Draft written for th" -> state 36. Heard: no sound. Announced: Chosen 3: End Comment on a Draft
+- step 43: pressed "3 STUDIOWorkshop comment End Comment on a Draft written for " -> state 37. Heard: no sound. Announced: Put back: End Comment on a Draft
+- step 44: pressed "STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for" -> state 38. Heard: no sound. Announced: Chosen 3: Blog Post, Untitled, Posted at 2:14am
+- step 45: pressed "3 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f" -> state 39. Heard: no sound. Announced: Put back: Blog Post, Untitled, Posted at 2:14am
+- step 46: pressed "STUDIOAdvice column Ask the Column: Worried in the Suburbs w" -> state 40. Heard: no sound. Announced: Chosen 3: Ask the Column: Worried in the Suburbs
+- step 47: pressed "3 STUDIOAdvice column Ask the Column: Worried in the Suburbs" -> state 39. Heard: no sound. Announced: Put back: Ask the Column: Worried in the Suburbs
+- step 48: pressed "1 STUDIOResearch Abstract: Sleep Duration and Recall in Adul" -> state 41. Heard: no sound. Announced: Put back: Abstract: Sleep Duration and Recall in Adults
+- step 49: pressed "1 STUDIOManual Field Repair Manual, Section 7 written for th" -> state 42. Heard: no sound. Announced: Put back: Field Repair Manual, Section 7
+- step 50: pressed "STUDIOCatalogue Seed Catalogue, Spring Listing written for t" -> state 43. Heard: no sound. Announced: Chosen 1: Seed Catalogue, Spring Listing
+- step 51: pressed "1 STUDIOCatalogue Seed Catalogue, Spring Listing written for" -> state 42. Heard: no sound. Announced: Put back: Seed Catalogue, Spring Listing
+- step 52: pressed "STUDIOBulletin Coastal Weather Bulletin written for this gam" -> state 44. Heard: no sound. Announced: Chosen 1: Coastal Weather Bulletin
+- step 53: pressed "1 STUDIOBulletin Coastal Weather Bulletin written for this g" -> state 42. Heard: no sound. Announced: Put back: Coastal Weather Bulletin
+- step 54: pressed "STUDIOWall label Museum Label, Case 4 written for this game " -> state 45. Heard: no sound. Announced: Chosen 1: Museum Label, Case 4
+- step 55: pressed "1 STUDIOWall label Museum Label, Case 4 written for this gam" -> state 46. Heard: no sound. Announced: Put back: Museum Label, Case 4
+- step 56: pressed "STUDIOTerms of service Terms of Service, Section 9: Terminat" -> state 47. Heard: no sound. Announced: Chosen 1: Terms of Service, Section 9: Termination
+- step 57: pressed "1 STUDIOTerms of service Terms of Service, Section 9: Termin" -> state 46. Heard: no sound. Announced: Put back: Terms of Service, Section 9: Termination
+- step 58: pressed "Deal me three" -> state 48. Heard: no sound. Announced: Dealt three: The Souls of Black Folk, Coastal Weather Bulletin, Museum Label, Case 4
+- step 59: pressed "1 PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cu" -> state 49. Heard: no sound. Announced: Put back: The Souls of Black Folk
+- step 60: pressed "PDResearch On the Origin of Species Charles Darwin · 1859 A " -> state 50. Heard: no sound. Announced: Chosen 3: On the Origin of Species
+- step 61: pressed "3 PDResearch On the Origin of Species Charles Darwin · 1859 " -> state 49. Heard: no sound. Announced: Put back: On the Origin of Species
+- step 62: pressed "STUDIOLetter Letter to a Landlord, Second Notice written for" -> state 51. Heard: no sound. Announced: Chosen 3: Letter to a Landlord, Second Notice
+- step 63: pressed "Take these three to the table" -> state 52. Heard: no sound. Announced: The poem so far Tap any word to lift it into the poem. Tap it again to end a line there.
+- step 64: pressed "Winds" -> state 53. Heard: no sound. Announced: The poem so far Winds
+- step 65: pressed "becoming" -> state 54. Heard: no sound. Announced: The poem so far Winds becoming
+- step 66: pressed "southerly" -> state 55. Heard: no sound. Announced: The poem so far Winds becoming southerly
+- step 67: pressed "four" -> state 56. Heard: no sound. Announced: The poem so far Winds becoming southerly four
+- step 68: pressed "or" -> state 57. Heard: no sound. Announced: The poem so far Winds becoming southerly four or
+- step 69: pressed "five," -> state 58. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five,
+- step 70: pressed "occasionally" -> state 59. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally
+- step 71: pressed "six" -> state 60. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six
+- step 72: pressed "later." -> state 61. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later.
+- step 73: pressed "Visibility" -> state 62. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility
+- step 74: pressed "moderate," -> state 63. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate,
+- step 75: pressed "poor" -> state 64. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor
+- step 76: pressed "in" -> state 65. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in
+- step 77: pressed "the" -> state 66. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the
+- step 78: pressed "north." -> state 67. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north.
+- step 79: pressed "Rain" -> state 68. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain
+- step 80: pressed "at" -> state 69. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at
+- step 81: pressed "times," -> state 70. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at times,
+- step 82: pressed "heavy" -> state 71. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at times, heavy
+- step 83: pressed "places," -> state 72. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at times, heavy places,
+- step 84: pressed "clearing" -> state 73. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at times, heavy places, clearing
+- step 85: pressed "from" -> state 74. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at times, heavy places, clearing from
+- step 86: pressed "west" -> state 75. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at times, heavy places, clearing from west
+- step 87: pressed "by" -> state 76. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at times, heavy places, clearing from west by
+- step 88: pressed "morning." -> state 77. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at times, heavy places, clearing from west by morning.
+- step 89: pressed "Sea" -> state 78. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at times, heavy places, clearing from west by morning. Sea
+- step 90: pressed "state" -> state 79. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at times, heavy places, clearing from west by morning. Sea state
+- step 91: pressed "slight," -> state 80. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at times, heavy places, clearing from west by morning. Sea state slight,
+- step 92: pressed "moderate." -> state 81. Heard: no sound. Announced: The poem so far Winds becoming southerly four or five, occasionally six later. Visibility moderate, poor in the north. Rain at times, heavy places, clearing from west by morning. Sea state slight, mod
+- step 93: pressed "A" -> state 82. Heard: no sound. Announced: nothing announced
+- step 94: pressed "weakening" -> state 83. Heard: no sound. Announced: nothing announced
+- step 95: pressed "front" -> state 84. Heard: no sound. Announced: nothing announced
+- step 96: pressed "will" -> state 85. Heard: no sound. Announced: nothing announced
+- step 97: pressed "cross" -> state 86. Heard: no sound. Announced: nothing announced
+- step 98: pressed "area" -> state 87. Heard: no sound. Announced: nothing announced
+- step 99: pressed "overnight." -> state 88. Heard: no sound. Announced: nothing announced
+- step 100: pressed "Further" -> state 89. Heard: no sound. Announced: nothing announced
+- step 101: pressed "outlook:" -> state 90. Heard: no sound. Announced: nothing announced
+- step 102: pressed "little" -> state 91. Heard: no sound. Announced: nothing announced
+- step 103: pressed "change" -> state 92. Heard: no sound. Announced: nothing announced
+- step 104: pressed "expected." -> state 93. Heard: no sound. Announced: nothing announced
+- step 105: pressed "Bowl," -> state 94. Heard: no sound. Announced: nothing announced
+- step 106: pressed "earthenware," -> state 95. Heard: no sound. Announced: nothing announced
+- step 107: pressed "with" -> state 96. Heard: no sound. Announced: nothing announced
+- step 108: pressed "traces" -> state 97. Heard: no sound. Announced: nothing announced
+- step 109: pressed "of" -> state 98. Heard: no sound. Announced: nothing announced
+- step 110: pressed "a" -> state 99. Heard: no sound. Announced: nothing announced
+- step 111: pressed "repair." -> state 100. Heard: no sound. Announced: nothing announced
+- step 112: pressed "Found" -> state 101. Heard: no sound. Announced: nothing announced
+- step 113: pressed "fill" -> state 102. Heard: no sound. Announced: nothing announced
+- step 114: pressed "well," -> state 103. Heard: no sound. Announced: nothing announced
+- step 115: pressed "approximately" -> state 104. Heard: no sound. Announced: nothing announced
+- step 116: pressed "1650" -> state 105. Heard: no sound. Announced: nothing announced
+- step 117: pressed "to" -> state 106. Heard: no sound. Announced: nothing announced
+- step 118: pressed "1700." -> state 107. Heard: no sound. Announced: nothing announced
+- step 119: pressed "The" -> state 108. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./workshop-wall.html
   SENSES CRAWL  workshop-wall.html  md5 eddf0fb3efbbf7dbcbe72ebb2f8da451
     states 2 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -13,7 +15,7 @@
 -- feel
   FEEL PROBE  workshop-wall.html
     taps 7  answered 7  median first answer ~60 ms
-    frames 301  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 289  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./workshop-wall.html

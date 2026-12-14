@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T16:14:50+0000",
+ "crawled": "2026-12-14T17:00:37+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -388,7 +388,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1487,
+   "t_click": 1545,
    "box": [
     280,
     79,
@@ -409,7 +409,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2117,
+   "t_click": 2210,
    "box": [
     101,
     359,
@@ -430,7 +430,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2681,
+   "t_click": 2780,
    "box": [
     14,
     742,
@@ -451,7 +451,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3234,
+   "t_click": 3337,
    "box": [
     108,
     742,
@@ -472,7 +472,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3787,
+   "t_click": 3892,
    "box": [
     304,
     742,
@@ -493,7 +493,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4339,
+   "t_click": 4447,
    "box": [
     101,
     359,
@@ -514,7 +514,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4890,
+   "t_click": 5002,
    "box": [
     14,
     742,
@@ -535,7 +535,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5443,
+   "t_click": 5557,
    "box": [
     108,
     742,
@@ -556,7 +556,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5994,
+   "t_click": 6112,
    "box": [
     304,
     742,
@@ -577,7 +577,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6544,
+   "t_click": 6666,
    "box": [
     101,
     359,
@@ -598,7 +598,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7096,
+   "t_click": 7221,
    "box": [
     14,
     742,
@@ -619,7 +619,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7647,
+   "t_click": 7774,
    "box": [
     108,
     742,
@@ -640,7 +640,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8199,
+   "t_click": 8328,
    "box": [
     304,
     742,
@@ -855,7 +855,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1488.5,
+  "first_gesture_ms": 1547,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — cliche-line.html
 
-build cliche-line.html · md5 7840a83cf0e2ea857a9e258ff94c4b28 · crawled 2026-12-14T16:14:50+0000 · viewport 400x840
+build cliche-line.html · md5 7840a83cf0e2ea857a9e258ff94c4b28 · crawled 2026-12-14T17:00:37+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./play-the-semester.html
   SENSES CRAWL  play-the-semester.html  md5 10bf819fec3781b28362934d9bddf3bc
     states 5 · steps 120 · audio sources 0 · page errors 0 · external requests 0

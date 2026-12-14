@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — ai-resilient-assignment.html
 
-build ai-resilient-assignment.html · md5 854bac4ca23d7103bfd07bf38d3c975a · crawled 2026-12-14T16:14:51+0000 · viewport 400x840
+build ai-resilient-assignment.html · md5 854bac4ca23d7103bfd07bf38d3c975a · crawled 2026-12-14T17:00:35+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

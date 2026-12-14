@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — choose-your-leader-v7.html
 
-build choose-your-leader-v7.html · md5 98c3037f89d83a2e352fd6f0e3c46b77 · crawled 2026-12-14T16:14:56+0000 · viewport 400x840
+build choose-your-leader-v7.html · md5 98c3037f89d83a2e352fd6f0e3c46b77 · crawled 2026-12-14T17:00:20+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

@@ -3,10 +3,10 @@
  "taps": 3,
  "answered": 3,
  "median_first_ms": 60,
- "frames": 189,
+ "frames": 194,
  "p50_ms": 16.7,
  "p95_ms": 16.8,
- "longest_task_ms": 97,
+ "longest_task_ms": 82,
  "halts": [],
  "warns": [],
  "rows": [
@@ -14,7 +14,7 @@
    "control": "span",
    "label": "A",
    "first_ms": 60,
-   "ambient": 0.0001
+   "ambient": 0.0
   },
   {
    "control": "button#undo",

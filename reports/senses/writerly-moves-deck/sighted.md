@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — writerly-moves-deck.html
 
-build writerly-moves-deck.html · md5 5ffa9dcb231218d4be915d69af81613c · crawled 2026-12-14T16:25:22+0000 · viewport 400x840
+build writerly-moves-deck.html · md5 5ffa9dcb231218d4be915d69af81613c · crawled 2026-12-14T17:14:02+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -97,423 +97,444 @@ visible text (first 600 chars):
 
 ## State 13  (reached by: step 17: Shuffle)
 screenshot: states/13.png
-headings: ['Writerly Moves\nv1.0', 'Turn / Shift']
+headings: ['Writerly Moves\nv1.0', "The Mind's Eye"]
 controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / WORKSHOP DIAGNOSTIC / Turn / Shift /  / The situation or understanding changes direction /  / NO. 20 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / The Mind's Eye /  / The concrete sensory image that transports the reader /  / NO. 06 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
 
 ## State 14  (reached by: step 18: Deck tools)
 screenshot: states/14.png
 headings: ['Writerly Moves\nv1.0', 'This card', 'The deck', 'Send it to the studio', 'How this deck works']
 controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Core Craft Workshop Diagnostic Drafty Air Cliché Clinic', 'Edit the small note under the hook', 'Duplicate this card', 'Undo my edits on this card', 'Delete this card']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / This card /  / Turn / Shift /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Delete this card / The deck /  / 30 cards · 1 edited or new. Edits stay in this browser as you go. /  / Add a new card / Start over from the original 30 / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it 
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / This card /  / The Mind's Eye /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Delete this card / The deck /  / 30 cards · 1 edited or new. Edits stay in this browser as you go. /  / Add a new card / Start over from the original 30 / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands i
 
 ## State 15  (reached by: step 19: Edit the small note under the hook)
 screenshot: states/15.png
-headings: ['Writerly Moves\nv1.0', 'Turn / Shift']
+headings: ['Writerly Moves\nv1.0', "The Mind's Eye"]
 controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'Edit Move name', 'Edit One-line hook', '', 'Done', 'Cancel', 'Clear this field']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / WORKSHOP DIAGNOSTIC / Turn / Shift /  / The situation or understanding changes direction /  / Small note under the hook / Done / Cancel / Clear this field / NO. 20 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / The Mind's Eye /  / The concrete sensory image that transports the reader /  / Small note under the hook / Done / Cancel / Clear this field / NO. 06 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
 
 ## State 16  (reached by: step 20: Change the picture)
 screenshot: states/16.png
-headings: ['Writerly Moves\nv1.0', 'Pick a picture for Turn / Shift']
+headings: ['Writerly Moves\nv1.0', "Pick a picture for The Mind's Eye"]
 controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'First Domino', 'Character North Star', 'Misbelief Engine', 'Frictive Want']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Pick a picture for Turn / Shift /  / Tap a picture. It saves right away and takes you back to the card. /  / First Domino / Character North Star / Misbelief Engine / Frictive Want / Kishōtenketsu Turn / The Mind's Eye / The Disclosure Map / Start After the Storm / Residue Beat / Retroactive Setup / Status Drift / Honne & Tatemae / Anchor in Reality / Character Hunger / Friction / Obstacle / Micro-Tension / World Detail That Matters / Interior Weather / Stakes Signal / Turn 
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Pick a picture for The Mind's Eye /  / Tap a picture. It saves right away and takes you back to the card. /  / First Domino / Character North Star / Misbelief Engine / Frictive Want / Kishōtenketsu Turn / The Mind's Eye / The Disclosure Map / Start After the Storm / Residue Beat / Retroactive Setup / Status Drift / Honne & Tatemae / Anchor in Reality / Character Hunger / Friction / Obstacle / Micro-Tension / World Detail That Matters / Interior Weather / Stakes Signal / Tur
 
 ## State 17  (reached by: step 21: First Domino)
 screenshot: states/17.png
-headings: ['Writerly Moves\nv1.0', 'Turn / Shift']
+headings: ['Writerly Moves\nv1.0', "The Mind's Eye"]
 controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / WORKSHOP DIAGNOSTIC / Turn / Shift /  / The situation or understanding changes direction /  / NO. 20 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Picture changed
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / The Mind's Eye /  / The concrete sensory image that transports the reader /  / NO. 06 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Picture changed
 
 ## State 18  (reached by: step 22: Edit Move name)
 screenshot: states/18.png
 headings: ['Writerly Moves\nv1.0']
-controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'Turn / Shift', 'Done', 'Cancel', 'Edit One-line hook', 'Turn over']
+controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', "The Mind's Eye", 'Done', 'Cancel', 'Edit One-line hook', 'Turn over']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / WORKSHOP DIAGNOSTIC / Move name / Done / Cancel /  / The situation or understanding changes direction /  / NO. 20 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Picture changed
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Move name / Done / Cancel /  / The concrete sensory image that transports the reader /  / NO. 06 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Picture changed
 
 ## State 19  (reached by: step 24: Edit One-line hook)
 screenshot: states/19.png
-headings: ['Writerly Moves\nv1.0', 'Turn / Shift']
-controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'Edit Move name', 'The situation or understanding changes direction', 'Done', 'Cancel', 'Clear this field']
+headings: ['Writerly Moves\nv1.0', "The Mind's Eye"]
+controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'Edit Move name', 'The concrete sensory image that transports the reader', 'Done', 'Cancel', 'Clear this field']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / WORKSHOP DIAGNOSTIC / Turn / Shift / One-line hook / Done / Cancel / Clear this field / NO. 20 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / The Mind's Eye / One-line hook / Done / Cancel / Clear this field / NO. 06 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
 
 ## State 20  (reached by: step 26: Turn over)
 screenshot: states/20.png
-headings: ['Writerly Moves\nv1.0', 'Turn / Shift']
+headings: ['Writerly Moves\nv1.0', "The Mind's Eye"]
 controls in view: ['Edit What it is', 'Edit Try this', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / WORKSHOP DIAGNOSTIC /  / Turn / Shift /  / WHAT IT IS /  / The situation or understanding changes direction through a reveal, reversal, decision, or emotional flip. /  / TRY THIS /  / Test: If you cut this, would the story stay the same? If yes, it's not a real turn. /  / LITERARY LENS /  / No lens yet /  / NO. 20 / 30 / Turn back / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / S
+> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / The Mind's Eye /  / WHAT IT IS /  / The specific image that lets a reader see it: birches, not trees; ripe peaches, not fruit. /  / TRY THIS /  / Rewrite an abstract sentence using only what a camera and a nose could catch. /  / LITERARY LENS /  / No lens yet /  / NO. 06 / 30 / Turn back / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
 
 ## State 21  (reached by: step 27: Edit What it is)
 screenshot: states/21.png
-headings: ['Writerly Moves\nv1.0', 'Turn / Shift']
-controls in view: ['The situation or understanding changes direction through a r', 'Done', 'Cancel', 'Clear this field', 'Edit Try this', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
+headings: ['Writerly Moves\nv1.0', "The Mind's Eye"]
+controls in view: ['The specific image that lets a reader see it: birches, not t', 'Done', 'Cancel', 'Clear this field', 'Edit Try this', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / WORKSHOP DIAGNOSTIC /  / Turn / Shift / What it is / Done / Cancel / Clear this field /  / TRY THIS /  / Test: If you cut this, would the story stay the same? If yes, it's not a real turn. /  / LITERARY LENS /  / No lens yet /  / NO. 20 / 30 / Turn back / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
+> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / The Mind's Eye / What it is / Done / Cancel / Clear this field /  / TRY THIS /  / Rewrite an abstract sentence using only what a camera and a nose could catch. /  / LITERARY LENS /  / No lens yet /  / NO. 06 / 30 / Turn back / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
 
 ## State 22  (reached by: step 29: Edit Try this)
 screenshot: states/22.png
-headings: ['Writerly Moves\nv1.0', 'Turn / Shift']
-controls in view: ['Edit What it is', 'Test: If you cut this, would the story stay the same? If yes', 'Done', 'Cancel', 'Clear this field', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
+headings: ['Writerly Moves\nv1.0', "The Mind's Eye"]
+controls in view: ['Edit What it is', 'Rewrite an abstract sentence using only what a camera and a ', 'Done', 'Cancel', 'Clear this field', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / WORKSHOP DIAGNOSTIC /  / Turn / Shift /  / WHAT IT IS /  / Add a definition /  / Try this / Done / Cancel / Clear this field /  / LITERARY LENS /  / No lens yet /  / NO. 20 / 30 / Turn back / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / The Mind's Eye /  / WHAT IT IS /  / Add a definition /  / Try this / Done / Cancel / Clear this field /  / LITERARY LENS /  / No lens yet /  / NO. 06 / 30 / Turn back / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
 ## State 23  (reached by: step 30: Edit Literary lens (quote; use " / " between lines))
 screenshot: states/23.png
-headings: ['Writerly Moves\nv1.0', 'Turn / Shift']
+headings: ['Writerly Moves\nv1.0', "The Mind's Eye"]
 controls in view: ['Edit What it is', 'Edit Try this', '', 'Done', 'Cancel', 'Clear this field', 'Turn back', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / WORKSHOP DIAGNOSTIC /  / Turn / Shift /  / WHAT IT IS /  / Add a definition /  / TRY THIS /  / Test: If you cut this, would the story stay the same? If yes, it's not a real turn. /  / Literary lens (quote; use " / " between lines) / Done / Cancel / Clear this field / NO. 20 / 30 / Turn back / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / The Mind's Eye /  / WHAT IT IS /  / Add a definition /  / TRY THIS /  / Rewrite an abstract sentence using only what a camera and a nose could catch. /  / Literary lens (quote; use " / " between lines) / Done / Cancel / Clear this field / NO. 06 / 30 / Turn back / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 24  (reached by: step 32: Previous card)
+## State 24  (reached by: step 34: Browse)
 screenshot: states/24.png
-headings: ['Writerly Moves\nv1.0', 'Retroactive Setup']
-controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
-visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Retroactive Setup /  / Plant an early detail that clicks into meaning at the end /  / NO. 10 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
-
-## State 25  (reached by: step 34: Browse)
-screenshot: states/25.png
 headings: ['Writerly Moves\nv1.0']
-controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'One card', 'Pencils on', 'Shuffle', 'Deck tools', 'Turn / Shift Workshop Diagnostic · edited', 'Interior Weather Workshop Diagnostic', 'First Domino Core Craft · edited', 'Stakes Signal Workshop Diagnostic']
+controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'One card', 'Pencils on', 'Shuffle', 'Deck tools', "The Mind's Eye Core Craft · edited", 'Honne & Tatemae Core Craft', 'Start After the Storm Core Craft', 'Overpacked Suitcase Drafty Air']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / One card / Pencils on / Shuffle / Deck tools / Turn / Shift / Workshop Diagnostic · edited / Interior Weather / Workshop Diagnostic / First Domino / Core Craft · edited / Stakes Signal / Workshop Diagnostic / First Thought, Fourth Try / Cliché Clinic / Kishōtenketsu Turn / Core Craft / Micro-Tension / Workshop Diagnostic / Character Hunger / Workshop Diagnostic / Noticeable Info Dump / Drafty Air / Overpacked Suitcase / Drafty Air / Character North Star / Core Craft / Dropped Thread / Drafty Air / Driving Too Fast / Draft
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / One card / Pencils on / Shuffle / Deck tools / The Mind's Eye / Core Craft · edited / Honne & Tatemae / Core Craft / Start After the Storm / Core Craft / Overpacked Suitcase / Drafty Air / Dropped Thread / Drafty Air / First Domino / Core Craft · edited / Status Drift / Core Craft / Concrete Over Cloudy / Cliché Clinic / Interior Weather / Workshop Diagnostic / Misbelief Engine / Core Craft / Floating Camera / Drafty Air / Kishōtenketsu Turn / Core Craft / Make the Familiar Strange / Cliché Clinic / Residue Beat / Core Craft / 
 
-## State 26  (reached by: step 36: Pencils on)
-screenshot: states/26.png
-headings: ['Writerly Moves\nv1.0', 'Turn / Shift']
+## State 25  (reached by: step 36: Pencils on)
+screenshot: states/25.png
+headings: ['Writerly Moves\nv1.0', "The Mind's Eye"]
 controls in view: ['Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils off', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / WORKSHOP DIAGNOSTIC / Turn / Shift /  / The situation or understanding changes direction /  / NO. 20 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils off / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / The Mind's Eye /  / The concrete sensory image that transports the reader /  / NO. 06 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils off / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 27  (reached by: step 38: Shuffle)
-screenshot: states/27.png
-headings: ['Writerly Moves\nv1.0', "The Mind's Eye"]
+## State 26  (reached by: step 38: Shuffle)
+screenshot: states/26.png
+headings: ['Writerly Moves\nv1.0', 'First Thought, Fourth Try']
 controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / The Mind's Eye /  / The concrete sensory image that transports the reader /  / NO. 06 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CLICHÉ CLINIC / First Thought, Fourth Try /  / Force past the obvious image /  / NO. 27 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
 
-## State 28  (reached by: step 40: Duplicate this card)
-screenshot: states/28.png
-headings: ['Writerly Moves\nv1.0', "The Mind's Eye (copy)"]
+## State 27  (reached by: step 40: Duplicate this card)
+screenshot: states/27.png
+headings: ['Writerly Moves\nv1.0', 'First Thought, Fourth Try (copy)']
 controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / The Mind's Eye (copy) /  / The concrete sensory image that transports the reader /  / NO. 07 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Duplicated
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CLICHÉ CLINIC / First Thought, Fourth Try (copy) /  / Force past the obvious image /  / NO. 28 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Duplicated
 
-## State 29  (reached by: step 41: Change the picture)
+## State 28  (reached by: step 41: Change the picture)
+screenshot: states/28.png
+headings: ['Writerly Moves\nv1.0', 'Pick a picture for First Thought, Fourth Try (copy)']
+controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'First Domino', 'Character North Star', 'Misbelief Engine', 'Frictive Want']
+visible text (first 600 chars):
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Pick a picture for First Thought, Fourth Try (copy) /  / Tap a picture. It saves right away and takes you back to the card. /  / First Domino / Character North Star / Misbelief Engine / Frictive Want / Kishōtenketsu Turn / The Mind's Eye / The Disclosure Map / Start After the Storm / Residue Beat / Retroactive Setup / Status Drift / Honne & Tatemae / Anchor in Reality / Character Hunger / Friction / Obstacle / Micro-Tension / World Detail That Matters / Interior Weather
+
+## State 29  (reached by: step 43: Edit Move name)
 screenshot: states/29.png
-headings: ['Writerly Moves\nv1.0', "Pick a picture for The Mind's Eye (copy)"]
-controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'First Domino', 'Character North Star', 'Misbelief Engine', 'Frictive Want']
-visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Pick a picture for The Mind's Eye (copy) /  / Tap a picture. It saves right away and takes you back to the card. /  / First Domino / Character North Star / Misbelief Engine / Frictive Want / Kishōtenketsu Turn / The Mind's Eye / The Disclosure Map / Start After the Storm / Residue Beat / Retroactive Setup / Status Drift / Honne & Tatemae / Anchor in Reality / Character Hunger / Friction / Obstacle / Micro-Tension / World Detail That Matters / Interior Weather / Stakes Sig
-
-## State 30  (reached by: step 43: Edit Move name)
-screenshot: states/30.png
 headings: ['Writerly Moves\nv1.0']
-controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', "The Mind's Eye (copy)", 'Done', 'Cancel', 'Edit One-line hook', 'Turn over']
+controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'First Thought, Fourth Try (copy)', 'Done', 'Cancel', 'Edit One-line hook', 'Turn over']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Move name / Done / Cancel /  / The concrete sensory image that transports the reader /  / NO. 07 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Picture changed
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CLICHÉ CLINIC / Move name / Done / Cancel /  / Force past the obvious image /  / NO. 28 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Picture changed
 
-## State 31  (reached by: step 45: Edit One-line hook)
+## State 30  (reached by: step 45: Edit One-line hook)
+screenshot: states/30.png
+headings: ['Writerly Moves\nv1.0', 'First Thought, Fourth Try (copy)']
+controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'Edit Move name', 'Force past the obvious image', 'Done', 'Cancel', 'Clear this field']
+visible text (first 600 chars):
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CLICHÉ CLINIC / First Thought, Fourth Try (copy) / One-line hook / Done / Cancel / Clear this field / NO. 28 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
+
+## State 31  (reached by: step 46: Cancel)
 screenshot: states/31.png
-headings: ['Writerly Moves\nv1.0', "The Mind's Eye (copy)"]
-controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'Edit Move name', 'The concrete sensory image that transports the reader', 'Done', 'Cancel', 'Clear this field']
+headings: ['Writerly Moves\nv1.0', 'First Thought, Fourth Try (copy)']
+controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / The Mind's Eye (copy) / One-line hook / Done / Cancel / Clear this field / NO. 07 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CLICHÉ CLINIC / First Thought, Fourth Try (copy) /  / Force past the obvious image /  / NO. 28 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
 
-## State 32  (reached by: step 46: Cancel)
+## State 32  (reached by: step 47: Turn over)
 screenshot: states/32.png
-headings: ['Writerly Moves\nv1.0', "The Mind's Eye (copy)"]
-controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
+headings: ['Writerly Moves\nv1.0', 'First Thought, Fourth Try (copy)']
+controls in view: ['Edit What it is', 'Edit Try this', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / The Mind's Eye (copy) /  / The concrete sensory image that transports the reader /  / NO. 07 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
+> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CLICHÉ CLINIC /  / First Thought, Fourth Try (copy) /  / WHAT IT IS /  / Your first image is usually everyone's. Push past it to the one only you would find. /  / TRY THIS /  / List four images for one idea; use the fourth. /  / LITERARY LENS /  / No lens yet /  / NO. 28 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
 
-## State 33  (reached by: step 47: Turn over)
+## State 33  (reached by: step 48: Edit What it is)
 screenshot: states/33.png
-headings: ['Writerly Moves\nv1.0', "The Mind's Eye (copy)"]
-controls in view: ['Edit What it is', 'Edit Try this', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
+headings: ['Writerly Moves\nv1.0', 'First Thought, Fourth Try (copy)']
+controls in view: ["Your first image is usually everyone's. Push past it to the ", 'Done', 'Cancel', 'Clear this field', 'Edit Try this', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / The Mind's Eye (copy) /  / WHAT IT IS /  / The specific image that lets a reader see it: birches, not trees; ripe peaches, not fruit. /  / TRY THIS /  / Rewrite an abstract sentence using only what a camera and a nose could catch. /  / LITERARY LENS /  / No lens yet /  / NO. 07 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
+> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CLICHÉ CLINIC /  / First Thought, Fourth Try (copy) / What it is / Done / Cancel / Clear this field /  / TRY THIS /  / List four images for one idea; use the fourth. /  / LITERARY LENS /  / No lens yet /  / NO. 28 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
 
-## State 34  (reached by: step 48: Edit What it is)
+## State 34  (reached by: step 50: Edit Try this)
 screenshot: states/34.png
-headings: ['Writerly Moves\nv1.0', "The Mind's Eye (copy)"]
-controls in view: ['The specific image that lets a reader see it: birches, not t', 'Done', 'Cancel', 'Clear this field', 'Edit Try this', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
+headings: ['Writerly Moves\nv1.0', 'First Thought, Fourth Try (copy)']
+controls in view: ['Edit What it is', 'List four images for one idea; use the fourth.', 'Done', 'Cancel', 'Clear this field', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / The Mind's Eye (copy) / What it is / Done / Cancel / Clear this field /  / TRY THIS /  / Rewrite an abstract sentence using only what a camera and a nose could catch. /  / LITERARY LENS /  / No lens yet /  / NO. 07 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
+> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CLICHÉ CLINIC /  / First Thought, Fourth Try (copy) /  / WHAT IT IS /  / Add a definition /  / Try this / Done / Cancel / Clear this field /  / LITERARY LENS /  / No lens yet /  / NO. 28 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 35  (reached by: step 50: Edit Try this)
+## State 35  (reached by: step 51: Edit Literary lens (quote; use " / " between lines))
 screenshot: states/35.png
-headings: ['Writerly Moves\nv1.0', "The Mind's Eye (copy)"]
-controls in view: ['Edit What it is', 'Rewrite an abstract sentence using only what a camera and a ', 'Done', 'Cancel', 'Clear this field', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
+headings: ['Writerly Moves\nv1.0', 'First Thought, Fourth Try (copy)']
+controls in view: ['Edit What it is', 'Edit Try this', '', 'Done', 'Cancel', 'Clear this field', 'Turn back', 'Previous card', 'Next card', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / The Mind's Eye (copy) /  / WHAT IT IS /  / Add a definition /  / Try this / Done / Cancel / Clear this field /  / LITERARY LENS /  / No lens yet /  / NO. 07 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CLICHÉ CLINIC /  / First Thought, Fourth Try (copy) /  / WHAT IT IS /  / Add a definition /  / TRY THIS /  / List four images for one idea; use the fourth. /  / Literary lens (quote; use " / " between lines) / Done / Cancel / Clear this field / NO. 28 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 36  (reached by: step 51: Edit Literary lens (quote; use " / " between lines))
+## State 36  (reached by: step 52: Turn back)
 screenshot: states/36.png
-headings: ['Writerly Moves\nv1.0', "The Mind's Eye (copy)"]
-controls in view: ['Edit What it is', 'Edit Try this', '', 'Done', 'Cancel', 'Clear this field', 'Turn back', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
+headings: ['Writerly Moves\nv1.0', 'First Thought, Fourth Try (copy)']
+controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / The Mind's Eye (copy) /  / WHAT IT IS /  / Add a definition /  / TRY THIS /  / Rewrite an abstract sentence using only what a camera and a nose could catch. /  / Literary lens (quote; use " / " between lines) / Done / Cancel / Clear this field / NO. 07 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CLICHÉ CLINIC / First Thought, Fourth Try (copy) /  / Force past the obvious image /  / NO. 28 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
 ## State 37  (reached by: step 53: Previous card)
 screenshot: states/37.png
-headings: ['Writerly Moves\nv1.0', "The Mind's Eye"]
-controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
+headings: ['Writerly Moves\nv1.0', 'First Thought, Fourth Try']
+controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / The Mind's Eye /  / The concrete sensory image that transports the reader /  / NO. 06 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CLICHÉ CLINIC / First Thought, Fourth Try /  / Force past the obvious image /  / NO. 27 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
 ## State 38  (reached by: step 55: Browse)
 screenshot: states/38.png
 headings: ['Writerly Moves\nv1.0']
-controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'One card', 'Pencils on', 'Shuffle', 'Deck tools', 'First Domino Core Craft · edited', 'Character North Star Core Craft', 'Misbelief Engine Core Craft', 'Frictive Want Core Craft']
+controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'One card', 'Pencils on', 'Shuffle', 'Deck tools', 'First Domino Core Craft · edited', 'Character North Star Core Craft', 'Misbelief Engine Core Craft', 'Frictive Want Core Craft']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / One card / Pencils on / Shuffle / Deck tools / First Domino / Core Craft · edited / Character North Star / Core Craft / Misbelief Engine / Core Craft / Frictive Want / Core Craft / Kishōtenketsu Turn / Core Craft / The Mind's Eye / Core Craft / The Mind's Eye (copy) / Core Craft · edited / The Disclosure Map / Core Craft / Start After the Storm / Core Craft / Residue Beat / Core Craft / Retroactive Setup / Core Craft / Status Drift / Core Craft / Honne & Tatemae / Core Craft / Anchor in Reality / Workshop Diagnostic / Character
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / One card / Pencils on / Shuffle / Deck tools / First Domino / Core Craft · edited / Character North Star / Core Craft / Misbelief Engine / Core Craft / Frictive Want / Core Craft / Kishōtenketsu Turn / Core Craft / The Mind's Eye / Core Craft · edited / The Disclosure Map / Core Craft / Start After the Storm / Core Craft / Residue Beat / Core Craft / Retroactive Setup / Core Craft / Status Drift / Core Craft / Honne & Tatemae / Core Craft / Anchor in Reality / Workshop Diagnostic / Character Hunger / Workshop Diagnostic / Frict
 
 ## State 39  (reached by: step 57: Pencils on)
 screenshot: states/39.png
 headings: ['Writerly Moves\nv1.0', 'First Domino']
-controls in view: ['Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils off', 'Shuffle', 'Deck tools', 'Back to the arcade']
+controls in view: ['Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils off', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / First Domino /  / The small first action that makes everything after it inevitable /  / NO. 01 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils off / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / First Domino /  / The small first action that makes everything after it inevitable /  / NO. 01 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils off / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
 ## State 40  (reached by: step 58: Pencils off)
 screenshot: states/40.png
 headings: ['Writerly Moves\nv1.0', 'First Domino']
-controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
+controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / First Domino /  / The small first action that makes everything after it inevitable /  / NO. 01 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / First Domino /  / The small first action that makes everything after it inevitable /  / NO. 01 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 41  (reached by: step 60: Deck tools)
+## State 41  (reached by: step 59: Shuffle)
 screenshot: states/41.png
-headings: ['Writerly Moves\nv1.0', 'This card', 'The deck', 'Send it to the studio', 'How this deck works']
-controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Core Craft Workshop Diagnostic Drafty Air Cliché Clinic', 'Edit the small note under the hook', 'Duplicate this card', 'Undo my edits on this card', 'Delete this card']
+headings: ['Writerly Moves\nv1.0', 'Floating Camera']
+controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / This card /  / The Mind's Eye /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Delete this card / The deck /  / 31 cards · 3 edited or new. Edits stay in this browser as you go. /  / Add a new card / Start over from the original 30 / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands i
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / DRAFTY AIR / Floating Camera /  / Lost POV or ungrounded space /  / NO. 22 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
 
-## State 42  (reached by: step 62: Delete this card)
+## State 42  (reached by: step 60: Deck tools)
 screenshot: states/42.png
 headings: ['Writerly Moves\nv1.0', 'This card', 'The deck', 'Send it to the studio', 'How this deck works']
-controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Core Craft Workshop Diagnostic Drafty Air Cliché Clinic', 'Edit the small note under the hook', 'Duplicate this card', 'Undo my edits on this card', 'Tap again to delete']
+controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Core Craft Workshop Diagnostic Drafty Air Cliché Clinic', 'Edit the small note under the hook', 'Duplicate this card', 'Undo my edits on this card', 'Delete this card']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / This card /  / The Mind's Eye /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Tap again to delete / The deck /  / 31 cards · 3 edited or new. Edits stay in this browser as you go. /  / Add a new card / Start over from the original 30 / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude land
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / This card /  / Floating Camera /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Delete this card / The deck /  / 31 cards · 3 edited or new. Edits stay in this browser as you go. /  / Add a new card / Start over from the original 30 / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands 
 
-## State 43  (reached by: step 64: Add a new card)
+## State 43  (reached by: step 62: Delete this card)
 screenshot: states/43.png
+headings: ['Writerly Moves\nv1.0', 'This card', 'The deck', 'Send it to the studio', 'How this deck works']
+controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (31) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Core Craft Workshop Diagnostic Drafty Air Cliché Clinic', 'Edit the small note under the hook', 'Duplicate this card', 'Undo my edits on this card', 'Tap again to delete']
+visible text (first 600 chars):
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / This card /  / Floating Camera /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Tap again to delete / The deck /  / 31 cards · 3 edited or new. Edits stay in this browser as you go. /  / Add a new card / Start over from the original 30 / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lan
+
+## State 44  (reached by: step 64: Add a new card)
+screenshot: states/44.png
 headings: ['Writerly Moves\nv1.0']
 controls in view: ['Change the picture', 'New Move', 'Done', 'Cancel', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Move name / Done / Cancel /  / Add a one-line hook /  / NO. 31 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Deleted
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Move name / Done / Cancel /  / Add a one-line hook /  / NO. 31 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Deleted
 
-## State 44  (reached by: step 65: Change the picture)
-screenshot: states/44.png
+## State 45  (reached by: step 65: Change the picture)
+screenshot: states/45.png
 headings: ['Writerly Moves\nv1.0', 'Pick a picture for New Move']
 controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'First Domino', 'Character North Star', 'Misbelief Engine', 'Frictive Want']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Pick a picture for New Move /  / Tap a picture. It saves right away and takes you back to the card. /  / First Domino / Character North Star / Misbelief Engine / Frictive Want / Kishōtenketsu Turn / The Mind's Eye / The Disclosure Map / Start After the Storm / Residue Beat / Retroactive Setup / Status Drift / Honne & Tatemae / Anchor in Reality / Character Hunger / Friction / Obstacle / Micro-Tension / World Detail That Matters / Interior Weather / Stakes Signal / Turn / Sh
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Pick a picture for New Move /  / Tap a picture. It saves right away and takes you back to the card. /  / First Domino / Character North Star / Misbelief Engine / Frictive Want / Kishōtenketsu Turn / The Mind's Eye / The Disclosure Map / Start After the Storm / Residue Beat / Retroactive Setup / Status Drift / Honne & Tatemae / Anchor in Reality / Character Hunger / Friction / Obstacle / Micro-Tension / World Detail That Matters / Interior Weather / Stakes Signal / Turn / Sh
 
-## State 45  (reached by: step 66: Misbelief Engine)
-screenshot: states/45.png
+## State 46  (reached by: step 66: Misbelief Engine)
+screenshot: states/46.png
 headings: ['Writerly Moves\nv1.0', 'New Move']
 controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / New Move /  / Add a one-line hook /  / NO. 31 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Picture changed
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / New Move /  / Add a one-line hook /  / NO. 31 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Picture changed
 
-## State 46  (reached by: step 69: Edit One-line hook)
-screenshot: states/46.png
+## State 47  (reached by: step 69: Edit One-line hook)
+screenshot: states/47.png
 headings: ['Writerly Moves\nv1.0', 'New Move']
 controls in view: ['Change the picture', 'Edit Move name', '', 'Done', 'Cancel', 'Clear this field', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / New Move / One-line hook / Done / Cancel / Clear this field / NO. 31 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / New Move / One-line hook / Done / Cancel / Clear this field / NO. 31 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
 
-## State 47  (reached by: step 71: Turn over)
-screenshot: states/47.png
+## State 48  (reached by: step 71: Turn over)
+screenshot: states/48.png
 headings: ['Writerly Moves\nv1.0', 'New Move']
 controls in view: ['Edit What it is', 'Edit Try this', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / New Move /  / WHAT IT IS /  / Add a definition /  / TRY THIS /  / Add an exercise /  / LITERARY LENS /  / No lens yet /  / NO. 31 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
+> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / New Move /  / WHAT IT IS /  / Add a definition /  / TRY THIS /  / Add an exercise /  / LITERARY LENS /  / No lens yet /  / NO. 31 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
 
-## State 48  (reached by: step 72: Edit What it is)
-screenshot: states/48.png
+## State 49  (reached by: step 72: Edit What it is)
+screenshot: states/49.png
 headings: ['Writerly Moves\nv1.0', 'New Move']
 controls in view: ['', 'Done', 'Cancel', 'Clear this field', 'Edit Try this', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / New Move / What it is / Done / Cancel / Clear this field /  / TRY THIS /  / Add an exercise /  / LITERARY LENS /  / No lens yet /  / NO. 31 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
+> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / New Move / What it is / Done / Cancel / Clear this field /  / TRY THIS /  / Add an exercise /  / LITERARY LENS /  / No lens yet /  / NO. 31 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
 
-## State 49  (reached by: step 74: Edit Try this)
-screenshot: states/49.png
+## State 50  (reached by: step 74: Edit Try this)
+screenshot: states/50.png
 headings: ['Writerly Moves\nv1.0', 'New Move']
 controls in view: ['Edit What it is', '', 'Done', 'Cancel', 'Clear this field', 'Edit Literary lens (quote; use " / " between lines)', 'Turn back', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / New Move /  / WHAT IT IS /  / Add a definition /  / Try this / Done / Cancel / Clear this field /  / LITERARY LENS /  / No lens yet /  / NO. 31 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / New Move /  / WHAT IT IS /  / Add a definition /  / Try this / Done / Cancel / Clear this field /  / LITERARY LENS /  / No lens yet /  / NO. 31 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 50  (reached by: step 75: Edit Literary lens (quote; use " / " between lines))
-screenshot: states/50.png
+## State 51  (reached by: step 75: Edit Literary lens (quote; use " / " between lines))
+screenshot: states/51.png
 headings: ['Writerly Moves\nv1.0', 'New Move']
 controls in view: ['Edit What it is', 'Edit Try this', '', 'Done', 'Cancel', 'Clear this field', 'Turn back', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / New Move /  / WHAT IT IS /  / Add a definition /  / TRY THIS /  / Add an exercise /  / Literary lens (quote; use " / " between lines) / Done / Cancel / Clear this field / NO. 31 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 /  / CORE CRAFT /  / New Move /  / WHAT IT IS /  / Add a definition /  / TRY THIS /  / Add an exercise /  / Literary lens (quote; use " / " between lines) / Done / Cancel / Clear this field / NO. 31 / 31 / Turn back / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 51  (reached by: step 76: Turn back)
-screenshot: states/51.png
+## State 52  (reached by: step 76: Turn back)
+screenshot: states/52.png
 headings: ['Writerly Moves\nv1.0', 'New Move']
 controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / New Move /  / Add a one-line hook /  / NO. 31 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / New Move /  / Add a one-line hook /  / NO. 31 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 52  (reached by: step 77: Previous card)
-screenshot: states/52.png
+## State 53  (reached by: step 77: Previous card)
+screenshot: states/53.png
 headings: ['Writerly Moves\nv1.0', 'Body Knows Best']
 controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CLICHÉ CLINIC / Body Knows Best /  / Embodied emotion, not named emotion /  / NO. 30 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CLICHÉ CLINIC / Body Knows Best /  / Embodied emotion, not named emotion /  / NO. 30 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 53  (reached by: step 80: Character North Star Core Craft)
-screenshot: states/53.png
+## State 54  (reached by: step 79: Browse)
+screenshot: states/54.png
+headings: ['Writerly Moves\nv1.0']
+controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'One card', 'Pencils on', 'Shuffle', 'Deck tools', 'First Domino Core Craft · edited', 'Character North Star Core Craft', 'Misbelief Engine Core Craft', 'Frictive Want Core Craft']
+visible text (first 600 chars):
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / One card / Pencils on / Shuffle / Deck tools / First Domino / Core Craft · edited / Character North Star / Core Craft / Misbelief Engine / Core Craft / Frictive Want / Core Craft / Kishōtenketsu Turn / Core Craft / The Mind's Eye / Core Craft · edited / The Disclosure Map / Core Craft / Start After the Storm / Core Craft / Residue Beat / Core Craft / Retroactive Setup / Core Craft / Status Drift / Core Craft / Honne & Tatemae / Core Craft / Anchor in Reality / Workshop Diagnostic / Character Hunger / Workshop Diagnostic / Frict
+
+## State 55  (reached by: step 80: Character North Star Core Craft)
+screenshot: states/55.png
 headings: ['Writerly Moves\nv1.0', 'Character North Star']
 controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'Edit Move name', 'Edit One-line hook', 'Edit Small note under the hook', 'Turn over']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Character North Star /  / The value the character steers by /  / was Volitional Torque /  / NO. 02 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Character North Star /  / The value the character steers by /  / was Volitional Torque /  / NO. 02 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 54  (reached by: step 81: Edit Small note under the hook)
-screenshot: states/54.png
+## State 56  (reached by: step 81: Edit Small note under the hook)
+screenshot: states/56.png
 headings: ['Writerly Moves\nv1.0', 'Character North Star']
 controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'Edit Move name', 'Edit One-line hook', 'was Volitional Torque', 'Done', 'Cancel', 'Clear this field']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Character North Star /  / The value the character steers by /  / Small note under the hook / Done / Cancel / Clear this field / NO. 02 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Character North Star /  / The value the character steers by /  / Small note under the hook / Done / Cancel / Clear this field / NO. 02 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 55  (reached by: step 82: Pencils on)
-screenshot: states/55.png
+## State 57  (reached by: step 82: Pencils on)
+screenshot: states/57.png
 headings: ['Writerly Moves\nv1.0', 'Character North Star']
 controls in view: ['Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils off', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Character North Star /  / The value the character steers by /  / was Volitional Torque /  / NO. 02 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils off / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Character North Star /  / The value the character steers by /  / was Volitional Torque /  / NO. 02 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils off / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 56  (reached by: step 83: Pencils off)
-screenshot: states/56.png
+## State 58  (reached by: step 83: Pencils off)
+screenshot: states/58.png
 headings: ['Writerly Moves\nv1.0', 'Character North Star']
 controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Edit Small note under the hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Character North Star /  / The value the character steers by /  / was Volitional Torque /  / NO. 02 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Character North Star /  / The value the character steers by /  / was Volitional Torque /  / NO. 02 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 57  (reached by: step 84: Edit Small note under the hook)
-screenshot: states/57.png
+## State 59  (reached by: step 84: Edit Small note under the hook)
+screenshot: states/59.png
 headings: ['Writerly Moves\nv1.0', 'Character North Star']
 controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'was Volitional Torque', 'Done', 'Cancel', 'Clear this field', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Character North Star /  / The value the character steers by /  / Small note under the hook / Done / Cancel / Clear this field / NO. 02 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Character North Star /  / The value the character steers by /  / Small note under the hook / Done / Cancel / Clear this field / NO. 02 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 58  (reached by: step 85: Shuffle)
-screenshot: states/58.png
-headings: ['Writerly Moves\nv1.0', 'Residue Beat']
+## State 60  (reached by: step 85: Shuffle)
+screenshot: states/60.png
+headings: ['Writerly Moves\nv1.0', 'Dropped Thread']
 controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Residue Beat /  / Stay one beat longer after the event lands /  / NO. 09 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / DRAFTY AIR / Dropped Thread /  / A setup that never pays off /  / NO. 22 / 31 / Turn over / Back / Next card / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
 
-## State 59  (reached by: step 87: Start over from the original 30)
-screenshot: states/59.png
+## State 61  (reached by: step 86: Deck tools)
+screenshot: states/61.png
+headings: ['Writerly Moves\nv1.0', 'This card', 'The deck', 'Send it to the studio', 'How this deck works']
+controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (31) Core Craft (13) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Core Craft Workshop Diagnostic Drafty Air Cliché Clinic', 'Edit the small note under the hook', 'Duplicate this card', 'Undo my edits on this card', 'Delete this card']
+visible text (first 600 chars):
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / This card /  / Dropped Thread /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Delete this card / The deck /  / 31 cards · 4 edited or new. Edits stay in this browser as you go. /  / Add a new card / Start over from the original 30 / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands i
+
+## State 62  (reached by: step 87: Start over from the original 30)
+screenshot: states/62.png
 headings: ['Writerly Moves\nv1.0', 'This card', 'The deck', 'Send it to the studio', 'How this deck works']
 controls in view: ['Edit the small note under the hook', 'Duplicate this card', 'Undo my edits on this card', 'Delete this card', 'Add a new card', 'Tap again to erase every edit', 'Copy edited deck file', 'Download edited deck']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / This card /  / Residue Beat /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Delete this card / The deck /  / 31 cards · 4 edited or new. Edits stay in this browser as you go. /  / Add a new card / Tap again to erase every edit / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it in
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / This card /  / Dropped Thread /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Delete this card / The deck /  / 31 cards · 4 edited or new. Edits stay in this browser as you go. /  / Add a new card / Tap again to erase every edit / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it 
 
-## State 60  (reached by: step 88: Tap again to erase every edit)
-screenshot: states/60.png
+## State 63  (reached by: step 88: Tap again to erase every edit)
+screenshot: states/63.png
 headings: ['Writerly Moves\nv1.0', 'This card', 'The deck', 'Send it to the studio', 'How this deck works']
 controls in view: ['Edit the small note under the hook', 'Duplicate this card', 'Undo my edits on this card', 'Delete this card', 'Add a new card', 'Start over from the original 30', 'Copy edited deck file', 'Download edited deck']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / This card /  / First Domino /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Delete this card / The deck /  / 30 cards · 0 edited or new. Edits stay in this browser as you go. /  / Add a new card / Start over from the original 30 / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it 
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / This card /  / First Domino /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Delete this card / The deck /  / 30 cards · 0 edited or new. Edits stay in this browser as you go. /  / Add a new card / Start over from the original 30 / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it 
 
-## State 61  (reached by: step 90: Download edited deck)
-screenshot: states/61.png
+## State 64  (reached by: step 90: Download edited deck)
+screenshot: states/64.png
 headings: ['Writerly Moves\nv1.0', 'This card', 'The deck', 'Send it to the studio', 'How this deck works']
 controls in view: ['Start over from the original 30', 'Copy edited deck file', 'Download edited deck', 'Copy cards as text']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / This card /  / First Domino /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Delete this card / The deck /  / 30 cards · 0 edited or new. Edits stay in this browser as you go. /  / Add a new card / Start over from the original 30 / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it 
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (31) / Core Craft (13) / Workshop Diagnostic (8) / Drafty Air (5) / Cliché Clinic (5) / Browse / Pencils on / Shuffle / Deck tools / This card /  / First Domino /  / Group /  / Core Craft / Workshop Diagnostic / Drafty Air / Cliché Clinic /  / Edit the small note under the hook / Duplicate this card / Undo my edits on this card / Delete this card / The deck /  / 30 cards · 0 edited or new. Edits stay in this browser as you go. /  / Add a new card / Start over from the original 30 / Send it to the studio /  / Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it 
 
-## State 62  (reached by: step 95: Edit Move name)
-screenshot: states/62.png
+## State 65  (reached by: step 95: Edit Move name)
+screenshot: states/65.png
 headings: ['Writerly Moves\nv1.0']
 controls in view: ['Change the picture', 'First Domino', 'Done', 'Cancel', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
 > Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Move name / Done / Cancel /  / The small first action that makes everything after it inevitable /  / NO. 01 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Picture changed
 
-## State 63  (reached by: step 97: Edit One-line hook)
-screenshot: states/63.png
+## State 66  (reached by: step 97: Edit One-line hook)
+screenshot: states/66.png
 headings: ['Writerly Moves\nv1.0', 'First Domino']
 controls in view: ['Change the picture', 'Edit Move name', 'The small first action that makes everything after it inevit', 'Done', 'Cancel', 'Clear this field', 'Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
 > Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / First Domino / One-line hook / Done / Cancel / Clear this field / NO. 01 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
 
-## State 64  (reached by: step 107: Browse)
-screenshot: states/64.png
+## State 67  (reached by: step 107: Browse)
+screenshot: states/67.png
 headings: ['Writerly Moves\nv1.0']
 controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'One card', 'Pencils on', 'Shuffle', 'Deck tools', 'First Domino Core Craft · edited', 'Character North Star Core Craft', 'Misbelief Engine Core Craft', 'Frictive Want Core Craft']
 visible text (first 600 chars):
 > Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / One card / Pencils on / Shuffle / Deck tools / First Domino / Core Craft · edited / Character North Star / Core Craft / Misbelief Engine / Core Craft / Frictive Want / Core Craft / Kishōtenketsu Turn / Core Craft / The Mind's Eye / Core Craft / The Disclosure Map / Core Craft / Start After the Storm / Core Craft / Residue Beat / Core Craft / Retroactive Setup / Core Craft / Status Drift / Core Craft / Honne & Tatemae / Core Craft / Anchor in Reality / Workshop Diagnostic / Character Hunger / Workshop Diagnostic / Friction / Obs
 
-## State 65  (reached by: step 108: Misbelief Engine Core Craft)
-screenshot: states/65.png
+## State 68  (reached by: step 108: Misbelief Engine Core Craft)
+screenshot: states/68.png
 headings: ['Writerly Moves\nv1.0', 'Misbelief Engine']
 controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card']
 visible text (first 600 chars):
 > Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Misbelief Engine /  / The false survival rule that distorts every choice /  / NO. 03 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 66  (reached by: step 109: Pencils on)
-screenshot: states/66.png
+## State 69  (reached by: step 109: Pencils on)
+screenshot: states/69.png
 headings: ['Writerly Moves\nv1.0', 'Misbelief Engine']
 controls in view: ['Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils off', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
 > Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Misbelief Engine /  / The false survival rule that distorts every choice /  / NO. 03 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils off / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 67  (reached by: step 110: Pencils off)
-screenshot: states/67.png
+## State 70  (reached by: step 110: Pencils off)
+screenshot: states/70.png
 headings: ['Writerly Moves\nv1.0', 'Misbelief Engine']
 controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
 > Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Misbelief Engine /  / The false survival rule that distorts every choice /  / NO. 03 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Cleared
 
-## State 68  (reached by: step 111: Shuffle)
-screenshot: states/68.png
-headings: ['Writerly Moves\nv1.0', 'Start After the Storm']
+## State 71  (reached by: step 111: Shuffle)
+screenshot: states/71.png
+headings: ['Writerly Moves\nv1.0', 'Kishōtenketsu Turn']
 controls in view: ['Change the picture', 'Edit Move name', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Start After the Storm /  / Cut the throat-clearing; enter the scene late /  / NO. 08 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Kishōtenketsu Turn /  / Surprise through juxtaposition, not conflict /  / NO. 05 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
 
-## State 69  (reached by: step 113: Edit the small note under the hook)
-screenshot: states/69.png
-headings: ['Writerly Moves\nv1.0', 'Start After the Storm']
+## State 72  (reached by: step 113: Edit the small note under the hook)
+screenshot: states/72.png
+headings: ['Writerly Moves\nv1.0', 'Kishōtenketsu Turn']
 controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'Change the picture', 'Edit Move name', 'Edit One-line hook', '', 'Done', 'Cancel', 'Clear this field']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Start After the Storm /  / Cut the throat-clearing; enter the scene late /  / Small note under the hook / Done / Cancel / Clear this field / NO. 08 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Kishōtenketsu Turn /  / Surprise through juxtaposition, not conflict /  / Small note under the hook / Done / Cancel / Clear this field / NO. 05 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Shuffled
 
-## State 70  (reached by: step 114: Change the picture)
-screenshot: states/70.png
-headings: ['Writerly Moves\nv1.0', 'Pick a picture for Start After the Storm']
+## State 73  (reached by: step 114: Change the picture)
+screenshot: states/73.png
+headings: ['Writerly Moves\nv1.0', 'Pick a picture for Kishōtenketsu Turn']
 controls in view: ['The cabinet', 'Mode: Light. Tap for Dark.', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'First Domino', 'Character North Star', 'Misbelief Engine', 'Frictive Want']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Pick a picture for Start After the Storm /  / Tap a picture. It saves right away and takes you back to the card. /  / First Domino / Character North Star / Misbelief Engine / Frictive Want / Kishōtenketsu Turn / The Mind's Eye / The Disclosure Map / Start After the Storm / Residue Beat / Retroactive Setup / Status Drift / Honne & Tatemae / Anchor in Reality / Character Hunger / Friction / Obstacle / Micro-Tension / World Detail That Matters / Interior Weather / Stakes Sig
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Pick a picture for Kishōtenketsu Turn /  / Tap a picture. It saves right away and takes you back to the card. /  / First Domino / Character North Star / Misbelief Engine / Frictive Want / Kishōtenketsu Turn / The Mind's Eye / The Disclosure Map / Start After the Storm / Residue Beat / Retroactive Setup / Status Drift / Honne & Tatemae / Anchor in Reality / Character Hunger / Friction / Obstacle / Micro-Tension / World Detail That Matters / Interior Weather / Stakes Signal
 
-## State 71  (reached by: step 116: Edit Move name)
-screenshot: states/71.png
+## State 74  (reached by: step 116: Edit Move name)
+screenshot: states/74.png
 headings: ['Writerly Moves\nv1.0']
-controls in view: ['Change the picture', 'Start After the Storm', 'Done', 'Cancel', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
+controls in view: ['Change the picture', 'Kishōtenketsu Turn', 'Done', 'Cancel', 'Edit One-line hook', 'Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools', 'Back to the arcade']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Move name / Done / Cancel /  / Cut the throat-clearing; enter the scene late /  / NO. 08 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Picture changed
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Move name / Done / Cancel /  / Surprise through juxtaposition, not conflict /  / NO. 05 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Picture changed
 
-## State 72  (reached by: step 118: Edit One-line hook)
-screenshot: states/72.png
-headings: ['Writerly Moves\nv1.0', 'Start After the Storm']
-controls in view: ['Change the picture', 'Edit Move name', 'Cut the throat-clearing; enter the scene late', 'Done', 'Cancel', 'Clear this field', 'Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
+## State 75  (reached by: step 118: Edit One-line hook)
+screenshot: states/75.png
+headings: ['Writerly Moves\nv1.0', 'Kishōtenketsu Turn']
+controls in view: ['Change the picture', 'Edit Move name', 'Surprise through juxtaposition, not conflict', 'Done', 'Cancel', 'Clear this field', 'Turn over', 'Previous card', 'Next card', 'All cards (30) Core Craft (12) Workshop Diagnostic (8) Draft', 'Browse', 'Pencils on', 'Shuffle', 'Deck tools']
 visible text (first 600 chars):
-> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Start After the Storm / One-line hook / Done / Cancel / Clear this field / NO. 08 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
+> Cabinet / IN BUILD / Writerly Moves / v1.0 / CORE CRAFT / Kishōtenketsu Turn / One-line hook / Done / Cancel / Clear this field / NO. 05 / 30 / Turn over / Back / Next card / Group / All cards (30) / Core Craft (12) / Workshop Diagnostic (8) / Drafty Air (6) / Cliché Clinic (4) / Browse / Pencils on / Shuffle / Deck tools / Back to the arcade / Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design. / Saved
 
 ## Steps (what was tapped, where it led)
 
@@ -549,72 +570,72 @@ visible text (first 600 chars):
 - step 29: tap "Edit Try this" at y=124 -> state 22 (new)
 - step 30: tap "Edit Literary lens (quote; use " / " between lines)" at y=425 -> state 23 (new)
 - step 31: tap "Turn back" at y=528 -> state 13
-- step 32: tap "Previous card" at y=572 -> state 24 (new)
+- step 32: tap "Previous card" at y=572 -> state 11
 - step 33: tap "Next card" at y=572 -> state 13
-- step 34: tap "Browse" at y=702 -> state 25 (new)
-- step 35: tap "Turn / Shift Workshop Diagnostic · edited" at y=320 -> state 17
-- step 36: tap "Pencils on" at y=559 -> state 26 (new)
+- step 34: tap "Browse" at y=702 -> state 24 (new)
+- step 35: tap "The Mind's Eye Core Craft · edited" at y=320 -> state 17
+- step 36: tap "Pencils on" at y=559 -> state 25 (new)
 - step 37: tap "Pencils off" at y=559 -> state 13
-- step 38: tap "Shuffle" at y=559 -> state 27 (new)
-- step 39: tap "Deck tools" at y=619 -> state 14
-- step 40: tap "Duplicate this card" at y=562 -> state 28 (new)
-- step 41: tap "Change the picture" at y=471 -> state 29 (new)
-- step 42: tap "Character North Star" at y=497 -> state 28
-- step 43: tap "Edit Move name" at y=592 -> state 30 (new)
-- step 44: tap "Done" at y=683 -> state 28
-- step 45: tap "Edit One-line hook" at y=656 -> state 31 (new)
-- step 46: tap "Cancel" at y=394 -> state 32 (new)
-- step 47: tap "Turn over" at y=350 -> state 33 (new)
-- step 48: tap "Edit What it is" at y=-16 -> state 34 (new)
-- step 49: tap "Clear this field" at y=145 -> state 33
-- step 50: tap "Edit Try this" at y=124 -> state 35 (new)
-- step 51: tap "Edit Literary lens (quote; use " / " between lines)" at y=425 -> state 36 (new)
-- step 52: tap "Turn back" at y=528 -> state 32
-- step 53: tap "Previous card" at y=572 -> state 37 (new)
-- step 54: tap "Next card" at y=572 -> state 32
-- step 55: tap "Browse" at y=702 -> state 38 (new)
+- step 38: tap "Shuffle" at y=559 -> state 26 (new)
+- step 39: tap "Deck tools" at y=622 -> state 14
+- step 40: tap "Duplicate this card" at y=562 -> state 27 (new)
+- step 41: tap "Change the picture" at y=471 -> state 28 (new)
+- step 42: tap "Character North Star" at y=497 -> state 27
+- step 43: tap "Edit Move name" at y=592 -> state 29 (new)
+- step 44: tap "Done" at y=683 -> state 27
+- step 45: tap "Edit One-line hook" at y=659 -> state 30 (new)
+- step 46: tap "Cancel" at y=394 -> state 31 (new)
+- step 47: tap "Turn over" at y=350 -> state 32 (new)
+- step 48: tap "Edit What it is" at y=13 -> state 33 (new)
+- step 49: tap "Clear this field" at y=174 -> state 32
+- step 50: tap "Edit Try this" at y=153 -> state 34 (new)
+- step 51: tap "Edit Literary lens (quote; use " / " between lines)" at y=454 -> state 35 (new)
+- step 52: tap "Turn back" at y=528 -> state 36 (new)
+- step 53: tap "Previous card" at y=604 -> state 37 (new)
+- step 54: tap "Next card" at y=604 -> state 36
+- step 55: tap "Browse" at y=734 -> state 38 (new)
 - step 56: tap "First Domino Core Craft · edited" at y=320 -> state 0
 - step 57: tap "Pencils on" at y=559 -> state 39 (new)
 - step 58: tap "Pencils off" at y=559 -> state 40 (new)
-- step 59: tap "Shuffle" at y=559 -> state 37
-- step 60: tap "Deck tools" at y=619 -> state 41 (new)
-- step 61: tap "Undo my edits on this card" at y=622 -> state 41
-- step 62: tap "Delete this card" at y=682 -> state 42 (new)
-- step 63: tap "Tap again to delete" at y=682 -> state 41
-- step 64: tap "Add a new card" at y=394 -> state 43 (new)
-- step 65: tap "Change the picture" at y=-2 -> state 44 (new)
-- step 66: tap "Misbelief Engine" at y=295 -> state 45 (new)
-- step 67: tap "Edit Move name" at y=206 -> state 43
-- step 68: tap "Done" at y=297 -> state 45
-- step 69: tap "Edit One-line hook" at y=270 -> state 46 (new)
-- step 70: tap "Cancel" at y=431 -> state 45
-- step 71: tap "Turn over" at y=350 -> state 47 (new)
-- step 72: tap "Edit What it is" at y=96 -> state 48 (new)
-- step 73: tap "Clear this field" at y=257 -> state 47
-- step 74: tap "Edit Try this" at y=180 -> state 49 (new)
-- step 75: tap "Edit Literary lens (quote; use " / " between lines)" at y=481 -> state 50 (new)
-- step 76: tap "Turn back" at y=528 -> state 51 (new)
-- step 77: tap "Previous card" at y=628 -> state 52 (new)
-- step 78: tap "Next card" at y=628 -> state 51
-- step 79: tap "Browse" at y=758 -> state 38
-- step 80: tap "Character North Star Core Craft" at y=320 -> state 53 (new)
-- step 81: tap "Edit Small note under the hook" at y=720 -> state 54 (new)
-- step 82: tap "Pencils on" at y=559 -> state 55 (new)
-- step 83: tap "Pencils off" at y=559 -> state 56 (new)
-- step 84: tap "Edit Small note under the hook" at y=270 -> state 57 (new)
-- step 85: tap "Shuffle" at y=646 -> state 58 (new)
-- step 86: tap "Deck tools" at y=619 -> state 41
-- step 87: tap "Start over from the original 30" at y=394 -> state 59 (new)
-- step 88: tap "Tap again to erase every edit" at y=394 -> state 60 (new)
-- step 89: tap "Copy edited deck file" at y=777 -> state 60
-- step 90: tap "Download edited deck" at y=394 -> state 61 (new)
-- step 91: tap "Copy cards as text" at y=454 -> state 61
+- step 59: tap "Shuffle" at y=559 -> state 41 (new)
+- step 60: tap "Deck tools" at y=619 -> state 42 (new)
+- step 61: tap "Undo my edits on this card" at y=622 -> state 42
+- step 62: tap "Delete this card" at y=682 -> state 43 (new)
+- step 63: tap "Tap again to delete" at y=682 -> state 42
+- step 64: tap "Add a new card" at y=394 -> state 44 (new)
+- step 65: tap "Change the picture" at y=-2 -> state 45 (new)
+- step 66: tap "Misbelief Engine" at y=295 -> state 46 (new)
+- step 67: tap "Edit Move name" at y=206 -> state 44
+- step 68: tap "Done" at y=297 -> state 46
+- step 69: tap "Edit One-line hook" at y=270 -> state 47 (new)
+- step 70: tap "Cancel" at y=431 -> state 46
+- step 71: tap "Turn over" at y=350 -> state 48 (new)
+- step 72: tap "Edit What it is" at y=96 -> state 49 (new)
+- step 73: tap "Clear this field" at y=257 -> state 48
+- step 74: tap "Edit Try this" at y=180 -> state 50 (new)
+- step 75: tap "Edit Literary lens (quote; use " / " between lines)" at y=481 -> state 51 (new)
+- step 76: tap "Turn back" at y=528 -> state 52 (new)
+- step 77: tap "Previous card" at y=628 -> state 53 (new)
+- step 78: tap "Next card" at y=628 -> state 52
+- step 79: tap "Browse" at y=758 -> state 54 (new)
+- step 80: tap "Character North Star Core Craft" at y=320 -> state 55 (new)
+- step 81: tap "Edit Small note under the hook" at y=720 -> state 56 (new)
+- step 82: tap "Pencils on" at y=559 -> state 57 (new)
+- step 83: tap "Pencils off" at y=559 -> state 58 (new)
+- step 84: tap "Edit Small note under the hook" at y=270 -> state 59 (new)
+- step 85: tap "Shuffle" at y=646 -> state 60 (new)
+- step 86: tap "Deck tools" at y=619 -> state 61 (new)
+- step 87: tap "Start over from the original 30" at y=394 -> state 62 (new)
+- step 88: tap "Tap again to erase every edit" at y=394 -> state 63 (new)
+- step 89: tap "Copy edited deck file" at y=777 -> state 63
+- step 90: tap "Download edited deck" at y=394 -> state 64 (new)
+- step 91: tap "Copy cards as text" at y=454 -> state 64
 - step 92: tap "Back to the cards" at y=619 -> state 5
 - step 93: tap "Change the picture" at y=85 -> state 1
 - step 94: tap "Frictive Want" at y=295 -> state 5
-- step 95: tap "Edit Move name" at y=206 -> state 62 (new)
+- step 95: tap "Edit Move name" at y=206 -> state 65 (new)
 - step 96: tap "Done" at y=297 -> state 5
-- step 97: tap "Edit One-line hook" at y=270 -> state 63 (new)
+- step 97: tap "Edit One-line hook" at y=270 -> state 66 (new)
 - step 98: tap "Cancel" at y=431 -> state 5
 - step 99: tap "Turn over" at y=350 -> state 6
 - step 100: tap "Edit What it is" at y=283 -> state 7
@@ -624,16 +645,16 @@ visible text (first 600 chars):
 - step 104: tap "Turn back" at y=771 -> state 0
 - step 105: tap "Previous card" at y=429 -> state 11
 - step 106: tap "Next card" at y=429 -> state 5
-- step 107: tap "Browse" at y=559 -> state 64 (new)
-- step 108: tap "Misbelief Engine Core Craft" at y=631 -> state 65 (new)
-- step 109: tap "Pencils on" at y=559 -> state 66 (new)
-- step 110: tap "Pencils off" at y=559 -> state 67 (new)
-- step 111: tap "Shuffle" at y=559 -> state 68 (new)
+- step 107: tap "Browse" at y=559 -> state 67 (new)
+- step 108: tap "Misbelief Engine Core Craft" at y=631 -> state 68 (new)
+- step 109: tap "Pencils on" at y=559 -> state 69 (new)
+- step 110: tap "Pencils off" at y=559 -> state 70 (new)
+- step 111: tap "Shuffle" at y=559 -> state 71 (new)
 - step 112: tap "Deck tools" at y=619 -> state 14
-- step 113: tap "Edit the small note under the hook" at y=502 -> state 69 (new)
-- step 114: tap "Change the picture" at y=471 -> state 70 (new)
-- step 115: tap "Kishōtenketsu Turn" at y=295 -> state 68
-- step 116: tap "Edit Move name" at y=206 -> state 71 (new)
-- step 117: tap "Done" at y=297 -> state 68
-- step 118: tap "Edit One-line hook" at y=270 -> state 72 (new)
-- step 119: tap "Cancel" at y=431 -> state 68
+- step 113: tap "Edit the small note under the hook" at y=502 -> state 72 (new)
+- step 114: tap "Change the picture" at y=471 -> state 73 (new)
+- step 115: tap "Kishōtenketsu Turn" at y=295 -> state 71
+- step 116: tap "Edit Move name" at y=206 -> state 74 (new)
+- step 117: tap "Done" at y=297 -> state 71
+- step 118: tap "Edit One-line hook" at y=270 -> state 75 (new)
+- step 119: tap "Cancel" at y=431 -> state 71

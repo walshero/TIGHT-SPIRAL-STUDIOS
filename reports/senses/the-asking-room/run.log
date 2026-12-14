@@ -1,6 +1,8 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./the-asking-room.html
   SENSES CRAWL  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af
-    states 65 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    states 74 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  1/1 screens reached: room
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-asking-room/manifest.json
 -- ears
@@ -8,12 +10,12 @@
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af  (120 taps, 65 states)
+  STUDIO FINGERS · PLAY  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af  (120 taps, 74 states)
   VERDICT PASS
 -- feel
   FEEL PROBE  the-asking-room.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 253  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 263  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./the-asking-room.html
@@ -22,6 +24,6 @@
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af
-    sighted.md 583 lines · ear.md 462 lines · fingers-states.json: 46 under-floor targets across 65 states
+    sighted.md 646 lines · ear.md 507 lines · fingers-states.json: 60 under-floor targets across 74 states
 == SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-asking-room; they predict, the founder's play grades)
 exit=0

@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./cliche-field.html
   SENSES CRAWL  cliche-field.html  md5 f31fef6a01542952515881f792a469ff
     states 2 · steps 22 · audio sources 0 · page errors 0 · external requests 0
@@ -14,7 +16,7 @@
 -- feel
   FEEL PROBE  cliche-field.html
     taps 8  answered 8  median first answer ~60 ms
-    frames 459  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 434  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under p.rules in this state, so a tap cannot reach it
     == PASS
 -- top floor

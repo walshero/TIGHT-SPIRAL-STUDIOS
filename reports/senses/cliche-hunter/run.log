@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./cliche-hunter.html
   SENSES CRAWL  cliche-hunter.html  md5 bd6d70cb8c4fe8dd11dab5c56a952ab6
     states 109 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -15,7 +17,7 @@
 -- feel
   FEEL PROBE  cliche-hunter.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 131  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 132  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./cliche-hunter.html

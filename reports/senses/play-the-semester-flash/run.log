@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./play-the-semester-flash.html
   SENSES CRAWL  play-the-semester-flash.html  md5 f3a60938c59c1c73ada26512f2fab350
     states 4 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -15,7 +17,7 @@
 -- feel
   FEEL PROBE  play-the-semester-flash.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 221  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 221  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap button#asInstructor: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -

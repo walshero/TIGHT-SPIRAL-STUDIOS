@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./cliche-cabinet.html
   SENSES CRAWL  cliche-cabinet.html  md5 e679f8c9d8d61ec0d3eeede32631b0a2
     states 2 · steps 9 · audio sources 0 · page errors 0 · external requests 0
@@ -14,7 +16,7 @@
 -- feel
   FEEL PROBE  cliche-cabinet.html
     taps 0  answered 0  median first answer ~None ms
-    frames 173  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 173  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED a "1
   Cliché Field
   AFTER ASTEROIDS" sits under div.rotate in this state, so a tap cannot reach it

@@ -1,3 +1,5 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 == STUDIO SENSES  ./trail-notes.html
   SENSES CRAWL  trail-notes.html  md5 77d537197bb8eafbc2783b31f35c3673
     states 5 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -14,7 +16,7 @@
 -- feel
   FEEL PROBE  trail-notes.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 148  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 146  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./trail-notes.html
