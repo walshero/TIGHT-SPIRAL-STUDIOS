@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — reading-the-fireground.html
 
-build reading-the-fireground.html · md5 4e365216fb8e56ba16dee10af7d00d37 · crawled 2026-12-14T18:49:44+0000 · viewport 400x840
+build reading-the-fireground.html · md5 4e365216fb8e56ba16dee10af7d00d37 · crawled 2026-12-14T19:17:29+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

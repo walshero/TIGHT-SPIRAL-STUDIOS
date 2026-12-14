@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — cliche-cowpaths.html
 
-build cliche-cowpaths.html · md5 6d1af3c3cae07bac5f0d12907b13e7f4 · crawled 2026-12-14T17:00:41+0000 · viewport 400x840
+build cliche-cowpaths.html · md5 1b75c768b1ec068bb148c77ac2401ff1 · crawled 2026-12-14T19:11:55+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

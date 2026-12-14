@@ -1,18 +1,14 @@
 {
  "build": "./fys_fys-treasure-trove.html",
- "taps": 9,
- "answered": 9,
+ "taps": 12,
+ "answered": 12,
  "median_first_ms": 60,
- "frames": 920,
+ "frames": 1260,
  "p50_ms": 16.7,
  "p95_ms": 16.7,
  "longest_task_ms": 0,
  "halts": [],
- "warns": [
-  "could not tap a: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
-  "could not tap a: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
-  "could not tap a: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
- ],
+ "warns": [],
  "rows": [
   {
    "control": "a",
@@ -34,6 +30,12 @@
   },
   {
    "control": "a",
+   "label": "The Common Reading\nThe OneBook",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "a",
    "label": "The Calendar Engine\nThe weekly",
    "first_ms": 60,
    "ambient": 0.0
@@ -46,7 +48,19 @@
   },
   {
    "control": "a",
+   "label": "The Expansion Frontier\nWhere t",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "a",
    "label": "The Quick-Start Lantern\nNew to",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "a",
+   "label": "The Logbook\nFaculty voices fro",
    "first_ms": 60,
    "ambient": 0.0
   },

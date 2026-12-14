@@ -1,35 +1,34 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./workshop-wall.html
-  SENSES CRAWL  workshop-wall.html  md5 eddf0fb3efbbf7dbcbe72ebb2f8da451
+  SENSES CRAWL  workshop-wall.html  md5 bae72f5143d6227021bff8194e91b501
     states 2 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  1/1 screens reached: wall
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/workshop-wall/manifest.json
 -- ears
-  STUDIO EARS · LAYER 1  workshop-wall.html  md5 eddf0fb3efbbf7dbcbe72ebb2f8da451
+  STUDIO EARS · LAYER 1  workshop-wall.html  md5 bae72f5143d6227021bff8194e91b501
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  workshop-wall.html  md5 eddf0fb3efbbf7dbcbe72ebb2f8da451  (120 taps, 2 states)
+  STUDIO FINGERS · PLAY  workshop-wall.html  md5 bae72f5143d6227021bff8194e91b501  (120 taps, 2 states)
   VERDICT PASS
 -- feel
   FEEL PROBE  workshop-wall.html
     taps 7  answered 7  median first answer ~60 ms
-    frames 289  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 294  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./workshop-wall.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 5 defect(s):
-         TOKEN_ROLE --accent is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --accent2 is BOTH text and decoration. Light may be dim; text may not. Split it.
-         ESCAPED_TEXT [default x2.0] div.name "Implication" leaves div.head by 12px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] div.name "Compression" leaves div.head by 25px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] div.name "The Unflinching Line" leaves div.head by 14px on the X axis. A word outside its box is a word the reader has to chase.
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  workshop-wall.html  md5 eddf0fb3efbbf7dbcbe72ebb2f8da451
+  PERSONAS  workshop-wall.html  md5 bae72f5143d6227021bff8194e91b501
     sighted.md 142 lines · ear.md 147 lines · fingers-states.json: 0 under-floor targets across 2 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/workshop-wall; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/workshop-wall; they predict, the founder's play grades)
+exit=0

@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — table-four.html
 
-build table-four.html · md5 1ddab6755c71e07670f74385e324fdb3 · crawled 2026-12-14T17:33:35+0000 · viewport 400x840
+build table-four.html · md5 1ddab6755c71e07670f74385e324fdb3 · crawled 2026-12-14T19:21:10+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -129,3 +129,63 @@ visible text (first 600 chars):
 - step 57: tap "AGAIN Work the same Friday differently" at y=390 -> state 0
 - step 58: tap "NOTICE TABLE 1 Two-top by the window" at y=379 -> state 1
 - step 59: tap "NOTICE TABLE 2 The wall table" at y=469 -> state 2
+- step 60: tap "NOTICE TABLE 3 Four-top, working dinner" at y=559 -> state 3
+- step 61: tap "NOTICE TABLE 4 The family — two children, two and four" at y=648 -> state 4
+- step 62: tap "NOTICE TABLE 5 The corner table" at y=738 -> state 5
+- step 63: tap "Back a beat" at y=679 -> state 0
+- step 64: tap "Start over" at y=679 -> state 0
+- step 65: tap "SERVE Run the corner plate before it dies under the lamp" at y=367 -> state 1
+- step 66: tap "SERVE Go to the wall table and give them a real number" at y=367 -> state 2
+- step 67: tap "SERVE Take the round to the bar yourself, right now" at y=367 -> state 3
+- step 68: tap "SERVE Get the bottle from the cellar so the bartender stays " at y=367 -> state 4
+- step 69: tap "SERVE Drop the check on the four-top before they have to ask" at y=367 -> state 5
+- step 70: tap "SERVE Get to table four" at y=367 -> state 6
+- step 71: tap "SERVE Cover the door yourself and seat them" at y=396 -> state 7
+- step 72: tap "SERVE Stop at the window table and learn who they are" at y=367 -> state 8
+- step 73: tap "AGAIN Work the same Friday differently" at y=390 -> state 0
+- step 74: tap "NOTICE TABLE 1 Two-top by the window" at y=379 -> state 1
+- step 75: tap "NOTICE TABLE 2 The wall table" at y=469 -> state 2
+- step 76: tap "NOTICE TABLE 3 Four-top, working dinner" at y=559 -> state 3
+- step 77: tap "NOTICE TABLE 4 The family — two children, two and four" at y=648 -> state 4
+- step 78: tap "NOTICE TABLE 5 The corner table" at y=738 -> state 5
+- step 79: tap "Back a beat" at y=679 -> state 0
+- step 80: tap "Start over" at y=679 -> state 0
+- step 81: tap "SERVE Run the corner plate before it dies under the lamp" at y=367 -> state 1
+- step 82: tap "SERVE Go to the wall table and give them a real number" at y=367 -> state 2
+- step 83: tap "SERVE Take the round to the bar yourself, right now" at y=367 -> state 3
+- step 84: tap "SERVE Get the bottle from the cellar so the bartender stays " at y=367 -> state 4
+- step 85: tap "SERVE Drop the check on the four-top before they have to ask" at y=367 -> state 5
+- step 86: tap "SERVE Get to table four" at y=367 -> state 6
+- step 87: tap "SERVE Cover the door yourself and seat them" at y=396 -> state 7
+- step 88: tap "SERVE Stop at the window table and learn who they are" at y=367 -> state 8
+- step 89: tap "AGAIN Work the same Friday differently" at y=390 -> state 0
+- step 90: tap "NOTICE TABLE 1 Two-top by the window" at y=379 -> state 1
+- step 91: tap "NOTICE TABLE 2 The wall table" at y=469 -> state 2
+- step 92: tap "NOTICE TABLE 3 Four-top, working dinner" at y=559 -> state 3
+- step 93: tap "NOTICE TABLE 4 The family — two children, two and four" at y=648 -> state 4
+- step 94: tap "NOTICE TABLE 5 The corner table" at y=738 -> state 5
+- step 95: tap "Back a beat" at y=679 -> state 0
+- step 96: tap "Start over" at y=679 -> state 0
+- step 97: tap "SERVE Run the corner plate before it dies under the lamp" at y=367 -> state 1
+- step 98: tap "SERVE Go to the wall table and give them a real number" at y=367 -> state 2
+- step 99: tap "SERVE Take the round to the bar yourself, right now" at y=367 -> state 3
+- step 100: tap "SERVE Get the bottle from the cellar so the bartender stays " at y=367 -> state 4
+- step 101: tap "SERVE Drop the check on the four-top before they have to ask" at y=367 -> state 5
+- step 102: tap "SERVE Get to table four" at y=367 -> state 6
+- step 103: tap "SERVE Cover the door yourself and seat them" at y=396 -> state 7
+- step 104: tap "SERVE Stop at the window table and learn who they are" at y=367 -> state 8
+- step 105: tap "AGAIN Work the same Friday differently" at y=390 -> state 0
+- step 106: tap "NOTICE TABLE 1 Two-top by the window" at y=379 -> state 1
+- step 107: tap "NOTICE TABLE 2 The wall table" at y=469 -> state 2
+- step 108: tap "NOTICE TABLE 3 Four-top, working dinner" at y=559 -> state 3
+- step 109: tap "NOTICE TABLE 4 The family — two children, two and four" at y=648 -> state 4
+- step 110: tap "NOTICE TABLE 5 The corner table" at y=738 -> state 5
+- step 111: tap "Back a beat" at y=679 -> state 0
+- step 112: tap "Start over" at y=679 -> state 0
+- step 113: tap "SERVE Run the corner plate before it dies under the lamp" at y=367 -> state 1
+- step 114: tap "SERVE Go to the wall table and give them a real number" at y=367 -> state 2
+- step 115: tap "SERVE Take the round to the bar yourself, right now" at y=367 -> state 3
+- step 116: tap "SERVE Get the bottle from the cellar so the bartender stays " at y=367 -> state 4
+- step 117: tap "SERVE Drop the check on the four-top before they have to ask" at y=367 -> state 5
+- step 118: tap "SERVE Get to table four" at y=367 -> state 6
+- step 119: tap "SERVE Cover the door yourself and seat them" at y=396 -> state 7

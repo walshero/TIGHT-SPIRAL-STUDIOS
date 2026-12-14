@@ -1,48 +1,38 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./ai-resilient-assignment.html
-  SENSES CRAWL  ai-resilient-assignment.html  md5 854bac4ca23d7103bfd07bf38d3c975a
-    states 15 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+  SENSES CRAWL  ai-resilient-assignment.html  md5 d2346cf4ca3ae3e1ea5efa051b8ffd9c
+    states 14 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/ai-resilient-assignment/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  ai-resilient-assignment.html  md5 854bac4ca23d7103bfd07bf38d3c975a
+  STUDIO EARS · LAYER 1  ai-resilient-assignment.html  md5 d2346cf4ca3ae3e1ea5efa051b8ffd9c
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  ai-resilient-assignment.html  md5 854bac4ca23d7103bfd07bf38d3c975a  (120 taps, 15 states)
+  STUDIO FINGERS · PLAY  ai-resilient-assignment.html  md5 d2346cf4ca3ae3e1ea5efa051b8ffd9c  (120 taps, 14 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  ai-resilient-assignment.html
     taps 26  answered 26  median first answer ~60 ms
-    frames 823  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 782  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./ai-resilient-assignment.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 15 defect(s):
-         TOKEN_ROLE --brass-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --cool-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --ink-3 is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --live-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --warn-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOUCH_TARGET [default] input 308x37px (floor 44)
-         TOUCH_TARGET [default] button 134x34px (floor 44)
-         TOUCH_TARGET [default] button 276x34px (floor 44)
-         TOUCH_TARGET [default] button.btn 152x37px (floor 44)
-         TOUCH_TARGET [default] button.btn 173x39px (floor 44)
+       HALT — 1 defect(s):
          IMAGE_FLOOR [default] first screen is 1% image (floor 50). 2 scene element(s): svg, svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
-         ESCAPED_TEXT [default x1.0] pre "AI-RESILIENT ASSIGNMENT — AU" leaves div.stage by 66px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x1.5] pre "AI-RESILIENT ASSIGNMENT — AU" leaves div.stage by 209px on the Y axis. A word outside its box is a word the reader has to chase.
-         ... +1 more
-       ADAPTIVITY — 12 advisory (not a HALT; OS §3.1 selectable profiles):
-         ... +2 more
+       ADAPTIVITY — 9 advisory (not a HALT; OS §3.1 selectable profiles):
     === 1 of 1 at HALT ===
 -- personas
-  PERSONAS  ai-resilient-assignment.html  md5 854bac4ca23d7103bfd07bf38d3c975a
-    sighted.md 233 lines · ear.md 212 lines · fingers-states.json: 90 under-floor targets across 15 states
+  PERSONAS  ai-resilient-assignment.html  md5 d2346cf4ca3ae3e1ea5efa051b8ffd9c
+    sighted.md 226 lines · ear.md 207 lines · fingers-states.json: 0 under-floor targets across 14 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/ai-resilient-assignment; they predict, the founder's play grades)
 exit=1

@@ -1,5 +1,10 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./cliche-cabinet.html
   SENSES CRAWL  cliche-cabinet.html  md5 e679f8c9d8d61ec0d3eeede32631b0a2
     states 2 · steps 9 · audio sources 0 · page errors 0 · external requests 0
@@ -16,7 +21,7 @@ eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 -- feel
   FEEL PROBE  cliche-cabinet.html
     taps 0  answered 0  median first answer ~None ms
-    frames 173  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 173  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN COVERED a "1
   Cliché Field
   AFTER ASTEROIDS" sits under div.rotate in this state, so a tap cannot reach it

@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — the-tell.html
 
-build the-tell.html · md5 5312b9da801256fb11fd34d8050d8e92 · crawled 2026-12-14T17:10:02+0000 · viewport 400x840
+build the-tell.html · md5 04a3de34268d60a8fa8b957060f1fd2a · crawled 2026-12-14T19:22:43+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

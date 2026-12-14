@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — cliche-city.html
 
-build cliche-city.html · md5 25538605bae2b0766c0be6bfe74beb1f · crawled 2026-12-14T18:49:17+0000 · viewport 400x840
+build cliche-city.html · md5 25538605bae2b0766c0be6bfe74beb1f · crawled 2026-12-14T19:11:27+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

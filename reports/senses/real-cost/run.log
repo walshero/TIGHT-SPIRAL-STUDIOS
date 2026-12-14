@@ -1,22 +1,27 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./real-cost.html
-  SENSES CRAWL  real-cost.html  md5 3797fb8c761aa246d3dee11766df51f6
+  SENSES CRAWL  real-cost.html  md5 041f4192fd13e7425b4cc9a5853e608e
     states 9 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/real-cost/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  real-cost.html  md5 3797fb8c761aa246d3dee11766df51f6
+  STUDIO EARS · LAYER 1  real-cost.html  md5 041f4192fd13e7425b4cc9a5853e608e
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  real-cost.html  md5 3797fb8c761aa246d3dee11766df51f6  (120 taps, 9 states)
+  STUDIO FINGERS · PLAY  real-cost.html  md5 041f4192fd13e7425b4cc9a5853e608e  (120 taps, 9 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  real-cost.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 662  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 669  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap input#c0-trip: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -37,18 +42,11 @@ eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
   PASS ./real-cost.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 8 defect(s):
-         TOKEN_ROLE --brass-fill is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --cool-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOUCH_TARGET [default] input 268x26px (floor 44)
-         TOUCH_TARGET [default] input.numin 150x41px (floor 44)
-         TOUCH_TARGET [default] button.btn 177x40px (floor 44)
-         TOUCH_TARGET [default] button.btn 169x42px (floor 44)
+       HALT — 1 defect(s):
          IMAGE_FLOOR [default] first screen is 3% image (floor 50). 2 scene element(s): svg, svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
     === 1 of 1 at HALT ===
 -- personas
-  PERSONAS  real-cost.html  md5 3797fb8c761aa246d3dee11766df51f6
-    sighted.md 191 lines · ear.md 182 lines · fingers-states.json: 6 under-floor targets across 9 states
+  PERSONAS  real-cost.html  md5 041f4192fd13e7425b4cc9a5853e608e
+    sighted.md 191 lines · ear.md 182 lines · fingers-states.json: 0 under-floor targets across 9 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/real-cost; they predict, the founder's play grades)
 exit=1

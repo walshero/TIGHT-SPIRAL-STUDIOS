@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — real-cost.html
 
-build real-cost.html · md5 3797fb8c761aa246d3dee11766df51f6 · crawled 2026-12-14T17:07:03+0000 · viewport 400x840
+build real-cost.html · md5 041f4192fd13e7425b4cc9a5853e608e · crawled 2026-12-14T19:17:26+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -35,7 +35,7 @@ visible text (first 600 chars):
 ## State 4  (reached by: step 4: Show me the whole number)
 screenshot: states/04.png
 headings: ['Real cost — the small number, at the size of a whole semester.', 'The Whole Bill']
-controls in view: ['The studio', 'The cabinet', 'Your guess', 'Show me the whole number']
+controls in view: ['The studio', 'The cabinet', 'Show me the whole number']
 visible text (first 600 chars):
 > Studio / Cabinet /  / Last updated December 14, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
 
@@ -73,28 +73,28 @@ visible text (first 600 chars):
 - step 1: tap "TWO The Hours" at y=737 -> state 1 (new)
 - step 2: tap "THREE The Book" at y=804 -> state 2 (new)
 - step 3: tap "FOUR The Whole Bill" at y=804 -> state 3 (new)
-- step 4: tap "Show me the whole number" at y=493 -> state 4 (new)
+- step 4: tap "Show me the whole number" at y=489 -> state 4 (new)
 - step 5: tap "‹ Back: the book" at y=600 -> state 2
-- step 6: tap "Show me cost per use" at y=493 -> state 5 (new)
+- step 6: tap "Show me cost per use" at y=489 -> state 5 (new)
 - step 7: tap "‹ Back: the hours" at y=600 -> state 1
-- step 8: tap "Show me the hours" at y=493 -> state 6 (new)
+- step 8: tap "Show me the hours" at y=489 -> state 6 (new)
 - step 9: tap "‹ Back: the commute" at y=600 -> state 0
-- step 10: tap "Show me the total" at y=511 -> state 7 (new)
-- step 11: tap "Next: the hours ›" at y=618 -> state 1
+- step 10: tap "Show me the total" at y=505 -> state 7 (new)
+- step 11: tap "Next: the hours ›" at y=616 -> state 1
 - step 12: tap "Next: the book ›" at y=600 -> state 2
 - step 13: tap "Next: the whole bill ›" at y=600 -> state 3
 - step 14: tap "See what you read ›" at y=600 -> state 8 (new)
 - step 15: tap "TWO The Hours" at y=737 -> state 1
 - step 16: tap "THREE The Book" at y=804 -> state 2
 - step 17: tap "FOUR The Whole Bill" at y=804 -> state 3
-- step 18: tap "Show me the whole number" at y=400 -> state 4 — screen text did not change
+- step 18: tap "Show me the whole number" at y=398 -> state 4 — screen text did not change
 - step 19: tap "‹ Back: the book" at y=600 -> state 2
-- step 20: tap "Show me cost per use" at y=400 -> state 5 — screen text did not change
+- step 20: tap "Show me cost per use" at y=398 -> state 5 — screen text did not change
 - step 21: tap "‹ Back: the hours" at y=600 -> state 1
-- step 22: tap "Show me the hours" at y=400 -> state 6 — screen text did not change
+- step 22: tap "Show me the hours" at y=398 -> state 6 — screen text did not change
 - step 23: tap "‹ Back: the commute" at y=600 -> state 0
-- step 24: tap "Show me the total" at y=400 -> state 7 — screen text did not change
-- step 25: tap "Next: the hours ›" at y=618 -> state 1
+- step 24: tap "Show me the total" at y=398 -> state 7 — screen text did not change
+- step 25: tap "Next: the hours ›" at y=616 -> state 1
 - step 26: tap "Next: the book ›" at y=600 -> state 2
 - step 27: tap "Next: the whole bill ›" at y=600 -> state 3
 - step 28: tap "See what you read ›" at y=600 -> state 8
@@ -104,7 +104,7 @@ visible text (first 600 chars):
 - step 32: tap "‹ Back: the book" at y=600 -> state 2
 - step 33: tap "‹ Back: the hours" at y=600 -> state 1
 - step 34: tap "‹ Back: the commute" at y=600 -> state 0
-- step 35: tap "Next: the hours ›" at y=618 -> state 1
+- step 35: tap "Next: the hours ›" at y=616 -> state 1
 - step 36: tap "Next: the book ›" at y=600 -> state 2
 - step 37: tap "Next: the whole bill ›" at y=600 -> state 3
 - step 38: tap "See what you read ›" at y=600 -> state 8
@@ -114,7 +114,7 @@ visible text (first 600 chars):
 - step 42: tap "‹ Back: the book" at y=600 -> state 2
 - step 43: tap "‹ Back: the hours" at y=600 -> state 1
 - step 44: tap "‹ Back: the commute" at y=600 -> state 0
-- step 45: tap "Next: the hours ›" at y=618 -> state 1
+- step 45: tap "Next: the hours ›" at y=616 -> state 1
 - step 46: tap "Next: the book ›" at y=600 -> state 2
 - step 47: tap "Next: the whole bill ›" at y=600 -> state 3
 - step 48: tap "See what you read ›" at y=600 -> state 8
@@ -124,7 +124,7 @@ visible text (first 600 chars):
 - step 52: tap "‹ Back: the book" at y=600 -> state 2
 - step 53: tap "‹ Back: the hours" at y=600 -> state 1
 - step 54: tap "‹ Back: the commute" at y=600 -> state 0
-- step 55: tap "Next: the hours ›" at y=618 -> state 1
+- step 55: tap "Next: the hours ›" at y=616 -> state 1
 - step 56: tap "Next: the book ›" at y=600 -> state 2
 - step 57: tap "Next: the whole bill ›" at y=600 -> state 3
 - step 58: tap "See what you read ›" at y=600 -> state 8
@@ -134,7 +134,7 @@ visible text (first 600 chars):
 - step 62: tap "‹ Back: the book" at y=600 -> state 2
 - step 63: tap "‹ Back: the hours" at y=600 -> state 1
 - step 64: tap "‹ Back: the commute" at y=600 -> state 0
-- step 65: tap "Next: the hours ›" at y=618 -> state 1
+- step 65: tap "Next: the hours ›" at y=616 -> state 1
 - step 66: tap "Next: the book ›" at y=600 -> state 2
 - step 67: tap "Next: the whole bill ›" at y=600 -> state 3
 - step 68: tap "See what you read ›" at y=600 -> state 8
@@ -144,7 +144,7 @@ visible text (first 600 chars):
 - step 72: tap "‹ Back: the book" at y=600 -> state 2
 - step 73: tap "‹ Back: the hours" at y=600 -> state 1
 - step 74: tap "‹ Back: the commute" at y=600 -> state 0
-- step 75: tap "Next: the hours ›" at y=618 -> state 1
+- step 75: tap "Next: the hours ›" at y=616 -> state 1
 - step 76: tap "Next: the book ›" at y=600 -> state 2
 - step 77: tap "Next: the whole bill ›" at y=600 -> state 3
 - step 78: tap "See what you read ›" at y=600 -> state 8
@@ -154,7 +154,7 @@ visible text (first 600 chars):
 - step 82: tap "‹ Back: the book" at y=600 -> state 2
 - step 83: tap "‹ Back: the hours" at y=600 -> state 1
 - step 84: tap "‹ Back: the commute" at y=600 -> state 0
-- step 85: tap "Next: the hours ›" at y=618 -> state 1
+- step 85: tap "Next: the hours ›" at y=616 -> state 1
 - step 86: tap "Next: the book ›" at y=600 -> state 2
 - step 87: tap "Next: the whole bill ›" at y=600 -> state 3
 - step 88: tap "See what you read ›" at y=600 -> state 8
@@ -164,7 +164,7 @@ visible text (first 600 chars):
 - step 92: tap "‹ Back: the book" at y=600 -> state 2
 - step 93: tap "‹ Back: the hours" at y=600 -> state 1
 - step 94: tap "‹ Back: the commute" at y=600 -> state 0
-- step 95: tap "Next: the hours ›" at y=618 -> state 1
+- step 95: tap "Next: the hours ›" at y=616 -> state 1
 - step 96: tap "Next: the book ›" at y=600 -> state 2
 - step 97: tap "Next: the whole bill ›" at y=600 -> state 3
 - step 98: tap "See what you read ›" at y=600 -> state 8
@@ -174,7 +174,7 @@ visible text (first 600 chars):
 - step 102: tap "‹ Back: the book" at y=600 -> state 2
 - step 103: tap "‹ Back: the hours" at y=600 -> state 1
 - step 104: tap "‹ Back: the commute" at y=600 -> state 0
-- step 105: tap "Next: the hours ›" at y=618 -> state 1
+- step 105: tap "Next: the hours ›" at y=616 -> state 1
 - step 106: tap "Next: the book ›" at y=600 -> state 2
 - step 107: tap "Next: the whole bill ›" at y=600 -> state 3
 - step 108: tap "See what you read ›" at y=600 -> state 8
@@ -184,7 +184,7 @@ visible text (first 600 chars):
 - step 112: tap "‹ Back: the book" at y=600 -> state 2
 - step 113: tap "‹ Back: the hours" at y=600 -> state 1
 - step 114: tap "‹ Back: the commute" at y=600 -> state 0
-- step 115: tap "Next: the hours ›" at y=618 -> state 1
+- step 115: tap "Next: the hours ›" at y=616 -> state 1
 - step 116: tap "Next: the book ›" at y=600 -> state 2
 - step 117: tap "Next: the whole bill ›" at y=600 -> state 3
 - step 118: tap "See what you read ›" at y=600 -> state 8

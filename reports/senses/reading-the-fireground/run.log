@@ -1,5 +1,10 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
 eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./reading-the-fireground.html
   SENSES CRAWL  reading-the-fireground.html  md5 4e365216fb8e56ba16dee10af7d00d37
     states 60 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -16,7 +21,7 @@ eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
 -- feel
   FEEL PROBE  reading-the-fireground.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 248  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 247  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -

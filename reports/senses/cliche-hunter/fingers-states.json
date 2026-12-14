@@ -1,5 +1,5 @@
 {
- "stamp": "build cliche-hunter.html \u00b7 md5 bd6d70cb8c4fe8dd11dab5c56a952ab6 \u00b7 crawled 2026-12-14T17:33:34+0000 \u00b7 viewport 400x840",
+ "stamp": "build cliche-hunter.html \u00b7 md5 b36414dfc87c04b8ff82d551d97c6a3f \u00b7 crawled 2026-12-14T19:11:45+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -206,7 +206,7 @@
      5
     ],
     [
-     "so much depends",
+     "and time will heal it all in t",
      293
     ]
    ]
@@ -225,7 +225,7 @@
      5
     ],
     [
-     "so much depends",
+     "and time will heal it all in t",
      293
     ]
    ]
@@ -244,7 +244,7 @@
      5
     ],
     [
-     "so much depends",
+     "and time will heal it all in t",
      293
     ]
    ]
@@ -263,7 +263,7 @@
      5
     ],
     [
-     "so much depends",
+     "and time will heal it all in t",
      293
     ]
    ]
@@ -282,7 +282,7 @@
      5
     ],
     [
-     "so much depends",
+     "and time will heal it all in t",
      293
     ]
    ]
@@ -293,7 +293,7 @@
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "a heart as good as gold",
+     "as sure as the sun will rise a",
      89
     ],
     [
@@ -301,7 +301,7 @@
      151
     ],
     [
-     "as sure as the sun will rise a",
+     "a heart as good as gold",
      214
     ]
    ]
@@ -312,7 +312,7 @@
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "a heart as good as gold",
+     "as sure as the sun will rise a",
      89
     ],
     [
@@ -320,7 +320,7 @@
      151
     ],
     [
-     "as sure as the sun will rise a",
+     "a heart as good as gold",
      214
     ]
    ]
@@ -331,7 +331,7 @@
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "against all odds, come what ma",
+     "and time will heal it all in t",
      88
     ],
     [
@@ -339,7 +339,7 @@
      151
     ],
     [
-     "and time will heal it all in t",
+     "against all odds, come what ma",
      213
     ]
    ]
@@ -350,7 +350,7 @@
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "against all odds, come what ma",
+     "and time will heal it all in t",
      88
     ],
     [
@@ -358,7 +358,7 @@
      151
     ],
     [
-     "and time will heal it all in t",
+     "against all odds, come what ma",
      213
     ]
    ]
@@ -369,7 +369,7 @@
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "against all odds, come what ma",
+     "and time will heal it all in t",
      88
     ],
     [
@@ -377,7 +377,7 @@
      151
     ],
     [
-     "and time will heal it all in t",
+     "against all odds, come what ma",
      213
     ]
    ]
@@ -806,15 +806,15 @@
      -36
     ],
     [
-     "without a care in the world",
+     "on silent haunches",
      26
     ],
     [
-     "on silent haunches",
+     "without a care in the world",
      89
     ],
     [
-     "and then moves on.",
+     "against all odds, come what ma",
      267
     ]
    ]
@@ -1076,6 +1076,1026 @@
      5
     ]
    ]
+  },
+  {
+   "state": 57,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "And frogs in the pools singing",
+     50
+    ],
+    [
+     "as sure as the sun will rise a",
+     112
+    ],
+    [
+     "a heart as good as gold",
+     175
+    ]
+   ]
+  },
+  {
+   "state": 58,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "And frogs in the pools singing",
+     50
+    ],
+    [
+     "as sure as the sun will rise a",
+     112
+    ],
+    [
+     "a heart as good as gold",
+     175
+    ]
+   ]
+  },
+  {
+   "state": 59,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "And frogs in the pools singing",
+     50
+    ],
+    [
+     "as sure as the sun will rise a",
+     112
+    ],
+    [
+     "a heart as good as gold",
+     175
+    ]
+   ]
+  },
+  {
+   "state": 60,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "And frogs in the pools singing",
+     50
+    ],
+    [
+     "as sure as the sun will rise a",
+     139
+    ],
+    [
+     "a heart as good as gold",
+     201
+    ]
+   ]
+  },
+  {
+   "state": 61,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "And frogs in the pools singing",
+     50
+    ],
+    [
+     "as sure as the sun will rise a",
+     112
+    ],
+    [
+     "a heart as good as gold",
+     175
+    ]
+   ]
+  },
+  {
+   "state": 62,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "And frogs in the pools singing",
+     50
+    ],
+    [
+     "as sure as the sun will rise a",
+     112
+    ],
+    [
+     "a heart as good as gold",
+     175
+    ]
+   ]
+  },
+  {
+   "state": 63,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "And frogs in the pools singing",
+     50
+    ],
+    [
+     "as sure as the sun will rise a",
+     112
+    ],
+    [
+     "a heart as good as gold",
+     175
+    ]
+   ]
+  },
+  {
+   "state": 64,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "And frogs in the pools singing",
+     50
+    ],
+    [
+     "as sure as the sun will rise a",
+     112
+    ],
+    [
+     "a heart as good as gold",
+     175
+    ]
+   ]
+  },
+  {
+   "state": 65,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 66,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "And blossoms pure as the drive",
+     -54
+    ],
+    [
+     "And trees all dressed in their",
+     36
+    ],
+    [
+     "when all is said and done",
+     267
+    ]
+   ]
+  },
+  {
+   "state": 67,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "And blossoms pure as the drive",
+     -54
+    ],
+    [
+     "And trees all dressed in their",
+     36
+    ],
+    [
+     "when all is said and done",
+     267
+    ]
+   ]
+  },
+  {
+   "state": 68,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "and time will heal it all in t",
+     22
+    ],
+    [
+     "against all odds, come what ma",
+     85
+    ],
+    [
+     "Whistling their whims on a low",
+     148
+    ]
+   ]
+  },
+  {
+   "state": 69,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "and time will heal it all in t",
+     22
+    ],
+    [
+     "against all odds, come what ma",
+     85
+    ],
+    [
+     "Whistling their whims on a low",
+     148
+    ]
+   ]
+  },
+  {
+   "state": 70,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Will care at last when it is d",
+     -13
+    ],
+    [
+     "when all is said and done",
+     49
+    ],
+    [
+     "against all odds, come what ma",
+     254
+    ]
+   ]
+  },
+  {
+   "state": 71,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Will care at last when it is d",
+     -13
+    ],
+    [
+     "when all is said and done",
+     49
+    ],
+    [
+     "against all odds, come what ma",
+     254
+    ]
+   ]
+  },
+  {
+   "state": 72,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "If mankind perished utterly;",
+     49
+    ],
+    [
+     "a heart as good as gold",
+     112
+    ],
+    [
+     "as sure as the sun will rise a",
+     174
+    ]
+   ]
+  },
+  {
+   "state": 73,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "And Spring herself, when she w",
+     -40
+    ],
+    [
+     "in the still of the night",
+     49
+    ],
+    [
+     "when all is said and done",
+     111
+    ]
+   ]
+  },
+  {
+   "state": 74,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "If mankind perished utterly;",
+     49
+    ],
+    [
+     "a heart as good as gold",
+     112
+    ],
+    [
+     "as sure as the sun will rise a",
+     174
+    ]
+   ]
+  },
+  {
+   "state": 75,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "If mankind perished utterly;",
+     49
+    ],
+    [
+     "a heart as good as gold",
+     112
+    ],
+    [
+     "as sure as the sun will rise a",
+     174
+    ]
+   ]
+  },
+  {
+   "state": 76,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "If mankind perished utterly;",
+     49
+    ],
+    [
+     "a heart as good as gold",
+     112
+    ],
+    [
+     "as sure as the sun will rise a",
+     174
+    ]
+   ]
+  },
+  {
+   "state": 77,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "If mankind perished utterly;",
+     49
+    ],
+    [
+     "a heart as good as gold",
+     112
+    ],
+    [
+     "as sure as the sun will rise a",
+     174
+    ]
+   ]
+  },
+  {
+   "state": 78,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "If mankind perished utterly;",
+     49
+    ],
+    [
+     "a heart as good as gold",
+     112
+    ],
+    [
+     "as sure as the sun will rise a",
+     174
+    ]
+   ]
+  },
+  {
+   "state": 79,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "If mankind perished utterly;",
+     49
+    ],
+    [
+     "a heart as good as gold",
+     112
+    ],
+    [
+     "as sure as the sun will rise a",
+     174
+    ]
+   ]
+  },
+  {
+   "state": 80,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "And Spring herself, when she w",
+     -40
+    ],
+    [
+     "in the still of the night",
+     49
+    ],
+    [
+     "when all is said and done",
+     111
+    ]
+   ]
+  },
+  {
+   "state": 81,
+   "controls_in_view": 2,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 82,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 83,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 84,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 85,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 86,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 87,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 88,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 89,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 90,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 91,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 92,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 93,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 94,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 95,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 96,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 97,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Who, squatting upon the ground",
+     -17
+    ],
+    [
+     "Held his heart in his hands,",
+     41
+    ],
+    [
+     "And ate of it.",
+     100
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     159
+    ],
+    [
+     "\"It is a bitter pill,\" he answ",
+     217
+    ],
+    [
+     "\"But I like it",
+     276
+    ]
+   ]
+  },
+  {
+   "state": 98,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "against all odds, come what ma",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 99,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "against all odds, come what ma",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 100,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "against all odds, come what ma",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 101,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "against all odds, come what ma",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 102,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "as sure as the sun will rise a",
+     88
+    ],
+    [
+     "a heart as good as gold",
+     151
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 103,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "as sure as the sun will rise a",
+     88
+    ],
+    [
+     "a heart as good as gold",
+     151
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 104,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "as sure as the sun will rise a",
+     88
+    ],
+    [
+     "a heart as good as gold",
+     151
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 105,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "as sure as the sun will rise a",
+     88
+    ],
+    [
+     "a heart as good as gold",
+     151
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 106,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "as sure as the sun will rise a",
+     88
+    ],
+    [
+     "a heart as good as gold",
+     151
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 107,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "as sure as the sun will rise a",
+     88
+    ],
+    [
+     "a heart as good as gold",
+     151
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 108,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "\"It is bitter\u2014bitter,\" he answ",
+     -27
+    ],
+    [
+     "\"It is a taste of my own medic",
+     35
+    ],
+    [
+     "\"It is hard to swallow,\" he an",
+     125
+    ]
+   ]
   }
  ],
  "taps_to_first_press_of": {
@@ -1089,15 +2109,15 @@
   "beside the white": 8,
   "chickens": 9,
   "Pull 8 lines": 10,
-  "against all odds, come what may": 11,
-  "and time will heal it all in the end": 12,
-  "a heart as good as gold": 13,
-  "as sure as the sun will rise again": 14,
+  "and time will heal it all in the end": 11,
+  "against all odds, come what may": 12,
+  "as sure as the sun will rise again": 13,
+  "a heart as good as gold": 14,
   "Skip to the game": 15,
   "in the still of the night": 16,
   "when all is said and done": 17,
-  "washed by the rain": 18,
-  "glazed with rain": 19,
+  "glazed with rain": 18,
+  "washed by the rain": 19,
   "sparkling in the sun": 20,
   "Take the impression": 21,
   "Next form": 22,
@@ -1109,11 +2129,11 @@
   "and then moves on.": 28,
   "Pull 6 lines": 29,
   "It sits as still as death": 30,
-  "It sits and bides its time": 31,
-  "It sits looking": 32,
+  "It sits looking": 31,
+  "It sits and bides its time": 32,
   "still as a statue": 33,
-  "without a care in the world": 34,
-  "on silent haunches": 35,
+  "on silent haunches": 34,
+  "without a care in the world": 35,
   "Set this one again": 46,
   "Pull nothing, take the impression": 47,
   "There will come soft rains and the smell": 49,
@@ -1127,6 +2147,27 @@
   "If mankind perished utterly;": 57,
   "And Spring herself, when she woke at daw": 58,
   "Would scarcely know that we were gone.": 59,
-  "Pull 11 lines": 60
+  "Pull 11 lines": 60,
+  "And wild plum trees in tremulous white;": 61,
+  "And blossoms pure as the driven white;": 62,
+  "And trees all dressed in their purest wh": 63,
+  "Pull 1 line": 90,
+  "In the desert": 99,
+  "I saw a creature, ugly as sin,": 100,
+  "Who, squatting upon the ground,": 101,
+  "Held his heart in his hands,": 102,
+  "And ate of it.": 103,
+  "I said, \"Is it good, friend?\"": 104,
+  "\"It is a bitter pill,\" he answered;": 105,
+  "\"But I like it": 106,
+  "Because it is bitter,": 107,
+  "And because it is my heart.\"": 108,
+  "Pull 10 lines": 109,
+  "I saw a creature, mean as a snake,": 110,
+  "I saw a creature, naked, bestial,": 111,
+  "I saw a creature, wild and free,": 112,
+  "\"It is bitter\u2014bitter,\" he answered;": 113,
+  "\"It is a taste of my own medicine,\" he a": 114,
+  "\"It is hard to swallow,\" he answered;": 115
  }
 }

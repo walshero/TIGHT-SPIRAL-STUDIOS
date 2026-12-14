@@ -1,8 +1,13 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./the-asking-room.html
   SENSES CRAWL  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af
-    states 74 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    states 78 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  1/1 screens reached: room
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-asking-room/manifest.json
 -- ears
@@ -10,12 +15,12 @@ eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af  (120 taps, 74 states)
+  STUDIO FINGERS · PLAY  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af  (120 taps, 78 states)
   VERDICT PASS
 -- feel
   FEEL PROBE  the-asking-room.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 263  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 265  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./the-asking-room.html
@@ -24,6 +29,6 @@ eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af
-    sighted.md 646 lines · ear.md 507 lines · fingers-states.json: 60 under-floor targets across 74 states
+    sighted.md 674 lines · ear.md 527 lines · fingers-states.json: 52 under-floor targets across 78 states
 == SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-asking-room; they predict, the founder's play grades)
 exit=0

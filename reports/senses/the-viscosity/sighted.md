@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — the-viscosity.html
 
-build the-viscosity.html · md5 9f2c0bd82629a3d63dafead94d0681a0 · crawled 2026-12-14T17:10:03+0000 · viewport 400x840
+build the-viscosity.html · md5 c517de9a408f13cb2d9fd2fc63c58918 · crawled 2026-12-14T19:23:29+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

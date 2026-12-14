@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — table-four.html
 
-build table-four.html · md5 1ddab6755c71e07670f74385e324fdb3 · crawled 2026-12-14T17:33:35+0000 · viewport 400x840
+build table-four.html · md5 1ddab6755c71e07670f74385e324fdb3 · crawled 2026-12-14T19:21:10+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -383,6 +383,66 @@ Tab stops: Skip to the room -> The studio -> The cabinet -> SERVE Run the corner
 - step 57: pressed "AGAIN Work the same Friday differently" -> state 0. Heard: no sound. Announced: nothing announced
 - step 58: pressed "NOTICE TABLE 1 Two-top by the window" -> state 1. Heard: no sound. Announced: nothing announced
 - step 59: pressed "NOTICE TABLE 2 The wall table" -> state 2. Heard: no sound. Announced: nothing announced
+- step 60: pressed "NOTICE TABLE 3 Four-top, working dinner" -> state 3. Heard: no sound. Announced: nothing announced
+- step 61: pressed "NOTICE TABLE 4 The family — two children, two and four" -> state 4. Heard: no sound. Announced: nothing announced
+- step 62: pressed "NOTICE TABLE 5 The corner table" -> state 5. Heard: no sound. Announced: nothing announced
+- step 63: pressed "Back a beat" -> state 0. Heard: no sound. Announced: nothing announced
+- step 64: pressed "Start over" -> state 0. Heard: no sound. Announced: nothing announced
+- step 65: pressed "SERVE Run the corner plate before it dies under the lamp" -> state 1. Heard: no sound. Announced: nothing announced
+- step 66: pressed "SERVE Go to the wall table and give them a real number" -> state 2. Heard: no sound. Announced: nothing announced
+- step 67: pressed "SERVE Take the round to the bar yourself, right now" -> state 3. Heard: no sound. Announced: nothing announced
+- step 68: pressed "SERVE Get the bottle from the cellar so the bartender stays " -> state 4. Heard: no sound. Announced: nothing announced
+- step 69: pressed "SERVE Drop the check on the four-top before they have to ask" -> state 5. Heard: no sound. Announced: nothing announced
+- step 70: pressed "SERVE Get to table four" -> state 6. Heard: no sound. Announced: nothing announced
+- step 71: pressed "SERVE Cover the door yourself and seat them" -> state 7. Heard: no sound. Announced: nothing announced
+- step 72: pressed "SERVE Stop at the window table and learn who they are" -> state 8. Heard: no sound. Announced: nothing announced
+- step 73: pressed "AGAIN Work the same Friday differently" -> state 0. Heard: no sound. Announced: nothing announced
+- step 74: pressed "NOTICE TABLE 1 Two-top by the window" -> state 1. Heard: no sound. Announced: nothing announced
+- step 75: pressed "NOTICE TABLE 2 The wall table" -> state 2. Heard: no sound. Announced: nothing announced
+- step 76: pressed "NOTICE TABLE 3 Four-top, working dinner" -> state 3. Heard: no sound. Announced: nothing announced
+- step 77: pressed "NOTICE TABLE 4 The family — two children, two and four" -> state 4. Heard: no sound. Announced: nothing announced
+- step 78: pressed "NOTICE TABLE 5 The corner table" -> state 5. Heard: no sound. Announced: nothing announced
+- step 79: pressed "Back a beat" -> state 0. Heard: no sound. Announced: nothing announced
+- step 80: pressed "Start over" -> state 0. Heard: no sound. Announced: nothing announced
+- step 81: pressed "SERVE Run the corner plate before it dies under the lamp" -> state 1. Heard: no sound. Announced: nothing announced
+- step 82: pressed "SERVE Go to the wall table and give them a real number" -> state 2. Heard: no sound. Announced: nothing announced
+- step 83: pressed "SERVE Take the round to the bar yourself, right now" -> state 3. Heard: no sound. Announced: nothing announced
+- step 84: pressed "SERVE Get the bottle from the cellar so the bartender stays " -> state 4. Heard: no sound. Announced: nothing announced
+- step 85: pressed "SERVE Drop the check on the four-top before they have to ask" -> state 5. Heard: no sound. Announced: nothing announced
+- step 86: pressed "SERVE Get to table four" -> state 6. Heard: no sound. Announced: nothing announced
+- step 87: pressed "SERVE Cover the door yourself and seat them" -> state 7. Heard: no sound. Announced: nothing announced
+- step 88: pressed "SERVE Stop at the window table and learn who they are" -> state 8. Heard: no sound. Announced: nothing announced
+- step 89: pressed "AGAIN Work the same Friday differently" -> state 0. Heard: no sound. Announced: nothing announced
+- step 90: pressed "NOTICE TABLE 1 Two-top by the window" -> state 1. Heard: no sound. Announced: nothing announced
+- step 91: pressed "NOTICE TABLE 2 The wall table" -> state 2. Heard: no sound. Announced: nothing announced
+- step 92: pressed "NOTICE TABLE 3 Four-top, working dinner" -> state 3. Heard: no sound. Announced: nothing announced
+- step 93: pressed "NOTICE TABLE 4 The family — two children, two and four" -> state 4. Heard: no sound. Announced: nothing announced
+- step 94: pressed "NOTICE TABLE 5 The corner table" -> state 5. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Back a beat" -> state 0. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Start over" -> state 0. Heard: no sound. Announced: nothing announced
+- step 97: pressed "SERVE Run the corner plate before it dies under the lamp" -> state 1. Heard: no sound. Announced: nothing announced
+- step 98: pressed "SERVE Go to the wall table and give them a real number" -> state 2. Heard: no sound. Announced: nothing announced
+- step 99: pressed "SERVE Take the round to the bar yourself, right now" -> state 3. Heard: no sound. Announced: nothing announced
+- step 100: pressed "SERVE Get the bottle from the cellar so the bartender stays " -> state 4. Heard: no sound. Announced: nothing announced
+- step 101: pressed "SERVE Drop the check on the four-top before they have to ask" -> state 5. Heard: no sound. Announced: nothing announced
+- step 102: pressed "SERVE Get to table four" -> state 6. Heard: no sound. Announced: nothing announced
+- step 103: pressed "SERVE Cover the door yourself and seat them" -> state 7. Heard: no sound. Announced: nothing announced
+- step 104: pressed "SERVE Stop at the window table and learn who they are" -> state 8. Heard: no sound. Announced: nothing announced
+- step 105: pressed "AGAIN Work the same Friday differently" -> state 0. Heard: no sound. Announced: nothing announced
+- step 106: pressed "NOTICE TABLE 1 Two-top by the window" -> state 1. Heard: no sound. Announced: nothing announced
+- step 107: pressed "NOTICE TABLE 2 The wall table" -> state 2. Heard: no sound. Announced: nothing announced
+- step 108: pressed "NOTICE TABLE 3 Four-top, working dinner" -> state 3. Heard: no sound. Announced: nothing announced
+- step 109: pressed "NOTICE TABLE 4 The family — two children, two and four" -> state 4. Heard: no sound. Announced: nothing announced
+- step 110: pressed "NOTICE TABLE 5 The corner table" -> state 5. Heard: no sound. Announced: nothing announced
+- step 111: pressed "Back a beat" -> state 0. Heard: no sound. Announced: nothing announced
+- step 112: pressed "Start over" -> state 0. Heard: no sound. Announced: nothing announced
+- step 113: pressed "SERVE Run the corner plate before it dies under the lamp" -> state 1. Heard: no sound. Announced: nothing announced
+- step 114: pressed "SERVE Go to the wall table and give them a real number" -> state 2. Heard: no sound. Announced: nothing announced
+- step 115: pressed "SERVE Take the round to the bar yourself, right now" -> state 3. Heard: no sound. Announced: nothing announced
+- step 116: pressed "SERVE Get the bottle from the cellar so the bartender stays " -> state 4. Heard: no sound. Announced: nothing announced
+- step 117: pressed "SERVE Drop the check on the four-top before they have to ask" -> state 5. Heard: no sound. Announced: nothing announced
+- step 118: pressed "SERVE Get to table four" -> state 6. Heard: no sound. Announced: nothing announced
+- step 119: pressed "SERVE Cover the door yourself and seat them" -> state 7. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

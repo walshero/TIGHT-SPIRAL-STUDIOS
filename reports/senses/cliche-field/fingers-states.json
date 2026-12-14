@@ -1,5 +1,5 @@
 {
- "stamp": "build cliche-field.html \u00b7 md5 73b0f06b9197e3f95e2e22406ab2cc1f \u00b7 crawled 2026-12-14T18:49:18+0000 \u00b7 viewport 400x840",
+ "stamp": "build cliche-field.html \u00b7 md5 73b0f06b9197e3f95e2e22406ab2cc1f \u00b7 crawled 2026-12-14T19:11:47+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -57,8 +57,8 @@
   "ENTER THE FIELD": 2,
   "Thrust": 3,
   "Fire": 4,
-  "Turn left": 5,
-  "PLAY AGAIN": 6,
+  "PLAY AGAIN": 5,
+  "Turn left": 6,
   "Turn right": 7,
   "Hyperspace": 8
  }

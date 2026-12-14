@@ -16,7 +16,7 @@
    "control": "button",
    "label": "Clock in",
    "first_ms": 60,
-   "ambient": 0.0
+   "ambient": 0.0006
   },
   {
    "control": "button",

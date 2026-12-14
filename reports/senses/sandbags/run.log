@@ -1,36 +1,37 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./sandbags.html
-  SENSES CRAWL  sandbags.html  md5 f459aa0f522cde888618a6c1cc9a203a
+  SENSES CRAWL  sandbags.html  md5 b5333c69a38286bbf3fe975614361d15
     states 35 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/sandbags/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  sandbags.html  md5 f459aa0f522cde888618a6c1cc9a203a
+  STUDIO EARS · LAYER 1  sandbags.html  md5 b5333c69a38286bbf3fe975614361d15
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  sandbags.html  md5 f459aa0f522cde888618a6c1cc9a203a  (120 taps, 35 states)
+  STUDIO FINGERS · PLAY  sandbags.html  md5 b5333c69a38286bbf3fe975614361d15  (120 taps, 35 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  sandbags.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 194  p50 16.7 ms  p95 16.8 ms  longest task 82 ms
+    frames 187  p50 16.7 ms  p95 16.7 ms  longest task 98 ms
     == PASS
 -- top floor
   PASS ./sandbags.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 3 defect(s):
-         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --stamp is BOTH text and decoration. Light may be dim; text may not. Split it.
-         ESCAPED_TEXT [default x2.0] p "Sandbags, a Tight Spiral Stu" leaves div.foot by 29px on the X axis. A word outside its box is a word the reader has to chase.
        ADAPTIVITY — 26 advisory (not a HALT; OS §3.1 selectable profiles):
          ... +16 more
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  sandbags.html  md5 f459aa0f522cde888618a6c1cc9a203a
+  PERSONAS  sandbags.html  md5 b5333c69a38286bbf3fe975614361d15
     sighted.md 373 lines · ear.md 312 lines · fingers-states.json: 0 under-floor targets across 35 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/sandbags; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/sandbags; they predict, the founder's play grades)
+exit=0

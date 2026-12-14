@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — close-the-loop.html
 
-build close-the-loop.html · md5 b2a24b88e0d0b94df306525906730562 · crawled 2026-12-14T17:00:44+0000 · viewport 400x840
+build close-the-loop.html · md5 c97c3ed2e892032117addc379e937686 · crawled 2026-12-14T19:11:59+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

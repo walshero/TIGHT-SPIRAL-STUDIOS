@@ -1,12 +1,12 @@
 {
  "build": "course-river.html",
- "md5": "88ea8b7e44d8837a21dcc50462221f5a",
- "sha256": "56cd8b18c418ed8be336390a486e8c1aaf2a53eb45cf6e9f0594e4637d3e3144",
+ "md5": "b2fe6cd294f4017e45b772f7468f90f5",
+ "sha256": "cb4b8e3b101efd7c09e27a172cb5637f00cfc014b730a15c63185ad57f946922",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T17:00:33+0000",
+ "crawled": "2026-12-14T19:12:02+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -5738,7 +5738,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1426,
+   "t_click": 1465,
    "box": [
     24,
     513,
@@ -5759,7 +5759,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2042,
+   "t_click": 2097,
    "box": [
     95,
     76,
@@ -5780,7 +5780,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2660,
+   "t_click": 2714,
    "box": [
     167,
     76,
@@ -5801,7 +5801,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 3257,
+   "t_click": 3329,
    "box": [
     239,
     76,
@@ -5822,7 +5822,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 3874,
+   "t_click": 3946,
    "box": [
     310,
     76,
@@ -5843,7 +5843,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4476,
+   "t_click": 4565,
    "box": [
     24,
     128,
@@ -5864,7 +5864,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5074,
+   "t_click": 5179,
    "box": [
     24,
     76,
@@ -5885,7 +5885,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5673,
+   "t_click": 5795,
    "box": [
     95,
     287,
@@ -5906,7 +5906,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6272,
+   "t_click": 6411,
    "box": [
     167,
     76,
@@ -5927,7 +5927,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6873,
+   "t_click": 7030,
    "box": [
     239,
     76,
@@ -5948,7 +5948,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7424,
+   "t_click": 7585,
    "box": [
     310,
     76,
@@ -5969,7 +5969,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7976,
+   "t_click": 8142,
    "box": [
     24,
     128,
@@ -5990,7 +5990,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8528,
+   "t_click": 8697,
    "box": [
     24,
     76,
@@ -6011,7 +6011,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9081,
+   "t_click": 9254,
    "box": [
     95,
     287,
@@ -6032,7 +6032,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9633,
+   "t_click": 9810,
    "box": [
     167,
     76,
@@ -6053,7 +6053,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10186,
+   "t_click": 10366,
    "box": [
     239,
     76,
@@ -6074,7 +6074,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10737,
+   "t_click": 10920,
    "box": [
     310,
     76,
@@ -6095,7 +6095,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11288,
+   "t_click": 11477,
    "box": [
     24,
     128,
@@ -6318,7 +6318,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1427.5,
+  "first_gesture_ms": 1466.2000000000116,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

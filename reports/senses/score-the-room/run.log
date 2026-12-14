@@ -1,22 +1,27 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./score-the-room.html
-  SENSES CRAWL  score-the-room.html  md5 d5fd9b446ef26c4bd70978375b07ae4b
+  SENSES CRAWL  score-the-room.html  md5 2e52a8954d0de130ae46cdf6d94620ad
     states 11 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/score-the-room/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  score-the-room.html  md5 d5fd9b446ef26c4bd70978375b07ae4b
+  STUDIO EARS · LAYER 1  score-the-room.html  md5 2e52a8954d0de130ae46cdf6d94620ad
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  score-the-room.html  md5 d5fd9b446ef26c4bd70978375b07ae4b  (120 taps, 11 states)
+  STUDIO FINGERS · PLAY  score-the-room.html  md5 2e52a8954d0de130ae46cdf6d94620ad  (120 taps, 11 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  score-the-room.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 669  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 660  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -37,17 +42,11 @@ eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
   PASS ./score-the-room.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 7 defect(s):
-         TOKEN_ROLE --brass-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --cool-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --live-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --warn-ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         FOCUS [default] button.btn has no visible focus ring
+       HALT — 1 defect(s):
          IMAGE_FLOOR [default] first screen is 3% image (floor 50). 2 scene element(s): svg, svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
     === 1 of 1 at HALT ===
 -- personas
-  PERSONAS  score-the-room.html  md5 d5fd9b446ef26c4bd70978375b07ae4b
+  PERSONAS  score-the-room.html  md5 2e52a8954d0de130ae46cdf6d94620ad
     sighted.md 205 lines · ear.md 192 lines · fingers-states.json: 0 under-floor targets across 11 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/score-the-room; they predict, the founder's play grades)
 exit=1

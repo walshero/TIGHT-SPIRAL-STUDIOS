@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T17:00:41+0000",
+ "crawled": "2026-12-14T19:11:30+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -304,7 +304,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 1476,
+   "t_click": 1457,
    "box": [
     20,
     287,
@@ -325,7 +325,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2035,
+   "t_click": 2013,
    "box": [
     20,
     549,
@@ -346,7 +346,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 2965,
+   "t_click": 2939,
    "box": [
     20,
     412,
@@ -367,7 +367,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 3943,
+   "t_click": 3915,
    "box": [
     20,
     287,
@@ -388,7 +388,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4498,
+   "t_click": 4469,
    "box": [
     20,
     549,
@@ -409,7 +409,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 5410,
+   "t_click": 5377,
    "box": [
     20,
     412,
@@ -430,7 +430,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 6320,
+   "t_click": 6285,
    "box": [
     20,
     287,
@@ -451,7 +451,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6876,
+   "t_click": 6838,
    "box": [
     20,
     549,
@@ -472,7 +472,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 7787,
+   "t_click": 7746,
    "box": [
     20,
     412,
@@ -677,7 +677,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1478,
+  "first_gesture_ms": 1458.6000000000058,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

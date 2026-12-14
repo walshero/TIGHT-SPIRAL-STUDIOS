@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T18:49:19+0000",
+ "crawled": "2026-12-14T19:11:36+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -350,7 +350,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1427,
+   "t_click": 1501,
    "box": [
     101,
     567,
@@ -371,7 +371,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2074,
+   "t_click": 2168,
    "box": [
     14,
     742,
@@ -392,7 +392,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2643,
+   "t_click": 2747,
    "box": [
     108,
     742,
@@ -413,7 +413,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3199,
+   "t_click": 3302,
    "box": [
     304,
     742,
@@ -434,7 +434,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3751,
+   "t_click": 3862,
    "box": [
     304,
     741,
@@ -455,7 +455,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4304,
+   "t_click": 4418,
    "box": [
     14,
     742,
@@ -476,7 +476,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4857,
+   "t_click": 4979,
    "box": [
     108,
     742,
@@ -497,7 +497,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5410,
+   "t_click": 5535,
    "box": [
     108,
     741,
@@ -518,7 +518,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5965,
+   "t_click": 6094,
    "box": [
     14,
     742,
@@ -539,7 +539,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6518,
+   "t_click": 6649,
    "box": [
     304,
     742,
@@ -560,7 +560,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7071,
+   "t_click": 7203,
    "box": [
     108,
     742,
@@ -771,7 +771,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1429.1999999999534,
+  "first_gesture_ms": 1503,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

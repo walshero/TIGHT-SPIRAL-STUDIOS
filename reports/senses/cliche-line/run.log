@@ -1,5 +1,10 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
 eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./cliche-line.html
   SENSES CRAWL  cliche-line.html  md5 80ed25f21c7806bc249ff35651aa3581
     states 2 · steps 11 · audio sources 0 · page errors 0 · external requests 0
@@ -16,7 +21,7 @@ eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
 -- feel
   FEEL PROBE  cliche-line.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 295  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 319  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under div#startScreen.screen in this state, so a tap cannot reach it
     WARN F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)
     == PASS

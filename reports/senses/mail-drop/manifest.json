@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T17:33:28+0000",
+ "crawled": "2026-12-14T19:32:40+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -186,7 +186,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 444,
+     "y": 443,
      "w": 356,
      "h": 57,
      "hw": 356,
@@ -248,7 +248,7 @@
      "inView": false
     }
    ],
-   "text": "Skip to the game\nMail Drop\nStudio\nCabinet\n\nLetter 1 of 12, from name withheld.\n\n1 of 12 in the sack\n\nFrom name withheld\nNature essay\n\nThe rain fell like tears from an angry sky. Mother Nature was weeping for what we had done to her. It was a sight to behold.\n\nTo the mulch\nFeed it to Nib\n\nAll twelve letters are written in the studio for this game. None is a student's work and none is the founder's. Nib can be certain about borrowed phrasing, because that is a literal match against a list it keeps; it cannot be certain whether anything is good, and it will not say it can. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.\n\nBack\nEN195 Arcade\nHome",
+   "text": "Skip to the game\nMail Drop\nStudio\nCabinet\n\nLetter 1 of 12, from J. Okoro.\n\n1 of 12 in the sack\n\nFrom J. Okoro\nMemoir\n\nAt the end of the day, I learned that home is where the heart is. Losing the house was a blessing in disguise. Everything happens for a reason.\n\nTo the mulch\nFeed it to Nib\n\nAll twelve letters are written in the studio for this game. None is a student's work and none is the founder's. Nib can be certain about borrowed phrasing, because that is a literal match against a list it keeps; it cannot be certain whether anything is good, and it will not say it can. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.\n\nBack\nEN195 Arcade\nHome",
    "headings": []
   },
   {
@@ -324,7 +324,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 40,
-     "y": 635,
+     "y": 634,
      "w": 320,
      "h": 57,
      "hw": 320,
@@ -386,7 +386,7 @@
      "inView": false
     }
    ],
-   "text": "Skip to the game\nMail Drop\nStudio\nCabinet\n\nMulched. Yes. Nothing in there was looked at. It was only remembered.\n\n1 of 12 in the sack\n\nFrom name withheld\nNature essay\n\nThe rain fell like tears from an angry sky. Mother Nature was weeping for what we had done to her. It was a sight to behold.\n\nYes. Nothing in there was looked at. It was only remembered.\n\nNib is certain about this one. Every marked phrase is a literal match against the list it keeps, so it can point at them. That is the only kind of certainty a page like this honestly has.\n\nNext letter\n\nAll twelve letters are written in the studio for this game. None is a student's work and none is the founder's. Nib can be certain about borrowed phrasing, because that is a literal match against a list it keeps; it cannot be certain whether anything is good, and it will not say it can. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.\n\nBack\nEN195 Arcade\nHome",
+   "text": "Skip to the game\nMail Drop\nStudio\nCabinet\n\nMulched. Yes, and be gentle about it. Somebody real is under there in borrowed clothes.\n\n1 of 12 in the sack\n\nFrom J. Okoro\nMemoir\n\nAt the end of the day, I learned that home is where the heart is. Losing the house was a blessing in disguise. Everything happens for a reason.\n\nYes, and be gentle about it. Somebody real is under there in borrowed clothes.\n\nNib is certain about this one. Every marked phrase is a literal match against the list it keeps, so it can point at them. That is the only kind of certainty a page like this honestly has.\n\nNext letter\n\nAll twelve letters are written in the studio for this game. None is a student's work and none is the founder's. Nib can be certain about borrowed phrasing, because that is a literal match against a list it keeps; it cannot be certain whether anything is good, and it will not say it can. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.\n\nBack\nEN195 Arcade\nHome",
    "headings": []
   },
   {
@@ -462,7 +462,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 40,
-     "y": 634,
+     "y": 639,
      "w": 320,
      "h": 57,
      "hw": 320,
@@ -480,7 +480,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 18,
-     "y": 1099,
+     "y": 1104,
      "w": 84,
      "h": 53,
      "hw": 84,
@@ -498,7 +498,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 111,
-     "y": 1099,
+     "y": 1104,
      "w": 168,
      "h": 53,
      "hw": 168,
@@ -516,7 +516,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 289,
-     "y": 1099,
+     "y": 1104,
      "w": 93,
      "h": 53,
      "hw": 93,
@@ -524,7 +524,7 @@
      "inView": false
     }
    ],
-   "text": "Skip to the game\nMail Drop\nStudio\nCabinet\n\nFed. Something did happen to this person and they have buried it under four sayings.\n\n12 of 12 in the sack\n\nFrom J. Okoro\nMemoir\n\nAt the end of the day, I learned that home is where the heart is. Losing the house was a blessing in disguise. Everything happens for a reason.\n\nSomething did happen to this person and they have buried it under four sayings.\n\nNib is certain about this one. Every marked phrase is a literal match against the list it keeps, so it can point at them. That is the only kind of certainty a page like this honestly has.\n\nSee what Nib ate\n\nAll twelve letters are written in the studio for this game. None is a student's work and none is the founder's. Nib can be certain about borrowed phrasing, because that is a literal match against a list it keeps; it cannot be certain whether anything is good, and it will not say it can. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.\n\nBack\nEN195 Arcade\nHome",
+   "text": "Skip to the game\nMail Drop\nStudio\nCabinet\n\nFed. The bridge ticked. That is somebody who stood still long enough to hear a thing.\n\n12 of 12 in the sack\n\nFrom S. Kovach\nPlace writing\n\nUnder the overpass the pigeons had worn the concrete ledge smooth and grey green, and the whole underside of the bridge ticked whenever a truck went over.\n\nThe bridge ticked. That is somebody who stood still long enough to hear a thing.\n\nNib is certain this one is not borrowed, and that is the whole of what it is certain of. The lit words are the ones you could reach with a sense: sight and sound.\n\nSee what Nib ate\n\nAll twelve letters are written in the studio for this game. None is a student's work and none is the founder's. Nib can be certain about borrowed phrasing, because that is a literal match against a list it keeps; it cannot be certain whether anything is good, and it will not say it can. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.\n\nBack\nEN195 Arcade\nHome",
    "headings": []
   },
   {
@@ -662,7 +662,7 @@
      "inView": false
     }
    ],
-   "text": "Skip to the game\nMail Drop\nStudio\nCabinet\n\nThe sack is empty.\n\nWhat Nib ate\n2\nlive letters fed to Nib. It could taste those.\n2\nborrowed letters fed to Nib, which it chewed and did not enjoy.\n3\nborrowed letters to the mulch, where borrowed language turns into soil.\n2\nlive letters mulched. Those had something in them you could reach.\n3\nletters Nib could not call either way. It sorted none of them for you, and it is not going to start now.\nWhat Nib cannot tell you\n\nI can smell borrowed language because I keep a list and I check it against every letter that comes down that chute. That is a machine trick and you should not be impressed by it. Whether the live ones were any GOOD is a different question, and I have no equipment for it. Neither does anything else on this page. You put 2 of them in the mulch and I let you, because that was never my call to make.\n\nAnother sack\n\nAll twelve letters are written in the studio for this game. None is a student's work and none is the founder's. Nib can be certain about borrowed phrasing, because that is a literal match against a list it keeps; it cannot be certain whether anything is good, and it will not say it can. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.\n\nBack\nEN195 Arcade\nHome",
+   "text": "Skip to the game\nMail Drop\nStudio\nCabinet\n\nThe sack is empty.\n\nWhat Nib ate\n2\nlive letters fed to Nib. It could taste those.\n3\nborrowed letters fed to Nib, which it chewed and did not enjoy.\n2\nborrowed letters to the mulch, where borrowed language turns into soil.\n2\nlive letters mulched. Those had something in them you could reach.\n3\nletters Nib could not call either way. It sorted none of them for you, and it is not going to start now.\nWhat Nib cannot tell you\n\nI can smell borrowed language because I keep a list and I check it against every letter that comes down that chute. That is a machine trick and you should not be impressed by it. Whether the live ones were any GOOD is a different question, and I have no equipment for it. Neither does anything else on this page. You put 2 of them in the mulch and I let you, because that was never my call to make.\n\nAnother sack\n\nAll twelve letters are written in the studio for this game. None is a student's work and none is the founder's. Nib can be certain about borrowed phrasing, because that is a literal match against a list it keeps; it cannot be certain whether anything is good, and it will not say it can. Nothing on this page is stored or sent anywhere. It runs in memory and forgets you when you close it.\n\nBack\nEN195 Arcade\nHome",
    "headings": [
     "What Nib ate",
     "What Nib cannot tell you"
@@ -677,7 +677,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1454,
+   "t_click": 1456,
    "box": [
     22,
     482,
@@ -689,7 +689,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 1 of 12, from name withheld."
+    "Letter 1 of 12, from J. Okoro."
    ],
    "vibrate": []
   },
@@ -700,7 +700,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2097,
+   "t_click": 2095,
    "box": [
     22,
     365,
@@ -712,7 +712,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Mulched. Yes. Nothing in there was looked at. It was only remembered."
+    "Mulched. Yes, and be gentle about it. Somebody real is under there in borrowed clothes."
    ],
    "vibrate": []
   },
@@ -723,10 +723,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2747,
+   "t_click": 2763,
    "box": [
     40,
-    635,
+    634,
     320,
     57
    ],
@@ -735,7 +735,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 2 of 12, from A. Reyes."
+    "Letter 2 of 12, from R. Halloran."
    ],
    "vibrate": []
   },
@@ -746,10 +746,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3301,
+   "t_click": 3320,
    "box": [
     22,
-    411,
+    476,
     356,
     57
    ],
@@ -758,7 +758,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Fed. A change in pressure. Nothing in there is secondhand. Whether it earns that, I cannot taste."
+    "Fed. I have eaten that heart four hundred times. It tastes of the envelope."
    ],
    "vibrate": []
   },
@@ -769,7 +769,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3855,
+   "t_click": 3876,
    "box": [
     -9999,
     0,
@@ -790,10 +790,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4408,
+   "t_click": 4431,
    "box": [
     40,
-    630,
+    667,
     320,
     57
    ],
@@ -802,7 +802,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 3 of 12, from no name given."
+    "Letter 3 of 12, from A. Reyes."
    ],
    "vibrate": []
   },
@@ -813,7 +813,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4962,
+   "t_click": 4987,
    "box": [
     22,
     332,
@@ -825,7 +825,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Mulched. Possibly right. No image anywhere in it. Something is going on underneath, though. You and I both guessed."
+    "Mulched. Reasonable. It is a figure rather than a thing seen. I hold no opinion and I am the wrong creature to ask."
    ],
    "vibrate": []
   },
@@ -836,7 +836,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5514,
+   "t_click": 5542,
    "box": [
     40,
     630,
@@ -848,7 +848,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 4 of 12, from T. Vance."
+    "Letter 4 of 12, from P. Adeyemi."
    ],
    "vibrate": []
   },
@@ -859,99 +859,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6067,
-   "box": [
-    22,
-    411,
-    356,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Fed. One hundred and ten percent of nothing."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 9,
-   "label": "Next letter",
-   "from": 2,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 6619,
-   "box": [
-    40,
-    600,
-    320,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Letter 5 of 12, from R. Halloran."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 10,
-   "label": "To the mulch",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 7172,
-   "box": [
-    22,
-    397,
-    356,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Mulched. Good. All four of those arrived here already chewed."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 11,
-   "label": "Next letter",
-   "from": 2,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 7725,
-   "box": [
-    40,
-    665,
-    320,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Letter 6 of 12, from P. Adeyemi."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 12,
-   "label": "Feed it to Nib",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 8278,
+   "t_click": 6097,
    "box": [
     22,
     476,
@@ -968,13 +876,13 @@
    "vibrate": []
   },
   {
-   "n": 13,
+   "n": 9,
    "label": "Next letter",
    "from": 2,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8830,
+   "t_click": 6652,
    "box": [
     40,
     640,
@@ -986,18 +894,18 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 7 of 12, from M. Ferro."
+    "Letter 5 of 12, from M. Ferro."
    ],
    "vibrate": []
   },
   {
-   "n": 14,
+   "n": 10,
    "label": "To the mulch",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9383,
+   "t_click": 7208,
    "box": [
     22,
     365,
@@ -1014,13 +922,13 @@
    "vibrate": []
   },
   {
-   "n": 15,
+   "n": 11,
    "label": "Next letter",
    "from": 2,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9935,
+   "t_click": 7763,
    "box": [
     40,
     639,
@@ -1032,7 +940,99 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 8 of 12, from V. Strand."
+    "Letter 6 of 12, from name withheld."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 12,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 8318,
+   "box": [
+    22,
+    444,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. Weeping sky, weeping sky. If the sky wept I would like to know what it sounded like, and nobody ever says."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 13,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 8872,
+   "box": [
+    40,
+    663,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 7 of 12, from L. Bright."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 14,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 9428,
+   "box": [
+    22,
+    365,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. You composted a smell. Do you know how rarely a smell comes down that chute?"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 15,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 9982,
+   "box": [
+    40,
+    607,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 8 of 12, from T. Vance."
    ],
    "vibrate": []
   },
@@ -1043,7 +1043,99 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10488,
+   "t_click": 10536,
+   "box": [
+    22,
+    411,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. One hundred and ten percent of nothing."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 17,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 11092,
+   "box": [
+    40,
+    600,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 9 of 12, from no name given."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 18,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 11647,
+   "box": [
+    22,
+    332,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. Possibly right. No image anywhere in it. Something is going on underneath, though. You and I both guessed."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 19,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 12202,
+   "box": [
+    40,
+    630,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 10 of 12, from V. Strand."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 20,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 12756,
    "box": [
     22,
     411,
@@ -1060,13 +1152,13 @@
    "vibrate": []
   },
   {
-   "n": 17,
+   "n": 21,
    "label": "Next letter",
    "from": 2,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11040,
+   "t_click": 13310,
    "box": [
     40,
     630,
@@ -1078,18 +1170,18 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 9 of 12, from D. Prewitt."
+    "Letter 11 of 12, from D. Prewitt."
    ],
    "vibrate": []
   },
   {
-   "n": 18,
+   "n": 22,
    "label": "To the mulch",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11594,
+   "t_click": 13865,
    "box": [
     22,
     397,
@@ -1106,13 +1198,13 @@
    "vibrate": []
   },
   {
-   "n": 19,
+   "n": 23,
    "label": "Next letter",
    "from": 2,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 12145,
+   "t_click": 14420,
    "box": [
     40,
     667,
@@ -1124,99 +1216,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 10 of 12, from L. Bright."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 20,
-   "label": "Feed it to Nib",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 12697,
-   "box": [
-    22,
-    443,
-    356,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Fed. The inside of a purse. I can smell it from here. Filthy and exact."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 21,
-   "label": "Next letter",
-   "from": 2,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 13249,
-   "box": [
-    40,
-    607,
-    320,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Letter 11 of 12, from S. Kovach."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 22,
-   "label": "To the mulch",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 13802,
-   "box": [
-    22,
-    365,
-    356,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Mulched. Smooth and grey green, and gone. Fine. It is your bag."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 23,
-   "label": "Next letter",
-   "from": 2,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 14354,
-   "box": [
-    40,
-    638,
-    320,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Letter 12 of 12, from J. Okoro."
+    "Letter 12 of 12, from S. Kovach."
    ],
    "vibrate": []
   },
@@ -1227,7 +1227,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 14907,
+   "t_click": 14974,
    "box": [
     22,
     443,
@@ -1239,7 +1239,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Fed. Something did happen to this person and they have buried it under four sayings."
+    "Fed. The bridge ticked. That is somebody who stood still long enough to hear a thing."
    ],
    "vibrate": []
   },
@@ -1250,10 +1250,10 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 15547,
+   "t_click": 15611,
    "box": [
     40,
-    634,
+    639,
     320,
     57
    ],
@@ -1273,7 +1273,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 16537,
+   "t_click": 16603,
    "box": [
     22,
     391,
@@ -1285,7 +1285,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 1 of 12, from V. Strand."
+    "Letter 1 of 12, from S. Kovach."
    ],
    "vibrate": []
   },
@@ -1296,10 +1296,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17089,
+   "t_click": 17157,
    "box": [
     22,
-    332,
+    365,
     356,
     57
    ],
@@ -1308,7 +1308,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Mulched. You may well be right. It is clever and it shows me nothing. I could not have called it either."
+    "Mulched. Smooth and grey green, and gone. Fine. It is your bag."
    ],
    "vibrate": []
   },
@@ -1319,10 +1319,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17642,
+   "t_click": 17711,
    "box": [
     40,
-    630,
+    638,
     320,
     57
    ],
@@ -1331,7 +1331,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 2 of 12, from D. Prewitt."
+    "Letter 2 of 12, from J. Okoro."
    ],
    "vibrate": []
   },
@@ -1342,99 +1342,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18194,
-   "box": [
-    22,
-    476,
-    356,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Fed. Bated breath. I am holding mine. It is not helping."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 30,
-   "label": "Next letter",
-   "from": 2,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 18746,
-   "box": [
-    40,
-    665,
-    320,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Letter 3 of 12, from P. Adeyemi."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 31,
-   "label": "To the mulch",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 19298,
-   "box": [
-    22,
-    397,
-    356,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Mulched. You binned the dog. I am not angry. I am simply going to mention it later."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 32,
-   "label": "Next letter",
-   "from": 2,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 19850,
-   "box": [
-    40,
-    640,
-    320,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Letter 4 of 12, from J. Okoro."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 33,
-   "label": "Feed it to Nib",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 20402,
+   "t_click": 18265,
    "box": [
     22,
     443,
@@ -1451,13 +1359,13 @@
    "vibrate": []
   },
   {
-   "n": 34,
+   "n": 30,
    "label": "Next letter",
    "from": 2,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20953,
+   "t_click": 18819,
    "box": [
     40,
     634,
@@ -1469,18 +1377,18 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 5 of 12, from M. Ferro."
+    "Letter 3 of 12, from M. Ferro."
    ],
    "vibrate": []
   },
   {
-   "n": 35,
+   "n": 31,
    "label": "To the mulch",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21506,
+   "t_click": 19373,
    "box": [
     22,
     365,
@@ -1497,13 +1405,13 @@
    "vibrate": []
   },
   {
-   "n": 36,
+   "n": 32,
    "label": "Next letter",
    "from": 2,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22058,
+   "t_click": 19927,
    "box": [
     40,
     639,
@@ -1515,21 +1423,21 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 6 of 12, from L. Bright."
+    "Letter 4 of 12, from R. Halloran."
    ],
    "vibrate": []
   },
   {
-   "n": 37,
+   "n": 33,
    "label": "Feed it to Nib",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22610,
+   "t_click": 20481,
    "box": [
     22,
-    443,
+    476,
     356,
     57
    ],
@@ -1538,21 +1446,21 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Fed. The inside of a purse. I can smell it from here. Filthy and exact."
+    "Fed. I have eaten that heart four hundred times. It tastes of the envelope."
    ],
    "vibrate": []
   },
   {
-   "n": 38,
+   "n": 34,
    "label": "Next letter",
    "from": 2,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23161,
+   "t_click": 21035,
    "box": [
     40,
-    607,
+    667,
     320,
     57
    ],
@@ -1561,18 +1469,18 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 7 of 12, from R. Halloran."
+    "Letter 5 of 12, from D. Prewitt."
    ],
    "vibrate": []
   },
   {
-   "n": 39,
+   "n": 35,
    "label": "To the mulch",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23713,
+   "t_click": 21589,
    "box": [
     22,
     397,
@@ -1584,7 +1492,99 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Mulched. Good. All four of those arrived here already chewed."
+    "Mulched. Correct. A dark and stormy night is not a night. It is a coupon for one."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 36,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 22144,
+   "box": [
+    40,
+    667,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 6 of 12, from A. Reyes."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 37,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 22697,
+   "box": [
+    22,
+    411,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. A change in pressure. Nothing in there is secondhand. Whether it earns that, I cannot taste."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 38,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 23251,
+   "box": [
+    40,
+    630,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 7 of 12, from T. Vance."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 39,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 23805,
+   "box": [
+    22,
+    332,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. Straight down. That column has been running since before I got here."
    ],
    "vibrate": []
   },
@@ -1595,10 +1595,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 24265,
+   "t_click": 24359,
    "box": [
     40,
-    665,
+    602,
     320,
     57
    ],
@@ -1607,7 +1607,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 8 of 12, from S. Kovach."
+    "Letter 8 of 12, from name withheld."
    ],
    "vibrate": []
   },
@@ -1618,10 +1618,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 24816,
+   "t_click": 24912,
    "box": [
     22,
-    443,
+    444,
     356,
     57
    ],
@@ -1630,7 +1630,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Fed. The bridge ticked. That is somebody who stood still long enough to hear a thing."
+    "Fed. Weeping sky, weeping sky. If the sky wept I would like to know what it sounded like, and nobody ever says."
    ],
    "vibrate": []
   },
@@ -1641,10 +1641,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25368,
+   "t_click": 25479,
    "box": [
     40,
-    639,
+    663,
     320,
     57
    ],
@@ -1664,7 +1664,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25920,
+   "t_click": 26035,
    "box": [
     22,
     332,
@@ -1687,7 +1687,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26472,
+   "t_click": 26589,
    "box": [
     40,
     630,
@@ -1699,7 +1699,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 10 of 12, from T. Vance."
+    "Letter 10 of 12, from P. Adeyemi."
    ],
    "vibrate": []
   },
@@ -1710,7 +1710,99 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27025,
+   "t_click": 27142,
+   "box": [
+    22,
+    476,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. A wet rug left in a hot car. Revolting. Perfect. More of that."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 46,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 27697,
+   "box": [
+    40,
+    640,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 11 of 12, from L. Bright."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 47,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 28252,
+   "box": [
+    22,
+    365,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. You composted a smell. Do you know how rarely a smell comes down that chute?"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 48,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 28805,
+   "box": [
+    40,
+    607,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 12 of 12, from V. Strand."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 49,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 29358,
    "box": [
     22,
     411,
@@ -1722,99 +1814,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Fed. One hundred and ten percent of nothing."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 46,
-   "label": "Next letter",
-   "from": 2,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 27577,
-   "box": [
-    40,
-    600,
-    320,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Letter 11 of 12, from A. Reyes."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 47,
-   "label": "To the mulch",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 28130,
-   "box": [
-    22,
-    332,
-    356,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Mulched. Reasonable. It is a figure rather than a thing seen. I hold no opinion and I am the wrong creature to ask."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 48,
-   "label": "Next letter",
-   "from": 2,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 28683,
-   "box": [
-    40,
-    630,
-    320,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Letter 12 of 12, from name withheld."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 49,
-   "label": "Feed it to Nib",
-   "from": 1,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 29235,
-   "box": [
-    22,
-    444,
-    356,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Fed. Weeping sky, weeping sky. If the sky wept I would like to know what it sounded like, and nobody ever says."
+    "Fed. Amusing. Is it good? I have no idea. It is not borrowed, and that is the whole of what I can tell you."
    ],
    "vibrate": []
   },
@@ -1825,10 +1825,10 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29788,
+   "t_click": 29913,
    "box": [
     40,
-    663,
+    630,
     320,
     57
    ],
@@ -1848,7 +1848,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 30694,
+   "t_click": 30823,
    "box": [
     22,
     391,
@@ -1860,7 +1860,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 1 of 12, from P. Adeyemi."
+    "Letter 1 of 12, from name withheld."
    ],
    "vibrate": []
   },
@@ -1871,10 +1871,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31248,
+   "t_click": 31379,
    "box": [
     22,
-    397,
+    365,
     356,
     57
    ],
@@ -1883,7 +1883,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Mulched. You binned the dog. I am not angry. I am simply going to mention it later."
+    "Mulched. Yes. Nothing in there was looked at. It was only remembered."
    ],
    "vibrate": []
   },
@@ -1894,10 +1894,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31800,
+   "t_click": 31934,
    "box": [
     40,
-    640,
+    635,
     320,
     57
    ],
@@ -1906,7 +1906,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 2 of 12, from J. Okoro."
+    "Letter 2 of 12, from A. Reyes."
    ],
    "vibrate": []
   },
@@ -1917,10 +1917,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 32353,
+   "t_click": 32490,
    "box": [
     22,
-    443,
+    411,
     356,
     57
    ],
@@ -1929,7 +1929,7 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Fed. Something did happen to this person and they have buried it under four sayings."
+    "Fed. A change in pressure. Nothing in there is secondhand. Whether it earns that, I cannot taste."
    ],
    "vibrate": []
   },
@@ -1940,53 +1940,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 32905,
-   "box": [
-    40,
-    634,
-    320,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Letter 3 of 12, from no name given."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 56,
-   "label": "To the mulch",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 33457,
-   "box": [
-    22,
-    332,
-    356,
-    57
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Mulched. Possibly right. No image anywhere in it. Something is going on underneath, though. You and I both guessed."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 57,
-   "label": "Next letter",
-   "from": 2,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 34009,
+   "t_click": 33044,
    "box": [
     40,
     630,
@@ -1998,7 +1952,53 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 4 of 12, from S. Kovach."
+    "Letter 3 of 12, from D. Prewitt."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 56,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 33598,
+   "box": [
+    22,
+    397,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. Correct. A dark and stormy night is not a night. It is a coupon for one."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 57,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 34153,
+   "box": [
+    40,
+    667,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 4 of 12, from T. Vance."
    ],
    "vibrate": []
   },
@@ -2009,7 +2009,191 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34561,
+   "t_click": 34708,
+   "box": [
+    22,
+    411,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. One hundred and ten percent of nothing."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 59,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35263,
+   "box": [
+    40,
+    600,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 5 of 12, from V. Strand."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 60,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35817,
+   "box": [
+    22,
+    332,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. You may well be right. It is clever and it shows me nothing. I could not have called it either."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 61,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 36372,
+   "box": [
+    40,
+    630,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 6 of 12, from no name given."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 62,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 36926,
+   "box": [
+    22,
+    411,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. There is nothing to smell in that one and it still made me sit up. I cannot explain it and I will not pretend to."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 63,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 37480,
+   "box": [
+    40,
+    630,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 7 of 12, from J. Okoro."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 64,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 38035,
+   "box": [
+    22,
+    365,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. Yes, and be gentle about it. Somebody real is under there in borrowed clothes."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 65,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 38590,
+   "box": [
+    40,
+    634,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 8 of 12, from S. Kovach."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 66,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 39144,
    "box": [
     22,
     443,
@@ -2026,13 +2210,13 @@
    "vibrate": []
   },
   {
-   "n": 59,
+   "n": 67,
    "label": "Next letter",
    "from": 2,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35113,
+   "t_click": 39698,
    "box": [
     40,
     639,
@@ -2044,7 +2228,1203 @@
    "loops_started": 0,
    "media": [],
    "live": [
-    "Letter 5 of 12, from V. Strand."
+    "Letter 9 of 12, from R. Halloran."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 68,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 40253,
+   "box": [
+    22,
+    397,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. Good. All four of those arrived here already chewed."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 69,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 40807,
+   "box": [
+    40,
+    665,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 10 of 12, from M. Ferro."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 70,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 41362,
+   "box": [
+    22,
+    443,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. Just under a B flat. That is a sound somebody actually stood in."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 71,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 41917,
+   "box": [
+    40,
+    639,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 11 of 12, from P. Adeyemi."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 72,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 42471,
+   "box": [
+    22,
+    397,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. You binned the dog. I am not angry. I am simply going to mention it later."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 73,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 43025,
+   "box": [
+    40,
+    640,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 12 of 12, from L. Bright."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 74,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 43579,
+   "box": [
+    22,
+    443,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. The inside of a purse. I can smell it from here. Filthy and exact."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 75,
+   "label": "See what Nib ate",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 44134,
+   "box": [
+    40,
+    607,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "The sack is empty."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 76,
+   "label": "Another sack",
+   "from": 4,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 45042,
+   "box": [
+    22,
+    391,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 1 of 12, from V. Strand."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 77,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 45597,
+   "box": [
+    22,
+    332,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. You may well be right. It is clever and it shows me nothing. I could not have called it either."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 78,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 46151,
+   "box": [
+    40,
+    630,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 2 of 12, from A. Reyes."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 79,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 46704,
+   "box": [
+    22,
+    411,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. A change in pressure. Nothing in there is secondhand. Whether it earns that, I cannot taste."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 80,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 47258,
+   "box": [
+    40,
+    630,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 3 of 12, from T. Vance."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 81,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 47812,
+   "box": [
+    22,
+    332,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. Straight down. That column has been running since before I got here."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 82,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 48366,
+   "box": [
+    40,
+    602,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 4 of 12, from P. Adeyemi."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 83,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 48920,
+   "box": [
+    22,
+    476,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. A wet rug left in a hot car. Revolting. Perfect. More of that."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 84,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 49474,
+   "box": [
+    40,
+    640,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 5 of 12, from name withheld."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 85,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 50028,
+   "box": [
+    22,
+    365,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. Yes. Nothing in there was looked at. It was only remembered."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 86,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 50583,
+   "box": [
+    40,
+    635,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 6 of 12, from L. Bright."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 87,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 51136,
+   "box": [
+    22,
+    443,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. The inside of a purse. I can smell it from here. Filthy and exact."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 88,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 51690,
+   "box": [
+    40,
+    607,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 7 of 12, from R. Halloran."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 89,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 52244,
+   "box": [
+    22,
+    397,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. Good. All four of those arrived here already chewed."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 90,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 52798,
+   "box": [
+    40,
+    665,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 8 of 12, from S. Kovach."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 91,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 53351,
+   "box": [
+    22,
+    443,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. The bridge ticked. That is somebody who stood still long enough to hear a thing."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 92,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 53905,
+   "box": [
+    40,
+    639,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 9 of 12, from M. Ferro."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 93,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 54460,
+   "box": [
+    22,
+    365,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. That one had a sound in it. It is soil now. Your call, but I noticed."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 94,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 55013,
+   "box": [
+    40,
+    639,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 10 of 12, from D. Prewitt."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 95,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 55567,
+   "box": [
+    22,
+    476,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. Bated breath. I am holding mine. It is not helping."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 96,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 56121,
+   "box": [
+    40,
+    665,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 11 of 12, from J. Okoro."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 97,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 56675,
+   "box": [
+    22,
+    365,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. Yes, and be gentle about it. Somebody real is under there in borrowed clothes."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 98,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 57229,
+   "box": [
+    40,
+    634,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 12 of 12, from no name given."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 99,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 57782,
+   "box": [
+    22,
+    411,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. There is nothing to smell in that one and it still made me sit up. I cannot explain it and I will not pretend to."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 100,
+   "label": "See what Nib ate",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 58336,
+   "box": [
+    40,
+    630,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "The sack is empty."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 101,
+   "label": "Another sack",
+   "from": 4,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 59246,
+   "box": [
+    22,
+    391,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 1 of 12, from L. Bright."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 102,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 59800,
+   "box": [
+    22,
+    365,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. You composted a smell. Do you know how rarely a smell comes down that chute?"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 103,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 60354,
+   "box": [
+    40,
+    607,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 2 of 12, from V. Strand."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 104,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 60908,
+   "box": [
+    22,
+    411,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. Amusing. Is it good? I have no idea. It is not borrowed, and that is the whole of what I can tell you."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 105,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 61462,
+   "box": [
+    40,
+    630,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 3 of 12, from name withheld."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 106,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 62016,
+   "box": [
+    22,
+    365,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. Yes. Nothing in there was looked at. It was only remembered."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 107,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 62570,
+   "box": [
+    40,
+    635,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 4 of 12, from D. Prewitt."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 108,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 63124,
+   "box": [
+    22,
+    476,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. Bated breath. I am holding mine. It is not helping."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 109,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 63678,
+   "box": [
+    40,
+    665,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 5 of 12, from R. Halloran."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 110,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 64231,
+   "box": [
+    22,
+    397,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. Good. All four of those arrived here already chewed."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 111,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 64785,
+   "box": [
+    40,
+    665,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 6 of 12, from M. Ferro."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 112,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 65339,
+   "box": [
+    22,
+    443,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. Just under a B flat. That is a sound somebody actually stood in."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 113,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 65893,
+   "box": [
+    40,
+    639,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 7 of 12, from P. Adeyemi."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 114,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 66447,
+   "box": [
+    22,
+    397,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. You binned the dog. I am not angry. I am simply going to mention it later."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 115,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 67001,
+   "box": [
+    40,
+    640,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 8 of 12, from A. Reyes."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 116,
+   "label": "Feed it to Nib",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 67555,
+   "box": [
+    22,
+    411,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Fed. A change in pressure. Nothing in there is secondhand. Whether it earns that, I cannot taste."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 117,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 68108,
+   "box": [
+    40,
+    630,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 9 of 12, from T. Vance."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 118,
+   "label": "To the mulch",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 68662,
+   "box": [
+    22,
+    332,
+    356,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Mulched. Straight down. That column has been running since before I got here."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 119,
+   "label": "Next letter",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 69216,
+   "box": [
+    40,
+    602,
+    320,
+    57
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Letter 10 of 12, from S. Kovach."
    ],
    "vibrate": []
   }
@@ -2233,7 +3613,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1456.5,
+  "first_gesture_ms": 1458.1999999999534,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

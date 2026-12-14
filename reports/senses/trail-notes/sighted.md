@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — trail-notes.html
 
-build trail-notes.html · md5 77d537197bb8eafbc2783b31f35c3673 · crawled 2026-12-14T17:11:23+0000 · viewport 400x840
+build trail-notes.html · md5 77d537197bb8eafbc2783b31f35c3673 · crawled 2026-12-14T19:25:54+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

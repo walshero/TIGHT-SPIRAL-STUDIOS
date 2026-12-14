@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — workshop-wall.html
 
-build workshop-wall.html · md5 eddf0fb3efbbf7dbcbe72ebb2f8da451 · crawled 2026-12-14T17:13:17+0000 · viewport 400x840
+build workshop-wall.html · md5 bae72f5143d6227021bff8194e91b501 · crawled 2026-12-14T19:33:55+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

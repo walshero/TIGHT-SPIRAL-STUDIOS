@@ -1,34 +1,35 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./reading-lamp.html
-  SENSES CRAWL  reading-lamp.html  md5 14ca3bb58e979a87ebd09480fe8bce10
+  SENSES CRAWL  reading-lamp.html  md5 eedddab2e62bd323946df86867f1536b
     states 27 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/reading-lamp/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  reading-lamp.html  md5 14ca3bb58e979a87ebd09480fe8bce10
+  STUDIO EARS · LAYER 1  reading-lamp.html  md5 eedddab2e62bd323946df86867f1536b
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  reading-lamp.html  md5 14ca3bb58e979a87ebd09480fe8bce10  (120 taps, 27 states)
+  STUDIO FINGERS · PLAY  reading-lamp.html  md5 eedddab2e62bd323946df86867f1536b  (120 taps, 27 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  reading-lamp.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 142  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 140  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./reading-lamp.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 3 defect(s):
-         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
-         TOKEN_ROLE --panel is BOTH text and decoration. Light may be dim; text may not. Split it.
-         ESCAPED_TEXT [default x2.0] h1 "READING LAMP" leaves div by 3px on the X axis. A word outside its box is a word the reader has to chase.
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  reading-lamp.html  md5 14ca3bb58e979a87ebd09480fe8bce10
-    sighted.md 317 lines · ear.md 273 lines · fingers-states.json: 62 under-floor targets across 27 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/reading-lamp; they predict, the founder's play grades)
-exit=1
+  PERSONAS  reading-lamp.html  md5 eedddab2e62bd323946df86867f1536b
+    sighted.md 317 lines · ear.md 273 lines · fingers-states.json: 60 under-floor targets across 27 states
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/reading-lamp; they predict, the founder's play grades)
+exit=0

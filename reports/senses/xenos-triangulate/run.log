@@ -1,8 +1,13 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./xenos-triangulate.html
   SENSES CRAWL  xenos-triangulate.html  md5 41c2fa66d25d5732a56b3b76b7dd602d
-    states 6 · steps 52 · audio sources 0 · page errors 0 · external requests 0
+    states 6 · steps 43 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-triangulate/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
@@ -10,13 +15,13 @@ eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  xenos-triangulate.html  md5 41c2fa66d25d5732a56b3b76b7dd602d  (52 taps, 6 states)
+  STUDIO FINGERS · PLAY  xenos-triangulate.html  md5 41c2fa66d25d5732a56b3b76b7dd602d  (43 taps, 6 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  xenos-triangulate.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 390  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 386  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN COVERED canvas#cv "Triangulate board" sits under button#lv1.btn in this state, so a tap cannot reach it
     WARN could not tap summary: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
@@ -29,6 +34,6 @@ eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  xenos-triangulate.html  md5 41c2fa66d25d5732a56b3b76b7dd602d
-    sighted.md 102 lines · ear.md 100 lines · fingers-states.json: 0 under-floor targets across 6 states
+    sighted.md 93 lines · ear.md 91 lines · fingers-states.json: 0 under-floor targets across 6 states
 == SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-triangulate; they predict, the founder's play grades)
 exit=0

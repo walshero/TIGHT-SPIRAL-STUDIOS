@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — update-the-model.html
 
-build update-the-model.html · md5 2fa87c2ee20eb54d08fbe495735eb5eb · crawled 2026-12-14T17:11:42+0000 · viewport 400x840
+build update-the-model.html · md5 b2517a9ab2e09a28b96e2796a116eb59 · crawled 2026-12-14T19:26:28+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

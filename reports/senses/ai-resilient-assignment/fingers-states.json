@@ -1,5 +1,5 @@
 {
- "stamp": "build ai-resilient-assignment.html \u00b7 md5 854bac4ca23d7103bfd07bf38d3c975a \u00b7 crawled 2026-12-14T17:00:35+0000 \u00b7 viewport 400x840",
+ "stamp": "build ai-resilient-assignment.html \u00b7 md5 d2346cf4ca3ae3e1ea5efa051b8ffd9c \u00b7 crawled 2026-12-14T19:11:38+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -19,64 +19,8 @@
   },
   {
    "state": 1,
-   "controls_in_view": 12,
-   "under_tap_floor": [
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ],
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ],
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ]
-   ],
+   "controls_in_view": 10,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
@@ -84,63 +28,22 @@
     ],
     [
      "",
-     -3
+     -29
     ],
     [
      "",
-     67
+     48
     ],
     [
      "",
-     137
+     125
     ]
    ]
   },
   {
    "state": 2,
    "controls_in_view": 9,
-   "under_tap_floor": [
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ],
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
@@ -148,63 +51,22 @@
     ],
     [
      "",
-     -3
+     -29
     ],
     [
      "",
-     67
+     48
     ],
     [
      "",
-     137
+     125
     ]
    ]
   },
   {
    "state": 3,
    "controls_in_view": 9,
-   "under_tap_floor": [
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ],
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
@@ -212,53 +74,22 @@
     ],
     [
      "",
-     -3
+     -29
     ],
     [
      "",
-     67
+     48
     ],
     [
      "",
-     137
+     125
     ]
    ]
   },
   {
    "state": 4,
    "controls_in_view": 10,
-   "under_tap_floor": [
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ],
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
@@ -266,53 +97,22 @@
     ],
     [
      "BUILT IN",
-     28
+     8
     ],
     [
      "PARTLY",
-     28
+     8
     ],
     [
      "NOT YET",
-     70
+     60
     ]
    ]
   },
   {
    "state": 5,
    "controls_in_view": 10,
-   "under_tap_floor": [
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ],
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
@@ -320,53 +120,22 @@
     ],
     [
      "BUILT IN",
-     28
+     8
     ],
     [
      "PARTLY",
-     28
+     8
     ],
     [
      "NOT YET",
-     70
+     60
     ]
    ]
   },
   {
    "state": 6,
    "controls_in_view": 10,
-   "under_tap_floor": [
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ],
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ]
-   ],
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
@@ -374,207 +143,95 @@
     ],
     [
      "BUILT IN",
-     28
+     8
     ],
     [
      "PARTLY",
-     28
+     8
     ],
     [
      "NOT YET",
-     70
+     60
     ]
    ]
   },
   {
    "state": 7,
-   "controls_in_view": 8,
-   "under_tap_floor": [
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "Copy the packet",
-     152,
-     37
-    ],
-    [
-     "Print / save as PDF",
-     173,
-     39
-    ]
-   ],
+   "controls_in_view": 7,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
      9
     ],
     [
-     "STANCE B Allowed for specific ",
-     -59
-    ],
-    [
      "STANCE C Not permitted on this",
-     8
+     -15
     ],
     [
      "",
-     103
+     80
     ],
     [
      "",
-     173
+     157
     ],
     [
      "",
-     243
+     234
     ]
    ]
   },
   {
    "state": 8,
-   "controls_in_view": 8,
-   "under_tap_floor": [
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ]
-   ],
+   "controls_in_view": 10,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
      9
     ],
     [
-     "NOT YET",
-     3
+     "",
+     -29
+    ],
+    [
+     "",
+     48
+    ],
+    [
+     "",
+     125
     ]
    ]
   },
   {
    "state": 9,
-   "controls_in_view": 8,
-   "under_tap_floor": [
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ]
-   ],
+   "controls_in_view": 9,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
      9
     ],
     [
-     "NOT YET",
-     3
+     "",
+     -29
+    ],
+    [
+     "",
+     48
+    ],
+    [
+     "",
+     125
     ]
    ]
   },
   {
    "state": 10,
-   "controls_in_view": 12,
-   "under_tap_floor": [
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ],
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ],
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ]
-   ],
+   "controls_in_view": 9,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
@@ -582,208 +239,76 @@
     ],
     [
      "",
-     -3
+     -29
     ],
     [
      "",
-     67
+     48
     ],
     [
      "",
-     137
+     125
     ]
    ]
   },
   {
    "state": 11,
-   "controls_in_view": 9,
-   "under_tap_floor": [
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ],
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "BUILT IN",
-     139,
-     34
-    ],
-    [
-     "PARTLY",
-     139,
-     34
-    ]
-   ],
+   "controls_in_view": 8,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
      9
     ],
     [
-     "",
-     -3
-    ],
-    [
-     "",
-     67
-    ],
-    [
-     "",
-     137
+     "NOT YET",
+     -7
     ]
    ]
   },
   {
    "state": 12,
-   "controls_in_view": 8,
-   "under_tap_floor": [
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "Copy the packet",
-     152,
-     37
-    ],
-    [
-     "Print / save as PDF",
-     173,
-     39
-    ]
-   ],
+   "controls_in_view": 10,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
      9
     ],
     [
-     "STANCE B Allowed for specific ",
-     -59
-    ],
-    [
-     "STANCE C Not permitted on this",
-     8
+     "",
+     -29
     ],
     [
      "",
-     103
+     48
     ],
     [
      "",
-     173
-    ],
-    [
-     "",
-     243
+     125
     ]
    ]
   },
   {
    "state": 13,
-   "controls_in_view": 8,
-   "under_tap_floor": [
-    [
-     "NOT YET",
-     286,
-     34
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ]
-   ],
+   "controls_in_view": 9,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Home \u2014 studio front door",
      9
     ],
     [
-     "NOT YET",
-     3
-    ]
-   ]
-  },
-  {
-   "state": 14,
-   "controls_in_view": 8,
-   "under_tap_floor": [
-    [
-     "NOT YET",
-     286,
-     34
+     "",
+     -29
     ],
     [
      "",
-     318,
-     37
+     48
     ],
     [
      "",
-     318,
-     37
-    ],
-    [
-     "",
-     318,
-     37
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Home \u2014 studio front door",
-     9
-    ],
-    [
-     "NOT YET",
-     3
+     125
     ]
    ]
   }
@@ -795,7 +320,7 @@
   "STANCE A Encouraged, with disclosure": 4,
   "STANCE B Allowed for specific stages onl": 5,
   "STANCE C Not permitted on this work": 6,
-  "Print / save as PDF": 7,
-  "Copy the packet": 8
+  "Copy the packet": 7,
+  "Print / save as PDF": 8
  }
 }

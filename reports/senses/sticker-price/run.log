@@ -1,5 +1,10 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./sticker-price.html
   SENSES CRAWL  sticker-price.html  md5 0d272512aa6b204153af63385d2776f6
     states 20 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -16,7 +21,7 @@ eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
 -- feel
   FEEL PROBE  sticker-price.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 939  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 934  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap input#l-amt: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -

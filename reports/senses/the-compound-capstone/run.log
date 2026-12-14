@@ -1,16 +1,21 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./the-compound-capstone.html
-  SENSES CRAWL  the-compound-capstone.html  md5 dd5e3dcad90c8d697d35162aadab0392
+  SENSES CRAWL  the-compound-capstone.html  md5 fe0d029864e624959e7971756596a1e7
     states 21 · steps 106 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  10/10 screens reached: veh, lens, compound, st1, st2, st3, st4, st5, st6, closeout
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-compound-capstone/manifest.json
 -- ears
-  STUDIO EARS · LAYER 1  the-compound-capstone.html  md5 dd5e3dcad90c8d697d35162aadab0392
+  STUDIO EARS · LAYER 1  the-compound-capstone.html  md5 fe0d029864e624959e7971756596a1e7
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  the-compound-capstone.html  md5 dd5e3dcad90c8d697d35162aadab0392  (106 taps, 21 states)
+  STUDIO FINGERS · PLAY  the-compound-capstone.html  md5 fe0d029864e624959e7971756596a1e7  (106 taps, 21 states)
   HALT  P2 path in view: 'Set out →' (compound -> st1) needed a scroll
   HALT  P2 path in view: 'Next station →' (st1 -> st2) needed a scroll
   HALT  P2 path in view: 'Next station →' (st2 -> st3) needed a scroll
@@ -29,7 +34,7 @@ eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
          ... +2 more
     === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  the-compound-capstone.html  md5 dd5e3dcad90c8d697d35162aadab0392
+  PERSONAS  the-compound-capstone.html  md5 fe0d029864e624959e7971756596a1e7
     sighted.md 261 lines · ear.md 229 lines · fingers-states.json: 0 under-floor targets across 21 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-compound-capstone; they predict, the founder's play grades)
 exit=1

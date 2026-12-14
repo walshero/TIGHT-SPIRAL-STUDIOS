@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — the-compound-capstone.html
 
-build the-compound-capstone.html · md5 dd5e3dcad90c8d697d35162aadab0392 · crawled 2026-12-14T17:24:22+0000 · viewport 400x840
+build the-compound-capstone.html · md5 fe0d029864e624959e7971756596a1e7 · crawled 2026-12-14T19:22:27+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

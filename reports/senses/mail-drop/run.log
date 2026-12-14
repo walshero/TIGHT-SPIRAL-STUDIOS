@@ -1,8 +1,13 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./mail-drop.html
   SENSES CRAWL  mail-drop.html  md5 639c0cc79c03a9ed907a9f1d31fc510f
-    states 5 · steps 60 · audio sources 0 · page errors 0 · external requests 0
+    states 5 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  4/4 screens reached: s-entry, play, s-sort, s-tally
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/mail-drop/manifest.json
 -- ears
@@ -10,7 +15,7 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  mail-drop.html  md5 639c0cc79c03a9ed907a9f1d31fc510f  (60 taps, 5 states)
+  STUDIO FINGERS · PLAY  mail-drop.html  md5 639c0cc79c03a9ed907a9f1d31fc510f  (120 taps, 5 states)
   VERDICT PASS
 -- feel
   FEEL PROBE  mail-drop.html
@@ -21,10 +26,10 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
   PASS ./mail-drop.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       ADAPTIVITY — 2 advisory (not a HALT; OS §3.1 selectable profiles):
+       ADAPTIVITY — 1 advisory (not a HALT; OS §3.1 selectable profiles):
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  mail-drop.html  md5 639c0cc79c03a9ed907a9f1d31fc510f
-    sighted.md 103 lines · ear.md 103 lines · fingers-states.json: 0 under-floor targets across 5 states
+    sighted.md 163 lines · ear.md 163 lines · fingers-states.json: 0 under-floor targets across 5 states
 == SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/mail-drop; they predict, the founder's play grades)
 exit=0

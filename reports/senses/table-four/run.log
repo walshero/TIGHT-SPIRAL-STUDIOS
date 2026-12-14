@@ -1,8 +1,13 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./table-four.html
   SENSES CRAWL  table-four.html  md5 1ddab6755c71e07670f74385e324fdb3
-    states 9 · steps 60 · audio sources 0 · page errors 0 · external requests 0
+    states 9 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/table-four/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
@@ -10,13 +15,13 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  table-four.html  md5 1ddab6755c71e07670f74385e324fdb3  (60 taps, 9 states)
+  STUDIO FINGERS · PLAY  table-four.html  md5 1ddab6755c71e07670f74385e324fdb3  (120 taps, 9 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  table-four.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./table-four.html
@@ -31,6 +36,6 @@ eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  table-four.html  md5 1ddab6755c71e07670f74385e324fdb3
-    sighted.md 131 lines · ear.md 122 lines · fingers-states.json: 0 under-floor targets across 9 states
+    sighted.md 191 lines · ear.md 182 lines · fingers-states.json: 0 under-floor targets across 9 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/table-four; they predict, the founder's play grades)
 exit=1
