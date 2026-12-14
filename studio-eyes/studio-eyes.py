@@ -680,9 +680,21 @@ SEEN_JS = r"""(i) => {
   for (let q = el.parentElement; q; q = q.parentElement) saved.push([q, q.scrollTop, q.scrollLeft]);
   window.__seSaved = { list: saved, x: scrollX, y: scrollY };
   el.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' });
-  const g = document.createRange(); g.selectNodeContents(el);
-  let b = g.getBoundingClientRect();
-  if (b.width < 2 || b.height < 2) b = el.getBoundingClientRect();
+  // Only the element's OWN words (2026-12-14). A heading that holds a version tag or a
+  // LAB chip has those children measured as texts of their own; their borders and fills
+  // are not the ground behind the heading's words. Found's cream title on a dark stage
+  // was HALTed at 1.0:1 because the white dashed border of its LAB chip sat in the box.
+  let b = null;
+  for (const n of el.childNodes) {
+    if (n.nodeType !== 3 || !n.textContent.trim()) continue;
+    const r = document.createRange(); r.selectNodeContents(n);
+    const k = r.getBoundingClientRect();
+    if (k.width < 1 || k.height < 1) continue;
+    b = b ? { left: Math.min(b.left, k.left), top: Math.min(b.top, k.top),
+              right: Math.max(b.right, k.right), bottom: Math.max(b.bottom, k.bottom) } : k;
+  }
+  if (!b) { const g = document.createRange(); g.selectNodeContents(el); b = g.getBoundingClientRect(); }
+  if (b.right - b.left < 2 || b.bottom - b.top < 2) b = el.getBoundingClientRect();
   let x0 = b.left, y0 = b.top, x1 = b.right, y1 = b.bottom;
   for (let q = el.parentElement; q && q !== document.documentElement; q = q.parentElement) {
     const s = getComputedStyle(q);

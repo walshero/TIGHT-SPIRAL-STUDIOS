@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head>
+<!-- FALSE-POSITIVE TRAP (2026-12-14), cut from Found, Cliche Hunter and the older Mail
+     Drop. A cream title on a dark gradient over a picture, about 15:1 to the eye. Inside
+     the h1 sit a version tag and a LAB chip with a white dashed border. The sampler
+     measured the whole h1 box, took the chip's white border as the ground and HALTed
+     the title at 1.0:1. The chips are texts of their own; the title's ground is what
+     lies behind its own words. Must PASS. Its twin t20 must HALT. -->
+<meta name="tsp:surface" content="fixture">
+<style>
+html,body{margin:0;background:#f3efe6;color:#1c1813;font-family:system-ui}
+.stage{position:relative;height:320px;background:#0d0b09;overflow:hidden}
+.stagetext{position:absolute;top:0;left:0;right:0;padding:16px 20px 30px;
+  background:linear-gradient(to bottom,rgba(10,9,8,.95) 52%,rgba(10,9,8,0))}
+h1{margin:0;font-size:28px;color:#f6efe0}
+.ver{font-size:18px;color:#f2c14e;border:2px solid #f2c14e;padding:0 6px;margin-left:10px}
+.lab{font-size:18px;color:#ffffff;border:2px dashed #ffffff;padding:0 6px;margin-left:10px}
+p{padding:20px;font-size:18px}
+</style></head><body>
+<div class="stage"><div class="stagetext">
+  <h1>Found <span class="ver">v1.2</span><span class="lab">LAB</span></h1>
+</div></div>
+<p>Pick three and black out the rest.</p>
+</body></html>

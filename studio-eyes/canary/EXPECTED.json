@@ -202,5 +202,17 @@
   "expect": "HALT",
   "code": "CONTRAST",
   "why": "Twin of p15 with pale letters. SVG text must be measured by fill against the shapes behind it."
+ },
+ {
+  "file": "p16-heading-with-chip.html",
+  "expect": "PASS",
+  "code": null,
+  "why": "A title's ground is what sits behind its own words, not the borders of tags inside it (Found, 2026-12-14)."
+ },
+ {
+  "file": "t20-heading-with-chip-dark.html",
+  "expect": "HALT",
+  "code": "CONTRAST",
+  "why": "Twin of p16 with dark title ink. Measuring only the title's own words must still catch low contrast."
  }
 ]
