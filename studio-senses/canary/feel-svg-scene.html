@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width">
+<!-- FEEL PROBE PASS canary: a woodblock-style SVG scene whose drawn shapes (with transforms)
+     run far past the SVG's frame. The frame crops them, so nothing escaped (Kireji Pond, 2026-12-14). -->
+<style>body{font:20px system-ui;background:#f3ead9;color:#1c1915;padding:24px;margin:0}
+button{min-height:56px;min-width:160px;font-size:20px;margin:8px}button[aria-pressed=true]{background:#1c1915;color:#f3ead9}
+svg{display:block;width:100%;height:240px}</style>
+</head><body><h1>Feel canary: scene</h1>
+<svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <rect width="400" height="240" fill="#2b5a7a"/>
+  <g transform="translate(900 300) scale(2)"><ellipse cx="0" cy="0" rx="20" ry="8" fill="#9cc"/></g>
+  <ellipse cx="1400" cy="700" rx="30" ry="10" fill="#9cc" transform="rotate(8 1400 700)"/>
+</svg>
+<button aria-pressed="false" onclick="this.setAttribute('aria-pressed',this.getAttribute('aria-pressed')==='true'?'false':'true')">Toggle</button>
+</body></html>

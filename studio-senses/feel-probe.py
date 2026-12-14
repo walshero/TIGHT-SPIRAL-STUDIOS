@@ -78,6 +78,11 @@ MOTION = r"""() => {
     const r = el.getBoundingClientRect();
     const nan = (t && /NaN|Infinity/.test(t)) || [r.x, r.y, r.width, r.height].some(v => !isFinite(v));
     if (nan) { bad.push('NaN in ' + el.tagName.toLowerCase() + (el.id ? '#' + el.id : '') + ' ' + t); continue; }
+    // A shape inside an SVG scene is clipped by that SVG's own frame (overflow is hidden by
+    // default), so art that runs past the frame is cropped illustration, not motion gone wrong.
+    // Judge the outermost svg instead: only if the svg itself escaped is anything lost.
+    let root = el.ownerSVGElement; while (root && root.ownerSVGElement) root = root.ownerSVGElement;
+    if (root && getComputedStyle(root).overflow !== 'visible') continue;
     if (el.getAnimations && el.getAnimations().length === 0 && t !== 'none' &&
         (r.top + scrollY > H || r.left + scrollX > W || r.bottom + scrollY < -400 || r.right + scrollX < -400))
       bad.push('escaped the page: ' + el.tagName.toLowerCase() + (el.id ? '#' + el.id : '') +
@@ -188,7 +193,7 @@ def probe(path, taps=30):
 def self_test():
     here = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'canary')
     ok = True
-    for f, want in (('feel-dead.html', {'F1', 'F3'}), ('feel-live.html', set())):
+    for f, want in (('feel-dead.html', {'F1', 'F3'}), ('feel-live.html', set()), ('feel-svg-scene.html', set()), ('feel-flung.html', {'F5'})):
         got = {h.split()[0] for h in probe(os.path.join(here, f), 10)['halts']}
         good = got == want
         ok &= good

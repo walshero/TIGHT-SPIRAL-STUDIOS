@@ -68,6 +68,7 @@ jobs:
           set +e
           # The eyes grade themselves first; a misgraded canary voids the eyes' verdict.
           python3 studio-eyes/studio-eyes.py --self-test 2>&1 | grep -E 'FAIL|SELF-TEST|expected|^ +- ' | sed 's/^/eyes-selftest: /' | tee "senses-$BUILD.log"
+          python3 studio-senses/feel-probe.py --self-test 2>&1 | sed 's/^/feel-selftest: /' | tee -a "senses-$BUILD.log"
           bash studio-senses/senses-run.sh "./$BUILD" 2>&1 | tee -a "senses-$BUILD.log"
           echo "exit=${PIPESTATUS[0]}" >> "senses-$BUILD.log"
           STEM="${BUILD%.html}"

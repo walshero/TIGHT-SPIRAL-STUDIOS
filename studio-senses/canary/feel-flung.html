@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width">
+<!-- FEEL PROBE HALT canary (F5): a tap flings an HTML card thousands of pixels off the page and
+     it stays there. Keeps the SVG-scene exemption from swallowing real escapes. -->
+<style>body{font:20px system-ui;background:#f3ead9;color:#1c1915;padding:24px;margin:0}
+button{min-height:56px;min-width:160px;font-size:20px;margin:8px}
+.card{width:120px;height:80px;background:#c05a1e;color:#fff;padding:8px}</style>
+</head><body><h1>Feel canary: flung</h1>
+<div class="card" id="card">Card</div>
+<button onclick="document.getElementById('card').style.transform='translate(-3000px,-3000px)';this.textContent='Flung'">Fling</button>
+</body></html>
