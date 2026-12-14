@@ -250,5 +250,11 @@
   "expect": "PASS",
   "code": null,
   "why": "A disabled button cannot take focus, so it cannot show a ring (Who Holds the Room, 2026-12-14)."
+ },
+ {
+  "file": "p21-scene-moods.html",
+  "expect": "PASS",
+  "code": null,
+  "why": "Classes that only set tokens for one panel and leave the page ground alone are scene moods, not light stops (Row K, 2026-12-14)."
  }
 ]

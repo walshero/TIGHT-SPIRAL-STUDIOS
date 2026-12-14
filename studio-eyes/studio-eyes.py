@@ -631,6 +631,7 @@ PROBE = r"""
 
   // ---- comfort stops: find the classes that repaint the page
   const bodyClasses = new Set();
+  const directClasses = new Set();
   for (const ss of document.styleSheets) {
     let rules; try { rules = ss.cssRules; } catch(e){ continue; }
     if (!rules) continue;
@@ -647,9 +648,16 @@ PROBE = r"""
         if (/^(background|color$|filter$|--)/.test(r.style[i])) { paints = true; break; }
       }
       if (m && paints) m.forEach(x=>bodyClasses.add(x.replace('body.','')));
+      // Does this class paint the PAGE itself (a real property, not only tokens)?
+      let direct = false;
+      for (let i = 0; i < r.style.length; i++) {
+        if (/^(background|color$|filter$)/.test(r.style[i])) { direct = true; break; }
+      }
+      if (m && direct) m.forEach(x=>directClasses.add(x.replace('body.','')));
     }
   }
   out.stops = [...bodyClasses];
+  out.directStops = [...directClasses];
 
 """
 
@@ -1326,6 +1334,15 @@ def audit(path, no_net=True):
                 halts += [x for x in h2 if x.startswith(('CONTRAST', 'CLIPPED_TEXT'))]
             page.evaluate("()=>{document.body.className='';}")
 
+            # 2026-12-14: a class that only sets tokens and leaves the page ground exactly
+            # where it was is a SCENE (a mood for one panel), not a light stop the reader
+            # chooses. Row K's scene-fear/bluff/love recolor the secret card; they were
+            # graded as three knobs that "change nothing". Still contrast-audited above.
+            direct = set(d.get('directStops') or [])
+            if '(default)' in lums:
+                for s_ in list(lums):
+                    if s_ != '(default)' and s_ not in direct and abs(lums[s_] - lums['(default)']) < 0.0005:
+                        del lums[s_]
             ks = list(lums.items())
             for i in range(len(ks)):
                 for j in range(i+1, len(ks)):
