@@ -1,0 +1,35 @@
+{
+ "build": "./review-xenos-triangulate.html",
+ "taps": 3,
+ "answered": 3,
+ "median_first_ms": 60,
+ "frames": 390,
+ "p50_ms": 16.7,
+ "p95_ms": 16.8,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "COVERED canvas#cv \"Triangulate board\" sits under button#lv1.btn in this state, so a tap cannot reach it",
+  "could not tap summary: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
+ ],
+ "rows": [
+  {
+   "control": "button#lv1",
+   "label": "1: hear the word",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#lv2",
+   "label": "2: hear what it means",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#start",
+   "label": "Start",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

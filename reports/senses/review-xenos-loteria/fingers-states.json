@@ -1,0 +1,575 @@
+{
+ "stamp": "build review-xenos-loteria.html \u00b7 md5 62f9e4fd47d80d0df7f6149f6877181e \u00b7 crawled 2026-12-14T16:53:46+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. Go down to the lake or",
+     239
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. Go down to the lake or",
+     239
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. Go down to the lake or",
+     239
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. This one wears a unifo",
+     239
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. My sister says it stan",
+     239
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 19,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Hear again (R)",
+     74
+    ],
+    [
+     "Next clue (N)",
+     74
+    ],
+    [
+     "Row 1, column 1: horse, on the",
+     277
+    ],
+    [
+     "Row 1, column 2: cafe",
+     277
+    ],
+    [
+     "Row 1, column 3: bridge",
+     277
+    ],
+    [
+     "Row 1, column 4: bicycle, on t",
+     277
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 21,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Hear again (R)",
+     74
+    ],
+    [
+     "Next clue (N)",
+     74
+    ],
+    [
+     "Use card (C)",
+     288
+    ]
+   ]
+  },
+  {
+   "state": 8,
+   "controls_in_view": 20,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Hear again (R)",
+     74
+    ],
+    [
+     "Next clue (N)",
+     74
+    ],
+    [
+     "Use card (C)",
+     288
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. When you get tired, yo",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. When you get tired, yo",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. Look out at a city str",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. This one uses tools.",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. When you are hungry, t",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. This can leave the gro",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. My cousin Freddy says ",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. My grandfather says he",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 18,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Use card (C)",
+     82
+    ],
+    [
+     "Row 1, column 1: horse, on the",
+     179
+    ],
+    [
+     "Row 1, column 2: cafe",
+     179
+    ],
+    [
+     "Row 1, column 3: bridge",
+     179
+    ],
+    [
+     "Row 1, column 4: bicycle, on t",
+     179
+    ],
+    [
+     "Row 2, column 1: monkey",
+     277
+    ],
+    [
+     "Row 2, column 2: duck, on the ",
+     277
+    ],
+    [
+     "Row 2, column 3: chef, on the ",
+     277
+    ],
+    [
+     "Row 2, column 4: tractor",
+     277
+    ]
+   ]
+  },
+  {
+   "state": 19,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. My grandmother says th",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 20,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. My neighbor says this ",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 21,
+   "controls_in_view": 20,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Use card (C)",
+     82
+    ],
+    [
+     "Row 1, column 1: horse, on the",
+     178
+    ],
+    [
+     "Row 1, column 2: cafe",
+     178
+    ],
+    [
+     "Row 1, column 3: bridge",
+     178
+    ],
+    [
+     "Row 1, column 4: bicycle, on t",
+     178
+    ],
+    [
+     "Row 2, column 1: monkey",
+     277
+    ],
+    [
+     "Row 2, column 2: duck, on the ",
+     277
+    ],
+    [
+     "Row 2, column 3: chef, on the ",
+     277
+    ],
+    [
+     "Row 2, column 4: tractor",
+     277
+    ]
+   ]
+  },
+  {
+   "state": 22,
+   "controls_in_view": 19,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Use card (C)",
+     82
+    ],
+    [
+     "Row 1, column 1: horse, on the",
+     178
+    ],
+    [
+     "Row 1, column 2: cafe",
+     178
+    ],
+    [
+     "Row 1, column 3: bridge",
+     178
+    ],
+    [
+     "Row 1, column 4: bicycle, on t",
+     178
+    ],
+    [
+     "Row 2, column 1: monkey",
+     277
+    ],
+    [
+     "Row 2, column 2: duck, on the ",
+     277
+    ],
+    [
+     "Row 2, column 3: chef, on the ",
+     277
+    ],
+    [
+     "Row 2, column 4: tractor",
+     277
+    ]
+   ]
+  },
+  {
+   "state": 23,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. This can leave the gro",
+     110
+    ]
+   ]
+  },
+  {
+   "state": 24,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Clue 1. This can leave the gro",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 25,
+   "controls_in_view": 21,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Hear again (R)",
+     65
+    ],
+    [
+     "Next clue (N)",
+     65
+    ],
+    [
+     "Use card (C)",
+     279
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Sit down and play": 1,
+  "Clue 1. Go down to the lake or the river": 2,
+  "Hear again (R)": 3,
+  "Next clue (N)": 4,
+  "Clue 2. This is great exercise.": 5,
+  "Clue 3. You can sit here.": 6,
+  "Clue 4. You use a paddle to move it acro": 7,
+  "Row 1, column 1: horse, on the X": 8,
+  "Clue 1. This one wears a uniform.": 9,
+  "Row 1, column 2: cafe": 10,
+  "Row 1, column 3: bridge": 11,
+  "Row 1, column 4: bicycle, on the X": 12,
+  "Clue 1. My sister says it stands on two ": 13,
+  "Row 2, column 1: monkey": 14,
+  "Row 2, column 2: duck, on the X": 15,
+  "Row 2, column 3: chef, on the X": 16,
+  "Row 2, column 4: tractor": 17,
+  "Row 3, column 1: taxi cab": 18,
+  "Row 3, column 2: fisherman, on the X": 19,
+  "Row 3, column 3: plumber, on the X": 20,
+  "Row 3, column 4: skateboarder": 21,
+  "Row 4, column 1: pilot, on the X": 22,
+  "Row 4, column 2: farmer": 23,
+  "Use card (C)": 24,
+  "Row 4, column 2: farmer, bean placed": 25,
+  "Row 4, column 3: airplane": 26,
+  "Row 4, column 4: canoe, on the X": 27,
+  "Clue 1. When you get tired, you can sit ": 28,
+  "Clue 2. My brother says it rolls along o": 31,
+  "Clue 1. Look out at a city street, and y": 34,
+  "Clue 1. This one uses tools.": 36,
+  "Clue 1. When you are hungry, this one ca": 39,
+  "Clue 1. My cousin Freddy says that this ": 42,
+  "Clue 1. This can leave the ground.": 45,
+  "Clue 1. My cousin Freddy says this one a": 48,
+  "Clue 1. My grandfather says he saw this ": 51,
+  "Clue 1. My grandmother says there is a g": 54,
+  "Clue 1. My neighbor says this is one way": 57,
+  "Row 4, column 1: pilot, on the X, bean p": 62,
+  "Keep Rebuild": 63,
+  "Next picture": 64
+ }
+}

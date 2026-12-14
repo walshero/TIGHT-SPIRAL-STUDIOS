@@ -1,0 +1,32 @@
+{
+ "build": "review-xenos-loteria.html",
+ "md5": "62f9e4fd47d80d0df7f6149f6877181e",
+ "halt": [],
+ "warn": [
+  "E2 MUTE RESTORE  second press gave -180 dBFS against -32.2 before muting.",
+  "E5 SIGHT ALONE  16 of 25 state changes carry no sound, vibration or announcement: step 0 \"Sit down and play\"; step 4 \"Clue 2. This is great exerci\"; step 26 \"Row 4, column 4: canoe, on t\"; step 27 \"Clue 1. When you get tired, \"; step 33 \"Clue 1. Look out at a city s\"; step 35 \"Clue 1. This one uses tools.\" .... [CITED] XAG 103."
+ ],
+ "facts": {
+  "mute": {
+   "found": true,
+   "control": "Sound on",
+   "kind": "oneshot",
+   "action": "Next clue (N)",
+   "before_dbfs": -32.2,
+   "after_press_dbfs": -180,
+   "after_second_press_dbfs": -180
+  },
+  "channels": {
+   "state_changes": 25,
+   "with_sound": 8,
+   "with_vibration": 0,
+   "with_announcement": 2,
+   "sight_only": 16
+  },
+  "level": {
+   "peak_linear": 0.1172,
+   "rms_max_dbfs": -26.2
+  }
+ },
+ "verdict": "PASS"
+}

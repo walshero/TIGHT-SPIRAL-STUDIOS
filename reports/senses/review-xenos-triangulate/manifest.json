@@ -1,0 +1,2026 @@
+{
+ "build": "review-xenos-triangulate.html",
+ "md5": "41c2fa66d25d5732a56b3b76b7dd602d",
+ "sha256": "6e9b4834e2f6eb6ebe2e2f6a4f40265a5dd36cf558b2362cb15ac9ff06aa4859",
+ "viewport": {
+  "width": 400,
+  "height": 840
+ },
+ "crawled": "2026-12-14T16:53:43+0000",
+ "tool": "senses-crawl.py v2.1",
+ "states": [
+  {
+   "n": 0,
+   "sig": "450a0399799e",
+   "reached_by": "cold load",
+   "png": "states/00.png",
+   "aria": "states/00.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Triangulate board",
+     "visible": "",
+     "tag": "canvas",
+     "id": "cv",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 16,
+     "y": 207,
+     "w": 368,
+     "h": 236,
+     "hw": 368,
+     "hh": 236,
+     "inView": true
+    },
+    {
+     "name": "1: hear the word",
+     "visible": "1: hear the word",
+     "tag": "button",
+     "id": "lv1",
+     "cls": "btn on",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 88,
+     "y": 315,
+     "w": 162,
+     "h": 46,
+     "hw": 162,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "2: hear what it means",
+     "visible": "2: hear what it means",
+     "tag": "button",
+     "id": "lv2",
+     "cls": "btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 369,
+     "w": 206,
+     "h": 46,
+     "hw": 206,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Food",
+     "visible": "Food",
+     "tag": "button",
+     "id": "",
+     "cls": "btn on",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 88,
+     "y": 426,
+     "w": 75,
+     "h": 46,
+     "hw": 75,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "At home",
+     "visible": "At home",
+     "tag": "button",
+     "id": "",
+     "cls": "btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 171,
+     "y": 426,
+     "w": 103,
+     "h": 46,
+     "hw": 103,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Around the neighborhood",
+     "visible": "Around the neighborhood",
+     "tag": "button",
+     "id": "",
+     "cls": "btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 480,
+     "w": 241,
+     "h": 46,
+     "hw": 241,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Start",
+     "visible": "Start",
+     "tag": "button",
+     "id": "start",
+     "cls": "btn go big",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 537,
+     "w": 338,
+     "h": 62,
+     "hw": 338,
+     "hh": 62,
+     "inView": true
+    }
+   ],
+   "text": "Triangulate\n\nTap a stone to hear its word, then catch the match on the ledges.\n\nLevel\n1: hear the word\n2: hear what it means\nTopic\nFood\nAt home\nAround the neighborhood\nStart\nHow to play",
+   "headings": [
+    "",
+    "Triangulate"
+   ]
+  },
+  {
+   "n": 1,
+   "sig": "8186b2691b33",
+   "reached_by": "step 2: 2: hear what it means",
+   "png": "states/01.png",
+   "aria": "states/01.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Triangulate board",
+     "visible": "",
+     "tag": "canvas",
+     "id": "cv",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 16,
+     "y": 207,
+     "w": 368,
+     "h": 236,
+     "hw": 368,
+     "hh": 236,
+     "inView": true
+    },
+    {
+     "name": "1: hear the word",
+     "visible": "1: hear the word",
+     "tag": "button",
+     "id": "lv1",
+     "cls": "btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 88,
+     "y": 315,
+     "w": 162,
+     "h": 46,
+     "hw": 162,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "2: hear what it means",
+     "visible": "2: hear what it means",
+     "tag": "button",
+     "id": "lv2",
+     "cls": "btn on",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 369,
+     "w": 206,
+     "h": 46,
+     "hw": 206,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Traveling",
+     "visible": "Traveling",
+     "tag": "button",
+     "id": "",
+     "cls": "btn on",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 88,
+     "y": 426,
+     "w": 109,
+     "h": 46,
+     "hw": 109,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "At the doctor",
+     "visible": "At the doctor",
+     "tag": "button",
+     "id": "",
+     "cls": "btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 426,
+     "w": 140,
+     "h": 46,
+     "hw": 140,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Start",
+     "visible": "Start",
+     "tag": "button",
+     "id": "start",
+     "cls": "btn go big",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 484,
+     "w": 338,
+     "h": 62,
+     "hw": 338,
+     "hh": 62,
+     "inView": true
+    }
+   ],
+   "text": "Triangulate\n\nTap a stone to hear its word, then catch the match on the ledges.\n\nLevel\n1: hear the word\n2: hear what it means\nTopic\nTraveling\nAt the doctor\nStart\nHow to play",
+   "headings": [
+    "",
+    "Triangulate"
+   ]
+  },
+  {
+   "n": 2,
+   "sig": "b48c3dc17723",
+   "reached_by": "step 5: Start",
+   "png": "states/02.png",
+   "aria": "states/02.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Hear again",
+     "visible": "Hear again",
+     "tag": "button",
+     "id": "hear",
+     "cls": "btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 159,
+     "y": 98,
+     "w": 121,
+     "h": 46,
+     "hw": 121,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Captions",
+     "visible": "Captions",
+     "tag": "button",
+     "id": "capBtn",
+     "cls": "btn",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 16,
+     "y": 151,
+     "w": 106,
+     "h": 46,
+     "hw": 106,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Slow ledges",
+     "visible": "Slow ledges",
+     "tag": "button",
+     "id": "slowBtn",
+     "cls": "btn",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 130,
+     "y": 151,
+     "w": 133,
+     "h": 46,
+     "hw": 133,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Triangulate board",
+     "visible": "",
+     "tag": "canvas",
+     "id": "cv",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 16,
+     "y": 282,
+     "w": 368,
+     "h": 236,
+     "hw": 368,
+     "hh": 236,
+     "inView": true
+    }
+   ],
+   "text": "Triangulate\nTime 10:00\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
+   "headings": [
+    "Triangulate"
+   ]
+  },
+  {
+   "n": 3,
+   "sig": "9fc12b193f0b",
+   "reached_by": "step 7: Captions",
+   "png": "states/03.png",
+   "aria": "states/03.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Hear again",
+     "visible": "Hear again",
+     "tag": "button",
+     "id": "hear",
+     "cls": "btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 159,
+     "y": 98,
+     "w": 121,
+     "h": 46,
+     "hw": 121,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Captions",
+     "visible": "Captions",
+     "tag": "button",
+     "id": "capBtn",
+     "cls": "btn on",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 16,
+     "y": 151,
+     "w": 106,
+     "h": 46,
+     "hw": 106,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Slow ledges",
+     "visible": "Slow ledges",
+     "tag": "button",
+     "id": "slowBtn",
+     "cls": "btn",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 130,
+     "y": 151,
+     "w": 133,
+     "h": 46,
+     "hw": 133,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Triangulate board",
+     "visible": "",
+     "tag": "canvas",
+     "id": "cv",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 16,
+     "y": 282,
+     "w": 368,
+     "h": 236,
+     "hw": 368,
+     "hh": 236,
+     "inView": true
+    }
+   ],
+   "text": "Triangulate\nTime 9:58\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
+   "headings": [
+    "Triangulate"
+   ]
+  },
+  {
+   "n": 4,
+   "sig": "49c1256b035d",
+   "reached_by": "step 8: Slow ledges",
+   "png": "states/04.png",
+   "aria": "states/04.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Hear again",
+     "visible": "Hear again",
+     "tag": "button",
+     "id": "hear",
+     "cls": "btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 159,
+     "y": 98,
+     "w": 121,
+     "h": 46,
+     "hw": 121,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Captions",
+     "visible": "Captions",
+     "tag": "button",
+     "id": "capBtn",
+     "cls": "btn on",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 16,
+     "y": 151,
+     "w": 106,
+     "h": 46,
+     "hw": 106,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Slow ledges",
+     "visible": "Slow ledges",
+     "tag": "button",
+     "id": "slowBtn",
+     "cls": "btn on",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 130,
+     "y": 151,
+     "w": 133,
+     "h": 46,
+     "hw": 133,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Triangulate board",
+     "visible": "",
+     "tag": "canvas",
+     "id": "cv",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 16,
+     "y": 282,
+     "w": 368,
+     "h": 236,
+     "hw": 368,
+     "hh": 236,
+     "inView": true
+    }
+   ],
+   "text": "Triangulate\nTime 9:57\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
+   "headings": [
+    "Triangulate"
+   ]
+  },
+  {
+   "n": 5,
+   "sig": "8d439ac8da5f",
+   "reached_by": "step 10: Captions",
+   "png": "states/05.png",
+   "aria": "states/05.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Hear again",
+     "visible": "Hear again",
+     "tag": "button",
+     "id": "hear",
+     "cls": "btn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 159,
+     "y": 98,
+     "w": 121,
+     "h": 46,
+     "hw": 121,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Captions",
+     "visible": "Captions",
+     "tag": "button",
+     "id": "capBtn",
+     "cls": "btn",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 16,
+     "y": 151,
+     "w": 106,
+     "h": 46,
+     "hw": 106,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Slow ledges",
+     "visible": "Slow ledges",
+     "tag": "button",
+     "id": "slowBtn",
+     "cls": "btn on",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 130,
+     "y": 151,
+     "w": 133,
+     "h": 46,
+     "hw": 133,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Triangulate board",
+     "visible": "",
+     "tag": "canvas",
+     "id": "cv",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 16,
+     "y": 282,
+     "w": 368,
+     "h": 236,
+     "hw": 368,
+     "hh": 236,
+     "inView": true
+    }
+   ],
+   "text": "Triangulate\nTime 9:56\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\nnot sick and in good condition\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
+   "headings": [
+    "Triangulate"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "n": 0,
+   "label": "Triangulate board",
+   "from": 0,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 1964,
+   "box": [
+    16,
+    207,
+    368,
+    236
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 1,
+   "label": "1: hear the word",
+   "from": 0,
+   "to": 0,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 2578,
+   "box": [
+    88,
+    315,
+    162,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 2,
+   "label": "2: hear what it means",
+   "from": 0,
+   "to": 1,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 3180,
+   "box": [
+    31,
+    369,
+    206,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 3,
+   "label": "Traveling",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 3931,
+   "box": [
+    88,
+    426,
+    109,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 4,
+   "label": "At the doctor",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 4530,
+   "box": [
+    205,
+    426,
+    140,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 5,
+   "label": "Start",
+   "from": 1,
+   "to": 2,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 5163,
+   "box": [
+    31,
+    484,
+    338,
+    62
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 6,
+   "label": "Hear again",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 6313,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 7,
+   "label": "Captions",
+   "from": 2,
+   "to": 3,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 7035,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 8,
+   "label": "Slow ledges",
+   "from": 3,
+   "to": 4,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 8163,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 9,
+   "label": "Hear again",
+   "from": 4,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 9185,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 10,
+   "label": "Captions",
+   "from": 4,
+   "to": 5,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 9893,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 11,
+   "label": "Slow ledges",
+   "from": 5,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 10970,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 12,
+   "label": "Hear again",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 11675,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 13,
+   "label": "Slow ledges",
+   "from": 2,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 12378,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 14,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 13075,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 15,
+   "label": "Slow ledges",
+   "from": 5,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 13776,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 16,
+   "label": "Hear again",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 14474,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 17,
+   "label": "Hear again",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 15179,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 18,
+   "label": "Hear again",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 15886,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 19,
+   "label": "Triangulate board",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 16592,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 20,
+   "label": "Captions",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 17302,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 21,
+   "label": "Triangulate board",
+   "from": 3,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 18010,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 22,
+   "label": "Captions",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 18717,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 23,
+   "label": "Triangulate board",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 19428,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 24,
+   "label": "Captions",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 20130,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 25,
+   "label": "Slow ledges",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 20840,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 26,
+   "label": "Triangulate board",
+   "from": 4,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 21549,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 27,
+   "label": "Captions",
+   "from": 4,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 22248,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 28,
+   "label": "Triangulate board",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 22961,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 29,
+   "label": "Captions",
+   "from": 5,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 23664,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 30,
+   "label": "Triangulate board",
+   "from": 4,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 24373,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 31,
+   "label": "Hear again",
+   "from": 4,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 25068,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 32,
+   "label": "Captions",
+   "from": 4,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 25782,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 33,
+   "label": "Triangulate board",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 26494,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 34,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 27201,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 35,
+   "label": "Triangulate board",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 27909,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 36,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 28625,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 37,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 29335,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 38,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30042,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 39,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30740,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 40,
+   "label": "Slow ledges",
+   "from": 5,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 31450,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 41,
+   "label": "Slow ledges",
+   "from": 2,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 32161,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 42,
+   "label": "Slow ledges",
+   "from": 5,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 32892,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 43,
+   "label": "Captions",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 33595,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 44,
+   "label": "Captions",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 34301,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 45,
+   "label": "Triangulate board",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35005,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 46,
+   "label": "Captions",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35710,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 47,
+   "label": "Captions",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 36409,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 48,
+   "label": "Captions",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 37116,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 49,
+   "label": "Hear again",
+   "from": 3,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 37815,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 50,
+   "label": "Captions",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 38516,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 51,
+   "label": "Hear again",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 39213,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 52,
+   "label": "Captions",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 39912,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 53,
+   "label": "Hear again",
+   "from": 3,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 40609,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 54,
+   "label": "Hear again",
+   "from": 3,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 41326,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 55,
+   "label": "Hear again",
+   "from": 3,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 42028,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 56,
+   "label": "Hear again",
+   "from": 3,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 42738,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  }
+ ],
+ "tab_walk": [
+  {
+   "name": "Triangulate board",
+   "tag": "canvas",
+   "id": "cv"
+  },
+  {
+   "name": "1: hear the word",
+   "tag": "button",
+   "id": "lv1"
+  },
+  {
+   "name": "2: hear what it means",
+   "tag": "button",
+   "id": "lv2"
+  },
+  {
+   "name": "Food",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "At home",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Around the neighborhood",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Start",
+   "tag": "button",
+   "id": "start"
+  },
+  {
+   "name": "How to play",
+   "tag": "summary",
+   "id": ""
+  },
+  null,
+  {
+   "name": "Triangulate board",
+   "tag": "canvas",
+   "id": "cv"
+  },
+  {
+   "name": "1: hear the word",
+   "tag": "button",
+   "id": "lv1"
+  },
+  {
+   "name": "2: hear what it means",
+   "tag": "button",
+   "id": "lv2"
+  },
+  {
+   "name": "Food",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "At home",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Around the neighborhood",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Start",
+   "tag": "button",
+   "id": "start"
+  },
+  {
+   "name": "How to play",
+   "tag": "summary",
+   "id": ""
+  },
+  null,
+  {
+   "name": "Triangulate board",
+   "tag": "canvas",
+   "id": "cv"
+  },
+  {
+   "name": "1: hear the word",
+   "tag": "button",
+   "id": "lv1"
+  },
+  {
+   "name": "2: hear what it means",
+   "tag": "button",
+   "id": "lv2"
+  },
+  {
+   "name": "Food",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "At home",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Around the neighborhood",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Start",
+   "tag": "button",
+   "id": "start"
+  },
+  {
+   "name": "How to play",
+   "tag": "summary",
+   "id": ""
+  },
+  null,
+  {
+   "name": "Triangulate board",
+   "tag": "canvas",
+   "id": "cv"
+  },
+  {
+   "name": "1: hear the word",
+   "tag": "button",
+   "id": "lv1"
+  },
+  {
+   "name": "2: hear what it means",
+   "tag": "button",
+   "id": "lv2"
+  },
+  {
+   "name": "Food",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "At home",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Around the neighborhood",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Start",
+   "tag": "button",
+   "id": "start"
+  },
+  {
+   "name": "How to play",
+   "tag": "summary",
+   "id": ""
+  },
+  null,
+  {
+   "name": "Triangulate board",
+   "tag": "canvas",
+   "id": "cv"
+  },
+  {
+   "name": "1: hear the word",
+   "tag": "button",
+   "id": "lv1"
+  },
+  {
+   "name": "2: hear what it means",
+   "tag": "button",
+   "id": "lv2"
+  },
+  {
+   "name": "Food",
+   "tag": "button",
+   "id": ""
+  }
+ ],
+ "external_requests": [],
+ "screens_seen": [],
+ "left_build": [],
+ "mute_test": {
+  "found": false,
+  "control": null
+ },
+ "audio": {
+  "first_gesture_ms": 1978.5,
+  "contexts": 0,
+  "peak_linear": 0,
+  "rms_max_dbfs": -120,
+  "level_windows": [],
+  "pre_gesture_sources": [],
+  "sources_total": 0,
+  "media_total": 0
+ },
+ "page_errors": [],
+ "screens_secondary": [],
+ "screens_total": []
+}

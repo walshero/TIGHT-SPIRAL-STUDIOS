@@ -1,0 +1,119 @@
+{
+ "stamp": "build review-xenos-triangulate.html \u00b7 md5 41c2fa66d25d5732a56b3b76b7dd602d \u00b7 crawled 2026-12-14T16:53:43+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Triangulate board",
+     207
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Triangulate board",
+     207
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Hear again",
+     98
+    ],
+    [
+     "Captions",
+     151
+    ],
+    [
+     "Slow ledges",
+     151
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Hear again",
+     98
+    ],
+    [
+     "Captions",
+     151
+    ],
+    [
+     "Slow ledges",
+     151
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Hear again",
+     98
+    ],
+    [
+     "Captions",
+     151
+    ],
+    [
+     "Slow ledges",
+     151
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Hear again",
+     98
+    ],
+    [
+     "Captions",
+     151
+    ],
+    [
+     "Slow ledges",
+     151
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Triangulate board": 1,
+  "1: hear the word": 2,
+  "2: hear what it means": 3,
+  "Traveling": 4,
+  "At the doctor": 5,
+  "Start": 6,
+  "Hear again": 7,
+  "Captions": 8,
+  "Slow ledges": 9
+ }
+}

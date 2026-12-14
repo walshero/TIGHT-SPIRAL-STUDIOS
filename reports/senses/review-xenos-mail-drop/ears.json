@@ -1,0 +1,31 @@
+{
+ "build": "review-xenos-mail-drop.html",
+ "md5": "4e5c11950e25c8dab8019755200f251e",
+ "halt": [],
+ "warn": [
+  "E5 SIGHT ALONE  3 of 31 state changes carry no sound, vibration or announcement: step 2 \"Ready\"; step 64 \"2: Dog Walker\"; step 90 \"3: Dog Walker\". [CITED] XAG 103."
+ ],
+ "facts": {
+  "mute": {
+   "found": true,
+   "control": "Sound on",
+   "kind": "oneshot",
+   "action": "2: Animal Nutritionist",
+   "before_dbfs": -28.9,
+   "after_press_dbfs": -180,
+   "after_second_press_dbfs": -27.5
+  },
+  "channels": {
+   "state_changes": 31,
+   "with_sound": 28,
+   "with_vibration": 0,
+   "with_announcement": 19,
+   "sight_only": 3
+  },
+  "level": {
+   "peak_linear": 0.3093,
+   "rms_max_dbfs": -19.7
+  }
+ },
+ "verdict": "PASS"
+}
