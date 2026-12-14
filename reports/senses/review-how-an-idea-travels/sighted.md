@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-how-an-idea-travels.html
 
-build review-how-an-idea-travels.html · md5 8e3905da9631b4d84b8555e854df89b5 · crawled 2026-12-14T18:18:11+0000 · viewport 400x840
+build review-how-an-idea-travels.html · md5 bf62fc49a464c6f9d857714fcfcaad49 · crawled 2026-12-14T18:33:59+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

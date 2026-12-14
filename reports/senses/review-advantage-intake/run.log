@@ -1,36 +1,32 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
 == STUDIO SENSES  ./review-advantage-intake.html
-  SENSES CRAWL  review-advantage-intake.html  md5 5817bc821746774601ec12d6fcb03273
+  SENSES CRAWL  review-advantage-intake.html  md5 ebfef7afc8e2f74ac7c71083adf8484c
     states 20 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-advantage-intake/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  review-advantage-intake.html  md5 5817bc821746774601ec12d6fcb03273
+  STUDIO EARS · LAYER 1  review-advantage-intake.html  md5 ebfef7afc8e2f74ac7c71083adf8484c
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-advantage-intake.html  md5 5817bc821746774601ec12d6fcb03273  (120 taps, 20 states)
+  STUDIO FINGERS · PLAY  review-advantage-intake.html  md5 ebfef7afc8e2f74ac7c71083adf8484c  (120 taps, 20 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-advantage-intake.html
     taps 16  answered 16  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- top floor
   PASS ./review-advantage-intake.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 3 defect(s):
-         ESCAPED_TEXT [default x1.5] span.row-v "$0 — not yours to pay" leaves div.row by 72px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] span.row-v "$0 — not yours to pay" leaves div.row by 137px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] p.hire-alt "Or just call." leaves section.hire by 60px on the X axis. A word outside its box is a word the reader has to chase.
-       ADAPTIVITY — 48 advisory (not a HALT; OS §3.1 selectable profiles):
-         ... +38 more
-    === 1 of 1 at HALT ===
+       ADAPTIVITY — 61 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +51 more
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-advantage-intake.html  md5 5817bc821746774601ec12d6fcb03273
+  PERSONAS  review-advantage-intake.html  md5 ebfef7afc8e2f74ac7c71083adf8484c
     sighted.md 268 lines · ear.md 237 lines · fingers-states.json: 1 under-floor targets across 20 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-advantage-intake; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-advantage-intake; they predict, the founder's play grades)
+exit=0

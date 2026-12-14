@@ -1,0 +1,180 @@
+{
+ "stamp": "build review-kireji-pond.html \u00b7 md5 4969cf032f2a919db28ec99ffd6d6fdd \u00b7 crawled 2026-12-14T18:33:48+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Mode: Day. Tap for Night.",
+     31
+    ],
+    [
+     "Haiku fridge: 0 of 12 collecte",
+     31
+    ],
+    [
+     "Tap for sound",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Mode: Night. Tap for Sharp, hi",
+     31
+    ],
+    [
+     "Haiku fridge: 0 of 12 collecte",
+     31
+    ],
+    [
+     "Sound on",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Mode: Sharp, high contrast. Ta",
+     31
+    ],
+    [
+     "Haiku fridge: 0 of 12 collecte",
+     31
+    ],
+    [
+     "Sound on",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Mode: Day. Tap for Night.",
+     31
+    ],
+    [
+     "Haiku fridge: 0 of 12 collecte",
+     31
+    ],
+    [
+     "Sound on",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Mode: Day. Tap for Night.",
+     31
+    ],
+    [
+     "Haiku fridge: 0 of 12 collecte",
+     31
+    ],
+    [
+     "Sound on",
+     31
+    ],
+    [
+     "Close",
+     36
+    ]
+   ]
+  },
+  {
+   "state": 5,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Mode: Day. Tap for Night.",
+     31
+    ],
+    [
+     "Haiku fridge: 0 of 12 collecte",
+     31
+    ],
+    [
+     "Sound on",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 6,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Mode: Night. Tap for Sharp, hi",
+     31
+    ],
+    [
+     "Haiku fridge: 0 of 12 collecte",
+     31
+    ],
+    [
+     "Sound on",
+     31
+    ]
+   ]
+  },
+  {
+   "state": 7,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Mode: Night. Tap for Sharp, hi",
+     31
+    ],
+    [
+     "Haiku fridge: 0 of 12 collecte",
+     31
+    ],
+    [
+     "Sound on",
+     31
+    ],
+    [
+     "Close",
+     36
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Mode: Day. Tap for Night.": 1,
+  "Mode: Night. Tap for Sharp, high contras": 2,
+  "Mode: Sharp, high contrast. Tap for Day.": 3,
+  "Haiku fridge: 0 of 12 collected": 4,
+  "Close": 5,
+  "Next": 6,
+  "Back": 7,
+  "Skip to the stream": 8
+ }
+}

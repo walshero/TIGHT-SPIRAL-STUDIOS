@@ -1,5 +1,5 @@
 {
- "stamp": "build review-cliche-field.html \u00b7 md5 d1dde1a11c4fd9d53768becf31f0d4c4 \u00b7 crawled 2026-12-14T18:14:32+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-cliche-field.html \u00b7 md5 c2098a0fc7fc5adfb0084834f532f5ee \u00b7 crawled 2026-12-14T18:33:58+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -54,21 +54,6 @@
      9
     ]
    ]
-  },
-  {
-   "state": 3,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The studio",
-     9
-    ],
-    [
-     "The cabinet",
-     9
-    ]
-   ]
   }
  ],
  "taps_to_first_press_of": {
@@ -76,10 +61,9 @@
   "Beam \u00b7 hold to keep": 2,
   "ENTER THE FIELD": 3,
   "Thrust": 4,
-  "PLAY AGAIN": 5,
-  "Fire": 6,
-  "Turn left": 7,
-  "Turn right": 8,
-  "Hyperspace": 9
+  "Fire": 5,
+  "Turn left": 6,
+  "Turn right": 7,
+  "Hyperspace": 8
  }
 }

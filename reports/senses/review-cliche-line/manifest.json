@@ -1,12 +1,12 @@
 {
  "build": "review-cliche-line.html",
- "md5": "36c37cc5eff20a313ea6fded4228dd09",
- "sha256": "463cdfb3d60b7b3045b818f2c490942231471b6367edf8b83379e855b7452e53",
+ "md5": "73e543e0ff8af423a72f54060d91f427",
+ "sha256": "f8fb2048086e5b45650192aefd0de656c37701dac5b614d6eb91ed2c1f6b01aa",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T18:14:18+0000",
+ "crawled": "2026-12-14T18:33:42+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -64,7 +64,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 101,
-     "y": 549,
+     "y": 567,
      "w": 198,
      "h": 44,
      "hw": 198,
@@ -198,7 +198,7 @@
      "inView": true
     }
    ],
-   "text": "STUDIO\nCABINET\nCUT0\nLINE1\nCONTROL\nLIVES3\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Line LAB\n\nA real sentence locks behind a force field. You get a few seconds to read it and find the clich\u00e9. Then the field drops \u2014 and the sentence starts falling toward print.\n\nField up: read only. You can move, but you cannot fire yet.\nField down: the line marches. Cut the hot clich\u00e9 before it reaches press.\nNever shoot a pale word \u2014 it doesn't die, it stays wounded, and Control drops.\n\nMove \u2190\u2192\nFire Space (after field drops)\nHOLD THE LINE\n\nRead while the field holds. Fire only when it's down.\n\n\u2039 CABINET\nBACK\nHOME\n\nLast updated December 14, 2026\n\n\u25c0\n\u25b6\nFIRE\n\u21bb\nTurn sideways for more room\n\u00d7",
+   "text": "STUDIO\nCABINET\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Line LAB\n\nA real sentence locks behind a force field. You get a few seconds to read it and find the clich\u00e9. Then the field drops \u2014 and the sentence starts falling toward print.\n\nField up: read only. You can move, but you cannot fire yet.\nField down: the line marches. Cut the hot clich\u00e9 before it reaches press.\nNever shoot a pale word \u2014 it doesn't die, it stays wounded, and Control drops.\n\nMove \u2190\u2192\nFire Space (after field drops)\nHOLD THE LINE\n\nRead while the field holds. Fire only when it's down.\n\n\u2039 CABINET\nBACK\nHOME\n\nLast updated December 14, 2026\n\n\u25c0\n\u25b6\nFIRE\n\u21bb\nTurn sideways for more room\n\u00d7",
    "headings": [
     "Clich\u00e9 Line LAB"
    ]
@@ -258,7 +258,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 101,
-     "y": 549,
+     "y": 567,
      "w": 198,
      "h": 44,
      "hw": 198,
@@ -374,7 +374,7 @@
      "inView": true
     }
    ],
-   "text": "STUDIO\nCABINET\nCUT0\nLINE1\nCONTROL\nLIVES3\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Line LAB\n\nA real sentence locks behind a force field. You get a few seconds to read it and find the clich\u00e9. Then the field drops \u2014 and the sentence starts falling toward print.\n\nField up: read only. You can move, but you cannot fire yet.\nField down: the line marches. Cut the hot clich\u00e9 before it reaches press.\nNever shoot a pale word \u2014 it doesn't die, it stays wounded, and Control drops.\n\nMove \u2190\u2192\nFire Space (after field drops)\nHOLD THE LINE\n\nRead while the field holds. Fire only when it's down.\n\n\u2039 CABINET\nBACK\nHOME\n\nLast updated December 14, 2026\n\n\u25c0\n\u25b6\nFIRE",
+   "text": "STUDIO\nCABINET\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Line LAB\n\nA real sentence locks behind a force field. You get a few seconds to read it and find the clich\u00e9. Then the field drops \u2014 and the sentence starts falling toward print.\n\nField up: read only. You can move, but you cannot fire yet.\nField down: the line marches. Cut the hot clich\u00e9 before it reaches press.\nNever shoot a pale word \u2014 it doesn't die, it stays wounded, and Control drops.\n\nMove \u2190\u2192\nFire Space (after field drops)\nHOLD THE LINE\n\nRead while the field holds. Fire only when it's down.\n\n\u2039 CABINET\nBACK\nHOME\n\nLast updated December 14, 2026\n\n\u25c0\n\u25b6\nFIRE",
    "headings": [
     "Clich\u00e9 Line LAB"
    ]
@@ -544,7 +544,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1499,
+   "t_click": 1453,
    "box": [
     280,
     79,
@@ -565,10 +565,10 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2150,
+   "t_click": 2062,
    "box": [
     101,
-    549,
+    567,
     198,
     44
    ],
@@ -586,7 +586,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2815,
+   "t_click": 2712,
    "box": [
     14,
     742,
@@ -607,7 +607,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3371,
+   "t_click": 3266,
    "box": [
     108,
     742,
@@ -628,7 +628,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3926,
+   "t_click": 3818,
    "box": [
     304,
     742,
@@ -649,7 +649,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4484,
+   "t_click": 4370,
    "box": [
     304,
     741,
@@ -670,7 +670,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5039,
+   "t_click": 4921,
    "box": [
     14,
     742,
@@ -691,7 +691,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5593,
+   "t_click": 5473,
    "box": [
     108,
     742,
@@ -712,7 +712,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6151,
+   "t_click": 6025,
    "box": [
     108,
     741,
@@ -733,7 +733,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6705,
+   "t_click": 6578,
    "box": [
     14,
     742,
@@ -754,7 +754,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7260,
+   "t_click": 7129,
    "box": [
     304,
     742,
@@ -775,7 +775,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7816,
+   "t_click": 7681,
    "box": [
     108,
     742,
@@ -990,7 +990,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1500.6000000000058,
+  "first_gesture_ms": 1454.300000000003,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

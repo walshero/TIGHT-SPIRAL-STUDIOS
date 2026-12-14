@@ -1,0 +1,30 @@
+{
+ "build": "review-kireji-pond.html",
+ "md5": "4969cf032f2a919db28ec99ffd6d6fdd",
+ "halt": [],
+ "warn": [
+  "E5 SIGHT ALONE  6 of 7 state changes carry no sound, vibration or announcement: step 0 \"Mode: Day. Tap for Night.\"; step 1 \"Mode: Night. Tap for Sharp, \"; step 2 \"Mode: Sharp, high contrast. \"; step 3 \"Haiku fridge: 0 of 12 collec\"; step 8 \"Mode: Day. Tap for Night.\"; step 9 \"Haiku fridge: 0 of 12 collec\". [CITED] XAG 103."
+ ],
+ "facts": {
+  "mute": {
+   "found": true,
+   "control": "Sound on",
+   "before_dbfs": -35.6,
+   "after_press_dbfs": -77.1,
+   "label_after": "Sound off",
+   "after_second_press_dbfs": -29.5
+  },
+  "channels": {
+   "state_changes": 7,
+   "with_sound": 0,
+   "with_vibration": 0,
+   "with_announcement": 1,
+   "sight_only": 6
+  },
+  "level": {
+   "peak_linear": 0.1232,
+   "rms_max_dbfs": -28.9
+  }
+ },
+ "verdict": "PASS"
+}

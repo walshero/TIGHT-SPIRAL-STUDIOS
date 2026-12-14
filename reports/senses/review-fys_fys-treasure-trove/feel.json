@@ -1,14 +1,17 @@
 {
  "build": "./review-fys_fys-treasure-trove.html",
- "taps": 12,
- "answered": 12,
+ "taps": 10,
+ "answered": 10,
  "median_first_ms": 60,
- "frames": 1246,
+ "frames": 1194,
  "p50_ms": 16.7,
- "p95_ms": 16.7,
+ "p95_ms": 16.8,
  "longest_task_ms": 0,
  "halts": [],
- "warns": [],
+ "warns": [
+  "could not tap summary: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
+ ],
  "rows": [
   {
    "control": "a",
@@ -65,20 +68,8 @@
    "ambient": 0.0
   },
   {
-   "control": "summary",
-   "label": "Open the welcome-letter templa",
-   "first_ms": 60,
-   "ambient": 0.0
-  },
-  {
    "control": "a",
    "label": "Back to the map legend",
-   "first_ms": 60,
-   "ambient": 0.0
-  },
-  {
-   "control": "button",
-   "label": "Back",
    "first_ms": 60,
    "ambient": 0.0
   }

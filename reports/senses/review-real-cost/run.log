@@ -1,5 +1,5 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
 == STUDIO SENSES  ./review-real-cost.html
   SENSES CRAWL  review-real-cost.html  md5 041f4192fd13e7425b4cc9a5853e608e
     states 9 · steps 120 · audio sources 0 · page errors 0 · external requests 0

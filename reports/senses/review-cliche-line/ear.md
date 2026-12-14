@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-cliche-line.html
 
-build review-cliche-line.html · md5 36c37cc5eff20a313ea6fded4228dd09 · crawled 2026-12-14T18:14:18+0000 · viewport 400x840
+build review-cliche-line.html · md5 73e543e0ff8af423a72f54060d91f427 · crawled 2026-12-14T18:33:42+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -21,7 +21,7 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
     - /url: arcade.html
     - text: Cabinet
 - main:
-  - text: Cut0 Line1 Control Lives3 Tight Spiral Studios
+  - text: Tight Spiral Studios
   - heading "Cliché Line Lab" [level=1]
   - paragraph: A real sentence locks behind a force field. You get a few seconds to read it and find the cliché. Then the field drops — and the sentence starts falling toward print.
   - paragraph: "Field up: read only. You can move, but you cannot fire yet. Field down: the line marches. Cut the hot cliché before it reaches press. Never shoot a pale word — it doesn't die, it stays wounded, and Control drops."
@@ -55,7 +55,7 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
     - /url: arcade.html
     - text: Cabinet
 - main:
-  - text: Cut0 Line1 Control Lives3 Tight Spiral Studios
+  - text: Tight Spiral Studios
   - heading "Cliché Line Lab" [level=1]
   - paragraph: A real sentence locks behind a force field. You get a few seconds to read it and find the cliché. Then the field drops — and the sentence starts falling toward print.
   - paragraph: "Field up: read only. You can move, but you cannot fire yet. Field down: the line marches. Cut the hot cliché before it reaches press. Never shoot a pale word — it doesn't die, it stays wounded, and Control drops."

@@ -1,0 +1,6976 @@
+{
+ "build": "review-kireji-pond.html",
+ "md5": "4969cf032f2a919db28ec99ffd6d6fdd",
+ "sha256": "cdb02c8fc1f8a919ab4d11155c22abcc6263980eb3052b7628f68bd85f28cd80",
+ "viewport": {
+  "width": 400,
+  "height": 840
+ },
+ "crawled": "2026-12-14T18:33:48+0000",
+ "tool": "senses-crawl.py v2.1",
+ "states": [
+  {
+   "n": 0,
+   "sig": "04a769153f67",
+   "reached_by": "cold load",
+   "png": "states/00.png",
+   "aria": "states/00.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Mode: Day. Tap for Night.",
+     "visible": "",
+     "tag": "button",
+     "id": "lite",
+     "cls": "litebtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
+     "tag": "button",
+     "id": "hfOpen",
+     "cls": "hfbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Tap for sound",
+     "visible": "Tap for sound",
+     "tag": "button",
+     "id": "snd",
+     "cls": "sndbtn ask",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Next",
+     "visible": "Next",
+     "tag": "button",
+     "id": "tNext",
+     "cls": "primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 619,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
+     "inView": true
+    },
+    {
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
+     "tag": "button",
+     "id": "tSkip",
+     "cls": "tskip",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 684,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
+     "inView": true
+    }
+   ],
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nTap for sound\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nMATSUO BASH\u014c \u00b7 1686\n\nBefore the leap, stillness.\n\n\u53e4\u6c60\u3084\n\u86d9\u98db\u3073\u8fbc\u3080\n\u6c34\u306e\u97f3\n\nfuru ike ya\nkawazu tobikomu\nmizu no oto\n\nold pond \u2014 ya\na frog jumps in\nwater's sound\n\n1 of 4\n\nNext\nSkip to the stream",
+   "headings": [
+    "Kireji Pond v5.18 In build",
+    "Before the leap, stillness.",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 1,
+   "sig": "ff35be376d63",
+   "reached_by": "step 0: Mode: Day. Tap for Night.",
+   "png": "states/01.png",
+   "aria": "states/01.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Mode: Night. Tap for Sharp, high contrast.",
+     "visible": "",
+     "tag": "button",
+     "id": "lite",
+     "cls": "litebtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
+     "tag": "button",
+     "id": "hfOpen",
+     "cls": "hfbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Sound on",
+     "visible": "Sound on",
+     "tag": "button",
+     "id": "snd",
+     "cls": "sndbtn",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Next",
+     "visible": "Next",
+     "tag": "button",
+     "id": "tNext",
+     "cls": "primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 619,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
+     "inView": true
+    },
+    {
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
+     "tag": "button",
+     "id": "tSkip",
+     "cls": "tskip",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 684,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
+     "inView": true
+    }
+   ],
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nMATSUO BASH\u014c \u00b7 1686\n\nBefore the leap, stillness.\n\n\u53e4\u6c60\u3084\n\u86d9\u98db\u3073\u8fbc\u3080\n\u6c34\u306e\u97f3\n\nfuru ike ya\nkawazu tobikomu\nmizu no oto\n\nold pond \u2014 ya\na frog jumps in\nwater's sound\n\n1 of 4\n\nNext\nSkip to the stream",
+   "headings": [
+    "Kireji Pond v5.18 In build",
+    "Before the leap, stillness.",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 2,
+   "sig": "5645c11d6cf1",
+   "reached_by": "step 1: Mode: Night. Tap for Sharp, high contrast.",
+   "png": "states/02.png",
+   "aria": "states/02.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Mode: Sharp, high contrast. Tap for Day.",
+     "visible": "",
+     "tag": "button",
+     "id": "lite",
+     "cls": "litebtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
+     "tag": "button",
+     "id": "hfOpen",
+     "cls": "hfbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Sound on",
+     "visible": "Sound on",
+     "tag": "button",
+     "id": "snd",
+     "cls": "sndbtn",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Next",
+     "visible": "Next",
+     "tag": "button",
+     "id": "tNext",
+     "cls": "primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 619,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
+     "inView": true
+    },
+    {
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
+     "tag": "button",
+     "id": "tSkip",
+     "cls": "tskip",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 684,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
+     "inView": true
+    }
+   ],
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nMATSUO BASH\u014c \u00b7 1686\n\nBefore the leap, stillness.\n\n\u53e4\u6c60\u3084\n\u86d9\u98db\u3073\u8fbc\u3080\n\u6c34\u306e\u97f3\n\nfuru ike ya\nkawazu tobikomu\nmizu no oto\n\nold pond \u2014 ya\na frog jumps in\nwater's sound\n\n1 of 4\n\nNext\nSkip to the stream",
+   "headings": [
+    "Kireji Pond v5.18 In build",
+    "Before the leap, stillness.",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 3,
+   "sig": "277c91778ff4",
+   "reached_by": "step 2: Mode: Sharp, high contrast. Tap for Day.",
+   "png": "states/03.png",
+   "aria": "states/03.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Mode: Day. Tap for Night.",
+     "visible": "",
+     "tag": "button",
+     "id": "lite",
+     "cls": "litebtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
+     "tag": "button",
+     "id": "hfOpen",
+     "cls": "hfbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Sound on",
+     "visible": "Sound on",
+     "tag": "button",
+     "id": "snd",
+     "cls": "sndbtn",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Next",
+     "visible": "Next",
+     "tag": "button",
+     "id": "tNext",
+     "cls": "primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 619,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
+     "inView": true
+    },
+    {
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
+     "tag": "button",
+     "id": "tSkip",
+     "cls": "tskip",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 684,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
+     "inView": true
+    }
+   ],
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nMATSUO BASH\u014c \u00b7 1686\n\nBefore the leap, stillness.\n\n\u53e4\u6c60\u3084\n\u86d9\u98db\u3073\u8fbc\u3080\n\u6c34\u306e\u97f3\n\nfuru ike ya\nkawazu tobikomu\nmizu no oto\n\nold pond \u2014 ya\na frog jumps in\nwater's sound\n\n1 of 4\n\nNext\nSkip to the stream",
+   "headings": [
+    "Kireji Pond v5.18 In build",
+    "Before the leap, stillness.",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 4,
+   "sig": "66c6c4bf999c",
+   "reached_by": "step 3: Haiku fridge: 0 of 12 collected",
+   "png": "states/04.png",
+   "aria": "states/04.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Mode: Day. Tap for Night.",
+     "visible": "",
+     "tag": "button",
+     "id": "lite",
+     "cls": "litebtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
+     "tag": "button",
+     "id": "hfOpen",
+     "cls": "hfbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Sound on",
+     "visible": "Sound on",
+     "tag": "button",
+     "id": "snd",
+     "cls": "sndbtn",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Next",
+     "visible": "Next",
+     "tag": "button",
+     "id": "tNext",
+     "cls": "primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 619,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
+     "inView": true
+    },
+    {
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
+     "tag": "button",
+     "id": "tSkip",
+     "cls": "tskip",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 684,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Close",
+     "visible": "Close",
+     "tag": "button",
+     "id": "hfClose",
+     "cls": "hfclose",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 282,
+     "y": 36,
+     "w": 87,
+     "h": 44,
+     "hw": 87,
+     "hh": 44,
+     "inView": true
+    }
+   ],
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nMATSUO BASH\u014c \u00b7 1686\n\nBefore the leap, stillness.\n\n\u53e4\u6c60\u3084\n\u86d9\u98db\u3073\u8fbc\u3080\n\u6c34\u306e\u97f3\n\nfuru ike ya\nkawazu tobikomu\nmizu no oto\n\nold pond \u2014 ya\na frog jumps in\nwater's sound\n\n1 of 4\n\nNext\nSkip to the stream\nThe haiku fridge\n0 of 12 collected\nClose\n\nRebuild a haiku from Clich\u00e9 Creek in its poet\u2019s order and it goes up here.\n\nHaiku 1: not yet\n\nHaiku 2: not yet\n\nHaiku 3: not yet\n\nHaiku 4: not yet\n\nHaiku 5: not yet\n\nHaiku 6: not yet\n\nHaiku 7: not yet\n\nHaiku 8: not yet\n\nHaiku 9: not yet\n\nHaiku 10: not yet\n\nHaiku 11: not yet\n\nHaiku 12: not yet",
+   "headings": [
+    "Kireji Pond v5.18 In build",
+    "Before the leap, stillness.",
+    "",
+    "",
+    "",
+    "The haiku fridge\n0 of 12 collected"
+   ]
+  },
+  {
+   "n": 5,
+   "sig": "0ea5c917bf09",
+   "reached_by": "step 5: Next",
+   "png": "states/05.png",
+   "aria": "states/05.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Mode: Day. Tap for Night.",
+     "visible": "",
+     "tag": "button",
+     "id": "lite",
+     "cls": "litebtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
+     "tag": "button",
+     "id": "hfOpen",
+     "cls": "hfbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Sound on",
+     "visible": "Sound on",
+     "tag": "button",
+     "id": "snd",
+     "cls": "sndbtn",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "tBack",
+     "cls": "ghost",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 60,
+     "y": 768,
+     "w": 81,
+     "h": 49,
+     "hw": 81,
+     "hh": 49,
+     "inView": true
+    },
+    {
+     "name": "Next",
+     "visible": "Next",
+     "tag": "button",
+     "id": "tNext",
+     "cls": "primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 765,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
+     "inView": true
+    },
+    {
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
+     "tag": "button",
+     "id": "tSkip",
+     "cls": "tskip",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 830,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
+     "inView": true
+    }
+   ],
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nTHE PRINCIPLE \u00b7 \u5207\u5b57\n\nThe cut.\nold pond\nya\na frog jumps in\nwater's sound\n\nYa is a kireji, a cutting word. It splits the poem in two: an old, quiet pond on one side, a frog and a sound on the other.\n\nThe poem lives in the gap you leap across.\n\nEnglish has no cutting words, so we cut with a turn: a dash, a shift, a surprise.\n\nBack\n\n2 of 4\n\nNext\nSkip to the stream",
+   "headings": [
+    "Kireji Pond v5.18 In build",
+    "",
+    "The cut.",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 6,
+   "sig": "36758b4883af",
+   "reached_by": "step 8: Mode: Day. Tap for Night.",
+   "png": "states/06.png",
+   "aria": "states/06.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Mode: Night. Tap for Sharp, high contrast.",
+     "visible": "",
+     "tag": "button",
+     "id": "lite",
+     "cls": "litebtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
+     "tag": "button",
+     "id": "hfOpen",
+     "cls": "hfbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Sound on",
+     "visible": "Sound on",
+     "tag": "button",
+     "id": "snd",
+     "cls": "sndbtn",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "tBack",
+     "cls": "ghost",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 60,
+     "y": 768,
+     "w": 81,
+     "h": 49,
+     "hw": 81,
+     "hh": 49,
+     "inView": true
+    },
+    {
+     "name": "Next",
+     "visible": "Next",
+     "tag": "button",
+     "id": "tNext",
+     "cls": "primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 765,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
+     "inView": true
+    },
+    {
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
+     "tag": "button",
+     "id": "tSkip",
+     "cls": "tskip",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 830,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
+     "inView": true
+    }
+   ],
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nTHE PRINCIPLE \u00b7 \u5207\u5b57\n\nThe cut.\nold pond\nya\na frog jumps in\nwater's sound\n\nYa is a kireji, a cutting word. It splits the poem in two: an old, quiet pond on one side, a frog and a sound on the other.\n\nThe poem lives in the gap you leap across.\n\nEnglish has no cutting words, so we cut with a turn: a dash, a shift, a surprise.\n\nBack\n\n2 of 4\n\nNext\nSkip to the stream",
+   "headings": [
+    "Kireji Pond v5.18 In build",
+    "",
+    "The cut.",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 7,
+   "sig": "d27081ee58fa",
+   "reached_by": "step 9: Haiku fridge: 0 of 12 collected",
+   "png": "states/07.png",
+   "aria": "states/07.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Mode: Night. Tap for Sharp, high contrast.",
+     "visible": "",
+     "tag": "button",
+     "id": "lite",
+     "cls": "litebtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 79,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Haiku fridge: 0 of 12 collected",
+     "visible": "",
+     "tag": "button",
+     "id": "hfOpen",
+     "cls": "hfbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 127,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Sound on",
+     "visible": "Sound on",
+     "tag": "button",
+     "id": "snd",
+     "cls": "sndbtn",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 31,
+     "y": 31,
+     "w": 36,
+     "h": 36,
+     "hw": 46,
+     "hh": 46,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "tBack",
+     "cls": "ghost",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 60,
+     "y": 768,
+     "w": 81,
+     "h": 49,
+     "hw": 81,
+     "hh": 49,
+     "inView": true
+    },
+    {
+     "name": "Next",
+     "visible": "Next",
+     "tag": "button",
+     "id": "tNext",
+     "cls": "primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 765,
+     "w": 120,
+     "h": 55,
+     "hw": 120,
+     "hh": 55,
+     "inView": true
+    },
+    {
+     "name": "Skip to the stream",
+     "visible": "Skip to the stream",
+     "tag": "button",
+     "id": "tSkip",
+     "cls": "tskip",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 101,
+     "y": 830,
+     "w": 182,
+     "h": 44,
+     "hw": 182,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Close",
+     "visible": "Close",
+     "tag": "button",
+     "id": "hfClose",
+     "cls": "hfclose",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 282,
+     "y": 36,
+     "w": 87,
+     "h": 44,
+     "hw": 87,
+     "hh": 44,
+     "inView": true
+    }
+   ],
+   "text": "Kireji Pond v5.18 In build\n\u307d\u3061\u3083\u3093\nSound on\n\u5207\n\u6c60\n\u5207\u308c\u5b57\u306e\u6c60\nKIREJI POND\n\nTHE PRINCIPLE \u00b7 \u5207\u5b57\n\nThe cut.\nold pond\nya\na frog jumps in\nwater's sound\n\nYa is a kireji, a cutting word. It splits the poem in two: an old, quiet pond on one side, a frog and a sound on the other.\n\nThe poem lives in the gap you leap across.\n\nEnglish has no cutting words, so we cut with a turn: a dash, a shift, a surprise.\n\nBack\n\n2 of 4\n\nNext\nSkip to the stream\nThe haiku fridge\n0 of 12 collected\nClose\n\nRebuild a haiku from Clich\u00e9 Creek in its poet\u2019s order and it goes up here.\n\nHaiku 1: not yet\n\nHaiku 2: not yet\n\nHaiku 3: not yet\n\nHaiku 4: not yet\n\nHaiku 5: not yet\n\nHaiku 6: not yet\n\nHaiku 7: not yet\n\nHaiku 8: not yet\n\nHaiku 9: not yet\n\nHaiku 10: not yet\n\nHaiku 11: not yet\n\nHaiku 12: not yet",
+   "headings": [
+    "Kireji Pond v5.18 In build",
+    "",
+    "The cut.",
+    "",
+    "",
+    "The haiku fridge\n0 of 12 collected"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "n": 0,
+   "label": "Mode: Day. Tap for Night.",
+   "from": 0,
+   "to": 1,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 1829,
+   "box": [
+    79,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 1,
+   "label": "Mode: Night. Tap for Sharp, high contrast.",
+   "from": 1,
+   "to": 2,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 2776,
+   "box": [
+    79,
+    31,
+    36,
+    36
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 2,
+   "label": "Mode: Sharp, high contrast. Tap for Day.",
+   "from": 2,
+   "to": 3,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 3647,
+   "box": [
+    79,
+    31,
+    36,
+    36
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 3,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 3,
+   "to": 4,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 4571,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 4,
+   "label": "Close",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 5546,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 5,
+   "label": "Next",
+   "from": 3,
+   "to": 5,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 6128,
+   "box": [
+    205,
+    619,
+    120,
+    55
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "2 of 4"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 6,
+   "label": "Back",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 7067,
+   "box": [
+    60,
+    768,
+    81,
+    49
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 7,
+   "label": "Skip to the stream",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 7992,
+   "box": [
+    101,
+    830,
+    182,
+    44
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 8,
+   "label": "Mode: Day. Tap for Night.",
+   "from": 5,
+   "to": 6,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 8562,
+   "box": [
+    79,
+    31,
+    36,
+    36
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 9,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 9491,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 10,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 10350,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 10541.299999999988,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.05000000000000071
+    },
+    {
+     "k": "src",
+     "t": 10541.299999999988,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.05000000000000071
+    },
+    {
+     "k": "src",
+     "t": 10541.399999999965,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.3100000000000005
+    },
+    {
+     "k": "src",
+     "t": 10541.399999999965,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.3100000000000005
+    },
+    {
+     "k": "src",
+     "t": 10541.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.5700000000000003
+    },
+    {
+     "k": "src",
+     "t": 10541.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.5700000000000003
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 11,
+   "label": "Next",
+   "from": 6,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 10922,
+   "box": [
+    205,
+    765,
+    120,
+    55
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 12,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 11482,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 13,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 12049,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 14,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 12624,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 15,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 13193,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 16,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 13761,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 17,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 14328,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 18,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 14897,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 19,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 15466,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 20,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 16030,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 21,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 16597,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 22,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 17163,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 23,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 17730,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 24,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 18296,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 25,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 18862,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 26,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 19425,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 27,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 19990,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 28,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 20562,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 29,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 21130,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 30,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 21696,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 31,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 22262,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 32,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 22827,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 33,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 23393,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 23739.20000000001,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.05000000000000071
+    },
+    {
+     "k": "src",
+     "t": 23739.29999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.05000000000000071
+    },
+    {
+     "k": "src",
+     "t": 23739.29999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.3000000000000007
+    },
+    {
+     "k": "src",
+     "t": 23739.399999999965,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.3000000000000007
+    },
+    {
+     "k": "src",
+     "t": 23739.399999999965,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.4299999999999997
+    },
+    {
+     "k": "src",
+     "t": 23739.399999999965,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.4299999999999997
+    },
+    {
+     "k": "src",
+     "t": 23739.399999999965,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.5700000000000003
+    },
+    {
+     "k": "src",
+     "t": 23739.399999999965,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.5700000000000003
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 34,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 23959,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 35,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 24526,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 36,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 25095,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 37,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 25663,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 38,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 26228,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 39,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 26792,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 40,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 27357,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 41,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 27923,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 42,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 28499,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 43,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 29067,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 44,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 29633,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 45,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30205,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 46,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30772,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 47,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 31340,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 48,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 31906,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 49,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 32472,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 50,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 33037,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 51,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 33607,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 52,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 34175,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 53,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 34744,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 54,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35308,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 55,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35873,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 56,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 36438,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 57,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 37009,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 58,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 37575,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 59,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 38142,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 60,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 38713,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 61,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 39279,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 62,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 39844,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 63,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 40408,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 64,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 40977,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 65,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 41541,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 66,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 42105,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 67,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 42671,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 68,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 43237,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 43339.29999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.04999999999999716
+    },
+    {
+     "k": "src",
+     "t": 43339.29999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.04999999999999716
+    },
+    {
+     "k": "src",
+     "t": 43339.399999999965,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.30999999999999517
+    },
+    {
+     "k": "src",
+     "t": 43339.399999999965,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.30999999999999517
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 69,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 45482,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 70,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 46055,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 71,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 46623,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 72,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 47188,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 73,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 47756,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 74,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 48324,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 75,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 48891,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 76,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 49458,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 77,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 50022,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 78,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 50589,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 79,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 51161,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 80,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 51730,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 81,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 52295,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 82,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 52859,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 83,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 53424,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 84,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 53992,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 85,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 54559,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 86,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 55124,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 87,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 55691,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 88,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 56254,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 89,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 56821,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 90,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 57386,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 91,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 57954,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 92,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 58522,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 58939.20000000001,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.04999999999999716
+    },
+    {
+     "k": "src",
+     "t": 58939.20000000001,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.04999999999999716
+    },
+    {
+     "k": "src",
+     "t": 58939.20000000001,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.2999999999999972
+    },
+    {
+     "k": "src",
+     "t": 58939.20000000001,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.2999999999999972
+    },
+    {
+     "k": "src",
+     "t": 58939.20000000001,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.4299999999999997
+    },
+    {
+     "k": "src",
+     "t": 58939.29999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.4299999999999997
+    },
+    {
+     "k": "src",
+     "t": 58939.29999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.5700000000000003
+    },
+    {
+     "k": "src",
+     "t": 58939.29999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 1.5700000000000003
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 93,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 59093,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 94,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 59656,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 95,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 60221,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 96,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 60788,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 97,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 61355,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 98,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 61920,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 99,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 62487,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 100,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 63058,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 101,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 63625,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 102,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 64188,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 103,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 64755,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 104,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 65322,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 65339.29999999999,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.04999999999999716
+    },
+    {
+     "k": "src",
+     "t": 65339.399999999965,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.04999999999999716
+    },
+    {
+     "k": "src",
+     "t": 65339.49999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.30999999999999517
+    },
+    {
+     "k": "src",
+     "t": 65339.49999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.30999999999999517
+    },
+    {
+     "k": "src",
+     "t": 65339.600000000035,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.5700000000000003
+    },
+    {
+     "k": "src",
+     "t": 65339.600000000035,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.5700000000000003
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 105,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 65888,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 106,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 66454,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 107,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 67022,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 108,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 67589,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 109,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 68156,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 110,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 68721,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 111,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 69287,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 112,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 69850,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 113,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 70415,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 114,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 70979,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 115,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 71548,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 116,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 72123,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 117,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 72691,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 118,
+   "label": "Haiku fridge: 0 of 12 collected",
+   "from": 6,
+   "to": 7,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 73256,
+   "box": [
+    127,
+    31,
+    36,
+    36
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 119,
+   "label": "Close",
+   "from": 7,
+   "to": 6,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 73821,
+   "box": [
+    282,
+    36,
+    87,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  }
+ ],
+ "tab_walk": [
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Tap for sound",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  },
+  {
+   "name": "Skip to the stream",
+   "tag": "button",
+   "id": "tSkip"
+  },
+  null,
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Tap for sound",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  },
+  {
+   "name": "Skip to the stream",
+   "tag": "button",
+   "id": "tSkip"
+  },
+  null,
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Tap for sound",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  },
+  {
+   "name": "Skip to the stream",
+   "tag": "button",
+   "id": "tSkip"
+  },
+  null,
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Tap for sound",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  },
+  {
+   "name": "Skip to the stream",
+   "tag": "button",
+   "id": "tSkip"
+  },
+  null,
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  },
+  {
+   "name": "Skip to the stream",
+   "tag": "button",
+   "id": "tSkip"
+  },
+  null,
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  },
+  {
+   "name": "Skip to the stream",
+   "tag": "button",
+   "id": "tSkip"
+  },
+  null,
+  {
+   "name": "Mode: Day. Tap for Night.",
+   "tag": "button",
+   "id": "lite"
+  },
+  {
+   "name": "Haiku fridge: 0 of 12 collected",
+   "tag": "button",
+   "id": "hfOpen"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "snd"
+  },
+  {
+   "name": "Next",
+   "tag": "button",
+   "id": "tNext"
+  }
+ ],
+ "external_requests": [],
+ "screens_seen": [],
+ "mute_test_oneshot": {
+  "found": true,
+  "control": "Sound on",
+  "kind": "oneshot",
+  "action": "Haiku fridge: 0 of 12 collected",
+  "before_dbfs": -33.3,
+  "after_press_dbfs": -33.3,
+  "action_spent": true,
+  "after_second_press_dbfs": -33.8
+ },
+ "left_build": [],
+ "mute_test": {
+  "found": true,
+  "control": "Sound on",
+  "before_dbfs": -35.6,
+  "after_press_dbfs": -77.1,
+  "label_after": "Sound off",
+  "after_second_press_dbfs": -29.5
+ },
+ "audio": {
+  "first_gesture_ms": 1831.2000000000116,
+  "contexts": 1,
+  "peak_linear": 0.1232,
+  "rms_max_dbfs": -28.9,
+  "level_windows": [
+   [
+    16609,
+    -33,
+    0.065
+   ],
+   [
+    16709,
+    -33.3,
+    0.068
+   ],
+   [
+    16809,
+    -32.6,
+    0.088
+   ],
+   [
+    16909,
+    -33.3,
+    0.087
+   ],
+   [
+    17009,
+    -32.8,
+    0.071
+   ],
+   [
+    17109,
+    -33.4,
+    0.074
+   ],
+   [
+    17209,
+    -33.1,
+    0.077
+   ],
+   [
+    17309,
+    -33.4,
+    0.074
+   ],
+   [
+    17409,
+    -33,
+    0.081
+   ],
+   [
+    17509,
+    -32.8,
+    0.073
+   ],
+   [
+    17609,
+    -33.2,
+    0.073
+   ],
+   [
+    17709,
+    -33,
+    0.095
+   ],
+   [
+    17809,
+    -32.8,
+    0.077
+   ],
+   [
+    17909,
+    -32.6,
+    0.078
+   ],
+   [
+    18009,
+    -33.1,
+    0.079
+   ],
+   [
+    18109,
+    -33,
+    0.075
+   ],
+   [
+    18209,
+    -33,
+    0.077
+   ],
+   [
+    18309,
+    -32.9,
+    0.083
+   ],
+   [
+    18409,
+    -33.4,
+    0.068
+   ],
+   [
+    18509,
+    -32.7,
+    0.071
+   ],
+   [
+    18609,
+    -33.8,
+    0.069
+   ],
+   [
+    18709,
+    -33.7,
+    0.061
+   ],
+   [
+    18809,
+    -33.4,
+    0.079
+   ],
+   [
+    18909,
+    -33.3,
+    0.071
+   ],
+   [
+    19009,
+    -33.3,
+    0.075
+   ],
+   [
+    19109,
+    -33.2,
+    0.076
+   ],
+   [
+    19209,
+    -33.7,
+    0.068
+   ],
+   [
+    19309,
+    -33.7,
+    0.082
+   ],
+   [
+    19409,
+    -33.6,
+    0.067
+   ],
+   [
+    19509,
+    -34.1,
+    0.074
+   ],
+   [
+    19609,
+    -33.8,
+    0.064
+   ],
+   [
+    19709,
+    -33.5,
+    0.066
+   ],
+   [
+    19809,
+    -34.1,
+    0.062
+   ],
+   [
+    19909,
+    -33.8,
+    0.067
+   ],
+   [
+    20011,
+    -34.2,
+    0.061
+   ],
+   [
+    20109,
+    -34,
+    0.065
+   ],
+   [
+    20209,
+    -34.3,
+    0.07
+   ],
+   [
+    20309,
+    -34.3,
+    0.061
+   ],
+   [
+    20409,
+    -34.3,
+    0.063
+   ],
+   [
+    20509,
+    -34.4,
+    0.067
+   ],
+   [
+    20609,
+    -34.2,
+    0.063
+   ],
+   [
+    20709,
+    -34.8,
+    0.054
+   ],
+   [
+    20809,
+    -34.1,
+    0.066
+   ],
+   [
+    20909,
+    -34.9,
+    0.071
+   ],
+   [
+    21009,
+    -34.5,
+    0.066
+   ],
+   [
+    21109,
+    -35.4,
+    0.059
+   ],
+   [
+    21209,
+    -34.9,
+    0.064
+   ],
+   [
+    21309,
+    -35.2,
+    0.057
+   ],
+   [
+    21409,
+    -35.4,
+    0.061
+   ],
+   [
+    21509,
+    -35,
+    0.063
+   ],
+   [
+    21609,
+    -35.4,
+    0.055
+   ],
+   [
+    21709,
+    -35.5,
+    0.066
+   ],
+   [
+    21809,
+    -35.2,
+    0.063
+   ],
+   [
+    21909,
+    -35,
+    0.056
+   ],
+   [
+    22009,
+    -35.6,
+    0.054
+   ],
+   [
+    22109,
+    -35.6,
+    0.059
+   ],
+   [
+    22209,
+    -35.5,
+    0.056
+   ],
+   [
+    22309,
+    -35.5,
+    0.057
+   ],
+   [
+    22409,
+    -35.9,
+    0.051
+   ],
+   [
+    22509,
+    -35.6,
+    0.052
+   ],
+   [
+    22609,
+    -36.5,
+    0.052
+   ],
+   [
+    22709,
+    -36.2,
+    0.052
+   ],
+   [
+    22809,
+    -35.9,
+    0.057
+   ],
+   [
+    22909,
+    -36,
+    0.05
+   ],
+   [
+    23009,
+    -36.2,
+    0.048
+   ],
+   [
+    23109,
+    -35.9,
+    0.049
+   ],
+   [
+    23209,
+    -36.3,
+    0.058
+   ],
+   [
+    23309,
+    -36.2,
+    0.065
+   ],
+   [
+    23409,
+    -36,
+    0.052
+   ],
+   [
+    23509,
+    -36.6,
+    0.045
+   ],
+   [
+    23609,
+    -36.3,
+    0.054
+   ],
+   [
+    23709,
+    -35.7,
+    0.054
+   ],
+   [
+    23809,
+    -35.9,
+    0.049
+   ],
+   [
+    23909,
+    -30,
+    0.087
+   ],
+   [
+    24009,
+    -29.9,
+    0.079
+   ],
+   [
+    24109,
+    -29.9,
+    0.081
+   ],
+   [
+    24209,
+    -29.9,
+    0.087
+   ],
+   [
+    24309,
+    -30.2,
+    0.08
+   ],
+   [
+    24409,
+    -30.1,
+    0.08
+   ],
+   [
+    24509,
+    -29.9,
+    0.085
+   ],
+   [
+    24609,
+    -29.7,
+    0.08
+   ],
+   [
+    24709,
+    -31.8,
+    0.077
+   ],
+   [
+    24809,
+    -34.5,
+    0.066
+   ],
+   [
+    24909,
+    -36.1,
+    0.059
+   ],
+   [
+    25009,
+    -35.4,
+    0.051
+   ],
+   [
+    25109,
+    -31,
+    0.075
+   ],
+   [
+    25209,
+    -31.7,
+    0.081
+   ],
+   [
+    25309,
+    -35.8,
+    0.057
+   ],
+   [
+    25409,
+    -30.2,
+    0.088
+   ],
+   [
+    25509,
+    -29.6,
+    0.086
+   ],
+   [
+    25609,
+    -29.8,
+    0.095
+   ],
+   [
+    25709,
+    -35.7,
+    0.065
+   ],
+   [
+    25809,
+    -35.1,
+    0.056
+   ],
+   [
+    25909,
+    -34.9,
+    0.055
+   ],
+   [
+    26009,
+    -35.3,
+    0.061
+   ],
+   [
+    26109,
+    -35,
+    0.058
+   ],
+   [
+    26209,
+    -34.9,
+    0.063
+   ],
+   [
+    26309,
+    -34.7,
+    0.059
+   ],
+   [
+    26409,
+    -34.9,
+    0.062
+   ],
+   [
+    26509,
+    -34.3,
+    0.064
+   ],
+   [
+    26609,
+    -34.9,
+    0.058
+   ],
+   [
+    26709,
+    -35,
+    0.06
+   ],
+   [
+    26809,
+    -34.4,
+    0.07
+   ],
+   [
+    26909,
+    -34.3,
+    0.061
+   ],
+   [
+    27009,
+    -34.4,
+    0.06
+   ],
+   [
+    27109,
+    -33.8,
+    0.075
+   ],
+   [
+    27209,
+    -34.2,
+    0.063
+   ],
+   [
+    27309,
+    -34.1,
+    0.08
+   ],
+   [
+    27409,
+    -33.9,
+    0.065
+   ],
+   [
+    27509,
+    -34.3,
+    0.062
+   ],
+   [
+    27609,
+    -33.9,
+    0.073
+   ],
+   [
+    27709,
+    -33.4,
+    0.07
+   ],
+   [
+    27809,
+    -34,
+    0.062
+   ],
+   [
+    27909,
+    -33.5,
+    0.065
+   ],
+   [
+    28009,
+    -33.7,
+    0.069
+   ],
+   [
+    28109,
+    -33.4,
+    0.075
+   ],
+   [
+    28209,
+    -33.7,
+    0.077
+   ],
+   [
+    28309,
+    -33.6,
+    0.064
+   ],
+   [
+    28409,
+    -33.5,
+    0.082
+   ],
+   [
+    28520,
+    -33.1,
+    0.074
+   ],
+   [
+    28609,
+    -33.1,
+    0.072
+   ],
+   [
+    28709,
+    -33.5,
+    0.068
+   ],
+   [
+    28809,
+    -32.9,
+    0.082
+   ],
+   [
+    28909,
+    -33.4,
+    0.083
+   ],
+   [
+    29014,
+    -32.9,
+    0.069
+   ],
+   [
+    29109,
+    -33.8,
+    0.073
+   ],
+   [
+    29209,
+    -33,
+    0.081
+   ],
+   [
+    29309,
+    -33.3,
+    0.073
+   ],
+   [
+    29409,
+    -33.3,
+    0.085
+   ],
+   [
+    29509,
+    -32.8,
+    0.083
+   ],
+   [
+    29609,
+    -33.2,
+    0.078
+   ],
+   [
+    29709,
+    -33.1,
+    0.079
+   ],
+   [
+    29809,
+    -32.8,
+    0.081
+   ],
+   [
+    29909,
+    -32.8,
+    0.078
+   ],
+   [
+    30009,
+    -33,
+    0.089
+   ],
+   [
+    30109,
+    -33.1,
+    0.067
+   ],
+   [
+    30219,
+    -33,
+    0.075
+   ],
+   [
+    30309,
+    -33.1,
+    0.07
+   ],
+   [
+    30409,
+    -32.9,
+    0.077
+   ],
+   [
+    30509,
+    -32.7,
+    0.075
+   ],
+   [
+    30609,
+    -33.7,
+    0.062
+   ],
+   [
+    30709,
+    -33.5,
+    0.069
+   ],
+   [
+    30809,
+    -33.2,
+    0.075
+   ],
+   [
+    30909,
+    -33.1,
+    0.067
+   ],
+   [
+    31009,
+    -33.2,
+    0.08
+   ],
+   [
+    31109,
+    -32.9,
+    0.075
+   ],
+   [
+    31209,
+    -33.3,
+    0.072
+   ],
+   [
+    31309,
+    -33.4,
+    0.082
+   ],
+   [
+    31409,
+    -33.2,
+    0.073
+   ],
+   [
+    31509,
+    -33.9,
+    0.069
+   ],
+   [
+    31609,
+    -33.4,
+    0.069
+   ],
+   [
+    31709,
+    -33.2,
+    0.073
+   ],
+   [
+    31809,
+    -33.8,
+    0.075
+   ],
+   [
+    31920,
+    -33.8,
+    0.061
+   ],
+   [
+    32009,
+    -33.8,
+    0.069
+   ],
+   [
+    32109,
+    -33.7,
+    0.074
+   ],
+   [
+    32209,
+    -33.7,
+    0.072
+   ],
+   [
+    32309,
+    -34,
+    0.067
+   ],
+   [
+    32409,
+    -33.9,
+    0.073
+   ],
+   [
+    32509,
+    -33.9,
+    0.07
+   ],
+   [
+    32609,
+    -33.9,
+    0.06
+   ],
+   [
+    32709,
+    -34.5,
+    0.058
+   ],
+   [
+    32809,
+    -33.9,
+    0.074
+   ],
+   [
+    32909,
+    -34.6,
+    0.071
+   ],
+   [
+    33009,
+    -34,
+    0.062
+   ],
+   [
+    33109,
+    -35.1,
+    0.064
+   ],
+   [
+    33209,
+    -34.6,
+    0.061
+   ],
+   [
+    33309,
+    -35,
+    0.063
+   ],
+   [
+    33409,
+    -34.9,
+    0.063
+   ],
+   [
+    33509,
+    -34.6,
+    0.067
+   ],
+   [
+    33619,
+    -34.9,
+    0.056
+   ],
+   [
+    33709,
+    -34.9,
+    0.059
+   ],
+   [
+    33809,
+    -34.7,
+    0.059
+   ],
+   [
+    33909,
+    -34.8,
+    0.066
+   ],
+   [
+    34009,
+    -35.2,
+    0.068
+   ],
+   [
+    34109,
+    -35.3,
+    0.055
+   ],
+   [
+    34209,
+    -35.1,
+    0.064
+   ],
+   [
+    34309,
+    -35.4,
+    0.053
+   ],
+   [
+    34409,
+    -35.7,
+    0.055
+   ],
+   [
+    34509,
+    -35.2,
+    0.054
+   ],
+   [
+    34609,
+    -36.2,
+    0.057
+   ],
+   [
+    34709,
+    -36.1,
+    0.051
+   ],
+   [
+    34809,
+    -35.8,
+    0.06
+   ],
+   [
+    34909,
+    -35.8,
+    0.06
+   ],
+   [
+    35009,
+    -35.9,
+    0.058
+   ],
+   [
+    35109,
+    -35.7,
+    0.052
+   ],
+   [
+    35209,
+    -36,
+    0.051
+   ],
+   [
+    35309,
+    -36.1,
+    0.065
+   ],
+   [
+    35409,
+    -35.9,
+    0.05
+   ],
+   [
+    35509,
+    -36.4,
+    0.051
+   ],
+   [
+    35609,
+    -35.9,
+    0.058
+   ],
+   [
+    35709,
+    -35.9,
+    0.053
+   ],
+   [
+    35809,
+    -36.3,
+    0.049
+   ],
+   [
+    35909,
+    -36.2,
+    0.051
+   ],
+   [
+    36009,
+    -36.3,
+    0.049
+   ],
+   [
+    36109,
+    -36.3,
+    0.053
+   ],
+   [
+    36209,
+    -36.3,
+    0.05
+   ],
+   [
+    36309,
+    -36.5,
+    0.053
+   ],
+   [
+    36409,
+    -36.3,
+    0.049
+   ],
+   [
+    36509,
+    -36.2,
+    0.056
+   ],
+   [
+    36609,
+    -35.9,
+    0.056
+   ],
+   [
+    36709,
+    -36.2,
+    0.044
+   ],
+   [
+    36809,
+    -35.5,
+    0.064
+   ],
+   [
+    36909,
+    -36.4,
+    0.055
+   ],
+   [
+    37009,
+    -35.7,
+    0.062
+   ],
+   [
+    37109,
+    -36.5,
+    0.051
+   ],
+   [
+    37209,
+    -36.1,
+    0.049
+   ],
+   [
+    37309,
+    -36,
+    0.054
+   ],
+   [
+    37409,
+    -36.1,
+    0.058
+   ],
+   [
+    37509,
+    -35.5,
+    0.061
+   ],
+   [
+    37609,
+    -36.1,
+    0.05
+   ],
+   [
+    37709,
+    -35.9,
+    0.064
+   ],
+   [
+    37809,
+    -35.5,
+    0.058
+   ],
+   [
+    37909,
+    -35.2,
+    0.053
+   ],
+   [
+    38009,
+    -35.6,
+    0.062
+   ],
+   [
+    38109,
+    -35.3,
+    0.057
+   ],
+   [
+    38209,
+    -35.2,
+    0.061
+   ],
+   [
+    38309,
+    -35.4,
+    0.056
+   ],
+   [
+    38409,
+    -35.4,
+    0.052
+   ],
+   [
+    38509,
+    -34.6,
+    0.068
+   ],
+   [
+    38609,
+    -35.4,
+    0.055
+   ],
+   [
+    38709,
+    -35.3,
+    0.06
+   ],
+   [
+    38809,
+    -34.9,
+    0.065
+   ],
+   [
+    38909,
+    -34.7,
+    0.061
+   ],
+   [
+    39009,
+    -34.7,
+    0.055
+   ],
+   [
+    39109,
+    -34.4,
+    0.063
+   ],
+   [
+    39209,
+    -34.8,
+    0.061
+   ],
+   [
+    39309,
+    -34.5,
+    0.073
+   ],
+   [
+    39409,
+    -34.3,
+    0.069
+   ],
+   [
+    39509,
+    -34.6,
+    0.061
+   ],
+   [
+    39609,
+    -34.4,
+    0.076
+   ],
+   [
+    39709,
+    -33.6,
+    0.065
+   ],
+   [
+    39809,
+    -34.4,
+    0.06
+   ],
+   [
+    39909,
+    -33.8,
+    0.07
+   ],
+   [
+    40009,
+    -34,
+    0.066
+   ],
+   [
+    40109,
+    -33.8,
+    0.076
+   ],
+   [
+    40209,
+    -33.9,
+    0.06
+   ],
+   [
+    40309,
+    -33.8,
+    0.069
+   ],
+   [
+    40409,
+    -33.6,
+    0.074
+   ],
+   [
+    40509,
+    -33.7,
+    0.082
+   ],
+   [
+    40609,
+    -33.3,
+    0.07
+   ],
+   [
+    40709,
+    -33.7,
+    0.067
+   ],
+   [
+    40809,
+    -33,
+    0.079
+   ],
+   [
+    40909,
+    -33.7,
+    0.083
+   ],
+   [
+    41009,
+    -32.6,
+    0.085
+   ],
+   [
+    41109,
+    -29.6,
+    0.095
+   ],
+   [
+    41209,
+    -28.9,
+    0.118
+   ],
+   [
+    41309,
+    -29.4,
+    0.097
+   ],
+   [
+    41409,
+    -29.4,
+    0.091
+   ],
+   [
+    41509,
+    -28.9,
+    0.097
+   ],
+   [
+    41609,
+    -29.1,
+    0.1
+   ],
+   [
+    41709,
+    -29.7,
+    0.103
+   ],
+   [
+    41809,
+    -28.9,
+    0.114
+   ],
+   [
+    41909,
+    -30.7,
+    0.098
+   ],
+   [
+    42009,
+    -32.6,
+    0.074
+   ],
+   [
+    42119,
+    -32.7,
+    0.072
+   ],
+   [
+    42209,
+    -33,
+    0.087
+   ],
+   [
+    42309,
+    -29.6,
+    0.09
+   ],
+   [
+    42409,
+    -31,
+    0.096
+   ],
+   [
+    42509,
+    -32.4,
+    0.079
+   ],
+   [
+    42609,
+    -29.3,
+    0.103
+   ],
+   [
+    42709,
+    -29.5,
+    0.11
+   ],
+   [
+    42809,
+    -29.4,
+    0.104
+   ],
+   [
+    42909,
+    -32.9,
+    0.075
+   ],
+   [
+    43009,
+    -33.1,
+    0.082
+   ],
+   [
+    43109,
+    -32.9,
+    0.075
+   ],
+   [
+    43209,
+    -33.2,
+    0.069
+   ],
+   [
+    43309,
+    -33.3,
+    0.074
+   ],
+   [
+    43409,
+    -31.8,
+    0.11
+   ],
+   [
+    43509,
+    -33.5,
+    0.066
+   ],
+   [
+    43609,
+    -33.4,
+    0.069
+   ],
+   [
+    43709,
+    -31.8,
+    0.123
+   ],
+   [
+    43818,
+    -33.6,
+    0.071
+   ],
+   [
+    43909,
+    -33.3,
+    0.065
+   ],
+   [
+    44009,
+    -33.6,
+    0.066
+   ],
+   [
+    44109,
+    -33.4,
+    0.075
+   ],
+   [
+    44209,
+    -33.6,
+    0.074
+   ],
+   [
+    44309,
+    -33.8,
+    0.062
+   ],
+   [
+    44409,
+    -33.7,
+    0.069
+   ],
+   [
+    44509,
+    -33.6,
+    0.072
+   ],
+   [
+    44609,
+    -33.6,
+    0.068
+   ],
+   [
+    44709,
+    -34.1,
+    0.061
+   ],
+   [
+    44809,
+    -33.3,
+    0.074
+   ],
+   [
+    44909,
+    -34.1,
+    0.069
+   ],
+   [
+    45009,
+    -33.8,
+    0.071
+   ],
+   [
+    45109,
+    -34.6,
+    0.06
+   ],
+   [
+    45209,
+    -34.2,
+    0.07
+   ],
+   [
+    45309,
+    -34.5,
+    0.06
+   ],
+   [
+    45409,
+    -34.4,
+    0.062
+   ],
+   [
+    45509,
+    -34.1,
+    0.067
+   ],
+   [
+    45609,
+    -34.8,
+    0.061
+   ],
+   [
+    45709,
+    -34.7,
+    0.067
+   ],
+   [
+    45809,
+    -34.4,
+    0.062
+   ],
+   [
+    45909,
+    -34.3,
+    0.07
+   ],
+   [
+    46009,
+    -34.8,
+    0.065
+   ],
+   [
+    46109,
+    -34.7,
+    0.057
+   ],
+   [
+    46209,
+    -34.8,
+    0.064
+   ],
+   [
+    46309,
+    -34.9,
+    0.061
+   ],
+   [
+    46409,
+    -35.2,
+    0.06
+   ],
+   [
+    46509,
+    -34.8,
+    0.064
+   ],
+   [
+    46609,
+    -35.9,
+    0.059
+   ],
+   [
+    46709,
+    -35.6,
+    0.058
+   ],
+   [
+    46809,
+    -35.4,
+    0.061
+   ],
+   [
+    46909,
+    -35.6,
+    0.057
+   ],
+   [
+    47009,
+    -35.4,
+    0.057
+   ],
+   [
+    47109,
+    -35.3,
+    0.053
+   ],
+   [
+    47209,
+    -35.8,
+    0.055
+   ],
+   [
+    47309,
+    -35.9,
+    0.073
+   ],
+   [
+    47409,
+    -35.7,
+    0.048
+   ],
+   [
+    47509,
+    -36.2,
+    0.051
+   ],
+   [
+    47609,
+    -36,
+    0.052
+   ],
+   [
+    47709,
+    -35.5,
+    0.057
+   ],
+   [
+    47809,
+    -36.1,
+    0.048
+   ],
+   [
+    47909,
+    -35.8,
+    0.054
+   ],
+   [
+    48009,
+    -36.1,
+    0.049
+   ],
+   [
+    48109,
+    -36,
+    0.048
+   ],
+   [
+    48209,
+    -36.2,
+    0.055
+   ],
+   [
+    48309,
+    -36.4,
+    0.048
+   ],
+   [
+    48409,
+    -36.3,
+    0.048
+   ],
+   [
+    48509,
+    -36,
+    0.052
+   ],
+   [
+    48609,
+    -35.9,
+    0.046
+   ],
+   [
+    48709,
+    -36.4,
+    0.058
+   ],
+   [
+    48809,
+    -35.6,
+    0.056
+   ],
+   [
+    48909,
+    -36.5,
+    0.052
+   ],
+   [
+    49009,
+    -36,
+    0.051
+   ],
+   [
+    49109,
+    -36.6,
+    0.051
+   ],
+   [
+    49209,
+    -36.2,
+    0.055
+   ],
+   [
+    49309,
+    -36.4,
+    0.052
+   ],
+   [
+    49409,
+    -36.3,
+    0.063
+   ],
+   [
+    49509,
+    -35.7,
+    0.057
+   ],
+   [
+    49609,
+    -36.1,
+    0.051
+   ],
+   [
+    49709,
+    -36.1,
+    0.065
+   ],
+   [
+    49809,
+    -35.5,
+    0.056
+   ],
+   [
+    49909,
+    -35.4,
+    0.058
+   ],
+   [
+    50009,
+    -35.7,
+    0.063
+   ],
+   [
+    50109,
+    -35.7,
+    0.053
+   ],
+   [
+    50209,
+    -35.5,
+    0.061
+   ],
+   [
+    50309,
+    -35.5,
+    0.059
+   ],
+   [
+    50409,
+    -35.8,
+    0.054
+   ],
+   [
+    50509,
+    -35.1,
+    0.063
+   ],
+   [
+    50609,
+    -36.1,
+    0.049
+   ],
+   [
+    50709,
+    -35.9,
+    0.05
+   ],
+   [
+    50809,
+    -35.4,
+    0.067
+   ],
+   [
+    50909,
+    -35,
+    0.056
+   ],
+   [
+    51009,
+    -35.1,
+    0.063
+   ],
+   [
+    51109,
+    -34.8,
+    0.066
+   ],
+   [
+    51209,
+    -35.2,
+    0.06
+   ],
+   [
+    51309,
+    -34.9,
+    0.069
+   ],
+   [
+    51409,
+    -34.9,
+    0.062
+   ],
+   [
+    51509,
+    -35.2,
+    0.055
+   ],
+   [
+    51609,
+    -34.6,
+    0.06
+   ],
+   [
+    51709,
+    -34.3,
+    0.065
+   ],
+   [
+    51809,
+    -34.8,
+    0.06
+   ],
+   [
+    51909,
+    -34.4,
+    0.066
+   ],
+   [
+    52009,
+    -34.5,
+    0.071
+   ],
+   [
+    52109,
+    -34.1,
+    0.068
+   ],
+   [
+    52209,
+    -34.3,
+    0.066
+   ],
+   [
+    52309,
+    -34.2,
+    0.059
+   ],
+   [
+    52409,
+    -34,
+    0.069
+   ],
+   [
+    52509,
+    -33.9,
+    0.068
+   ],
+   [
+    52609,
+    -33.6,
+    0.062
+   ],
+   [
+    52709,
+    -34.1,
+    0.062
+   ],
+   [
+    52809,
+    -33.1,
+    0.078
+   ],
+   [
+    52909,
+    -33.9,
+    0.08
+   ],
+   [
+    53009,
+    -33.3,
+    0.062
+   ],
+   [
+    53109,
+    -34,
+    0.07
+   ],
+   [
+    53209,
+    -33.7,
+    0.08
+   ],
+   [
+    53309,
+    -33.8,
+    0.062
+   ],
+   [
+    53409,
+    -33.7,
+    0.075
+   ],
+   [
+    53509,
+    -33.4,
+    0.075
+   ],
+   [
+    53609,
+    -33.5,
+    0.068
+   ],
+   [
+    53709,
+    -33.5,
+    0.079
+   ],
+   [
+    53809,
+    -33.1,
+    0.084
+   ],
+   [
+    53909,
+    -32.8,
+    0.08
+   ],
+   [
+    54009,
+    -33.3,
+    0.074
+   ],
+   [
+    54109,
+    -33.1,
+    0.065
+   ],
+   [
+    54209,
+    -32.7,
+    0.072
+   ],
+   [
+    54309,
+    -32.9,
+    0.084
+   ],
+   [
+    54409,
+    -33.4,
+    0.074
+   ],
+   [
+    54509,
+    -32.8,
+    0.075
+   ],
+   [
+    54609,
+    -33.7,
+    0.084
+   ],
+   [
+    54709,
+    -33.3,
+    0.07
+   ],
+   [
+    54809,
+    -32.9,
+    0.089
+   ],
+   [
+    54909,
+    -33,
+    0.076
+   ],
+   [
+    55009,
+    -33.1,
+    0.069
+   ],
+   [
+    55109,
+    -32.7,
+    0.084
+   ],
+   [
+    55209,
+    -33.1,
+    0.074
+   ],
+   [
+    55309,
+    -33.3,
+    0.08
+   ],
+   [
+    55409,
+    -33.1,
+    0.076
+   ],
+   [
+    55509,
+    -33.5,
+    0.071
+   ],
+   [
+    55609,
+    -33.2,
+    0.074
+   ],
+   [
+    55709,
+    -32.8,
+    0.078
+   ],
+   [
+    55809,
+    -33.3,
+    0.068
+   ],
+   [
+    55909,
+    -33.2,
+    0.072
+   ],
+   [
+    56009,
+    -33.3,
+    0.08
+   ],
+   [
+    56109,
+    -33,
+    0.071
+   ],
+   [
+    56209,
+    -33.4,
+    0.073
+   ],
+   [
+    56309,
+    -33.5,
+    0.068
+   ],
+   [
+    56409,
+    -33.3,
+    0.072
+   ],
+   [
+    56509,
+    -33.1,
+    0.074
+   ],
+   [
+    56609,
+    -33.2,
+    0.067
+   ],
+   [
+    56709,
+    -33.7,
+    0.058
+   ],
+   [
+    56809,
+    -33.1,
+    0.075
+   ],
+   [
+    56909,
+    -34,
+    0.068
+   ],
+   [
+    57009,
+    -33.4,
+    0.07
+   ],
+   [
+    57109,
+    -34.3,
+    0.068
+   ],
+   [
+    57209,
+    -34,
+    0.063
+   ],
+   [
+    57309,
+    -33.9,
+    0.069
+   ],
+   [
+    57409,
+    -34.3,
+    0.066
+   ],
+   [
+    57509,
+    -33.9,
+    0.071
+   ],
+   [
+    57609,
+    -34.2,
+    0.067
+   ],
+   [
+    57709,
+    -34.3,
+    0.071
+   ],
+   [
+    57809,
+    -34.1,
+    0.071
+   ],
+   [
+    57909,
+    -34,
+    0.062
+   ],
+   [
+    58009,
+    -34.5,
+    0.063
+   ],
+   [
+    58109,
+    -34.4,
+    0.053
+   ],
+   [
+    58209,
+    -34.5,
+    0.076
+   ],
+   [
+    58309,
+    -34.7,
+    0.06
+   ],
+   [
+    58409,
+    -34.5,
+    0.064
+   ],
+   [
+    58509,
+    -34.5,
+    0.061
+   ],
+   [
+    58609,
+    -35.2,
+    0.06
+   ],
+   [
+    58709,
+    -35.4,
+    0.058
+   ],
+   [
+    58809,
+    -35.1,
+    0.062
+   ],
+   [
+    58909,
+    -35,
+    0.055
+   ],
+   [
+    59009,
+    -34.9,
+    0.06
+   ],
+   [
+    59109,
+    -29.9,
+    0.084
+   ],
+   [
+    59209,
+    -30.2,
+    0.082
+   ],
+   [
+    59309,
+    -30,
+    0.085
+   ],
+   [
+    59409,
+    -29.9,
+    0.081
+   ],
+   [
+    59509,
+    -30.2,
+    0.074
+   ],
+   [
+    59609,
+    -30.1,
+    0.081
+   ],
+   [
+    59709,
+    -29.8,
+    0.089
+   ],
+   [
+    59809,
+    -30.3,
+    0.081
+   ],
+   [
+    59909,
+    -31.8,
+    0.076
+   ],
+   [
+    60009,
+    -35.1,
+    0.052
+   ],
+   [
+    60109,
+    -35.8,
+    0.059
+   ],
+   [
+    60209,
+    -35.9,
+    0.054
+   ],
+   [
+    60309,
+    -30.9,
+    0.078
+   ],
+   [
+    60409,
+    -32,
+    0.078
+   ],
+   [
+    60509,
+    -35.9,
+    0.048
+   ],
+   [
+    60609,
+    -29.9,
+    0.082
+   ],
+   [
+    60709,
+    -30.1,
+    0.081
+   ],
+   [
+    60809,
+    -30.2,
+    0.084
+   ],
+   [
+    60909,
+    -36.6,
+    0.056
+   ],
+   [
+    61009,
+    -35.9,
+    0.049
+   ],
+   [
+    61109,
+    -36.7,
+    0.044
+   ],
+   [
+    61209,
+    -36.2,
+    0.053
+   ],
+   [
+    61309,
+    -36.5,
+    0.05
+   ],
+   [
+    61409,
+    -36.4,
+    0.045
+   ],
+   [
+    61509,
+    -36,
+    0.051
+   ],
+   [
+    61609,
+    -36.3,
+    0.052
+   ],
+   [
+    61709,
+    -36.3,
+    0.052
+   ],
+   [
+    61809,
+    -36,
+    0.053
+   ],
+   [
+    61909,
+    -35.9,
+    0.057
+   ],
+   [
+    62009,
+    -36.1,
+    0.056
+   ],
+   [
+    62109,
+    -36.1,
+    0.052
+   ],
+   [
+    62209,
+    -35.9,
+    0.05
+   ],
+   [
+    62309,
+    -36.1,
+    0.054
+   ],
+   [
+    62410,
+    -35.9,
+    0.054
+   ],
+   [
+    62509,
+    -35.5,
+    0.054
+   ],
+   [
+    62609,
+    -36.3,
+    0.051
+   ],
+   [
+    62709,
+    -36.1,
+    0.057
+   ],
+   [
+    62809,
+    -35.6,
+    0.064
+   ],
+   [
+    62909,
+    -35.5,
+    0.063
+   ],
+   [
+    63009,
+    -35.4,
+    0.074
+   ],
+   [
+    63109,
+    -35,
+    0.058
+   ],
+   [
+    63209,
+    -35.4,
+    0.056
+   ],
+   [
+    63309,
+    -35.3,
+    0.07
+   ],
+   [
+    63409,
+    -35.1,
+    0.06
+   ],
+   [
+    63509,
+    -35.5,
+    0.055
+   ],
+   [
+    63609,
+    -35.1,
+    0.061
+   ],
+   [
+    63709,
+    -34.8,
+    0.057
+   ],
+   [
+    63809,
+    -35.2,
+    0.061
+   ],
+   [
+    63909,
+    -34.7,
+    0.06
+   ],
+   [
+    64009,
+    -34.7,
+    0.059
+   ],
+   [
+    64109,
+    -34.6,
+    0.075
+   ],
+   [
+    64209,
+    -34.5,
+    0.06
+   ],
+   [
+    64309,
+    -34.6,
+    0.062
+   ],
+   [
+    64409,
+    -34.3,
+    0.055
+   ],
+   [
+    64509,
+    -34.2,
+    0.076
+   ],
+   [
+    64609,
+    -34,
+    0.061
+   ],
+   [
+    64709,
+    -34.3,
+    0.06
+   ],
+   [
+    64809,
+    -33.6,
+    0.071
+   ],
+   [
+    64909,
+    -34.3,
+    0.067
+   ],
+   [
+    65009,
+    -33.7,
+    0.062
+   ],
+   [
+    65109,
+    -34.3,
+    0.068
+   ],
+   [
+    65209,
+    -33.9,
+    0.075
+   ],
+   [
+    65309,
+    -33.9,
+    0.063
+   ],
+   [
+    65409,
+    -32.6,
+    0.107
+   ],
+   [
+    65509,
+    -33.3,
+    0.081
+   ],
+   [
+    65609,
+    -33.9,
+    0.07
+   ],
+   [
+    65709,
+    -32.6,
+    0.118
+   ],
+   [
+    65809,
+    -33.2,
+    0.075
+   ],
+   [
+    65909,
+    -33,
+    0.077
+   ],
+   [
+    66009,
+    -33.5,
+    0.07
+   ],
+   [
+    66109,
+    -33.5,
+    0.063
+   ],
+   [
+    66209,
+    -33.3,
+    0.069
+   ],
+   [
+    66309,
+    -33.4,
+    0.067
+   ],
+   [
+    66409,
+    -33.4,
+    0.07
+   ],
+   [
+    66509,
+    -32.8,
+    0.073
+   ],
+   [
+    66609,
+    -33.6,
+    0.072
+   ],
+   [
+    66709,
+    -33.6,
+    0.065
+   ],
+   [
+    66809,
+    -33.1,
+    0.086
+   ],
+   [
+    66909,
+    -32.9,
+    0.078
+   ],
+   [
+    67009,
+    -33.1,
+    0.077
+   ],
+   [
+    67109,
+    -32.7,
+    0.086
+   ],
+   [
+    67209,
+    -33,
+    0.063
+   ],
+   [
+    67309,
+    -33.1,
+    0.083
+   ],
+   [
+    67409,
+    -32.9,
+    0.079
+   ],
+   [
+    67509,
+    -33.5,
+    0.063
+   ],
+   [
+    67609,
+    -32.9,
+    0.083
+   ],
+   [
+    67709,
+    -32.8,
+    0.078
+   ],
+   [
+    67809,
+    -33.2,
+    0.066
+   ],
+   [
+    67909,
+    -32.9,
+    0.076
+   ],
+   [
+    68009,
+    -33.2,
+    0.082
+   ],
+   [
+    68109,
+    -33.1,
+    0.083
+   ],
+   [
+    68209,
+    -33.1,
+    0.075
+   ],
+   [
+    68309,
+    -33.3,
+    0.074
+   ],
+   [
+    68409,
+    -33.1,
+    0.07
+   ],
+   [
+    68509,
+    -33.1,
+    0.084
+   ],
+   [
+    68609,
+    -33,
+    0.075
+   ],
+   [
+    68709,
+    -33.5,
+    0.067
+   ],
+   [
+    68809,
+    -32.7,
+    0.075
+   ],
+   [
+    68909,
+    -33.6,
+    0.09
+   ],
+   [
+    69009,
+    -33.1,
+    0.072
+   ],
+   [
+    69109,
+    -34.1,
+    0.061
+   ],
+   [
+    69209,
+    -33.5,
+    0.07
+   ],
+   [
+    69309,
+    -33.9,
+    0.06
+   ],
+   [
+    69409,
+    -33.9,
+    0.069
+   ],
+   [
+    69509,
+    -33.7,
+    0.071
+   ],
+   [
+    69609,
+    -34,
+    0.065
+   ],
+   [
+    69709,
+    -33.8,
+    0.076
+   ],
+   [
+    69809,
+    -33.6,
+    0.065
+   ],
+   [
+    69909,
+    -33.6,
+    0.07
+   ],
+   [
+    70009,
+    -34.1,
+    0.072
+   ],
+   [
+    70109,
+    -33.9,
+    0.058
+   ],
+   [
+    70209,
+    -34.1,
+    0.065
+   ],
+   [
+    70309,
+    -34.2,
+    0.062
+   ],
+   [
+    70409,
+    -34.5,
+    0.059
+   ],
+   [
+    70509,
+    -34,
+    0.067
+   ],
+   [
+    70609,
+    -35,
+    0.064
+   ],
+   [
+    70709,
+    -35,
+    0.061
+   ],
+   [
+    70809,
+    -34.7,
+    0.071
+   ],
+   [
+    70909,
+    -34.7,
+    0.063
+   ],
+   [
+    71009,
+    -35,
+    0.065
+   ],
+   [
+    71109,
+    -34.7,
+    0.066
+   ],
+   [
+    71209,
+    -35.2,
+    0.052
+   ],
+   [
+    71309,
+    -35.1,
+    0.075
+   ],
+   [
+    71409,
+    -35.1,
+    0.058
+   ],
+   [
+    71509,
+    -35.5,
+    0.059
+   ],
+   [
+    71609,
+    -35.3,
+    0.064
+   ],
+   [
+    71709,
+    -35.1,
+    0.051
+   ],
+   [
+    71809,
+    -35.5,
+    0.057
+   ],
+   [
+    71909,
+    -35.3,
+    0.052
+   ],
+   [
+    72009,
+    -35.6,
+    0.058
+   ],
+   [
+    72109,
+    -35.4,
+    0.055
+   ],
+   [
+    72209,
+    -35.8,
+    0.057
+   ],
+   [
+    72309,
+    -35.7,
+    0.059
+   ],
+   [
+    72409,
+    -35.7,
+    0.053
+   ],
+   [
+    72509,
+    -35.8,
+    0.055
+   ],
+   [
+    72609,
+    -35.7,
+    0.05
+   ],
+   [
+    72709,
+    -36.1,
+    0.052
+   ],
+   [
+    72809,
+    -35.6,
+    0.057
+   ],
+   [
+    72909,
+    -36.3,
+    0.048
+   ],
+   [
+    73009,
+    -35.9,
+    0.053
+   ],
+   [
+    73109,
+    -36.5,
+    0.051
+   ],
+   [
+    73209,
+    -36.2,
+    0.051
+   ],
+   [
+    73309,
+    -36.5,
+    0.048
+   ],
+   [
+    73409,
+    -36.6,
+    0.05
+   ],
+   [
+    73509,
+    -36.1,
+    0.056
+   ],
+   [
+    73609,
+    -36.4,
+    0.048
+   ],
+   [
+    73709,
+    -36.2,
+    0.056
+   ],
+   [
+    73809,
+    -36,
+    0.056
+   ],
+   [
+    73909,
+    -35.8,
+    0.055
+   ],
+   [
+    74009,
+    -36.3,
+    0.054
+   ],
+   [
+    74109,
+    -36.2,
+    0.055
+   ],
+   [
+    74209,
+    -36.2,
+    0.054
+   ],
+   [
+    74309,
+    -35.8,
+    0.063
+   ],
+   [
+    74409,
+    -36.1,
+    0.049
+   ],
+   [
+    74509,
+    -35.6,
+    0.052
+   ],
+   [
+    74609,
+    -36.4,
+    0.05
+   ],
+   [
+    74709,
+    -36.4,
+    0.055
+   ],
+   [
+    74809,
+    -45.2,
+    0.019
+   ],
+   [
+    74909,
+    -56,
+    0.006
+   ],
+   [
+    75009,
+    -66.7,
+    0.002
+   ],
+   [
+    75109,
+    -77.1,
+    0
+   ],
+   [
+    75209,
+    -88.4,
+    0
+   ],
+   [
+    75309,
+    -99.2,
+    0
+   ],
+   [
+    75409,
+    -109.9,
+    0
+   ],
+   [
+    75509,
+    -123.6,
+    0
+   ],
+   [
+    75617,
+    -68.9,
+    0.002
+   ],
+   [
+    75709,
+    -42.7,
+    0.024
+   ],
+   [
+    75809,
+    -37.7,
+    0.051
+   ],
+   [
+    75909,
+    -31.2,
+    0.073
+   ],
+   [
+    76009,
+    -30.4,
+    0.091
+   ],
+   [
+    76109,
+    -30.3,
+    0.082
+   ],
+   [
+    76209,
+    -30.1,
+    0.083
+   ],
+   [
+    76309,
+    -30.2,
+    0.105
+   ],
+   [
+    76409,
+    -30.3,
+    0.085
+   ],
+   [
+    76509,
+    -29.5,
+    0.087
+   ]
+  ],
+  "pre_gesture_sources": [
+   {
+    "k": "src",
+    "t": 138.79999999998836,
+    "node": "OscillatorNode",
+    "loop": false,
+    "state": "suspended",
+    "ahead": 0
+   }
+  ],
+  "sources_total": 57,
+  "media_total": 0
+ },
+ "page_errors": [],
+ "screens_secondary": [],
+ "screens_total": []
+}

@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-reading-the-fireground.html
 
-build review-reading-the-fireground.html · md5 1a7b4027791d2be06673ea8723eb4fa0 · crawled 2026-12-14T18:29:16+0000 · viewport 400x840
+build review-reading-the-fireground.html · md5 1cedb21e420f3bd57a9cb854eb5ef00b · crawled 2026-12-14T18:33:37+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

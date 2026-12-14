@@ -1,39 +1,36 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
 == STUDIO SENSES  ./review-cliche-line.html
-  SENSES CRAWL  review-cliche-line.html  md5 36c37cc5eff20a313ea6fded4228dd09
+  SENSES CRAWL  review-cliche-line.html  md5 73e543e0ff8af423a72f54060d91f427
     states 3 · steps 12 · audio sources 0 · page errors 0 · external requests 0
     coverage SHALLOW  1/3 screens reached: startScreen  (never reached: waveScreen, overScreen)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-line/manifest.json
 -- ears
-  STUDIO EARS · LAYER 1  review-cliche-line.html  md5 36c37cc5eff20a313ea6fded4228dd09
+  STUDIO EARS · LAYER 1  review-cliche-line.html  md5 73e543e0ff8af423a72f54060d91f427
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-cliche-line.html  md5 36c37cc5eff20a313ea6fded4228dd09  (12 taps, 3 states)
+  STUDIO FINGERS · PLAY  review-cliche-line.html  md5 73e543e0ff8af423a72f54060d91f427  (12 taps, 3 states)
   HALT  P3 shallow: never reached waveScreen, overScreen
   VERDICT HALT
 -- feel
   FEEL PROBE  review-cliche-line.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 413  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 385  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under div#startScreen.screen in this state, so a tap cannot reach it
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
-    WARN F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)
     == PASS
 -- top floor
   HALT ./review-cliche-line.html
-    HALT T1 iphone: 5 buried text: hud-item "Cut0" under screen; hud-item gold "Line1" under screen
-    HALT T1 iphone-se: 5 buried text: hud-item "Cut0" under screen; hud-item gold "Line1" under kicker
+    HALT T1 iphone: 1 buried text: SPAN "Turn sideways for more room" under screen
+    HALT T1 iphone-se: 1 buried text: SPAN "Turn sideways for more room" under screen
   TOP FLOOR: 0 pass, 1 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
-         ESCAPED_TEXT [default x2.0] div.hud-item.cool.meterwrap "Control" leaves div by 16px on the X axis. A word outside its box is a word the reader has to chase.
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-cliche-line.html  md5 36c37cc5eff20a313ea6fded4228dd09
+  PERSONAS  review-cliche-line.html  md5 73e543e0ff8af423a72f54060d91f427
     sighted.md 41 lines · ear.md 45 lines · fingers-states.json: 0 under-floor targets across 3 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-line; they predict, the founder's play grades)
 exit=1

@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-advantage-intake.html
 
-build review-advantage-intake.html · md5 5817bc821746774601ec12d6fcb03273 · crawled 2026-12-14T18:14:29+0000 · viewport 400x840
+build review-advantage-intake.html · md5 ebfef7afc8e2f74ac7c71083adf8484c · crawled 2026-12-14T18:34:09+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

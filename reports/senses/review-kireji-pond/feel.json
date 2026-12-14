@@ -1,0 +1,36 @@
+{
+ "build": "./review-kireji-pond.html",
+ "taps": 2,
+ "answered": 2,
+ "median_first_ms": 60,
+ "frames": 331,
+ "p50_ms": 16.7,
+ "p95_ms": 16.8,
+ "longest_task_ms": 146,
+ "halts": [
+  "F5 BROKEN_MOTION escaped the page: ellipse at 813,583",
+  "F5 BROKEN_MOTION escaped the page: ellipse at 793,530",
+  "F5 BROKEN_MOTION escaped the page: ellipse at 845,577"
+ ],
+ "warns": [
+  "COVERED button#snd \"Tap for sound\" sits under h2#hfTitle in this state, so a tap cannot reach it",
+  "COVERED button#tNext \"Next\" sits under ol#hfGrid.hfgrid in this state, so a tap cannot reach it",
+  "COVERED button#tSkip \"Skip to the stream\" sits under ol#hfGrid.hfgrid in this state, so a tap cannot reach it",
+  "COVERED canvas#fx \"\" sits under li.hfcell in this state, so a tap cannot reach it",
+  "F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)"
+ ],
+ "rows": [
+  {
+   "control": "button#lite",
+   "label": "Mode: Day. Tap for Night.",
+   "first_ms": 60,
+   "ambient": 0.0026
+  },
+  {
+   "control": "button#hfOpen",
+   "label": "Haiku fridge: 0 of 12 collecte",
+   "first_ms": 60,
+   "ambient": 0.0029
+  }
+ ]
+}
