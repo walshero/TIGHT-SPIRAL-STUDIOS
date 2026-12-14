@@ -1,0 +1,76 @@
+name: Studio Senses - play-lane run (by hand or from a session)
+# Added 2026-12-14. Claude Duet sessions have no local browser, so the play-testing
+# agents (crawl, ears, fingers, feel, top floor, eyes, personas) went blind there.
+# This runs studio-senses/senses-run.sh in CI, where Chromium exists, against the
+# PLAY LANE (walshero/tss-playtest), and uploads each build's bundle.
+# A session fires it with the API, downloads the bundles, and seats the
+# senses-seats agent on them. Never blocks a push: it only runs when fired.
+on:
+  workflow_dispatch:
+    inputs:
+      builds:
+        description: 'Space-separated play-lane files, or "all" for studio-senses/play-lane-games.txt'
+        default: 'all'
+      clicks:
+        description: 'Crawl click budget per build'
+        default: '120'
+permissions:
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      builds: ${{ steps.mk.outputs.builds }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: mk
+        env:
+          BUILDS: ${{ inputs.builds }}
+        run: |
+          if [ "$BUILDS" = "all" ]; then
+            LIST=$(grep -v '^#' studio-senses/play-lane-games.txt | grep -E '^[A-Za-z0-9._-]+\.html$')
+          else
+            LIST=$(printf '%s\n' $BUILDS | grep -E '^[A-Za-z0-9._-]+\.html$')
+          fi
+          echo "builds=$(printf '%s\n' $LIST | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')" >> "$GITHUB_OUTPUT"
+  senses:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        build: ${{ fromJson(needs.list.outputs.builds) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: walshero/tss-playtest
+          path: play
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install the senses (headless Chromium)
+        run: |
+          pip install --quiet pillow playwright
+          python -m playwright install --with-deps chromium
+      - name: Run the senses on ${{ matrix.build }}
+        env:
+          SENSES_CLICKS: ${{ inputs.clicks }}
+          BUILD: ${{ matrix.build }}
+        run: |
+          cp "play/$BUILD" "./$BUILD"
+          set +e
+          bash studio-senses/senses-run.sh "./$BUILD" 2>&1 | tee "senses-$BUILD.log"
+          echo "exit=${PIPESTATUS[0]}" >> "senses-$BUILD.log"
+          STEM="${BUILD%.html}"
+          mkdir -p "reports/senses/$STEM"
+          cp "senses-$BUILD.log" "reports/senses/$STEM/run.log"
+          md5sum "./$BUILD" > "reports/senses/$STEM/build.md5"
+          exit 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: senses-${{ matrix.build }}
+          path: reports/senses/
+          retention-days: 14
