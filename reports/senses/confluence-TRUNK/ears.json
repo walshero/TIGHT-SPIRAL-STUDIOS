@@ -1,0 +1,10 @@
+{
+ "build": "confluence-TRUNK.html",
+ "md5": "afa97dd276ff692675d1d1862d844a71",
+ "halt": [],
+ "warn": [],
+ "facts": {
+  "note": "No audio source and no media element started in the crawl."
+ },
+ "verdict": "SILENT"
+}

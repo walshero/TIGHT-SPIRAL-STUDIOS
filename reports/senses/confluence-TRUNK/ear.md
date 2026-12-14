@@ -1,0 +1,1310 @@
+# EAR TRANSCRIPT — confluence-TRUNK.html
+
+build confluence-TRUNK.html · md5 afa97dd276ff692675d1d1862d844a71 · crawled 2026-12-14T23:22:41+0000 · viewport 400x840
+
+You cannot see the screen. You play with a screen reader and your ears.
+You get the accessibility tree (what a screen reader would read), what was announced aloud,
+and a plain description of every sound. There are no pictures in this transcript on purpose.
+
+## Cold keyboard walk from load (Tab, Tab, Tab...)
+
+Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to stop 4 of 7 -> Go to stop 5 of 7 -> Go to stop 6 of 7 -> Go to stop 7 of 7 -> Next -> Skip tour -> Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to stop 4 of 7 -> Go to stop 5 of 7 -> Go to stop 6 of 7 -> Go to stop 7 of 7 ...
+The walk CYCLES every 9 stops from a cold load: only these are reachable by keyboard before any tap.
+
+## State 0  (reached by: cold load)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- dialog "Many streams, one channel":
+  - button "Skip tour"
+  - paragraph: What Confluence is
+  - heading "Many streams, one channel" [level=2]
+  - paragraph: Course outcomes, program goals, and institutional learning outcomes feed one shared current. Confluence is where they meet and become legible together.
+  - tablist "Tour stops":
+    - tab "Go to stop 1 of 7"
+    - tab "Go to stop 2 of 7"
+    - tab "Go to stop 3 of 7"
+    - tab "Go to stop 4 of 7"
+    - tab "Go to stop 5 of 7"
+    - tab "Go to stop 6 of 7"
+    - tab "Go to stop 7 of 7"
+  - button "Back" [disabled]
+  - button "Next"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Cli
+```
+
+## State 1  (reached by: step 1: Core runs offline; one optional feature connects. Open full )
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Click any ring to explore. Click the center to enter.
+    - img "Confluence outcome architecture":
+      - button "Community ring"
+      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
+      - button "Graduation competencies ring"
+      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
+      - button "Program learning outcomes ring"
+      - text: PROGRAM PLOs5 OUTCOMES
+      - button "Course learning objectives ring"
+      - text: COURSE SLOsEN101 → ESL
+      - button "Assignment outcomes ring"
+      - text: ASSIGNMENTOUTCOMES
+      - button "Student center"
+   
+```
+
+## State 2  (reached by: step 2: Pre-release prototype. Open full note in About.)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v48 — July 2026
+    - strong: "Routing:"
+    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
+    - heading "Open Items Before Deployment" [level=3]
+    - table:
+      - rowgroup:
+        - row "Item Status Action":
+          - columnheader "Item"
+          - columnheader "Status"
+         
+```
+
+## State 3  (reached by: step 15: Calibration readout)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section About Sections visited 0 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v48 — July 2026
+    - strong: "Routing:"
+    - 
+```
+
+## State 4  (reached by: step 16: Replay the guided tour)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- dialog "Many streams, one channel":
+  - button "Skip tour"
+  - paragraph: What Confluence is
+  - heading "Many streams, one channel" [level=2]
+  - paragraph: Course outcomes, program goals, and institutional learning outcomes feed one shared current. Confluence is where they meet and become legible together.
+  - tablist "Tour stops":
+    - tab "Go to stop 1 of 7"
+    - tab "Go to stop 2 of 7"
+    - tab "Go to stop 3 of 7"
+    - tab "Go to stop 4 of 7"
+    - tab "Go to stop 5 of 7"
+    - tab "Go to stop 6 of 7"
+    - tab "Go to stop 7 of 7"
+  - button "Back" [disabled]
+  - button "Next"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section About Sections visited 0 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+ 
+```
+
+## State 5  (reached by: step 18: Scholars)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section About Sections visited 0 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v48 — July 2026
+    - strong: "Routing:"
+    - 
+```
+
+## State 6  (reached by: step 30: Rings Texture carries hierarchy, not color alone)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section About Sections visited 0 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v48 — July 2026
+    - strong: "Routing:"
+    - 
+```
+
+## State 7  (reached by: step 33: Access Accessibility is the design, not a setting)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section About Sections visited 0 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v48 — July 2026
+    - strong: "Routing:"
+    - 
+```
+
+## State 8  (reached by: step 34: Survive One file, no lock-in, portable to other colleges)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section About Sections visited 0 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v48 — July 2026
+    - strong: "Routing:"
+    - 
+```
+
+## State 9  (reached by: step 38: Replay the guided tour)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- dialog "Many streams, one channel":
+  - button "Skip tour"
+  - paragraph: What Confluence is
+  - heading "Many streams, one channel" [level=2]
+  - paragraph: Course outcomes, program goals, and institutional learning outcomes feed one shared current. Confluence is where they meet and become legible together.
+  - tablist "Tour stops":
+    - tab "Go to stop 1 of 7"
+    - tab "Go to stop 2 of 7"
+    - tab "Go to stop 3 of 7"
+    - tab "Go to stop 4 of 7"
+    - tab "Go to stop 5 of 7"
+    - tab "Go to stop 6 of 7"
+    - tab "Go to stop 7 of 7"
+  - button "Back" [disabled]
+  - button "Next"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder l
+```
+
+## State 10  (reached by: step 40: Go to stop 2 of 7)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- dialog "Tabs on top, a wheel in the corner":
+  - button "Skip tour"
+  - paragraph: Two ways to move
+  - heading "Tabs on top, a wheel in the corner" [level=2]
+  - paragraph: The main tabs run across the top of every page. Prefer one move? The wheel button, fixed bottom-left, opens every section in a circle — arrow keys walk it, Enter opens, Escape closes.
+  - tablist "Tour stops":
+    - tab "Go to stop 1 of 7"
+    - tab "Go to stop 2 of 7"
+    - tab "Go to stop 3 of 7"
+    - tab "Go to stop 4 of 7"
+    - tab "Go to stop 5 of 7"
+    - tab "Go to stop 6 of 7"
+    - tab "Go to stop 7 of 7"
+  - button "Back"
+  - button "Next"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every da
+```
+
+## State 11  (reached by: step 41: Go to stop 3 of 7)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- dialog "Choose your instrument":
+  - button "Skip tour"
+  - paragraph: Norm the way you see
+  - heading "Choose your instrument" [level=2]
+  - paragraph: Rings, petal, bead, or ripple — pick how outcome progress displays. Every lens is open from the start; calibrating in Norming unlocks a celebratory variant as a thank-you. Gold marks an ISLO, blue a program outcome.
+  - tablist "Tour stops":
+    - tab "Go to stop 1 of 7"
+    - tab "Go to stop 2 of 7"
+    - tab "Go to stop 3 of 7"
+    - tab "Go to stop 4 of 7"
+    - tab "Go to stop 5 of 7"
+    - tab "Go to stop 6 of 7"
+    - tab "Go to stop 7 of 7"
+  - button "Back"
+  - button "Next"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragra
+```
+
+## State 12  (reached by: step 42: Go to stop 4 of 7)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- dialog "Three-phase norming practice":
+  - button "Skip tour"
+  - paragraph: From scattered to agreed
+  - heading "Three-phase norming practice" [level=2]
+  - paragraph: Score an excerpt, pause to reflect on what pulled your eye, then see the confluence reveal — where readings meet and where they scatter. Practice for the felt experience of a live session.
+  - tablist "Tour stops":
+    - tab "Go to stop 1 of 7"
+    - tab "Go to stop 2 of 7"
+    - tab "Go to stop 3 of 7"
+    - tab "Go to stop 4 of 7"
+    - tab "Go to stop 5 of 7"
+    - tab "Go to stop 6 of 7"
+    - tab "Go to stop 7 of 7"
+  - button "Back"
+  - button "Next"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every d
+```
+
+## State 13  (reached by: step 43: Go to stop 5 of 7)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- dialog "The glass engine":
+  - button "Skip tour"
+  - paragraph: Watch the machinery work
+  - heading "The glass engine" [level=2]
+  - paragraph: Confluence shows its gears on purpose. Three strokes converge into one channel as the mark, and the moment you calibrate in Norming, a ring pulses to mark it. Nothing hides — the workings are part of the teaching.
+  - tablist "Tour stops":
+    - tab "Go to stop 1 of 7"
+    - tab "Go to stop 2 of 7"
+    - tab "Go to stop 3 of 7"
+    - tab "Go to stop 4 of 7"
+    - tab "Go to stop 5 of 7"
+    - tab "Go to stop 6 of 7"
+    - tab "Go to stop 7 of 7"
+  - button "Back"
+  - button "Next"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every 
+```
+
+## State 14  (reached by: step 44: Go to stop 6 of 7)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- dialog "Accessibility is the design, not a setting":
+  - button "Skip tour"
+  - paragraph: Built for how people actually see and move
+  - heading "Accessibility is the design, not a setting" [level=2]
+  - paragraph: High contrast, reduce motion, larger text, and colorblind-safe cues live behind one button, fixed bottom-right. Fully keyboard operable, with a visible focus ring on every control.
+  - tablist "Tour stops":
+    - tab "Go to stop 1 of 7"
+    - tab "Go to stop 2 of 7"
+    - tab "Go to stop 3 of 7"
+    - tab "Go to stop 4 of 7"
+    - tab "Go to stop 5 of 7"
+    - tab "Go to stop 6 of 7"
+    - tab "Go to stop 7 of 7"
+  - button "Back"
+  - button "Next"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build L
+```
+
+## State 15  (reached by: step 45: Go to stop 7 of 7)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- dialog "lumière, and a path to other colleges":
+  - button "Skip tour"
+  - paragraph: Student work, and the road outward
+  - heading "lumière, and a path to other colleges" [level=2]
+  - paragraph: Published lumière writing anchors the hub — real work, really awarded. The practice excerpts in Norming are written to our rubric for demonstration, and say so. The same hub can travel to other Massachusetts colleges through a clear licensing path.
+  - tablist "Tour stops":
+    - tab "Go to stop 1 of 7"
+    - tab "Go to stop 2 of 7"
+    - tab "Go to stop 3 of 7"
+    - tab "Go to stop 4 of 7"
+    - tab "Go to stop 5 of 7"
+    - tab "Go to stop 6 of 7"
+    - tab "Go to stop 7 of 7"
+  - button "Back"
+  - button "Start using Confluence"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel
+```
+
+## State 16  (reached by: step 49: Next)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- dialog "Tabs on top, a wheel in the corner":
+  - button "Skip tour"
+  - paragraph: Two ways to move
+  - heading "Tabs on top, a wheel in the corner" [level=2]
+  - paragraph: The main tabs run across the top of every page. Prefer one move? The wheel button, fixed bottom-left, opens every section in a circle — arrow keys walk it, Enter opens, Escape closes.
+  - tablist "Tour stops":
+    - tab "Go to stop 1 of 7"
+    - tab "Go to stop 2 of 7"
+    - tab "Go to stop 3 of 7"
+    - tab "Go to stop 4 of 7"
+    - tab "Go to stop 5 of 7"
+    - tab "Go to stop 6 of 7"
+    - tab "Go to stop 7 of 7"
+  - button "Back"
+  - button "Next"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section About Sections visited 0 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v48 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu": ☰
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator Guide"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  
+```
+
+## Steps: what you pressed, what you heard
+
+- step 0: pressed "Open navigation menu" -> state 0. Heard: no sound. Announced: nothing announced
+- step 1: pressed "Core runs offline; one optional feature connects. Open full " -> state 1. Heard: no sound. Announced: nothing announced
+- step 2: pressed "Pre-release prototype. Open full note in About." -> state 2. Heard: no sound. Announced: nothing announced
+- step 3: pressed "Overview" -> state 2. Heard: no sound. Announced: nothing announced
+- step 4: pressed "Why Assessment" -> state 2. Heard: no sound. Announced: nothing announced
+- step 5: pressed "Student View" -> state 2. Heard: no sound. Announced: nothing announced
+- step 6: pressed "Course Map" -> state 2. Heard: no sound. Announced: nothing announced
+- step 7: pressed "Program Review" -> state 2. Heard: no sound. Announced: nothing announced
+- step 8: pressed "Outcomes Irrigation" -> state 2. Heard: no sound. Announced: nothing announced
+- step 9: pressed "Assessment Guide" -> state 2. Heard: no sound. Announced: nothing announced
+- step 10: pressed "Submit Sample" -> state 2. Heard: no sound. Announced: nothing announced
+- step 11: pressed "Norming" -> state 2. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
+- step 12: pressed "Coordinator Guide" -> state 2. Heard: no sound. Announced: nothing announced
+- step 13: pressed "Faculty Directory" -> state 2. Heard: no sound. Announced: nothing announced
+- step 14: pressed "Materials" -> state 2. Heard: no sound. Announced: nothing announced
+- step 15: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 16: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 17: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 18: pressed "Scholars" -> state 5. Heard: no sound. Announced: nothing announced
+- step 19: pressed "Channel instrument. Streams converging" -> state 5. Heard: no sound. Announced: Progress instrument changed to Channel.
+- step 20: pressed "Done" -> state 3. Heard: no sound. Announced: nothing announced
+- step 21: pressed "Your confluence progress: 0 percent, Awaiting your first pro" -> state 5. Heard: no sound. Announced: nothing announced
+- step 22: pressed "Open the navigation wheel" -> state 5. Heard: no sound. Announced: nothing announced
+- step 23: pressed "Accessibility options" -> state 5. Heard: no sound. Announced: nothing announced
+- step 24: pressed "Home" -> state 5. Heard: no sound. Announced: nothing announced
+- step 25: pressed "Students" -> state 5. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
+- step 26: pressed "Submit" -> state 5. Heard: no sound. Announced: nothing announced
+- step 27: pressed "More" -> state 5. Heard: no sound. Announced: nothing announced
+- step 28: pressed "About / Scope" -> state 3. Heard: no sound. Announced: nothing announced
+- step 29: pressed "Skip to main content" -> state 3. Heard: no sound. Announced: nothing announced
+- step 30: pressed "Rings Texture carries hierarchy, not color alone" -> state 6. Heard: no sound. Announced: nothing announced
+- step 31: pressed "Skins A skin is a pedagogical stance, not decoration" -> state 6. Heard: no sound. Announced: nothing announced
+- step 32: pressed "Lens You norm in the picture you choose" -> state 6. Heard: no sound. Announced: nothing announced
+- step 33: pressed "Access Accessibility is the design, not a setting" -> state 7. Heard: no sound. Announced: Expanded: Accessibility is the design, not a setting
+- step 34: pressed "Survive One file, no lock-in, portable to other colleges" -> state 8. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Core runs offline; one optional feature connects. Open full " -> state 3. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Pre-release prototype. Open full note in About." -> state 3. Heard: no sound. Announced: nothing announced
+- step 37: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 38: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 39: pressed "Go to stop 1 of 7" -> state 9. Heard: no sound. Announced: nothing announced
+- step 40: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 41: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 42: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 43: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 44: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 45: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 46: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 47: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 48: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 49: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 50: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 51: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 52: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 53: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 54: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 55: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 56: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 57: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 58: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: “lumière is here to be the flashlight of your literary and artistic shenanigans.”
+- step 59: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 60: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 61: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 62: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 63: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 64: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 65: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 66: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 67: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 68: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 69: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 70: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 71: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 72: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 73: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 74: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 75: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 76: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 77: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 78: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 79: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 80: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 81: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 82: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 83: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 84: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 85: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 86: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 87: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
+- step 88: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 89: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 90: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 91: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 92: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 93: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 94: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 97: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 98: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 99: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 100: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 101: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
+- step 102: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 103: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 104: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 105: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 106: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 107: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 108: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 109: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 110: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 111: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 112: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 113: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 114: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 115: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 116: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 117: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 118: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 119: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+
+## Studio Ears Layer 1 verdict on this build
+VERDICT SILENT

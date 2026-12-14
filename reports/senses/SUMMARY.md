@@ -4,11 +4,10 @@
 
 | Build | Verdict | Blocking findings | By sense |
 |---|---|---|---|
-| review-confluence-v49 | HALT | 18 | eyes 14, top floor 4 |
+| confluence-TRUNK | HALT | 14 | eyes 14 |
 
 ## First blocking line per sense
 
-### review-confluence-v49
-- **top floor:** HALT T1 iphone: 4 buried text: mh-eyebrow "MassBay Community College · English Depa" under splash-overlay open
+### confluence-TRUNK
 - **eyes:** EMOJI in rendered text: "☰"
 
