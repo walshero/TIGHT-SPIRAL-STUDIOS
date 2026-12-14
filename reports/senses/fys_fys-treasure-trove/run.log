@@ -1,5 +1,5 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
 == STUDIO SENSES  ./fys_fys-treasure-trove.html
   SENSES CRAWL  fys_fys-treasure-trove.html  md5 3bc2ce261f1220bb7ebbafdc2758b3ab
     states 2 · steps 33 · audio sources 0 · page errors 0 · external requests 0
@@ -15,8 +15,17 @@ eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
   VERDICT PASS
 -- feel
   FEEL PROBE  fys_fys-treasure-trove.html
-    taps 12  answered 12  median first answer ~60 ms
-    frames 1260  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    taps 9  answered 9  median first answer ~60 ms
+    frames 920  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    WARN could not tap a: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap a: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap a: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
     == PASS
 -- top floor
   PASS ./fys_fys-treasure-trove.html

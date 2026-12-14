@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T17:08:18+0000",
+ "crawled": "2026-12-14T17:33:35+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -2124,7 +2124,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 1420,
+   "t_click": 1434,
    "box": [
     -9999,
     0,
@@ -2145,7 +2145,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 2349,
+   "t_click": 2368,
    "box": [
     12,
     367,
@@ -2166,7 +2166,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2963,
+   "t_click": 2995,
    "box": [
     12,
     367,
@@ -2187,7 +2187,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 3577,
+   "t_click": 3625,
    "box": [
     12,
     367,
@@ -2208,7 +2208,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4196,
+   "t_click": 4242,
    "box": [
     12,
     367,
@@ -2229,7 +2229,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4812,
+   "t_click": 4860,
    "box": [
     12,
     367,
@@ -2250,7 +2250,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5428,
+   "t_click": 5474,
    "box": [
     12,
     367,
@@ -2271,7 +2271,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6044,
+   "t_click": 6093,
    "box": [
     12,
     396,
@@ -2292,7 +2292,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6676,
+   "t_click": 6708,
    "box": [
     12,
     367,
@@ -2313,7 +2313,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 7645,
+   "t_click": 7675,
    "box": [
     12,
     390,
@@ -2334,7 +2334,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 8556,
+   "t_click": 8589,
    "box": [
     12,
     379,
@@ -2355,7 +2355,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9112,
+   "t_click": 9145,
    "box": [
     12,
     469,
@@ -2376,7 +2376,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9668,
+   "t_click": 9702,
    "box": [
     12,
     559,
@@ -2397,7 +2397,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10225,
+   "t_click": 10261,
    "box": [
     12,
     648,
@@ -2418,7 +2418,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10781,
+   "t_click": 10818,
    "box": [
     12,
     738,
@@ -2439,7 +2439,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 11693,
+   "t_click": 11732,
    "box": [
     12,
     679,
@@ -2460,7 +2460,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 12606,
+   "t_click": 12646,
    "box": [
     204,
     679,
@@ -2481,7 +2481,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 13518,
+   "t_click": 13559,
    "box": [
     12,
     367,
@@ -2502,7 +2502,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14072,
+   "t_click": 14116,
    "box": [
     12,
     367,
@@ -2523,7 +2523,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14627,
+   "t_click": 14671,
    "box": [
     12,
     367,
@@ -2544,7 +2544,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15183,
+   "t_click": 15227,
    "box": [
     12,
     367,
@@ -2565,7 +2565,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15736,
+   "t_click": 15783,
    "box": [
     12,
     367,
@@ -2586,7 +2586,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16292,
+   "t_click": 16338,
    "box": [
     12,
     367,
@@ -2607,7 +2607,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16846,
+   "t_click": 16894,
    "box": [
     12,
     396,
@@ -2628,7 +2628,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17402,
+   "t_click": 17450,
    "box": [
     12,
     367,
@@ -2649,7 +2649,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 18313,
+   "t_click": 18360,
    "box": [
     12,
     390,
@@ -2670,7 +2670,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 19223,
+   "t_click": 19271,
    "box": [
     12,
     379,
@@ -2691,7 +2691,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19778,
+   "t_click": 19825,
    "box": [
     12,
     469,
@@ -2712,7 +2712,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20336,
+   "t_click": 20381,
    "box": [
     12,
     559,
@@ -2733,7 +2733,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20893,
+   "t_click": 20937,
    "box": [
     12,
     648,
@@ -2754,7 +2754,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21448,
+   "t_click": 21496,
    "box": [
     12,
     738,
@@ -2775,7 +2775,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 22358,
+   "t_click": 22409,
    "box": [
     12,
     679,
@@ -2796,7 +2796,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 23268,
+   "t_click": 23321,
    "box": [
     204,
     679,
@@ -2817,7 +2817,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 24179,
+   "t_click": 24233,
    "box": [
     12,
     367,
@@ -2838,7 +2838,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 24742,
+   "t_click": 24798,
    "box": [
     12,
     367,
@@ -2859,7 +2859,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25297,
+   "t_click": 25353,
    "box": [
     12,
     367,
@@ -2880,7 +2880,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25852,
+   "t_click": 25907,
    "box": [
     12,
     367,
@@ -2901,7 +2901,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26406,
+   "t_click": 26462,
    "box": [
     12,
     367,
@@ -2922,7 +2922,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26962,
+   "t_click": 27017,
    "box": [
     12,
     367,
@@ -2943,7 +2943,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27517,
+   "t_click": 27573,
    "box": [
     12,
     396,
@@ -2964,7 +2964,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28072,
+   "t_click": 28129,
    "box": [
     12,
     367,
@@ -2985,7 +2985,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 28981,
+   "t_click": 29039,
    "box": [
     12,
     390,
@@ -3006,7 +3006,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 29892,
+   "t_click": 29952,
    "box": [
     12,
     379,
@@ -3027,7 +3027,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 30449,
+   "t_click": 30508,
    "box": [
     12,
     469,
@@ -3048,7 +3048,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31006,
+   "t_click": 31065,
    "box": [
     12,
     559,
@@ -3069,7 +3069,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31561,
+   "t_click": 31620,
    "box": [
     12,
     648,
@@ -3090,7 +3090,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 32118,
+   "t_click": 32179,
    "box": [
     12,
     738,
@@ -3111,7 +3111,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 33028,
+   "t_click": 33090,
    "box": [
     12,
     679,
@@ -3132,7 +3132,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 33939,
+   "t_click": 34001,
    "box": [
     204,
     679,
@@ -3153,7 +3153,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 34850,
+   "t_click": 34912,
    "box": [
     12,
     367,
@@ -3174,7 +3174,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35405,
+   "t_click": 35468,
    "box": [
     12,
     367,
@@ -3195,7 +3195,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35962,
+   "t_click": 36034,
    "box": [
     12,
     367,
@@ -3216,7 +3216,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36517,
+   "t_click": 36593,
    "box": [
     12,
     367,
@@ -3237,7 +3237,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37069,
+   "t_click": 37149,
    "box": [
     12,
     367,
@@ -3258,7 +3258,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37625,
+   "t_click": 37704,
    "box": [
     12,
     367,
@@ -3279,7 +3279,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38180,
+   "t_click": 38259,
    "box": [
     12,
     396,
@@ -3300,7 +3300,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38736,
+   "t_click": 38815,
    "box": [
     12,
     367,
@@ -3321,7 +3321,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 39645,
+   "t_click": 39724,
    "box": [
     12,
     390,
@@ -3342,7 +3342,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 40556,
+   "t_click": 40636,
    "box": [
     12,
     379,
@@ -3363,1270 +3363,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41112,
+   "t_click": 41191,
    "box": [
     12,
     469,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 60,
-   "label": "NOTICE TABLE 3 Four-top, working dinner",
-   "from": 2,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 41667,
-   "box": [
-    12,
-    559,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 61,
-   "label": "NOTICE TABLE 4 The family \u2014 two children, two and four",
-   "from": 3,
-   "to": 4,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 42223,
-   "box": [
-    12,
-    648,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 62,
-   "label": "NOTICE TABLE 5 The corner table",
-   "from": 4,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 42779,
-   "box": [
-    12,
-    738,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 63,
-   "label": "Back a beat",
-   "from": 5,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 43691,
-   "box": [
-    12,
-    679,
-    184,
-    48
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 64,
-   "label": "Start over",
-   "from": 0,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 44602,
-   "box": [
-    204,
-    679,
-    184,
-    48
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 65,
-   "label": "SERVE Run the corner plate before it dies under the lamp",
-   "from": 0,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 45511,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 66,
-   "label": "SERVE Go to the wall table and give them a real number",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 46066,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 67,
-   "label": "SERVE Take the round to the bar yourself, right now",
-   "from": 2,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 46623,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 68,
-   "label": "SERVE Get the bottle from the cellar so the bartender stays ",
-   "from": 3,
-   "to": 4,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 47181,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 69,
-   "label": "SERVE Drop the check on the four-top before they have to ask",
-   "from": 4,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 47735,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 70,
-   "label": "SERVE Get to table four",
-   "from": 5,
-   "to": 6,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 48290,
-   "box": [
-    12,
-    367,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 71,
-   "label": "SERVE Cover the door yourself and seat them",
-   "from": 6,
-   "to": 7,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 48845,
-   "box": [
-    12,
-    396,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 72,
-   "label": "SERVE Stop at the window table and learn who they are",
-   "from": 7,
-   "to": 8,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 49399,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 73,
-   "label": "AGAIN Work the same Friday differently",
-   "from": 8,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 50309,
-   "box": [
-    12,
-    390,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 74,
-   "label": "NOTICE TABLE 1 Two-top by the window",
-   "from": 0,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 51220,
-   "box": [
-    12,
-    379,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 75,
-   "label": "NOTICE TABLE 2 The wall table",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 51776,
-   "box": [
-    12,
-    469,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 76,
-   "label": "NOTICE TABLE 3 Four-top, working dinner",
-   "from": 2,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 52331,
-   "box": [
-    12,
-    559,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 77,
-   "label": "NOTICE TABLE 4 The family \u2014 two children, two and four",
-   "from": 3,
-   "to": 4,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 52886,
-   "box": [
-    12,
-    648,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 78,
-   "label": "NOTICE TABLE 5 The corner table",
-   "from": 4,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 53440,
-   "box": [
-    12,
-    738,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 79,
-   "label": "Back a beat",
-   "from": 5,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 54351,
-   "box": [
-    12,
-    679,
-    184,
-    48
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 80,
-   "label": "Start over",
-   "from": 0,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 55263,
-   "box": [
-    204,
-    679,
-    184,
-    48
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 81,
-   "label": "SERVE Run the corner plate before it dies under the lamp",
-   "from": 0,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 56174,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 82,
-   "label": "SERVE Go to the wall table and give them a real number",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 56728,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 83,
-   "label": "SERVE Take the round to the bar yourself, right now",
-   "from": 2,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 57284,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 84,
-   "label": "SERVE Get the bottle from the cellar so the bartender stays ",
-   "from": 3,
-   "to": 4,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 57839,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 85,
-   "label": "SERVE Drop the check on the four-top before they have to ask",
-   "from": 4,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 58395,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 86,
-   "label": "SERVE Get to table four",
-   "from": 5,
-   "to": 6,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 58951,
-   "box": [
-    12,
-    367,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 87,
-   "label": "SERVE Cover the door yourself and seat them",
-   "from": 6,
-   "to": 7,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 59505,
-   "box": [
-    12,
-    396,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 88,
-   "label": "SERVE Stop at the window table and learn who they are",
-   "from": 7,
-   "to": 8,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 60060,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 89,
-   "label": "AGAIN Work the same Friday differently",
-   "from": 8,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 60969,
-   "box": [
-    12,
-    390,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 90,
-   "label": "NOTICE TABLE 1 Two-top by the window",
-   "from": 0,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 61878,
-   "box": [
-    12,
-    379,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 91,
-   "label": "NOTICE TABLE 2 The wall table",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 62433,
-   "box": [
-    12,
-    469,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 92,
-   "label": "NOTICE TABLE 3 Four-top, working dinner",
-   "from": 2,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 62988,
-   "box": [
-    12,
-    559,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 93,
-   "label": "NOTICE TABLE 4 The family \u2014 two children, two and four",
-   "from": 3,
-   "to": 4,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 63544,
-   "box": [
-    12,
-    648,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 94,
-   "label": "NOTICE TABLE 5 The corner table",
-   "from": 4,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 64100,
-   "box": [
-    12,
-    738,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 95,
-   "label": "Back a beat",
-   "from": 5,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 65011,
-   "box": [
-    12,
-    679,
-    184,
-    48
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 96,
-   "label": "Start over",
-   "from": 0,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 65924,
-   "box": [
-    204,
-    679,
-    184,
-    48
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 97,
-   "label": "SERVE Run the corner plate before it dies under the lamp",
-   "from": 0,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 66834,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 98,
-   "label": "SERVE Go to the wall table and give them a real number",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 67388,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 99,
-   "label": "SERVE Take the round to the bar yourself, right now",
-   "from": 2,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 67943,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 100,
-   "label": "SERVE Get the bottle from the cellar so the bartender stays ",
-   "from": 3,
-   "to": 4,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 68498,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 101,
-   "label": "SERVE Drop the check on the four-top before they have to ask",
-   "from": 4,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 69052,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 102,
-   "label": "SERVE Get to table four",
-   "from": 5,
-   "to": 6,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 69607,
-   "box": [
-    12,
-    367,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 103,
-   "label": "SERVE Cover the door yourself and seat them",
-   "from": 6,
-   "to": 7,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 70162,
-   "box": [
-    12,
-    396,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 104,
-   "label": "SERVE Stop at the window table and learn who they are",
-   "from": 7,
-   "to": 8,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 70717,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 105,
-   "label": "AGAIN Work the same Friday differently",
-   "from": 8,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 71627,
-   "box": [
-    12,
-    390,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 106,
-   "label": "NOTICE TABLE 1 Two-top by the window",
-   "from": 0,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 72537,
-   "box": [
-    12,
-    379,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 107,
-   "label": "NOTICE TABLE 2 The wall table",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 73091,
-   "box": [
-    12,
-    469,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 108,
-   "label": "NOTICE TABLE 3 Four-top, working dinner",
-   "from": 2,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 73645,
-   "box": [
-    12,
-    559,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 109,
-   "label": "NOTICE TABLE 4 The family \u2014 two children, two and four",
-   "from": 3,
-   "to": 4,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 74200,
-   "box": [
-    12,
-    648,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 110,
-   "label": "NOTICE TABLE 5 The corner table",
-   "from": 4,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 74755,
-   "box": [
-    12,
-    738,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 111,
-   "label": "Back a beat",
-   "from": 5,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 75664,
-   "box": [
-    12,
-    679,
-    184,
-    48
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 112,
-   "label": "Start over",
-   "from": 0,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 76575,
-   "box": [
-    204,
-    679,
-    184,
-    48
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 113,
-   "label": "SERVE Run the corner plate before it dies under the lamp",
-   "from": 0,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 77486,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 114,
-   "label": "SERVE Go to the wall table and give them a real number",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 78040,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 115,
-   "label": "SERVE Take the round to the bar yourself, right now",
-   "from": 2,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 78595,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 116,
-   "label": "SERVE Get the bottle from the cellar so the bartender stays ",
-   "from": 3,
-   "to": 4,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 79152,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 117,
-   "label": "SERVE Drop the check on the four-top before they have to ask",
-   "from": 4,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 79706,
-   "box": [
-    12,
-    367,
-    376,
-    105
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 118,
-   "label": "SERVE Get to table four",
-   "from": 5,
-   "to": 6,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 80264,
-   "box": [
-    12,
-    367,
-    376,
-    81
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 119,
-   "label": "SERVE Cover the door yourself and seat them",
-   "from": 6,
-   "to": 7,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 80819,
-   "box": [
-    12,
-    396,
     376,
     81
    ],
@@ -4840,7 +3580,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1421.9000000000087,
+  "first_gesture_ms": 1436.300000000003,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

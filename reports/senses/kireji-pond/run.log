@@ -1,25 +1,25 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 36/36 canaries graded correctly.
 == STUDIO SENSES  ./kireji-pond.html
   SENSES CRAWL  kireji-pond.html  md5 bc69c9d691cc9d3387fd1abdb4fb4a7f
-    states 8 · steps 120 · audio sources 47 · page errors 0 · external requests 0
+    states 8 · steps 60 · audio sources 31 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/kireji-pond/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
   STUDIO EARS · LAYER 1  kireji-pond.html  md5 bc69c9d691cc9d3387fd1abdb4fb4a7f
   VERDICT  PASS
     WARN  E5 SIGHT ALONE  6 of 7 state changes carry no sound, vibration or announcement: step 0 "Mode: Day. Tap for Night."; step 1 "Mode: Night. Tap for Sharp, "; step 2 "Mode: Sharp, high contrast. "; step 3 "Haiku fridge: 0 of 12 collec"; step 8 "Mode: Day. Tap for Night."; step 9 "Haiku fridge: 0 of 12 collec". [CITED] XAG 103.
-    fact  mute: {'found': True, 'control': 'Sound on', 'before_dbfs': -30.7, 'after_press_dbfs': -76.9, 'label_after': 'Sound off', 'after_second_press_dbfs': -35.9}
+    fact  mute: {'found': True, 'control': 'Sound on', 'before_dbfs': -34.5, 'after_press_dbfs': -80.6, 'label_after': 'Sound off', 'after_second_press_dbfs': -34}
     fact  channels: {'state_changes': 7, 'with_sound': 0, 'with_vibration': 0, 'with_announcement': 1, 'sight_only': 6}
-    fact  level: {'peak_linear': 0.1202, 'rms_max_dbfs': -29.2}
+    fact  level: {'peak_linear': 0.1106, 'rms_max_dbfs': -29.0}
 -- fingers play
-  STUDIO FINGERS · PLAY  kireji-pond.html  md5 bc69c9d691cc9d3387fd1abdb4fb4a7f  (120 taps, 8 states)
+  STUDIO FINGERS · PLAY  kireji-pond.html  md5 bc69c9d691cc9d3387fd1abdb4fb4a7f  (60 taps, 8 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  kireji-pond.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 308  p50 16.7 ms  p95 16.7 ms  longest task 108 ms
+    frames 307  p50 16.7 ms  p95 16.7 ms  longest task 112 ms
     HALT F5 BROKEN_MOTION escaped the page: ellipse at 813,583
     HALT F5 BROKEN_MOTION escaped the page: ellipse at 793,530
     HALT F5 BROKEN_MOTION escaped the page: ellipse at 845,577
@@ -43,6 +43,6 @@ eyes-selftest:   SELF-TEST PASSED — 34/34 canaries graded correctly.
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  kireji-pond.html  md5 bc69c9d691cc9d3387fd1abdb4fb4a7f
-    sighted.md 184 lines · ear.md 179 lines · fingers-states.json: 0 under-floor targets across 8 states
+    sighted.md 124 lines · ear.md 118 lines · fingers-states.json: 0 under-floor targets across 8 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/kireji-pond; they predict, the founder's play grades)
 exit=1
