@@ -161,11 +161,28 @@ _CLIP_BODY = r"""
     }
     return seenHidden && m.m33 < 0;
   };
+  // A box only clips what it CONTAINS in the layout sense. A position:fixed link
+  // escapes every overflow box above it unless one of them is its containing block
+  // (a transform, filter, perspective, will-change or paint containment); an
+  // absolute one escapes static boxes between it and its positioned ancestor.
+  // Found 2026-12-14: the Cliche cabinet pill, pinned fixed at the bottom left of a
+  // phone screen and plainly readable, read as "cut off by 468px" by the stage box.
+  const makesFixedCB = (cs) => (cs.transform && cs.transform !== 'none') ||
+    (cs.filter && cs.filter !== 'none') || (cs.perspective && cs.perspective !== 'none') ||
+    /paint|layout|strict|content/.test(cs.contain || '') ||
+    /transform|perspective|filter/.test(cs.willChange || '');
   const clipBoxOf = (el) => {
+    let mode = getComputedStyle(el).position;
     let p = el.parentElement;
     while (p) {
       const cs = getComputedStyle(p);
-      if (cs.overflowX !== 'visible' || cs.overflowY !== 'visible') return { el: p, cs };
+      const isCB = mode === 'fixed' ? makesFixedCB(cs)
+                 : mode === 'absolute' ? (makesFixedCB(cs) || cs.position !== 'static')
+                 : true;
+      if (isCB) {
+        if (cs.overflowX !== 'visible' || cs.overflowY !== 'visible') return { el: p, cs };
+        mode = cs.position;
+      }
       p = p.parentElement;
     }
     return null;

@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="tsp:surface" content="fixture">
+<title>Canary t22: pinned link trapped by a transformed stage</title>
+<!-- Twin of p18. Here the stage carries a transform, which makes it the fixed
+     link's containing block, so "bottom:12px" lands inside a 60px box that hides
+     most of the words. The clip floor must still HALT this one. -->
+<style>
+body{margin:0;background:#14110e;color:#f2ede3;font:16px/1.5 Georgia,serif}
+main{padding:24px}
+h1{font-size:26px;margin:0 0 12px}
+.stage{position:relative;width:240px;height:60px;overflow:hidden;background:#221d18;border:1px solid #6b645a;transform:translateZ(0)}
+.stage a{position:fixed;left:12px;top:40px;display:block;width:200px;
+  padding:4px 14px;background:#1b1815;color:#e9e2d4;text-decoration:none}
+</style></head><body><main>
+<h1>The stage keeps its canvas inside the frame.</h1>
+<p>Here the way back is trapped inside it.</p>
+<div class="stage"><a href="#">Back to the cabinet, where every other game in the set is waiting for you</a></div>
+</main></body></html>

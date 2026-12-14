@@ -93,7 +93,7 @@
   "file": "p05-grouped-selector.html",
   "expect": "PASS",
   "code": null,
-  "why": "BUG 4: '.a,.b{background}' \u2014 neither key was findable, so both fell through to page."
+  "why": "BUG 4: '.a,.b{background}' — neither key was findable, so both fell through to page."
  },
  {
   "file": "p06-second-style-block.html",
@@ -129,7 +129,7 @@
   "file": "p09-legit-clips.html",
   "expect": "PASS",
   "code": null,
-  "why": "FALSE-POSITIVE TRAP for floor 11: a scroll window, a closed disclosure, sr-only text, an ellipsis label, a parked skip link, a closed <details> and an SVG label. Seven boxes that clip on purpose \u2014 the last three were live false positives on the first corpus sweep. HALTing any of them is how a gate gets routed around. A hard single-line slice with no ellipsis is deliberately NOT in here: by this floor's own rule that is a defect, and enjambment-skins.html is the corpus surface that carries one."
+  "why": "FALSE-POSITIVE TRAP for floor 11: a scroll window, a closed disclosure, sr-only text, an ellipsis label, a parked skip link, a closed <details> and an SVG label. Seven boxes that clip on purpose — the last three were live false positives on the first corpus sweep. HALTing any of them is how a gate gets routed around. A hard single-line slice with no ellipsis is deliberately NOT in here: by this floor's own rule that is a defect, and enjambment-skins.html is the corpus surface that carries one."
  },
  {
   "file": "p10-text-on-gradient.html",
@@ -226,5 +226,17 @@
   "expect": "HALT",
   "code": "CONTRAST",
   "why": "Twin of p17 with a 1px outline: not a halo, so red on dark green must still HALT."
+ },
+ {
+  "file": "p18-pinned-link-in-stage.html",
+  "expect": "PASS",
+  "code": null,
+  "why": "A position:fixed link escapes an overflow box that is not its containing block (Cliche cabinet pill, 2026-12-14)."
+ },
+ {
+  "file": "t22-pinned-link-in-transformed-stage.html",
+  "expect": "HALT",
+  "code": "CLIPPED_TEXT",
+  "why": "Twin of p18: a transform makes the stage the fixed link's containing block, so the clip is real and must HALT."
  }
 ]
