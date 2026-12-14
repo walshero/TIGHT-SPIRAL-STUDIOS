@@ -325,6 +325,26 @@ _ESCAPE_BODY = r"""
     if (shut) continue;
     let box = el.parentElement, bcs = null;
     while (box && box !== document.body) { bcs = framed(box); if (bcs) break; box = box.parentElement; }
+    // 2026-12-14: a position:fixed element has left every box above it that is not
+    // its containing block. Its own frame (if it paints one) or the screen is where
+    // its words live. The Cliche cabinet pill, pinned to the corner of a phone
+    // screen, read as "leaving" the game stage by 452px.
+    const fixedCB = (q) => { const c = getComputedStyle(q);
+      return (c.transform && c.transform !== 'none') || (c.filter && c.filter !== 'none') ||
+        (c.perspective && c.perspective !== 'none') || /paint|layout|strict|content/.test(c.contain || '') ||
+        /transform|perspective|filter/.test(c.willChange || ''); };
+    for (let q = el; q && q !== box && q !== document.body; q = q.parentElement) {
+      if (getComputedStyle(q).position !== 'fixed') continue;
+      let trapped = false;
+      for (let a = q.parentElement; a && a !== document.body; a = a.parentElement) {
+        if (fixedCB(a)) { trapped = true; break; }
+        if (a === box) break;
+      }
+      if (trapped) break;
+      const own = q !== el ? framed(q) : null;
+      if (own) { box = q; bcs = own; } else { box = document.body; }
+      break;
+    }
     if (!box || box === document.body) {
       if (tr.right > innerWidth + 2) {
         out.push({ text: t.slice(0,40), sel: el.tagName.toLowerCase(), by: Math.round(tr.right - innerWidth),
