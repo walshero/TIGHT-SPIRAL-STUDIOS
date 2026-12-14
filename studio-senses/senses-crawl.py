@@ -190,8 +190,20 @@ def mute_oneshot(page, ctl, action):
     page.mouse.click(cx, cy); page.wait_for_timeout(150)
     page.mouse.click(ax, ay); r['after_press_dbfs'] = level(page, 450)
     page.mouse.click(cx, cy); page.wait_for_timeout(150)
+    # 2026-12-14. An action can be used up by the test itself (Loteria's "Next clue" stops
+    # after four clues). A silent third press on a spent action proves nothing about the
+    # mute, so record it and let ears call the restore untested instead of failed.
+    r['action_spent'] = bool(page.evaluate(SPENT_JS, [ax, ay]))
     page.mouse.click(ax, ay); r['after_second_press_dbfs'] = level(page, 450)
     return r
+
+
+SPENT_JS = """([x, y]) => {
+  const el = document.elementFromPoint(x, y);
+  const b = el && el.closest('button,[role=button],input,a');
+  if (!b) return true;
+  return !!(b.disabled || b.getAttribute('aria-disabled') === 'true' || b.hidden);
+}"""
 
 
 def crawl(build, out, clicks):

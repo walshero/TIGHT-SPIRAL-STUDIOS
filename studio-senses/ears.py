@@ -100,7 +100,10 @@ def judge(m):
         if not ok_off:
             out['halt'].append(f"E2 MUTE WORKS  pressing \"{mt['control']}\" left the speaker at {off} dBFS "
                                f"(floor {MUTE_FLOOR_DBFS}). [CITED] WCAG 2.2 SC 1.4.2.")
-        if not ok_back:
+        if not ok_back and mt.get('action_spent'):
+            out['warn'].append(f"E2 MUTE RESTORE UNTESTED  \"{mt.get('action')}\" was used up before the "
+                               "last press, so turning sound back on could not be heard.")
+        elif not ok_back:
             out['warn'].append(f"E2 MUTE RESTORE  second press gave {back} dBFS against {before} before muting.")
 
     # E3
@@ -177,6 +180,10 @@ def self_test():
     c = copy.deepcopy(base); c['mute_test'] = {"found": False}
     c['mute_test_oneshot'] = {"found": True, "control": "Sound on", "before_dbfs": -26, "after_press_dbfs": -120, "after_second_press_dbfs": -26}
     cases.append(("a one-shot muted beside its action PASSES", c, 'PASS', None))
+    c2 = copy.deepcopy(c); c2['mute_test_oneshot'].update(after_second_press_dbfs=-180, action_spent=True, action="Next clue")
+    cases.append(("a restore over a used-up action is untested, not failed", c2, 'PASS', 'E2 MUTE RESTORE UNTESTED'))
+    c2 = copy.deepcopy(c); c2['mute_test_oneshot'].update(after_second_press_dbfs=-180, action_spent=False)
+    cases.append(("a restore that stays silent on a live action WARNs", c2, 'PASS', 'E2 MUTE RESTORE '))
     c = copy.deepcopy(c); c['mute_test_oneshot']['after_press_dbfs'] = -30
     cases.append(("a one-shot whose mute does not mute HALTs", c, 'HALT', 'E2'))
     c = copy.deepcopy(c); c['mute_test'] = {"found": True, "control": "Sound on", "before_dbfs": -180, "after_press_dbfs": -180, "after_second_press_dbfs": -180}
