@@ -397,3 +397,11 @@ artifact was blind the whole time.
 **Not a belt tick, on purpose.** The belt reads files in a tree and cannot see a tool
 call. Not every lesson becomes a tick; some failures live outside what the belt can look
 at, and pretending otherwise produces gates that grade the wrong thing.
+
+## NO RENDER, NO LINK: the cloud-browser look - founder yes, standing (2026-12-13)
+When a session cannot run Studio Eyes (no local Chromium, as in Claude Duet threads), the
+build still gets looked at before the link goes out: push to `review/` on the play lane,
+open it in the cloud browser at 500x900 and 1280x800, fix the first screen, then promote.
+Steps: `.claude/skills/tsp-game-build/SKILL.md` step 4b. Why: Rewilder v1.22 and v1.23 and
+three Xenos builds (Dec 13) reached Matt with nobody having seen them; the Triangulate
+start card was clipped with Start hidden on a phone.

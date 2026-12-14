@@ -70,6 +70,22 @@ voice, entry paint, touch, contrast sweep, intent, top floor) and then
 Paste the HALT lines to Matt as they are. Do not argue with the measured number; fix the
 build or put it in Lab.
 
+## 4b. When the gates cannot open a browser: look in the cloud browser
+
+Studio Eyes, Studio Fingers and the belt's render ticks need a local Chromium. Some
+sessions (Claude Duet threads) have none, and the gates then go BLIND. BLIND is not green.
+Before any link goes to Matt, do the look by hand (founder yes, 2026-12-13):
+
+1. Push the build to `review/<file>.html` on the play lane, not the real filename.
+2. Open https://walshero.github.io/tss-playtest/review/<file>.html in the session's cloud
+   browser at 500x900 and again at 1280x800. Add `?v=<n>` to dodge the cache.
+3. Score the first screen against studio-eyes-uncanny-audit (splash floor 9/10): art or
+   board first, one large start control above the fold, no opening wall, nothing clipped,
+   no empty top, no outside hosts.
+4. Fix and repeat until it passes. Then copy to the real filename and push.
+5. Send Matt the live URL with the two screenshots, and say what was not checked
+   (390px width, 3x density, measured contrast and touch sizes).
+
 ## 5. Push, then prove it arrived
 
 - `./safe-push.sh <file> "<message>"` where git push works. Through a connector, pass
