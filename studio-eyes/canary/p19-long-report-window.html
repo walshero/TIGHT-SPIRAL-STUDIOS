@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="tsp:surface" content="fixture">
+<title>Canary p19: a long report in its own scroll window</title>
+<!-- FALSE-POSITIVE TRAP for the escape floor (2026-12-14). AI-Resilient Assignment
+     and Close the Loop assemble a long report into a bordered <pre> with a max height
+     and overflow:auto. The words are held by that window and reached by scrolling;
+     they do not leave the section around it. -->
+<style>
+body{margin:0;background:#f6f1e7;color:#1d1a16;font:16px/1.5 Georgia,serif}
+.stage{padding:32px 24px;border-bottom:2px solid #1d1a16}
+h1{font-size:26px;margin:0 0 12px}
+#report{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 ui-monospace,Menlo,monospace;color:#1d1a16;
+  background:#ece4d4;border:1.5px solid #8a7f6c;border-radius:4px;padding:18px 20px;max-height:220px;overflow:auto}
+</style></head><body>
+<div class="stage"><h1>Your assembled report</h1>
+<pre id="report" tabindex="0" aria-label="Assembled report">Line 1: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 2: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 3: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 4: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 5: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 6: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 7: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 8: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 9: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 10: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 11: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 12: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 13: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 14: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 15: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 16: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 17: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 18: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 19: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 20: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 21: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 22: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 23: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 24: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 25: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 26: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 27: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 28: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 29: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 30: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 31: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 32: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 33: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 34: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 35: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 36: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 37: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 38: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 39: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 40: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 41: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 42: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 43: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 44: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 45: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 46: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 47: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 48: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 49: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 50: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 51: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 52: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 53: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 54: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 55: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 56: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 57: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 58: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 59: the assembled report keeps going, one finding per line, for the reader to scroll.
+Line 60: the assembled report keeps going, one finding per line, for the reader to scroll.</pre>
+</div></body></html>

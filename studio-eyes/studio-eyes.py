@@ -311,7 +311,7 @@ _ESCAPE_BODY = r"""
     if (r.bottom <= 0 || r.right <= 0) continue;
     // a hard-edged inline run can be taller than its glyphs; measure the text itself
     const range = document.createRange(); range.selectNodeContents(el);
-    const tr = range.getBoundingClientRect();
+    let tr = range.getBoundingClientRect();
     if (tr.width < 1) continue;
     if (cs.textOverflow && cs.textOverflow !== 'clip') continue;
     // 2026-11-09: text inside a closed clipping box (a drawer at max-height:0, a 1px
@@ -344,6 +344,19 @@ _ESCAPE_BODY = r"""
       const own = q !== el ? framed(q) : null;
       if (own) { box = q; bcs = own; } else { box = document.body; }
       break;
+    }
+    // 2026-12-14: words inside a scroll window or clip box between the text and its
+    // frame are held by that window; only the part the window shows can escape.
+    // A long assembled report in a scrolling <pre> read as "leaving the page by 788px".
+    {
+      let L = tr.left, R = tr.right, T = tr.top, B = tr.bottom;
+      for (let q = el; q && q !== box && q !== document.body; q = q.parentElement) {
+        const qs = getComputedStyle(q), qr = q.getBoundingClientRect();
+        if (qs.overflowX !== 'visible') { L = Math.max(L, qr.left); R = Math.min(R, qr.right); }
+        if (qs.overflowY !== 'visible') { T = Math.max(T, qr.top); B = Math.min(B, qr.bottom); }
+      }
+      if (R - L < 1 || B - T < 1) continue;
+      tr = { left: L, right: R, top: T, bottom: B, width: R - L, height: B - T };
     }
     if (!box || box === document.body) {
       if (tr.right > innerWidth + 2) {

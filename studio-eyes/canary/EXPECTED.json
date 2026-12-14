@@ -238,5 +238,11 @@
   "expect": "HALT",
   "code": "CLIPPED_TEXT",
   "why": "Twin of p18: a transform makes the stage the fixed link's containing block, so the clip is real and must HALT."
+ },
+ {
+  "file": "p19-long-report-window.html",
+  "expect": "PASS",
+  "code": null,
+  "why": "A long report in its own scroll window does not escape the section around it (AI-Resilient Assignment, 2026-12-14)."
  }
 ]
