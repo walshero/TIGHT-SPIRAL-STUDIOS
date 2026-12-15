@@ -1501,9 +1501,10 @@ def main():
         else:
             bad += 1
             print(f"     HALT — {len(halts)} defect(s):")
-            for h in halts[:14]:
+            _cap = len(halts) if os.environ.get('EYES_ALL') else 14
+            for h in halts[:_cap]:
                 print(f"       {h}")
-            if len(halts) > 14:
+            if len(halts) > _cap:
                 print(f"       ... +{len(halts)-14} more")
         mine = [a for a in dict.fromkeys(ADVISORIES)]
         ADVISORIES.clear()

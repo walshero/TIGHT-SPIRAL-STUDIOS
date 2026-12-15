@@ -16,6 +16,8 @@ on:
         default: '120'
 permissions:
   contents: read
+env:
+  EYES_ALL: '1'
 jobs:
   list:
     runs-on: ubuntu-latest
