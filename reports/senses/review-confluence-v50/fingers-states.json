@@ -1,5 +1,5 @@
 {
- "stamp": "build review-confluence-v50.html \u00b7 md5 5f8d82a6e7f069b73e8085f094053629 \u00b7 crawled 2026-12-15T22:32:33+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-confluence-v50.html \u00b7 md5 43e880afe1a73278a958a159e7e00e99 \u00b7 crawled 2026-12-15T22:41:07+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -155,9 +155,17 @@
   },
   {
    "state": 5,
-   "controls_in_view": 24,
+   "controls_in_view": 28,
    "under_tap_floor": [],
    "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
     [
      "Core runs offline; one optiona",
      85
@@ -182,9 +190,17 @@
   },
   {
    "state": 6,
-   "controls_in_view": 22,
+   "controls_in_view": 28,
    "under_tap_floor": [],
    "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -22
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
     [
      "Core runs offline; one optiona",
      85
@@ -209,12 +225,16 @@
   },
   {
    "state": 7,
-   "controls_in_view": 19,
+   "controls_in_view": 28,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Skip tour",
-     224
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
     ],
     [
      "Core runs offline; one optiona",
@@ -240,18 +260,16 @@
   },
   {
    "state": 8,
-   "controls_in_view": 22,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
+   "controls_in_view": 28,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Skip tour",
-     224
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
     ],
     [
      "Core runs offline; one optiona",
@@ -277,7 +295,42 @@
   },
   {
    "state": 9,
-   "controls_in_view": 15,
+   "controls_in_view": 28,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 22,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -303,8 +356,43 @@
    ]
   },
   {
-   "state": 10,
-   "controls_in_view": 18,
+   "state": 11,
+   "controls_in_view": 28,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 25,
    "under_tap_floor": [
     [
      "Practice progress 1 on Channel",
@@ -336,73 +424,13 @@
    ]
   },
   {
-   "state": 11,
-   "controls_in_view": 18,
-   "under_tap_floor": [
-    [
-     "Try a different excerpt",
-     174,
-     21
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 12,
-   "controls_in_view": 18,
-   "under_tap_floor": [
-    [
-     "Try a different excerpt",
-     174,
-     21
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
    "state": 13,
-   "controls_in_view": 17,
+   "controls_in_view": 26,
    "under_tap_floor": [
     [
-     "assessment",
-     13,
-     13
-    ],
-    [
-     "portfolio",
-     13,
-     13
-    ],
-    [
-     "public",
-     13,
-     13
+     "lumierelitmag.com \u2197",
+     190,
+     22
     ]
    ],
    "above_thumb_arc": [
@@ -419,39 +447,50 @@
      74
     ],
     [
-     "assessment",
-     19
+     "Community ring",
+     -240
     ],
     [
-     "portfolio",
-     146
+     "Graduation competencies ring",
+     -213
     ],
     [
-     "public",
-     272
+     "Program learning outcomes ring",
+     -185
+    ],
+    [
+     "Course learning objectives rin",
+     -157
     ]
    ]
   },
   {
    "state": 14,
-   "controls_in_view": 31,
-   "under_tap_floor": [
+   "controls_in_view": 21,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
     [
-     "assessment",
-     13,
-     13
+     "Core runs offline; one optiona",
+     85
     ],
     [
-     "portfolio",
-     13,
-     13
+     "Pre-release prototype. Open fu",
+     136
     ],
     [
-     "public",
-     13,
-     13
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Collapse the Overview ring to ",
+     23
     ]
-   ],
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 35,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Core runs offline; one optiona",
@@ -478,67 +517,13 @@
      290
     ],
     [
-     "assessment",
-     19
-    ],
-    [
-     "portfolio",
-     146
-    ],
-    [
-     "public",
-     272
-    ]
-   ]
-  },
-  {
-   "state": 15,
-   "controls_in_view": 15,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
+     "Collapse the Overview ring to ",
+     23
     ]
    ]
   },
   {
    "state": 16,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 17,
    "controls_in_view": 15,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -565,7 +550,7 @@
    ]
   },
   {
-   "state": 18,
+   "state": 17,
    "controls_in_view": 14,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -584,8 +569,35 @@
    ]
   },
   {
+   "state": 18,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
    "state": 19,
-   "controls_in_view": 14,
+   "controls_in_view": 18,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -604,9 +616,17 @@
   },
   {
    "state": 20,
-   "controls_in_view": 14,
+   "controls_in_view": 24,
    "under_tap_floor": [],
    "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
     [
      "Core runs offline; one optiona",
      85
@@ -623,9 +643,17 @@
   },
   {
    "state": 21,
-   "controls_in_view": 14,
+   "controls_in_view": 24,
    "under_tap_floor": [],
    "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
     [
      "Core runs offline; one optiona",
      85
@@ -637,12 +665,28 @@
     [
      "Open navigation menu",
      74
+    ],
+    [
+     "Rings Texture carries hierarch",
+     -56
+    ],
+    [
+     "Skins A skin is a pedagogical ",
+     44
+    ],
+    [
+     "Lens You norm in the picture y",
+     165
+    ],
+    [
+     "Access Accessibility is the de",
+     265
     ]
    ]
   },
   {
    "state": 22,
-   "controls_in_view": 14,
+   "controls_in_view": 15,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -661,9 +705,13 @@
   },
   {
    "state": 23,
-   "controls_in_view": 14,
+   "controls_in_view": 19,
    "under_tap_floor": [],
    "above_thumb_arc": [
+    [
+     "Skip tour",
+     224
+    ],
     [
      "Core runs offline; one optiona",
      85
@@ -675,25 +723,30 @@
     [
      "Open navigation menu",
      74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
     ]
    ]
   },
   {
    "state": 24,
-   "controls_in_view": 17,
-   "under_tap_floor": [
+   "controls_in_view": 28,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
     [
-     "Letter to the Editor",
-     171,
-     33
+     "Larger text Increases base fon",
+     -19
     ],
     [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
     [
      "Core runs offline; one optiona",
      85
@@ -705,20 +758,30 @@
     [
      "Open navigation menu",
      74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
     ]
    ]
   },
   {
    "state": 25,
-   "controls_in_view": 16,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
+   "controls_in_view": 28,
+   "under_tap_floor": [],
    "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -22
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
     [
      "Core runs offline; one optiona",
      85
@@ -730,20 +793,30 @@
     [
      "Open navigation menu",
      74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
     ]
    ]
   },
   {
    "state": 26,
-   "controls_in_view": 18,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
+   "controls_in_view": 28,
+   "under_tap_floor": [],
    "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
     [
      "Core runs offline; one optiona",
      85
@@ -755,12 +828,20 @@
     [
      "Open navigation menu",
      74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
     ]
    ]
   },
   {
    "state": 27,
-   "controls_in_view": 18,
+   "controls_in_view": 25,
    "under_tap_floor": [
     [
      "Practice progress 1 on Channel",
@@ -782,24 +863,72 @@
      74
     ],
     [
-     "",
-     261
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
     ]
    ]
   },
   {
    "state": 28,
-   "controls_in_view": 20,
+   "controls_in_view": 25,
    "under_tap_floor": [
     [
-     "portfolio",
-     13,
-     13
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
     ],
     [
-     "public",
-     13,
-     13
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Community ring",
+     115
+    ],
+    [
+     "Graduation competencies ring",
+     142
+    ],
+    [
+     "Program learning outcomes ring",
+     170
+    ],
+    [
+     "Course learning objectives rin",
+     198
+    ],
+    [
+     "Assignment outcomes ring",
+     225
+    ],
+    [
+     "Student center",
+     247
+    ]
+   ]
+  },
+  {
+   "state": 29,
+   "controls_in_view": 25,
+   "under_tap_floor": [
+    [
+     "lumierelitmag.com \u2197",
+     190,
+     22
     ],
     [
      "Practice progress 1 on Channel",
@@ -821,41 +950,31 @@
      74
     ],
     [
-     "portfolio",
-     66
+     "Lena Sebugwawo, EN202 \u00b7 lumi\u00e8r",
+     232
     ],
     [
-     "public",
-     192
-    ]
-   ]
-  },
-  {
-   "state": 29,
-   "controls_in_view": 13,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
+     "Previous",
+     301
     ],
     [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
+     "Next",
+     301
     ]
    ]
   },
   {
    "state": 30,
-   "controls_in_view": 22,
+   "controls_in_view": 23,
    "under_tap_floor": [
     [
-     "Try a different excerpt",
-     174,
+     "lumierelitmag.com \u2197",
+     190,
+     22
+    ],
+    [
+     "Letter to the Editor",
+     137,
      21
     ],
     [
@@ -878,38 +997,35 @@
      74
     ],
     [
-     "Option 1: PLO 2 \u2014 Writing with",
-     91
+     "lumierelitmag.com \u2197",
+     81
     ],
     [
-     "Option 2: PLO 3 \u2014 Building an ",
-     162
+     "",
+     151
     ],
     [
-     "Option 3: PLO 4 \u2014 Demonstratin",
-     233
+     "",
+     151
+    ],
+    [
+     "",
+     151
+    ],
+    [
+     "",
+     151
+    ],
+    [
+     "",
+     151
     ]
    ]
   },
   {
    "state": 31,
-   "controls_in_view": 20,
+   "controls_in_view": 16,
    "under_tap_floor": [
-    [
-     "assessment",
-     13,
-     13
-    ],
-    [
-     "portfolio",
-     13,
-     13
-    ],
-    [
-     "public",
-     13,
-     13
-    ],
     [
      "Practice progress 1 on Channel",
      313,
@@ -928,18 +1044,6 @@
     [
      "Open navigation menu",
      74
-    ],
-    [
-     "assessment",
-     19
-    ],
-    [
-     "portfolio",
-     146
-    ],
-    [
-     "public",
-     272
     ]
    ]
   },
@@ -948,19 +1052,9 @@
    "controls_in_view": 17,
    "under_tap_floor": [
     [
-     "assessment",
-     13,
-     13
-    ],
-    [
-     "portfolio",
-     13,
-     13
-    ],
-    [
-     "public",
-     13,
-     13
+     "Practice progress 1 on Channel",
+     313,
+     19
     ]
    ],
    "above_thumb_arc": [
@@ -977,28 +1071,15 @@
      74
     ],
     [
-     "assessment",
-     19
-    ],
-    [
-     "portfolio",
-     146
-    ],
-    [
-     "public",
-     272
+     "litmag@massbay.edu",
+     307
     ]
    ]
   },
   {
    "state": 33,
-   "controls_in_view": 21,
+   "controls_in_view": 17,
    "under_tap_floor": [
-    [
-     "Try a different excerpt",
-     174,
-     21
-    ],
     [
      "Practice progress 1 on Channel",
      313,
@@ -1017,187 +1098,15 @@
     [
      "Open navigation menu",
      74
+    ],
+    [
+     "mwalsh@massbay.edu",
+     73
     ]
    ]
   },
   {
    "state": 34,
-   "controls_in_view": 23,
-   "under_tap_floor": [
-    [
-     "Try a different excerpt",
-     174,
-     21
-    ],
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Option 1: PLO 2 \u2014 Writing with",
-     -62
-    ],
-    [
-     "Option 2: PLO 3 \u2014 Building an ",
-     9
-    ],
-    [
-     "Option 3: PLO 4 \u2014 Demonstratin",
-     80
-    ],
-    [
-     "Option 4: PLO 5 \u2014 Analyzing la",
-     172
-    ],
-    [
-     "Try a different excerpt",
-     256
-    ]
-   ]
-  },
-  {
-   "state": 35,
-   "controls_in_view": 19,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "",
-     196
-    ],
-    [
-     "Select EN101 EN102 EN195 EN202",
-     310
-    ]
-   ]
-  },
-  {
-   "state": 36,
-   "controls_in_view": 20,
-   "under_tap_floor": [
-    [
-     "assessment",
-     13,
-     13
-    ],
-    [
-     "portfolio",
-     13,
-     13
-    ],
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "",
-     255
-    ]
-   ]
-  },
-  {
-   "state": 37,
-   "controls_in_view": 18,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Submit My Work",
-     109
-    ]
-   ]
-  },
-  {
-   "state": 38,
-   "controls_in_view": 16,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 39,
    "controls_in_view": 13,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1216,138 +1125,42 @@
    ]
   },
   {
-   "state": 40,
-   "controls_in_view": 20,
-   "under_tap_floor": [
-    [
-     "assessment",
-     13,
-     13
-    ],
-    [
-     "portfolio",
-     13,
-     13
-    ],
-    [
-     "public",
-     13,
-     13
-    ],
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
+   "state": 35,
+   "controls_in_view": 25,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
      "Pre-release prototype. Open fu",
-     136
+     4
     ],
     [
-     "Open navigation menu",
-     74
+     "Overview",
+     63
     ],
     [
-     "assessment",
-     19
+     "Why Assessment",
+     111
     ],
     [
-     "portfolio",
-     146
+     "Student View",
+     159
     ],
     [
-     "public",
-     272
+     "Course Map",
+     207
+    ],
+    [
+     "Program Review",
+     255
+    ],
+    [
+     "Outcomes Irrigation",
+     303
     ]
    ]
   },
   {
-   "state": 41,
-   "controls_in_view": 22,
-   "under_tap_floor": [
-    [
-     "Try a different excerpt",
-     174,
-     21
-    ],
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Option 1: PLO 2 \u2014 Writing with",
-     91
-    ],
-    [
-     "Option 2: PLO 3 \u2014 Building an ",
-     162
-    ],
-    [
-     "Option 3: PLO 4 \u2014 Demonstratin",
-     233
-    ]
-   ]
-  },
-  {
-   "state": 42,
-   "controls_in_view": 19,
-   "under_tap_floor": [
-    [
-     "Try a different excerpt",
-     174,
-     21
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Option 1: PLO 2 \u2014 Writing with",
-     91
-    ],
-    [
-     "Option 2: PLO 3 \u2014 Building an ",
-     162
-    ],
-    [
-     "Option 3: PLO 4 \u2014 Demonstratin",
-     233
-    ]
-   ]
-  },
-  {
-   "state": 43,
+   "state": 36,
    "controls_in_view": 15,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1374,15 +1187,218 @@
    ]
   },
   {
-   "state": 44,
-   "controls_in_view": 18,
+   "state": 37,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 38,
+   "controls_in_view": 17,
    "under_tap_floor": [
     [
-     "Practice progress 1 on Channel",
-     313,
-     19
+     "Try a different excerpt",
+     174,
+     21
     ]
    ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Option 4: PLO 5 \u2014 Analyzing la",
+     -64
+    ],
+    [
+     "Try a different excerpt",
+     21
+    ]
+   ]
+  },
+  {
+   "state": 39,
+   "controls_in_view": 17,
+   "under_tap_floor": [
+    [
+     "assessment",
+     13,
+     13
+    ],
+    [
+     "portfolio",
+     13,
+     13
+    ],
+    [
+     "public",
+     13,
+     13
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "assessment",
+     19
+    ],
+    [
+     "portfolio",
+     145
+    ],
+    [
+     "public",
+     271
+    ]
+   ]
+  },
+  {
+   "state": 40,
+   "controls_in_view": 17,
+   "under_tap_floor": [
+    [
+     "Try a different excerpt",
+     174,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Option 4: PLO 4 \u2014 Demonstratin",
+     -13
+    ],
+    [
+     "Try a different excerpt",
+     71
+    ]
+   ]
+  },
+  {
+   "state": 41,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 42,
+   "controls_in_view": 17,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Rings Texture carries hierarch",
+     55
+    ],
+    [
+     "Skins A skin is a pedagogical ",
+     155
+    ],
+    [
+     "Lens You norm in the picture y",
+     276
+    ]
+   ]
+  },
+  {
+   "state": 43,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 44,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Core runs offline; one optiona",
@@ -1408,20 +1424,17 @@
   },
   {
    "state": 45,
-   "controls_in_view": 17,
-   "under_tap_floor": [
+   "controls_in_view": 21,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
     [
-     "Letter to the Editor",
-     171,
-     33
+     "Larger text Increases base fon",
+     -19
     ],
     [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
     [
      "Core runs offline; one optiona",
      85
@@ -1433,6 +1446,14 @@
     [
      "Open navigation menu",
      74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
     ]
    ]
   },
@@ -1458,23 +1479,596 @@
     [
      "Open navigation menu",
      74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
     ]
    ]
   },
   {
    "state": 47,
-   "controls_in_view": 20,
+   "controls_in_view": 16,
    "under_tap_floor": [
     [
-     "portfolio",
-     13,
-     13
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
     ],
     [
-     "public",
-     13,
-     13
+     "Pre-release prototype. Open fu",
+     136
     ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 48,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 49,
+   "controls_in_view": 15,
+   "under_tap_floor": [
+    [
+     "Try a different excerpt",
+     174,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 50,
+   "controls_in_view": 29,
+   "under_tap_floor": [
+    [
+     "Try a different excerpt",
+     174,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Overview",
+     194
+    ],
+    [
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ]
+   ]
+  },
+  {
+   "state": 51,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 52,
+   "controls_in_view": 23,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 53,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 54,
+   "controls_in_view": 21,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 55,
+   "controls_in_view": 29,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Overview",
+     194
+    ],
+    [
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ]
+   ]
+  },
+  {
+   "state": 56,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 57,
+   "controls_in_view": 16,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "",
+     254
+    ]
+   ]
+  },
+  {
+   "state": 58,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "PLO 1 \u2014 Read and engage critic",
+     25
+    ]
+   ]
+  },
+  {
+   "state": 59,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "PLO 1 \u2014 Read and engage critic",
+     25
+    ]
+   ]
+  },
+  {
+   "state": 60,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "PLO 1 \u2014 Read and engage critic",
+     25
+    ]
+   ]
+  },
+  {
+   "state": 61,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "PLO 1 \u2014 Read and engage critic",
+     25
+    ]
+   ]
+  },
+  {
+   "state": 62,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 63,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 64,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 65,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 66,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 67,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 68,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 69,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 70,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 71,
+   "controls_in_view": 21,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 72,
+   "controls_in_view": 19,
+   "under_tap_floor": [
     [
      "Practice progress 1 on Channel",
      313,
@@ -1495,12 +2089,1067 @@
      74
     ],
     [
-     "portfolio",
-     66
+     "",
+     254
+    ]
+   ]
+  },
+  {
+   "state": 73,
+   "controls_in_view": 21,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
     ],
     [
-     "public",
-     192
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "PLO 1 \u2014 Read and engage critic",
+     30
+    ]
+   ]
+  },
+  {
+   "state": 74,
+   "controls_in_view": 18,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 75,
+   "controls_in_view": 16,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 76,
+   "controls_in_view": 18,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 77,
+   "controls_in_view": 18,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 78,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 79,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 80,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 81,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 82,
+   "controls_in_view": 18,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 83,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 84,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "",
+     137
+    ]
+   ]
+  },
+  {
+   "state": 85,
+   "controls_in_view": 24,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "",
+     137
+    ]
+   ]
+  },
+  {
+   "state": 86,
+   "controls_in_view": 16,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Reading SLO \u2014 Annual PLO Asses",
+     262
+    ]
+   ]
+  },
+  {
+   "state": 87,
+   "controls_in_view": 17,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 88,
+   "controls_in_view": 20,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 89,
+   "controls_in_view": 22,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ],
+    [
+     "Not yet scored: Focus and Orga",
+     114,
+     34
+    ],
+    [
+     "Not yet scored: Development",
+     137,
+     34
+    ],
+    [
+     "Not yet scored: Reading",
+     95,
+     34
+    ],
+    [
+     "Not yet scored: Language",
+     109,
+     34
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Choose your instrument",
+     73
+    ]
+   ]
+  },
+  {
+   "state": 90,
+   "controls_in_view": 21,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ],
+    [
+     "Not yet scored: Focus and Orga",
+     114,
+     34
+    ],
+    [
+     "Not yet scored: Development",
+     137,
+     34
+    ],
+    [
+     "Not yet scored: Reading",
+     95,
+     34
+    ],
+    [
+     "Not yet scored: Language",
+     109,
+     34
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Not yet scored: Focus and Orga",
+     221
+    ],
+    [
+     "Not yet scored: Development",
+     263
+    ],
+    [
+     "Not yet scored: Reading",
+     263
+    ],
+    [
+     "Not yet scored: Language",
+     306
+    ]
+   ]
+  },
+  {
+   "state": 91,
+   "controls_in_view": 18,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 92,
+   "controls_in_view": 20,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "6 Upper-Level Ready",
+     129
+    ]
+   ]
+  },
+  {
+   "state": 93,
+   "controls_in_view": 20,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "5 EN102",
+     -181
+    ],
+    [
+     "4 EN101",
+     72
+    ]
+   ]
+  },
+  {
+   "state": 94,
+   "controls_in_view": 20,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ],
+    [
+     "Flag for review",
+     152,
+     36
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "3 EN101X (prev. EN098)",
+     -279
+    ],
+    [
+     "2 EN101X (prev. EN090)",
+     85
+    ]
+   ]
+  },
+  {
+   "state": 95,
+   "controls_in_view": 19,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ],
+    [
+     "Flag for review",
+     152,
+     36
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "1 ESL Placement",
+     -102
+    ],
+    [
+     "Flag for review",
+     210
+    ]
+   ]
+  },
+  {
+   "state": 96,
+   "controls_in_view": 20,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ],
+    [
+     "Flag for review",
+     152,
+     36
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "2 EN101X (prev. EN090)",
+     -221
+    ],
+    [
+     "1 ESL Placement",
+     143
+    ]
+   ]
+  },
+  {
+   "state": 97,
+   "controls_in_view": 19,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "5 EN102",
+     -316
+    ]
+   ]
+  },
+  {
+   "state": 98,
+   "controls_in_view": 19,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ],
+    [
+     "Flag for review",
+     152,
+     36
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "1 ESL Placement",
+     -127
+    ]
+   ]
+  },
+  {
+   "state": 99,
+   "controls_in_view": 19,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ],
+    [
+     "Flag for review",
+     152,
+     36
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "1 ESL Placement",
+     -333
+    ],
+    [
+     "Flag for review",
+     34
+    ]
+   ]
+  },
+  {
+   "state": 100,
+   "controls_in_view": 17,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "",
+     130
+    ]
+   ]
+  },
+  {
+   "state": 101,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "",
+     130
+    ]
+   ]
+  },
+  {
+   "state": 102,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "",
+     138
+    ]
+   ]
+  },
+  {
+   "state": 103,
+   "controls_in_view": 24,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "",
+     138
+    ]
+   ]
+  },
+  {
+   "state": 104,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 105,
+   "controls_in_view": 21,
+   "under_tap_floor": [
+    [
+     "Practice score 1 on Confluence",
+     306,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Close and use current lens",
+     61
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "",
+     -4
+    ],
+    [
+     "Join round",
+     57
+    ]
+   ]
+  },
+  {
+   "state": 106,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "",
+     -4
+    ],
+    [
+     "Join round",
+     57
     ]
    ]
   }
@@ -1513,61 +3162,149 @@
   "Collapse the Overview ring to a progress": 5,
   "Expand the Overview ring": 6,
   "Community ring": 7,
-  "Enter Hub \u2192": 8,
-  "Skip tour": 9,
-  "Graduation competencies ring": 10,
-  "Close": 11,
-  "Program learning outcomes ring": 12,
-  "Course learning objectives ring": 13,
-  "Assignment outcomes ring": 14,
-  "Student center": 15,
-  "Calibration readout": 16,
-  "Replay the guided tour": 17,
-  "Your confluence progress: 0 percent, Awa": 18,
-  "Channel instrument. Streams converging": 19,
-  "Done": 20,
-  "Home": 21,
-  "Students": 22,
-  "Norming": 23,
-  "Submit": 24,
-  "More": 25,
-  "Go to stop 1 of 7": 26,
-  "Go to stop 2 of 7": 27,
-  "Open the navigation wheel": 28,
-  "Accessibility options": 29,
-  "Practice progress 1 on Channel": 30,
-  "Skip to main content": 31,
-  "Option 1: PLO 2 \u2014 Writing with original ": 32,
-  "Option 2: PLO 3 \u2014 Building an argument f": 33,
-  "Option 3: PLO 4 \u2014 Demonstrating a collab": 34,
-  "Option 4: PLO 5 \u2014 Analyzing language and": 35,
-  "Try a different excerpt": 36,
-  "Submit My Work": 37,
-  "Why Assessment": 39,
-  "Sources & full citations": 40,
-  "Rings Texture carries hierarchy, not col": 42,
-  "Skins A skin is a pedagogical stance, no": 43,
-  "Lens You norm in the picture you choose": 44,
-  "Access Accessibility is the design, not ": 45,
-  "Survive One file, no lock-in, portable t": 46,
-  "Go to stop 3 of 7": 49,
-  "Practice progress 2 on Channel": 51,
-  "Practice progress 3 on Channel": 52,
-  "Practice progress 4 on Channel": 53,
-  "Delta instrument. Spreading outward": 54,
-  "Practice progress 1 on Delta": 55,
-  "Practice progress 2 on Delta": 56,
-  "Practice progress 3 on Delta": 57,
-  "Practice progress 4 on Delta": 58,
-  "Confluence Pool instrument. Counted, bas": 59,
-  "Practice progress 1 on Confluence Pool": 60,
-  "Practice progress 2 on Confluence Pool": 61,
-  "Practice progress 3 on Confluence Pool": 62,
-  "Practice progress 4 on Confluence Pool": 63,
-  "Rising Tide instrument. The level rising": 64,
-  "Practice progress 1 on Rising Tide": 65,
-  "Practice progress 2 on Rising Tide": 66,
-  "Practice progress 3 on Rising Tide": 67,
-  "Practice progress 4 on Rising Tide": 68
+  "Larger text Increases base font size": 8,
+  "Larger text Increases base font size \u2713": 9,
+  "Aurora Joyful clarity \u00b7 light on water": 10,
+  "Xenos Craft \u00b7 cut paper": 11,
+  "Tron System \u00b7 luminous grid": 12,
+  "Luminocity Growth \u00b7 warm glow": 13,
+  "Reset all to default": 14,
+  "Graduation competencies ring": 15,
+  "Program learning outcomes ring": 16,
+  "Course learning objectives ring": 17,
+  "Replay the guided tour": 18,
+  "Skip tour": 19,
+  "Assignment outcomes ring": 20,
+  "Student center": 21,
+  "Calibration readout": 22,
+  "Accessibility options": 23,
+  "Your confluence progress: 0 percent, Awa": 24,
+  "Channel instrument. Streams converging": 25,
+  "Done": 26,
+  "Open the navigation wheel": 27,
+  "Home": 28,
+  "Students": 29,
+  "Norming": 30,
+  "Submit": 31,
+  "More": 32,
+  "Practice progress 1 on Channel": 33,
+  "Skip to main content": 34,
+  "Previous": 35,
+  "Next": 36,
+  "Why Assessment": 40,
+  "Sources & full citations": 41,
+  "Rings Texture carries hierarchy, not col": 43,
+  "Skins A skin is a pedagogical stance, no": 44,
+  "Lens You norm in the picture you choose": 45,
+  "Access Accessibility is the design, not ": 46,
+  "Survive One file, no lock-in, portable t": 47,
+  "Reduce motion Stops the flowing header a": 48,
+  "Go to stop 1 of 7": 50,
+  "High contrast Stronger borders, darker t": 52,
+  "Colorblind-safe Adds underlines and patt": 54,
+  "Practice progress 2 on Channel": 67,
+  "Practice progress 3 on Channel": 68,
+  "Practice progress 4 on Channel": 69,
+  "Delta instrument. Spreading outward": 70,
+  "Practice progress 1 on Delta": 71,
+  "Practice progress 2 on Delta": 72,
+  "Practice progress 3 on Delta": 73,
+  "Practice progress 4 on Delta": 74,
+  "Confluence Pool instrument. Counted, bas": 75,
+  "Practice progress 1 on Confluence Pool": 76,
+  "Practice progress 2 on Confluence Pool": 77,
+  "Practice progress 3 on Confluence Pool": 78,
+  "Practice progress 4 on Confluence Pool": 79,
+  "Rising Tide instrument. The level rising": 80,
+  "Practice progress 1 on Rising Tide": 81,
+  "Practice progress 2 on Rising Tide": 82,
+  "Practice progress 3 on Rising Tide": 83,
+  "Practice progress 4 on Rising Tide": 84,
+  "Student View": 90,
+  "Option 1: PLO 2 \u2014 Writing with original ": 91,
+  "Try a different excerpt": 92,
+  "Option 4: PLO 5 \u2014 Analyzing language and": 93,
+  "Submit My Work": 94,
+  "Option 4: PLO 4 \u2014 Demonstrating a proces": 96,
+  "Option 1: PLO 1 \u2014 Reading critically acr": 97,
+  "Go to stop 2 of 7": 102,
+  "Course Map": 114,
+  "EN101": 115,
+  "EN102": 116,
+  "EN195": 117,
+  "EN202": 118,
+  "EN210": 119,
+  "EN120": 120,
+  "ES100": 121,
+  "ES150": 122,
+  "EN196": 123,
+  "EN101X with Lab": 124,
+  "Edit artifact links for EN101": 125,
+  "Go to stop 3 of 7": 128,
+  "Program Review": 133,
+  "Save & chart these scores": 134,
+  "Clear saved data": 135,
+  "PLO 1 \u2014 Read and engage critically with ": 136,
+  "EN101 College Writing I, carries the out": 137,
+  "EN102 College Writing II, carries the ou": 138,
+  "EN201 Intro to Literature, carries the o": 139,
+  "EN202 Advanced Writing, carries the outc": 140,
+  "Stage 01, Design the assignment. Status:": 141,
+  "Stage 02, Norm together. Status: todo. C": 144,
+  "Stage 02, Norm together. Status: active.": 145,
+  "Stage 02, Norm together. Status: done. C": 146,
+  "Stage 03, Score the artifacts. Status: t": 147,
+  "Stage 03, Score the artifacts. Status: a": 148,
+  "Stage 03, Score the artifacts. Status: d": 149,
+  "Stage 04, Read the watershed. Status: to": 150,
+  "Stage 04, Read the watershed. Status: ac": 151,
+  "Stage 04, Read the watershed. Status: do": 152,
+  "Stage 05, Change upstream. Status: todo.": 153,
+  "Go to stop 4 of 7": 213,
+  "Close and use current lens": 214,
+  "Join round": 215,
+  "Reading SLO \u2014 Annual PLO Assessment (Spr": 216,
+  "ISLO #5 \u2014 Systems of Power (Spring 2026)": 217,
+  "Portfolio Placement (1\u20136)": 218,
+  "Portfolio A": 219,
+  "Portfolio B": 220,
+  "Portfolio C": 221,
+  "Choose your instrument": 222,
+  "Confluence Rings lens. Streams convergin": 223,
+  "Practice score 1 on Confluence Rings": 224,
+  "Practice score 2 on Confluence Rings": 225,
+  "Not yet scored: Focus and Organization": 226,
+  "Not yet scored: Development": 227,
+  "Not yet scored: Reading": 228,
+  "Not yet scored: Language": 229,
+  "? Focus and Organization \u25bc": 230,
+  "Practice score 3 on Confluence Rings": 231,
+  "6 Upper-Level Ready": 232,
+  "5 EN102": 233,
+  "4 EN101": 234,
+  "3 EN101X (prev. EN098)": 235,
+  "2 EN101X (prev. EN090)": 236,
+  "Practice score 4 on Confluence Rings": 237,
+  "1 ESL Placement": 238,
+  "Flag for review": 239,
+  "? Development \u25bc": 240,
+  "Petal Bloom lens. Growth over time": 241,
+  "Practice score 1 on Petal Bloom": 242,
+  "Practice score 2 on Petal Bloom": 243,
+  "? Reading \u25bc": 244,
+  "Practice score 3 on Petal Bloom": 245,
+  "Practice score 4 on Petal Bloom": 246,
+  "Bead Row lens. Evidence counted": 247,
+  "? Language \u25bc": 248,
+  "Practice score 1 on Bead Row": 249,
+  "Practice score 2 on Bead Row": 250,
+  "Practice score 3 on Bead Row": 251,
+  "Practice score 4 on Bead Row": 252,
+  "Ripple lens. The moment it lands": 253,
+  "Practice score 1 on Ripple": 254,
+  "Practice score 2 on Ripple": 255,
+  "Practice score 3 on Ripple": 256,
+  "Practice score 4 on Ripple": 257,
+  "Begin norming with Confluence": 258
  }
 }

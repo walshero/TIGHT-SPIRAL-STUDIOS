@@ -4,7 +4,7 @@
 
 | Build | Verdict | Blocking findings | By sense |
 |---|---|---|---|
-| review-confluence-v50 | HALT | 7 | eyes 7 |
+| review-confluence-v50 | HALT | 6 | eyes 6 |
 
 ## First blocking line per sense
 
