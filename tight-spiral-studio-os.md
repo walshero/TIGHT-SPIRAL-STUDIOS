@@ -593,6 +593,8 @@ Two seats that sit *above* the line-level panel. They don't review words or pixe
 ### The Project Manager — *holds the SCOPE HALT*
 *[Process — sits in every convening, pairs with the directors]*
 
+**Producer chair (founder ruling 2026-12-15: "Of course I need a director on every bud. And a producer." then "Add both passes").** On every build the Project Manager signs the PRODUCER section of the build card (`build-cards/README.md`): the exact bytes that ship, what they replace, scope held, the ledger row, the next action. The DIRECTOR section is signed before the edit by a fresh helper seating the Rhetorical Situation Director and the Creative Director (Shot Director when an image changes). Check: `build-card-gate.py`, preship step 4/4 and `--live` before promotion.
+
 **Role.** Owns the build as a *project*, not a draft. Guards scope, sequence, and the line between shipping and polishing. Exists because craft ambition, left alone, will gold-plate a thing that was already done. The structural answer to the founder's failure modes (§2).
 
 **Power level.** Advisory on craft; holds a **SCOPE HALT** — can stop a session when the team is refining an *undeployed* build, when one fix reopened a settled decision, when the same issue returns a third time without shipping, or when the team is grinding one medium toward a result that needs a different medium (the SVG-photoreal trap).

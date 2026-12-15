@@ -66,6 +66,13 @@ Also on PUSH (2026-11-08, founder phone screenshot of lab/en195-course.html, dar
 - Floor 13 NON-TEXT CONTRAST (SC 1.4.11, 3:1, diagrams HALT, scene paint advisory) and floor 14 OBSCURED (fixed overlays over unreachable text; SC 2.4.11 focus) — inside `studio-eyes.py`, canaries t16/t17/p12/p13, self-test 30/30.
 - Feel probe (`studio-senses/feel-probe.py`: dead tap >400 ms, script errors, long tasks, NaN/escaped motion HALT; slow answer >100 ms and frame pacing WARN) — WIRED via `senses-run.sh` (belt tick 13, game builds), self-test 2/2.
 
+### Bound to PRESHIP and PROMOTION (2026-12-15, founder: "a director on every bud. And a producer." then "Add both passes")
+
+| Law | Check | Status |
+|---|---|---|
+| A director signs every build before the edit (fresh helper, not the builder) | `build-card-gate.py` as preship step 4/4 | **DISCIPLINE** - preship is run by agent compliance; the gate is arithmetic once run, self-test 9/9 |
+| A producer signs the exact bytes before they go live | `build-card-gate.py --live` (md5 must match) in tsp-game-build 4c | **DISCIPLINE** - same; the honest next step is a play-lane CI check that a changed root game has a card whose producer md5 matches |
+
 ### Wired to WEEKLY (verified live on the scheduler)
 
 | Law | Carrier | Status |

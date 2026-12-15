@@ -43,7 +43,16 @@ newer, larger, or smaller copy by default. New files skip this step.
 Also check `cross-lane-manifest.md` for the file's owner lane. TSP does not write
 Confluence files.
 
-## 3. Build
+## 2b. Director pass: a fresh helper signs before you edit
+
+Founder rule 2026-12-15: "a director on every bud. And a producer." Every build, a fix
+included, gets a card at `build-cards/<stem>.md` (`python3 build-card-gate.py --template
+<file>`). Hand a fresh helper (a subagent, or another session) `build-cards/README.md`,
+the game file and the change in one line. It reads the studio's own pieces for this game
+(convening file, founder rulings, art bible, text bank), writes the DIRECTOR section and
+signs it. You do not sign it yourself. Verdict HALT stops the build: take the reason to
+Matt as one question. Build to the brief, and reuse the pieces it names.
+
 
 Floors that are checked by the gates in step 4 (do not restate them in the build,
 just meet them): single file, offline, no external hosts, no emoji, scene first with no
@@ -65,8 +74,9 @@ Floors the gates cannot see, so you must do them by hand:
     bash .claude/skills/tsp-game-build/preship.sh <file.html>
 
 It runs the belt in one-file mode (ticks 1-14: comfort, offline, emoji, image floor,
-voice, entry paint, touch, contrast sweep, intent, top floor) and then
-`preship-contrast-gate.py`, which the belt does not call. Exit 1 means it does not ship.
+voice, entry paint, touch, contrast sweep, intent, top floor), then
+`preship-contrast-gate.py`, which the belt does not call, then the build card check
+(the director section must be signed). Exit 1 means it does not ship.
 Paste the HALT lines to Matt as they are. Do not argue with the measured number; fix the
 build or put it in Lab.
 
@@ -85,6 +95,18 @@ Before any link goes to Matt, do the look by hand (founder yes, 2026-12-13):
 4. Fix and repeat until it passes. Then copy to the real filename and push.
 5. Send Matt the live URL with the two screenshots, and say what was not checked
    (390px width, 3x density, measured contrast and touch sizes).
+
+## 4c. Producer pass: sign the bytes that ship, before they go live
+
+Fill the PRODUCER section of the card (the Project Manager in the producer chair):
+`Ships md5:` of the final file, what it replaces, scope held, the ledger row, the next
+action, the one founder question if any. A fix that grew into a rebuild or reopened a
+settled decision is a SCOPE HALT. Then
+
+    python3 build-card-gate.py --live <file.html>
+
+must print PASS before the copy to the play lane root. Any edit after the producer signs
+changes the md5 and voids the sign.
 
 ## 5. Push, then prove it arrived
 
