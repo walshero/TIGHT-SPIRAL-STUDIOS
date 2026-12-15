@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-confluence-v49.html
 
-build review-confluence-v49.html · md5 caca253dc0257de783ca49597f57b26b · crawled 2026-12-14T23:16:07+0000 · viewport 400x840
+build review-confluence-v49.html · md5 caca253dc0257de783ca49597f57b26b · crawled 2026-12-15T22:01:24+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -1210,8 +1210,8 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
 - step 21: pressed "Your confluence progress: 0 percent, Awaiting your first pro" -> state 5. Heard: no sound. Announced: nothing announced
 - step 22: pressed "Open the navigation wheel" -> state 5. Heard: no sound. Announced: nothing announced
 - step 23: pressed "Accessibility options" -> state 5. Heard: no sound. Announced: nothing announced
-- step 24: pressed "Home" -> state 5. Heard: no sound. Announced: nothing announced
-- step 25: pressed "Students" -> state 5. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
+- step 24: pressed "Home" -> state 5. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
+- step 25: pressed "Students" -> state 5. Heard: no sound. Announced: nothing announced
 - step 26: pressed "Submit" -> state 5. Heard: no sound. Announced: nothing announced
 - step 27: pressed "More" -> state 5. Heard: no sound. Announced: nothing announced
 - step 28: pressed "About / Scope" -> state 3. Heard: no sound. Announced: nothing announced
@@ -1230,7 +1230,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
 - step 41: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
 - step 42: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
 - step 43: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
-- step 44: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 44: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: “I met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.”
 - step 45: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
 - step 46: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
 - step 47: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
@@ -1258,7 +1258,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
 - step 69: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
 - step 70: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
 - step 71: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
-- step 72: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 72: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.”
 - step 73: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
 - step 74: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
 - step 75: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
@@ -1272,8 +1272,8 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
 - step 83: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
 - step 84: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
 - step 85: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
-- step 86: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
-- step 87: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
+- step 86: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
+- step 87: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
 - step 88: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
 - step 89: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
 - step 90: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
@@ -1286,8 +1286,8 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
 - step 97: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
 - step 98: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
 - step 99: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
-- step 100: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
-- step 101: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
+- step 100: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
+- step 101: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
 - step 102: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
 - step 103: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
 - step 104: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
@@ -1306,6 +1306,286 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
 - step 117: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
 - step 118: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
 - step 119: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 120: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 121: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 122: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 123: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 124: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 125: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 126: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 127: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 128: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 129: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: “I met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.”
+- step 130: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 131: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 132: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 133: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 134: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 135: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 136: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 137: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 138: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 139: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 140: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 141: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 142: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 143: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: “lumière is here to be the flashlight of your literary and artistic shenanigans.”
+- step 144: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 145: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 146: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 147: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 148: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 149: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 150: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 151: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 152: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 153: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 154: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 155: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 156: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 157: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 158: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 159: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 160: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 161: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 162: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 163: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 164: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 165: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 166: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 167: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 168: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 169: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 170: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 171: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 172: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
+- step 173: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 174: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 175: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 176: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 177: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 178: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 179: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 180: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 181: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 182: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 183: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 184: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 185: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 186: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
+- step 187: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 188: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 189: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 190: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 191: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 192: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 193: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 194: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 195: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 196: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 197: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 198: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 199: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 200: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: “I can wholeheartedly assure you that our blood and matter are all the same.”
+- step 201: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 202: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 203: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 204: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 205: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 206: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 207: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 208: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 209: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 210: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 211: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 212: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 213: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 214: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 215: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 216: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 217: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 218: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 219: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 220: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 221: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 222: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 223: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 224: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 225: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 226: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 227: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 228: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 229: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: “lumière is here to be the flashlight of your literary and artistic shenanigans.”
+- step 230: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 231: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 232: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 233: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 234: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 235: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 236: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 237: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 238: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 239: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 240: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 241: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 242: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 243: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.”
+- step 244: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 245: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 246: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 247: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 248: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 249: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 250: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 251: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 252: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 253: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 254: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 255: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 256: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 257: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
+- step 258: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 259: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 260: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 261: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 262: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 263: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 264: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 265: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 266: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 267: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 268: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 269: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 270: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 271: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 272: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 273: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 274: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 275: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 276: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 277: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 278: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 279: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 280: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 281: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 282: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 283: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 284: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 285: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 286: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: “I can wholeheartedly assure you that our blood and matter are all the same.”
+- step 287: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 288: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 289: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 290: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 291: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 292: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 293: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 294: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 295: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 296: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 297: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 298: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 299: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 300: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: “I met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.”
+- step 301: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 302: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 303: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 304: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 305: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 306: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 307: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 308: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 309: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 310: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 311: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 312: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 313: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 314: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: “lumière is here to be the flashlight of your literary and artistic shenanigans.”
+- step 315: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 316: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 317: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 318: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 319: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 320: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 321: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 322: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 323: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 324: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 325: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 326: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 327: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 328: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 329: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 330: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 331: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 332: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 333: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 334: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 335: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 336: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 337: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 338: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 339: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 340: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 341: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 342: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 343: pressed "Next" -> state 16. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
+- step 344: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 345: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 346: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 347: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 348: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 349: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 350: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 351: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 352: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 353: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 354: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 355: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 356: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 357: pressed "Next" -> state 16. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
+- step 358: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 359: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 360: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 361: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 362: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 363: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 364: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 365: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 366: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 367: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 368: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 369: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 370: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 371: pressed "Next" -> state 16. Heard: no sound. Announced: “I can wholeheartedly assure you that our blood and matter are all the same.”
+- step 372: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 373: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 374: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 375: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 376: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 377: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 378: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 379: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 380: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 381: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 382: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 383: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 384: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 385: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
+- step 386: pressed "Back" -> state 4. Heard: no sound. Announced: nothing announced
+- step 387: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 388: pressed "Calibration readout" -> state 2. Heard: no sound. Announced: nothing announced
+- step 389: pressed "Replay the guided tour" -> state 9. Heard: no sound. Announced: nothing announced
+- step 390: pressed "Go to stop 2 of 7" -> state 10. Heard: no sound. Announced: nothing announced
+- step 391: pressed "Go to stop 3 of 7" -> state 11. Heard: no sound. Announced: nothing announced
+- step 392: pressed "Go to stop 4 of 7" -> state 12. Heard: no sound. Announced: nothing announced
+- step 393: pressed "Go to stop 5 of 7" -> state 13. Heard: no sound. Announced: nothing announced
+- step 394: pressed "Go to stop 6 of 7" -> state 14. Heard: no sound. Announced: nothing announced
+- step 395: pressed "Go to stop 7 of 7" -> state 15. Heard: no sound. Announced: nothing announced
+- step 396: pressed "Start using Confluence" -> state 2. Heard: no sound. Announced: nothing announced
+- step 397: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 398: pressed "Replay the guided tour" -> state 4. Heard: no sound. Announced: nothing announced
+- step 399: pressed "Next" -> state 16. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

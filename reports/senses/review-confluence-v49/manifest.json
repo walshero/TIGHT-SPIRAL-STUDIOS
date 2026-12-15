@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T23:16:07+0000",
+ "crawled": "2026-12-15T22:01:24+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -14016,7 +14016,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 1628,
+   "t_click": 1642,
    "box": [
     334,
     61,
@@ -14037,7 +14037,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2190,
+   "t_click": 2213,
    "box": [
     72,
     85,
@@ -14058,7 +14058,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2859,
+   "t_click": 2903,
    "box": [
     72,
     123,
@@ -14079,7 +14079,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3525,
+   "t_click": 3581,
    "box": [
     0,
     169,
@@ -14100,7 +14100,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4085,
+   "t_click": 4145,
    "box": [
     0,
     217,
@@ -14121,7 +14121,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4645,
+   "t_click": 4706,
    "box": [
     0,
     265,
@@ -14142,7 +14142,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5202,
+   "t_click": 5266,
    "box": [
     0,
     313,
@@ -14163,7 +14163,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5760,
+   "t_click": 5826,
    "box": [
     0,
     361,
@@ -14184,7 +14184,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6317,
+   "t_click": 6386,
    "box": [
     0,
     409,
@@ -14205,7 +14205,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6883,
+   "t_click": 6949,
    "box": [
     0,
     457,
@@ -14226,7 +14226,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7441,
+   "t_click": 7510,
    "box": [
     0,
     505,
@@ -14247,7 +14247,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8008,
+   "t_click": 8080,
    "box": [
     0,
     553,
@@ -14270,7 +14270,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8567,
+   "t_click": 8641,
    "box": [
     0,
     601,
@@ -14291,7 +14291,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9124,
+   "t_click": 9202,
    "box": [
     0,
     649,
@@ -14312,7 +14312,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9683,
+   "t_click": 9763,
    "box": [
     0,
     697,
@@ -14333,7 +14333,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 10242,
+   "t_click": 10322,
    "box": [
     18,
     713,
@@ -14354,7 +14354,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 10892,
+   "t_click": 10981,
    "box": [
     269,
     713,
@@ -14375,7 +14375,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11603,
+   "t_click": 11710,
    "box": [
     33,
     87,
@@ -14396,7 +14396,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 12161,
+   "t_click": 12271,
    "box": [
     0,
     745,
@@ -14417,7 +14417,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 12857,
+   "t_click": 12990,
    "box": [
     43,
     318,
@@ -14440,7 +14440,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 13420,
+   "t_click": 13556,
    "box": [
     43,
     670,
@@ -14461,7 +14461,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 13980,
+   "t_click": 14117,
    "box": [
     18,
     760,
@@ -14482,7 +14482,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14545,
+   "t_click": 14684,
    "box": [
     18,
     771,
@@ -14503,7 +14503,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15105,
+   "t_click": 15243,
    "box": [
     184,
     774,
@@ -14524,32 +14524,11 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15663,
+   "t_click": 15804,
    "box": [
     0,
     776,
     75,
-    64
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 25,
-   "label": "Students",
-   "from": 5,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 16222,
-   "box": [
-    75,
-    776,
-    89,
     64
    ],
    "text_changed": false,
@@ -14562,13 +14541,34 @@
    "vibrate": []
   },
   {
+   "n": 25,
+   "label": "Students",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 16365,
+   "box": [
+    75,
+    776,
+    89,
+    64
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
    "n": 26,
    "label": "Submit",
    "from": 5,
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16780,
+   "t_click": 16927,
    "box": [
     250,
     776,
@@ -14589,7 +14589,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17338,
+   "t_click": 17486,
    "box": [
     325,
     776,
@@ -14610,7 +14610,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17896,
+   "t_click": 18048,
    "box": [
     0,
     793,
@@ -14631,7 +14631,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 18812,
+   "t_click": 18966,
    "box": [
     18,
     -840,
@@ -14652,7 +14652,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 21049,
+   "t_click": 21216,
    "box": [
     16,
     376,
@@ -14673,7 +14673,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21707,
+   "t_click": 21885,
    "box": [
     16,
     476,
@@ -14694,7 +14694,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22264,
+   "t_click": 22445,
    "box": [
     16,
     597,
@@ -14715,7 +14715,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 22822,
+   "t_click": 23004,
    "box": [
     16,
     697,
@@ -14738,7 +14738,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 24349,
+   "t_click": 24551,
    "box": [
     16,
     365,
@@ -14759,7 +14759,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25009,
+   "t_click": 25216,
    "box": [
     72,
     85,
@@ -14780,7 +14780,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26591,
+   "t_click": 26798,
    "box": [
     72,
     123,
@@ -14801,7 +14801,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27148,
+   "t_click": 27357,
    "box": [
     18,
     713,
@@ -14822,7 +14822,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 27707,
+   "t_click": 27917,
    "box": [
     269,
     713,
@@ -14843,7 +14843,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28387,
+   "t_click": 28647,
    "box": [
     136,
     666,
@@ -14864,7 +14864,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 28948,
+   "t_click": 29209,
    "box": [
     156,
     668,
@@ -14885,7 +14885,7 @@
    "to": 11,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 29635,
+   "t_click": 29909,
    "box": [
     175,
     682,
@@ -14906,7 +14906,7 @@
    "to": 12,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 30322,
+   "t_click": 30609,
    "box": [
     195,
     682,
@@ -14927,7 +14927,7 @@
    "to": 13,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 30998,
+   "t_click": 31312,
    "box": [
     214,
     697,
@@ -14948,7 +14948,7 @@
    "to": 14,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 31682,
+   "t_click": 32005,
    "box": [
     233,
     697,
@@ -14959,7 +14959,9 @@
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
-   "live": [],
+   "live": [
+    "\u201cI met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.\u201d"
+   ],
    "vibrate": []
   },
   {
@@ -14969,7 +14971,7 @@
    "to": 15,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 32365,
+   "t_click": 32687,
    "box": [
     252,
     697,
@@ -14990,7 +14992,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33050,
+   "t_click": 33371,
    "box": [
     159,
     705,
@@ -15011,7 +15013,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33610,
+   "t_click": 33933,
    "box": [
     18,
     713,
@@ -15032,7 +15034,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34167,
+   "t_click": 34495,
    "box": [
     269,
     713,
@@ -15053,7 +15055,7 @@
    "to": 16,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 34726,
+   "t_click": 35055,
    "box": [
     206,
     697,
@@ -15074,7 +15076,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35400,
+   "t_click": 35738,
    "box": [
     96,
     711,
@@ -15095,7 +15097,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35960,
+   "t_click": 36298,
    "box": [
     33,
     87,
@@ -15116,7 +15118,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36518,
+   "t_click": 36857,
    "box": [
     18,
     713,
@@ -15137,7 +15139,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37077,
+   "t_click": 37418,
    "box": [
     269,
     713,
@@ -15158,7 +15160,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37636,
+   "t_click": 37979,
    "box": [
     156,
     668,
@@ -15179,7 +15181,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38197,
+   "t_click": 38541,
    "box": [
     175,
     682,
@@ -15200,7 +15202,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38756,
+   "t_click": 39104,
    "box": [
     195,
     682,
@@ -15221,7 +15223,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39316,
+   "t_click": 39666,
    "box": [
     214,
     697,
@@ -15242,7 +15244,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39875,
+   "t_click": 40229,
    "box": [
     233,
     697,
@@ -15265,7 +15267,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40434,
+   "t_click": 40792,
    "box": [
     252,
     697,
@@ -15286,7 +15288,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40993,
+   "t_click": 41354,
    "box": [
     159,
     705,
@@ -15307,7 +15309,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41550,
+   "t_click": 41915,
    "box": [
     18,
     713,
@@ -15328,7 +15330,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42109,
+   "t_click": 42477,
    "box": [
     269,
     713,
@@ -15349,7 +15351,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42673,
+   "t_click": 43037,
    "box": [
     206,
     697,
@@ -15370,7 +15372,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43235,
+   "t_click": 43597,
    "box": [
     96,
     711,
@@ -15391,7 +15393,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43795,
+   "t_click": 44158,
    "box": [
     33,
     87,
@@ -15412,7 +15414,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44354,
+   "t_click": 44718,
    "box": [
     18,
     713,
@@ -15433,7 +15435,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44912,
+   "t_click": 45279,
    "box": [
     269,
     713,
@@ -15454,7 +15456,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45471,
+   "t_click": 45841,
    "box": [
     156,
     668,
@@ -15475,7 +15477,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46031,
+   "t_click": 46402,
    "box": [
     175,
     682,
@@ -15496,7 +15498,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46591,
+   "t_click": 46967,
    "box": [
     195,
     682,
@@ -15517,7 +15519,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47152,
+   "t_click": 47531,
    "box": [
     214,
     697,
@@ -15538,7 +15540,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47711,
+   "t_click": 48093,
    "box": [
     233,
     697,
@@ -15549,7 +15551,9 @@
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
-   "live": [],
+   "live": [
+    "\u201cBy the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.\u201d"
+   ],
    "vibrate": []
   },
   {
@@ -15559,7 +15563,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48270,
+   "t_click": 48654,
    "box": [
     252,
     697,
@@ -15580,7 +15584,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48830,
+   "t_click": 49215,
    "box": [
     159,
     705,
@@ -15601,7 +15605,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 49388,
+   "t_click": 49774,
    "box": [
     18,
     713,
@@ -15622,7 +15626,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 49947,
+   "t_click": 50333,
    "box": [
     269,
     713,
@@ -15643,7 +15647,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50513,
+   "t_click": 50895,
    "box": [
     206,
     697,
@@ -15664,7 +15668,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51074,
+   "t_click": 51456,
    "box": [
     96,
     711,
@@ -15685,7 +15689,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51633,
+   "t_click": 52016,
    "box": [
     33,
     87,
@@ -15706,7 +15710,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52200,
+   "t_click": 52586,
    "box": [
     18,
     713,
@@ -15727,7 +15731,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52758,
+   "t_click": 53146,
    "box": [
     269,
     713,
@@ -15748,7 +15752,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53319,
+   "t_click": 53707,
    "box": [
     156,
     668,
@@ -15769,7 +15773,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53878,
+   "t_click": 54268,
    "box": [
     175,
     682,
@@ -15790,7 +15794,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54437,
+   "t_click": 54831,
    "box": [
     195,
     682,
@@ -15811,7 +15815,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54996,
+   "t_click": 55393,
    "box": [
     214,
     697,
@@ -15832,30 +15836,9 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55557,
+   "t_click": 55955,
    "box": [
     233,
-    697,
-    11,
-    11
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 87,
-   "label": "Go to stop 7 of 7",
-   "from": 14,
-   "to": 15,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 56117,
-   "box": [
-    252,
     697,
     11,
     11
@@ -15870,13 +15853,34 @@
    "vibrate": []
   },
   {
+   "n": 87,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 56517,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
    "n": 88,
    "label": "Start using Confluence",
    "from": 15,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56677,
+   "t_click": 57078,
    "box": [
     159,
     705,
@@ -15897,7 +15901,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57235,
+   "t_click": 57637,
    "box": [
     18,
     713,
@@ -15918,7 +15922,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57793,
+   "t_click": 58199,
    "box": [
     269,
     713,
@@ -15939,7 +15943,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58356,
+   "t_click": 58761,
    "box": [
     206,
     697,
@@ -15960,7 +15964,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58917,
+   "t_click": 59322,
    "box": [
     96,
     711,
@@ -15981,7 +15985,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59478,
+   "t_click": 59884,
    "box": [
     33,
     87,
@@ -16002,7 +16006,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60036,
+   "t_click": 60445,
    "box": [
     18,
     713,
@@ -16023,7 +16027,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60593,
+   "t_click": 61004,
    "box": [
     269,
     713,
@@ -16044,7 +16048,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61153,
+   "t_click": 61564,
    "box": [
     156,
     668,
@@ -16065,7 +16069,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61713,
+   "t_click": 62126,
    "box": [
     175,
     682,
@@ -16086,7 +16090,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62273,
+   "t_click": 62688,
    "box": [
     195,
     682,
@@ -16107,7 +16111,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62833,
+   "t_click": 63249,
    "box": [
     214,
     697,
@@ -16128,30 +16132,9 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63392,
+   "t_click": 63811,
    "box": [
     233,
-    697,
-    11,
-    11
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 101,
-   "label": "Go to stop 7 of 7",
-   "from": 14,
-   "to": 15,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 63951,
-   "box": [
-    252,
     697,
     11,
     11
@@ -16166,13 +16149,34 @@
    "vibrate": []
   },
   {
+   "n": 101,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 64373,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
    "n": 102,
    "label": "Start using Confluence",
    "from": 15,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64511,
+   "t_click": 64934,
    "box": [
     159,
     705,
@@ -16193,7 +16197,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 65069,
+   "t_click": 65494,
    "box": [
     18,
     713,
@@ -16214,7 +16218,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 65627,
+   "t_click": 66052,
    "box": [
     269,
     713,
@@ -16235,7 +16239,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66192,
+   "t_click": 66612,
    "box": [
     206,
     697,
@@ -16256,7 +16260,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66750,
+   "t_click": 67172,
    "box": [
     96,
     711,
@@ -16277,7 +16281,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67309,
+   "t_click": 67732,
    "box": [
     33,
     87,
@@ -16298,7 +16302,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67867,
+   "t_click": 68292,
    "box": [
     18,
     713,
@@ -16319,7 +16323,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68426,
+   "t_click": 68854,
    "box": [
     269,
     713,
@@ -16340,7 +16344,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68986,
+   "t_click": 69415,
    "box": [
     156,
     668,
@@ -16361,7 +16365,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69544,
+   "t_click": 69976,
    "box": [
     175,
     682,
@@ -16382,7 +16386,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70103,
+   "t_click": 70538,
    "box": [
     195,
     682,
@@ -16403,7 +16407,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70662,
+   "t_click": 71101,
    "box": [
     214,
     697,
@@ -16424,7 +16428,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71223,
+   "t_click": 71664,
    "box": [
     233,
     697,
@@ -16445,7 +16449,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71782,
+   "t_click": 72226,
    "box": [
     252,
     697,
@@ -16468,7 +16472,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 72342,
+   "t_click": 72786,
    "box": [
     159,
     705,
@@ -16489,7 +16493,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 72902,
+   "t_click": 73346,
    "box": [
     18,
     713,
@@ -16510,7 +16514,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 73460,
+   "t_click": 73906,
    "box": [
     269,
     713,
@@ -16531,7 +16535,5915 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 74020,
+   "t_click": 74468,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 120,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 75031,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 121,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 75591,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 122,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 76150,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 123,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 76708,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 124,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 77268,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 125,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 77828,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 126,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 78389,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 127,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 78951,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 128,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 79512,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 129,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 80081,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201cI met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 130,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 80643,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 131,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 81200,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 132,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 81759,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 133,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 82319,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 134,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 82881,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 135,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 83440,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 136,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 83999,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 137,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 84559,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 138,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 85119,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 139,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 85680,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 140,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 86241,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 141,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 86803,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 142,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 87364,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 143,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 87926,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201clumi\u00e8re is here to be the flashlight of your literary and artistic shenanigans.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 144,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 88487,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 145,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 89047,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 146,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 89607,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 147,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 90167,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 148,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 90728,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 149,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 91288,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 150,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 91847,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 151,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 92407,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 152,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 92968,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 153,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 93529,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 154,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 94090,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 155,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 94651,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 156,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 95216,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 157,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 95778,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 158,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 96339,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 159,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 96897,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 160,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 97457,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 161,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 98016,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 162,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 98575,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 163,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 99135,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 164,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 99692,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 165,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 100260,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 166,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 100821,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 167,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 101381,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 168,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 101942,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 169,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 102504,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 170,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 103065,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 171,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 103626,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 172,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 104186,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201cI am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 173,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 104745,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 174,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 105304,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 175,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 105864,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 176,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 106424,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 177,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 106985,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 178,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 107546,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 179,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 108105,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 180,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 108665,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 181,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 109225,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 182,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 109787,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 183,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 110348,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 184,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 110910,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 185,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 111470,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 186,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 112030,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201cThis is when we need art most, when we need the artists within ourselves most.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 187,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 112589,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 188,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 113148,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 189,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 113708,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 190,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 114267,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 191,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 114827,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 192,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 115386,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 193,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 115946,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 194,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 116508,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 195,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 117067,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 196,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 117628,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 197,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 118192,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 198,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 118754,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 199,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 119315,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 200,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 119884,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201cI can wholeheartedly assure you that our blood and matter are all the same.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 201,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 120443,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 202,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 121001,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 203,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 121560,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 204,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 122121,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 205,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 122682,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 206,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 123241,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 207,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 123801,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 208,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 124365,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 209,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 124926,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 210,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 125486,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 211,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 126048,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 212,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 126608,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 213,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 127172,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 214,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 127733,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 215,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 128293,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 216,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 128852,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 217,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 129414,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 218,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 129975,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 219,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 130535,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 220,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 131094,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 221,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 131652,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 222,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 132212,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 223,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 132773,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 224,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 133333,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 225,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 133895,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 226,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 134457,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 227,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 135017,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 228,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 135577,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 229,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 136138,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201clumi\u00e8re is here to be the flashlight of your literary and artistic shenanigans.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 230,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 136698,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 231,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 137260,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 232,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 137821,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 233,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 138381,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 234,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 138940,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 235,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 139498,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 236,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 140059,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 237,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 140632,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 238,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 141193,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 239,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 141753,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 240,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 142314,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 241,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 142876,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 242,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 143437,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 243,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 144000,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201cBy the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 244,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 144561,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 245,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 145123,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 246,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 145684,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 247,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 146245,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 248,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 146805,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 249,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 147364,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 250,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 147926,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 251,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 148486,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 252,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 149049,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 253,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 149610,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 254,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 150171,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 255,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 150731,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 256,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 151292,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 257,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 151852,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201cI am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 258,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 152412,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 259,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 152987,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 260,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 153546,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 261,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 154107,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 262,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 154666,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 263,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 155226,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 264,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 155787,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 265,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 156352,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 266,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 156914,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 267,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 157476,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 268,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 158037,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 269,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 158599,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 270,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 159160,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 271,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 159719,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 272,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 160279,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 273,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 160840,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 274,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 161399,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 275,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 161960,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 276,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 162519,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 277,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 163079,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 278,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 163640,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 279,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 164202,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 280,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 164764,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 281,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 165325,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 282,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 165884,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 283,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 166448,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 284,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 167010,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 285,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 167577,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 286,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 168138,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201cI can wholeheartedly assure you that our blood and matter are all the same.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 287,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 168701,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 288,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 169263,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 289,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 169826,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 290,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 170386,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 291,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 170947,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 292,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 171509,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 293,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 172071,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 294,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 172633,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 295,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 173194,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 296,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 173755,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 297,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 174315,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 298,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 174876,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 299,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 175436,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 300,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 175995,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201cI met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 301,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 176562,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 302,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 177124,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 303,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 177684,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 304,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 178244,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 305,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 178804,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 306,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 179370,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 307,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 179930,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 308,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 180493,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 309,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 181056,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 310,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 181620,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 311,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 182180,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 312,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 182741,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 313,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 183301,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 314,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 183861,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201clumi\u00e8re is here to be the flashlight of your literary and artistic shenanigans.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 315,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 184421,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 316,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 184982,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 317,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 185543,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 318,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 186102,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 319,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 186661,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 320,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 187225,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 321,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 187793,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 322,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 188353,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 323,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 188914,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 324,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 189476,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 325,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 190037,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 326,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 190598,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 327,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 191159,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 328,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 191719,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 329,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 192280,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 330,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 192840,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 331,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 193401,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 332,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 193962,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 333,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 194522,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 334,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 195084,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 335,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 195652,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 336,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 196213,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 337,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 196779,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 338,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 197341,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 339,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 197902,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 340,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 198462,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 341,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 199023,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 342,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 199584,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 343,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 200146,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201cI am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 344,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 200708,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 345,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 201270,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 346,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 201831,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 347,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 202392,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 348,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 202954,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 349,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 203515,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 350,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 204077,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 351,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 204639,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 352,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 205200,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 353,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 205764,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 354,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 206325,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 355,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 206884,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 356,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 207445,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 357,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 208015,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201cThis is when we need art most, when we need the artists within ourselves most.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 358,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 208576,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 359,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 209138,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 360,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 209696,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 361,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 210255,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 362,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 210821,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 363,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 211383,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 364,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 211945,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 365,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 212510,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 366,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 213073,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 367,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 213634,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 368,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 214195,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 369,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 214755,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 370,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 215315,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 371,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 215877,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "\u201cI can wholeheartedly assure you that our blood and matter are all the same.\u201d"
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 372,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 216440,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 373,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 217001,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 374,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 217559,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 375,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 218118,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 376,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 218678,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 377,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 219243,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 378,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 219804,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 379,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 220365,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 380,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 220925,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 381,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 221486,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 382,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 222046,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 383,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 222606,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 384,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 223165,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 385,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 223726,
+   "box": [
+    206,
+    697,
+    98,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 386,
+   "label": "Back",
+   "from": 16,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 224286,
+   "box": [
+    96,
+    711,
+    99,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 387,
+   "label": "Skip tour",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 224846,
+   "box": [
+    33,
+    87,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 388,
+   "label": "Calibration readout",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 225406,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 389,
+   "label": "Replay the guided tour",
+   "from": 2,
+   "to": 9,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 225966,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 390,
+   "label": "Go to stop 2 of 7",
+   "from": 9,
+   "to": 10,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 226528,
+   "box": [
+    156,
+    668,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 391,
+   "label": "Go to stop 3 of 7",
+   "from": 10,
+   "to": 11,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 227089,
+   "box": [
+    175,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 392,
+   "label": "Go to stop 4 of 7",
+   "from": 11,
+   "to": 12,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 227649,
+   "box": [
+    195,
+    682,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 393,
+   "label": "Go to stop 5 of 7",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 228221,
+   "box": [
+    214,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 394,
+   "label": "Go to stop 6 of 7",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 228783,
+   "box": [
+    233,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 395,
+   "label": "Go to stop 7 of 7",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 229348,
+   "box": [
+    252,
+    697,
+    11,
+    11
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 396,
+   "label": "Start using Confluence",
+   "from": 15,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 229912,
+   "box": [
+    159,
+    705,
+    193,
+    69
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 397,
+   "label": "Calibration readout",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 230472,
+   "box": [
+    18,
+    713,
+    131,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 398,
+   "label": "Replay the guided tour",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 231033,
+   "box": [
+    269,
+    713,
+    113,
+    48
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 399,
+   "label": "Next",
+   "from": 4,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 231593,
    "box": [
     206,
     697,
@@ -16756,7 +22668,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1629.2999999999884,
+  "first_gesture_ms": 1645.300000000003,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

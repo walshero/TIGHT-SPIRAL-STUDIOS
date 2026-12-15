@@ -1,17 +1,14 @@
 # Studio Senses: play-lane run
 
-8 builds. 8 pass all senses.
+1 builds. 0 pass all senses.
 
 | Build | Verdict | Blocking findings | By sense |
 |---|---|---|---|
-| review-ai-resilient-assignment | PASS | 0 | none |
-| review-close-the-loop | PASS | 0 | none |
-| review-real-cost | PASS | 0 | none |
-| review-score-the-room | PASS | 0 | none |
-| review-the-viscosity | PASS | 0 | none |
-| review-update-the-model | PASS | 0 | none |
-| review-who-holds-the-room | PASS | 0 | none |
-| review-whose-draft | PASS | 0 | none |
+| review-confluence-v49 | HALT | 166 | eyes 162, top floor 4 |
 
 ## First blocking line per sense
+
+### review-confluence-v49
+- **top floor:** HALT T1 iphone: 4 buried text: mh-eyebrow "MassBay Community College · English Depa" under splash-overlay open
+- **eyes:** EMOJI in rendered text: "☰"
 

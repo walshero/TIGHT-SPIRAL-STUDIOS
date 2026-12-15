@@ -7,7 +7,7 @@ feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./review-confluence-v49.html
   SENSES CRAWL  review-confluence-v49.html  md5 caca253dc0257de783ca49597f57b26b
-    states 17 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    states 17 · steps 400 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-confluence-v49/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
@@ -15,13 +15,13 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-confluence-v49.html  md5 caca253dc0257de783ca49597f57b26b  (120 taps, 17 states)
+  STUDIO FINGERS · PLAY  review-confluence-v49.html  md5 caca253dc0257de783ca49597f57b26b  (400 taps, 17 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-confluence-v49.html
     taps 7  answered 7  median first answer ~60 ms
-    frames 1588  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 1591  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -74,7 +74,154 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
          CONTRAST [default] textpath "5 OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
          CONTRAST [default] textpath "COURSE SLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
          CONTRAST [default] textpath "EN101 → ESL" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
-         ... +148 more
+         CONTRAST [default] textpath "ASSIGNMENT" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [default] textpath "OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [default] text "Student" = 1.1:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [default] text "CLICK TO ENTER" = 2.2:1 on IMAGE/GRADIENT (floor 4.5)
+         OBSCURED [default] div covers 100% of a line of "Tour" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
+         OBSCURED [default] div covers 100% of a line of "Calibration" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
+         OBSCURED [default] focused a "lumierelitmag.com ↗" is more than half hidden under div (SC 2.4.11). Add scroll-padding.
+         CONTRAST [skin-xenos] p.splash-eyebrow "What Confluence is" = 3.9:1 (floor 4.5, ground div.splash-card)
+         CONTRAST [skin-xenos] span "Tour" = 4.2:1 (floor 4.5, ground button.splash-fab)
+         CONTRAST [skin-xenos] span.mh-eyebrow "MassBay Community Colleg" = 3.8:1 (floor 4.5, ground header.mh)
+         CONTRAST [skin-xenos] div.circles-kicker "MassBay Community Colleg" = 3.0:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [skin-xenos] p.circles-sub "Click any ring to explor" = 2.9:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [skin-xenos] textpath "COMMUNITY · lumière · PU" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-xenos] textpath "CIVIC VOICE · AWARDS · A" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-xenos] textpath "GRADUATION COMPETENCIES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-xenos] textpath "INSTITUTIONAL OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-xenos] textpath "PROGRAM PLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-xenos] textpath "5 OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-xenos] textpath "COURSE SLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-xenos] textpath "EN101 → ESL" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-xenos] textpath "ASSIGNMENT" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-xenos] textpath "OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-xenos] text "Student" = 1.1:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-xenos] text "CLICK TO ENTER" = 2.2:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-tron] p.splash-eyebrow "What Confluence is" = 3.9:1 (floor 4.5, ground div.splash-card)
+         CONTRAST [skin-tron] span "Tour" = 4.2:1 (floor 4.5, ground button.splash-fab)
+         CONTRAST [skin-tron] span.mh-eyebrow "MassBay Community Colleg" = 3.8:1 (floor 4.5, ground header.mh)
+         CONTRAST [skin-tron] div.circles-kicker "MassBay Community Colleg" = 3.0:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [skin-tron] p.circles-sub "Click any ring to explor" = 2.9:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [skin-tron] textpath "COMMUNITY · lumière · PU" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-tron] textpath "CIVIC VOICE · AWARDS · A" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-tron] textpath "GRADUATION COMPETENCIES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-tron] textpath "INSTITUTIONAL OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-tron] textpath "PROGRAM PLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-tron] textpath "5 OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-tron] textpath "COURSE SLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-tron] textpath "EN101 → ESL" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-tron] textpath "ASSIGNMENT" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-tron] textpath "OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-tron] text "Student" = 1.1:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-tron] text "CLICK TO ENTER" = 2.2:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-lumi] p.splash-eyebrow "What Confluence is" = 3.9:1 (floor 4.5, ground div.splash-card)
+         CONTRAST [skin-lumi] span "Tour" = 4.2:1 (floor 4.5, ground button.splash-fab)
+         CONTRAST [skin-lumi] span.mh-eyebrow "MassBay Community Colleg" = 3.8:1 (floor 4.5, ground header.mh)
+         CONTRAST [skin-lumi] div.circles-kicker "MassBay Community Colleg" = 3.0:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [skin-lumi] p.circles-sub "Click any ring to explor" = 2.9:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [skin-lumi] textpath "COMMUNITY · lumière · PU" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-lumi] textpath "CIVIC VOICE · AWARDS · A" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-lumi] textpath "GRADUATION COMPETENCIES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-lumi] textpath "INSTITUTIONAL OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-lumi] textpath "PROGRAM PLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-lumi] textpath "5 OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-lumi] textpath "COURSE SLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-lumi] textpath "EN101 → ESL" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-lumi] textpath "ASSIGNMENT" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-lumi] textpath "OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-lumi] text "Student" = 1.1:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-lumi] text "CLICK TO ENTER" = 2.2:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-aurora] p.splash-eyebrow "What Confluence is" = 3.9:1 (floor 4.5, ground div.splash-card)
+         CONTRAST [skin-aurora] span "Tour" = 4.2:1 (floor 4.5, ground button.splash-fab)
+         CONTRAST [skin-aurora] span.mh-eyebrow "MassBay Community Colleg" = 3.8:1 (floor 4.5, ground header.mh)
+         CONTRAST [skin-aurora] div.circles-kicker "MassBay Community Colleg" = 3.0:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [skin-aurora] p.circles-sub "Click any ring to explor" = 2.9:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [skin-aurora] textpath "COMMUNITY · lumière · PU" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-aurora] textpath "CIVIC VOICE · AWARDS · A" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-aurora] textpath "GRADUATION COMPETENCIES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-aurora] textpath "INSTITUTIONAL OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-aurora] textpath "PROGRAM PLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-aurora] textpath "5 OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-aurora] textpath "COURSE SLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-aurora] textpath "EN101 → ESL" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-aurora] textpath "ASSIGNMENT" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-aurora] textpath "OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-aurora] text "Student" = 1.1:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [skin-aurora] text "CLICK TO ENTER" = 2.2:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [a11y-contrast] div.circles-kicker "MassBay Community Colleg" = 3.5:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [a11y-contrast] p.circles-sub "Click any ring to explor" = 3.3:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [a11y-contrast] textpath "COMMUNITY · lumière · PU" = 2.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [a11y-contrast] textpath "CIVIC VOICE · AWARDS · A" = 2.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [a11y-contrast] textpath "GRADUATION COMPETENCIES" = 2.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [a11y-contrast] textpath "INSTITUTIONAL OUTCOMES" = 2.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [a11y-contrast] textpath "PROGRAM PLOs" = 2.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [a11y-contrast] textpath "5 OUTCOMES" = 2.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [a11y-contrast] textpath "COURSE SLOs" = 2.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [a11y-contrast] textpath "EN101 → ESL" = 2.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [a11y-contrast] textpath "ASSIGNMENT" = 2.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [a11y-contrast] textpath "OUTCOMES" = 2.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [a11y-contrast] text "Student" = 1.0:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [a11y-contrast] text "CLICK TO ENTER" = 2.5:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] p.splash-eyebrow "What Confluence is" = 3.9:1 (floor 4.5, ground div.splash-card)
+         CONTRAST [prefers-dark] span "Tour" = 4.2:1 (floor 4.5, ground button.splash-fab)
+         CONTRAST [prefers-dark] span.mh-eyebrow "MassBay Community Colleg" = 3.8:1 (floor 4.5, ground header.mh)
+         CONTRAST [prefers-dark] div.circles-kicker "MassBay Community Colleg" = 3.0:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [prefers-dark] p.circles-sub "Click any ring to explor" = 2.9:1 (floor 4.5, ground div.circles-stage)
+         CONTRAST [prefers-dark] textpath "COMMUNITY · lumière · PU" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] textpath "CIVIC VOICE · AWARDS · A" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] textpath "GRADUATION COMPETENCIES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] textpath "INSTITUTIONAL OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] textpath "PROGRAM PLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] textpath "5 OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] textpath "COURSE SLOs" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] textpath "EN101 → ESL" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] textpath "ASSIGNMENT" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] textpath "OUTCOMES" = 1.8:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] text "Student" = 1.1:1 on IMAGE/GRADIENT (floor 4.5)
+         CONTRAST [prefers-dark] text "CLICK TO ENTER" = 2.2:1 on IMAGE/GRADIENT (floor 4.5)
+         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --pine is BOTH text and decoration. Light may be dim; text may not. Split it.
+         TOKEN_ROLE --red is BOTH text and decoration. Light may be dim; text may not. Split it.
+         STOP_SEPARATION '(default)' and 'skin-xenos' differ by only 0.000 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION '(default)' and 'skin-tron' differ by only 0.000 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION '(default)' and 'skin-lumi' differ by only 0.000 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION '(default)' and 'skin-aurora' differ by only 0.000 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION '(default)' and 'a11y-contrast' differ by only 0.035 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION 'skin-xenos' and 'skin-tron' differ by only 0.000 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION 'skin-xenos' and 'skin-lumi' differ by only 0.000 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION 'skin-xenos' and 'skin-aurora' differ by only 0.000 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION 'skin-xenos' and 'a11y-contrast' differ by only 0.035 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION 'skin-tron' and 'skin-lumi' differ by only 0.000 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION 'skin-tron' and 'skin-aurora' differ by only 0.000 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION 'skin-tron' and 'a11y-contrast' differ by only 0.035 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION 'skin-lumi' and 'skin-aurora' differ by only 0.000 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION 'skin-lumi' and 'a11y-contrast' differ by only 0.035 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         STOP_SEPARATION 'skin-aurora' and 'a11y-contrast' differ by only 0.035 luminance (floor 0.12). A knob that changes nothing is a WALL.
+         FOCUS [default] circle has no visible focus ring
+         TOUCH_TARGET [default] button.splash-dot 14x14px (floor 44)
+         TOUCH_TARGET [default] button.splash-dot 11x11px (floor 44)
+         TOUCH_TARGET [default] button.mh-chip 160x31px (floor 44)
+         TOUCH_TARGET [default] button.mh-chip 183x31px (floor 44)
+         TOUCH_TARGET [default] input 160x40px (floor 44)
+         TOUCH_TARGET [default] select 177x40px (floor 44)
+         TOUCH_TARGET [default] button.ovw-collapse-btn 40x40px (floor 44)
+         TOUCH_TARGET [default] button.qr-btn 30x30px (floor 44)
+         TOUCH_TARGET [default] a 193x21px (floor 44)
+         TOUCH_TARGET [default] a 205x21px (floor 44)
+         ESCAPED_TEXT [default x1.0] h3 "What Students Have Made" leaves viewport by 53px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x1.0] a "lumierelitmag.com ↗" leaves viewport by 53px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x1.0] h3 "Where They Are Now" leaves viewport by 201px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x1.0] span "lumiere Issue 10 · Editors C" leaves viewport by 201px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x1.5] button.bnav-btn "Submit" leaves nav.bottom-nav by 51px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x1.5] button.bnav-btn "More" leaves nav.bottom-nav by 105px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] button.mh-chip "PRE·prototype" leaves div.mh-top by 50px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] button.bnav-btn "Norming" leaves nav.bottom-nav by 43px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] button.bnav-btn "Submit" leaves nav.bottom-nav by 116px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] button.bnav-btn "More" leaves nav.bottom-nav by 170px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] a "litmag@massbay.edu" leaves div.warn-box by 51px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] span "Submit" leaves div.honors-placeholder by 14px on the X axis. A word outside its box is a word the reader has to chase.
+         ESCAPED_TEXT [default x2.0] a "mwalsh@massbay.edu" leaves div.honors-placeholder by 14px on the X axis. A word outside its box is a word the reader has to chase.
          NONTEXT_GHOST [default] circle.gap-arc.dir-cw.a5 in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
          NONTEXT_GHOST [default] circle.gap-arc.dir-ccw.a4 in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
          NONTEXT_GHOST [default] circle.gap-arc.dir-cw.a3 in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
@@ -88,6 +235,6 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
     === 1 of 1 at HALT ===
 -- personas
   PERSONAS  review-confluence-v49.html  md5 caca253dc0257de783ca49597f57b26b
-    sighted.md 247 lines · ear.md 223 lines · fingers-states.json: 135 under-floor targets across 17 states
+    sighted.md 527 lines · ear.md 503 lines · fingers-states.json: 135 under-floor targets across 17 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-confluence-v49; they predict, the founder's play grades)
 exit=1
