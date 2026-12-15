@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-confluence-v50.html
 
-build review-confluence-v50.html · md5 43e880afe1a73278a958a159e7e00e99 · crawled 2026-12-15T22:41:07+0000 · viewport 400x840
+build review-confluence-v50.html · md5 16996fc0e57e0e7357a2d77635b34e11 · crawled 2026-12-15T22:53:51+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -326,1299 +326,6 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
 - link "Skip to main content":
   - /url: "#main-content"
 - button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size Off"
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water ✓On" [pressed]
-    - button "Xenos Craft · cut paper"
-    - button "Tron System · luminous grid"
-    - button "Luminocity Growth · warm glow"
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: Aurora joyful-clarity theme applied.
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to 
-```
-
-## State 6  (reached by: step 7: Larger text Increases base font size)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size On" [pressed]
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water ✓On" [pressed]
-    - button "Xenos Craft · cut paper"
-    - button "Tron System · luminous grid"
-    - button "Luminocity Growth · warm glow"
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: Aurora joyful-clarity theme applied.
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the c
-```
-
-## State 7  (reached by: step 10: Xenos Craft · cut paper)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size Off"
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water"
-    - button "Xenos Craft · cut paper ✓On" [pressed]
-    - button "Tron System · luminous grid"
-    - button "Luminocity Growth · warm glow"
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: Xenos craft theme applied.
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to enter.
-   
-```
-
-## State 8  (reached by: step 11: Tron System · luminous grid)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size Off"
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water"
-    - button "Xenos Craft · cut paper"
-    - button "Tron System · luminous grid ✓On" [pressed]
-    - button "Luminocity Growth · warm glow"
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: Tron system theme applied.
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to enter.
-   
-```
-
-## State 9  (reached by: step 12: Luminocity Growth · warm glow)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size Off"
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water"
-    - button "Xenos Craft · cut paper"
-    - button "Tron System · luminous grid"
-    - button "Luminocity Growth · warm glow ✓On" [pressed]
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: Luminocity growth theme applied.
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to ente
-```
-
-## State 10  (reached by: step 21: Calibration readout)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Overview Sections visited 1 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to enter.
-    - img "Confluence outcome architecture":
-      - button "Community ring"
-      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
-      - button "Graduation competencies ring"
-      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
-      - button "Program learning outcomes ring"
-      - text: PROGRAM PLOs5 OUTCOMES
-      - button "Course learning objectives ring"
-      - text: COURSE SLOsEN101 → ESL
-      - button "Assignment outcomes ring"
-      - text: ASSIGNMENTOUTCOMES
-      - button "Student center"
-      - text: Student CLICK TO ENTER
-    - region "Student voices":
-      - text: “I am not a lone being, grown solely 
-```
-
-## State 11  (reached by: step 22: Accessibility options)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size Off"
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water"
-    - button "Xenos Craft · cut paper ✓On" [pressed]
-    - button "Tron System · luminous grid"
-    - button "Luminocity Growth · warm glow"
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: Xenos craft theme applied.
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Overview Sections visited 1 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-```
-
-## State 12  (reached by: step 23: Your confluence progress: 0 percent, Awaiting your first pro)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Overview Sections visited 1 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to enter.
-    - img "Confluence outcome architecture":
-      - button "Community ring"
-      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
-      - button "Graduation competencies ring"
-      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
-      - button "Program learning outcomes ring"
-      - text: PROGRAM PLOs5 OUTCOMES
-      - button "Course learning objectives ring"
-      - text: COURSE SLOsEN101 → ESL
-      - button "Assignment outcomes ring"
-      - text: ASSIGNMENTOUTCOMES
-      - button "Student center"
-      - text: Student CLICK TO ENTER
-    - region "Student voices":
-      - text: “I am not a lone being, grown solely 
-```
-
-## State 13  (reached by: step 34: Previous)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Overview Sections visited 1 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to enter.
-    - img "Confluence outcome architecture":
-      - button "Community ring"
-      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
-      - button "Graduation competencies ring"
-      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
-      - button "Program learning outcomes ring"
-      - text: PROGRAM PLOs5 OUTCOMES
-      - button "Course learning objectives ring"
-      - text: COURSE SLOsEN101 → ESL
-      - button "Assignment outcomes ring"
-      - text: ASSIGNMENTOUTCOMES
-      - button "Student center"
-      - text: Student CLICK TO ENTER
-    - region "Student voices":
-      - text: “This is when we need art most, when 
-```
-
-## State 14  (reached by: step 36: Community ring)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Overview Sections visited 1 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to enter.
-    - img "Confluence outcome architecture":
-      - button "Community ring"
-      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
-      - button "Graduation competencies ring"
-      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
-      - button "Program learning outcomes ring"
-      - text: PROGRAM PLOs5 OUTCOMES
-      - button "Course learning objectives ring"
-      - text: COURSE SLOsEN101 → ESL
-      - button "Assignment outcomes ring"
-      - text: ASSIGNMENTOUTCOMES
-      - button "Student center"
-      - text: Student CLICK TO ENTER
-    - region "Student voices":
-      - text: “I can wholeheartedly assure you that
-```
-
-## State 15  (reached by: step 38: Open navigation menu)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Overview Sections visited 1 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu" [expanded]
-  - dialog "Navigation menu":
-    - button "Overview"
-    - button "Why Assessment"
-    - button "Student View"
-    - button "Course Map"
-    - button "Program Review"
-    - button "Outcomes Irrigation"
-    - button "Assessment Guide"
-    - button "Submit Sample"
-    - button "Norming"
-    - button "Coordinator"
-    - button "Faculty Directory"
-    - button "Materials"
-    - button "Scholars"
-    - button "About / Scope"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to enter.
-    - img "Confluence outcome architecture":
-      - button "Community ring"
-      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
-      - button "Graduation competencies ring"
-      - text: GRADUAT
-```
-
-## State 16  (reached by: step 39: Why Assessment)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Why Sections visited 2 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Why Assessment
-    - heading "Why we do this at all" [level=2]
-    - paragraph: Before the rubrics and the rounds of norming, the plain version. Assessment is, in Linda Suskie's words, deciding what we want students to learn and making sure they learn it. Everything else in this hub is in service of that one sentence.
-    - paragraph:
-      - text: If you have ever sat through an assessment meeting wondering what it was
-      - emphasis: for
-      - text: ", you are in good company. The honest answer is that most of the work goes to gathering evidence, and the part that actually matters — going back and changing how we teach — is the part that most often never happens."
-    - note "Research finding that motivates this hub":
-      - text: 6%
-      - paragraph: When Trudy Banta and colleagues reviewed 146 institutional accounts of good assessment practice, only about six 
-```
-
-## State 17  (reached by: step 40: Sources & full citations)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Why Sections visited 2 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Why Assessment
-    - heading "Why we do this at all" [level=2]
-    - paragraph: Before the rubrics and the rounds of norming, the plain version. Assessment is, in Linda Suskie's words, deciding what we want students to learn and making sure they learn it. Everything else in this hub is in service of that one sentence.
-    - paragraph:
-      - text: If you have ever sat through an assessment meeting wondering what it was
-      - emphasis: for
-      - text: ", you are in good company. The honest answer is that most of the work goes to gathering evidence, and the part that actually matters — going back and changing how we teach — is the part that most often never happens."
-    - note "Research finding that motivates this hub":
-      - text: 6%
-      - paragraph: When Trudy Banta and colleagues reviewed 146 institutional accounts of good assessment practice, only about six 
-```
-
-## State 18  (reached by: step 41: Core runs offline; one optional feature connects. Open full )
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Why Sections visited 2 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: About This App
-    - heading "Scope, Sources & Build Log" [level=2]
-    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
-    - strong: "Built by:"
-    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
-    - strong: "Institution:"
-    - text: Massachusetts Bay Community College
-    - strong: "Version:"
-    - text: v50 — December 2026
-    - strong: "Routing:"
-    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
-    - heading "Open Items Before Deployment" [level=3]
-    - table:
-      - rowgroup:
-        - row "Item Status Action":
-          - columnheader "Item"
-          - columnheader "Status"
-          - columnheader "Action"
-      - rowgroup:
-        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
-          - cell "John Donato emai
-```
-
-## State 19  (reached by: step 42: Rings Texture carries hierarchy, not color alone)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Why Sections visited 2 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: About This App
-    - heading "Scope, Sources & Build Log" [level=2]
-    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
-    - strong: "Built by:"
-    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
-    - strong: "Institution:"
-    - text: Massachusetts Bay Community College
-    - strong: "Version:"
-    - text: v50 — December 2026
-    - strong: "Routing:"
-    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
-    - heading "Open Items Before Deployment" [level=3]
-    - table:
-      - rowgroup:
-        - row "Item Status Action":
-          - columnheader "Item"
-          - columnheader "Status"
-          - columnheader "Action"
-      - rowgroup:
-        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
-          - cell "John Donato emai
-```
-
-## State 20  (reached by: step 45: Access Accessibility is the design, not a setting)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size Off"
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water"
-    - button "Xenos Craft · cut paper ✓On" [pressed]
-    - button "Tron System · luminous grid"
-    - button "Luminocity Growth · warm glow"
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: Xenos craft theme applied.
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Why Sections visited 2 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - 
-```
-
-## State 21  (reached by: step 46: Survive One file, no lock-in, portable to other colleges)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size Off"
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water"
-    - button "Xenos Craft · cut paper"
-    - button "Tron System · luminous grid ✓On" [pressed]
-    - button "Luminocity Growth · warm glow"
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: Tron system theme applied.
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Why Sections visited 2 Visual theme Tron Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - o
-```
-
-## State 22  (reached by: step 47: Reduce motion Stops the flowing header and animations)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Why Sections visited 2 Visual theme Tron Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: About This App
-    - heading "Scope, Sources & Build Log" [level=2]
-    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
-    - strong: "Built by:"
-    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
-    - strong: "Institution:"
-    - text: Massachusetts Bay Community College
-    - strong: "Version:"
-    - text: v50 — December 2026
-    - strong: "Routing:"
-    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
-    - heading "Open Items Before Deployment" [level=3]
-    - table:
-      - rowgroup:
-        - row "Item Status Action":
-          - columnheader "Item"
-          - columnheader "Status"
-          - columnheader "Action"
-      - rowgroup:
-        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
-          - cell "John Donato email
-```
-
-## State 23  (reached by: step 48: Replay the guided tour)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- dialog "Many streams, one channel":
-  - button "Skip tour"
-  - paragraph: What Confluence is
-  - heading "Many streams, one channel" [level=2]
-  - paragraph: Course outcomes, program goals, and institutional learning outcomes feed one shared current. Confluence is where they meet and become legible together.
-  - tablist "Tour stops":
-    - tab "Go to stop 1 of 7"
-    - tab "Go to stop 2 of 7"
-    - tab "Go to stop 3 of 7"
-    - tab "Go to stop 4 of 7"
-    - tab "Go to stop 5 of 7"
-    - tab "Go to stop 6 of 7"
-    - tab "Go to stop 7 of 7"
-  - button "Back" [disabled]
-  - button "Next"
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Why Sections visited 2 Visual theme Tron Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- text: Confluence is an assessment hub designed by Matt Walsh, Professor of English · MassBay Community College · v7, June 2026
-- 'button "Your confluence progress: 0 percent, Awaiting your first program. Open to choose how it is shown."': 0% Not started
-- text: Progress instrument changed to Channel.
-```
-
-## State 24  (reached by: step 50: Graduation competencies ring)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size Off"
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water"
-    - button "Xenos Craft · cut paper"
-    - button "Tron System · luminous grid ✓On" [pressed]
-    - button "Luminocity Growth · warm glow"
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: Tron system theme applied.
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Overview Sections visited 3 Visual theme Tron Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-
-```
-
-## State 25  (reached by: step 55: Larger text Increases base font size)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size On" [pressed]
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water"
-    - button "Xenos Craft · cut paper"
-    - button "Tron System · luminous grid ✓On" [pressed]
-    - button "Luminocity Growth · warm glow"
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: Tron system theme applied.
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Overview Sections visited 3 Visual theme Tron Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option
-```
-
-## State 26  (reached by: step 59: Luminocity Growth · warm glow)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size Off"
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water"
-    - button "Xenos Craft · cut paper"
-    - button "Tron System · luminous grid"
-    - button "Luminocity Growth · warm glow ✓On" [pressed]
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: Luminocity growth theme applied.
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Overview Sections visited 3 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - opt
-```
-
-## State 27  (reached by: step 65: Your confluence progress: 0 percent, Awaiting your first pro)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
 - button "Accessibility options": Accessibility
 - button "Open the navigation wheel": Navigate
 - button "Calibration readout": Calibration
@@ -1676,255 +383,7 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
     - strong: Staging · v
 ```
 
-## State 28  (reached by: step 66: Practice progress 2 on Channel)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to enter.
-    - img "Confluence outcome architecture":
-      - button "Community ring"
-      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
-      - button "Graduation competencies ring"
-      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
-      - button "Program learning outcomes ring"
-      - text: PROGRAM PLOs5 OUTCOMES
-      - button "Course learning objectives ring"
-      - text: COURSE SLOsEN101 → ESL
-      - button "Assignment outcomes ring"
-      - text: ASSIGNMENTOUTCOMES
-      - button "Student center"
-      - text: Student CLICK TO ENTER
-    - region "Student voices":
-      - text: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.”
-      - link "Lena Sebugwawo, EN202 · lumière Issue 9":
-        - /url: https://www.lumierelitmag.com
-      - button "Previous": ←
-      - button "Next": →
-    - strong: Staging · v
-```
-
-## State 29  (reached by: step 67: Practice progress 3 on Channel)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to enter.
-    - img "Confluence outcome architecture":
-      - button "Community ring"
-      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
-      - button "Graduation competencies ring"
-      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
-      - button "Program learning outcomes ring"
-      - text: PROGRAM PLOs5 OUTCOMES
-      - button "Course learning objectives ring"
-      - text: COURSE SLOsEN101 → ESL
-      - button "Assignment outcomes ring"
-      - text: ASSIGNMENTOUTCOMES
-      - button "Student center"
-      - text: Student CLICK TO ENTER
-    - region "Student voices":
-      - text: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.”
-      - link "Lena Sebugwawo, EN202 · lumière Issue 9":
-        - /url: https://www.lumierelitmag.com
-      - button "Previous": ←
-      - button "Next": →
-    - strong: Staging · v
-```
-
-## State 30  (reached by: step 68: Practice progress 4 on Channel)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to enter.
-    - img "Confluence outcome architecture":
-      - button "Community ring"
-      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
-      - button "Graduation competencies ring"
-      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
-      - button "Program learning outcomes ring"
-      - text: PROGRAM PLOs5 OUTCOMES
-      - button "Course learning objectives ring"
-      - text: COURSE SLOsEN101 → ESL
-      - button "Assignment outcomes ring"
-      - text: ASSIGNMENTOUTCOMES
-      - button "Student center"
-      - text: Student CLICK TO ENTER
-    - region "Student voices":
-      - text: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.”
-      - link "Lena Sebugwawo, EN202 · lumière Issue 9":
-        - /url: https://www.lumierelitmag.com
-      - button "Previous": ←
-      - button "Next": →
-    - strong: Staging · v
-```
-
-## State 31  (reached by: step 69: Delta instrument. Spreading outward)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to enter.
-    - img "Confluence outcome architecture":
-      - button "Community ring"
-      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
-      - button "Graduation competencies ring"
-      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
-      - button "Program learning outcomes ring"
-      - text: PROGRAM PLOs5 OUTCOMES
-      - button "Course learning objectives ring"
-      - text: COURSE SLOsEN101 → ESL
-      - button "Assignment outcomes ring"
-      - text: ASSIGNMENTOUTCOMES
-      - button "Student center"
-      - text: Student CLICK TO ENTER
-    - region "Student voices":
-      - text: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.”
-      - link "Lena Sebugwawo, EN202 · lumière Issue 9":
-        - /url: https://www.lumierelitmag.com
-      - button "Previous": ←
-      - button "Next": →
-    - strong: Staging · v
-```
-
-## State 32  (reached by: step 71: Practice progress 2 on Delta)
+## State 6  (reached by: step 26: Previous)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -1986,69 +445,7 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
     - stron
 ```
 
-## State 33  (reached by: step 73: Practice progress 4 on Delta)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Overview ring expanded.
-    - button "Collapse the Overview ring to a progress bar": ×
-    - text: MassBay Community College · English Department
-    - paragraph: Click any ring to explore. Click the center to enter.
-    - img "Confluence outcome architecture":
-      - button "Community ring"
-      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
-      - button "Graduation competencies ring"
-      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
-      - button "Program learning outcomes ring"
-      - text: PROGRAM PLOs5 OUTCOMES
-      - button "Course learning objectives ring"
-      - text: COURSE SLOsEN101 → ESL
-      - button "Assignment outcomes ring"
-      - text: ASSIGNMENTOUTCOMES
-      - button "Student center"
-      - text: Student CLICK TO ENTER
-    - region "Student voices":
-      - text: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
-      - link "Georgia Oakley · lumière Issue 10":
-        - /url: https://www.lumierelitmag.com/raspberry
-      - button "Previous": ←
-      - button "Next": →
-    - stron
-```
-
-## State 34  (reached by: step 85: Done)
+## State 7  (reached by: step 27: Next)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -2111,7 +508,4273 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
     - text: Items ma
 ```
 
-## State 35  (reached by: step 88: Open navigation menu)
+## State 8  (reached by: step 28: Community ring)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Overview ring expanded.
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Click any ring to explore. Click the center to enter.
+    - img "Confluence outcome architecture":
+      - button "Community ring"
+      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
+      - button "Graduation competencies ring"
+      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
+      - button "Program learning outcomes ring"
+      - text: PROGRAM PLOs5 OUTCOMES
+      - button "Course learning objectives ring"
+      - text: COURSE SLOsEN101 → ESL
+      - button "Assignment outcomes ring"
+      - text: ASSIGNMENTOUTCOMES
+      - button "Student center"
+      - text: Student CLICK TO ENTER
+    - dialog "The Student":
+      - text: Center The Student
+      - paragraph: Confluence is built around student work. Every outcome, every rubric, every norming session exists to describe and develop what students can do. Click Enter to open the hub.
+      - button "Enter Hub →"
+      - button "Close"
+    - region "Student voices":
+      - text: “This is when
+```
+
+## State 9  (reached by: step 32: Why Assessment)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Why Assessment
+    - heading "Why we do this at all" [level=2]
+    - paragraph: Before the rubrics and the rounds of norming, the plain version. Assessment is, in Linda Suskie's words, deciding what we want students to learn and making sure they learn it. Everything else in this hub is in service of that one sentence.
+    - paragraph:
+      - text: If you have ever sat through an assessment meeting wondering what it was
+      - emphasis: for
+      - text: ", you are in good company. The honest answer is that most of the work goes to gathering evidence, and the part that actually matters — going back and changing how we teach — is the part that most often never happens."
+    - note "Research finding that motivates this hub":
+      - text: 6%
+      - paragraph: When Trudy Banta and colleagues reviewed 146 institutional accounts of good assessment practice, only about six percent showed evidence that student learning had actually improved — no matter what was measured. The loop almost never closes. Confluence is built to close it.
+    - paragraph:
+      - text: So this hub follows the water. A program outcome starts as a hope at the
+      - str
+```
+
+## State 10  (reached by: step 33: Sources & full citations)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Why Assessment
+    - heading "Why we do this at all" [level=2]
+    - paragraph: Before the rubrics and the rounds of norming, the plain version. Assessment is, in Linda Suskie's words, deciding what we want students to learn and making sure they learn it. Everything else in this hub is in service of that one sentence.
+    - paragraph:
+      - text: If you have ever sat through an assessment meeting wondering what it was
+      - emphasis: for
+      - text: ", you are in good company. The honest answer is that most of the work goes to gathering evidence, and the part that actually matters — going back and changing how we teach — is the part that most often never happens."
+    - note "Research finding that motivates this hub":
+      - text: 6%
+      - paragraph: When Trudy Banta and colleagues reviewed 146 institutional accounts of good assessment practice, only about six percent showed evidence that student learning had actually improved — no matter what was measured. The loop almost never closes. Confluence is built to close it.
+    - paragraph:
+      - text: So this hub follows the water. A program outcome starts as a hope at the
+      - str
+```
+
+## State 11  (reached by: step 34: Core runs offline; one optional feature connects. Open full )
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v50 — December 2026
+    - strong: "Routing:"
+    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
+    - heading "Open Items Before Deployment" [level=3]
+    - table:
+      - rowgroup:
+        - row "Item Status Action":
+          - columnheader "Item"
+          - columnheader "Status"
+          - columnheader "Action"
+      - rowgroup:
+        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
+          - cell "John Donato email domain"
+          - cell "VERIFY"
+          - cell "massby.edu or massbay.edu?"
+        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
+          - cell "Katie McGrath email spelling"
+          - cell "VERIFY"
+          - cell "kmcgath or kmcgrath?"
+       
+```
+
+## State 12  (reached by: step 35: Rings Texture carries hierarchy, not color alone)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v50 — December 2026
+    - strong: "Routing:"
+    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
+    - heading "Open Items Before Deployment" [level=3]
+    - table:
+      - rowgroup:
+        - row "Item Status Action":
+          - columnheader "Item"
+          - columnheader "Status"
+          - columnheader "Action"
+      - rowgroup:
+        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
+          - cell "John Donato email domain"
+          - cell "VERIFY"
+          - cell "massby.edu or massbay.edu?"
+        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
+          - cell "Katie McGrath email spelling"
+          - cell "VERIFY"
+          - cell "kmcgath or kmcgrath?"
+       
+```
+
+## State 13  (reached by: step 36: Skins A skin is a pedagogical stance, not decoration)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v50 — December 2026
+    - strong: "Routing:"
+    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
+    - heading "Open Items Before Deployment" [level=3]
+    - table:
+      - rowgroup:
+        - row "Item Status Action":
+          - columnheader "Item"
+          - columnheader "Status"
+          - columnheader "Action"
+      - rowgroup:
+        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
+          - cell "John Donato email domain"
+          - cell "VERIFY"
+          - cell "massby.edu or massbay.edu?"
+        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
+          - cell "Katie McGrath email spelling"
+          - cell "VERIFY"
+          - cell "kmcgath or kmcgrath?"
+       
+```
+
+## State 14  (reached by: step 37: Lens You norm in the picture you choose)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v50 — December 2026
+    - strong: "Routing:"
+    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
+    - heading "Open Items Before Deployment" [level=3]
+    - table:
+      - rowgroup:
+        - row "Item Status Action":
+          - columnheader "Item"
+          - columnheader "Status"
+          - columnheader "Action"
+      - rowgroup:
+        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
+          - cell "John Donato email domain"
+          - cell "VERIFY"
+          - cell "massby.edu or massbay.edu?"
+        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
+          - cell "Katie McGrath email spelling"
+          - cell "VERIFY"
+          - cell "kmcgath or kmcgrath?"
+       
+```
+
+## State 15  (reached by: step 38: Access Accessibility is the design, not a setting)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v50 — December 2026
+    - strong: "Routing:"
+    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
+    - heading "Open Items Before Deployment" [level=3]
+    - table:
+      - rowgroup:
+        - row "Item Status Action":
+          - columnheader "Item"
+          - columnheader "Status"
+          - columnheader "Action"
+      - rowgroup:
+        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
+          - cell "John Donato email domain"
+          - cell "VERIFY"
+          - cell "massby.edu or massbay.edu?"
+        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
+          - cell "Katie McGrath email spelling"
+          - cell "VERIFY"
+          - cell "kmcgath or kmcgrath?"
+       
+```
+
+## State 16  (reached by: step 39: Survive One file, no lock-in, portable to other colleges)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v50 — December 2026
+    - strong: "Routing:"
+    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
+    - heading "Open Items Before Deployment" [level=3]
+    - table:
+      - rowgroup:
+        - row "Item Status Action":
+          - columnheader "Item"
+          - columnheader "Status"
+          - columnheader "Action"
+      - rowgroup:
+        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
+          - cell "John Donato email domain"
+          - cell "VERIFY"
+          - cell "massby.edu or massbay.edu?"
+        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
+          - cell "Katie McGrath email spelling"
+          - cell "VERIFY"
+          - cell "kmcgath or kmcgrath?"
+       
+```
+
+## State 17  (reached by: step 40: Calibration readout)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Why Sections visited 3 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v50 — December 2026
+    - strong: "Routing:"
+    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
+    - heading "Open Items Before Deployment" [level=3]
+    - table:
+      - rowgroup:
+        - row "Item Status Action":
+          - columnheader "Item"
+          - columnheader "Status"
+          - columnheader "Action"
+      - rowgroup:
+        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
+          - cell "John Donat
+```
+
+## State 18  (reached by: step 41: Open navigation menu)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Why Sections visited 3 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu" [expanded]
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v50 — December 2026
+    - strong: "Routing:"
+  
+```
+
+## State 19  (reached by: step 42: Student View)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Student Sections visited 4 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Student View
+    - heading "Your Writing Matters Here" [level=2]
+    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
+    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
+    - text: CCHA First Place · Best Essay 2025
+    - link "Letter to the Editor":
+      - /url: https://www.lumierelitmag.com/letter-to-the-editor
+    - text: ·
+    - strong: Peter Kistner
+    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
+    - strong: D
+```
+
+## State 20  (reached by: step 43: Option 1: PLO 1 — Reading critically across texts)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Student Sections visited 4 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Student View
+    - heading "Your Writing Matters Here" [level=2]
+    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
+    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
+    - text: CCHA First Place · Best Essay 2025
+    - link "Letter to the Editor":
+      - /url: https://www.lumierelitmag.com/letter-to-the-editor
+    - text: ·
+    - strong: Peter Kistner
+    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
+    - strong: D
+```
+
+## State 21  (reached by: step 46: Option 4: PLO 4 — Demonstrating a process-based approach)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Student Sections visited 4 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Student View
+    - heading "Your Writing Matters Here" [level=2]
+    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
+    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
+    - text: CCHA First Place · Best Essay 2025
+    - link "Letter to the Editor":
+      - /url: https://www.lumierelitmag.com/letter-to-the-editor
+    - text: ·
+    - strong: Peter Kistner
+    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
+    - strong: D
+```
+
+## State 22  (reached by: step 47: Try a different excerpt)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Student Sections visited 4 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Student View
+    - heading "Your Writing Matters Here" [level=2]
+    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
+    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
+    - text: CCHA First Place · Best Essay 2025
+    - link "Letter to the Editor":
+      - /url: https://www.lumierelitmag.com/letter-to-the-editor
+    - text: ·
+    - strong: Peter Kistner
+    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
+    - strong: D
+```
+
+## State 23  (reached by: step 48: Submit My Work)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Student Sections visited 4 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Student View
+    - heading "Your Writing Matters Here" [level=2]
+    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
+    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
+    - text: CCHA First Place · Best Essay 2025
+    - link "Letter to the Editor":
+      - /url: https://www.lumierelitmag.com/letter-to-the-editor
+    - text: ·
+    - strong: Peter Kistner
+    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
+    - strong: D
+```
+
+## State 24  (reached by: step 49: Core runs offline; one optional feature connects. Open full )
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Student Sections visited 4 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v50 — December 2026
+    - strong: "Routing:"
+    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
+    - heading "Open Items Before Deployment" [level=3]
+    - table:
+      - rowgroup:
+        - row "Item Status Action":
+          - columnheader "Item"
+          - columnheader "Status"
+          - columnheader "Action"
+      - rowgroup:
+        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
+          - cell "John D
+```
+
+## State 25  (reached by: step 52: Course Map)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101" [selected]
+      - tab "EN102"
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "EN101: English Composition I" [level=3]'
+      - text: "3 cr | Prereq: Placement or EN098"
+      - strong: Course Description
+      - paragraph: This course focuses on critical reading, analysis, and composition. Students evaluate texts for credibility and relevance, making connections between sources and personal experience 
+```
+
+## State 26  (reached by: step 53: EN101)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101" [selected]
+      - tab "EN102"
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "EN101: English Composition I" [level=3]'
+      - text: "3 cr | Prereq: Placement or EN098"
+      - strong: Course Description
+      - paragraph: This course focuses on critical reading, analysis, and composition. Students evaluate texts for credibility and relevance, making connections between sources and personal experience 
+```
+
+## State 27  (reached by: step 54: EN102)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102" [selected]
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "EN102: English Composition II" [level=3]'
+      - text: "3 cr | Prereq: EN101"
+      - strong: Course Description
+      - paragraph: This course focuses on critical reading, analysis, and composition. Students will read and respond to various kinds of texts, synthesizing information from multiple sources using MLA or APA styl
+```
+
+## State 28  (reached by: step 55: EN195)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102"
+      - tab "EN195" [selected]
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "EN195: Creative Writing" [level=3]'
+      - text: "3 cr | Prereq: None"
+      - strong: Course Description
+      - paragraph: This course gives students the opportunity to analyze and experiment in a number of creative writing genres, which may include creative non-fiction, fiction, poetry and drama, among others. The class w
+```
+
+## State 29  (reached by: step 56: EN202)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102"
+      - tab "EN195"
+      - tab "EN202" [selected]
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "EN202: Introduction to Literary Publishing" [level=3]'
+      - text: "3 cr | Prereq: EN101"
+      - strong: "Title/description in transition:"
+      - text: APPROVED description (Spring 2027). Current description through Spring 2026 also includes a research paper requirement and EN102 equivalency language — removed in approve
+```
+
+## State 30  (reached by: step 57: EN210)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102"
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210" [selected]
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "EN210: Writing Short Fiction" [level=3]'
+      - text: "3 cr | Prereq: None listed"
+      - strong: Course Description
+      - paragraph: In this course, students will explore the art of the short story by reading classic and contemporary authors and composing original short fiction. Coursework will focus on analysis, techniq
+```
+
+## State 31  (reached by: step 58: EN120)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102"
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120" [selected]
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "EN120: Digital Writing" [level=3]'
+      - text: "3 cr | Prereq: EN101"
+      - strong: Course Description
+      - paragraph: "[PLACEHOLDER — Course description not found in Drive or catalog as of June 2026.]"
+      - paragraph: massbay.edu English page (course listed as active, June 2026). NO description or SLOs found in Dri
+```
+
+## State 32  (reached by: step 59: ES100)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102"
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100" [selected]
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "ES100: Academic ESL" [level=3]'
+      - text: "6 cr | Prereq: Placement into ES100"
+      - strong: Course Description
+      - paragraph: "In this high-intermediate course for English learners, students develop integrated writing, critical reading, listening, and speaking skills. Students write, revise, and edit multiple essa
+```
+
+## State 33  (reached by: step 60: ES150)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102"
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150" [selected]
+      - tab "EN196"
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "ES150: Advanced Academic ESL" [level=3]'
+      - text: "6 cr | Prereq: Placement into ES150"
+      - strong: Course Description
+      - paragraph: "In this advanced course for English learners, students develop integrated writing, critical reading, listening, and speaking skills. Students write, revise, and edit multiple essa
+```
+
+## State 34  (reached by: step 61: EN196)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102"
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196" [selected]
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "EN196: Writing Genre Fiction" [level=3]'
+      - text: "3 cr | Prereq: None"
+      - strong: Course Description
+      - paragraph: An introduction to writing genre fiction, such as science fiction, fantasy, mystery, romance, thriller, and horror. Students will read in genres of their choice and explore how the conventions of 
+```
+
+## State 35  (reached by: step 62: EN101X with Lab)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102"
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab" [selected]
+    - tabpanel:
+      - 'heading "EN101X with Lab: English Composition I with Lab" [level=3]'
+      - text: "3 + 3 cr lab (S/U) | Prereq: Placement, Portfolio Assessment, or ES150"
+      - strong: Course Description
+      - paragraph: "EN101X: English Composition I (3 credits, graded). EN101L: English Composition I Lab (3 credits, Satisfactory/Unsatisfactory,
+```
+
+## State 36  (reached by: step 63: Edit artifact links for EN101X with Lab)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102"
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab" [selected]
+    - tabpanel:
+      - 'heading "EN101X with Lab: English Composition I with Lab" [level=3]'
+      - text: "3 + 3 cr lab (S/U) | Prereq: Placement, Portfolio Assessment, or ES150"
+      - strong: Course Description
+      - paragraph: "EN101X: English Composition I (3 credits, graded). EN101L: English Composition I Lab (3 credits, Satisfactory/Unsatisfactory,
+```
+
+## State 37  (reached by: step 64: Close)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102"
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab" [selected]
+    - tabpanel:
+      - 'heading "EN101X with Lab: English Composition I with Lab" [level=3]'
+      - text: "3 + 3 cr lab (S/U) | Prereq: Placement, Portfolio Assessment, or ES150"
+      - strong: Course Description
+      - paragraph: "EN101X: English Composition I (3 credits, graded). EN101L: English Composition I Lab (3 credits, Satisfactory/Unsatisfactory,
+```
+
+## State 38  (reached by: step 66: + Add artifact container)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102"
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab" [selected]
+    - tabpanel:
+      - 'heading "EN101X with Lab: English Composition I with Lab" [level=3]'
+      - text: "3 + 3 cr lab (S/U) | Prereq: Placement, Portfolio Assessment, or ES150"
+      - strong: Course Description
+      - paragraph: "EN101X: English Composition I (3 credits, graded). EN101L: English Composition I Lab (3 credits, Satisfactory/Unsatisfactory,
+```
+
+## State 39  (reached by: step 71: Edit artifact links for EN102)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102" [selected]
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "EN102: English Composition II" [level=3]'
+      - text: "3 cr | Prereq: EN101"
+      - strong: Course Description
+      - paragraph: This course focuses on critical reading, analysis, and composition. Students will read and respond to various kinds of texts, synthesizing information from multiple sources using MLA or APA styl
+```
+
+## State 40  (reached by: step 72: + Add artifact container)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102" [selected]
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "EN102: English Composition II" [level=3]'
+      - text: "3 cr | Prereq: EN101"
+      - strong: Course Description
+      - paragraph: This course focuses on critical reading, analysis, and composition. Students will read and respond to various kinds of texts, synthesizing information from multiple sources using MLA or APA styl
+```
+
+## State 41  (reached by: step 74: EN195)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Course Map
+    - heading "Courses, Outcomes & Assignments" [level=2]
+    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
+    - strong: "Four-tier outcome structure:"
+    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
+    - heading "Select a Course" [level=3]
+    - tablist "Select a course":
+      - tab "EN101"
+      - tab "EN102" [selected]
+      - tab "EN195"
+      - tab "EN202"
+      - tab "EN210"
+      - tab "EN120"
+      - tab "ES100"
+      - tab "ES150"
+      - tab "EN196"
+      - tab "EN101X with Lab"
+    - tabpanel:
+      - 'heading "EN102: English Composition II" [level=3]'
+      - text: "3 cr | Prereq: EN101"
+      - strong: Course Description
+      - paragraph: This course focuses on critical reading, analysis, and composition. Students will read and respond to various kinds of texts, synthesizing information from multiple sources using MLA or APA styl
+```
+
+## State 42  (reached by: step 86: Open navigation menu)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Courses Sections visited 5 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu" [expanded]
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: About This App
+    - heading "Scope, Sources & Build Log" [level=2]
+    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
+    - strong: "Built by:"
+    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
+    - strong: "Institution:"
+    - text: Massachusetts Bay Community College
+    - strong: "Version:"
+    - text: v50 — December 2026
+    - strong: "Routing:
+```
+
+## State 43  (reached by: step 87: Program Review)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Review Sections visited 6 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Program Review
+    - heading "The Watershed" [level=2]
+    - paragraph:
+      - text: What program review is
+      - emphasis: for
+      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
+    - heading "How English Got to Five" [level=3]
+    - paragraph:
+      - text: The program once carried
+      - strong: seven
+      - text: outcomes; it now carries
+      - strong: five
+      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
+    - group: The consolidation, outcome by outcome lineage
+    - group: What 
+```
+
+## State 44  (reached by: step 88: Save & chart these scores)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Review Sections visited 6 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Program Review
+    - heading "The Watershed" [level=2]
+    - paragraph:
+      - text: What program review is
+      - emphasis: for
+      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
+    - heading "How English Got to Five" [level=3]
+    - paragraph:
+      - text: The program once carried
+      - strong: seven
+      - text: outcomes; it now carries
+      - strong: five
+      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
+    - group: The consolidation, outcome by outcome lineage
+    - group: What 
+```
+
+## State 45  (reached by: step 90: PLO 1 — Read and engage critically with a diverse range of t)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Review Sections visited 6 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Program Review
+    - heading "The Watershed" [level=2]
+    - paragraph:
+      - text: What program review is
+      - emphasis: for
+      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
+    - heading "How English Got to Five" [level=3]
+    - paragraph:
+      - text: The program once carried
+      - strong: seven
+      - text: outcomes; it now carries
+      - strong: five
+      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
+    - group: The consolidation, outcome by outcome lineage
+    - group: What 
+```
+
+## State 46  (reached by: step 91: EN101 College Writing I, carries the outcome at level 4 of 4)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Review Sections visited 6 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Program Review
+    - heading "The Watershed" [level=2]
+    - paragraph:
+      - text: What program review is
+      - emphasis: for
+      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
+    - heading "How English Got to Five" [level=3]
+    - paragraph:
+      - text: The program once carried
+      - strong: seven
+      - text: outcomes; it now carries
+      - strong: five
+      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
+    - group: The consolidation, outcome by outcome lineage
+    - group: What 
+```
+
+## State 47  (reached by: step 93: EN201 Intro to Literature, carries the outcome at level 4 of)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Review Sections visited 6 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Program Review
+    - heading "The Watershed" [level=2]
+    - paragraph:
+      - text: What program review is
+      - emphasis: for
+      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
+    - heading "How English Got to Five" [level=3]
+    - paragraph:
+      - text: The program once carried
+      - strong: seven
+      - text: outcomes; it now carries
+      - strong: five
+      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
+    - group: The consolidation, outcome by outcome lineage
+    - group: What 
+```
+
+## State 48  (reached by: step 95: Practice progress 2 on Channel)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Review Sections visited 6 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Program Review
+    - heading "The Watershed" [level=2]
+    - paragraph:
+      - text: What program review is
+      - emphasis: for
+      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
+    - heading "How English Got to Five" [level=3]
+    - paragraph:
+      - text: The program once carried
+      - strong: seven
+      - text: outcomes; it now carries
+      - strong: five
+      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
+    - group: The consolidation, outcome by outcome lineage
+    - group: What 
+```
+
+## State 49  (reached by: step 96: Practice progress 3 on Channel)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Review Sections visited 6 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Program Review
+    - heading "The Watershed" [level=2]
+    - paragraph:
+      - text: What program review is
+      - emphasis: for
+      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
+    - heading "How English Got to Five" [level=3]
+    - paragraph:
+      - text: The program once carried
+      - strong: seven
+      - text: outcomes; it now carries
+      - strong: five
+      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
+    - group: The consolidation, outcome by outcome lineage
+    - group: What 
+```
+
+## State 50  (reached by: step 99: Stage 03, Score the artifacts. Status: todo. Read what stude)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Review Sections visited 6 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Program Review
+    - heading "The Watershed" [level=2]
+    - paragraph:
+      - text: What program review is
+      - emphasis: for
+      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
+    - heading "How English Got to Five" [level=3]
+    - paragraph:
+      - text: The program once carried
+      - strong: seven
+      - text: outcomes; it now carries
+      - strong: five
+      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
+    - group: The consolidation, outcome by outcome lineage
+    - group: What 
+```
+
+## State 51  (reached by: step 102: Practice progress 4 on Channel)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Review Sections visited 6 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Program Review
+    - heading "The Watershed" [level=2]
+    - paragraph:
+      - text: What program review is
+      - emphasis: for
+      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
+    - heading "How English Got to Five" [level=3]
+    - paragraph:
+      - text: The program once carried
+      - strong: seven
+      - text: outcomes; it now carries
+      - strong: five
+      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
+    - group: The consolidation, outcome by outcome lineage
+    - group: What 
+```
+
+## State 52  (reached by: step 103: Delta instrument. Spreading outward)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Review Sections visited 6 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Program Review
+    - heading "The Watershed" [level=2]
+    - paragraph:
+      - text: What program review is
+      - emphasis: for
+      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
+    - heading "How English Got to Five" [level=3]
+    - paragraph:
+      - text: The program once carried
+      - strong: seven
+      - text: outcomes; it now carries
+      - strong: five
+      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
+    - group: The consolidation, outcome by outcome lineage
+    - group: What 
+```
+
+## State 53  (reached by: step 118: Done)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Review Sections visited 6 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Program Review
+    - heading "The Watershed" [level=2]
+    - paragraph:
+      - text: What program review is
+      - emphasis: for
+      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
+    - heading "How English Got to Five" [level=3]
+    - paragraph:
+      - text: The program once carried
+      - strong: seven
+      - text: outcomes; it now carries
+      - strong: five
+      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
+    - group: The consolidation, outcome by outcome lineage
+    - group: What 
+```
+
+## State 54  (reached by: step 122: Outcomes Irrigation)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Institutional Outcomes
+    - heading "Outcomes Irrigation" [level=2]
+    - paragraph: "The five English program outcomes run through the major like channels through a field. Courses are the plots the water crosses. Where a course carries an outcome, the channel feeds that plot, and the watered plot is the artifact: the place that outcome becomes visible in real student work. Dry plots are coverage gaps, shown plainly so curriculum mapping can bring water to them."
+    - strong: Draft coverage mapping — pending faculty verification.
+    - text: The five outcomes are MassBay's current, verified English program SLOs. Which courses carry which outcome is a working draft seeded from the curriculum, not yet department-confirmed. Treat the grid as a starting point for norming, not a final map.
+    - strong: "Why the ISLO pathway is the spine:"
+    - text: VALUE rubrics and program outcomes are discipline-shaped. The ISLOs are shared by every course in the college, so training and artifact collection built once at this level serve all programs. This is the part of Confluence a partner college could adopt without inheriting any one department's conte
+```
+
+## State 55  (reached by: step 123: EN101 carries Read & Engage Critically. Artifact: Source-bas)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Institutional Outcomes
+    - heading "Outcomes Irrigation" [level=2]
+    - paragraph: "The five English program outcomes run through the major like channels through a field. Courses are the plots the water crosses. Where a course carries an outcome, the channel feeds that plot, and the watered plot is the artifact: the place that outcome becomes visible in real student work. Dry plots are coverage gaps, shown plainly so curriculum mapping can bring water to them."
+    - strong: Draft coverage mapping — pending faculty verification.
+    - text: The five outcomes are MassBay's current, verified English program SLOs. Which courses carry which outcome is a working draft seeded from the curriculum, not yet department-confirmed. Treat the grid as a starting point for norming, not a final map.
+    - strong: "Why the ISLO pathway is the spine:"
+    - text: VALUE rubrics and program outcomes are discipline-shaped. The ISLOs are shared by every course in the college, so training and artifact collection built once at this level serve all programs. This is the part of Confluence a partner college could adopt without inheriting any one department's conte
+```
+
+## State 56  (reached by: step 163: Assessment Guide)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Assessment Sections visited 8 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Annual Assessment
+    - heading "Program Assessment Guide" [level=2]
+    - paragraph: What we assess, why NECHE requires it, and what you need to do this cycle.
+    - group "Choose how this program sees its assessment":
+      - text: How does your program want to see its assessment?
+      - button "Aurora · joy" [pressed]
+      - button "Xenos · craft"
+      - button "Tron · system"
+      - button "Luminocity · growth"
+    - button "About What is program assessment?"
+    - button "PLOs Current Program Learning Outcomes (5 PLOs)"
+    - button "Focus This year's assessment focus"
+    - button "To do What faculty in assessed courses need to do"
+    - button "ISLOs Graduation Competencies / ISLOs"
+    - 'button "SLO3 SLO #3 Scoring Rubric — Evidence & Argument · DRAFT (AY26-27)"'
+    - button "EN101 EN101 Source Use Rubric — AY2017–18 (verified verbatim)"
+    -
+```
+
+## State 57  (reached by: step 166: Tron · system)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Assessment Sections visited 8 Visual theme Tron Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Annual Assessment
+    - heading "Program Assessment Guide" [level=2]
+    - paragraph: What we assess, why NECHE requires it, and what you need to do this cycle.
+    - group "Choose how this program sees its assessment":
+      - text: How does your program want to see its assessment?
+      - button "Aurora · joy"
+      - button "Xenos · craft"
+      - button "Tron · system" [pressed]
+      - button "Luminocity · growth"
+    - button "About What is program assessment?"
+    - button "PLOs Current Program Learning Outcomes (5 PLOs)"
+    - button "Focus This year's assessment focus"
+    - button "To do What faculty in assessed courses need to do"
+    - button "ISLOs Graduation Competencies / ISLOs"
+    - 'button "SLO3 SLO #3 Scoring Rubric — Evidence & Argument · DRAFT (AY26-27)"'
+    - button "EN101 EN101 Source Use Rubric — AY2017–18 (verified verbatim)"
+    - button
+```
+
+## State 58  (reached by: step 167: Luminocity · growth)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Assessment Sections visited 8 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Annual Assessment
+    - heading "Program Assessment Guide" [level=2]
+    - paragraph: What we assess, why NECHE requires it, and what you need to do this cycle.
+    - group "Choose how this program sees its assessment":
+      - text: How does your program want to see its assessment?
+      - button "Aurora · joy"
+      - button "Xenos · craft"
+      - button "Tron · system"
+      - button "Luminocity · growth" [pressed]
+    - button "About What is program assessment?"
+    - button "PLOs Current Program Learning Outcomes (5 PLOs)"
+    - button "Focus This year's assessment focus"
+    - button "To do What faculty in assessed courses need to do"
+    - button "ISLOs Graduation Competencies / ISLOs"
+    - 'button "SLO3 SLO #3 Scoring Rubric — Evidence & Argument · DRAFT (AY26-27)"'
+    - button "EN101 EN101 Source Use Rubric — AY2017–18 (verified verbatim)"
+    - 
+```
+
+## State 59  (reached by: step 168: What is program assessment? ▼)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow ✓On" [pressed]
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Luminocity growth theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Assessment Sections visited 8 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - o
+```
+
+## State 60  (reached by: step 169: Larger text Increases base font size)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size On" [pressed]
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow ✓On" [pressed]
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Luminocity growth theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Assessment Sections visited 8 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES1
+```
+
+## State 61  (reached by: step 171: Aurora Joyful clarity · light on water)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water ✓On" [pressed]
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow"
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Aurora joyful-clarity theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Assessment Sections visited 8 Visual theme Skin-aurora Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+
+```
+
+## State 62  (reached by: step 172: Xenos Craft · cut paper)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper ✓On" [pressed]
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow"
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Xenos craft theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Assessment Sections visited 8 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES15
+```
+
+## State 63  (reached by: step 173: Tron System · luminous grid)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid ✓On" [pressed]
+    - button "Luminocity Growth · warm glow"
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Tron system theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Assessment Sections visited 8 Visual theme Tron Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150
+```
+
+## State 64  (reached by: step 176: Current Program Learning Outcomes (5 PLOs) ▼)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid ✓On" [pressed]
+    - button "Luminocity Growth · warm glow"
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Tron system theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Assessment Sections visited 8 Visual theme Tron Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150
+```
+
+## State 65  (reached by: step 177: This year's assessment focus ▼)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow ✓On" [pressed]
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Luminocity growth theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Assessment Sections visited 8 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - o
+```
+
+## State 66  (reached by: step 179: Graduation Competencies / ISLOs ▼)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Assessment Sections visited 8 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu" [expanded]
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Annual Assessment
+    - heading "Program Assessment Guide" [level=2]
+    - paragraph: What we assess, why NECHE requires it, and what you need to do this cycle.
+    - group "Choose how this program sees its assessment":
+      - text: How does your program want to see its assessment?
+      - button "Aurora · joy"
+      - button "Xenos · craft"
+      - button "Tron · system"
+      - button "Luminocity · growth" [pressed]
+    - butto
+```
+
+## State 67  (reached by: step 180: Submit Sample)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Samples Sections visited 9 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Submit Sample
+    - heading "Contribute a Student Work Sample" [level=2]
+    - paragraph: Submit a de-identified sample as a potential anchor, norming sample, or concern. Tag it to course, program, and ISLO outcomes. Assignment design rationale helps the whole department.
+    - strong: Signature assignments are models.
+    - text: They are designed to create optimal conditions for students to demonstrate specific outcomes — not just any assignment. When submitting, include the assignment design rationale. This builds the department's shared library of exemplars over time.
+    - heading "Two Ways to Get Work In" [level=3]
+    - strong: "Goal: as many samples as possible."
+    - text: Either path below is fine — pick whatever gets the work in with the least friction. Everything stays de-identified and on your device. Path A · Student submits
+    - heading "Studen
+```
+
+## State 68  (reached by: step 181: Tag outcomes →)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Samples Sections visited 9 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Submit Sample
+    - heading "Contribute a Student Work Sample" [level=2]
+    - paragraph: Submit a de-identified sample as a potential anchor, norming sample, or concern. Tag it to course, program, and ISLO outcomes. Assignment design rationale helps the whole department.
+    - strong: Signature assignments are models.
+    - text: They are designed to create optimal conditions for students to demonstrate specific outcomes — not just any assignment. When submitting, include the assignment design rationale. This builds the department's shared library of exemplars over time.
+    - heading "Two Ways to Get Work In" [level=3]
+    - strong: "Goal: as many samples as possible."
+    - text: Either path below is fine — pick whatever gets the work in with the least friction. Everything stays de-identified and on your device. Path A · Student submits
+    - heading "Studen
+```
+
+## State 69  (reached by: step 185: Coordinator)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: For Assessment Coordinators
+    - 'heading "Coordinator: Norming, Scoring and the Annual Report" [level=2]'
+    - paragraph: Run norming and scoring rounds, collect readers’ scores, export results to Drive, and follow the step-by-step guide to MassBay’s annual assessment report.
+    - strong: Everything for running norming and scoring is in this section.
+    - text: Set up a round, give readers the round code, collect their files, read the results, export them to the
+    - strong: Confluence Norming and Scoring
+    - text: folder in Drive, and watch agreement over time. The annual report guide continues below.
+    - navigation "Norming rounds sections":
+      - strong: On this part of the page
+      - list:
+        - listitem:
+          - link "1. Start or choose a round":
+            - /url: "#nrxSecSetup"
+        - listitem:
+          - link "2. Give readers the round code":
+            - /url: "#nrxSecInvite"
+        - listitem:
+          - link "3. Collect readings":
+            - /url: "#nrxSecCollect"
+        - listitem:
+          - link "4. Results":
+            - /url: "#nrxSecResults"
+        - listitem:
+          - link "5. What to
+```
+
+## State 70  (reached by: step 186: 1. Start or choose a round)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: For Assessment Coordinators
+    - 'heading "Coordinator: Norming, Scoring and the Annual Report" [level=2]'
+    - paragraph: Run norming and scoring rounds, collect readers’ scores, export results to Drive, and follow the step-by-step guide to MassBay’s annual assessment report.
+    - strong: Everything for running norming and scoring is in this section.
+    - text: Set up a round, give readers the round code, collect their files, read the results, export them to the
+    - strong: Confluence Norming and Scoring
+    - text: folder in Drive, and watch agreement over time. The annual report guide continues below.
+    - navigation "Norming rounds sections":
+      - strong: On this part of the page
+      - list:
+        - listitem:
+          - link "1. Start or choose a round":
+            - /url: "#nrxSecSetup"
+        - listitem:
+          - link "2. Give readers the round code":
+            - /url: "#nrxSecInvite"
+        - listitem:
+          - link "3. Collect readings":
+            - /url: "#nrxSecCollect"
+        - listitem:
+          - link "4. Results":
+            - /url: "#nrxSecResults"
+        - listitem:
+          - link "5. What to
+```
+
+## State 71  (reached by: step 193: Faculty Directory)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Directory Sections visited 11 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professo
+```
+
+## State 72  (reached by: step 194: Edit Clarissa Codrington, M.A.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Directory Sections visited 11 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professo
+```
+
+## State 73  (reached by: step 195: Edit Tracy Amaral-Tracey, M.A.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Directory Sections visited 11 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professo
+```
+
+## State 74  (reached by: step 196: Save)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Directory Sections visited 11 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professo
+```
+
+## State 75  (reached by: step 198: Edit John Donato, M.A.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- dialog "Many streams, one channel":
+  - button "Skip tour"
+  - paragraph: What Confluence is
+  - heading "Many streams, one channel" [level=2]
+  - paragraph: Course outcomes, program goals, and institutional learning outcomes feed one shared current. Confluence is where they meet and become legible together.
+  - tablist "Tour stops":
+    - tab "Go to stop 1 of 7"
+    - tab "Go to stop 2 of 7"
+    - tab "Go to stop 3 of 7"
+    - tab "Go to stop 4 of 7"
+    - tab "Go to stop 5 of 7"
+    - tab "Go to stop 6 of 7"
+    - tab "Go to stop 7 of 7"
+  - button "Back" [disabled]
+  - button "Next"
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Directory Sections visited 11 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- text: Confluence is an assessment hub designed by Matt Walsh, Professor of English · MassBay Community College · v7, June 2026
+- 'button "Your confluence progress: 0 percent, Awaiting your first program. Open to choose how it is shown."': 0% Not started
+- text: Progress instrument changed to Channel.
+```
+
+## State 76  (reached by: step 199: Go to stop 1 of 7)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Overview Sections visited 12 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Overview ring expanded.
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Click any ring to explore. Click the center to enter.
+    - img "Confluence outcome architecture":
+      - button "Community ring"
+      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
+      - button "Graduation competencies ring"
+      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
+      - button "Program learning outcomes ring"
+      - text: PROGRAM PLOs5 OUTCOMES
+      - button "Course learning objectives ring"
+      - text: COURSE SLOsEN101 → ESL
+      - button "Assignment outcomes ring"
+      - text: ASSIGNMENTOUTCOMES
+      - button "Student center"
+      - text: Student CLICK TO ENTER
+    - region "Student voices":
+      - text: “This is when we need art most,
+```
+
+## State 77  (reached by: step 201: Course learning objectives ring)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Overview Sections visited 12 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Overview ring expanded.
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Click any ring to explore. Click the center to enter.
+    - img "Confluence outcome architecture":
+      - button "Community ring"
+      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
+      - button "Graduation competencies ring"
+      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
+      - button "Program learning outcomes ring"
+      - text: PROGRAM PLOs5 OUTCOMES
+      - button "Course learning objectives ring"
+      - text: COURSE SLOsEN101 → ESL
+      - button "Assignment outcomes ring"
+      - text: ASSIGNMENTOUTCOMES
+      - button "Student center"
+      - text: Student CLICK TO ENTER
+    - region "Student voices":
+      - text: “This is when we need art most,
+```
+
+## State 78  (reached by: step 205: Previous)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Overview Sections visited 12 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Overview ring expanded.
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Click any ring to explore. Click the center to enter.
+    - img "Confluence outcome architecture":
+      - button "Community ring"
+      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
+      - button "Graduation competencies ring"
+      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
+      - button "Program learning outcomes ring"
+      - text: PROGRAM PLOs5 OUTCOMES
+      - button "Course learning objectives ring"
+      - text: COURSE SLOsEN101 → ESL
+      - button "Assignment outcomes ring"
+      - text: ASSIGNMENTOUTCOMES
+      - button "Student center"
+      - text: Student CLICK TO ENTER
+    - region "Student voices":
+      - text: “I can wholeheartedly assure yo
+```
+
+## State 79  (reached by: step 207: Community ring)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout" [expanded]: Calibration
+- dialog "Calibration readout":
+  - heading "Calibration readout" [level=2]
+  - text: Current section Overview Sections visited 12 Visual theme Luminocity Norming lens not chosen yet Latest score drift no scores yet
+  - paragraph: Live session data. Stays on this device only.
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Overview ring expanded.
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Click any ring to explore. Click the center to enter.
+    - img "Confluence outcome architecture":
+      - button "Community ring"
+      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
+      - button "Graduation competencies ring"
+      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
+      - button "Program learning outcomes ring"
+      - text: PROGRAM PLOs5 OUTCOMES
+      - button "Course learning objectives ring"
+      - text: COURSE SLOsEN101 → ESL
+      - button "Assignment outcomes ring"
+      - text: ASSIGNMENTOUTCOMES
+      - button "Student center"
+      - text: Student CLICK TO ENTER
+    - region "Student voices":
+      - text: “I can wholeheartedly assure yo
+```
+
+## State 80  (reached by: step 209: Calibration readout)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Overview ring expanded.
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Click any ring to explore. Click the center to enter.
+    - img "Confluence outcome architecture":
+      - button "Community ring"
+      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
+      - button "Graduation competencies ring"
+      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
+      - button "Program learning outcomes ring"
+      - text: PROGRAM PLOs5 OUTCOMES
+      - button "Course learning objectives ring"
+      - text: COURSE SLOsEN101 → ESL
+      - button "Assignment outcomes ring"
+      - text: ASSIGNMENTOUTCOMES
+      - button "Student center"
+      - text: Student CLICK TO ENTER
+    - region "Student voices":
+      - text: “I can wholeheartedly assure you that our blood and matter are all the same.”
+      - link "Peter Kistner, Letter to the Editor · lumière Issue 10":
+        - /url: https://www.lumierelitmag.com/letter-to-the-editor
+      - button "Previous": ←
+      - button "Next": →
+    - strong: Staging · v19 · June 2026.
+    - te
+```
+
+## State 81  (reached by: step 210: Open navigation menu)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -2179,1080 +4842,7 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
       - text: ASSIGNMENTOUTCOM
 ```
 
-## State 36  (reached by: step 89: Student View)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
-    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
-    - text: CCHA First Place · Best Essay 2025
-    - link "Letter to the Editor":
-      - /url: https://www.lumierelitmag.com/letter-to-the-editor
-    - text: ·
-    - strong: Peter Kistner
-    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
-    - strong: Do you know you're being assessed?
-    - text: You should. When faculty collect student writing for program assessment, they use de-identified excerpts to understand how well the curriculum is serving students — not to evaluate individuals. This page exists so you can see exactly what we
-```
-
-## State 37  (reached by: step 90: Option 1: PLO 2 — Writing with original thinking and voice)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
-    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
-    - text: CCHA First Place · Best Essay 2025
-    - link "Letter to the Editor":
-      - /url: https://www.lumierelitmag.com/letter-to-the-editor
-    - text: ·
-    - strong: Peter Kistner
-    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
-    - strong: Do you know you're being assessed?
-    - text: You should. When faculty collect student writing for program assessment, they use de-identified excerpts to understand how well the curriculum is serving students — not to evaluate individuals. This page exists so you can see exactly what we
-```
-
-## State 38  (reached by: step 91: Try a different excerpt)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
-    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
-    - text: CCHA First Place · Best Essay 2025
-    - link "Letter to the Editor":
-      - /url: https://www.lumierelitmag.com/letter-to-the-editor
-    - text: ·
-    - strong: Peter Kistner
-    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
-    - strong: Do you know you're being assessed?
-    - text: You should. When faculty collect student writing for program assessment, they use de-identified excerpts to understand how well the curriculum is serving students — not to evaluate individuals. This page exists so you can see exactly what we
-```
-
-## State 39  (reached by: step 93: Submit My Work)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
-    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
-    - text: CCHA First Place · Best Essay 2025
-    - link "Letter to the Editor":
-      - /url: https://www.lumierelitmag.com/letter-to-the-editor
-    - text: ·
-    - strong: Peter Kistner
-    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
-    - strong: Do you know you're being assessed?
-    - text: You should. When faculty collect student writing for program assessment, they use de-identified excerpts to understand how well the curriculum is serving students — not to evaluate individuals. This page exists so you can see exactly what we
-```
-
-## State 40  (reached by: step 94: Try a different excerpt)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
-    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
-    - text: CCHA First Place · Best Essay 2025
-    - link "Letter to the Editor":
-      - /url: https://www.lumierelitmag.com/letter-to-the-editor
-    - text: ·
-    - strong: Peter Kistner
-    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
-    - strong: Do you know you're being assessed?
-    - text: You should. When faculty collect student writing for program assessment, they use de-identified excerpts to understand how well the curriculum is serving students — not to evaluate individuals. This page exists so you can see exactly what we
-```
-
-## State 41  (reached by: step 97: Core runs offline; one optional feature connects. Open full )
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: About This App
-    - heading "Scope, Sources & Build Log" [level=2]
-    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
-    - strong: "Built by:"
-    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
-    - strong: "Institution:"
-    - text: Massachusetts Bay Community College
-    - strong: "Version:"
-    - text: v50 — December 2026
-    - strong: "Routing:"
-    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
-    - heading "Open Items Before Deployment" [level=3]
-    - table:
-      - rowgroup:
-        - row "Item Status Action":
-          - columnheader "Item"
-          - columnheader "Status"
-          - columnheader "Action"
-      - rowgroup:
-        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
-          - cell "John Donato email domain"
-          - cell "VERIFY"
-          - cell "massby.edu or massbay.edu?"
-        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
-          - cell "Katie McGrath email spelling"
-          - cell "VERIFY"
-          - cell "kmcgath or kmcgrath?"
-       
-```
-
-## State 42  (reached by: step 98: Access Accessibility is the design, not a setting)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: About This App
-    - heading "Scope, Sources & Build Log" [level=2]
-    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
-    - strong: "Built by:"
-    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
-    - strong: "Institution:"
-    - text: Massachusetts Bay Community College
-    - strong: "Version:"
-    - text: v50 — December 2026
-    - strong: "Routing:"
-    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
-    - heading "Open Items Before Deployment" [level=3]
-    - table:
-      - rowgroup:
-        - row "Item Status Action":
-          - columnheader "Item"
-          - columnheader "Status"
-          - columnheader "Action"
-      - rowgroup:
-        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
-          - cell "John Donato email domain"
-          - cell "VERIFY"
-          - cell "massby.edu or massbay.edu?"
-        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
-          - cell "Katie McGrath email spelling"
-          - cell "VERIFY"
-          - cell "kmcgath or kmcgrath?"
-       
-```
-
-## State 43  (reached by: step 99: Survive One file, no lock-in, portable to other colleges)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: About This App
-    - heading "Scope, Sources & Build Log" [level=2]
-    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
-    - strong: "Built by:"
-    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
-    - strong: "Institution:"
-    - text: Massachusetts Bay Community College
-    - strong: "Version:"
-    - text: v50 — December 2026
-    - strong: "Routing:"
-    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
-    - heading "Open Items Before Deployment" [level=3]
-    - table:
-      - rowgroup:
-        - row "Item Status Action":
-          - columnheader "Item"
-          - columnheader "Status"
-          - columnheader "Action"
-      - rowgroup:
-        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
-          - cell "John Donato email domain"
-          - cell "VERIFY"
-          - cell "massby.edu or massbay.edu?"
-        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
-          - cell "Katie McGrath email spelling"
-          - cell "VERIFY"
-          - cell "kmcgath or kmcgrath?"
-       
-```
-
-## State 44  (reached by: step 102: Calibration readout)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Student Sections visited 5 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
-    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
-    - text: CCHA First Place · Best Essay 2025
-    - link "Letter to the Editor":
-      - /url: https://www.lumierelitmag.com/letter-to-the-editor
-    - text: ·
-    - strong: Peter Kistner
-    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
-    - strong: Do you 
-```
-
-## State 45  (reached by: step 103: Accessibility options)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size Off"
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water"
-    - button "Xenos Craft · cut paper ✓On" [pressed]
-    - button "Tron System · luminous grid"
-    - button "Luminocity Growth · warm glow"
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: "Expanded: One file, no lock-in, portable to other colleges"
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Student Sections visited 5 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - 
-```
-
-## State 46  (reached by: step 105: Your confluence progress: 0 percent, Awaiting your first pro)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Student Sections visited 5 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
-    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
-    - text: CCHA First Place · Best Essay 2025
-    - link "Letter to the Editor":
-      - /url: https://www.lumierelitmag.com/letter-to-the-editor
-    - text: ·
-    - strong: Peter Kistner
-    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
-    - strong: Do you 
-```
-
-## State 47  (reached by: step 106: Practice progress 1 on Delta)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Student Sections visited 5 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
-    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
-    - text: CCHA First Place · Best Essay 2025
-    - link "Letter to the Editor":
-      - /url: https://www.lumierelitmag.com/letter-to-the-editor
-    - text: ·
-    - strong: Peter Kistner
-    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
-    - strong: Do you 
-```
-
-## State 48  (reached by: step 108: Done)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Student Sections visited 5 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
-    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
-    - text: CCHA First Place · Best Essay 2025
-    - link "Letter to the Editor":
-      - /url: https://www.lumierelitmag.com/letter-to-the-editor
-    - text: ·
-    - strong: Peter Kistner
-    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
-    - strong: Do you 
-```
-
-## State 49  (reached by: step 111: Try a different excerpt)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Student Sections visited 5 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
-    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
-    - text: CCHA First Place · Best Essay 2025
-    - link "Letter to the Editor":
-      - /url: https://www.lumierelitmag.com/letter-to-the-editor
-    - text: ·
-    - strong: Peter Kistner
-    - text: ", Jr. Sergeant, U.S. Army (Ret.) · lumière Issue 10, 2025"
-    - strong: Do you 
-```
-
-## State 50  (reached by: step 112: Open navigation menu)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Student Sections visited 5 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu" [expanded]
-  - dialog "Navigation menu":
-    - button "Overview"
-    - button "Why Assessment"
-    - button "Student View"
-    - button "Course Map"
-    - button "Program Review"
-    - button "Outcomes Irrigation"
-    - button "Assessment Guide"
-    - button "Submit Sample"
-    - button "Norming"
-    - button "Coordinator"
-    - button "Faculty Directory"
-    - button "Materials"
-    - button "Scholars"
-    - button "About / Scope"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
-    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of hi
-```
-
-## State 51  (reached by: step 113: Course Map)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Courses Sections visited 6 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Course Map
-    - heading "Courses, Outcomes & Assignments" [level=2]
-    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
-    - strong: "Four-tier outcome structure:"
-    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
-    - heading "Select a Course" [level=3]
-    - tablist "Select a course":
-      - tab "EN101" [selected]
-      - tab "EN102"
-      - tab "EN195"
-      - tab "EN202"
-      - tab "EN210"
-      - tab "EN120"
-      - tab "ES100"
-      - tab "ES150"
-      - tab "EN196"
-      - tab "EN101X with Lab"
-    - tabpanel:
-      - 'heading "EN101: English Composition I" [level=3]'
-     
-```
-
-## State 52  (reached by: step 114: EN101)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Courses Sections visited 6 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Course Map
-    - heading "Courses, Outcomes & Assignments" [level=2]
-    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
-    - strong: "Four-tier outcome structure:"
-    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
-    - heading "Select a Course" [level=3]
-    - tablist "Select a course":
-      - tab "EN101" [selected]
-      - tab "EN102"
-      - tab "EN195"
-      - tab "EN202"
-      - tab "EN210"
-      - tab "EN120"
-      - tab "ES100"
-      - tab "ES150"
-      - tab "EN196"
-      - tab "EN101X with Lab"
-    - tabpanel:
-      - 'heading "EN101: English Composition I" [level=3]'
-     
-```
-
-## State 53  (reached by: step 124: Edit artifact links for EN101)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout" [expanded]: Calibration
-- dialog "Calibration readout":
-  - heading "Calibration readout" [level=2]
-  - text: Current section Courses Sections visited 6 Visual theme Xenos Norming lens not chosen yet Latest score drift no scores yet
-  - paragraph: Live session data. Stays on this device only.
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Course Map
-    - heading "Courses, Outcomes & Assignments" [level=2]
-    - paragraph: Tap any course to see its description, learning objectives, connections to program outcomes, and signature assignment. All data sourced — see source tags.
-    - strong: "Four-tier outcome structure:"
-    - text: Assignment design → Course SLOs → Program PLOs (5) → Institutional Learning Outcomes (6 Graduation Competencies). If the assignment doesn't create conditions for the outcome, we can't see it in the work.
-    - heading "Select a Course" [level=3]
-    - tablist "Select a course":
-      - tab "EN101" [selected]
-      - tab "EN102"
-      - tab "EN195"
-      - tab "EN202"
-      - tab "EN210"
-      - tab "EN120"
-      - tab "ES100"
-      - tab "ES150"
-      - tab "EN196"
-      - tab "EN101X with Lab"
-    - tabpanel:
-      - 'heading "EN101: English Composition I" [level=3]'
-     
-```
-
-## State 54  (reached by: step 129: Accessibility options)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options" [expanded]: Accessibility
-- dialog "Accessibility options":
-  - heading "Display & Motion" [level=2]
-  - paragraph: Changes apply instantly. Each setting shows On or Off.
-  - button "Reduce motion Stops the flowing header and animations Off"
-  - button "High contrast Stronger borders, darker text Off"
-  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
-  - button "Larger text Increases base font size Off"
-  - group "Visual theme":
-    - heading "Visual theme" [level=2]
-    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
-    - button "Aurora Joyful clarity · light on water"
-    - button "Xenos Craft · cut paper ✓On" [pressed]
-    - button "Tron System · luminous grid"
-    - button "Luminocity Growth · warm glow"
-  - button "Reset all to default"
-  - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: "Expanded: One file, no lock-in, portable to other colleges"
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to 
-```
-
-## State 55  (reached by: step 131: Open navigation menu)
+## State 82  (reached by: step 211: Materials)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3303,16 +4893,891 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Student View
-    - heading "Your Writing Matters Here" [level=2]
-    - paragraph: This is what we think is important in your education — and why. You don't just get assessed. You get to see the outcomes, try on different lenses, and show us the work you're most proud of.
-    - blockquote: "\"Right now, I still have some privilege left and a voice, while many of you do not. In the coming years, as my daughter learns about this period of history, and the freedoms she lost, I can tell her that I stood for her and that I stood for humanity. I can point directly to this register of concern.\""
-    - text: CCHA First Place · Best Essay 2025
-    - link "Letter to the Editor":
-      - /url: https://www.lumierelitmag.com/l
+    - text: Overview ring expanded.
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Click any ring to explore. Click the center to enter.
+    - img "Confluence outcome architecture":
+      - button "Community ring"
+      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
+      - button "Graduation competencies ring"
+      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
+      - button "Program learning outcomes ring"
+      - text: PROGRAM PLOs5 OUTCOMES
+      - button "Course learning objectives ring"
+      - text: COURSE SLOsEN101 → ESL
+      - button "Assignment outcomes ring"
+      - text: ASSIGNMENTOUTCOM
 ```
 
-## State 56  (reached by: step 132: Program Review)
+## State 83  (reached by: step 213: About / Scope)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu" [expanded]
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Overview ring expanded.
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Click any ring to explore. Click the center to enter.
+    - img "Confluence outcome architecture":
+      - button "Community ring"
+      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
+      - button "Graduation competencies ring"
+      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
+      - button "Program learning outcomes ring"
+      - text: PROGRAM PLOs5 OUTCOMES
+      - button "Course learning objectives ring"
+      - text: COURSE SLOsEN101 → ESL
+      - button "Assignment outcomes ring"
+      - text: ASSIGNMENTOUTCOM
+```
+
+## State 84  (reached by: step 225: About / Scope)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu" [expanded]
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Overview ring expanded.
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Click any ring to explore. Click the center to enter.
+    - img "Confluence outcome architecture":
+      - button "Community ring"
+      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
+      - button "Graduation competencies ring"
+      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
+      - button "Program learning outcomes ring"
+      - text: PROGRAM PLOs5 OUTCOMES
+      - button "Course learning objectives ring"
+      - text: COURSE SLOsEN101 → ESL
+      - button "Assignment outcomes ring"
+      - text: ASSIGNMENTOUTCOM
+```
+
+## State 85  (reached by: step 226: About / Scope)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu" [expanded]
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Overview ring expanded.
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Click any ring to explore. Click the center to enter.
+    - img "Confluence outcome architecture":
+      - button "Community ring"
+      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
+      - button "Graduation competencies ring"
+      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
+      - button "Program learning outcomes ring"
+      - text: PROGRAM PLOs5 OUTCOMES
+      - button "Course learning objectives ring"
+      - text: COURSE SLOsEN101 → ESL
+      - button "Assignment outcomes ring"
+      - text: ASSIGNMENTOUTCOM
+```
+
+## State 86  (reached by: step 227: Practice progress 1 on Channel)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu" [expanded]
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Overview ring expanded.
+    - button "Collapse the Overview ring to a progress bar": ×
+    - text: MassBay Community College · English Department
+    - paragraph: Click any ring to explore. Click the center to enter.
+    - img "Confluence outcome architecture":
+      - button "Community ring"
+      - text: COMMUNITY · lumière · PUBLIC WRITINGCIVIC VOICE · AWARDS · ALUMNI
+      - button "Graduation competencies ring"
+      - text: GRADUATION COMPETENCIESINSTITUTIONAL OUTCOMES
+      - button "Program learning outcomes ring"
+      - text: PROGRAM PLOs5 OUTCOMES
+      - button "Course learning objectives ring"
+      - text: COURSE SLOsEN101 → ESL
+      - button "Assignment outcomes ring"
+      - text: ASSIGNMENTOUTCOM
+```
+
+## State 87  (reached by: step 228: Calibration readout)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
+```
+
+## State 88  (reached by: step 229: Edit Joanna Herrera, J.D.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
+```
+
+## State 89  (reached by: step 230: Edit Kathryn McGrath, M.A.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow ✓On" [pressed]
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Luminocity growth theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong
+```
+
+## State 90  (reached by: step 231: Reduce motion Stops the flowing header and animations)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
+```
+
+## State 91  (reached by: step 232: Edit April Sikorski, Ph.D.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
+```
+
+## State 92  (reached by: step 233: Edit Jeanie Tietjen, Ph.D.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow ✓On" [pressed]
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Luminocity growth theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong
+```
+
+## State 93  (reached by: step 234: High contrast Stronger borders, darker text)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
+```
+
+## State 94  (reached by: step 235: Edit Matt Walsh, M.A.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
+```
+
+## State 95  (reached by: step 236: Edit Chaya Radins card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
+```
+
+## State 96  (reached by: step 237: Edit Nina Keerys card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu" [expanded]
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - headi
+```
+
+## State 97  (reached by: step 238: Edit Meg DiMinos card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3371,7 +5836,7 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
      
 ```
 
-## State 57  (reached by: step 133: Save & chart these scores)
+## State 98  (reached by: step 239: Open navigation menu)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3383,7 +5848,22 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
   - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
   - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
+  - button "Open navigation menu" [expanded]
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
 - navigation "Quick navigation":
   - button "Home"
   - button "Students"
@@ -3419,18 +5899,10 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
       - strong: seven
       - text: outcomes; it now carries
       - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the d
 ```
 
-## State 58  (reached by: step 135: PLO 1 — Read and engage critically with a diverse range of t)
+## State 99  (reached by: step 241: Edit Tracy Amaral-Tracey, M.A.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3466,30 +5938,88 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - text: Caryl Casson, M.A. Associate Professor of English
+    - link "ccasson@massbay.edu":
+      - /url: mailto:ccasson@massbay.edu
+    - button
 ```
 
-## State 59  (reached by: step 137: EN102 College Writing II, carries the outcome at level 3 of )
+## State 100  (reached by: step 242: Edit John Donato, M.A.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow ✓On" [pressed]
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Luminocity growth theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong
+```
+
+## State 101  (reached by: step 243: Colorblind-safe Adds underlines and patterns to color cues)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3525,30 +6055,29 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - text: Caryl Casson, M.A. Associate Professor of English
+    - link "ccasson@massbay.edu":
+      - /url: mailto:ccasson@massbay.edu
+    - button
 ```
 
-## State 60  (reached by: step 138: EN201 Intro to Literature, carries the outcome at level 4 of)
+## State 102  (reached by: step 244: Edit Joanna Herrera, J.D.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3584,30 +6113,29 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - text: Caryl Casson, M.A. Associate Professor of English
+    - link "ccasson@massbay.edu":
+      - /url: mailto:ccasson@massbay.edu
+    - button
 ```
 
-## State 61  (reached by: step 139: EN202 Advanced Writing, carries the outcome at level 2 of 4)
+## State 103  (reached by: step 245: Edit Kathryn McGrath, M.A.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3643,30 +6171,29 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - text: Caryl Casson, M.A. Associate Professor of English
+    - link "ccasson@massbay.edu":
+      - /url: mailto:ccasson@massbay.edu
+    - button
 ```
 
-## State 62  (reached by: step 140: Stage 01, Design the assignment. Status: active. Build the c)
+## State 104  (reached by: step 246: Edit April Sikorski, Ph.D.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3702,30 +6229,29 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - text: Caryl Casson, M.A. Associate Professor of English
+    - link "ccasson@massbay.edu":
+      - /url: mailto:ccasson@massbay.edu
+    - button
 ```
 
-## State 63  (reached by: step 141: Stage 01, Design the assignment. Status: done. Build the con)
+## State 105  (reached by: step 248: Edit Matt Walsh, M.A.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3761,30 +6287,29 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - text: Caryl Casson, M.A. Associate Professor of English
+    - link "ccasson@massbay.edu":
+      - /url: mailto:ccasson@massbay.edu
+    - button
 ```
 
-## State 64  (reached by: step 142: Stage 01, Design the assignment. Status: todo. Build the con)
+## State 106  (reached by: step 250: Edit Nina Keerys card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3820,30 +6345,29 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - text: Caryl Casson, M.A. Associate Professor of English
+    - link "ccasson@massbay.edu":
+      - /url: mailto:ccasson@massbay.edu
+    - button
 ```
 
-## State 65  (reached by: step 143: Stage 02, Norm together. Status: todo. Calibrate readers so )
+## State 107  (reached by: step 252: Edit Chaya Radins card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3879,30 +6403,29 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - text: Caryl Casson, M.A. Associate Professor of English
+    - link "ccasson@massbay.edu":
+      - /url: mailto:ccasson@massbay.edu
+    - button
 ```
 
-## State 66  (reached by: step 144: Stage 02, Norm together. Status: active. Calibrate readers s)
+## State 108  (reached by: step 255: Edit Tracy Amaral-Tracey, M.A.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3938,30 +6461,30 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
 ```
 
-## State 67  (reached by: step 146: Stage 03, Score the artifacts. Status: todo. Read what stude)
+## State 109  (reached by: step 256: Edit John Donato, M.A.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -3997,35 +6520,52 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
 ```
 
-## State 68  (reached by: step 147: Stage 03, Score the artifacts. Status: active. Read what stu)
+## State 110  (reached by: step 257: Edit Joanna Herrera, J.D.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
 - button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow ✓On" [pressed]
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Luminocity growth theme applied.
 - button "Open the navigation wheel": Navigate
 - button "Calibration readout": Calibration
 - banner:
@@ -4056,35 +6596,35 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong
 ```
 
-## State 69  (reached by: step 149: Stage 04, Read the watershed. Status: todo. See where the ou)
+## State 111  (reached by: step 258: Larger text Increases base font size)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
 - button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size On" [pressed]
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow ✓On" [pressed]
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Luminocity growth theme applied.
 - button "Open the navigation wheel": Navigate
 - button "Calibration readout": Calibration
 - banner:
@@ -4115,35 +6655,35 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+   
 ```
 
-## State 70  (reached by: step 150: Stage 04, Read the watershed. Status: active. See where the )
+## State 112  (reached by: step 260: Aurora Joyful clarity · light on water)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
 - button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water ✓On" [pressed]
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow"
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Aurora joyful-clarity theme applied.
 - button "Open the navigation wheel": Navigate
 - button "Calibration readout": Calibration
 - banner:
@@ -4174,858 +6714,13 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - st
 ```
 
-## State 71  (reached by: step 152: Stage 05, Change upstream. Status: todo. Decide what to adju)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
-```
-
-## State 72  (reached by: step 153: Save & chart these scores)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
-```
-
-## State 73  (reached by: step 155: EN102 College Writing II, carries the outcome at level 3 of )
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
-```
-
-## State 74  (reached by: step 171: Skip to main content)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
-```
-
-## State 75  (reached by: step 172: Practice progress 2 on Channel)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
-```
-
-## State 76  (reached by: step 178: Practice progress 4 on Delta)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
-```
-
-## State 77  (reached by: step 179: Confluence Pool instrument. Counted, basin by basin)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Program Review
-    - heading "The Watershed" [level=2]
-    - paragraph:
-      - text: What program review is
-      - emphasis: for
-      - text: ", made visible. A program outcome sits at the source. It informs the courses below it. Each course feeds a student through the work they make. Assessment is how we watch the water reach the student — and read what arrives."
-    - heading "How English Got to Five" [level=3]
-    - paragraph:
-      - text: The program once carried
-      - strong: seven
-      - text: outcomes; it now carries
-      - strong: five
-      - text: . That consolidation is itself a program-review story — fewer, clearer outcomes that faculty can actually assess. Here is the lineage, drawn from the department's own annual reports and MassBay's current published outcomes.
-    - group: The consolidation, outcome by outcome lineage
-    - group: What each year assessed (the 7-outcome era) history
-    - group: The current five — and what we're assessing this year AY26-27
-    - group "AY26-27 Enter this cycle's scores":
-      - text: AY26-27 Enter this cycle's scores
-      - paragraph:
-        - text: The current cycle assesses
-     
-```
-
-## State 78  (reached by: step 206: Rings Texture carries hierarchy, not color alone)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: About This App
-    - heading "Scope, Sources & Build Log" [level=2]
-    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
-    - strong: "Built by:"
-    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
-    - strong: "Institution:"
-    - text: Massachusetts Bay Community College
-    - strong: "Version:"
-    - text: v50 — December 2026
-    - strong: "Routing:"
-    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
-    - heading "Open Items Before Deployment" [level=3]
-    - table:
-      - rowgroup:
-        - row "Item Status Action":
-          - columnheader "Item"
-          - columnheader "Status"
-          - columnheader "Action"
-      - rowgroup:
-        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
-          - cell "John Donato email domain"
-          - cell "VERIFY"
-          - cell "massby.edu or massbay.edu?"
-        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
-          - cell "Katie McGrath email spelling"
-          - cell "VERIFY"
-          - cell "kmcgath or kmcgrath?"
-       
-```
-
-## State 79  (reached by: step 207: Skins A skin is a pedagogical stance, not decoration)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: About This App
-    - heading "Scope, Sources & Build Log" [level=2]
-    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
-    - strong: "Built by:"
-    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
-    - strong: "Institution:"
-    - text: Massachusetts Bay Community College
-    - strong: "Version:"
-    - text: v50 — December 2026
-    - strong: "Routing:"
-    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
-    - heading "Open Items Before Deployment" [level=3]
-    - table:
-      - rowgroup:
-        - row "Item Status Action":
-          - columnheader "Item"
-          - columnheader "Status"
-          - columnheader "Action"
-      - rowgroup:
-        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
-          - cell "John Donato email domain"
-          - cell "VERIFY"
-          - cell "massby.edu or massbay.edu?"
-        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
-          - cell "Katie McGrath email spelling"
-          - cell "VERIFY"
-          - cell "kmcgath or kmcgrath?"
-       
-```
-
-## State 80  (reached by: step 208: Lens You norm in the picture you choose)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: About This App
-    - heading "Scope, Sources & Build Log" [level=2]
-    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
-    - strong: "Built by:"
-    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
-    - strong: "Institution:"
-    - text: Massachusetts Bay Community College
-    - strong: "Version:"
-    - text: v50 — December 2026
-    - strong: "Routing:"
-    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
-    - heading "Open Items Before Deployment" [level=3]
-    - table:
-      - rowgroup:
-        - row "Item Status Action":
-          - columnheader "Item"
-          - columnheader "Status"
-          - columnheader "Action"
-      - rowgroup:
-        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
-          - cell "John Donato email domain"
-          - cell "VERIFY"
-          - cell "massby.edu or massbay.edu?"
-        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
-          - cell "Katie McGrath email spelling"
-          - cell "VERIFY"
-          - cell "kmcgath or kmcgrath?"
-       
-```
-
-## State 81  (reached by: step 209: Access Accessibility is the design, not a setting)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: About This App
-    - heading "Scope, Sources & Build Log" [level=2]
-    - paragraph: Every data point sourced. Every placeholder labeled. This panel refreshes with each version.
-    - strong: "Built by:"
-    - text: Matt Walsh, Professor of English / lumière Faculty Coordinator
-    - strong: "Institution:"
-    - text: Massachusetts Bay Community College
-    - strong: "Version:"
-    - text: v50 — December 2026
-    - strong: "Routing:"
-    - text: mwalsh@massbay.edu (staging) → ENchair@massbay.edu (deployment — not yet created)
-    - heading "Open Items Before Deployment" [level=3]
-    - table:
-      - rowgroup:
-        - row "Item Status Action":
-          - columnheader "Item"
-          - columnheader "Status"
-          - columnheader "Action"
-      - rowgroup:
-        - row "John Donato email domain VERIFY massby.edu or massbay.edu?":
-          - cell "John Donato email domain"
-          - cell "VERIFY"
-          - cell "massby.edu or massbay.edu?"
-        - row "Katie McGrath email spelling VERIFY kmcgath or kmcgrath?":
-          - cell "Katie McGrath email spelling"
-          - cell "VERIFY"
-          - cell "kmcgath or kmcgrath?"
-       
-```
-
-## State 82  (reached by: step 212: Go to stop 4 of 7)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 83  (reached by: step 213: Close and use current lens)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Norming
-    - heading "Where Readers Find Confluence" [level=2]
-    - paragraph: "Score independently. Then see where others landed. Two modes: Annual PLO Assessment and Portfolio Placement Scoring. Both use the department’s verified rubrics. Your reading matters, including when it differs."
-    - region "Score in a round":
-      - heading "Score in a round" [level=3]
-      - paragraph: When your coordinator runs a norming or scoring round, join it here. The practice excerpts further down are open anytime.
-      - status
-      - paragraph: Your coordinator gives you a round code and a reader number. Your scores stay on this computer until you send them.
-      - text: Round code
-      - textbox "Round code":
-        - /placeholder: CONF49:...
-      - text: Your reader number For example Reader 3. Use the same one every time.
-      - textbox "Your reader number For example Reader 3. Use the same one every time.":
-        - /placeholder: Reader 3
-      - button "Join round"
-    - text: 0 Sessions — Calibration Complete all dimensions to reveal confluence.
-    - tablist "Norming mode":
-      - tab "Reading SLO — Annual PLO Assessment (Spring 202
-```
-
-## State 84  (reached by: step 214: Join round)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- button "Accessibility options": Accessibility
-- button "Open the navigation wheel": Navigate
-- button "Calibration readout": Calibration
-- banner:
-  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
-  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
-  - button "Pre-release prototype. Open full note in About.": PRE·prototype
-  - button "Open navigation menu"
-- navigation "Quick navigation":
-  - button "Home"
-  - button "Students"
-  - button "Norming"
-  - button "Submit"
-  - button "More"
-- text: "You:"
-- textbox "Your name"
-- text: "Course:"
-- combobox "Your course":
-  - option "Select" [selected]
-  - option "EN101"
-  - option "EN101L"
-  - option "EN102"
-  - option "EN120"
-  - option "EN195"
-  - option "EN202"
-  - option "EN210"
-  - option "ES100"
-  - option "ES150"
-  - option "ES100 / ES150"
-- main:
-  - tabpanel:
-    - text: Norming
-    - heading "Where Readers Find Confluence" [level=2]
-    - paragraph: "Score independently. Then see where others landed. Two modes: Annual PLO Assessment and Portfolio Placement Scoring. Both use the department’s verified rubrics. Your reading matters, including when it differs."
-    - region "Score in a round":
-      - heading "Score in a round" [level=3]
-      - paragraph: When your coordinator runs a norming or scoring round, join it here. The practice excerpts further down are open anytime.
-      - status: That round code did not work. Copy the whole code, starting with CONF49.
-      - paragraph: Your coordinator gives you a round code and a reader number. Your scores stay on this computer until you send them.
-      - text: Round code
-      - textbox "Round code":
-        - /placeholder: CONF49:...
-      - text: Your reader number For example Reader 3. Use the same one every time.
-      - textbox "Your reader number For example Reader 3. Use the same one every time.":
-        - /placeholder: Reader 3
-      - button "Join round"
-    - text: 0 Sessions — Calibration Complete all dimensions to reveal confluence.
-    - tablist "N
-```
-
-## State 85  (reached by: step 215: Reading SLO — Annual PLO Assessment (Spring 2026))
+## State 113  (reached by: step 261: Xenos Craft · cut paper)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -5047,7 +6742,7 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
     - button "Luminocity Growth · warm glow"
   - button "Reset all to default"
   - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: "Collapsed: One file, no lock-in, portable to other colleges"
+  - text: Xenos craft theme applied.
 - button "Open the navigation wheel": Navigate
 - button "Calibration readout": Calibration
 - banner:
@@ -5078,12 +6773,72 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Norming
-    - heading "Where Readers Find Confluence" [level=2]
-    - paragraph: "Score independently. Then see where others landed. Two modes: Annual PLO Assessment and Portfolio Place
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two
 ```
 
-## State 86  (reached by: step 217: Portfolio Placement (1–6))
+## State 114  (reached by: step 262: Tron System · luminous grid)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid ✓On" [pressed]
+    - button "Luminocity Growth · warm glow"
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Tron system theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two
+```
+
+## State 115  (reached by: step 265: Reduce motion Stops the flowing header and animations)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -5119,26 +6874,30 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Norming
-    - heading "Where Readers Find Confluence" [level=2]
-    - paragraph: "Score independently. Then see where others landed. Two modes: Annual PLO Assessment and Portfolio Placement Scoring. Both use the department’s verified rubrics. Your reading matters, including when it differs."
-    - region "Score in a round":
-      - heading "Score in a round" [level=3]
-      - paragraph: When your coordinator runs a norming or scoring round, join it here. The practice excerpts further down are open anytime.
-      - status: That round code did not work. Copy the whole code, starting with CONF49.
-      - paragraph: Your coordinator gives you a round code and a reader number. Your scores stay on this computer until you send them.
-      - text: Round code
-      - textbox "Round code":
-        - /placeholder: CONF49:...
-      - text: Your reader number For example Reader 3. Use the same one every time.
-      - textbox "Your reader number For example Reader 3. Use the same one every time.":
-        - /placeholder: Reader 3
-      - button "Join round"
-    - text: 0 Sessions — Calibration Complete all dimensions to reveal confluence.
-    - tablist "N
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
 ```
 
-## State 87  (reached by: step 218: Portfolio A)
+## State 116  (reached by: step 266: Edit Kathryn McGrath, M.A.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -5174,546 +6933,30 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Norming
-    - heading "Where Readers Find Confluence" [level=2]
-    - paragraph: "Score independently. Then see where others landed. Two modes: Annual PLO Assessment and Portfolio Placement Scoring. Both use the department’s verified rubrics. Your reading matters, including when it differs."
-    - region "Score in a round":
-      - heading "Score in a round" [level=3]
-      - paragraph: When your coordinator runs a norming or scoring round, join it here. The practice excerpts further down are open anytime.
-      - status: That round code did not work. Copy the whole code, starting with CONF49.
-      - paragraph: Your coordinator gives you a round code and a reader number. Your scores stay on this computer until you send them.
-      - text: Round code
-      - textbox "Round code":
-        - /placeholder: CONF49:...
-      - text: Your reader number For example Reader 3. Use the same one every time.
-      - textbox "Your reader number For example Reader 3. Use the same one every time.":
-        - /placeholder: Reader 3
-      - button "Join round"
-    - text: 0 Sessions — Calibration Complete all dimensions to reveal confluence.
-    - tablist "N
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
 ```
 
-## State 88  (reached by: step 221: Choose your instrument)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 89  (reached by: step 224: Practice score 2 on Confluence Rings)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 90  (reached by: step 229: ? Focus and Organization ▼)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 91  (reached by: step 230: Practice score 3 on Confluence Rings)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 92  (reached by: step 232: 5 EN102)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 93  (reached by: step 234: 3 EN101X (prev. EN098))
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 94  (reached by: step 236: Practice score 4 on Confluence Rings)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 95  (reached by: step 239: ? Development ▼)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 96  (reached by: step 242: Practice score 2 on Petal Bloom)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 97  (reached by: step 245: Practice score 4 on Petal Bloom)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 98  (reached by: step 246: Bead Row lens. Evidence counted)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 99  (reached by: step 249: Practice score 2 on Bead Row)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 100  (reached by: step 250: Practice score 3 on Bead Row)
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 101  (reached by: step 258: Close and use current lens)
+## State 117  (reached by: step 267: Edit April Sikorski, Ph.D.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -5749,25 +6992,30 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Norming
-    - heading "Where Readers Find Confluence" [level=2]
-    - paragraph: "Score independently. Then see where others landed. Two modes: Annual PLO Assessment and Portfolio Placement Scoring. Both use the department’s verified rubrics. Your reading matters, including when it differs."
-    - region "Score in a round":
-      - heading "Score in a round" [level=3]
-      - paragraph: When your coordinator runs a norming or scoring round, join it here. The practice excerpts further down are open anytime.
-      - status: That round code did not work. Copy the whole code, starting with CONF49.
-      - paragraph: Your coordinator gives you a round code and a reader number. Your scores stay on this computer until you send them.
-      - text: Round code
-      - textbox "Round code":
-        - /placeholder: CONF49:...
-      - text: Your reader number For example Reader 3. Use the same one every time.
-      - textbox "Your reader number For example Reader 3. Use the same one every time.":
-        - /placeholder: Reader 3
-      - button "Join round"
-    - text: 0 Sessions — Calibration Complete all dimensions to reveal confluence. Lens changed to 
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
 ```
 
-## State 102  (reached by: step 259: Join round)
+## State 118  (reached by: step 268: Edit Jeanie Tietjen, Ph.D.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -5803,25 +7051,94 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Norming
-    - heading "Where Readers Find Confluence" [level=2]
-    - paragraph: "Score independently. Then see where others landed. Two modes: Annual PLO Assessment and Portfolio Placement Scoring. Both use the department’s verified rubrics. Your reading matters, including when it differs."
-    - region "Score in a round":
-      - heading "Score in a round" [level=3]
-      - paragraph: When your coordinator runs a norming or scoring round, join it here. The practice excerpts further down are open anytime.
-      - status: That round code did not work. Copy the whole code, starting with CONF49.
-      - paragraph: Your coordinator gives you a round code and a reader number. Your scores stay on this computer until you send them.
-      - text: Round code
-      - textbox "Round code":
-        - /placeholder: CONF49:...
-      - text: Your reader number For example Reader 3. Use the same one every time.
-      - textbox "Your reader number For example Reader 3. Use the same one every time.":
-        - /placeholder: Reader 3
-      - button "Join round"
-    - text: 0 Sessions — Calibration Complete all dimensions to reveal confluence. Lens changed to 
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
 ```
 
-## State 103  (reached by: step 260: Reading SLO — Annual PLO Assessment (Spring 2026))
+## State 119  (reached by: step 270: Edit April Sikorski, Ph.D.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu" [expanded]
+  - dialog "Navigation menu":
+    - button "Overview"
+    - button "Why Assessment"
+    - button "Student View"
+    - button "Course Map"
+    - button "Program Review"
+    - button "Outcomes Irrigation"
+    - button "Assessment Guide"
+    - button "Submit Sample"
+    - button "Norming"
+    - button "Coordinator"
+    - button "Faculty Directory"
+    - button "Materials"
+    - button "Scholars"
+    - button "About / Scope"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - headi
+```
+
+## State 120  (reached by: step 275: Edit John Donato, M.A.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -5843,7 +7160,7 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
     - button "Luminocity Growth · warm glow"
   - button "Reset all to default"
   - paragraph: Press Escape to close. Settings stay on while this page is open.
-  - text: "Collapsed: One file, no lock-in, portable to other colleges"
+  - text: Xenos craft theme applied.
 - button "Open the navigation wheel": Navigate
 - button "Calibration readout": Calibration
 - banner:
@@ -5874,12 +7191,13 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Norming
-    - heading "Where Readers Find Confluence" [level=2]
-    - paragraph: "Score independently. Then see where others landed. Two modes: Annual PLO Assessment and Portfolio Place
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two
 ```
 
-## State 104  (reached by: step 261: ISLO #5 — Systems of Power (Spring 2026))
+## State 121  (reached by: step 276: High contrast Stronger borders, darker text)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -5915,65 +7233,29 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Norming
-    - heading "Where Readers Find Confluence" [level=2]
-    - paragraph: "Score independently. Then see where others landed. Two modes: Annual PLO Assessment and Portfolio Placement Scoring. Both use the department’s verified rubrics. Your reading matters, including when it differs."
-    - region "Score in a round":
-      - heading "Score in a round" [level=3]
-      - paragraph: When your coordinator runs a norming or scoring round, join it here. The practice excerpts further down are open anytime.
-      - status: That round code did not work. Copy the whole code, starting with CONF49.
-      - paragraph: Your coordinator gives you a round code and a reader number. Your scores stay on this computer until you send them.
-      - text: Round code
-      - textbox "Round code":
-        - /placeholder: CONF49:...
-      - text: Your reader number For example Reader 3. Use the same one every time.
-      - textbox "Your reader number For example Reader 3. Use the same one every time.":
-        - /placeholder: Reader 3
-      - button "Join round"
-    - text: 0 Sessions — Calibration Complete all dimensions to reveal confluence. Lens changed to 
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - text: Caryl Casson, M.A. Associate Professor of English
+    - link "ccasson@massbay.edu":
+      - /url: mailto:ccasson@massbay.edu
+    - button
 ```
 
-## State 105  (reached by: step 271: Reading SLO — Annual PLO Assessment (Spring 2026))
-```
-- link "Skip to main content":
-  - /url: "#main-content"
-- button "Replay the guided tour": Tour
-- dialog "Choose your norming lens":
-  - button "Close and use current lens": ×
-  - text: Before you begin norming
-  - heading "Choose your instrument" [level=3]
-  - paragraph: Every score you give will be shown in the lens you pick. Choose the one that fits how you read student work — you can change it any time.
-  - button "Confluence Rings lens. Streams converging" [pressed]:
-    - text: Chosen
-    - img "Met, Confluence Rings"
-    - text: Confluence Rings Streams converging Sub-criteria flow inward and meet at the center. You watch an outcome come together, ring by ring — the tool's namesake made visible. Try it — tap a score, watch it land
-    - img "Met, Confluence Rings"
-  - button "Practice score 1 on Confluence Rings": "1"
-  - button "Practice score 2 on Confluence Rings": "2"
-  - button "Practice score 3 on Confluence Rings": "3"
-  - button "Practice score 4 on Confluence Rings" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Petal Bloom lens. Growth over time":
-    - img "In progress, Petal Bloom": 3/6
-    - text: Petal Bloom Growth over time Petals open as criteria are met. A fully bloomed flower is a fully met outcome — for those who read assessment as something that grows.
-  - button "Practice score 1 on Petal Bloom": "1"
-  - button "Practice score 2 on Petal Bloom": "2"
-  - button "Practice score 3 on Petal Bloom" [pressed]: "3"
-  - button "Practice score 4 on Petal Bloom": "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Bead Row lens. Evidence counted":
-    - img "Met, Bead Row"
-    - text: Bead Row Evidence counted Each bead is a piece of evidence. Filled beads count exactly what's been met — for those who want the count, not an impression.
-  - button "Practice score 1 on Bead Row": "1"
-  - button "Practice score 2 on Bead Row": "2"
-  - button "Practice score 3 on Bead Row": "3"
-  - button "Practice score 4 on Bead Row" [pressed]: "4"
-  - text: 1 = least, 4 = most. A practice score — nothing is recorded.
-  - button "Ripple lens. The moment it lands":
-    - img "In
-```
-
-## State 106  (reached by: step 273: Close and use current lens)
+## State 122  (reached by: step 277: Edit Joanna Herrera, J.D.s card)
 ```
 - link "Skip to main content":
   - /url: "#main-content"
@@ -6009,22 +7291,556 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
   - option "ES100 / ES150"
 - main:
   - tabpanel:
-    - text: Norming
-    - heading "Where Readers Find Confluence" [level=2]
-    - paragraph: "Score independently. Then see where others landed. Two modes: Annual PLO Assessment and Portfolio Placement Scoring. Both use the department’s verified rubrics. Your reading matters, including when it differs."
-    - region "Score in a round":
-      - heading "Score in a round" [level=3]
-      - paragraph: When your coordinator runs a norming or scoring round, join it here. The practice excerpts further down are open anytime.
-      - status: That round code did not work. Copy the whole code, starting with CONF49.
-      - paragraph: Your coordinator gives you a round code and a reader number. Your scores stay on this computer until you send them.
-      - text: Round code
-      - textbox "Round code":
-        - /placeholder: CONF49:...
-      - text: Your reader number For example Reader 3. Use the same one every time.
-      - textbox "Your reader number For example Reader 3. Use the same one every time.":
-        - /placeholder: Reader 3
-      - button "Join round"
-    - text: 0 Sessions — Calibration Complete all dimensions to reveal confluence. Lens changed to 
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - text: Caryl Casson, M.A. Associate Professor of English
+    - link "ccasson@massbay.edu":
+      - /url: mailto:ccasson@massbay.edu
+    - button
+```
+
+## State 123  (reached by: step 278: Edit Kathryn McGrath, M.A.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper ✓On" [pressed]
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow"
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Xenos craft theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two
+```
+
+## State 124  (reached by: step 279: Colorblind-safe Adds underlines and patterns to color cues)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - text: Caryl Casson, M.A. Associate Professor of English
+    - link "ccasson@massbay.edu":
+      - /url: mailto:ccasson@massbay.edu
+    - button
+```
+
+## State 125  (reached by: step 289: Edit Joanna Herrera, J.D.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
+```
+
+## State 126  (reached by: step 290: Edit Kathryn McGrath, M.A.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper ✓On" [pressed]
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow"
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Xenos craft theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two
+```
+
+## State 127  (reached by: step 291: Larger text Increases base font size)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size On" [pressed]
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper ✓On" [pressed]
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow"
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Xenos craft theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - str
+```
+
+## State 128  (reached by: step 293: Aurora Joyful clarity · light on water)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water ✓On" [pressed]
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow"
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Aurora joyful-clarity theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - st
+```
+
+## State 129  (reached by: step 295: Tron System · luminous grid)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid ✓On" [pressed]
+    - button "Luminocity Growth · warm glow"
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Tron system theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two
+```
+
+## State 130  (reached by: step 296: Luminocity Growth · warm glow)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options" [expanded]: Accessibility
+- dialog "Accessibility options":
+  - heading "Display & Motion" [level=2]
+  - paragraph: Changes apply instantly. Each setting shows On or Off.
+  - button "Reduce motion Stops the flowing header and animations Off"
+  - button "High contrast Stronger borders, darker text Off"
+  - button "Colorblind-safe Adds underlines and patterns to color cues Off"
+  - button "Larger text Increases base font size Off"
+  - group "Visual theme":
+    - heading "Visual theme" [level=2]
+    - paragraph: Changes the look of the assessment panels. High contrast, above, always wins over the theme.
+    - button "Aurora Joyful clarity · light on water"
+    - button "Xenos Craft · cut paper"
+    - button "Tron System · luminous grid"
+    - button "Luminocity Growth · warm glow ✓On" [pressed]
+  - button "Reset all to default"
+  - paragraph: Press Escape to close. Settings stay on while this page is open.
+  - text: Luminocity growth theme applied.
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong
+```
+
+## State 131  (reached by: step 299: Edit April Sikorski, Ph.D.s card)
+```
+- link "Skip to main content":
+  - /url: "#main-content"
+- button "Replay the guided tour": Tour
+- button "Accessibility options": Accessibility
+- button "Open the navigation wheel": Navigate
+- button "Calibration readout": Calibration
+- banner:
+  - text: "MassBay Community College · English Department · v50 Confluence Calibration: An Assessment Hub"
+  - button "Core runs offline; one optional feature connects. Open full note in About.": Local-first
+  - button "Pre-release prototype. Open full note in About.": PRE·prototype
+  - button "Open navigation menu"
+- navigation "Quick navigation":
+  - button "Home"
+  - button "Students"
+  - button "Norming"
+  - button "Submit"
+  - button "More"
+- text: "You:"
+- textbox "Your name"
+- text: "Course:"
+- combobox "Your course":
+  - option "Select" [selected]
+  - option "EN101"
+  - option "EN101L"
+  - option "EN102"
+  - option "EN120"
+  - option "EN195"
+  - option "EN202"
+  - option "EN210"
+  - option "ES100"
+  - option "ES150"
+  - option "ES100 / ES150"
+- main:
+  - tabpanel:
+    - text: Our Department
+    - heading "Faculty Directory" [level=2]
+    - paragraph: Verified from massbay.edu, June 2026. Tap Edit on your card to update courses or notes. Changes save locally in your browser.
+    - strong: "Two emails need verification before deployment:"
+    - text: John Donato — site shows jdonato@massby.edu (likely massbay.edu). Katie McGrath — site shows kmcgath@massbay.edu (verify vs. kmcgrath).
+    - heading "Department Chair" [level=3]
+    - button "Edit Clarissa Codrington, M.A.s card": Edit
+    - text: Clarissa Codrington, M.A. Department Chair / ESL Faculty Coordinator / Assistant Professor of English
+    - link "ccodrington@massbay.edu":
+      - /url: mailto:ccodrington@massbay.edu
+    - heading "Full-Time Faculty" [level=3]
+    - button "Edit Tracy Amaral-Tracey, M.A.s card": Edit
+    - text: Tracy Amaral-Tracey, M.A. Assistant Professor
+    - link "tamaraltracey@massbay.edu":
+      - /url: mailto:tamaraltracey@massbay.edu
+    - textbox "Email": tamaraltracey@massbay.edu
+    - textbox "Courses or notes":
+      - /placeholder: Courses / notes
+    - button "Save"
+    - button "Edit Caryl Casson, M.A.s card": Edit
+    - te
 ```
 
 ## Steps: what you pressed, what you heard
@@ -6036,299 +7852,299 @@ Tab stops: Go to stop 1 of 7 -> Go to stop 2 of 7 -> Go to stop 3 of 7 -> Go to 
 - step 4: pressed "Collapse the Overview ring to a progress bar" -> state 4. Heard: no sound. Announced: Overview ring collapsed. 0 of 3 programs calibrated. Open the Overview bar to expand the ring.
 - step 5: pressed "Expand the Overview ring" -> state 3. Heard: no sound. Announced: Overview ring expanded.
 - step 6: pressed "Community ring" -> state 5. Heard: no sound. Announced: nothing announced
-- step 7: pressed "Larger text Increases base font size" -> state 6. Heard: no sound. Announced: nothing announced
-- step 8: pressed "Larger text Increases base font size ✓" -> state 5. Heard: no sound. Announced: nothing announced
-- step 9: pressed "Aurora Joyful clarity · light on water" -> state 5. Heard: no sound. Announced: nothing announced
-- step 10: pressed "Xenos Craft · cut paper" -> state 7. Heard: no sound. Announced: Xenos craft theme applied.
-- step 11: pressed "Tron System · luminous grid" -> state 8. Heard: no sound. Announced: Tron system theme applied.
-- step 12: pressed "Luminocity Growth · warm glow" -> state 9. Heard: no sound. Announced: Luminocity growth theme applied.
-- step 13: pressed "Reset all to default" -> state 7. Heard: no sound. Announced: Xenos craft theme applied.
-- step 14: pressed "Graduation competencies ring" -> state 3. Heard: no sound. Announced: nothing announced
-- step 15: pressed "Program learning outcomes ring" -> state 7. Heard: no sound. Announced: nothing announced
-- step 16: pressed "Course learning objectives ring" -> state 3. Heard: no sound. Announced: nothing announced
-- step 17: pressed "Replay the guided tour" -> state 0. Heard: no sound. Announced: nothing announced
-- step 18: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
-- step 19: pressed "Assignment outcomes ring" -> state 7. Heard: no sound. Announced: nothing announced
-- step 20: pressed "Student center" -> state 3. Heard: no sound. Announced: nothing announced
-- step 21: pressed "Calibration readout" -> state 10. Heard: no sound. Announced: nothing announced
-- step 22: pressed "Accessibility options" -> state 11. Heard: no sound. Announced: nothing announced
-- step 23: pressed "Your confluence progress: 0 percent, Awaiting your first pro" -> state 12. Heard: no sound. Announced: nothing announced
-- step 24: pressed "Channel instrument. Streams converging" -> state 12. Heard: no sound. Announced: Progress instrument changed to Channel. | “This is when we need art most, when we need the artists within ourselves most.”
-- step 25: pressed "Done" -> state 10. Heard: no sound. Announced: nothing announced
-- step 26: pressed "Open the navigation wheel" -> state 12. Heard: no sound. Announced: nothing announced
-- step 27: pressed "Home" -> state 12. Heard: no sound. Announced: nothing announced
-- step 28: pressed "Students" -> state 12. Heard: no sound. Announced: nothing announced
-- step 29: pressed "Norming" -> state 12. Heard: no sound. Announced: nothing announced
-- step 30: pressed "Submit" -> state 12. Heard: no sound. Announced: nothing announced
-- step 31: pressed "More" -> state 12. Heard: no sound. Announced: nothing announced
-- step 32: pressed "Practice progress 1 on Channel" -> state 10. Heard: no sound. Announced: nothing announced
-- step 33: pressed "Skip to main content" -> state 10. Heard: no sound. Announced: nothing announced
-- step 34: pressed "Previous" -> state 13. Heard: no sound. Announced: nothing announced
-- step 35: pressed "Next" -> state 13. Heard: no sound. Announced: nothing announced
-- step 36: pressed "Community ring" -> state 14. Heard: no sound. Announced: nothing announced
-- step 37: pressed "Collapse the Overview ring to a progress bar" -> state 14. Heard: no sound. Announced: nothing announced
-- step 38: pressed "Open navigation menu" -> state 15. Heard: no sound. Announced: nothing announced
-- step 39: pressed "Why Assessment" -> state 16. Heard: no sound. Announced: nothing announced
-- step 40: pressed "Sources & full citations" -> state 17. Heard: no sound. Announced: nothing announced
-- step 41: pressed "Core runs offline; one optional feature connects. Open full " -> state 18. Heard: no sound. Announced: nothing announced
-- step 42: pressed "Rings Texture carries hierarchy, not color alone" -> state 19. Heard: no sound. Announced: nothing announced
-- step 43: pressed "Skins A skin is a pedagogical stance, not decoration" -> state 19. Heard: no sound. Announced: nothing announced
-- step 44: pressed "Lens You norm in the picture you choose" -> state 19. Heard: no sound. Announced: nothing announced
-- step 45: pressed "Access Accessibility is the design, not a setting" -> state 20. Heard: no sound. Announced: nothing announced
-- step 46: pressed "Survive One file, no lock-in, portable to other colleges" -> state 21. Heard: no sound. Announced: Tron system theme applied.
-- step 47: pressed "Reduce motion Stops the flowing header and animations" -> state 22. Heard: no sound. Announced: nothing announced
-- step 48: pressed "Replay the guided tour" -> state 23. Heard: no sound. Announced: nothing announced
-- step 49: pressed "Go to stop 1 of 7" -> state 10. Heard: no sound. Announced: nothing announced
-- step 50: pressed "Graduation competencies ring" -> state 24. Heard: no sound. Announced: nothing announced
-- step 51: pressed "High contrast Stronger borders, darker text" -> state 10. Heard: no sound. Announced: “lumière is here to be the flashlight of your literary and artistic shenanigans.”
-- step 52: pressed "Program learning outcomes ring" -> state 24. Heard: no sound. Announced: nothing announced
-- step 53: pressed "Colorblind-safe Adds underlines and patterns to color cues" -> state 10. Heard: no sound. Announced: nothing announced
-- step 54: pressed "Course learning objectives ring" -> state 24. Heard: no sound. Announced: nothing announced
-- step 55: pressed "Larger text Increases base font size" -> state 25. Heard: no sound. Announced: nothing announced
-- step 56: pressed "Larger text Increases base font size ✓" -> state 24. Heard: no sound. Announced: nothing announced
-- step 57: pressed "Xenos Craft · cut paper" -> state 11. Heard: no sound. Announced: Xenos craft theme applied.
-- step 58: pressed "Tron System · luminous grid" -> state 24. Heard: no sound. Announced: Tron system theme applied.
-- step 59: pressed "Luminocity Growth · warm glow" -> state 26. Heard: no sound. Announced: Luminocity growth theme applied.
-- step 60: pressed "Reset all to default" -> state 11. Heard: no sound. Announced: Xenos craft theme applied.
-- step 61: pressed "Assignment outcomes ring" -> state 10. Heard: no sound. Announced: nothing announced
-- step 62: pressed "Student center" -> state 11. Heard: no sound. Announced: nothing announced
-- step 63: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
-- step 64: pressed "Accessibility options" -> state 7. Heard: no sound. Announced: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.”
-- step 65: pressed "Your confluence progress: 0 percent, Awaiting your first pro" -> state 27. Heard: no sound. Announced: nothing announced
-- step 66: pressed "Practice progress 2 on Channel" -> state 28. Heard: no sound. Announced: nothing announced
-- step 67: pressed "Practice progress 3 on Channel" -> state 29. Heard: no sound. Announced: nothing announced
-- step 68: pressed "Practice progress 4 on Channel" -> state 30. Heard: no sound. Announced: nothing announced
-- step 69: pressed "Delta instrument. Spreading outward" -> state 31. Heard: no sound. Announced: nothing announced
-- step 70: pressed "Practice progress 1 on Delta" -> state 31. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
-- step 71: pressed "Practice progress 2 on Delta" -> state 32. Heard: no sound. Announced: nothing announced
-- step 72: pressed "Practice progress 3 on Delta" -> state 31. Heard: no sound. Announced: nothing announced
-- step 73: pressed "Practice progress 4 on Delta" -> state 33. Heard: no sound. Announced: nothing announced
-- step 74: pressed "Confluence Pool instrument. Counted, basin by basin" -> state 31. Heard: no sound. Announced: nothing announced
-- step 75: pressed "Practice progress 1 on Confluence Pool" -> state 31. Heard: no sound. Announced: nothing announced
-- step 76: pressed "Practice progress 2 on Confluence Pool" -> state 31. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
-- step 77: pressed "Practice progress 3 on Confluence Pool" -> state 31. Heard: no sound. Announced: nothing announced
-- step 78: pressed "Practice progress 4 on Confluence Pool" -> state 31. Heard: no sound. Announced: nothing announced
-- step 79: pressed "Rising Tide instrument. The level rising" -> state 31. Heard: no sound. Announced: nothing announced
-- step 80: pressed "Practice progress 1 on Rising Tide" -> state 31. Heard: no sound. Announced: nothing announced
-- step 81: pressed "Practice progress 2 on Rising Tide" -> state 31. Heard: no sound. Announced: nothing announced
-- step 82: pressed "Practice progress 3 on Rising Tide" -> state 31. Heard: no sound. Announced: nothing announced
-- step 83: pressed "Practice progress 4 on Rising Tide" -> state 31. Heard: no sound. Announced: nothing announced
-- step 84: pressed "Channel instrument. Streams converging" -> state 31. Heard: no sound. Announced: nothing announced
-- step 85: pressed "Done" -> state 34. Heard: no sound. Announced: nothing announced
-- step 86: pressed "Open the navigation wheel" -> state 31. Heard: no sound. Announced: “I can wholeheartedly assure you that our blood and matter are all the same.”
-- step 87: pressed "Practice progress 1 on Channel" -> state 34. Heard: no sound. Announced: nothing announced
-- step 88: pressed "Open navigation menu" -> state 35. Heard: no sound. Announced: nothing announced
-- step 89: pressed "Student View" -> state 36. Heard: no sound. Announced: nothing announced
-- step 90: pressed "Option 1: PLO 2 — Writing with original thinking and voice" -> state 37. Heard: no sound. Announced: Close — here's the reasoning: PLO 4 is explicitly about the writing process — drafting, seeking feedback, revising. This excerpt describes exactly that cycle: a first draft, workshop feedback, instruc
-- step 91: pressed "Try a different excerpt" -> state 38. Heard: no sound. Announced: nothing announced
-- step 92: pressed "Option 4: PLO 5 — Analyzing language and identity" -> state 37. Heard: no sound. Announced: Right. This excerpt demonstrates PLO 5 — the writer is analyzing how language and knowledge work differently in different communities. The central intellectual move is about how knowledge lives in bod | “I met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.”
-- step 93: pressed "Submit My Work" -> state 39. Heard: no sound. Announced: nothing announced
-- step 94: pressed "Try a different excerpt" -> state 40. Heard: no sound. Announced: nothing announced
-- step 95: pressed "Option 4: PLO 4 — Demonstrating a process-based approach" -> state 40. Heard: no sound. Announced: nothing announced
-- step 96: pressed "Option 1: PLO 1 — Reading critically across texts" -> state 37. Heard: no sound. Announced: Close — here's the reasoning: This is PLO 3 in action — the writer selects a specific study, provides its methodology and findings, cites it correctly, and then makes an analytical move: "this isn't j
-- step 97: pressed "Core runs offline; one optional feature connects. Open full " -> state 41. Heard: no sound. Announced: nothing announced
-- step 98: pressed "Access Accessibility is the design, not a setting" -> state 42. Heard: no sound. Announced: Expanded: Accessibility is the design, not a setting
-- step 99: pressed "Survive One file, no lock-in, portable to other colleges" -> state 43. Heard: no sound. Announced: Expanded: One file, no lock-in, portable to other colleges
-- step 100: pressed "Replay the guided tour" -> state 0. Heard: no sound. Announced: nothing announced
-- step 101: pressed "Go to stop 2 of 7" -> state 36. Heard: no sound. Announced: nothing announced
-- step 102: pressed "Calibration readout" -> state 44. Heard: no sound. Announced: nothing announced
-- step 103: pressed "Accessibility options" -> state 45. Heard: no sound. Announced: nothing announced
-- step 104: pressed "Reduce motion Stops the flowing header and animations" -> state 44. Heard: no sound. Announced: nothing announced
-- step 105: pressed "Your confluence progress: 0 percent, Awaiting your first pro" -> state 46. Heard: no sound. Announced: nothing announced
-- step 106: pressed "Practice progress 1 on Delta" -> state 47. Heard: no sound. Announced: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.”
-- step 107: pressed "Practice progress 2 on Confluence Pool" -> state 47. Heard: no sound. Announced: nothing announced
-- step 108: pressed "Done" -> state 48. Heard: no sound. Announced: nothing announced
-- step 109: pressed "Open the navigation wheel" -> state 47. Heard: no sound. Announced: nothing announced
-- step 110: pressed "Practice progress 1 on Channel" -> state 48. Heard: no sound. Announced: nothing announced
-- step 111: pressed "Try a different excerpt" -> state 49. Heard: no sound. Announced: nothing announced
-- step 112: pressed "Open navigation menu" -> state 50. Heard: no sound. Announced: nothing announced
-- step 113: pressed "Course Map" -> state 51. Heard: no sound. Announced: nothing announced
-- step 114: pressed "EN101" -> state 52. Heard: no sound. Announced: nothing announced
-- step 115: pressed "EN102" -> state 52. Heard: no sound. Announced: nothing announced
-- step 116: pressed "EN195" -> state 52. Heard: no sound. Announced: nothing announced
-- step 117: pressed "EN202" -> state 52. Heard: no sound. Announced: nothing announced
-- step 118: pressed "EN210" -> state 52. Heard: no sound. Announced: nothing announced
-- step 119: pressed "EN120" -> state 52. Heard: no sound. Announced: nothing announced
-- step 120: pressed "ES100" -> state 52. Heard: no sound. Announced: nothing announced
-- step 121: pressed "ES150" -> state 52. Heard: no sound. Announced: nothing announced
-- step 122: pressed "EN196" -> state 52. Heard: no sound. Announced: nothing announced
-- step 123: pressed "EN101X with Lab" -> state 52. Heard: no sound. Announced: nothing announced
-- step 124: pressed "Edit artifact links for EN101" -> state 53. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
-- step 125: pressed "Core runs offline; one optional feature connects. Open full " -> state 18. Heard: no sound. Announced: nothing announced
-- step 126: pressed "Replay the guided tour" -> state 23. Heard: no sound. Announced: nothing announced
-- step 127: pressed "Go to stop 3 of 7" -> state 44. Heard: no sound. Announced: nothing announced
-- step 128: pressed "Calibration readout" -> state 36. Heard: no sound. Announced: nothing announced
-- step 129: pressed "Accessibility options" -> state 54. Heard: no sound. Announced: nothing announced
-- step 130: pressed "High contrast Stronger borders, darker text" -> state 36. Heard: no sound. Announced: nothing announced
-- step 131: pressed "Open navigation menu" -> state 55. Heard: no sound. Announced: nothing announced
-- step 132: pressed "Program Review" -> state 56. Heard: no sound. Announced: nothing announced
-- step 133: pressed "Save & chart these scores" -> state 57. Heard: no sound. Announced: Nothing pasted yet. Add one line per course, e.g. EN101, 3, 2, 4
-- step 134: pressed "Clear saved data" -> state 57. Heard: no sound. Announced: Cleared saved cycle data from this device.
-- step 135: pressed "PLO 1 — Read and engage critically with a diverse range of t" -> state 58. Heard: no sound. Announced: nothing announced
-- step 136: pressed "EN101 College Writing I, carries the outcome at level 4 of 4" -> state 58. Heard: no sound. Announced: nothing announced
-- step 137: pressed "EN102 College Writing II, carries the outcome at level 3 of " -> state 59. Heard: no sound. Announced: EN102 · College Writing II carries PLO 1 through its course objective: “Read across sources and synthesize multiple perspectives.” The student demonstrates it in the researched argument — the artifact
-- step 138: pressed "EN201 Intro to Literature, carries the outcome at level 4 of" -> state 60. Heard: no sound. Announced: EN201 · Intro to Literature carries PLO 1 through its course objective: “Engage critically with diverse literary texts.” The student demonstrates it in the close-reading essay — the artifact we read a
-- step 139: pressed "EN202 Advanced Writing, carries the outcome at level 2 of 4" -> state 61. Heard: no sound. Announced: EN202 · Advanced Writing carries PLO 1 through its course objective: “Read as a writer; evaluate models critically.” The student demonstrates it in the imperfect ideal essay — the artifact we read at 
-- step 140: pressed "Stage 01, Design the assignment. Status: active. Build the c" -> state 62. Heard: no sound. Announced: 1 of 5 stages complete · 20%
-- step 141: pressed "Stage 01, Design the assignment. Status: done. Build the con" -> state 63. Heard: no sound. Announced: 0 of 5 stages complete · 0% | “I met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.”
-- step 142: pressed "Stage 01, Design the assignment. Status: todo. Build the con" -> state 64. Heard: no sound. Announced: nothing announced
-- step 143: pressed "Stage 02, Norm together. Status: todo. Calibrate readers so " -> state 65. Heard: no sound. Announced: nothing announced
-- step 144: pressed "Stage 02, Norm together. Status: active. Calibrate readers s" -> state 66. Heard: no sound. Announced: 1 of 5 stages complete · 20%
-- step 145: pressed "Stage 02, Norm together. Status: done. Calibrate readers so " -> state 64. Heard: no sound. Announced: 0 of 5 stages complete · 0%
-- step 146: pressed "Stage 03, Score the artifacts. Status: todo. Read what stude" -> state 67. Heard: no sound. Announced: nothing announced
-- step 147: pressed "Stage 03, Score the artifacts. Status: active. Read what stu" -> state 68. Heard: no sound. Announced: 1 of 5 stages complete · 20%
-- step 148: pressed "Stage 03, Score the artifacts. Status: done. Read what stude" -> state 64. Heard: no sound. Announced: 0 of 5 stages complete · 0%
-- step 149: pressed "Stage 04, Read the watershed. Status: todo. See where the ou" -> state 69. Heard: no sound. Announced: nothing announced
-- step 150: pressed "Stage 04, Read the watershed. Status: active. See where the " -> state 70. Heard: no sound. Announced: 1 of 5 stages complete · 20%
-- step 151: pressed "Stage 04, Read the watershed. Status: done. See where the ou" -> state 64. Heard: no sound. Announced: 0 of 5 stages complete · 0%
-- step 152: pressed "Stage 05, Change upstream. Status: todo. Decide what to adju" -> state 71. Heard: no sound. Announced: nothing announced
-- step 153: pressed "Save & chart these scores" -> state 72. Heard: no sound. Announced: nothing announced
-- step 154: pressed "Clear saved data" -> state 72. Heard: no sound. Announced: nothing announced
-- step 155: pressed "EN102 College Writing II, carries the outcome at level 3 of " -> state 73. Heard: no sound. Announced: nothing announced
-- step 156: pressed "EN201 Intro to Literature, carries the outcome at level 4 of" -> state 73. Heard: no sound. Announced: nothing announced
-- step 157: pressed "EN202 Advanced Writing, carries the outcome at level 2 of 4" -> state 73. Heard: no sound. Announced: nothing announced
-- step 158: pressed "Core runs offline; one optional feature connects. Open full " -> state 73. Heard: no sound. Announced: nothing announced
-- step 159: pressed "Replay the guided tour" -> state 73. Heard: no sound. Announced: nothing announced
-- step 160: pressed "Calibration readout" -> state 73. Heard: no sound. Announced: nothing announced
-- step 161: pressed "Accessibility options" -> state 73. Heard: no sound. Announced: nothing announced
-- step 162: pressed "Open navigation menu" -> state 73. Heard: no sound. Announced: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.”
-- step 163: pressed "PLO 1 — Read and engage critically with a diverse range of t" -> state 73. Heard: no sound. Announced: nothing announced
-- step 164: pressed "Pre-release prototype. Open full note in About." -> state 73. Heard: no sound. Announced: nothing announced
-- step 165: pressed "EN101 College Writing I, carries the outcome at level 4 of 4" -> state 73. Heard: no sound. Announced: nothing announced
-- step 166: pressed "Home" -> state 73. Heard: no sound. Announced: nothing announced
-- step 167: pressed "Students" -> state 73. Heard: no sound. Announced: nothing announced
-- step 168: pressed "Norming" -> state 73. Heard: no sound. Announced: nothing announced
-- step 169: pressed "Submit" -> state 73. Heard: no sound. Announced: nothing announced
-- step 170: pressed "More" -> state 73. Heard: no sound. Announced: nothing announced
-- step 171: pressed "Skip to main content" -> state 74. Heard: no sound. Announced: nothing announced
-- step 172: pressed "Practice progress 2 on Channel" -> state 75. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
-- step 173: pressed "Practice progress 3 on Channel" -> state 75. Heard: no sound. Announced: nothing announced
-- step 174: pressed "Practice progress 4 on Channel" -> state 75. Heard: no sound. Announced: nothing announced
-- step 175: pressed "Delta instrument. Spreading outward" -> state 72. Heard: no sound. Announced: nothing announced
-- step 176: pressed "Practice progress 2 on Delta" -> state 75. Heard: no sound. Announced: nothing announced
-- step 177: pressed "Practice progress 3 on Delta" -> state 75. Heard: no sound. Announced: nothing announced
-- step 178: pressed "Practice progress 4 on Delta" -> state 76. Heard: no sound. Announced: nothing announced
-- step 179: pressed "Confluence Pool instrument. Counted, basin by basin" -> state 77. Heard: no sound. Announced: nothing announced
-- step 180: pressed "Stage 01, Design the assignment. Status: active. Build the c" -> state 71. Heard: no sound. Announced: nothing announced
-- step 181: pressed "Stage 02, Norm together. Status: todo. Calibrate readers so " -> state 71. Heard: no sound. Announced: nothing announced
-- step 182: pressed "Stage 03, Score the artifacts. Status: todo. Read what stude" -> state 71. Heard: no sound. Announced: nothing announced
-- step 183: pressed "Stage 04, Read the watershed. Status: todo. See where the ou" -> state 71. Heard: no sound. Announced: nothing announced
-- step 184: pressed "Stage 05, Change upstream. Status: todo. Decide what to adju" -> state 71. Heard: no sound. Announced: nothing announced
-- step 185: pressed "Practice progress 1 on Confluence Pool" -> state 75. Heard: no sound. Announced: “I can wholeheartedly assure you that our blood and matter are all the same.”
-- step 186: pressed "Practice progress 3 on Confluence Pool" -> state 75. Heard: no sound. Announced: nothing announced
-- step 187: pressed "Practice progress 4 on Confluence Pool" -> state 75. Heard: no sound. Announced: nothing announced
-- step 188: pressed "Rising Tide instrument. The level rising" -> state 75. Heard: no sound. Announced: nothing announced
-- step 189: pressed "Practice progress 1 on Rising Tide" -> state 75. Heard: no sound. Announced: nothing announced
-- step 190: pressed "Practice progress 2 on Rising Tide" -> state 75. Heard: no sound. Announced: nothing announced
-- step 191: pressed "Practice progress 3 on Rising Tide" -> state 75. Heard: no sound. Announced: nothing announced
-- step 192: pressed "Practice progress 4 on Rising Tide" -> state 75. Heard: no sound. Announced: nothing announced
-- step 193: pressed "Channel instrument. Streams converging" -> state 75. Heard: no sound. Announced: nothing announced
-- step 194: pressed "Save & chart these scores" -> state 72. Heard: no sound. Announced: nothing announced
-- step 195: pressed "Clear saved data" -> state 72. Heard: no sound. Announced: nothing announced
-- step 196: pressed "Practice progress 1 on Delta" -> state 75. Heard: no sound. Announced: nothing announced
-- step 197: pressed "Practice progress 2 on Confluence Pool" -> state 75. Heard: no sound. Announced: nothing announced
-- step 198: pressed "EN102 College Writing II, carries the outcome at level 3 of " -> state 73. Heard: no sound. Announced: nothing announced
-- step 199: pressed "EN201 Intro to Literature, carries the outcome at level 4 of" -> state 73. Heard: no sound. Announced: nothing announced
-- step 200: pressed "EN202 Advanced Writing, carries the outcome at level 2 of 4" -> state 73. Heard: no sound. Announced: nothing announced
-- step 201: pressed "Done" -> state 61. Heard: no sound. Announced: “lumière is here to be the flashlight of your literary and artistic shenanigans.”
-- step 202: pressed "Your confluence progress: 0 percent, Awaiting your first pro" -> state 73. Heard: no sound. Announced: nothing announced
-- step 203: pressed "Open the navigation wheel" -> state 73. Heard: no sound. Announced: nothing announced
-- step 204: pressed "Practice progress 1 on Channel" -> state 61. Heard: no sound. Announced: nothing announced
-- step 205: pressed "Core runs offline; one optional feature connects. Open full " -> state 41. Heard: no sound. Announced: nothing announced
-- step 206: pressed "Rings Texture carries hierarchy, not color alone" -> state 78. Heard: no sound. Announced: Expanded: Texture carries hierarchy, not color alone
-- step 207: pressed "Skins A skin is a pedagogical stance, not decoration" -> state 79. Heard: no sound. Announced: Expanded: A skin is a pedagogical stance, not decoration
-- step 208: pressed "Lens You norm in the picture you choose" -> state 80. Heard: no sound. Announced: Expanded: You norm in the picture you choose
-- step 209: pressed "Access Accessibility is the design, not a setting" -> state 81. Heard: no sound. Announced: Collapsed: Accessibility is the design, not a setting
-- step 210: pressed "Survive One file, no lock-in, portable to other colleges" -> state 81. Heard: no sound. Announced: Collapsed: One file, no lock-in, portable to other colleges
-- step 211: pressed "Replay the guided tour" -> state 0. Heard: no sound. Announced: nothing announced
-- step 212: pressed "Go to stop 4 of 7" -> state 82. Heard: no sound. Announced: nothing announced
-- step 213: pressed "Close and use current lens" -> state 83. Heard: no sound. Announced: nothing announced
-- step 214: pressed "Join round" -> state 84. Heard: no sound. Announced: That round code did not work. Copy the whole code, starting with CONF49.
-- step 215: pressed "Reading SLO — Annual PLO Assessment (Spring 2026)" -> state 85. Heard: no sound. Announced: nothing announced
-- step 216: pressed "ISLO #5 — Systems of Power (Spring 2026)" -> state 83. Heard: no sound. Announced: nothing announced
-- step 217: pressed "Portfolio Placement (1–6)" -> state 86. Heard: no sound. Announced: nothing announced
-- step 218: pressed "Portfolio A" -> state 87. Heard: no sound. Announced: nothing announced
-- step 219: pressed "Portfolio B" -> state 87. Heard: no sound. Announced: nothing announced
-- step 220: pressed "Portfolio C" -> state 87. Heard: no sound. Announced: nothing announced
-- step 221: pressed "Choose your instrument" -> state 88. Heard: no sound. Announced: nothing announced
-- step 222: pressed "Confluence Rings lens. Streams converging" -> state 88. Heard: no sound. Announced: Lens changed to Confluence Rings.
-- step 223: pressed "Practice score 1 on Confluence Rings" -> state 88. Heard: no sound. Announced: nothing announced
-- step 224: pressed "Practice score 2 on Confluence Rings" -> state 89. Heard: no sound. Announced: nothing announced
-- step 225: pressed "Not yet scored: Focus and Organization" -> state 89. Heard: no sound. Announced: nothing announced
-- step 226: pressed "Not yet scored: Development" -> state 89. Heard: no sound. Announced: nothing announced
-- step 227: pressed "Not yet scored: Reading" -> state 89. Heard: no sound. Announced: nothing announced
-- step 228: pressed "Not yet scored: Language" -> state 89. Heard: no sound. Announced: nothing announced
-- step 229: pressed "? Focus and Organization ▼" -> state 90. Heard: no sound. Announced: nothing announced
-- step 230: pressed "Practice score 3 on Confluence Rings" -> state 91. Heard: no sound. Announced: nothing announced
-- step 231: pressed "6 Upper-Level Ready" -> state 91. Heard: no sound. Announced: nothing announced
-- step 232: pressed "5 EN102" -> state 92. Heard: no sound. Announced: nothing announced
-- step 233: pressed "4 EN101" -> state 92. Heard: no sound. Announced: nothing announced
-- step 234: pressed "3 EN101X (prev. EN098)" -> state 93. Heard: no sound. Announced: nothing announced
-- step 235: pressed "2 EN101X (prev. EN090)" -> state 93. Heard: no sound. Announced: “I can wholeheartedly assure you that our blood and matter are all the same.”
-- step 236: pressed "Practice score 4 on Confluence Rings" -> state 94. Heard: no sound. Announced: nothing announced
-- step 237: pressed "1 ESL Placement" -> state 94. Heard: no sound. Announced: nothing announced
-- step 238: pressed "Flag for review" -> state 94. Heard: no sound. Announced: nothing announced
-- step 239: pressed "? Development ▼" -> state 95. Heard: no sound. Announced: nothing announced
-- step 240: pressed "Petal Bloom lens. Growth over time" -> state 91. Heard: no sound. Announced: nothing announced
-- step 241: pressed "Practice score 1 on Petal Bloom" -> state 93. Heard: no sound. Announced: nothing announced
-- step 242: pressed "Practice score 2 on Petal Bloom" -> state 96. Heard: no sound. Announced: nothing announced
-- step 243: pressed "? Reading ▼" -> state 96. Heard: no sound. Announced: nothing announced
-- step 244: pressed "Practice score 3 on Petal Bloom" -> state 91. Heard: no sound. Announced: nothing announced
-- step 245: pressed "Practice score 4 on Petal Bloom" -> state 97. Heard: no sound. Announced: nothing announced
-- step 246: pressed "Bead Row lens. Evidence counted" -> state 98. Heard: no sound. Announced: nothing announced
-- step 247: pressed "? Language ▼" -> state 98. Heard: no sound. Announced: nothing announced
-- step 248: pressed "Practice score 1 on Bead Row" -> state 92. Heard: no sound. Announced: “lumière is here to be the flashlight of your literary and artistic shenanigans.”
-- step 249: pressed "Practice score 2 on Bead Row" -> state 99. Heard: no sound. Announced: nothing announced
-- step 250: pressed "Practice score 3 on Bead Row" -> state 100. Heard: no sound. Announced: nothing announced
-- step 251: pressed "Practice score 4 on Bead Row" -> state 100. Heard: no sound. Announced: nothing announced
-- step 252: pressed "Ripple lens. The moment it lands" -> state 100. Heard: no sound. Announced: nothing announced
-- step 253: pressed "Practice score 1 on Ripple" -> state 100. Heard: no sound. Announced: nothing announced
-- step 254: pressed "Practice score 2 on Ripple" -> state 100. Heard: no sound. Announced: nothing announced
-- step 255: pressed "Practice score 3 on Ripple" -> state 100. Heard: no sound. Announced: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.”
-- step 256: pressed "Practice score 4 on Ripple" -> state 100. Heard: no sound. Announced: nothing announced
-- step 257: pressed "Begin norming with Confluence" -> state 100. Heard: no sound. Announced: nothing announced
-- step 258: pressed "Close and use current lens" -> state 101. Heard: no sound. Announced: nothing announced
-- step 259: pressed "Join round" -> state 102. Heard: no sound. Announced: nothing announced
-- step 260: pressed "Reading SLO — Annual PLO Assessment (Spring 2026)" -> state 103. Heard: no sound. Announced: nothing announced
-- step 261: pressed "ISLO #5 — Systems of Power (Spring 2026)" -> state 104. Heard: no sound. Announced: nothing announced
-- step 262: pressed "Portfolio Placement (1–6)" -> state 86. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
-- step 263: pressed "Portfolio B" -> state 87. Heard: no sound. Announced: nothing announced
-- step 264: pressed "Portfolio C" -> state 87. Heard: no sound. Announced: nothing announced
-- step 265: pressed "Choose your instrument" -> state 88. Heard: no sound. Announced: nothing announced
-- step 266: pressed "Confluence Rings lens. Streams converging" -> state 88. Heard: no sound. Announced: nothing announced
-- step 267: pressed "Close and use current lens" -> state 87. Heard: no sound. Announced: nothing announced
-- step 268: pressed "Portfolio B" -> state 87. Heard: no sound. Announced: nothing announced
-- step 269: pressed "Portfolio C" -> state 87. Heard: no sound. Announced: nothing announced
-- step 270: pressed "Choose your instrument" -> state 88. Heard: no sound. Announced: nothing announced
-- step 271: pressed "Reading SLO — Annual PLO Assessment (Spring 2026)" -> state 105. Heard: no sound. Announced: nothing announced
-- step 272: pressed "ISLO #5 — Systems of Power (Spring 2026)" -> state 105. Heard: no sound. Announced: nothing announced
-- step 273: pressed "Close and use current lens" -> state 106. Heard: no sound. Announced: nothing announced
-- step 274: pressed "Portfolio B" -> state 87. Heard: no sound. Announced: nothing announced
-- step 275: pressed "Portfolio C" -> state 87. Heard: no sound. Announced: nothing announced
-- step 276: pressed "Choose your instrument" -> state 88. Heard: no sound. Announced: nothing announced
-- step 277: pressed "Close and use current lens" -> state 87. Heard: no sound. Announced: nothing announced
-- step 278: pressed "Portfolio B" -> state 87. Heard: no sound. Announced: nothing announced
-- step 279: pressed "Portfolio C" -> state 87. Heard: no sound. Announced: nothing announced
-- step 280: pressed "Choose your instrument" -> state 88. Heard: no sound. Announced: nothing announced
-- step 281: pressed "Close and use current lens" -> state 87. Heard: no sound. Announced: nothing announced
-- step 282: pressed "Portfolio B" -> state 87. Heard: no sound. Announced: nothing announced
-- step 283: pressed "Portfolio C" -> state 87. Heard: no sound. Announced: nothing announced
-- step 284: pressed "Choose your instrument" -> state 88. Heard: no sound. Announced: nothing announced
-- step 285: pressed "Close and use current lens" -> state 87. Heard: no sound. Announced: nothing announced
-- step 286: pressed "Portfolio B" -> state 87. Heard: no sound. Announced: “I can wholeheartedly assure you that our blood and matter are all the same.”
-- step 287: pressed "Portfolio C" -> state 87. Heard: no sound. Announced: nothing announced
-- step 288: pressed "Choose your instrument" -> state 88. Heard: no sound. Announced: nothing announced
-- step 289: pressed "Close and use current lens" -> state 87. Heard: no sound. Announced: nothing announced
-- step 290: pressed "Portfolio B" -> state 87. Heard: no sound. Announced: nothing announced
-- step 291: pressed "Portfolio C" -> state 87. Heard: no sound. Announced: nothing announced
-- step 292: pressed "Choose your instrument" -> state 88. Heard: no sound. Announced: nothing announced
-- step 293: pressed "Close and use current lens" -> state 87. Heard: no sound. Announced: nothing announced
-- step 294: pressed "Portfolio B" -> state 87. Heard: no sound. Announced: nothing announced
-- step 295: pressed "Portfolio C" -> state 87. Heard: no sound. Announced: nothing announced
-- step 296: pressed "Choose your instrument" -> state 88. Heard: no sound. Announced: nothing announced
-- step 297: pressed "Close and use current lens" -> state 87. Heard: no sound. Announced: nothing announced
-- step 298: pressed "Portfolio B" -> state 87. Heard: no sound. Announced: nothing announced
-- step 299: pressed "Portfolio C" -> state 87. Heard: no sound. Announced: nothing announced
+- step 7: pressed "Channel instrument. Streams converging" -> state 5. Heard: no sound. Announced: Progress instrument changed to Channel.
+- step 8: pressed "Graduation competencies ring" -> state 5. Heard: no sound. Announced: nothing announced
+- step 9: pressed "Program learning outcomes ring" -> state 5. Heard: no sound. Announced: nothing announced
+- step 10: pressed "Course learning objectives ring" -> state 5. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
+- step 11: pressed "Replay the guided tour" -> state 5. Heard: no sound. Announced: nothing announced
+- step 12: pressed "Calibration readout" -> state 3. Heard: no sound. Announced: nothing announced
+- step 13: pressed "Assignment outcomes ring" -> state 5. Heard: no sound. Announced: nothing announced
+- step 14: pressed "Done" -> state 3. Heard: no sound. Announced: nothing announced
+- step 15: pressed "Student center" -> state 5. Heard: no sound. Announced: nothing announced
+- step 16: pressed "Your confluence progress: 0 percent, Awaiting your first pro" -> state 5. Heard: no sound. Announced: nothing announced
+- step 17: pressed "Open the navigation wheel" -> state 5. Heard: no sound. Announced: nothing announced
+- step 18: pressed "Accessibility options" -> state 5. Heard: no sound. Announced: nothing announced
+- step 19: pressed "Home" -> state 5. Heard: no sound. Announced: nothing announced
+- step 20: pressed "Students" -> state 5. Heard: no sound. Announced: nothing announced
+- step 21: pressed "Norming" -> state 5. Heard: no sound. Announced: nothing announced
+- step 22: pressed "Submit" -> state 5. Heard: no sound. Announced: nothing announced
+- step 23: pressed "More" -> state 5. Heard: no sound. Announced: nothing announced
+- step 24: pressed "Practice progress 1 on Channel" -> state 3. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
+- step 25: pressed "Skip to main content" -> state 3. Heard: no sound. Announced: nothing announced
+- step 26: pressed "Previous" -> state 6. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
+- step 27: pressed "Next" -> state 7. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
+- step 28: pressed "Community ring" -> state 8. Heard: no sound. Announced: nothing announced
+- step 29: pressed "Enter Hub →" -> state 0. Heard: no sound. Announced: nothing announced
+- step 30: pressed "Skip tour" -> state 3. Heard: no sound. Announced: nothing announced
+- step 31: pressed "Open navigation menu" -> state 1. Heard: no sound. Announced: nothing announced
+- step 32: pressed "Why Assessment" -> state 9. Heard: no sound. Announced: nothing announced
+- step 33: pressed "Sources & full citations" -> state 10. Heard: no sound. Announced: nothing announced
+- step 34: pressed "Core runs offline; one optional feature connects. Open full " -> state 11. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Rings Texture carries hierarchy, not color alone" -> state 12. Heard: no sound. Announced: Expanded: Texture carries hierarchy, not color alone
+- step 36: pressed "Skins A skin is a pedagogical stance, not decoration" -> state 13. Heard: no sound. Announced: Expanded: A skin is a pedagogical stance, not decoration
+- step 37: pressed "Lens You norm in the picture you choose" -> state 14. Heard: no sound. Announced: Expanded: You norm in the picture you choose | “I met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.”
+- step 38: pressed "Access Accessibility is the design, not a setting" -> state 15. Heard: no sound. Announced: Expanded: Accessibility is the design, not a setting
+- step 39: pressed "Survive One file, no lock-in, portable to other colleges" -> state 16. Heard: no sound. Announced: Expanded: One file, no lock-in, portable to other colleges
+- step 40: pressed "Calibration readout" -> state 17. Heard: no sound. Announced: nothing announced
+- step 41: pressed "Open navigation menu" -> state 18. Heard: no sound. Announced: nothing announced
+- step 42: pressed "Student View" -> state 19. Heard: no sound. Announced: nothing announced
+- step 43: pressed "Option 1: PLO 1 — Reading critically across texts" -> state 20. Heard: no sound. Announced: nothing announced
+- step 44: pressed "Option 2: PLO 2 — Writing with original thinking and voice" -> state 20. Heard: no sound. Announced: nothing announced
+- step 45: pressed "Option 3: PLO 3 — Critically evaluating and integrating evid" -> state 20. Heard: no sound. Announced: nothing announced
+- step 46: pressed "Option 4: PLO 4 — Demonstrating a process-based approach" -> state 21. Heard: no sound. Announced: Close — here's the reasoning: This is PLO 3 in action — the writer selects a specific study, provides its methodology and findings, cites it correctly, and then makes an analytical move: "this isn't j
+- step 47: pressed "Try a different excerpt" -> state 22. Heard: no sound. Announced: nothing announced
+- step 48: pressed "Submit My Work" -> state 23. Heard: no sound. Announced: nothing announced
+- step 49: pressed "Core runs offline; one optional feature connects. Open full " -> state 24. Heard: no sound. Announced: nothing announced
+- step 50: pressed "Calibration readout" -> state 11. Heard: no sound. Announced: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.”
+- step 51: pressed "Open navigation menu" -> state 2. Heard: no sound. Announced: nothing announced
+- step 52: pressed "Course Map" -> state 25. Heard: no sound. Announced: nothing announced
+- step 53: pressed "EN101" -> state 26. Heard: no sound. Announced: nothing announced
+- step 54: pressed "EN102" -> state 27. Heard: no sound. Announced: nothing announced
+- step 55: pressed "EN195" -> state 28. Heard: no sound. Announced: nothing announced
+- step 56: pressed "EN202" -> state 29. Heard: no sound. Announced: nothing announced
+- step 57: pressed "EN210" -> state 30. Heard: no sound. Announced: nothing announced
+- step 58: pressed "EN120" -> state 31. Heard: no sound. Announced: nothing announced
+- step 59: pressed "ES100" -> state 32. Heard: no sound. Announced: nothing announced
+- step 60: pressed "ES150" -> state 33. Heard: no sound. Announced: nothing announced
+- step 61: pressed "EN196" -> state 34. Heard: no sound. Announced: nothing announced
+- step 62: pressed "EN101X with Lab" -> state 35. Heard: no sound. Announced: nothing announced
+- step 63: pressed "Edit artifact links for EN101X with Lab" -> state 36. Heard: no sound. Announced: nothing announced
+- step 64: pressed "Close" -> state 37. Heard: no sound. Announced: nothing announced
+- step 65: pressed "Edit artifact links for EN101X with Lab" -> state 36. Heard: no sound. Announced: nothing announced
+- step 66: pressed "+ Add artifact container" -> state 38. Heard: no sound. Announced: nothing announced
+- step 67: pressed "Remove" -> state 38. Heard: no sound. Announced: nothing announced
+- step 68: pressed "Save to this device" -> state 38. Heard: no sound. Announced: nothing announced
+- step 69: pressed "Close" -> state 37. Heard: no sound. Announced: nothing announced
+- step 70: pressed "EN102" -> state 27. Heard: no sound. Announced: nothing announced
+- step 71: pressed "Edit artifact links for EN102" -> state 39. Heard: no sound. Announced: nothing announced
+- step 72: pressed "+ Add artifact container" -> state 40. Heard: no sound. Announced: nothing announced
+- step 73: pressed "Edit artifact links for EN102" -> state 40. Heard: no sound. Announced: nothing announced
+- step 74: pressed "EN195" -> state 41. Heard: no sound. Announced: nothing announced
+- step 75: pressed "EN202" -> state 41. Heard: no sound. Announced: nothing announced
+- step 76: pressed "EN210" -> state 41. Heard: no sound. Announced: nothing announced
+- step 77: pressed "EN120" -> state 41. Heard: no sound. Announced: nothing announced
+- step 78: pressed "ES100" -> state 41. Heard: no sound. Announced: nothing announced
+- step 79: pressed "ES150" -> state 41. Heard: no sound. Announced: nothing announced
+- step 80: pressed "EN196" -> state 41. Heard: no sound. Announced: nothing announced
+- step 81: pressed "EN101X with Lab" -> state 41. Heard: no sound. Announced: nothing announced
+- step 82: pressed "Close" -> state 27. Heard: no sound. Announced: nothing announced
+- step 83: pressed "EN102" -> state 27. Heard: no sound. Announced: nothing announced
+- step 84: pressed "Core runs offline; one optional feature connects. Open full " -> state 11. Heard: no sound. Announced: nothing announced
+- step 85: pressed "Calibration readout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 86: pressed "Open navigation menu" -> state 42. Heard: no sound. Announced: nothing announced
+- step 87: pressed "Program Review" -> state 43. Heard: no sound. Announced: nothing announced
+- step 88: pressed "Save & chart these scores" -> state 44. Heard: no sound. Announced: nothing announced
+- step 89: pressed "Clear saved data" -> state 44. Heard: no sound. Announced: “I met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.”
+- step 90: pressed "PLO 1 — Read and engage critically with a diverse range of t" -> state 45. Heard: no sound. Announced: nothing announced
+- step 91: pressed "EN101 College Writing I, carries the outcome at level 4 of 4" -> state 46. Heard: no sound. Announced: nothing announced
+- step 92: pressed "EN102 College Writing II, carries the outcome at level 3 of " -> state 46. Heard: no sound. Announced: nothing announced
+- step 93: pressed "EN201 Intro to Literature, carries the outcome at level 4 of" -> state 47. Heard: no sound. Announced: nothing announced
+- step 94: pressed "EN202 Advanced Writing, carries the outcome at level 2 of 4" -> state 47. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Practice progress 2 on Channel" -> state 48. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Practice progress 3 on Channel" -> state 49. Heard: no sound. Announced: nothing announced
+- step 97: pressed "Stage 01, Design the assignment. Status: active. Build the c" -> state 49. Heard: no sound. Announced: nothing announced
+- step 98: pressed "Stage 02, Norm together. Status: todo. Calibrate readers so " -> state 49. Heard: no sound. Announced: nothing announced
+- step 99: pressed "Stage 03, Score the artifacts. Status: todo. Read what stude" -> state 50. Heard: no sound. Announced: nothing announced
+- step 100: pressed "Stage 04, Read the watershed. Status: todo. See where the ou" -> state 50. Heard: no sound. Announced: nothing announced
+- step 101: pressed "Stage 05, Change upstream. Status: todo. Decide what to adju" -> state 50. Heard: no sound. Announced: nothing announced
+- step 102: pressed "Practice progress 4 on Channel" -> state 51. Heard: no sound. Announced: nothing announced
+- step 103: pressed "Delta instrument. Spreading outward" -> state 52. Heard: no sound. Announced: nothing announced
+- step 104: pressed "Practice progress 1 on Delta" -> state 52. Heard: no sound. Announced: nothing announced
+- step 105: pressed "Practice progress 2 on Delta" -> state 52. Heard: no sound. Announced: nothing announced
+- step 106: pressed "Practice progress 3 on Delta" -> state 52. Heard: no sound. Announced: nothing announced
+- step 107: pressed "Practice progress 4 on Delta" -> state 52. Heard: no sound. Announced: nothing announced
+- step 108: pressed "Confluence Pool instrument. Counted, basin by basin" -> state 52. Heard: no sound. Announced: nothing announced
+- step 109: pressed "Practice progress 1 on Confluence Pool" -> state 52. Heard: no sound. Announced: nothing announced
+- step 110: pressed "Practice progress 2 on Confluence Pool" -> state 52. Heard: no sound. Announced: nothing announced
+- step 111: pressed "Practice progress 3 on Confluence Pool" -> state 52. Heard: no sound. Announced: nothing announced
+- step 112: pressed "Practice progress 4 on Confluence Pool" -> state 52. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
+- step 113: pressed "Rising Tide instrument. The level rising" -> state 52. Heard: no sound. Announced: nothing announced
+- step 114: pressed "Practice progress 1 on Rising Tide" -> state 52. Heard: no sound. Announced: nothing announced
+- step 115: pressed "Practice progress 2 on Rising Tide" -> state 52. Heard: no sound. Announced: nothing announced
+- step 116: pressed "Practice progress 3 on Rising Tide" -> state 52. Heard: no sound. Announced: nothing announced
+- step 117: pressed "Practice progress 4 on Rising Tide" -> state 52. Heard: no sound. Announced: nothing announced
+- step 118: pressed "Done" -> state 53. Heard: no sound. Announced: nothing announced
+- step 119: pressed "Core runs offline; one optional feature connects. Open full " -> state 24. Heard: no sound. Announced: nothing announced
+- step 120: pressed "Calibration readout" -> state 11. Heard: no sound. Announced: nothing announced
+- step 121: pressed "Open navigation menu" -> state 2. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
+- step 122: pressed "Outcomes Irrigation" -> state 54. Heard: no sound. Announced: nothing announced
+- step 123: pressed "EN101 carries Read & Engage Critically. Artifact: Source-bas" -> state 55. Heard: no sound. Announced: EN101 × Read & Engage CriticallyThis course draws the Read & Engage Critically competency into its field. Students demonstrate it in the source-based analytic essay.Training pathway (next pass): what 
+- step 124: pressed "EN102 carries Read & Engage Critically. Artifact: Researched" -> state 55. Heard: no sound. Announced: EN102 × Read & Engage CriticallyThis course draws the Read & Engage Critically competency into its field. Students demonstrate it in the researched argument.Training pathway (next pass): what Read & E
+- step 125: pressed "EN101 carries Evaluate & Integrate Evidence. Artifact: Sourc" -> state 55. Heard: no sound. Announced: EN101 × Evaluate & Integrate EvidenceThis course draws the Evaluate & Integrate Evidence competency into its field. Students demonstrate it in the source evaluation & analysis.Training pathway (next p
+- step 126: pressed "EN102 carries Evaluate & Integrate Evidence. Artifact: Annot" -> state 55. Heard: no sound. Announced: EN102 × Evaluate & Integrate EvidenceThis course draws the Evaluate & Integrate Evidence competency into its field. Students demonstrate it in the annotated bibliography + argument.Training pathway (n
+- step 127: pressed "EN102 carries Collaborative, Process-Based. Artifact: Resear" -> state 55. Heard: no sound. Announced: EN102 × Collaborative, Process-BasedThis course draws the Collaborative, Process-Based competency into its field. Students demonstrate it in the research process record.Training pathway (next pass): w
+- step 128: pressed "EN201 carries Read & Engage Critically. Artifact: Close-read" -> state 55. Heard: no sound. Announced: nothing announced
+- step 129: pressed "EN202 carries Read & Engage Critically. Artifact: Imperfect " -> state 55. Heard: no sound. Announced: nothing announced
+- step 130: pressed "EN201 carries Write with Original Voice. Artifact: Interpret" -> state 55. Heard: no sound. Announced: nothing announced
+- step 131: pressed "EN202 carries Write with Original Voice. Artifact: Publishin" -> state 55. Heard: no sound. Announced: nothing announced
+- step 132: pressed "EN120 carries Write with Original Voice. Artifact: Digital i" -> state 55. Heard: no sound. Announced: nothing announced
+- step 133: pressed "EN195 carries Write with Original Voice. Artifact: Workshop " -> state 55. Heard: no sound. Announced: “I can wholeheartedly assure you that our blood and matter are all the same.”
+- step 134: pressed "EN202 carries Evaluate & Integrate Evidence. Artifact: Advan" -> state 55. Heard: no sound. Announced: nothing announced
+- step 135: pressed "EN202 carries Collaborative, Process-Based. Artifact: Editor" -> state 55. Heard: no sound. Announced: nothing announced
+- step 136: pressed "EN195 carries Collaborative, Process-Based. Artifact: Peer-r" -> state 55. Heard: no sound. Announced: nothing announced
+- step 137: pressed "EN201 carries Evolving Roles of Language. Artifact: Language" -> state 55. Heard: no sound. Announced: nothing announced
+- step 138: pressed "EN120 carries Evolving Roles of Language. Artifact: Multimed" -> state 55. Heard: no sound. Announced: nothing announced
+- step 139: pressed "EN195 carries Evolving Roles of Language. Artifact: Creative" -> state 55. Heard: no sound. Announced: nothing announced
+- step 140: pressed "EN101 carries Read & Engage Critically. Artifact: Source-bas" -> state 55. Heard: no sound. Announced: EN101 × Read & Engage CriticallyThis course draws the Read & Engage Critically competency into its field. Students demonstrate it in the source-based analytic essay.Training pathway (next pass): what 
+- step 141: pressed "EN102 carries Read & Engage Critically. Artifact: Researched" -> state 55. Heard: no sound. Announced: EN102 × Read & Engage CriticallyThis course draws the Read & Engage Critically competency into its field. Students demonstrate it in the researched argument.Training pathway (next pass): what Read & E
+- step 142: pressed "EN101 carries Evaluate & Integrate Evidence. Artifact: Sourc" -> state 55. Heard: no sound. Announced: EN101 × Evaluate & Integrate EvidenceThis course draws the Evaluate & Integrate Evidence competency into its field. Students demonstrate it in the source evaluation & analysis.Training pathway (next p
+- step 143: pressed "EN102 carries Evaluate & Integrate Evidence. Artifact: Annot" -> state 55. Heard: no sound. Announced: EN102 × Evaluate & Integrate EvidenceThis course draws the Evaluate & Integrate Evidence competency into its field. Students demonstrate it in the annotated bibliography + argument.Training pathway (n
+- step 144: pressed "EN102 carries Collaborative, Process-Based. Artifact: Resear" -> state 55. Heard: no sound. Announced: EN102 × Collaborative, Process-BasedThis course draws the Collaborative, Process-Based competency into its field. Students demonstrate it in the research process record.Training pathway (next pass): w
+- step 145: pressed "EN101 carries Read & Engage Critically. Artifact: Source-bas" -> state 55. Heard: no sound. Announced: EN101 × Read & Engage CriticallyThis course draws the Read & Engage Critically competency into its field. Students demonstrate it in the source-based analytic essay.Training pathway (next pass): what 
+- step 146: pressed "EN102 carries Read & Engage Critically. Artifact: Researched" -> state 55. Heard: no sound. Announced: EN102 × Read & Engage CriticallyThis course draws the Read & Engage Critically competency into its field. Students demonstrate it in the researched argument.Training pathway (next pass): what Read & E
+- step 147: pressed "EN101 carries Evaluate & Integrate Evidence. Artifact: Sourc" -> state 55. Heard: no sound. Announced: EN101 × Evaluate & Integrate EvidenceThis course draws the Evaluate & Integrate Evidence competency into its field. Students demonstrate it in the source evaluation & analysis.Training pathway (next p | “I met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.”
+- step 148: pressed "EN102 carries Evaluate & Integrate Evidence. Artifact: Annot" -> state 55. Heard: no sound. Announced: EN102 × Evaluate & Integrate EvidenceThis course draws the Evaluate & Integrate Evidence competency into its field. Students demonstrate it in the annotated bibliography + argument.Training pathway (n
+- step 149: pressed "EN102 carries Collaborative, Process-Based. Artifact: Resear" -> state 55. Heard: no sound. Announced: EN102 × Collaborative, Process-BasedThis course draws the Collaborative, Process-Based competency into its field. Students demonstrate it in the research process record.Training pathway (next pass): w
+- step 150: pressed "EN101 carries Read & Engage Critically. Artifact: Source-bas" -> state 55. Heard: no sound. Announced: EN101 × Read & Engage CriticallyThis course draws the Read & Engage Critically competency into its field. Students demonstrate it in the source-based analytic essay.Training pathway (next pass): what 
+- step 151: pressed "EN102 carries Read & Engage Critically. Artifact: Researched" -> state 55. Heard: no sound. Announced: EN102 × Read & Engage CriticallyThis course draws the Read & Engage Critically competency into its field. Students demonstrate it in the researched argument.Training pathway (next pass): what Read & E
+- step 152: pressed "EN101 carries Evaluate & Integrate Evidence. Artifact: Sourc" -> state 55. Heard: no sound. Announced: EN101 × Evaluate & Integrate EvidenceThis course draws the Evaluate & Integrate Evidence competency into its field. Students demonstrate it in the source evaluation & analysis.Training pathway (next p
+- step 153: pressed "EN102 carries Evaluate & Integrate Evidence. Artifact: Annot" -> state 55. Heard: no sound. Announced: EN102 × Evaluate & Integrate EvidenceThis course draws the Evaluate & Integrate Evidence competency into its field. Students demonstrate it in the annotated bibliography + argument.Training pathway (n
+- step 154: pressed "EN102 carries Collaborative, Process-Based. Artifact: Resear" -> state 55. Heard: no sound. Announced: EN102 × Collaborative, Process-BasedThis course draws the Collaborative, Process-Based competency into its field. Students demonstrate it in the research process record.Training pathway (next pass): w
+- step 155: pressed "EN101 carries Read & Engage Critically. Artifact: Source-bas" -> state 55. Heard: no sound. Announced: EN101 × Read & Engage CriticallyThis course draws the Read & Engage Critically competency into its field. Students demonstrate it in the source-based analytic essay.Training pathway (next pass): what 
+- step 156: pressed "EN102 carries Read & Engage Critically. Artifact: Researched" -> state 55. Heard: no sound. Announced: EN102 × Read & Engage CriticallyThis course draws the Read & Engage Critically competency into its field. Students demonstrate it in the researched argument.Training pathway (next pass): what Read & E
+- step 157: pressed "EN101 carries Evaluate & Integrate Evidence. Artifact: Sourc" -> state 55. Heard: no sound. Announced: EN101 × Evaluate & Integrate EvidenceThis course draws the Evaluate & Integrate Evidence competency into its field. Students demonstrate it in the source evaluation & analysis.Training pathway (next p
+- step 158: pressed "EN102 carries Evaluate & Integrate Evidence. Artifact: Annot" -> state 55. Heard: no sound. Announced: EN102 × Evaluate & Integrate EvidenceThis course draws the Evaluate & Integrate Evidence competency into its field. Students demonstrate it in the annotated bibliography + argument.Training pathway (n
+- step 159: pressed "EN102 carries Collaborative, Process-Based. Artifact: Resear" -> state 55. Heard: no sound. Announced: EN102 × Collaborative, Process-BasedThis course draws the Collaborative, Process-Based competency into its field. Students demonstrate it in the research process record.Training pathway (next pass): w
+- step 160: pressed "Core runs offline; one optional feature connects. Open full " -> state 11. Heard: no sound. Announced: nothing announced
+- step 161: pressed "Calibration readout" -> state 24. Heard: no sound. Announced: “lumière is here to be the flashlight of your literary and artistic shenanigans.”
+- step 162: pressed "Open navigation menu" -> state 42. Heard: no sound. Announced: nothing announced
+- step 163: pressed "Assessment Guide" -> state 56. Heard: no sound. Announced: nothing announced
+- step 164: pressed "Aurora · joy" -> state 56. Heard: no sound. Announced: nothing announced
+- step 165: pressed "Xenos · craft" -> state 56. Heard: no sound. Announced: nothing announced
+- step 166: pressed "Tron · system" -> state 57. Heard: no sound. Announced: Tron system theme applied.
+- step 167: pressed "Luminocity · growth" -> state 58. Heard: no sound. Announced: Luminocity growth theme applied.
+- step 168: pressed "What is program assessment? ▼" -> state 59. Heard: no sound. Announced: nothing announced
+- step 169: pressed "Larger text Increases base font size" -> state 60. Heard: no sound. Announced: nothing announced
+- step 170: pressed "Larger text Increases base font size ✓" -> state 59. Heard: no sound. Announced: nothing announced
+- step 171: pressed "Aurora Joyful clarity · light on water" -> state 61. Heard: no sound. Announced: Aurora joyful-clarity theme applied.
+- step 172: pressed "Xenos Craft · cut paper" -> state 62. Heard: no sound. Announced: Xenos craft theme applied.
+- step 173: pressed "Tron System · luminous grid" -> state 63. Heard: no sound. Announced: Tron system theme applied.
+- step 174: pressed "Luminocity Growth · warm glow" -> state 59. Heard: no sound. Announced: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.” | Luminocity growth theme applied.
+- step 175: pressed "Reset all to default" -> state 62. Heard: no sound. Announced: Xenos craft theme applied.
+- step 176: pressed "Current Program Learning Outcomes (5 PLOs) ▼" -> state 64. Heard: no sound. Announced: Tron system theme applied.
+- step 177: pressed "This year's assessment focus ▼" -> state 65. Heard: no sound. Announced: Luminocity growth theme applied.
+- step 178: pressed "What faculty in assessed courses need to do ▼" -> state 65. Heard: no sound. Announced: nothing announced
+- step 179: pressed "Graduation Competencies / ISLOs ▼" -> state 66. Heard: no sound. Announced: nothing announced
+- step 180: pressed "Submit Sample" -> state 67. Heard: no sound. Announced: nothing announced
+- step 181: pressed "Tag outcomes →" -> state 68. Heard: no sound. Announced: nothing announced
+- step 182: pressed "Core runs offline; one optional feature connects. Open full " -> state 24. Heard: no sound. Announced: nothing announced
+- step 183: pressed "Calibration readout" -> state 11. Heard: no sound. Announced: nothing announced
+- step 184: pressed "Open navigation menu" -> state 2. Heard: no sound. Announced: nothing announced
+- step 185: pressed "Coordinator" -> state 69. Heard: no sound. Announced: nothing announced
+- step 186: pressed "1. Start or choose a round" -> state 70. Heard: no sound. Announced: nothing announced
+- step 187: pressed "7. History and reader trends" -> state 70. Heard: no sound. Announced: nothing announced
+- step 188: pressed "8. Norming day checklist" -> state 70. Heard: no sound. Announced: nothing announced
+- step 189: pressed "9. Data and privacy" -> state 11. Heard: no sound. Announced: nothing announced
+- step 190: pressed "Core runs offline; one optional feature connects. Open full " -> state 11. Heard: no sound. Announced: nothing announced
+- step 191: pressed "Calibration readout" -> state 24. Heard: no sound. Announced: nothing announced
+- step 192: pressed "Open navigation menu" -> state 42. Heard: no sound. Announced: nothing announced
+- step 193: pressed "Faculty Directory" -> state 71. Heard: no sound. Announced: nothing announced
+- step 194: pressed "Edit Clarissa Codrington, M.A.s card" -> state 72. Heard: no sound. Announced: nothing announced
+- step 195: pressed "Edit Tracy Amaral-Tracey, M.A.s card" -> state 73. Heard: no sound. Announced: nothing announced
+- step 196: pressed "Save" -> state 74. Heard: no sound. Announced: nothing announced
+- step 197: pressed "Edit Caryl Casson, M.A.s card" -> state 74. Heard: no sound. Announced: nothing announced
+- step 198: pressed "Edit John Donato, M.A.s card" -> state 75. Heard: no sound. Announced: nothing announced
+- step 199: pressed "Go to stop 1 of 7" -> state 76. Heard: no sound. Announced: nothing announced
+- step 200: pressed "Collapse the Overview ring to a progress bar" -> state 76. Heard: no sound. Announced: nothing announced
+- step 201: pressed "Course learning objectives ring" -> state 77. Heard: no sound. Announced: nothing announced
+- step 202: pressed "Assignment outcomes ring" -> state 77. Heard: no sound. Announced: nothing announced
+- step 203: pressed "Student center" -> state 77. Heard: no sound. Announced: nothing announced
+- step 204: pressed "Practice progress 1 on Channel" -> state 76. Heard: no sound. Announced: “I can wholeheartedly assure you that our blood and matter are all the same.”
+- step 205: pressed "Previous" -> state 78. Heard: no sound. Announced: nothing announced
+- step 206: pressed "Next" -> state 78. Heard: no sound. Announced: nothing announced
+- step 207: pressed "Community ring" -> state 79. Heard: no sound. Announced: nothing announced
+- step 208: pressed "Course learning objectives ring" -> state 79. Heard: no sound. Announced: nothing announced
+- step 209: pressed "Calibration readout" -> state 80. Heard: no sound. Announced: nothing announced
+- step 210: pressed "Open navigation menu" -> state 81. Heard: no sound. Announced: nothing announced
+- step 211: pressed "Materials" -> state 82. Heard: no sound. Announced: nothing announced
+- step 212: pressed "Scholars" -> state 82. Heard: no sound. Announced: nothing announced
+- step 213: pressed "About / Scope" -> state 83. Heard: no sound. Announced: “I met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.”
+- step 214: pressed "Overview" -> state 83. Heard: no sound. Announced: nothing announced
+- step 215: pressed "Why Assessment" -> state 83. Heard: no sound. Announced: nothing announced
+- step 216: pressed "Student View" -> state 83. Heard: no sound. Announced: nothing announced
+- step 217: pressed "Course Map" -> state 83. Heard: no sound. Announced: nothing announced
+- step 218: pressed "Program Review" -> state 83. Heard: no sound. Announced: nothing announced
+- step 219: pressed "Outcomes Irrigation" -> state 83. Heard: no sound. Announced: nothing announced
+- step 220: pressed "Assessment Guide" -> state 83. Heard: no sound. Announced: nothing announced
+- step 221: pressed "Submit Sample" -> state 83. Heard: no sound. Announced: nothing announced
+- step 222: pressed "Coordinator" -> state 83. Heard: no sound. Announced: nothing announced
+- step 223: pressed "Faculty Directory" -> state 83. Heard: no sound. Announced: nothing announced
+- step 224: pressed "Materials" -> state 83. Heard: no sound. Announced: nothing announced
+- step 225: pressed "About / Scope" -> state 84. Heard: no sound. Announced: nothing announced
+- step 226: pressed "About / Scope" -> state 85. Heard: no sound. Announced: nothing announced
+- step 227: pressed "Practice progress 1 on Channel" -> state 86. Heard: no sound. Announced: nothing announced
+- step 228: pressed "Calibration readout" -> state 87. Heard: no sound. Announced: nothing announced
+- step 229: pressed "Edit Joanna Herrera, J.D.s card" -> state 88. Heard: no sound. Announced: nothing announced
+- step 230: pressed "Edit Kathryn McGrath, M.A.s card" -> state 89. Heard: no sound. Announced: nothing announced
+- step 231: pressed "Reduce motion Stops the flowing header and animations" -> state 90. Heard: no sound. Announced: nothing announced
+- step 232: pressed "Edit April Sikorski, Ph.D.s card" -> state 91. Heard: no sound. Announced: nothing announced
+- step 233: pressed "Edit Jeanie Tietjen, Ph.D.s card" -> state 92. Heard: no sound. Announced: nothing announced
+- step 234: pressed "High contrast Stronger borders, darker text" -> state 93. Heard: no sound. Announced: nothing announced
+- step 235: pressed "Edit Matt Walsh, M.A.s card" -> state 94. Heard: no sound. Announced: nothing announced
+- step 236: pressed "Edit Chaya Radins card" -> state 95. Heard: no sound. Announced: nothing announced
+- step 237: pressed "Edit Nina Keerys card" -> state 96. Heard: no sound. Announced: nothing announced
+- step 238: pressed "Edit Meg DiMinos card" -> state 97. Heard: no sound. Announced: “I am not a lone being, grown solely from my own thoughts and actions. How could I ever be? When I am made from everyone and everything around me.”
+- step 239: pressed "Open navigation menu" -> state 98. Heard: no sound. Announced: nothing announced
+- step 240: pressed "Calibration readout" -> state 87. Heard: no sound. Announced: nothing announced
+- step 241: pressed "Edit Tracy Amaral-Tracey, M.A.s card" -> state 99. Heard: no sound. Announced: nothing announced
+- step 242: pressed "Edit John Donato, M.A.s card" -> state 100. Heard: no sound. Announced: nothing announced
+- step 243: pressed "Colorblind-safe Adds underlines and patterns to color cues" -> state 101. Heard: no sound. Announced: nothing announced
+- step 244: pressed "Edit Joanna Herrera, J.D.s card" -> state 102. Heard: no sound. Announced: nothing announced
+- step 245: pressed "Edit Kathryn McGrath, M.A.s card" -> state 103. Heard: no sound. Announced: nothing announced
+- step 246: pressed "Edit April Sikorski, Ph.D.s card" -> state 104. Heard: no sound. Announced: nothing announced
+- step 247: pressed "Edit Jeanie Tietjen, Ph.D.s card" -> state 91. Heard: no sound. Announced: nothing announced
+- step 248: pressed "Edit Matt Walsh, M.A.s card" -> state 105. Heard: no sound. Announced: nothing announced
+- step 249: pressed "Edit Chaya Radins card" -> state 105. Heard: no sound. Announced: nothing announced
+- step 250: pressed "Edit Nina Keerys card" -> state 106. Heard: no sound. Announced: nothing announced
+- step 251: pressed "Edit Meg DiMinos card" -> state 106. Heard: no sound. Announced: nothing announced
+- step 252: pressed "Edit Chaya Radins card" -> state 107. Heard: no sound. Announced: nothing announced
+- step 253: pressed "Edit Nina Keerys card" -> state 106. Heard: no sound. Announced: nothing announced
+- step 254: pressed "Edit Meg DiMinos card" -> state 106. Heard: no sound. Announced: nothing announced
+- step 255: pressed "Edit Tracy Amaral-Tracey, M.A.s card" -> state 108. Heard: no sound. Announced: nothing announced
+- step 256: pressed "Edit John Donato, M.A.s card" -> state 109. Heard: no sound. Announced: nothing announced
+- step 257: pressed "Edit Joanna Herrera, J.D.s card" -> state 110. Heard: no sound. Announced: nothing announced
+- step 258: pressed "Larger text Increases base font size" -> state 111. Heard: no sound. Announced: nothing announced
+- step 259: pressed "Larger text Increases base font size ✓" -> state 110. Heard: no sound. Announced: nothing announced
+- step 260: pressed "Aurora Joyful clarity · light on water" -> state 112. Heard: no sound. Announced: Aurora joyful-clarity theme applied.
+- step 261: pressed "Xenos Craft · cut paper" -> state 113. Heard: no sound. Announced: Xenos craft theme applied.
+- step 262: pressed "Tron System · luminous grid" -> state 114. Heard: no sound. Announced: Tron system theme applied.
+- step 263: pressed "Luminocity Growth · warm glow" -> state 110. Heard: no sound. Announced: Luminocity growth theme applied.
+- step 264: pressed "Reset all to default" -> state 113. Heard: no sound. Announced: Xenos craft theme applied. | “I met a man in the woods today. He handed me a sparrow. Soft as an angel in my hand.”
+- step 265: pressed "Reduce motion Stops the flowing header and animations" -> state 115. Heard: no sound. Announced: nothing announced
+- step 266: pressed "Edit Kathryn McGrath, M.A.s card" -> state 116. Heard: no sound. Announced: nothing announced
+- step 267: pressed "Edit April Sikorski, Ph.D.s card" -> state 117. Heard: no sound. Announced: nothing announced
+- step 268: pressed "Edit Jeanie Tietjen, Ph.D.s card" -> state 118. Heard: no sound. Announced: nothing announced
+- step 269: pressed "Edit Matt Walsh, M.A.s card" -> state 118. Heard: no sound. Announced: nothing announced
+- step 270: pressed "Edit April Sikorski, Ph.D.s card" -> state 119. Heard: no sound. Announced: nothing announced
+- step 271: pressed "Edit Jeanie Tietjen, Ph.D.s card" -> state 97. Heard: no sound. Announced: nothing announced
+- step 272: pressed "Open navigation menu" -> state 98. Heard: no sound. Announced: “lumière is here to be the flashlight of your literary and artistic shenanigans.”
+- step 273: pressed "Calibration readout" -> state 87. Heard: no sound. Announced: nothing announced
+- step 274: pressed "Edit Tracy Amaral-Tracey, M.A.s card" -> state 99. Heard: no sound. Announced: nothing announced
+- step 275: pressed "Edit John Donato, M.A.s card" -> state 120. Heard: no sound. Announced: nothing announced
+- step 276: pressed "High contrast Stronger borders, darker text" -> state 121. Heard: no sound. Announced: nothing announced
+- step 277: pressed "Edit Joanna Herrera, J.D.s card" -> state 122. Heard: no sound. Announced: nothing announced
+- step 278: pressed "Edit Kathryn McGrath, M.A.s card" -> state 123. Heard: no sound. Announced: nothing announced
+- step 279: pressed "Colorblind-safe Adds underlines and patterns to color cues" -> state 124. Heard: no sound. Announced: “By the end of the course, I had not only gained the skills to create a magazine but also the motivation to finally start one for Suubi.”
+- step 280: pressed "Edit Matt Walsh, M.A.s card" -> state 105. Heard: no sound. Announced: nothing announced
+- step 281: pressed "Edit Chaya Radins card" -> state 105. Heard: no sound. Announced: nothing announced
+- step 282: pressed "Edit Nina Keerys card" -> state 106. Heard: no sound. Announced: nothing announced
+- step 283: pressed "Edit Meg DiMinos card" -> state 106. Heard: no sound. Announced: nothing announced
+- step 284: pressed "Edit Chaya Radins card" -> state 107. Heard: no sound. Announced: nothing announced
+- step 285: pressed "Edit Nina Keerys card" -> state 106. Heard: no sound. Announced: nothing announced
+- step 286: pressed "Edit Meg DiMinos card" -> state 106. Heard: no sound. Announced: nothing announced
+- step 287: pressed "Edit Tracy Amaral-Tracey, M.A.s card" -> state 108. Heard: no sound. Announced: nothing announced
+- step 288: pressed "Edit John Donato, M.A.s card" -> state 109. Heard: no sound. Announced: nothing announced
+- step 289: pressed "Edit Joanna Herrera, J.D.s card" -> state 125. Heard: no sound. Announced: nothing announced
+- step 290: pressed "Edit Kathryn McGrath, M.A.s card" -> state 126. Heard: no sound. Announced: nothing announced
+- step 291: pressed "Larger text Increases base font size" -> state 127. Heard: no sound. Announced: nothing announced
+- step 292: pressed "Larger text Increases base font size ✓" -> state 126. Heard: no sound. Announced: nothing announced
+- step 293: pressed "Aurora Joyful clarity · light on water" -> state 128. Heard: no sound. Announced: Aurora joyful-clarity theme applied.
+- step 294: pressed "Xenos Craft · cut paper" -> state 126. Heard: no sound. Announced: Xenos craft theme applied.
+- step 295: pressed "Tron System · luminous grid" -> state 129. Heard: no sound. Announced: Tron system theme applied.
+- step 296: pressed "Luminocity Growth · warm glow" -> state 130. Heard: no sound. Announced: Luminocity growth theme applied.
+- step 297: pressed "Reset all to default" -> state 126. Heard: no sound. Announced: Xenos craft theme applied.
+- step 298: pressed "Reduce motion Stops the flowing header and animations" -> state 115. Heard: no sound. Announced: “This is when we need art most, when we need the artists within ourselves most.”
+- step 299: pressed "Edit April Sikorski, Ph.D.s card" -> state 131. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

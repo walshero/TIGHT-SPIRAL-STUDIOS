@@ -3,7 +3,7 @@
  "taps": 5,
  "answered": 5,
  "median_first_ms": 60,
- "frames": 1066,
+ "frames": 1088,
  "p50_ms": 16.7,
  "p95_ms": 16.7,
  "longest_task_ms": 0,
@@ -22,7 +22,7 @@
   "COVERED button \"Norming\" sits under p.page-sub in this state, so a tap cannot reach it",
   "COVERED button \"Submit\" sits under p.page-sub in this state, so a tap cannot reach it",
   "COVERED button#bnavMore \"More\" sits under p.page-sub in this state, so a tap cannot reach it",
-  "COVERED button#progFab \"0%\nNot started\" sits under p.page-sub in this state, so a tap cannot reach it"
+  "COVERED button#progFab \"0%\nNot started\" sits under button.mh-drawer-tab in this state, so a tap cannot reach it"
  ],
  "rows": [
   {

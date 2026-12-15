@@ -6,22 +6,23 @@ feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./review-confluence-v50.html
-  SENSES CRAWL  review-confluence-v50.html  md5 43e880afe1a73278a958a159e7e00e99
-    states 107 · steps 300 · audio sources 0 · page errors 0 · external requests 0
+  SENSES CRAWL  review-confluence-v50.html  md5 16996fc0e57e0e7357a2d77635b34e11
+    states 132 · steps 300 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-confluence-v50/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  review-confluence-v50.html  md5 43e880afe1a73278a958a159e7e00e99
+  STUDIO EARS · LAYER 1  review-confluence-v50.html  md5 16996fc0e57e0e7357a2d77635b34e11
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-confluence-v50.html  md5 43e880afe1a73278a958a159e7e00e99  (300 taps, 107 states)
+  STUDIO FINGERS · PLAY  review-confluence-v50.html  md5 16996fc0e57e0e7357a2d77635b34e11  (300 taps, 132 states)
+  HALT  P1 verb in view: core verb 'About / Scope' needed a scroll again after the first tap
   WARN  P3 single-scene build: no .screen census, coverage not judged
-  VERDICT PASS
+  VERDICT HALT
 -- feel
   FEEL PROBE  review-confluence-v50.html
     taps 5  answered 5  median first answer ~60 ms
-    frames 1066  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 1088  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -55,17 +56,13 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
   PASS ./review-confluence-v50.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 6 defect(s):
-         OBSCURED [default] button#progFab covers 100% of a line of "Home" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] button#progFab covers 100% of a line of "Students" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] button#progFab covers 60% of a line of "Norming" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] focused button "Home" is more than half hidden under button#progFab (SC 2.4.11). Add scroll-padding.
-         OBSCURED [default] focused button "Students" is more than half hidden under button#progFab (SC 2.4.11). Add scroll-padding.
+       HALT — 2 defect(s):
+         OBSCURED [default] button#progFab covers 94% of a line of "Back" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
          STOP_SEPARATION '(default)' and 'a11y-contrast' differ by only 0.035 luminance (floor 0.12). A knob that changes nothing is a WALL.
          NONTEXT_GHOST [prefers-dark] circle in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
     === 1 of 1 at HALT ===
 -- personas
-  PERSONAS  review-confluence-v50.html  md5 43e880afe1a73278a958a159e7e00e99
-    sighted.md 1057 lines · ear.md 852 lines · fingers-states.json: 56 under-floor targets across 107 states
+  PERSONAS  review-confluence-v50.html  md5 16996fc0e57e0e7357a2d77635b34e11
+    sighted.md 1232 lines · ear.md 977 lines · fingers-states.json: 416 under-floor targets across 132 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-confluence-v50; they predict, the founder's play grades)
 exit=1

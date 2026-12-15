@@ -1,5 +1,5 @@
 {
- "stamp": "build review-confluence-v50.html \u00b7 md5 43e880afe1a73278a958a159e7e00e99 \u00b7 crawled 2026-12-15T22:41:07+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-confluence-v50.html \u00b7 md5 16996fc0e57e0e7357a2d77635b34e11 \u00b7 crawled 2026-12-15T22:53:51+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -155,243 +155,6 @@
   },
   {
    "state": 5,
-   "controls_in_view": 28,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -19
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 6,
-   "controls_in_view": 28,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -22
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 7,
-   "controls_in_view": 28,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -19
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 8,
-   "controls_in_view": 28,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -19
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 9,
-   "controls_in_view": 28,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -19
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 10,
-   "controls_in_view": 22,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 11,
-   "controls_in_view": 28,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -19
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 12,
    "controls_in_view": 25,
    "under_tap_floor": [
     [
@@ -424,7 +187,53 @@
    ]
   },
   {
-   "state": 13,
+   "state": 6,
+   "controls_in_view": 26,
+   "under_tap_floor": [
+    [
+     "Georgia Oakley \u00b7 lumi\u00e8re Issue",
+     305,
+     21
+    ],
+    [
+     "lumierelitmag.com \u2197",
+     190,
+     22
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Community ring",
+     -240
+    ],
+    [
+     "Graduation competencies ring",
+     -213
+    ],
+    [
+     "Program learning outcomes ring",
+     -185
+    ],
+    [
+     "Course learning objectives rin",
+     -157
+    ]
+   ]
+  },
+  {
+   "state": 7,
    "controls_in_view": 26,
    "under_tap_floor": [
     [
@@ -465,8 +274,8 @@
    ]
   },
   {
-   "state": 14,
-   "controls_in_view": 21,
+   "state": 8,
+   "controls_in_view": 23,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -488,8 +297,195 @@
    ]
   },
   {
+   "state": 9,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 10,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 12,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
    "state": 15,
-   "controls_in_view": 35,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 18,
+   "controls_in_view": 28,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -515,89 +511,12 @@
     [
      "Student View",
      290
-    ],
-    [
-     "Collapse the Overview ring to ",
-     23
-    ]
-   ]
-  },
-  {
-   "state": 16,
-   "controls_in_view": 15,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 17,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 18,
-   "controls_in_view": 15,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
     ]
    ]
   },
   {
    "state": 19,
-   "controls_in_view": 18,
+   "controls_in_view": 15,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -611,603 +530,20 @@
     [
      "Open navigation menu",
      74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
     ]
    ]
   },
   {
    "state": 20,
-   "controls_in_view": 24,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -19
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 21,
-   "controls_in_view": 24,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -19
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Rings Texture carries hierarch",
-     -56
-    ],
-    [
-     "Skins A skin is a pedagogical ",
-     44
-    ],
-    [
-     "Lens You norm in the picture y",
-     165
-    ],
-    [
-     "Access Accessibility is the de",
-     265
-    ]
-   ]
-  },
-  {
-   "state": 22,
-   "controls_in_view": 15,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 23,
-   "controls_in_view": 19,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Skip tour",
-     224
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 24,
-   "controls_in_view": 28,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -19
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 25,
-   "controls_in_view": 28,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -22
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 26,
-   "controls_in_view": 28,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -19
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 27,
-   "controls_in_view": 25,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 28,
-   "controls_in_view": 25,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Community ring",
-     115
-    ],
-    [
-     "Graduation competencies ring",
-     142
-    ],
-    [
-     "Program learning outcomes ring",
-     170
-    ],
-    [
-     "Course learning objectives rin",
-     198
-    ],
-    [
-     "Assignment outcomes ring",
-     225
-    ],
-    [
-     "Student center",
-     247
-    ]
-   ]
-  },
-  {
-   "state": 29,
-   "controls_in_view": 25,
-   "under_tap_floor": [
-    [
-     "lumierelitmag.com \u2197",
-     190,
-     22
-    ],
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Lena Sebugwawo, EN202 \u00b7 lumi\u00e8r",
-     232
-    ],
-    [
-     "Previous",
-     301
-    ],
-    [
-     "Next",
-     301
-    ]
-   ]
-  },
-  {
-   "state": 30,
-   "controls_in_view": 23,
-   "under_tap_floor": [
-    [
-     "lumierelitmag.com \u2197",
-     190,
-     22
-    ],
-    [
-     "Letter to the Editor",
-     137,
-     21
-    ],
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "lumierelitmag.com \u2197",
-     81
-    ],
-    [
-     "",
-     151
-    ],
-    [
-     "",
-     151
-    ],
-    [
-     "",
-     151
-    ],
-    [
-     "",
-     151
-    ],
-    [
-     "",
-     151
-    ]
-   ]
-  },
-  {
-   "state": 31,
-   "controls_in_view": 16,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 32,
-   "controls_in_view": 17,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "litmag@massbay.edu",
-     307
-    ]
-   ]
-  },
-  {
-   "state": 33,
-   "controls_in_view": 17,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "mwalsh@massbay.edu",
-     73
-    ]
-   ]
-  },
-  {
-   "state": 34,
-   "controls_in_view": 13,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 35,
-   "controls_in_view": 25,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Pre-release prototype. Open fu",
-     4
-    ],
-    [
-     "Overview",
-     63
-    ],
-    [
-     "Why Assessment",
-     111
-    ],
-    [
-     "Student View",
-     159
-    ],
-    [
-     "Course Map",
-     207
-    ],
-    [
-     "Program Review",
-     255
-    ],
-    [
-     "Outcomes Irrigation",
-     303
-    ]
-   ]
-  },
-  {
-   "state": 36,
-   "controls_in_view": 15,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 37,
-   "controls_in_view": 13,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 38,
-   "controls_in_view": 17,
+   "controls_in_view": 18,
    "under_tap_floor": [
     [
      "Try a different excerpt",
@@ -1227,20 +563,56 @@
     [
      "Open navigation menu",
      74
-    ],
-    [
-     "Option 4: PLO 5 \u2014 Analyzing la",
-     -64
-    ],
-    [
-     "Try a different excerpt",
-     21
     ]
    ]
   },
   {
-   "state": 39,
-   "controls_in_view": 17,
+   "state": 21,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 22,
+   "controls_in_view": 15,
+   "under_tap_floor": [
+    [
+     "Try a different excerpt",
+     174,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 23,
+   "controls_in_view": 18,
    "under_tap_floor": [
     [
      "assessment",
@@ -1286,40 +658,7 @@
    ]
   },
   {
-   "state": 40,
-   "controls_in_view": 17,
-   "under_tap_floor": [
-    [
-     "Try a different excerpt",
-     174,
-     21
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Option 4: PLO 4 \u2014 Demonstratin",
-     -13
-    ],
-    [
-     "Try a different excerpt",
-     71
-    ]
-   ]
-  },
-  {
-   "state": 41,
+   "state": 24,
    "controls_in_view": 15,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1346,8 +685,8 @@
    ]
   },
   {
-   "state": 42,
-   "controls_in_view": 17,
+   "state": 25,
+   "controls_in_view": 15,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1363,21 +702,240 @@
      74
     ],
     [
-     "Rings Texture carries hierarch",
-     55
+     "Your name",
+     203
     ],
     [
-     "Skins A skin is a pedagogical ",
-     155
-    ],
-    [
-     "Lens You norm in the picture y",
-     276
+     "Your course",
+     263
     ]
    ]
   },
   {
-   "state": 43,
+   "state": 26,
+   "controls_in_view": 23,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 27,
+   "controls_in_view": 23,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 28,
+   "controls_in_view": 23,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 29,
+   "controls_in_view": 23,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 30,
+   "controls_in_view": 23,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 31,
+   "controls_in_view": 23,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 32,
+   "controls_in_view": 23,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 33,
+   "controls_in_view": 23,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 34,
+   "controls_in_view": 23,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 35,
+   "controls_in_view": 23,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 36,
+   "controls_in_view": 17,
+   "under_tap_floor": [
+    [
+     "Close",
+     22,
+     32
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Close",
+     72
+    ],
+    [
+     "+ Add artifact container",
+     302
+    ]
+   ]
+  },
+  {
+   "state": 37,
    "controls_in_view": 14,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1396,7 +954,248 @@
    ]
   },
   {
-   "state": 44,
+   "state": 38,
+   "controls_in_view": 21,
+   "under_tap_floor": [
+    [
+     "Close",
+     22,
+     32
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "Remove",
+     67,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Close",
+     72
+    ]
+   ]
+  },
+  {
+   "state": 39,
+   "controls_in_view": 17,
+   "under_tap_floor": [
+    [
+     "Close",
+     22,
+     32
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Close",
+     72
+    ],
+    [
+     "+ Add artifact container",
+     302
+    ]
+   ]
+  },
+  {
+   "state": 40,
+   "controls_in_view": 21,
+   "under_tap_floor": [
+    [
+     "Close",
+     22,
+     32
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "Remove",
+     67,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Close",
+     72
+    ]
+   ]
+  },
+  {
+   "state": 41,
+   "controls_in_view": 30,
+   "under_tap_floor": [
+    [
+     "Close",
+     22,
+     32
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "",
+     277,
+     37
+    ],
+    [
+     "Remove",
+     67,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Close",
+     72
+    ]
+   ]
+  },
+  {
+   "state": 42,
+   "controls_in_view": 29,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Overview",
+     194
+    ],
+    [
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ]
+   ]
+  },
+  {
+   "state": 43,
    "controls_in_view": 15,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1423,18 +1222,10 @@
    ]
   },
   {
-   "state": 45,
-   "controls_in_view": 21,
+   "state": 44,
+   "controls_in_view": 16,
    "under_tap_floor": [],
    "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -19
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
     [
      "Core runs offline; one optiona",
      85
@@ -1448,17 +1239,102 @@
      74
     ],
     [
-     "Your name",
-     203
+     "",
+     254
+    ]
+   ]
+  },
+  {
+   "state": 45,
+   "controls_in_view": 19,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
     ],
     [
-     "Your course",
-     263
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Select a program to follow",
+     78
     ]
    ]
   },
   {
    "state": 46,
+   "controls_in_view": 22,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Select a program to follow",
+     78
+    ]
+   ]
+  },
+  {
+   "state": 47,
+   "controls_in_view": 21,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "PLO 1 \u2014 Read and engage critic",
+     -105
+    ],
+    [
+     "EN101 College Writing I, carri",
+     221
+    ],
+    [
+     "EN102 College Writing II, carr",
+     221
+    ]
+   ]
+  },
+  {
+   "state": 48,
    "controls_in_view": 18,
    "under_tap_floor": [
     [
@@ -1481,17 +1357,104 @@
      74
     ],
     [
-     "Your name",
-     203
+     "EN201 Intro to Literature, car",
+     -93
     ],
     [
-     "Your course",
-     263
+     "EN202 Advanced Writing, carrie",
+     -93
     ]
    ]
   },
   {
-   "state": 47,
+   "state": 49,
+   "controls_in_view": 18,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 50,
+   "controls_in_view": 21,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Stage 01, Design the assignmen",
+     144
+    ],
+    [
+     "Stage 02, Norm together. Statu",
+     144
+    ]
+   ]
+  },
+  {
+   "state": 51,
+   "controls_in_view": 17,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Stage 05, Change upstream. Sta",
+     -2
+    ]
+   ]
+  },
+  {
+   "state": 52,
    "controls_in_view": 16,
    "under_tap_floor": [
     [
@@ -1516,7 +1479,7 @@
    ]
   },
   {
-   "state": 48,
+   "state": 53,
    "controls_in_view": 13,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1535,145 +1498,10 @@
    ]
   },
   {
-   "state": 49,
-   "controls_in_view": 15,
-   "under_tap_floor": [
-    [
-     "Try a different excerpt",
-     174,
-     21
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 50,
-   "controls_in_view": 29,
-   "under_tap_floor": [
-    [
-     "Try a different excerpt",
-     174,
-     21
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Overview",
-     194
-    ],
-    [
-     "Why Assessment",
-     242
-    ],
-    [
-     "Student View",
-     290
-    ]
-   ]
-  },
-  {
-   "state": 51,
-   "controls_in_view": 15,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 52,
-   "controls_in_view": 23,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 53,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
    "state": 54,
-   "controls_in_view": 21,
+   "controls_in_view": 15,
    "under_tap_floor": [],
    "above_thumb_arc": [
-    [
-     "Larger text Increases base fon",
-     -19
-    ],
-    [
-     "Aurora Joyful clarity \u00b7 light ",
-     248
-    ],
     [
      "Core runs offline; one optiona",
      85
@@ -1698,8 +1526,34 @@
   },
   {
    "state": 55,
-   "controls_in_view": 29,
-   "under_tap_floor": [],
+   "controls_in_view": 18,
+   "under_tap_floor": [
+    [
+     "EN101 carries Read & Engage Cr",
+     18,
+     18
+    ],
+    [
+     "EN102 carries Read & Engage Cr",
+     18,
+     18
+    ],
+    [
+     "EN101 carries Evaluate & Integ",
+     18,
+     18
+    ],
+    [
+     "EN102 carries Evaluate & Integ",
+     18,
+     18
+    ],
+    [
+     "EN102 carries Collaborative, P",
+     18,
+     18
+    ]
+   ],
    "above_thumb_arc": [
     [
      "Core runs offline; one optiona",
@@ -1712,24 +1566,12 @@
     [
      "Open navigation menu",
      74
-    ],
-    [
-     "Overview",
-     194
-    ],
-    [
-     "Why Assessment",
-     242
-    ],
-    [
-     "Student View",
-     290
     ]
    ]
   },
   {
    "state": 56,
-   "controls_in_view": 15,
+   "controls_in_view": 21,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1756,7 +1598,7 @@
   },
   {
    "state": 57,
-   "controls_in_view": 16,
+   "controls_in_view": 21,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1772,14 +1614,18 @@
      74
     ],
     [
-     "",
-     254
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
     ]
    ]
   },
   {
    "state": 58,
-   "controls_in_view": 18,
+   "controls_in_view": 21,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1795,608 +1641,18 @@
      74
     ],
     [
-     "PLO 1 \u2014 Read and engage critic",
-     25
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
     ]
    ]
   },
   {
    "state": 59,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "PLO 1 \u2014 Read and engage critic",
-     25
-    ]
-   ]
-  },
-  {
-   "state": 60,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "PLO 1 \u2014 Read and engage critic",
-     25
-    ]
-   ]
-  },
-  {
-   "state": 61,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "PLO 1 \u2014 Read and engage critic",
-     25
-    ]
-   ]
-  },
-  {
-   "state": 62,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 63,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 64,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 65,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 66,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 67,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 68,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 69,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 70,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 71,
-   "controls_in_view": 21,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 72,
-   "controls_in_view": 19,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "",
-     254
-    ]
-   ]
-  },
-  {
-   "state": 73,
-   "controls_in_view": 21,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "PLO 1 \u2014 Read and engage critic",
-     30
-    ]
-   ]
-  },
-  {
-   "state": 74,
-   "controls_in_view": 18,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 75,
-   "controls_in_view": 16,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 76,
-   "controls_in_view": 18,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 77,
-   "controls_in_view": 18,
-   "under_tap_floor": [
-    [
-     "Practice progress 1 on Channel",
-     313,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 78,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 79,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 80,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 81,
-   "controls_in_view": 15,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ]
-   ]
-  },
-  {
-   "state": 82,
-   "controls_in_view": 18,
-   "under_tap_floor": [
-    [
-     "Practice score 1 on Confluence",
-     306,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 83,
-   "controls_in_view": 15,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "Your name",
-     203
-    ],
-    [
-     "Your course",
-     263
-    ]
-   ]
-  },
-  {
-   "state": 84,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "",
-     137
-    ]
-   ]
-  },
-  {
-   "state": 85,
-   "controls_in_view": 24,
+   "controls_in_view": 27,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -2420,15 +1676,1100 @@
      74
     ],
     [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 60,
+   "controls_in_view": 27,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -22
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 61,
+   "controls_in_view": 27,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     247
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 62,
+   "controls_in_view": 27,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 63,
+   "controls_in_view": 27,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 64,
+   "controls_in_view": 28,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Aurora \u00b7 joy",
+     123
+    ],
+    [
+     "Xenos \u00b7 craft",
+     123
+    ],
+    [
+     "Tron \u00b7 system",
+     174
+    ],
+    [
+     "Luminocity \u00b7 growth",
+     174
+    ],
+    [
+     "What is program assessment? \u25bc",
+     236
+    ]
+   ]
+  },
+  {
+   "state": 65,
+   "controls_in_view": 28,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Aurora \u00b7 joy",
+     123
+    ],
+    [
+     "Xenos \u00b7 craft",
+     123
+    ],
+    [
+     "Tron \u00b7 system",
+     174
+    ],
+    [
+     "Luminocity \u00b7 growth",
+     174
+    ],
+    [
+     "What is program assessment? \u25bc",
+     236
+    ]
+   ]
+  },
+  {
+   "state": 66,
+   "controls_in_view": 36,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Overview",
+     194
+    ],
+    [
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ],
+    [
+     "Aurora \u00b7 joy",
+     123
+    ],
+    [
+     "Xenos \u00b7 craft",
+     123
+    ],
+    [
+     "Tron \u00b7 system",
+     174
+    ],
+    [
+     "Luminocity \u00b7 growth",
+     174
+    ],
+    [
+     "What is program assessment? \u25bc",
+     236
+    ]
+   ]
+  },
+  {
+   "state": 67,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 68,
+   "controls_in_view": 17,
+   "under_tap_floor": [
+    [
+     "strong",
+     13,
+     13
+    ],
+    [
+     "developing",
+     13,
+     13
+    ],
+    [
+     "struggling",
+     13,
+     13
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "strong",
+     52
+    ],
+    [
+     "developing",
+     178
+    ],
+    [
+     "struggling",
+     304
+    ]
+   ]
+  },
+  {
+   "state": 69,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 70,
+   "controls_in_view": 20,
+   "under_tap_floor": [
+    [
+     "8. Norming day checklist",
+     276,
+     23
+    ],
+    [
+     "9. Data and privacy",
+     218,
+     23
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "7. History and reader trends",
+     -8
+    ],
+    [
+     "8. Norming day checklist",
+     58
+    ],
+    [
+     "9. Data and privacy",
+     93
+    ]
+   ]
+  },
+  {
+   "state": 71,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 72,
+   "controls_in_view": 18,
+   "under_tap_floor": [
+    [
+     "Edit Clarissa Codrington, M.A.",
+     53,
+     30
+    ],
+    [
+     "ccodrington@massbay.edu",
+     249,
+     21
+    ],
+    [
+     "Edit Tracy Amaral-Tracey, M.A.",
+     53,
+     30
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 73,
+   "controls_in_view": 18,
+   "under_tap_floor": [
+    [
+     "Edit Clarissa Codrington, M.A.",
+     53,
+     30
+    ],
+    [
+     "ccodrington@massbay.edu",
+     249,
+     21
+    ],
+    [
+     "Edit Tracy Amaral-Tracey, M.A.",
+     53,
+     30
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 74,
+   "controls_in_view": 24,
+   "under_tap_floor": [
+    [
+     "ccodrington@massbay.edu",
+     249,
+     21
+    ],
+    [
+     "Edit Tracy Amaral-Tracey, M.A.",
+     53,
+     30
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "ccodrington@massbay.edu",
+     15
+    ],
+    [
+     "Edit Tracy Amaral-Tracey, M.A.",
+     166
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     244
+    ],
+    [
+     "Email",
+     299
+    ]
+   ]
+  },
+  {
+   "state": 75,
+   "controls_in_view": 19,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Skip tour",
+     224
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 76,
+   "controls_in_view": 22,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 77,
+   "controls_in_view": 25,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
+    ]
+   ]
+  },
+  {
+   "state": 78,
+   "controls_in_view": 27,
+   "under_tap_floor": [
+    [
+     "lumierelitmag.com \u2197",
+     190,
+     22
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Community ring",
+     -208
+    ],
+    [
+     "Graduation competencies ring",
+     -181
+    ],
+    [
+     "Program learning outcomes ring",
+     -153
+    ],
+    [
+     "Course learning objectives rin",
+     -125
+    ],
+    [
+     "Assignment outcomes ring",
+     -98
+    ]
+   ]
+  },
+  {
+   "state": 79,
+   "controls_in_view": 21,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Collapse the Overview ring to ",
+     23
+    ]
+   ]
+  },
+  {
+   "state": 80,
+   "controls_in_view": 21,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Collapse the Overview ring to ",
+     23
+    ]
+   ]
+  },
+  {
+   "state": 81,
+   "controls_in_view": 35,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Overview",
+     194
+    ],
+    [
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ],
+    [
+     "Collapse the Overview ring to ",
+     23
+    ]
+   ]
+  },
+  {
+   "state": 82,
+   "controls_in_view": 38,
+   "under_tap_floor": [
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Overview",
+     194
+    ],
+    [
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ],
+    [
+     "Collapse the Overview ring to ",
+     23
+    ]
+   ]
+  },
+  {
+   "state": 83,
+   "controls_in_view": 45,
+   "under_tap_floor": [
+    [
+     "Georgia Oakley \u00b7 lumi\u00e8re Issue",
+     305,
+     21
+    ],
+    [
+     "lumierelitmag.com \u2197",
+     190,
+     22
+    ],
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Overview",
+     194
+    ],
+    [
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ],
+    [
+     "Community ring",
+     -164
+    ],
+    [
+     "Graduation competencies ring",
+     -137
+    ],
+    [
+     "Program learning outcomes ring",
+     -109
+    ],
+    [
+     "Course learning objectives rin",
+     -81
+    ],
+    [
+     "Assignment outcomes ring",
+     -54
+    ],
+    [
+     "Student center",
+     -32
+    ]
+   ]
+  },
+  {
+   "state": 84,
+   "controls_in_view": 39,
+   "under_tap_floor": [
+    [
+     "lumierelitmag.com \u2197",
+     190,
+     22
+    ],
+    [
+     "Letter to the Editor",
+     137,
+     21
+    ],
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Overview",
+     194
+    ],
+    [
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ],
+    [
+     "Previous",
+     -13
+    ],
+    [
+     "Next",
+     -13
+    ],
+    [
+     "lumierelitmag.com \u2197",
+     287
+    ]
+   ]
+  },
+  {
+   "state": 85,
+   "controls_in_view": 36,
+   "under_tap_floor": [
+    [
+     "Letter to the Editor",
+     137,
+     21
+    ],
+    [
+     "Practice progress 1 on Channel",
+     313,
+     19
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Overview",
+     194
+    ],
+    [
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ],
+    [
      "",
-     137
+     -65
+    ],
+    [
+     "",
+     -65
+    ],
+    [
+     "",
+     -65
+    ],
+    [
+     "",
+     -65
+    ],
+    [
+     "",
+     -65
+    ],
+    [
+     "Letter to the Editor",
+     219
     ]
    ]
   },
   {
    "state": 86,
-   "controls_in_view": 16,
-   "under_tap_floor": [],
+   "controls_in_view": 33,
+   "under_tap_floor": [
+    [
+     "Letter to the Editor",
+     137,
+     21
+    ]
+   ],
    "above_thumb_arc": [
     [
      "Core runs offline; one optiona",
@@ -2443,14 +2784,46 @@
      74
     ],
     [
-     "Reading SLO \u2014 Annual PLO Asses",
-     262
+     "Overview",
+     194
+    ],
+    [
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ],
+    [
+     "",
+     -65
+    ],
+    [
+     "",
+     -65
+    ],
+    [
+     "",
+     -65
+    ],
+    [
+     "",
+     -65
+    ],
+    [
+     "",
+     -65
+    ],
+    [
+     "Letter to the Editor",
+     219
     ]
    ]
   },
   {
    "state": 87,
-   "controls_in_view": 17,
+   "controls_in_view": 15,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -2464,24 +2837,73 @@
     [
      "Open navigation menu",
      74
+    ],
+    [
+     "Your name",
+     203
+    ],
+    [
+     "Your course",
+     263
     ]
    ]
   },
   {
    "state": 88,
-   "controls_in_view": 20,
+   "controls_in_view": 26,
    "under_tap_floor": [
     [
-     "Practice score 1 on Confluence",
-     306,
-     19
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
     ]
    ],
    "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
     [
      "Core runs offline; one optiona",
      85
@@ -2493,43 +2915,92 @@
     [
      "Open navigation menu",
      74
+    ],
+    [
+     "Courses or notes",
+     -38
+    ],
+    [
+     "Save",
+     16
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     98
+    ],
+    [
+     "ccasson@massbay.edu",
+     175
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     251
     ]
    ]
   },
   {
    "state": 89,
-   "controls_in_view": 22,
+   "controls_in_view": 32,
    "under_tap_floor": [
     [
-     "Practice score 1 on Confluence",
-     306,
-     19
+     "Save",
+     72,
+     33
     ],
     [
-     "Not yet scored: Focus and Orga",
-     114,
-     34
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
     ],
     [
-     "Not yet scored: Development",
-     137,
-     34
+     "ccasson@massbay.edu",
+     206,
+     21
     ],
     [
-     "Not yet scored: Reading",
-     95,
-     34
+     "Edit John Donato, M.A.s card",
+     53,
+     30
     ],
     [
-     "Not yet scored: Language",
-     109,
-     34
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
     ]
    ],
    "above_thumb_arc": [
     [
-     "Close and use current lens",
-     61
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
     ],
     [
      "Core runs offline; one optiona",
@@ -2544,8 +3015,24 @@
      74
     ],
     [
-     "Choose your instrument",
-     73
+     "Courses or notes",
+     -38
+    ],
+    [
+     "Save",
+     16
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     98
+    ],
+    [
+     "ccasson@massbay.edu",
+     175
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     251
     ]
    ]
   },
@@ -2554,36 +3041,37 @@
    "controls_in_view": 21,
    "under_tap_floor": [
     [
-     "Practice score 1 on Confluence",
-     306,
-     19
+     "Edit Clarissa Codrington, M.A.",
+     53,
+     30
     ],
     [
-     "Not yet scored: Focus and Orga",
-     114,
-     34
+     "ccodrington@massbay.edu",
+     249,
+     21
     ],
     [
-     "Not yet scored: Development",
-     137,
-     34
+     "Edit Tracy Amaral-Tracey, M.A.",
+     53,
+     30
     ],
     [
-     "Not yet scored: Reading",
-     95,
-     34
+     "tamaraltracey@massbay.edu",
+     271,
+     21
     ],
     [
-     "Not yet scored: Language",
-     109,
-     34
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
     ]
    ],
    "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
     [
      "Core runs offline; one optiona",
      85
@@ -2597,38 +3085,57 @@
      74
     ],
     [
-     "Not yet scored: Focus and Orga",
-     221
-    ],
-    [
-     "Not yet scored: Development",
-     263
-    ],
-    [
-     "Not yet scored: Reading",
-     263
-    ],
-    [
-     "Not yet scored: Language",
-     306
+     "Edit Clarissa Codrington, M.A.",
+     228
     ]
    ]
   },
   {
    "state": 91,
-   "controls_in_view": 18,
+   "controls_in_view": 25,
    "under_tap_floor": [
     [
-     "Practice score 1 on Confluence",
-     306,
-     19
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Edit April Sikorski, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "asikorski@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Jeanie Tietjen, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "jtietjen@massbay.edu",
+     217,
+     21
     ]
    ],
    "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
     [
      "Core runs offline; one optiona",
      85
@@ -2640,401 +3147,74 @@
     [
      "Open navigation menu",
      74
+    ],
+    [
+     "Email",
+     3
+    ],
+    [
+     "Courses or notes",
+     53
+    ],
+    [
+     "Save",
+     107
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     189
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     291
     ]
    ]
   },
   {
    "state": 92,
-   "controls_in_view": 20,
+   "controls_in_view": 31,
    "under_tap_floor": [
     [
-     "Practice score 1 on Confluence",
-     306,
-     19
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Edit April Sikorski, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "asikorski@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Jeanie Tietjen, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "jtietjen@massbay.edu",
+     217,
+     21
     ]
    ],
-   "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "6 Upper-Level Ready",
-     129
-    ]
-   ]
-  },
-  {
-   "state": 93,
-   "controls_in_view": 20,
-   "under_tap_floor": [
-    [
-     "Practice score 1 on Confluence",
-     306,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "5 EN102",
-     -181
-    ],
-    [
-     "4 EN101",
-     72
-    ]
-   ]
-  },
-  {
-   "state": 94,
-   "controls_in_view": 20,
-   "under_tap_floor": [
-    [
-     "Practice score 1 on Confluence",
-     306,
-     19
-    ],
-    [
-     "Flag for review",
-     152,
-     36
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "3 EN101X (prev. EN098)",
-     -279
-    ],
-    [
-     "2 EN101X (prev. EN090)",
-     85
-    ]
-   ]
-  },
-  {
-   "state": 95,
-   "controls_in_view": 19,
-   "under_tap_floor": [
-    [
-     "Practice score 1 on Confluence",
-     306,
-     19
-    ],
-    [
-     "Flag for review",
-     152,
-     36
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "1 ESL Placement",
-     -102
-    ],
-    [
-     "Flag for review",
-     210
-    ]
-   ]
-  },
-  {
-   "state": 96,
-   "controls_in_view": 20,
-   "under_tap_floor": [
-    [
-     "Practice score 1 on Confluence",
-     306,
-     19
-    ],
-    [
-     "Flag for review",
-     152,
-     36
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "2 EN101X (prev. EN090)",
-     -221
-    ],
-    [
-     "1 ESL Placement",
-     143
-    ]
-   ]
-  },
-  {
-   "state": 97,
-   "controls_in_view": 19,
-   "under_tap_floor": [
-    [
-     "Practice score 1 on Confluence",
-     306,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "5 EN102",
-     -316
-    ]
-   ]
-  },
-  {
-   "state": 98,
-   "controls_in_view": 19,
-   "under_tap_floor": [
-    [
-     "Practice score 1 on Confluence",
-     306,
-     19
-    ],
-    [
-     "Flag for review",
-     152,
-     36
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "1 ESL Placement",
-     -127
-    ]
-   ]
-  },
-  {
-   "state": 99,
-   "controls_in_view": 19,
-   "under_tap_floor": [
-    [
-     "Practice score 1 on Confluence",
-     306,
-     19
-    ],
-    [
-     "Flag for review",
-     152,
-     36
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "1 ESL Placement",
-     -333
-    ],
-    [
-     "Flag for review",
-     34
-    ]
-   ]
-  },
-  {
-   "state": 100,
-   "controls_in_view": 17,
-   "under_tap_floor": [
-    [
-     "Practice score 1 on Confluence",
-     306,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "",
-     130
-    ]
-   ]
-  },
-  {
-   "state": 101,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "",
-     130
-    ]
-   ]
-  },
-  {
-   "state": 102,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "",
-     138
-    ]
-   ]
-  },
-  {
-   "state": 103,
-   "controls_in_view": 24,
-   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Larger text Increases base fon",
@@ -3057,13 +3237,328 @@
      74
     ],
     [
-     "",
-     138
+     "Email",
+     3
+    ],
+    [
+     "Courses or notes",
+     53
+    ],
+    [
+     "Save",
+     107
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     189
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     291
     ]
    ]
   },
   {
-   "state": 104,
+   "state": 93,
+   "controls_in_view": 26,
+   "under_tap_floor": [
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Email",
+     -7
+    ],
+    [
+     "Courses or notes",
+     43
+    ],
+    [
+     "Save",
+     97
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     179
+    ],
+    [
+     "ccasson@massbay.edu",
+     256
+    ]
+   ]
+  },
+  {
+   "state": 94,
+   "controls_in_view": 23,
+   "under_tap_floor": [
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Jeanie Tietjen, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "jtietjen@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Edit Matt Walsh, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "mwalsh@massbay.edu",
+     195,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Email",
+     -4
+    ],
+    [
+     "Courses or notes",
+     46
+    ],
+    [
+     "Save",
+     99
+    ],
+    [
+     "Edit Jeanie Tietjen, Ph.D.s ca",
+     181
+    ],
+    [
+     "jtietjen@massbay.edu",
+     259
+    ]
+   ]
+  },
+  {
+   "state": 95,
+   "controls_in_view": 23,
+   "under_tap_floor": [
+    [
+     "mwalsh@massbay.edu",
+     195,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Chaya Radins card",
+     53,
+     30
+    ],
+    [
+     "cradin@massbay.edu",
+     195,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Nina Keerys card",
+     53,
+     30
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "mwalsh@massbay.edu",
+     18
+    ],
+    [
+     "Email",
+     144
+    ],
+    [
+     "Courses or notes",
+     194
+    ],
+    [
+     "Save",
+     248
+    ]
+   ]
+  },
+  {
+   "state": 96,
+   "controls_in_view": 37,
+   "under_tap_floor": [
+    [
+     "mwalsh@massbay.edu",
+     195,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Chaya Radins card",
+     53,
+     30
+    ],
+    [
+     "cradin@massbay.edu",
+     195,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Nina Keerys card",
+     53,
+     30
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Overview",
+     194
+    ],
+    [
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ],
+    [
+     "mwalsh@massbay.edu",
+     18
+    ],
+    [
+     "Email",
+     144
+    ],
+    [
+     "Courses or notes",
+     194
+    ],
+    [
+     "Save",
+     248
+    ]
+   ]
+  },
+  {
+   "state": 97,
    "controls_in_view": 15,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -3090,45 +3585,8 @@
    ]
   },
   {
-   "state": 105,
-   "controls_in_view": 21,
-   "under_tap_floor": [
-    [
-     "Practice score 1 on Confluence",
-     306,
-     19
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "Close and use current lens",
-     61
-    ],
-    [
-     "Core runs offline; one optiona",
-     85
-    ],
-    [
-     "Pre-release prototype. Open fu",
-     136
-    ],
-    [
-     "Open navigation menu",
-     74
-    ],
-    [
-     "",
-     -4
-    ],
-    [
-     "Join round",
-     57
-    ]
-   ]
-  },
-  {
-   "state": 106,
-   "controls_in_view": 18,
+   "state": 98,
+   "controls_in_view": 29,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -3144,12 +3602,2644 @@
      74
     ],
     [
-     "",
-     -4
+     "Overview",
+     194
     ],
     [
-     "Join round",
-     57
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ]
+   ]
+  },
+  {
+   "state": 99,
+   "controls_in_view": 21,
+   "under_tap_floor": [
+    [
+     "Edit Clarissa Codrington, M.A.",
+     53,
+     30
+    ],
+    [
+     "ccodrington@massbay.edu",
+     249,
+     21
+    ],
+    [
+     "Edit Tracy Amaral-Tracey, M.A.",
+     53,
+     30
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Edit Clarissa Codrington, M.A.",
+     128
+    ],
+    [
+     "ccodrington@massbay.edu",
+     254
+    ]
+   ]
+  },
+  {
+   "state": 100,
+   "controls_in_view": 27,
+   "under_tap_floor": [
+    [
+     "Edit Clarissa Codrington, M.A.",
+     53,
+     30
+    ],
+    [
+     "ccodrington@massbay.edu",
+     249,
+     21
+    ],
+    [
+     "Edit Tracy Amaral-Tracey, M.A.",
+     53,
+     30
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Edit Clarissa Codrington, M.A.",
+     128
+    ],
+    [
+     "ccodrington@massbay.edu",
+     254
+    ]
+   ]
+  },
+  {
+   "state": 101,
+   "controls_in_view": 16,
+   "under_tap_floor": [
+    [
+     "Edit Clarissa Codrington, M.A.",
+     53,
+     30
+    ],
+    [
+     "ccodrington@massbay.edu",
+     249,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your course",
+     -3
+    ]
+   ]
+  },
+  {
+   "state": 102,
+   "controls_in_view": 23,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Edit April Sikorski, Ph.D.s ca",
+     53,
+     30
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     22
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     98
+    ],
+    [
+     "ccasson@massbay.edu",
+     175
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     251
+    ]
+   ]
+  },
+  {
+   "state": 103,
+   "controls_in_view": 24,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     22
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     98
+    ],
+    [
+     "ccasson@massbay.edu",
+     175
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     251
+    ]
+   ]
+  },
+  {
+   "state": 104,
+   "controls_in_view": 23,
+   "under_tap_floor": [
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit April Sikorski, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "asikorski@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Jeanie Tietjen, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "jtietjen@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Edit Matt Walsh, M.A.s card",
+     53,
+     30
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     24
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     126
+    ],
+    [
+     "Email",
+     219
+    ],
+    [
+     "Courses or notes",
+     269
+    ]
+   ]
+  },
+  {
+   "state": 105,
+   "controls_in_view": 22,
+   "under_tap_floor": [
+    [
+     "Edit Jeanie Tietjen, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "jtietjen@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Matt Walsh, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "mwalsh@massbay.edu",
+     195,
+     21
+    ],
+    [
+     "Edit Chaya Radins card",
+     53,
+     30
+    ],
+    [
+     "cradin@massbay.edu",
+     195,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Edit Jeanie Tietjen, Ph.D.s ca",
+     16
+    ],
+    [
+     "jtietjen@massbay.edu",
+     94
+    ],
+    [
+     "Email",
+     219
+    ],
+    [
+     "Courses or notes",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 106,
+   "controls_in_view": 23,
+   "under_tap_floor": [
+    [
+     "mwalsh@massbay.edu",
+     195,
+     21
+    ],
+    [
+     "Edit Chaya Radins card",
+     53,
+     30
+    ],
+    [
+     "cradin@massbay.edu",
+     195,
+     21
+    ],
+    [
+     "Edit Nina Keerys card",
+     53,
+     30
+    ],
+    [
+     "nkeery@massbay.edu",
+     195,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Meg DiMinos card",
+     53,
+     30
+    ],
+    [
+     "mdimino@massbay.edu",
+     206,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "mwalsh@massbay.edu",
+     -8
+    ],
+    [
+     "Edit Chaya Radins card",
+     214
+    ],
+    [
+     "cradin@massbay.edu",
+     291
+    ]
+   ]
+  },
+  {
+   "state": 107,
+   "controls_in_view": 24,
+   "under_tap_floor": [
+    [
+     "mwalsh@massbay.edu",
+     195,
+     21
+    ],
+    [
+     "Edit Chaya Radins card",
+     53,
+     30
+    ],
+    [
+     "cradin@massbay.edu",
+     195,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Nina Keerys card",
+     53,
+     30
+    ],
+    [
+     "nkeery@massbay.edu",
+     195,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "mwalsh@massbay.edu",
+     -8
+    ],
+    [
+     "Edit Chaya Radins card",
+     214
+    ],
+    [
+     "cradin@massbay.edu",
+     291
+    ]
+   ]
+  },
+  {
+   "state": 108,
+   "controls_in_view": 22,
+   "under_tap_floor": [
+    [
+     "Edit Clarissa Codrington, M.A.",
+     53,
+     30
+    ],
+    [
+     "ccodrington@massbay.edu",
+     249,
+     21
+    ],
+    [
+     "Edit Tracy Amaral-Tracey, M.A.",
+     53,
+     30
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Edit Clarissa Codrington, M.A.",
+     128
+    ],
+    [
+     "ccodrington@massbay.edu",
+     254
+    ]
+   ]
+  },
+  {
+   "state": 109,
+   "controls_in_view": 26,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     11
+    ],
+    [
+     "Email",
+     66
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     170
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     252
+    ]
+   ]
+  },
+  {
+   "state": 110,
+   "controls_in_view": 32,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     11
+    ],
+    [
+     "Email",
+     66
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     170
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     252
+    ]
+   ]
+  },
+  {
+   "state": 111,
+   "controls_in_view": 32,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -22
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     11
+    ],
+    [
+     "Email",
+     66
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     170
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     254
+    ]
+   ]
+  },
+  {
+   "state": 112,
+   "controls_in_view": 32,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     247
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     11
+    ],
+    [
+     "Email",
+     66
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     170
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     252
+    ]
+   ]
+  },
+  {
+   "state": 113,
+   "controls_in_view": 32,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     11
+    ],
+    [
+     "Email",
+     66
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     170
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     252
+    ]
+   ]
+  },
+  {
+   "state": 114,
+   "controls_in_view": 32,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     11
+    ],
+    [
+     "Email",
+     66
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     170
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     252
+    ]
+   ]
+  },
+  {
+   "state": 115,
+   "controls_in_view": 18,
+   "under_tap_floor": [
+    [
+     "Edit Clarissa Codrington, M.A.",
+     53,
+     30
+    ],
+    [
+     "ccodrington@massbay.edu",
+     249,
+     21
+    ],
+    [
+     "Edit Tracy Amaral-Tracey, M.A.",
+     53,
+     30
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ]
+   ]
+  },
+  {
+   "state": 116,
+   "controls_in_view": 24,
+   "under_tap_floor": [
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Edit April Sikorski, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "asikorski@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Jeanie Tietjen, Ph.D.s ca",
+     53,
+     30
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "jdonato@massbay.edu",
+     10
+    ],
+    [
+     "Email",
+     65
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     169
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     251
+    ]
+   ]
+  },
+  {
+   "state": 117,
+   "controls_in_view": 25,
+   "under_tap_floor": [
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Edit April Sikorski, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "asikorski@massbay.edu",
+     228,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "jdonato@massbay.edu",
+     10
+    ],
+    [
+     "Email",
+     65
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     169
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     251
+    ]
+   ]
+  },
+  {
+   "state": 118,
+   "controls_in_view": 22,
+   "under_tap_floor": [
+    [
+     "Edit April Sikorski, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "asikorski@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Jeanie Tietjen, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "jtietjen@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Edit Matt Walsh, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "mwalsh@massbay.edu",
+     195,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Edit April Sikorski, Ph.D.s ca",
+     87
+    ],
+    [
+     "asikorski@massbay.edu",
+     164
+    ],
+    [
+     "Email",
+     220
+    ],
+    [
+     "Courses or notes",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 119,
+   "controls_in_view": 36,
+   "under_tap_floor": [
+    [
+     "Edit April Sikorski, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "asikorski@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Jeanie Tietjen, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "jtietjen@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Edit Matt Walsh, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "mwalsh@massbay.edu",
+     195,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Overview",
+     194
+    ],
+    [
+     "Why Assessment",
+     242
+    ],
+    [
+     "Student View",
+     290
+    ],
+    [
+     "Edit April Sikorski, Ph.D.s ca",
+     87
+    ],
+    [
+     "asikorski@massbay.edu",
+     164
+    ],
+    [
+     "Email",
+     220
+    ],
+    [
+     "Courses or notes",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 120,
+   "controls_in_view": 27,
+   "under_tap_floor": [
+    [
+     "Edit Clarissa Codrington, M.A.",
+     53,
+     30
+    ],
+    [
+     "ccodrington@massbay.edu",
+     249,
+     21
+    ],
+    [
+     "Edit Tracy Amaral-Tracey, M.A.",
+     53,
+     30
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Edit Clarissa Codrington, M.A.",
+     128
+    ],
+    [
+     "ccodrington@massbay.edu",
+     254
+    ]
+   ]
+  },
+  {
+   "state": 121,
+   "controls_in_view": 16,
+   "under_tap_floor": [
+    [
+     "Edit Clarissa Codrington, M.A.",
+     53,
+     30
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Your name",
+     48
+    ],
+    [
+     "Your course",
+     108
+    ]
+   ]
+  },
+  {
+   "state": 122,
+   "controls_in_view": 26,
+   "under_tap_floor": [
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "ccasson@massbay.edu",
+     10
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     86
+    ],
+    [
+     "jdonato@massbay.edu",
+     164
+    ],
+    [
+     "Email",
+     219
+    ],
+    [
+     "Courses or notes",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 123,
+   "controls_in_view": 32,
+   "under_tap_floor": [
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "ccasson@massbay.edu",
+     10
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     86
+    ],
+    [
+     "jdonato@massbay.edu",
+     164
+    ],
+    [
+     "Email",
+     219
+    ],
+    [
+     "Courses or notes",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 124,
+   "controls_in_view": 24,
+   "under_tap_floor": [
+    [
+     "Edit Clarissa Codrington, M.A.",
+     53,
+     30
+    ],
+    [
+     "ccodrington@massbay.edu",
+     249,
+     21
+    ],
+    [
+     "Edit Tracy Amaral-Tracey, M.A.",
+     53,
+     30
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Edit Clarissa Codrington, M.A.",
+     7
+    ],
+    [
+     "ccodrington@massbay.edu",
+     133
+    ],
+    [
+     "Edit Tracy Amaral-Tracey, M.A.",
+     284
+    ]
+   ]
+  },
+  {
+   "state": 125,
+   "controls_in_view": 25,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     11
+    ],
+    [
+     "Email",
+     66
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     170
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     252
+    ]
+   ]
+  },
+  {
+   "state": 126,
+   "controls_in_view": 31,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     11
+    ],
+    [
+     "Email",
+     66
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     170
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     252
+    ]
+   ]
+  },
+  {
+   "state": 127,
+   "controls_in_view": 31,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -22
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     11
+    ],
+    [
+     "Email",
+     66
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     170
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     254
+    ]
+   ]
+  },
+  {
+   "state": 128,
+   "controls_in_view": 31,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     247
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     11
+    ],
+    [
+     "Email",
+     66
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     170
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     252
+    ]
+   ]
+  },
+  {
+   "state": 129,
+   "controls_in_view": 31,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     11
+    ],
+    [
+     "Email",
+     66
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     170
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     252
+    ]
+   ]
+  },
+  {
+   "state": 130,
+   "controls_in_view": 31,
+   "under_tap_floor": [
+    [
+     "tamaraltracey@massbay.edu",
+     271,
+     21
+    ],
+    [
+     "Save",
+     72,
+     33
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "ccasson@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit John Donato, M.A.s card",
+     53,
+     30
+    ],
+    [
+     "jdonato@massbay.edu",
+     206,
+     21
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Larger text Increases base fon",
+     -19
+    ],
+    [
+     "Aurora Joyful clarity \u00b7 light ",
+     248
+    ],
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "tamaraltracey@massbay.edu",
+     11
+    ],
+    [
+     "Email",
+     66
+    ],
+    [
+     "Courses or notes",
+     116
+    ],
+    [
+     "Save",
+     170
+    ],
+    [
+     "Edit Caryl Casson, M.A.s card",
+     252
+    ]
+   ]
+  },
+  {
+   "state": 131,
+   "controls_in_view": 22,
+   "under_tap_floor": [
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     53,
+     30
+    ],
+    [
+     "jherrera1@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     53,
+     30
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Edit April Sikorski, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "asikorski@massbay.edu",
+     228,
+     21
+    ],
+    [
+     "Edit Jeanie Tietjen, Ph.D.s ca",
+     53,
+     30
+    ],
+    [
+     "jtietjen@massbay.edu",
+     217,
+     21
+    ],
+    [
+     "Edit Matt Walsh, M.A.s card",
+     53,
+     30
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "Core runs offline; one optiona",
+     85
+    ],
+    [
+     "Pre-release prototype. Open fu",
+     136
+    ],
+    [
+     "Open navigation menu",
+     74
+    ],
+    [
+     "Edit Joanna Herrera, J.D.s car",
+     35
+    ],
+    [
+     "jherrera1@massbay.edu",
+     113
+    ],
+    [
+     "Edit Kathryn McGrath, M.A.s ca",
+     189
+    ],
+    [
+     "kmcgrath@massbay.edu",
+     291
     ]
    ]
   }
@@ -3162,149 +6252,153 @@
   "Collapse the Overview ring to a progress": 5,
   "Expand the Overview ring": 6,
   "Community ring": 7,
-  "Larger text Increases base font size": 8,
-  "Larger text Increases base font size \u2713": 9,
-  "Aurora Joyful clarity \u00b7 light on water": 10,
-  "Xenos Craft \u00b7 cut paper": 11,
-  "Tron System \u00b7 luminous grid": 12,
-  "Luminocity Growth \u00b7 warm glow": 13,
-  "Reset all to default": 14,
-  "Graduation competencies ring": 15,
-  "Program learning outcomes ring": 16,
-  "Course learning objectives ring": 17,
-  "Replay the guided tour": 18,
-  "Skip tour": 19,
-  "Assignment outcomes ring": 20,
-  "Student center": 21,
-  "Calibration readout": 22,
-  "Accessibility options": 23,
-  "Your confluence progress: 0 percent, Awa": 24,
-  "Channel instrument. Streams converging": 25,
-  "Done": 26,
-  "Open the navigation wheel": 27,
-  "Home": 28,
-  "Students": 29,
-  "Norming": 30,
-  "Submit": 31,
-  "More": 32,
-  "Practice progress 1 on Channel": 33,
-  "Skip to main content": 34,
-  "Previous": 35,
-  "Next": 36,
-  "Why Assessment": 40,
-  "Sources & full citations": 41,
-  "Rings Texture carries hierarchy, not col": 43,
-  "Skins A skin is a pedagogical stance, no": 44,
-  "Lens You norm in the picture you choose": 45,
-  "Access Accessibility is the design, not ": 46,
-  "Survive One file, no lock-in, portable t": 47,
-  "Reduce motion Stops the flowing header a": 48,
-  "Go to stop 1 of 7": 50,
-  "High contrast Stronger borders, darker t": 52,
-  "Colorblind-safe Adds underlines and patt": 54,
-  "Practice progress 2 on Channel": 67,
-  "Practice progress 3 on Channel": 68,
-  "Practice progress 4 on Channel": 69,
-  "Delta instrument. Spreading outward": 70,
-  "Practice progress 1 on Delta": 71,
-  "Practice progress 2 on Delta": 72,
-  "Practice progress 3 on Delta": 73,
-  "Practice progress 4 on Delta": 74,
-  "Confluence Pool instrument. Counted, bas": 75,
-  "Practice progress 1 on Confluence Pool": 76,
-  "Practice progress 2 on Confluence Pool": 77,
-  "Practice progress 3 on Confluence Pool": 78,
-  "Practice progress 4 on Confluence Pool": 79,
-  "Rising Tide instrument. The level rising": 80,
-  "Practice progress 1 on Rising Tide": 81,
-  "Practice progress 2 on Rising Tide": 82,
-  "Practice progress 3 on Rising Tide": 83,
-  "Practice progress 4 on Rising Tide": 84,
-  "Student View": 90,
-  "Option 1: PLO 2 \u2014 Writing with original ": 91,
-  "Try a different excerpt": 92,
-  "Option 4: PLO 5 \u2014 Analyzing language and": 93,
-  "Submit My Work": 94,
-  "Option 4: PLO 4 \u2014 Demonstrating a proces": 96,
-  "Option 1: PLO 1 \u2014 Reading critically acr": 97,
-  "Go to stop 2 of 7": 102,
-  "Course Map": 114,
-  "EN101": 115,
-  "EN102": 116,
-  "EN195": 117,
-  "EN202": 118,
-  "EN210": 119,
-  "EN120": 120,
-  "ES100": 121,
-  "ES150": 122,
-  "EN196": 123,
-  "EN101X with Lab": 124,
-  "Edit artifact links for EN101": 125,
-  "Go to stop 3 of 7": 128,
-  "Program Review": 133,
-  "Save & chart these scores": 134,
-  "Clear saved data": 135,
-  "PLO 1 \u2014 Read and engage critically with ": 136,
-  "EN101 College Writing I, carries the out": 137,
-  "EN102 College Writing II, carries the ou": 138,
-  "EN201 Intro to Literature, carries the o": 139,
-  "EN202 Advanced Writing, carries the outc": 140,
-  "Stage 01, Design the assignment. Status:": 141,
-  "Stage 02, Norm together. Status: todo. C": 144,
-  "Stage 02, Norm together. Status: active.": 145,
-  "Stage 02, Norm together. Status: done. C": 146,
-  "Stage 03, Score the artifacts. Status: t": 147,
-  "Stage 03, Score the artifacts. Status: a": 148,
-  "Stage 03, Score the artifacts. Status: d": 149,
-  "Stage 04, Read the watershed. Status: to": 150,
-  "Stage 04, Read the watershed. Status: ac": 151,
-  "Stage 04, Read the watershed. Status: do": 152,
-  "Stage 05, Change upstream. Status: todo.": 153,
-  "Go to stop 4 of 7": 213,
-  "Close and use current lens": 214,
-  "Join round": 215,
-  "Reading SLO \u2014 Annual PLO Assessment (Spr": 216,
-  "ISLO #5 \u2014 Systems of Power (Spring 2026)": 217,
-  "Portfolio Placement (1\u20136)": 218,
-  "Portfolio A": 219,
-  "Portfolio B": 220,
-  "Portfolio C": 221,
-  "Choose your instrument": 222,
-  "Confluence Rings lens. Streams convergin": 223,
-  "Practice score 1 on Confluence Rings": 224,
-  "Practice score 2 on Confluence Rings": 225,
-  "Not yet scored: Focus and Organization": 226,
-  "Not yet scored: Development": 227,
-  "Not yet scored: Reading": 228,
-  "Not yet scored: Language": 229,
-  "? Focus and Organization \u25bc": 230,
-  "Practice score 3 on Confluence Rings": 231,
-  "6 Upper-Level Ready": 232,
-  "5 EN102": 233,
-  "4 EN101": 234,
-  "3 EN101X (prev. EN098)": 235,
-  "2 EN101X (prev. EN090)": 236,
-  "Practice score 4 on Confluence Rings": 237,
-  "1 ESL Placement": 238,
-  "Flag for review": 239,
-  "? Development \u25bc": 240,
-  "Petal Bloom lens. Growth over time": 241,
-  "Practice score 1 on Petal Bloom": 242,
-  "Practice score 2 on Petal Bloom": 243,
-  "? Reading \u25bc": 244,
-  "Practice score 3 on Petal Bloom": 245,
-  "Practice score 4 on Petal Bloom": 246,
-  "Bead Row lens. Evidence counted": 247,
-  "? Language \u25bc": 248,
-  "Practice score 1 on Bead Row": 249,
-  "Practice score 2 on Bead Row": 250,
-  "Practice score 3 on Bead Row": 251,
-  "Practice score 4 on Bead Row": 252,
-  "Ripple lens. The moment it lands": 253,
-  "Practice score 1 on Ripple": 254,
-  "Practice score 2 on Ripple": 255,
-  "Practice score 3 on Ripple": 256,
-  "Practice score 4 on Ripple": 257,
-  "Begin norming with Confluence": 258
+  "Channel instrument. Streams converging": 8,
+  "Graduation competencies ring": 9,
+  "Program learning outcomes ring": 10,
+  "Course learning objectives ring": 11,
+  "Replay the guided tour": 12,
+  "Calibration readout": 13,
+  "Assignment outcomes ring": 14,
+  "Done": 15,
+  "Student center": 16,
+  "Your confluence progress: 0 percent, Awa": 17,
+  "Open the navigation wheel": 18,
+  "Accessibility options": 19,
+  "Home": 20,
+  "Students": 21,
+  "Norming": 22,
+  "Submit": 23,
+  "More": 24,
+  "Practice progress 1 on Channel": 25,
+  "Skip to main content": 26,
+  "Previous": 27,
+  "Next": 28,
+  "Enter Hub \u2192": 30,
+  "Skip tour": 31,
+  "Why Assessment": 33,
+  "Sources & full citations": 34,
+  "Rings Texture carries hierarchy, not col": 36,
+  "Skins A skin is a pedagogical stance, no": 37,
+  "Lens You norm in the picture you choose": 38,
+  "Access Accessibility is the design, not ": 39,
+  "Survive One file, no lock-in, portable t": 40,
+  "Student View": 43,
+  "Option 1: PLO 1 \u2014 Reading critically acr": 44,
+  "Option 2: PLO 2 \u2014 Writing with original ": 45,
+  "Option 3: PLO 3 \u2014 Critically evaluating ": 46,
+  "Option 4: PLO 4 \u2014 Demonstrating a proces": 47,
+  "Try a different excerpt": 48,
+  "Submit My Work": 49,
+  "Course Map": 53,
+  "EN101": 54,
+  "EN102": 55,
+  "EN195": 56,
+  "EN202": 57,
+  "EN210": 58,
+  "EN120": 59,
+  "ES100": 60,
+  "ES150": 61,
+  "EN196": 62,
+  "EN101X with Lab": 63,
+  "Edit artifact links for EN101X with Lab": 64,
+  "Close": 65,
+  "+ Add artifact container": 67,
+  "Remove": 68,
+  "Save to this device": 69,
+  "Edit artifact links for EN102": 72,
+  "Program Review": 88,
+  "Save & chart these scores": 89,
+  "Clear saved data": 90,
+  "PLO 1 \u2014 Read and engage critically with ": 91,
+  "EN101 College Writing I, carries the out": 92,
+  "EN102 College Writing II, carries the ou": 93,
+  "EN201 Intro to Literature, carries the o": 94,
+  "EN202 Advanced Writing, carries the outc": 95,
+  "Practice progress 2 on Channel": 96,
+  "Practice progress 3 on Channel": 97,
+  "Stage 01, Design the assignment. Status:": 98,
+  "Stage 02, Norm together. Status: todo. C": 99,
+  "Stage 03, Score the artifacts. Status: t": 100,
+  "Stage 04, Read the watershed. Status: to": 101,
+  "Stage 05, Change upstream. Status: todo.": 102,
+  "Practice progress 4 on Channel": 103,
+  "Delta instrument. Spreading outward": 104,
+  "Practice progress 1 on Delta": 105,
+  "Practice progress 2 on Delta": 106,
+  "Practice progress 3 on Delta": 107,
+  "Practice progress 4 on Delta": 108,
+  "Confluence Pool instrument. Counted, bas": 109,
+  "Practice progress 1 on Confluence Pool": 110,
+  "Practice progress 2 on Confluence Pool": 111,
+  "Practice progress 3 on Confluence Pool": 112,
+  "Practice progress 4 on Confluence Pool": 113,
+  "Rising Tide instrument. The level rising": 114,
+  "Practice progress 1 on Rising Tide": 115,
+  "Practice progress 2 on Rising Tide": 116,
+  "Practice progress 3 on Rising Tide": 117,
+  "Practice progress 4 on Rising Tide": 118,
+  "Outcomes Irrigation": 123,
+  "EN101 carries Read & Engage Critically. ": 124,
+  "EN102 carries Read & Engage Critically. ": 125,
+  "EN101 carries Evaluate & Integrate Evide": 126,
+  "EN102 carries Evaluate & Integrate Evide": 127,
+  "EN102 carries Collaborative, Process-Bas": 128,
+  "EN201 carries Read & Engage Critically. ": 129,
+  "EN202 carries Read & Engage Critically. ": 130,
+  "EN201 carries Write with Original Voice.": 131,
+  "EN202 carries Write with Original Voice.": 132,
+  "EN120 carries Write with Original Voice.": 133,
+  "EN195 carries Write with Original Voice.": 134,
+  "EN202 carries Evaluate & Integrate Evide": 135,
+  "EN202 carries Collaborative, Process-Bas": 136,
+  "EN195 carries Collaborative, Process-Bas": 137,
+  "EN201 carries Evolving Roles of Language": 138,
+  "EN120 carries Evolving Roles of Language": 139,
+  "EN195 carries Evolving Roles of Language": 140,
+  "Assessment Guide": 164,
+  "Aurora \u00b7 joy": 165,
+  "Xenos \u00b7 craft": 166,
+  "Tron \u00b7 system": 167,
+  "Luminocity \u00b7 growth": 168,
+  "What is program assessment? \u25bc": 169,
+  "Larger text Increases base font size": 170,
+  "Larger text Increases base font size \u2713": 171,
+  "Aurora Joyful clarity \u00b7 light on water": 172,
+  "Xenos Craft \u00b7 cut paper": 173,
+  "Tron System \u00b7 luminous grid": 174,
+  "Luminocity Growth \u00b7 warm glow": 175,
+  "Reset all to default": 176,
+  "Current Program Learning Outcomes (5 PLO": 177,
+  "This year's assessment focus \u25bc": 178,
+  "What faculty in assessed courses need to": 179,
+  "Graduation Competencies / ISLOs \u25bc": 180,
+  "Submit Sample": 181,
+  "Tag outcomes \u2192": 182,
+  "Coordinator": 186,
+  "1. Start or choose a round": 187,
+  "7. History and reader trends": 188,
+  "8. Norming day checklist": 189,
+  "9. Data and privacy": 190,
+  "Faculty Directory": 194,
+  "Edit Clarissa Codrington, M.A.s card": 195,
+  "Edit Tracy Amaral-Tracey, M.A.s card": 196,
+  "Save": 197,
+  "Edit Caryl Casson, M.A.s card": 198,
+  "Edit John Donato, M.A.s card": 199,
+  "Go to stop 1 of 7": 200,
+  "Materials": 212,
+  "Scholars": 213,
+  "About / Scope": 214,
+  "Edit Joanna Herrera, J.D.s card": 230,
+  "Edit Kathryn McGrath, M.A.s card": 231,
+  "Reduce motion Stops the flowing header a": 232,
+  "Edit April Sikorski, Ph.D.s card": 233,
+  "Edit Jeanie Tietjen, Ph.D.s card": 234,
+  "High contrast Stronger borders, darker t": 235,
+  "Edit Matt Walsh, M.A.s card": 236,
+  "Edit Chaya Radins card": 237,
+  "Edit Nina Keerys card": 238,
+  "Edit Meg DiMinos card": 239,
+  "Colorblind-safe Adds underlines and patt": 244
  }
 }

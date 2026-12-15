@@ -4,10 +4,11 @@
 
 | Build | Verdict | Blocking findings | By sense |
 |---|---|---|---|
-| review-confluence-v50 | HALT | 6 | eyes 6 |
+| review-confluence-v50 | HALT | 3 | eyes 2, fingers play 1 |
 
 ## First blocking line per sense
 
 ### review-confluence-v50
-- **eyes:** OBSCURED [default] button#progFab covers 100% of a line of "Home" at the bottom of the page, where no scroll c
+- **fingers play:** HALT  P1 verb in view: core verb 'About / Scope' needed a scroll again after the first tap
+- **eyes:** OBSCURED [default] button#progFab covers 94% of a line of "Back" at the bottom of the page, where no scroll ca
 
