@@ -7,6 +7,8 @@
 #      NOT ARMED (exit 0, named) for a game with no window.__tspPlayer hook yet
 #   4. build-card-gate.py            a director signed this build's card (founder rule 2026-12-15:
 #      "a director on every bud. And a producer."). The producer's --live check runs at promotion.
+#   5. art-gate.py                   art lane (founder ruling 2026-08-01): no unprovenanced scene SVG.
+#      Added 2026-12-15: it ran only in safe-push.sh, so a direct push shipped 7 panels that fail it.
 # Exit 0 = SHIP. Exit 1 = HALT, does not ship. Exit 2 = refused (bad input / gate missing).
 # A gate that is missing is a HALT, never a skip: a blind gate must not read as clean.
 set -uo pipefail
@@ -30,7 +32,7 @@ for f in "$@"; do
   echo "PRESHIP  $f   md5 ${md5}   ${bytes} B"
   echo "======================================================================"
 
-  echo "-- 1/4 belt, one-file mode --"
+  echo "-- 1/5 belt, one-file mode --"
   bash studio-belt.sh "$f" > /tmp/preship-belt.$$ 2>&1; belt=$?
   # One line per tick: HALT or pass. Tick 12 STALE-HALT is "reported, not armed" per the
   # belt's own arming rule, so it is shown as REPORT, not counted as a refusal.
@@ -44,17 +46,20 @@ for f in "$@"; do
   echo "  (full belt detail: bash studio-belt.sh $f)"
   rm -f /tmp/preship-belt.$$
 
-  echo "-- 2/4 preship-contrast-gate --"
+  echo "-- 2/5 preship-contrast-gate --"
   python3 preship-contrast-gate.py "$f" 2>&1 | tail -4; contrast=${PIPESTATUS[0]}
 
-  echo "-- 3/4 player-clear (messages never cover the moving character) --"
+  echo "-- 3/5 player-clear (messages never cover the moving character) --"
   python3 studio-senses/player-clear.py "$f" 2>&1 | tail -8; clear=${PIPESTATUS[0]}
 
-  echo "-- 4/4 build card (director signed before the edit) --"
+  echo "-- 4/5 build card (director signed before the edit) --"
   python3 build-card-gate.py "$f" 2>&1 | tail -8; card=${PIPESTATUS[0]}
 
-  if [ $belt -ne 0 ] || [ $contrast -ne 0 ] || [ $clear -ne 0 ] || [ $card -ne 0 ]; then
-    echo "VERDICT  HALT  $f  (belt=$belt contrast=$contrast player-clear=$clear card=$card). Does not ship."
+  echo "-- 5/5 art-gate (MJ lane, legal photo, or studio-cut proved; never bare scene SVG) --"
+  python3 art-gate.py "$f" 2>&1 | tail -6; art=${PIPESTATUS[0]}
+
+  if [ $belt -ne 0 ] || [ $contrast -ne 0 ] || [ $clear -ne 0 ] || [ $card -ne 0 ] || [ $art -ne 0 ]; then
+    echo "VERDICT  HALT  $f  (belt=$belt contrast=$contrast player-clear=$clear card=$card art=$art). Does not ship."
     verdict=1
   else
     echo "VERDICT  SHIP  $f  md5 ${md5}"

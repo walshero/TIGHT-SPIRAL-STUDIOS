@@ -34,6 +34,8 @@ change in one line, and nothing else from the build conversation. The helper:
 3. Says **Verdict: HALT** with the reason when the change breaks the spine, contradicts a
    founder ruling, says something the rest of the game does not, or adds an image that
    advances nothing (Shot Director's test: name what changed, are we pushed in on it).
+   Run `python3 art-gate.py <file>` for any visual change: a scene that fails the art lane
+   (founder ruling 2026-08-01) is a HALT however good it looks.
    A HALT goes to the founder as one question, never around him.
 4. Signs: `SIGNED Director: <helper id>, not the builder, <date>`.
 
