@@ -1,0 +1,77 @@
+{
+ "build": "./review-confluence-v50.html",
+ "taps": 6,
+ "answered": 6,
+ "median_first_ms": 60,
+ "frames": 2006,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button#splashNext: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "COVERED button#a11yBtn \"Accessibility\" sits under div.splash-foot in this state, so a tap cannot reach it",
+  "COVERED button#rnavBtn \"Navigate\" sits under div.splash-foot in this state, so a tap cannot reach it",
+  "COVERED button#calibBtn \"Calibration\" sits under p#splashText.splash-text in this state, so a tap cannot reach it",
+  "COVERED button \"Home\" sits under p.page-sub in this state, so a tap cannot reach it",
+  "COVERED button \"Students\" sits under p.page-sub in this state, so a tap cannot reach it",
+  "COVERED button \"Norming\" sits under p.page-sub in this state, so a tap cannot reach it",
+  "COVERED button \"Submit\" sits under p.page-sub in this state, so a tap cannot reach it",
+  "COVERED button#bnavMore \"More\" sits under p.page-sub in this state, so a tap cannot reach it",
+  "could not tap button#ovwCollapseBtn: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap circle#cr5: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap circle#cr4: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap circle#cr3: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap circle#cr2: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap circle#cr1: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap circle#cr0: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "COVERED button#progFab \"0%\nNot started\" sits under p.page-sub in this state, so a tap cannot reach it"
+ ],
+ "rows": [
+  {
+   "control": "a",
+   "label": "Skip to main content",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#splashSkip",
+   "label": "Skip tour",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#splashFab",
+   "label": "Tour",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "\u25c9\nLocal-first",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "\u25cf\nPRE\u00b7prototype",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#menuBtn",
+   "label": "Open navigation menu",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

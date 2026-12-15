@@ -4,11 +4,10 @@
 
 | Build | Verdict | Blocking findings | By sense |
 |---|---|---|---|
-| review-confluence-v49 | HALT | 166 | eyes 162, top floor 4 |
+| review-confluence-v50 | HALT | 23 | eyes 23 |
 
 ## First blocking line per sense
 
-### review-confluence-v49
-- **top floor:** HALT T1 iphone: 4 buried text: mh-eyebrow "MassBay Community College · English Depa" under splash-overlay open
-- **eyes:** EMOJI in rendered text: "☰"
+### review-confluence-v50
+- **eyes:** OBSCURED [default] header covers 100% of a line of "Skip tour" at the top of the page, where no scroll can mov
 
