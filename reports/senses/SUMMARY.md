@@ -4,10 +4,10 @@
 
 | Build | Verdict | Blocking findings | By sense |
 |---|---|---|---|
-| review-confluence-v50 | HALT | 23 | eyes 23 |
+| review-confluence-v50 | HALT | 7 | eyes 7 |
 
 ## First blocking line per sense
 
 ### review-confluence-v50
-- **eyes:** OBSCURED [default] header covers 100% of a line of "Skip tour" at the top of the page, where no scroll can mov
+- **eyes:** OBSCURED [default] button#progFab covers 100% of a line of "Home" at the bottom of the page, where no scroll c
 

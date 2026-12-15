@@ -6,22 +6,22 @@ feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
 == STUDIO SENSES  ./review-confluence-v50.html
-  SENSES CRAWL  review-confluence-v50.html  md5 c3fb0f9adb6b20bfe2b793abd2f74d75
-    states 127 · steps 300 · audio sources 0 · page errors 0 · external requests 0
+  SENSES CRAWL  review-confluence-v50.html  md5 5f8d82a6e7f069b73e8085f094053629
+    states 48 · steps 160 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-confluence-v50/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  review-confluence-v50.html  md5 c3fb0f9adb6b20bfe2b793abd2f74d75
+  STUDIO EARS · LAYER 1  review-confluence-v50.html  md5 5f8d82a6e7f069b73e8085f094053629
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-confluence-v50.html  md5 c3fb0f9adb6b20bfe2b793abd2f74d75  (300 taps, 127 states)
+  STUDIO FINGERS · PLAY  review-confluence-v50.html  md5 5f8d82a6e7f069b73e8085f094053629  (160 taps, 48 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-confluence-v50.html
-    taps 6  answered 6  median first answer ~60 ms
-    frames 2006  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    taps 5  answered 5  median first answer ~60 ms
+    frames 1077  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -46,48 +46,27 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
     WARN could not tap button#splashNext: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
-    WARN COVERED button#a11yBtn "Accessibility" sits under div.splash-foot in this state, so a tap cannot reach it
-    WARN COVERED button#rnavBtn "Navigate" sits under div.splash-foot in this state, so a tap cannot reach it
-    WARN COVERED button#calibBtn "Calibration" sits under p#splashText.splash-text in this state, so a tap cannot reach it
-    WARN COVERED button "Home" sits under p.page-sub in this state, so a tap cannot reach it
+    WARN COVERED button "Home" sits under div.info-box in this state, so a tap cannot reach it
+    WARN COVERED button "Students" sits under div.info-box in this state, so a tap cannot reach it
+    WARN COVERED button "Norming" sits under div.info-box in this state, so a tap cannot reach it
+    WARN COVERED button "Submit" sits under div.info-box in this state, so a tap cannot reach it
     == PASS
 -- top floor
   PASS ./review-confluence-v50.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 23 defect(s):
-         OBSCURED [default] header covers 100% of a line of "Skip tour" at the top of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] header covers 76% of a line of "WHAT CONFLUENCE IS" at the top of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] div covers 100% of a line of "Tour" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] div covers 100% of a line of "Accessibility" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] div covers 100% of a line of "Navigate" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] div covers 100% of a line of "Calibration" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] div covers 100% of a line of "Home" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] div covers 100% of a line of "Students" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] div covers 100% of a line of "Norming" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] div covers 100% of a line of "Submit" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] div covers 100% of a line of "More" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
-         OBSCURED [default] div covers 100% of a line of "0%
-         OBSCURED [default] focused button "0%
-         OBSCURED [default] focused button "Tour" is more than half hidden under div (SC 2.4.11). Add scroll-padding.
-         OBSCURED [default] focused button "Accessibility" is more than half hidden under div (SC 2.4.11). Add scroll-padding.
-         OBSCURED [default] focused button "Navigate" is more than half hidden under div (SC 2.4.11). Add scroll-padding.
-         OBSCURED [default] focused button "Calibration" is more than half hidden under div (SC 2.4.11). Add scroll-padding.
-         OBSCURED [default] focused button "Home" is more than half hidden under div (SC 2.4.11). Add scroll-padding.
-         OBSCURED [default] focused button "Students" is more than half hidden under div (SC 2.4.11). Add scroll-padding.
-         OBSCURED [default] focused button "Norming" is more than half hidden under div (SC 2.4.11). Add scroll-padding.
-         OBSCURED [default] focused button "Submit" is more than half hidden under div (SC 2.4.11). Add scroll-padding.
-         OBSCURED [default] focused button "More" is more than half hidden under div (SC 2.4.11). Add scroll-padding.
+       HALT — 7 defect(s):
+         OBSCURED [default] button#progFab covers 100% of a line of "Home" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
+         OBSCURED [default] button#progFab covers 100% of a line of "Students" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
+         OBSCURED [default] button#progFab covers 60% of a line of "Norming" at the bottom of the page, where no scroll can move it out from under. Pad the page by the overlay's height.
+         OBSCURED [default] focused button "Home" is more than half hidden under button#progFab (SC 2.4.11). Add scroll-padding.
+         OBSCURED [default] focused button "Students" is more than half hidden under button#progFab (SC 2.4.11). Add scroll-padding.
          STOP_SEPARATION '(default)' and 'a11y-contrast' differ by only 0.035 luminance (floor 0.12). A knob that changes nothing is a WALL.
-         NONTEXT_GHOST [default] circle in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
-         NONTEXT_GHOST [default] circle.core-aura in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
-         NONTEXT_GHOST [default] circle.core-pulse in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
+         ESCAPED_TEXT [default x2.0] p.splash-eyebrow "What Confluence is" leaves div.splash-card by 11px on the X axis. A word outside its box is a word the reader has to chase.
          NONTEXT_GHOST [prefers-dark] circle in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
-         NONTEXT_GHOST [prefers-dark] circle.core-aura in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
-         NONTEXT_GHOST [prefers-dark] circle.core-pulse in "cSvg" changes no pixel when hidden: covered, or the colour of its ground
     === 1 of 1 at HALT ===
 -- personas
-  PERSONAS  review-confluence-v50.html  md5 c3fb0f9adb6b20bfe2b793abd2f74d75
-    sighted.md 1197 lines · ear.md 952 lines · fingers-states.json: 172 under-floor targets across 127 states
+  PERSONAS  review-confluence-v50.html  md5 5f8d82a6e7f069b73e8085f094053629
+    sighted.md 504 lines · ear.md 417 lines · fingers-states.json: 51 under-floor targets across 48 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-confluence-v50; they predict, the founder's play grades)
 exit=1
