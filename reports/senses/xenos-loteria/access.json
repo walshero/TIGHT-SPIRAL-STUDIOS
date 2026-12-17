@@ -1,14 +1,10 @@
 {
  "build": "./xenos-loteria.html",
- "warns": [
-  "A4 DRAG_ONLY img is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7"
- ],
+ "warns": [],
  "info": {
   "idle_change_under_reduce": 0.0,
   "looping_animations_under_reduce": [],
-  "drag_only": [
-   "img"
-  ],
+  "drag_only": [],
   "page_gestures": [],
   "scroll_width_at_320": 320
  }

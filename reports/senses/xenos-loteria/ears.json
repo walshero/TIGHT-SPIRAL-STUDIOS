@@ -4,7 +4,7 @@
  "halt": [],
  "warn": [
   "E2 MUTE RESTORE UNTESTED  \"Next clue (N)\" was used up before the last press, so turning sound back on could not be heard.",
-  "E5 SIGHT ALONE  3 of 6 state changes carry no sound, vibration or announcement: step 0 \"Sit down and play\"; step 4 \"Clue 2. This one uses tools.\"; step 26 \"Clue 1. My friend says this \". [CITED] XAG 103."
+  "E5 SIGHT ALONE  12 of 18 state changes carry no sound, vibration or announcement: step 0 \"Sit down and play\"; step 4 \"Clue 2. This is great exerci\"; step 17 \"Row 3, column 1: tractor\"; step 25 \"Clue 1. My dad says you can \"; step 31 \"Clue 1. At work, this one we\"; step 35 \"Clue 1. This one has two leg\" .... [CITED] XAG 103."
  ],
  "facts": {
   "mute": {
@@ -12,21 +12,21 @@
    "control": "Sound on",
    "kind": "oneshot",
    "action": "Next clue (N)",
-   "before_dbfs": -32.1,
+   "before_dbfs": -48.6,
    "after_press_dbfs": -180,
    "action_spent": true,
    "after_second_press_dbfs": -180
   },
   "channels": {
-   "state_changes": 6,
-   "with_sound": 3,
+   "state_changes": 18,
+   "with_sound": 6,
    "with_vibration": 0,
    "with_announcement": 1,
-   "sight_only": 3
+   "sight_only": 12
   },
   "level": {
-   "peak_linear": 0.1115,
-   "rms_max_dbfs": -26.5
+   "peak_linear": 0.1456,
+   "rms_max_dbfs": -25.8
   }
  },
  "verdict": "PASS"

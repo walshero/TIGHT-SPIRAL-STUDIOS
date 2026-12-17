@@ -6,6 +6,14 @@
   "reached": true,
   "seconds": 18.6,
   "inputs": 22,
+  "passed": [
+   "s-room",
+   "s-address",
+   "s-record",
+   "s-drop",
+   "s-walk",
+   "s-shift"
+  ],
   "expect": true
  },
  {
@@ -15,6 +23,15 @@
   "reached": true,
   "seconds": 37.7,
   "inputs": 44,
+  "passed": [
+   "s-room",
+   "s-address",
+   "s-record",
+   "s-drop",
+   "s-walk",
+   "s-shift",
+   "s-arc"
+  ],
   "expect": true
  },
  {
@@ -24,6 +41,14 @@
   "reached": true,
   "seconds": 9.2,
   "inputs": 16,
+  "passed": [
+   "s-room",
+   "s-address",
+   "s-record",
+   "s-drop",
+   "s-walk",
+   "s-shift"
+  ],
   "expect": false
  }
 ]

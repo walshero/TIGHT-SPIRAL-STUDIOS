@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-17T22:53:14+0000",
+ "crawled": "2026-12-17T23:20:45+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -1649,10 +1649,682 @@
   },
   {
    "n": 13,
-   "sig": "0134081bdff0",
-   "reached_by": "step 29: The doorway",
+   "sig": "0ae0c3dc069c",
+   "reached_by": "step 23: Back to the set",
    "png": "states/13.png",
    "aria": "states/13.aria.txt",
+   "screen": "s-room",
+   "controls": [
+    {
+     "name": "The bulletin",
+     "visible": "The bulletin",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 635,
+     "w": 153,
+     "h": 58,
+     "hw": 153,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The wall map",
+     "visible": "The wall map",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 187,
+     "y": 635,
+     "w": 167,
+     "h": 58,
+     "hw": 167,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The clock",
+     "visible": "The clock",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 704,
+     "w": 132,
+     "h": 58,
+     "hw": 132,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The radio",
+     "visible": "The radio",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 167,
+     "y": 704,
+     "w": 130,
+     "h": 58,
+     "hw": 130,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "button",
+     "id": "homeBtn",
+     "cls": "iconbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 153,
+     "y": 764,
+     "w": 102,
+     "h": 60,
+     "hw": 102,
+     "hh": 60,
+     "inView": true
+    },
+    {
+     "name": "Comfort",
+     "visible": "Comfort",
+     "tag": "button",
+     "id": "comfortBtn",
+     "cls": "iconbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 261,
+     "y": 764,
+     "w": 123,
+     "h": 60,
+     "hw": 123,
+     "hh": 60,
+     "inView": true
+    }
+   ],
+   "text": "AUGUST 4, 1964 \u00b7 PRESIDENT JOHNSON\n\nA den, past midnight. A bulletin has cut into the late movie.\n\nTap whatever your eye goes to. Every read is valid.\n\nThe bulletin\nThe wall map\nThe clock\nThe radio\nThe room goes quiet. Listen.\nHome Comfort",
+   "headings": []
+  },
+  {
+   "n": 14,
+   "sig": "fd364831efcb",
+   "reached_by": "step 24: The bulletin",
+   "png": "states/14.png",
+   "aria": "states/14.aria.txt",
+   "screen": "s-room",
+   "controls": [
+    {
+     "name": "The bulletin",
+     "visible": "The bulletin",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 635,
+     "w": 153,
+     "h": 58,
+     "hw": 153,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The wall map",
+     "visible": "The wall map",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 187,
+     "y": 635,
+     "w": 167,
+     "h": 58,
+     "hw": 167,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The clock",
+     "visible": "The clock",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 704,
+     "w": 132,
+     "h": 58,
+     "hw": 132,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The radio",
+     "visible": "The radio",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 167,
+     "y": 704,
+     "w": 130,
+     "h": 58,
+     "hw": 130,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The room goes quiet. Listen.",
+     "visible": "The room goes quiet. Listen.",
+     "tag": "button",
+     "id": "toAddress",
+     "cls": "btn primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 983,
+     "w": 354,
+     "h": 65,
+     "hw": 354,
+     "hh": 65,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "button",
+     "id": "homeBtn",
+     "cls": "iconbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 153,
+     "y": 764,
+     "w": 102,
+     "h": 60,
+     "hw": 102,
+     "hh": 60,
+     "inView": true
+    },
+    {
+     "name": "Comfort",
+     "visible": "Comfort",
+     "tag": "button",
+     "id": "comfortBtn",
+     "cls": "iconbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 261,
+     "y": 764,
+     "w": 123,
+     "h": 60,
+     "hw": 123,
+     "hh": 60,
+     "inView": true
+    }
+   ],
+   "text": "AUGUST 4, 1964 \u00b7 PRESIDENT JOHNSON\n\nA den, past midnight. A bulletin has cut into the late movie.\n\nTap whatever your eye goes to. Every read is valid.\n\nThe bulletin\nThe wall map\nThe clock\nThe radio\n\nThe bulletin. An announcer, grave, reading copy handed to him minutes ago. He knows only what he was given.\n\nThe room goes quiet. Listen.\nHome Comfort",
+   "headings": []
+  },
+  {
+   "n": 15,
+   "sig": "2c8f797d3e84",
+   "reached_by": "step 25: The wall map",
+   "png": "states/15.png",
+   "aria": "states/15.aria.txt",
+   "screen": "s-room",
+   "controls": [
+    {
+     "name": "The bulletin",
+     "visible": "The bulletin",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 635,
+     "w": 153,
+     "h": 58,
+     "hw": 153,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The wall map",
+     "visible": "The wall map",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 187,
+     "y": 635,
+     "w": 167,
+     "h": 58,
+     "hw": 167,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The clock",
+     "visible": "The clock",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 704,
+     "w": 132,
+     "h": 58,
+     "hw": 132,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The radio",
+     "visible": "The radio",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 167,
+     "y": 704,
+     "w": 130,
+     "h": 58,
+     "hw": 130,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The room goes quiet. Listen.",
+     "visible": "The room goes quiet. Listen.",
+     "tag": "button",
+     "id": "toAddress",
+     "cls": "btn primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 950,
+     "w": 354,
+     "h": 65,
+     "hw": 354,
+     "hh": 65,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "button",
+     "id": "homeBtn",
+     "cls": "iconbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 153,
+     "y": 764,
+     "w": 102,
+     "h": 60,
+     "hw": 102,
+     "hh": 60,
+     "inView": true
+    },
+    {
+     "name": "Comfort",
+     "visible": "Comfort",
+     "tag": "button",
+     "id": "comfortBtn",
+     "cls": "iconbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 261,
+     "y": 764,
+     "w": 123,
+     "h": 60,
+     "hw": 123,
+     "hh": 60,
+     "inView": true
+    }
+   ],
+   "text": "AUGUST 4, 1964 \u00b7 PRESIDENT JOHNSON\n\nA den, past midnight. A bulletin has cut into the late movie.\n\nTap whatever your eye goes to. Every read is valid.\n\nThe bulletin\nThe wall map\nThe clock\nThe radio\n\nThe wall map. The Gulf of Tonkin is a name most people are learning tonight for the first time.\n\nThe room goes quiet. Listen.\nHome Comfort",
+   "headings": []
+  },
+  {
+   "n": 16,
+   "sig": "f1fbb57aa6f2",
+   "reached_by": "step 26: The clock",
+   "png": "states/16.png",
+   "aria": "states/16.aria.txt",
+   "screen": "s-room",
+   "controls": [
+    {
+     "name": "The bulletin",
+     "visible": "The bulletin",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 635,
+     "w": 153,
+     "h": 58,
+     "hw": 153,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The wall map",
+     "visible": "The wall map",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 187,
+     "y": 635,
+     "w": 167,
+     "h": 58,
+     "hw": 167,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The clock",
+     "visible": "The clock",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 704,
+     "w": 132,
+     "h": 58,
+     "hw": 132,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The radio",
+     "visible": "The radio",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 167,
+     "y": 704,
+     "w": 130,
+     "h": 58,
+     "hw": 130,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The room goes quiet. Listen.",
+     "visible": "The room goes quiet. Listen.",
+     "tag": "button",
+     "id": "toAddress",
+     "cls": "btn primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 983,
+     "w": 354,
+     "h": 65,
+     "hw": 354,
+     "hh": 65,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "button",
+     "id": "homeBtn",
+     "cls": "iconbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 153,
+     "y": 764,
+     "w": 102,
+     "h": 60,
+     "hw": 102,
+     "hh": 60,
+     "inView": true
+    },
+    {
+     "name": "Comfort",
+     "visible": "Comfort",
+     "tag": "button",
+     "id": "comfortBtn",
+     "cls": "iconbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 261,
+     "y": 764,
+     "w": 123,
+     "h": 60,
+     "hw": 123,
+     "hh": 60,
+     "inView": true
+    }
+   ],
+   "text": "AUGUST 4, 1964 \u00b7 PRESIDENT JOHNSON\n\nA den, past midnight. A bulletin has cut into the late movie.\n\nTap whatever your eye goes to. Every read is valid.\n\nThe bulletin\nThe wall map\nThe clock\nThe radio\n\nThe clock. Late. Decisions that will outlast the night are being made while most of the country sleeps.\n\nThe room goes quiet. Listen.\nHome Comfort",
+   "headings": []
+  },
+  {
+   "n": 17,
+   "sig": "7ef81bb2a044",
+   "reached_by": "step 27: The radio",
+   "png": "states/17.png",
+   "aria": "states/17.aria.txt",
+   "screen": "s-room",
+   "controls": [
+    {
+     "name": "The bulletin",
+     "visible": "The bulletin",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 635,
+     "w": 153,
+     "h": 58,
+     "hw": 153,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The wall map",
+     "visible": "The wall map",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 187,
+     "y": 635,
+     "w": 167,
+     "h": 58,
+     "hw": 167,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The clock",
+     "visible": "The clock",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 704,
+     "w": 132,
+     "h": 58,
+     "hw": 132,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The radio",
+     "visible": "The radio",
+     "tag": "button",
+     "id": "",
+     "cls": "chip",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 167,
+     "y": 704,
+     "w": 130,
+     "h": 58,
+     "hw": 130,
+     "hh": 58,
+     "inView": true
+    },
+    {
+     "name": "The room goes quiet. Listen.",
+     "visible": "The room goes quiet. Listen.",
+     "tag": "button",
+     "id": "toAddress",
+     "cls": "btn primary",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 23,
+     "y": 950,
+     "w": 354,
+     "h": 65,
+     "hw": 354,
+     "hh": 65,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "button",
+     "id": "homeBtn",
+     "cls": "iconbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 153,
+     "y": 764,
+     "w": 102,
+     "h": 60,
+     "hw": 102,
+     "hh": 60,
+     "inView": true
+    },
+    {
+     "name": "Comfort",
+     "visible": "Comfort",
+     "tag": "button",
+     "id": "comfortBtn",
+     "cls": "iconbtn",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 261,
+     "y": 764,
+     "w": 123,
+     "h": 60,
+     "hw": 123,
+     "hh": 60,
+     "inView": true
+    }
+   ],
+   "text": "AUGUST 4, 1964 \u00b7 PRESIDENT JOHNSON\n\nA den, past midnight. A bulletin has cut into the late movie.\n\nTap whatever your eye goes to. Every read is valid.\n\nThe bulletin\nThe wall map\nThe clock\nThe radio\n\nThe radio. Another version of the same story, arriving a half-beat behind the television.\n\nThe room goes quiet. Listen.\nHome Comfort",
+   "headings": []
+  },
+  {
+   "n": 18,
+   "sig": "0134081bdff0",
+   "reached_by": "step 38: The doorway",
+   "png": "states/18.png",
+   "aria": "states/18.aria.txt",
    "screen": "s-room",
    "controls": [
     {
@@ -1876,11 +2548,11 @@
    "headings": []
   },
   {
-   "n": 14,
+   "n": 19,
    "sig": "a1b2e858e5bd",
-   "reached_by": "step 30: The room goes quiet. Listen.",
-   "png": "states/14.png",
-   "aria": "states/14.aria.txt",
+   "reached_by": "step 39: The room goes quiet. Listen.",
+   "png": "states/19.png",
+   "aria": "states/19.aria.txt",
    "screen": "s-address",
    "controls": [
     {
@@ -2086,11 +2758,11 @@
    "headings": []
   },
   {
-   "n": 15,
+   "n": 20,
    "sig": "0e941611a5ba",
-   "reached_by": "step 31: Mostly",
-   "png": "states/15.png",
-   "aria": "states/15.aria.txt",
+   "reached_by": "step 40: Mostly",
+   "png": "states/20.png",
+   "aria": "states/20.aria.txt",
    "screen": "s-address",
    "controls": [
     {
@@ -2296,11 +2968,11 @@
    "headings": []
   },
   {
-   "n": 16,
+   "n": 21,
    "sig": "f8671e52f7a3",
-   "reached_by": "step 32: Fully",
-   "png": "states/16.png",
-   "aria": "states/16.aria.txt",
+   "reached_by": "step 41: Fully",
+   "png": "states/21.png",
+   "aria": "states/21.aria.txt",
    "screen": "s-record",
    "controls": [
     {
@@ -2510,11 +3182,11 @@
    ]
   },
   {
-   "n": 17,
+   "n": 22,
    "sig": "cf2feff1fca6",
-   "reached_by": "step 33: Not much",
-   "png": "states/17.png",
-   "aria": "states/17.aria.txt",
+   "reached_by": "step 42: Not much",
+   "png": "states/22.png",
+   "aria": "states/22.aria.txt",
    "screen": "s-record",
    "controls": [
     {
@@ -2732,7 +3404,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1782,
+   "t_click": 1745,
    "box": [
     20,
     733,
@@ -2753,7 +3425,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2648,
+   "t_click": 2588,
    "box": [
     20,
     620,
@@ -2774,7 +3446,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 3501,
+   "t_click": 3426,
    "box": [
     180,
     620,
@@ -2795,7 +3467,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4362,
+   "t_click": 4260,
    "box": [
     20,
     681,
@@ -2816,7 +3488,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5216,
+   "t_click": 5093,
    "box": [
     180,
     681,
@@ -2837,7 +3509,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6077,
+   "t_click": 5948,
    "box": [
     184,
     773,
@@ -2858,7 +3530,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6628,
+   "t_click": 6502,
    "box": [
     278,
     773,
@@ -2879,7 +3551,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7442,
+   "t_click": 7307,
    "box": [
     47,
     511,
@@ -2900,7 +3572,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 7993,
+   "t_click": 7865,
    "box": [
     126,
     511,
@@ -2921,7 +3593,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8808,
+   "t_click": 8674,
    "box": [
     47,
     574,
@@ -2942,7 +3614,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 9359,
+   "t_click": 9231,
    "box": [
     146,
     574,
@@ -2963,7 +3635,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10139,
+   "t_click": 9977,
    "box": [
     20,
     577,
@@ -2984,7 +3656,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10690,
+   "t_click": 10534,
    "box": [
     23,
     718,
@@ -3005,7 +3677,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11240,
+   "t_click": 11089,
    "box": [
     23,
     635,
@@ -3026,7 +3698,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 12144,
+   "t_click": 12003,
    "box": [
     23,
     717,
@@ -3047,7 +3719,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 13298,
+   "t_click": 13157,
    "box": [
     23,
     488,
@@ -3068,7 +3740,7 @@
    "to": 11,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 14263,
+   "t_click": 14146,
    "box": [
     23,
     564,
@@ -3089,7 +3761,7 @@
    "to": 12,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 14887,
+   "t_click": 14756,
    "box": [
     23,
     721,
@@ -3110,7 +3782,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15486,
+   "t_click": 15367,
    "box": [
     0,
     276,
@@ -3131,7 +3803,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16036,
+   "t_click": 15920,
    "box": [
     106,
     351,
@@ -3152,7 +3824,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16586,
+   "t_click": 16473,
    "box": [
     29,
     483,
@@ -3173,7 +3845,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17136,
+   "t_click": 17024,
    "box": [
     182,
     483,
@@ -3194,14 +3866,14 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17686,
+   "t_click": 17576,
    "box": [
     0,
     276,
     400,
     440
    ],
-   "text_changed": false,
+   "text_changed": true,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -3210,12 +3882,201 @@
   },
   {
    "n": 23,
-   "label": "Home",
+   "label": "Back to the set",
    "from": 12,
+   "to": 13,
+   "new_state": true,
+   "needs_scroll": true,
+   "t_click": 18485,
+   "box": [
+    23,
+    717,
+    354,
+    65
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 24,
+   "label": "The bulletin",
+   "from": 13,
+   "to": 14,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 19333,
+   "box": [
+    23,
+    635,
+    153,
+    58
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 25,
+   "label": "The wall map",
+   "from": 14,
+   "to": 15,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 20156,
+   "box": [
+    187,
+    635,
+    167,
+    58
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 26,
+   "label": "The clock",
+   "from": 15,
+   "to": 16,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 20999,
+   "box": [
+    23,
+    704,
+    132,
+    58
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 27,
+   "label": "The radio",
+   "from": 16,
+   "to": 17,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 21826,
+   "box": [
+    167,
+    704,
+    130,
+    58
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 28,
+   "label": "The bulletin",
+   "from": 17,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 22666,
+   "box": [
+    23,
+    635,
+    153,
+    58
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 29,
+   "label": "The wall map",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 23218,
+   "box": [
+    187,
+    635,
+    167,
+    58
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 30,
+   "label": "The clock",
+   "from": 15,
+   "to": 16,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 23771,
+   "box": [
+    23,
+    704,
+    132,
+    58
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 31,
+   "label": "The radio",
+   "from": 16,
+   "to": 17,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 24326,
+   "box": [
+    167,
+    704,
+    130,
+    58
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 32,
+   "label": "Home",
+   "from": 17,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18236,
+   "t_click": 24878,
    "box": [
     153,
     764,
@@ -3230,13 +4091,13 @@
    "vibrate": []
   },
   {
-   "n": 24,
+   "n": 33,
    "label": "Comfort",
    "from": 0,
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18786,
+   "t_click": 25434,
    "box": [
     261,
     764,
@@ -3251,13 +4112,13 @@
    "vibrate": []
   },
   {
-   "n": 25,
+   "n": 34,
    "label": "Leave the game",
    "from": 8,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19338,
+   "t_click": 25987,
    "box": [
     20,
     577,
@@ -3272,13 +4133,13 @@
    "vibrate": []
   },
   {
-   "n": 26,
+   "n": 35,
    "label": "Sit down",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19887,
+   "t_click": 26542,
    "box": [
     23,
     718,
@@ -3293,13 +4154,13 @@
    "vibrate": []
   },
   {
-   "n": 27,
+   "n": 36,
    "label": "The evening paper",
    "from": 1,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20438,
+   "t_click": 27096,
    "box": [
     23,
     704,
@@ -3314,13 +4175,13 @@
    "vibrate": []
   },
   {
-   "n": 28,
+   "n": 37,
    "label": "The telephone",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20989,
+   "t_click": 27650,
    "box": [
     23,
     774,
@@ -3335,13 +4196,13 @@
    "vibrate": []
   },
   {
-   "n": 29,
+   "n": 38,
    "label": "The doorway",
    "from": 4,
-   "to": 13,
+   "to": 18,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 21538,
+   "t_click": 28203,
    "box": [
     206,
     774,
@@ -3356,13 +4217,13 @@
    "vibrate": []
   },
   {
-   "n": 30,
+   "n": 39,
    "label": "The room goes quiet. Listen.",
-   "from": 13,
-   "to": 14,
+   "from": 18,
+   "to": 19,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 22678,
+   "t_click": 29342,
    "box": [
     23,
     718,
@@ -3377,13 +4238,13 @@
    "vibrate": []
   },
   {
-   "n": 31,
+   "n": 40,
    "label": "Mostly",
-   "from": 14,
-   "to": 15,
+   "from": 19,
+   "to": 20,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 23787,
+   "t_click": 30424,
    "box": [
     23,
     641,
@@ -3398,13 +4259,13 @@
    "vibrate": []
   },
   {
-   "n": 32,
+   "n": 41,
    "label": "Fully",
-   "from": 15,
-   "to": 16,
+   "from": 20,
+   "to": 21,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 24403,
+   "t_click": 31041,
    "box": [
     23,
     718,
@@ -3419,13 +4280,13 @@
    "vibrate": []
   },
   {
-   "n": 33,
+   "n": 42,
    "label": "Not much",
-   "from": 16,
-   "to": 17,
+   "from": 21,
+   "to": 22,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 25358,
+   "t_click": 32008,
    "box": [
     23,
     488,
@@ -3440,13 +4301,13 @@
    "vibrate": []
   },
   {
-   "n": 34,
+   "n": 43,
    "label": "Some",
-   "from": 17,
+   "from": 22,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25974,
+   "t_click": 32621,
    "box": [
     23,
     564,
@@ -3461,13 +4322,13 @@
    "vibrate": []
   },
   {
-   "n": 35,
+   "n": 44,
    "label": "Home",
    "from": 0,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26523,
+   "t_click": 33177,
    "box": [
     153,
     764,
@@ -3482,207 +4343,18 @@
    "vibrate": []
   },
   {
-   "n": 36,
+   "n": 45,
    "label": "Comfort",
    "from": 0,
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27074,
+   "t_click": 33729,
    "box": [
     261,
     764,
     123,
     60
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 37,
-   "label": "Leave the game",
-   "from": 8,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 27624,
-   "box": [
-    20,
-    577,
-    343,
-    65
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 38,
-   "label": "Sit down",
-   "from": 0,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 28175,
-   "box": [
-    23,
-    718,
-    354,
-    65
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 39,
-   "label": "The television",
-   "from": 1,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 28725,
-   "box": [
-    23,
-    635,
-    172,
-    58
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 40,
-   "label": "The evening paper",
-   "from": 2,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 29274,
-   "box": [
-    23,
-    704,
-    212,
-    58
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 41,
-   "label": "The telephone",
-   "from": 3,
-   "to": 4,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 29824,
-   "box": [
-    23,
-    774,
-    172,
-    58
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 42,
-   "label": "The doorway",
-   "from": 4,
-   "to": 13,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 30374,
-   "box": [
-    206,
-    774,
-    163,
-    58
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 43,
-   "label": "The room goes quiet. Listen.",
-   "from": 13,
-   "to": 14,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 31279,
-   "box": [
-    23,
-    718,
-    354,
-    65
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 44,
-   "label": "Fully",
-   "from": 14,
-   "to": 16,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 32186,
-   "box": [
-    23,
-    718,
-    354,
-    65
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 45,
-   "label": "Some",
-   "from": 16,
-   "to": 0,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 33092,
-   "box": [
-    23,
-    564,
-    354,
-    65
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -3693,17 +4365,17 @@
   },
   {
    "n": 46,
-   "label": "Comfort",
-   "from": 0,
-   "to": 8,
+   "label": "Leave the game",
+   "from": 8,
+   "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33643,
+   "t_click": 34284,
    "box": [
-    261,
-    764,
-    123,
-    60
+    20,
+    577,
+    343,
+    65
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -3714,16 +4386,16 @@
   },
   {
    "n": 47,
-   "label": "Leave the game",
-   "from": 8,
-   "to": 0,
+   "label": "Sit down",
+   "from": 0,
+   "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34194,
+   "t_click": 34836,
    "box": [
-    20,
-    577,
-    343,
+    23,
+    718,
+    354,
     65
    ],
    "text_changed": true,
@@ -3735,33 +4407,12 @@
   },
   {
    "n": 48,
-   "label": "Sit down",
-   "from": 0,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 34744,
-   "box": [
-    23,
-    718,
-    354,
-    65
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 49,
    "label": "The television",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35294,
+   "t_click": 35393,
    "box": [
     23,
     635,
@@ -3776,13 +4427,13 @@
    "vibrate": []
   },
   {
-   "n": 50,
+   "n": 49,
    "label": "The evening paper",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35845,
+   "t_click": 35948,
    "box": [
     23,
     704,
@@ -3797,13 +4448,13 @@
    "vibrate": []
   },
   {
-   "n": 51,
+   "n": 50,
    "label": "The telephone",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36394,
+   "t_click": 36505,
    "box": [
     23,
     774,
@@ -3818,13 +4469,13 @@
    "vibrate": []
   },
   {
-   "n": 52,
+   "n": 51,
    "label": "The doorway",
    "from": 4,
-   "to": 13,
+   "to": 18,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36944,
+   "t_click": 37064,
    "box": [
     206,
     774,
@@ -3839,13 +4490,34 @@
    "vibrate": []
   },
   {
-   "n": 53,
+   "n": 52,
    "label": "The room goes quiet. Listen.",
-   "from": 13,
-   "to": 14,
+   "from": 18,
+   "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 37848,
+   "t_click": 37972,
+   "box": [
+    23,
+    718,
+    354,
+    65
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 53,
+   "label": "Fully",
+   "from": 19,
+   "to": 21,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 38885,
    "box": [
     23,
     718,
@@ -3861,33 +4533,12 @@
   },
   {
    "n": 54,
-   "label": "Fully",
-   "from": 14,
-   "to": 16,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 38754,
-   "box": [
-    23,
-    718,
-    354,
-    65
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 55,
    "label": "Some",
-   "from": 16,
+   "from": 21,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 39659,
+   "t_click": 39797,
    "box": [
     23,
     564,
@@ -3902,13 +4553,13 @@
    "vibrate": []
   },
   {
-   "n": 56,
+   "n": 55,
    "label": "Comfort",
    "from": 0,
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40209,
+   "t_click": 40352,
    "box": [
     261,
     764,
@@ -3923,13 +4574,13 @@
    "vibrate": []
   },
   {
-   "n": 57,
+   "n": 56,
    "label": "Leave the game",
    "from": 8,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40760,
+   "t_click": 40909,
    "box": [
     20,
     577,
@@ -3944,13 +4595,13 @@
    "vibrate": []
   },
   {
-   "n": 58,
+   "n": 57,
    "label": "Sit down",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41310,
+   "t_click": 41463,
    "box": [
     23,
     718,
@@ -3965,13 +4616,13 @@
    "vibrate": []
   },
   {
-   "n": 59,
+   "n": 58,
    "label": "The television",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41861,
+   "t_click": 42016,
    "box": [
     23,
     635,
@@ -3986,13 +4637,13 @@
    "vibrate": []
   },
   {
-   "n": 60,
+   "n": 59,
    "label": "The evening paper",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42412,
+   "t_click": 42571,
    "box": [
     23,
     704,
@@ -4007,13 +4658,13 @@
    "vibrate": []
   },
   {
-   "n": 61,
+   "n": 60,
    "label": "The telephone",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42962,
+   "t_click": 43130,
    "box": [
     23,
     774,
@@ -4028,13 +4679,13 @@
    "vibrate": []
   },
   {
-   "n": 62,
+   "n": 61,
    "label": "The doorway",
    "from": 4,
-   "to": 13,
+   "to": 18,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43512,
+   "t_click": 43686,
    "box": [
     206,
     774,
@@ -4049,13 +4700,34 @@
    "vibrate": []
   },
   {
-   "n": 63,
+   "n": 62,
    "label": "The room goes quiet. Listen.",
-   "from": 13,
-   "to": 14,
+   "from": 18,
+   "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 44417,
+   "t_click": 44597,
+   "box": [
+    23,
+    718,
+    354,
+    65
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 63,
+   "label": "Fully",
+   "from": 19,
+   "to": 21,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 45506,
    "box": [
     23,
     718,
@@ -4071,33 +4743,12 @@
   },
   {
    "n": 64,
-   "label": "Fully",
-   "from": 14,
-   "to": 16,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 45324,
-   "box": [
-    23,
-    718,
-    354,
-    65
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 65,
    "label": "Some",
-   "from": 16,
+   "from": 21,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 46227,
+   "t_click": 46419,
    "box": [
     23,
     564,
@@ -4112,13 +4763,13 @@
    "vibrate": []
   },
   {
-   "n": 66,
+   "n": 65,
    "label": "Comfort",
    "from": 0,
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46777,
+   "t_click": 46971,
    "box": [
     261,
     764,
@@ -4133,13 +4784,13 @@
    "vibrate": []
   },
   {
-   "n": 67,
+   "n": 66,
    "label": "Leave the game",
    "from": 8,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47327,
+   "t_click": 47524,
    "box": [
     20,
     577,
@@ -4154,13 +4805,13 @@
    "vibrate": []
   },
   {
-   "n": 68,
+   "n": 67,
    "label": "Sit down",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47878,
+   "t_click": 48078,
    "box": [
     23,
     718,
@@ -4175,13 +4826,13 @@
    "vibrate": []
   },
   {
-   "n": 69,
+   "n": 68,
    "label": "The television",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48428,
+   "t_click": 48634,
    "box": [
     23,
     635,
@@ -4196,13 +4847,13 @@
    "vibrate": []
   },
   {
-   "n": 70,
+   "n": 69,
    "label": "The evening paper",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48978,
+   "t_click": 49187,
    "box": [
     23,
     704,
@@ -4217,13 +4868,13 @@
    "vibrate": []
   },
   {
-   "n": 71,
+   "n": 70,
    "label": "The telephone",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 49527,
+   "t_click": 49740,
    "box": [
     23,
     774,
@@ -4238,13 +4889,13 @@
    "vibrate": []
   },
   {
-   "n": 72,
+   "n": 71,
    "label": "The doorway",
    "from": 4,
-   "to": 13,
+   "to": 18,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50078,
+   "t_click": 50292,
    "box": [
     206,
     774,
@@ -4259,13 +4910,34 @@
    "vibrate": []
   },
   {
-   "n": 73,
+   "n": 72,
    "label": "The room goes quiet. Listen.",
-   "from": 13,
-   "to": 14,
+   "from": 18,
+   "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 50981,
+   "t_click": 51200,
+   "box": [
+    23,
+    718,
+    354,
+    65
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 73,
+   "label": "Fully",
+   "from": 19,
+   "to": 21,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 52106,
    "box": [
     23,
     718,
@@ -4281,33 +4953,12 @@
   },
   {
    "n": 74,
-   "label": "Fully",
-   "from": 14,
-   "to": 16,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 51885,
-   "box": [
-    23,
-    718,
-    354,
-    65
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 75,
    "label": "Some",
-   "from": 16,
+   "from": 21,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 52790,
+   "t_click": 53015,
    "box": [
     23,
     564,
@@ -4322,13 +4973,13 @@
    "vibrate": []
   },
   {
-   "n": 76,
+   "n": 75,
    "label": "Comfort",
    "from": 0,
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53339,
+   "t_click": 53567,
    "box": [
     261,
     764,
@@ -4343,13 +4994,13 @@
    "vibrate": []
   },
   {
-   "n": 77,
+   "n": 76,
    "label": "Leave the game",
    "from": 8,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53889,
+   "t_click": 54120,
    "box": [
     20,
     577,
@@ -4364,13 +5015,13 @@
    "vibrate": []
   },
   {
-   "n": 78,
+   "n": 77,
    "label": "Sit down",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54439,
+   "t_click": 54671,
    "box": [
     23,
     718,
@@ -4385,13 +5036,13 @@
    "vibrate": []
   },
   {
-   "n": 79,
+   "n": 78,
    "label": "The television",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54990,
+   "t_click": 55226,
    "box": [
     23,
     635,
@@ -4406,13 +5057,13 @@
    "vibrate": []
   },
   {
-   "n": 80,
+   "n": 79,
    "label": "The evening paper",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55540,
+   "t_click": 55780,
    "box": [
     23,
     704,
@@ -4427,13 +5078,13 @@
    "vibrate": []
   },
   {
-   "n": 81,
+   "n": 80,
    "label": "The telephone",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56090,
+   "t_click": 56335,
    "box": [
     23,
     774,
@@ -4448,13 +5099,13 @@
    "vibrate": []
   },
   {
-   "n": 82,
+   "n": 81,
    "label": "The doorway",
    "from": 4,
-   "to": 13,
+   "to": 18,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56640,
+   "t_click": 56892,
    "box": [
     206,
     774,
@@ -4469,13 +5120,34 @@
    "vibrate": []
   },
   {
-   "n": 83,
+   "n": 82,
    "label": "The room goes quiet. Listen.",
-   "from": 13,
-   "to": 14,
+   "from": 18,
+   "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 57545,
+   "t_click": 57804,
+   "box": [
+    23,
+    718,
+    354,
+    65
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 83,
+   "label": "Fully",
+   "from": 19,
+   "to": 21,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 58714,
    "box": [
     23,
     718,
@@ -4491,33 +5163,12 @@
   },
   {
    "n": 84,
-   "label": "Fully",
-   "from": 14,
-   "to": 16,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 58450,
-   "box": [
-    23,
-    718,
-    354,
-    65
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 85,
    "label": "Some",
-   "from": 16,
+   "from": 21,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 59355,
+   "t_click": 59622,
    "box": [
     23,
     564,
@@ -4532,13 +5183,13 @@
    "vibrate": []
   },
   {
-   "n": 86,
+   "n": 85,
    "label": "Comfort",
    "from": 0,
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59906,
+   "t_click": 60175,
    "box": [
     261,
     764,
@@ -4553,13 +5204,13 @@
    "vibrate": []
   },
   {
-   "n": 87,
+   "n": 86,
    "label": "Leave the game",
    "from": 8,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60456,
+   "t_click": 60729,
    "box": [
     20,
     577,
@@ -4574,13 +5225,13 @@
    "vibrate": []
   },
   {
-   "n": 88,
+   "n": 87,
    "label": "Sit down",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61007,
+   "t_click": 61283,
    "box": [
     23,
     718,
@@ -4595,13 +5246,13 @@
    "vibrate": []
   },
   {
-   "n": 89,
+   "n": 88,
    "label": "The television",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61557,
+   "t_click": 61840,
    "box": [
     23,
     635,
@@ -4616,13 +5267,13 @@
    "vibrate": []
   },
   {
-   "n": 90,
+   "n": 89,
    "label": "The evening paper",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62108,
+   "t_click": 62396,
    "box": [
     23,
     704,
@@ -4637,13 +5288,13 @@
    "vibrate": []
   },
   {
-   "n": 91,
+   "n": 90,
    "label": "The telephone",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62660,
+   "t_click": 62953,
    "box": [
     23,
     774,
@@ -4658,13 +5309,13 @@
    "vibrate": []
   },
   {
-   "n": 92,
+   "n": 91,
    "label": "The doorway",
    "from": 4,
-   "to": 13,
+   "to": 18,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63210,
+   "t_click": 63511,
    "box": [
     206,
     774,
@@ -4679,13 +5330,34 @@
    "vibrate": []
   },
   {
-   "n": 93,
+   "n": 92,
    "label": "The room goes quiet. Listen.",
-   "from": 13,
-   "to": 14,
+   "from": 18,
+   "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 64121,
+   "t_click": 64420,
+   "box": [
+    23,
+    718,
+    354,
+    65
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 93,
+   "label": "Fully",
+   "from": 19,
+   "to": 21,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 65330,
    "box": [
     23,
     718,
@@ -4701,33 +5373,12 @@
   },
   {
    "n": 94,
-   "label": "Fully",
-   "from": 14,
-   "to": 16,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 65026,
-   "box": [
-    23,
-    718,
-    354,
-    65
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 95,
    "label": "Some",
-   "from": 16,
+   "from": 21,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 65931,
+   "t_click": 66238,
    "box": [
     23,
     564,
@@ -4742,13 +5393,13 @@
    "vibrate": []
   },
   {
-   "n": 96,
+   "n": 95,
    "label": "Comfort",
    "from": 0,
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66480,
+   "t_click": 66792,
    "box": [
     261,
     764,
@@ -4763,13 +5414,13 @@
    "vibrate": []
   },
   {
-   "n": 97,
+   "n": 96,
    "label": "Leave the game",
    "from": 8,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67031,
+   "t_click": 67343,
    "box": [
     20,
     577,
@@ -4784,13 +5435,13 @@
    "vibrate": []
   },
   {
-   "n": 98,
+   "n": 97,
    "label": "Sit down",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67581,
+   "t_click": 67895,
    "box": [
     23,
     718,
@@ -4805,13 +5456,13 @@
    "vibrate": []
   },
   {
-   "n": 99,
+   "n": 98,
    "label": "The television",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68132,
+   "t_click": 68450,
    "box": [
     23,
     635,
@@ -4826,13 +5477,13 @@
    "vibrate": []
   },
   {
-   "n": 100,
+   "n": 99,
    "label": "The evening paper",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68682,
+   "t_click": 69005,
    "box": [
     23,
     704,
@@ -4847,13 +5498,13 @@
    "vibrate": []
   },
   {
-   "n": 101,
+   "n": 100,
    "label": "The telephone",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69233,
+   "t_click": 69562,
    "box": [
     23,
     774,
@@ -4868,13 +5519,13 @@
    "vibrate": []
   },
   {
-   "n": 102,
+   "n": 101,
    "label": "The doorway",
    "from": 4,
-   "to": 13,
+   "to": 18,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69783,
+   "t_click": 70115,
    "box": [
     206,
     774,
@@ -4889,13 +5540,34 @@
    "vibrate": []
   },
   {
-   "n": 103,
+   "n": 102,
    "label": "The room goes quiet. Listen.",
-   "from": 13,
-   "to": 14,
+   "from": 18,
+   "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 70688,
+   "t_click": 71032,
+   "box": [
+    23,
+    718,
+    354,
+    65
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 103,
+   "label": "Fully",
+   "from": 19,
+   "to": 21,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 71945,
    "box": [
     23,
     718,
@@ -4911,33 +5583,12 @@
   },
   {
    "n": 104,
-   "label": "Fully",
-   "from": 14,
-   "to": 16,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 71593,
-   "box": [
-    23,
-    718,
-    354,
-    65
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 105,
    "label": "Some",
-   "from": 16,
+   "from": 21,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 72498,
+   "t_click": 72855,
    "box": [
     23,
     564,
@@ -4952,13 +5603,13 @@
    "vibrate": []
   },
   {
-   "n": 106,
+   "n": 105,
    "label": "Comfort",
    "from": 0,
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 73047,
+   "t_click": 73409,
    "box": [
     261,
     764,
@@ -4973,13 +5624,13 @@
    "vibrate": []
   },
   {
-   "n": 107,
+   "n": 106,
    "label": "Leave the game",
    "from": 8,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 73597,
+   "t_click": 73962,
    "box": [
     20,
     577,
@@ -4994,13 +5645,13 @@
    "vibrate": []
   },
   {
-   "n": 108,
+   "n": 107,
    "label": "Sit down",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 74146,
+   "t_click": 74516,
    "box": [
     23,
     718,
@@ -5015,13 +5666,13 @@
    "vibrate": []
   },
   {
-   "n": 109,
+   "n": 108,
    "label": "The television",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 74697,
+   "t_click": 75070,
    "box": [
     23,
     635,
@@ -5036,13 +5687,13 @@
    "vibrate": []
   },
   {
-   "n": 110,
+   "n": 109,
    "label": "The evening paper",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 75249,
+   "t_click": 75627,
    "box": [
     23,
     704,
@@ -5057,13 +5708,13 @@
    "vibrate": []
   },
   {
-   "n": 111,
+   "n": 110,
    "label": "The telephone",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 75799,
+   "t_click": 76180,
    "box": [
     23,
     774,
@@ -5078,13 +5729,13 @@
    "vibrate": []
   },
   {
-   "n": 112,
+   "n": 111,
    "label": "The doorway",
    "from": 4,
-   "to": 13,
+   "to": 18,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 76349,
+   "t_click": 76738,
    "box": [
     206,
     774,
@@ -5099,13 +5750,34 @@
    "vibrate": []
   },
   {
-   "n": 113,
+   "n": 112,
    "label": "The room goes quiet. Listen.",
-   "from": 13,
-   "to": 14,
+   "from": 18,
+   "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 77254,
+   "t_click": 77647,
+   "box": [
+    23,
+    718,
+    354,
+    65
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 113,
+   "label": "Fully",
+   "from": 19,
+   "to": 21,
+   "new_state": false,
+   "needs_scroll": true,
+   "t_click": 78555,
    "box": [
     23,
     718,
@@ -5121,33 +5793,12 @@
   },
   {
    "n": 114,
-   "label": "Fully",
-   "from": 14,
-   "to": 16,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 78159,
-   "box": [
-    23,
-    718,
-    354,
-    65
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 115,
    "label": "Some",
-   "from": 16,
+   "from": 21,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 79064,
+   "t_click": 79464,
    "box": [
     23,
     564,
@@ -5162,13 +5813,13 @@
    "vibrate": []
   },
   {
-   "n": 116,
+   "n": 115,
    "label": "Comfort",
    "from": 0,
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 79614,
+   "t_click": 80017,
    "box": [
     261,
     764,
@@ -5183,13 +5834,13 @@
    "vibrate": []
   },
   {
-   "n": 117,
+   "n": 116,
    "label": "Leave the game",
    "from": 8,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 80164,
+   "t_click": 80571,
    "box": [
     20,
     577,
@@ -5204,13 +5855,13 @@
    "vibrate": []
   },
   {
-   "n": 118,
+   "n": 117,
    "label": "Sit down",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 80714,
+   "t_click": 81123,
    "box": [
     23,
     718,
@@ -5225,17 +5876,38 @@
    "vibrate": []
   },
   {
-   "n": 119,
+   "n": 118,
    "label": "The television",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 81264,
+   "t_click": 81677,
    "box": [
     23,
     635,
     172,
+    58
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 119,
+   "label": "The evening paper",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 82230,
+   "box": [
+    23,
+    704,
+    212,
     58
    ],
    "text_changed": true,
@@ -5425,7 +6097,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1783.3999999999942,
+  "first_gesture_ms": 1746.3999999999942,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,
