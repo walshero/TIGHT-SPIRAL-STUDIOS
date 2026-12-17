@@ -1,0 +1,64 @@
+{
+ "game": "goal-canary.html",
+ "viewport": [
+  800,
+  700
+ ],
+ "routes": [
+  {
+   "id": "win",
+   "persona": "Completer",
+   "goal": "#winScreen",
+   "budget_s": 45,
+   "steps": [
+    {
+     "tap": "#startBtn"
+    },
+    {
+     "seek": "gem",
+     "avoid": "spike"
+    }
+   ]
+  },
+  {
+   "id": "lose",
+   "persona": "Struggler",
+   "goal": "#overScreen",
+   "budget_s": 45,
+   "steps": [
+    {
+     "tap": "#startBtn"
+    },
+    {
+     "seek": "spike"
+    }
+   ]
+  },
+  {
+   "id": "stale",
+   "persona": "Completer",
+   "goal": "#winScreen",
+   "budget_s": 10,
+   "steps": [
+    {
+     "tap": "#noSuchButton"
+    }
+   ]
+  },
+  {
+   "id": "idle",
+   "persona": "Bystander",
+   "goal": "#winScreen",
+   "budget_s": 6,
+   "expect": false,
+   "steps": [
+    {
+     "tap": "#startBtn"
+    },
+    {
+     "wait_ms": 5000
+    }
+   ]
+  }
+ ]
+}

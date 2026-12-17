@@ -6,6 +6,7 @@
 # not a rule saying "run all the gates". It is one command that IS all the senses.
 #
 #   crawl (v2: stays in the build, plays every screen, census of coverage)
+#   -> goal-run.py     personas play to each ending (goal-routes/<stem>.json)
 #   -> ears.py          Layer 1 sound floors          (SILENT is printed, never PASS)
 #   -> fingers-play.py  every tap as a thumb made it  (verb in view, path in view, coverage)
 #   -> feedback-floor.py the subject in its window, the result still on screen (builds with #receipt)
@@ -29,6 +30,9 @@ mkdir -p "$OUT"; rm -rf "$OUT/states" "$OUT/manifest.json" "$OUT/sighted.md" "$O
 echo "== STUDIO SENSES  $B"
 python3 "$HERE/senses-crawl.py" "$B" --out "$OUT" --clicks "${SENSES_CLICKS:-200}" | sed 's/^/  /' || fail=1
 grep -q '"screens_total": \[\]' "$OUT/manifest.json" 2>/dev/null && echo "  (no .screen census: single-scene build, coverage not judged)"
+# goal routes (2026-12-17, founder: "Goal routes"): personas that play to win, to lose and to
+# every ending, from studio-senses/goal-routes/<stem>.json. Reached goals count toward coverage.
+echo "-- goal routes"; python3 "$HERE/goal-run.py" "$B" --out "$OUT" | sed 's/^/  /'; [ "${PIPESTATUS[0]}" -ne 0 ] && fail=1
 echo "-- ears";          python3 "$HERE/ears.py" "$OUT" | sed 's/^/  /';            [ "${PIPESTATUS[0]}" -ne 0 ] && fail=1
 echo "-- fingers play";  python3 "$HERE/fingers-play.py" "$OUT" $SEC | sed 's/^/  /'; [ "${PIPESTATUS[0]}" -ne 0 ] && fail=1
 # feedback floor (2026-10-13, Flok v32): builds with a result receipt are played tap by tap

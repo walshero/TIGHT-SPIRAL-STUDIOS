@@ -1,0 +1,12 @@
+{"game": "cliche-field.html",
+ "viewport": [1280, 800],
+ "note": "Keyboard play. The sense reads the game's own read-only hook window.__field (cliche-field.html, end of script) and never calls its setters. 'kind' is the answer key the game hides from players on purpose, so these numbers measure steering difficulty, never whether the game teaches recognition (director-helper-C, 2026-12-17).",
+ "sense": "() => { const f = window.__field; if (!f || !f.ship) return null; return {player: {x: f.ship.x, y: f.ship.y, angle: f.ship.angle}, things: f.s === 1 ? f.things.filter(t => !t.beamed).map(t => ({x: t.x, y: t.y, kind: t.kind})) : []}; }",
+ "routes": [
+  {"id": "win", "persona": "Completer", "goal": "#winScreen", "budget_s": 150,
+   "steps": [{"tap": "#startBtn"}, {"seek": "frag", "avoid": "cliche"}]},
+  {"id": "lose", "persona": "Struggler", "goal": "#overScreen", "budget_s": 150,
+   "steps": [{"tap": "#startBtn"}, {"seek": "cliche", "avoid": "frag"}]},
+  {"id": "idle", "persona": "Bystander", "goal": "#winScreen", "budget_s": 75, "expect": false,
+   "steps": [{"tap": "#startBtn"}, {"wait_ms": 70000}]}
+ ]}
