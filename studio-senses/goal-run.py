@@ -41,7 +41,8 @@ the way King compared agent pass rates with human ones, Gudmundsson et al. 2018)
   ROUTE <id> (<persona>) REACHED <goal> in <s> s, <n> inputs
   HALT G1 ENDING_UNREACHED  <id> (<persona>) never reached <goal> in <budget> s
   HALT G2 ROUTE_BROKEN      a step's target was not on screen (the route or the game changed)
-A reached goal is added to the bundle's manifest.json screens_seen, so coverage counts it.
+A reached goal, and every listed screen a route passed on the way, is added to the bundle's
+manifest.json screens_seen, so coverage counts it.
 
 USAGE
   goal-run.py <build.html> --out <bundle-dir>
@@ -64,9 +65,16 @@ TAP_TEXT = r"""(w) => { w = w.toLowerCase();
 
 class Broken(Exception): pass
 
-def run_route(page, r, sense):
+def run_route(page, r, sense, watch=()):
     goal, budget = r['goal'], float(r.get('budget_s', 90))
-    t0 = time.time(); n = [0]; held = set()
+    t0 = time.time(); n = [0]; held = set(); passed = []
+    WATCH = "(ids) => ids.filter(i => { const e = document.getElementById(i); if (!e) return false; for (let x = e; x && x.nodeType === 1; x = x.parentElement) { const cs = getComputedStyle(x); if (cs.display === 'none' || cs.visibility === 'hidden' || x.classList.contains('hidden')) return false; } const b = e.getBoundingClientRect(); return b.width > 0 && b.height > 0; })"
+    def note():
+        if watch:
+            try:
+                for i in page.evaluate(WATCH, list(watch)):
+                    if i not in passed: passed.append(i)
+            except Exception: pass
     at_goal = lambda: page.evaluate(VISIBLE, goal)
     over = lambda: at_goal() or time.time() - t0 > budget
     def press(k, ms=80):
@@ -119,23 +127,25 @@ def run_route(page, r, sense):
                     do(st['steps'])
             elif 'seek' in st: seek(st['seek'], st.get('avoid'))
             else: raise Broken(f"unknown step {json.dumps(st)[:80]}")
-            page.wait_for_timeout(st.get('then_ms', 120))
+            page.wait_for_timeout(st.get('then_ms', 120)); note()
     try:
         do(r['steps'])
         if not at_goal(): page.wait_for_timeout(600)     # let a closing animation land
     except Exception as e:     # Broken, or a page error: this route fails, the others still run
         for k in list(held): page.keyboard.up(k)
         return {'id': r['id'], 'persona': r.get('persona', ''), 'goal': goal, 'reached': False,
-                'broken': (str(e) if isinstance(e, Broken) else 'page error: ' + str(e).splitlines()[0][:100]), 'seconds': round(time.time() - t0, 1), 'inputs': n[0]}
-    ok = at_goal()
+                'broken': (str(e) if isinstance(e, Broken) else 'page error: ' + str(e).splitlines()[0][:100]), 'seconds': round(time.time() - t0, 1), 'inputs': n[0], 'passed': passed}
+    ok = at_goal(); note()
     return {'id': r['id'], 'persona': r.get('persona', ''), 'goal': goal, 'reached': ok,
-            'seconds': round(time.time() - t0, 1), 'inputs': n[0]}
+            'seconds': round(time.time() - t0, 1), 'inputs': n[0], 'passed': passed}
 
 def play(build, spec, out=None):
     from playwright.sync_api import sync_playwright
     url = 'file://' + os.path.abspath(build)
     vw, vh = spec.get('viewport', [1280, 800])
-    res = []
+    res = []; watch = []
+    if out and os.path.isfile(os.path.join(out, 'manifest.json')):
+        watch = json.load(open(os.path.join(out, 'manifest.json'))).get('screens_total', [])
     with sync_playwright() as p:
         b = p.chromium.launch()
         for r in spec['routes']:
@@ -144,7 +154,7 @@ def play(build, spec, out=None):
                       not q.request.url.startswith(url.split('#')[0])) else q.continue_())
             page = ctx.new_page(); page.goto(url, wait_until='load'); page.wait_for_timeout(900)
             sense = spec.get('sense') or "() => window.__tspRoute ? window.__tspRoute() : null"
-            got = run_route(page, r, sense)
+            got = run_route(page, r, sense, watch)
             got['expect'] = r.get('expect', True)
             if out:
                 os.makedirs(os.path.join(out, 'states'), exist_ok=True)
@@ -176,9 +186,11 @@ def merge_coverage(out, res):
     if not os.path.isfile(mp): return
     m = json.load(open(mp)); seen = m.setdefault('screens_seen', [])
     for g in res:
-        sid = g['goal'].lstrip('#')
-        if g['reached'] and sid in m.get('screens_total', []) and sid not in seen:
-            seen.append(sid); m.setdefault('screens_seen_by_route', []).append(sid)
+        if g.get('expect') is False: continue          # a control route proves nothing about reach
+        ids = list(g.get('passed', [])) + ([g['goal'].lstrip('#')] if g['reached'] else [])
+        for sid in ids:                                # every screen the route passed on its way counts
+            if sid in m.get('screens_total', []) and sid not in seen:
+                seen.append(sid); m.setdefault('screens_seen_by_route', []).append(sid)
     json.dump(m, open(mp, 'w'), indent=1)
     tot = m.get('screens_total', [])
     if tot:
