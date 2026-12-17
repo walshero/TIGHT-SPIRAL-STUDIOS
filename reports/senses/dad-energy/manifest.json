@@ -1,17 +1,17 @@
 {
  "build": "dad-energy.html",
- "md5": "fa04b07b5a0bec8ce7ce52b8f153f211",
- "sha256": "f0d36c81d6bd2de42a52344cb34e17428bf1fc85357489820d293e580d9906cf",
+ "md5": "c9d4e3db177d5d05fec807aedf7c059c",
+ "sha256": "9a40d58833d2d22fca8a2acbf192b8f4e091eee70d87ca67f394f58db17a1404",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T19:11:36+0000",
+ "crawled": "2026-12-17T15:23:18+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
    "n": 0,
-   "sig": "03e61c26801b",
+   "sig": "a39de511a602",
    "reached_by": "cold load",
    "png": "states/00.png",
    "aria": "states/00.aria.txt",
@@ -64,7 +64,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 93,
-     "y": 489,
+     "y": 523,
      "w": 215,
      "h": 52,
      "hw": 215,
@@ -82,15 +82,15 @@
      "chrome": true,
      "scrollable": false,
      "x": 202,
-     "y": 778,
+     "y": 867,
      "w": 79,
      "h": 44,
      "hw": 79,
      "hh": 44,
-     "inView": true
+     "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\nTIGHT SPIRAL STUDIOS PRESENTS\n\nDAD\nENERGY\n\na Father\u2019s Day game\n\nYou don\u2019t have to be a dad to play, because Dad Energy isn\u2019t a job title: it\u2019s a mode. Anyone can have it. \u2026or can they?\n\n\u25b6 PRESS START\n\n5 scenes \u00b7 about 3 minutes \u00b7 no wrong moves\n\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\nTIGHT SPIRAL STUDIOS PRESENTS\n\nDAD\nENERGY\n\na Father\u2019s Day game\n\nYou don\u2019t have to be a dad to play, because Dad Energy isn\u2019t a job title: it\u2019s a mode. Anyone can have it. \u2026or can they?\n\n\u25b6 PRESS START\n\n5 scenes \u00b7 about 3 minutes \u00b7 no wrong moves\n\nBack\nHome",
    "headings": [
     "DAD\nENERGY"
    ]
@@ -212,7 +212,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\n7:48 a.m. \u2014 the kitchen\n\nThe Promise\n\nthe calm, about to end\n\nTHE PROMISE\nwobbling\n\n6:51 a.m. The house is quiet in the way it only is before everyone\u2019s up. Coffee\u2019s on. You have no plans you can\u2019t change and a small person who thinks you can do anything. It lasts about an hour.\n\nThen she\u2019s at the table. You meant to say \u201cthe park\u201d \u2014 you had the whole morning planned around the park. But the pancake came out shaped like a thumb, and she named it \u201cGreg\u201d and loved him on sight, and riding that small ridiculous victory, something reckless takes the wheel:\n\n\u201cToday, kiddo, I\u2019m taking you to see a real castle.\u201d\n\nThere is no castle. There has never been a castle. You have until bedtime.\n\nDouble down. \"A BIG one. With a drawbridge.\" Commit to the bit.\nStay vague. \"Somewhere special.\" Leave yourself an exit.\nWalk it back gently. \"Well \u2014 a castle-ISH adventure.\"\n\nSCENE 1 OF 5\n\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\n7:48 a.m. \u2014 the kitchen\n\nThe Promise\n\nthe calm, about to end\n\nTHE PROMISE\nwobbling\n\n6:51 a.m. The house is quiet in the way it only is before everyone\u2019s up. Coffee\u2019s on. You have no plans you can\u2019t change and a small person who thinks you can do anything. It lasts about an hour.\n\nThen she\u2019s at the table. You meant to say \u201cthe park\u201d \u2014 you had the whole morning planned around the park. But the pancake came out shaped like a thumb, and she named it \u201cGreg\u201d and loved him on sight, and riding that small ridiculous victory, something reckless takes the wheel:\n\n\u201cToday, kiddo, I\u2019m taking you to see a real castle.\u201d\n\nThere is no castle. There has never been a castle. You have until bedtime.\n\nDouble down. \"A BIG one. With a drawbridge.\" Commit to the bit.\nStay vague. \"Somewhere special.\" Leave yourself an exit.\nWalk it back gently. \"Well \u2014 a castle-ISH adventure.\"\n\nSCENE 1 OF 5\n\nBack\nHome",
    "headings": [
     "The Promise"
    ]
@@ -316,7 +316,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\n7:48 a.m. \u2014 the kitchen\n\nThe Promise\nTHE PROMISE\nholding\nAll in.\nHer eyes go wide as plates. The drawbridge was not strictly necessary, and now it is load-bearing. You have raised the stakes on a building that does not exist. Greg watches from the plate, sensing trouble.\n\nYOU START WHERE EVERY CASTLE STARTS.\n\nNEXT\n\nSCENE 1 OF 5\n\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\n7:48 a.m. \u2014 the kitchen\n\nThe Promise\nTHE PROMISE\nholding\nAll in.\nHer eyes go wide as plates. The drawbridge was not strictly necessary, and now it is load-bearing. You have raised the stakes on a building that does not exist. Greg watches from the plate, sensing trouble.\n\nYOU START WHERE EVERY CASTLE STARTS.\n\nNEXT\n\nSCENE 1 OF 5\n\nBack\nHome",
    "headings": [
     "The Promise"
    ]
@@ -456,7 +456,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\n11:30 a.m. \u2014 the minivan\n\nThe Architect in the Back Seat\n\nwhy is the sky blue?\n\nTHE PROMISE\nholding\n\nYou are driving toward a castle you do not have. In the back seat, she is already designing it.\n\n\"Does it have a moat? It needs a moat. And a flag. What COLOR is the flag, Dad?\"\n\nEvery question is a brick you now have to lay.\n\nTake dictation. \"Blue flag. Deep moat. Noted.\" Build her spec.\nRedirect. \"What do YOU think a castle needs?\" Let her cook.\nBuy time. \"It's a SURPRISE castle. No more questions.\"\n\nSCENE 2 OF 5\n\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\n11:30 a.m. \u2014 the minivan\n\nThe Architect in the Back Seat\n\nwhy is the sky blue?\n\nTHE PROMISE\nholding\n\nYou are driving toward a castle you do not have. In the back seat, she is already designing it.\n\n\"Does it have a moat? It needs a moat. And a flag. What COLOR is the flag, Dad?\"\n\nEvery question is a brick you now have to lay.\n\nTake dictation. \"Blue flag. Deep moat. Noted.\" Build her spec.\nRedirect. \"What do YOU think a castle needs?\" Let her cook.\nBuy time. \"It's a SURPRISE castle. No more questions.\"\n\nSCENE 2 OF 5\n\nBack\nHome",
    "headings": [
     "The Architect in the Back Seat"
    ]
@@ -560,7 +560,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\n11:30 a.m. \u2014 the minivan\n\nThe Architect in the Back Seat\nTHE PROMISE\nholding\nYes, and.\nYou repeat each demand back like a contractor who fully intends to deliver. She is thrilled. You are now bound by a verbal contract to produce a moat, in a region with no moats. The spec is growing.\n\nBY LUNCH, IT HAS WALLS.\n\nNEXT\n\nSCENE 2 OF 5\n\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\n11:30 a.m. \u2014 the minivan\n\nThe Architect in the Back Seat\nTHE PROMISE\nholding\nYes, and.\nYou repeat each demand back like a contractor who fully intends to deliver. She is thrilled. You are now bound by a verbal contract to produce a moat, in a region with no moats. The spec is growing.\n\nBY LUNCH, IT HAS WALLS.\n\nNEXT\n\nSCENE 2 OF 5\n\nBack\nHome",
    "headings": [
     "The Architect in the Back Seat"
    ]
@@ -700,7 +700,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\n2:10 p.m. \u2014 the garage\n\nPlan B Has Cardboard\n\nstep 1 of 41\n\nTHE PROMISE\nholding\n\nThere is no castle within driving distance, your budget, or the laws of time. So, in the garage, with the door down and the kid distracted, you begin to build one.\n\nYou have: a refrigerator box, duct tape, a glue gun, and rising panic.\n\nEngineer it properly. Buttresses. A working drawbridge. Go big.\nKeep it simple. One good tower, painted fast. Done is better.\nOutsource the labor. \"Wanna help Daddy build a secret thing?\"\n\nSCENE 3 OF 5\n\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\n2:10 p.m. \u2014 the garage\n\nPlan B Has Cardboard\n\nstep 1 of 41\n\nTHE PROMISE\nholding\n\nThere is no castle within driving distance, your budget, or the laws of time. So, in the garage, with the door down and the kid distracted, you begin to build one.\n\nYou have: a refrigerator box, duct tape, a glue gun, and rising panic.\n\nEngineer it properly. Buttresses. A working drawbridge. Go big.\nKeep it simple. One good tower, painted fast. Done is better.\nOutsource the labor. \"Wanna help Daddy build a secret thing?\"\n\nSCENE 3 OF 5\n\nBack\nHome",
    "headings": [
     "Plan B Has Cardboard"
    ]
@@ -804,7 +804,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\n2:10 p.m. \u2014 the garage\n\nPlan B Has Cardboard\nTHE PROMISE\nsoaring\nMaster builder.\nYou build a drawbridge that actually lowers. It took two hours and one minor glue-gun burn you will not mention. It is, objectively, the finest thing you have ever made. You cannot tell a single adult about it.\n\nBY AFTERNOON, TOWERS.\n\nNEXT\n\nSCENE 3 OF 5\n\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\n2:10 p.m. \u2014 the garage\n\nPlan B Has Cardboard\nTHE PROMISE\nsoaring\nMaster builder.\nYou build a drawbridge that actually lowers. It took two hours and one minor glue-gun burn you will not mention. It is, objectively, the finest thing you have ever made. You cannot tell a single adult about it.\n\nBY AFTERNOON, TOWERS.\n\nNEXT\n\nSCENE 3 OF 5\n\nBack\nHome",
    "headings": [
     "Plan B Has Cardboard"
    ]
@@ -944,7 +944,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\n7:55 p.m. \u2014 bedtime, almost\n\nStall\n\n\"the short kind. i promise.\"\n\nTHE PROMISE\nsoaring\n\nThe castle is finished \u2014 the paint on the drawbridge just needs ten untouchable minutes to dry before the reveal, and nothing you do can hurry it. So your whole job now is to run out the clock: she is, at this exact moment, demanding to go to bed early \"so the castle comes faster.\"\n\nYou must now keep an excited child awake without admitting why.\n\nSpin a stalling tale: \"First, the LEGEND of this castle...\"\nNegotiate. \"Teeth, pajamas, THEN the surprise.\" Buy minutes.\nRead at triple speed so she's calm but not asleep.\n\nSCENE 4 OF 5\n\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\n7:55 p.m. \u2014 bedtime, almost\n\nStall\n\n\"the short kind. i promise.\"\n\nTHE PROMISE\nsoaring\n\nThe castle is finished \u2014 the paint on the drawbridge just needs ten untouchable minutes to dry before the reveal, and nothing you do can hurry it. So your whole job now is to run out the clock: she is, at this exact moment, demanding to go to bed early \"so the castle comes faster.\"\n\nYou must now keep an excited child awake without admitting why.\n\nSpin a stalling tale: \"First, the LEGEND of this castle...\"\nNegotiate. \"Teeth, pajamas, THEN the surprise.\" Buy minutes.\nRead at triple speed so she's calm but not asleep.\n\nSCENE 4 OF 5\n\nBack\nHome",
    "headings": [
     "Stall"
    ]
@@ -1048,7 +1048,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\n7:55 p.m. \u2014 bedtime, almost\n\nStall\nTHE PROMISE\nsoaring\nAuthor.\nYou invent four hundred years of castle history on the spot, complete with a dragon \"who turns out to be nice.\" It buys the exact ten minutes you need. The dragon now has a sequel and, somehow, merchandise demands.\n\nBY DUSK, IT'S A CASTLE.\n\nNEXT\n\nSCENE 4 OF 5\n\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\n7:55 p.m. \u2014 bedtime, almost\n\nStall\nTHE PROMISE\nsoaring\nAuthor.\nYou invent four hundred years of castle history on the spot, complete with a dragon \"who turns out to be nice.\" It buys the exact ten minutes you need. The dragon now has a sequel and, somehow, merchandise demands.\n\nBY DUSK, IT'S A CASTLE.\n\nNEXT\n\nSCENE 4 OF 5\n\nBack\nHome",
    "headings": [
     "Stall"
    ]
@@ -1188,7 +1188,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\n8:20 p.m. \u2014 the backyard\n\nThe Unveiling\n\nclose your eyes...\n\nTHE PROMISE\nsoaring\n\nString lights on. Cardboard towers glowing. The thing you promised at breakfast \u2014 impossible, unbudgeted, structurally questionable \u2014 is standing in the yard. You cover her eyes and walk her out.\n\n\"Okay,\" you say, voice catching slightly. \"Open them.\"\n\nPresent it dead serious. \"Your castle, my lady. As promised.\"\nCome clean, gently. \"It's cardboard. I made it for you today.\"\nLet her lead. \"Well? Is it everything you designed?\"\n\nSCENE 5 OF 5\n\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\n8:20 p.m. \u2014 the backyard\n\nThe Unveiling\n\nclose your eyes...\n\nTHE PROMISE\nsoaring\n\nString lights on. Cardboard towers glowing. The thing you promised at breakfast \u2014 impossible, unbudgeted, structurally questionable \u2014 is standing in the yard. You cover her eyes and walk her out.\n\n\"Okay,\" you say, voice catching slightly. \"Open them.\"\n\nPresent it dead serious. \"Your castle, my lady. As promised.\"\nCome clean, gently. \"It's cardboard. I made it for you today.\"\nLet her lead. \"Well? Is it everything you designed?\"\n\nSCENE 5 OF 5\n\nBack\nHome",
    "headings": [
     "The Unveiling"
    ]
@@ -1292,7 +1292,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\n8:20 p.m. \u2014 the backyard\n\nThe Unveiling\n\n\"as promised\"\n\nTHE PROMISE\nsoaring\nThe bow.\nYou bow. She gasps the gasp you have been chasing since 7:48 this morning. \"You SAID a castle,\" she whispers, \"and it's REAL.\" You do not correct her. It is, in every way she means, completely real.\nSEE HOW THE DAY LANDED\n\nSCENE 5 OF 5\n\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\n8:20 p.m. \u2014 the backyard\n\nThe Unveiling\n\n\"as promised\"\n\nTHE PROMISE\nsoaring\nThe bow.\nYou bow. She gasps the gasp you have been chasing since 7:48 this morning. \"You SAID a castle,\" she whispers, \"and it's REAL.\" You do not correct her. It is, in every way she means, completely real.\nSEE HOW THE DAY LANDED\n\nSCENE 5 OF 5\n\nBack\nHome",
    "headings": [
     "The Unveiling"
    ]
@@ -1414,7 +1414,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\n8:45 p.m. \u2014 the couch\n\nThe castle held.\n\ndrawbridge included\n\nTHE PROMISE\n\u2026\n\nArchitect of the Whole Day\n\nWorking drawbridge. Blue flag. A moat she inspected and approved. You promised the impossible over a pancake named Greg and then, brick by cardboard brick, you went and made it real. She will tell this story her whole life. You will never tell anyone how the drawbridge actually worked.\n\nGreg the pancake did not survive the day. He is survived by the castle, and by you.\n\nPLAY THE DAY AGAIN\n\nThere are no wrong moves in here \u2014 only different ways a promise comes true. Happy Father's Day.\n\nTight Spiral Studios\nPlay. Notice. Design. \u00a0\u00b7\u00a0 walshero@gmail.com\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\n8:45 p.m. \u2014 the couch\n\nThe castle held.\n\ndrawbridge included\n\nTHE PROMISE\n\u2026\n\nArchitect of the Whole Day\n\nWorking drawbridge. Blue flag. A moat she inspected and approved. You promised the impossible over a pancake named Greg and then, brick by cardboard brick, you went and made it real. She will tell this story her whole life. You will never tell anyone how the drawbridge actually worked.\n\nGreg the pancake did not survive the day. He is survived by the castle, and by you.\n\nPLAY THE DAY AGAIN\n\nThere are no wrong moves in here \u2014 only different ways a promise comes true. Happy Father's Day.\n\nTight Spiral Studios\nPlay. Notice. Design. \u00a0\u00b7\u00a0 walshero@gmail.com\nBack\nHome",
    "headings": [
     "The castle held."
    ]
@@ -1428,10 +1428,10 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1681,
+   "t_click": 1586,
    "box": [
     93,
-    489,
+    523,
     215,
     52
    ],
@@ -1449,7 +1449,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 2765,
+   "t_click": 2666,
    "box": [
     42,
     377,
@@ -1470,7 +1470,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 3528,
+   "t_click": 3408,
    "box": [
     42,
     773,
@@ -1491,7 +1491,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 4605,
+   "t_click": 4483,
    "box": [
     42,
     377,
@@ -1512,7 +1512,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5369,
+   "t_click": 5237,
    "box": [
     42,
     794,
@@ -1533,7 +1533,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6095,
+   "t_click": 5956,
    "box": [
     42,
     785,
@@ -1554,7 +1554,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6823,
+   "t_click": 6681,
    "box": [
     42,
     750,
@@ -1575,7 +1575,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 7876,
+   "t_click": 7772,
    "box": [
     42,
     377,
@@ -1596,7 +1596,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 8632,
+   "t_click": 8506,
    "box": [
     42,
     778,
@@ -1617,7 +1617,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 9699,
+   "t_click": 9562,
    "box": [
     42,
     377,
@@ -1638,7 +1638,7 @@
    "to": 11,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 10400,
+   "t_click": 10264,
    "box": [
     42,
     788,
@@ -1659,7 +1659,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 11522,
+   "t_click": 11385,
    "box": [
     42,
     509,
@@ -1680,10 +1680,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 12075,
+   "t_click": 11939,
    "box": [
     93,
-    489,
+    523,
     215,
     52
    ],
@@ -1701,7 +1701,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 12983,
+   "t_click": 12846,
    "box": [
     42,
     469,
@@ -1722,7 +1722,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 13535,
+   "t_click": 13398,
    "box": [
     42,
     745,
@@ -1743,7 +1743,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 14443,
+   "t_click": 14305,
    "box": [
     42,
     469,
@@ -1764,7 +1764,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14995,
+   "t_click": 14856,
    "box": [
     42,
     794,
@@ -1785,7 +1785,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 15902,
+   "t_click": 15763,
    "box": [
     42,
     469,
@@ -1806,7 +1806,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16455,
+   "t_click": 16315,
    "box": [
     42,
     750,
@@ -1827,7 +1827,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 17361,
+   "t_click": 17221,
    "box": [
     42,
     469,
@@ -1848,7 +1848,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17913,
+   "t_click": 17773,
    "box": [
     42,
     750,
@@ -1869,7 +1869,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 18819,
+   "t_click": 18679,
    "box": [
     42,
     470,
@@ -1890,7 +1890,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19371,
+   "t_click": 19232,
    "box": [
     42,
     788,
@@ -1911,7 +1911,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 20279,
+   "t_click": 20139,
    "box": [
     42,
     509,
@@ -1932,10 +1932,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20832,
+   "t_click": 20692,
    "box": [
     93,
-    489,
+    523,
     215,
     52
    ],
@@ -1953,7 +1953,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 21738,
+   "t_click": 21599,
    "box": [
     42,
     570,
@@ -1974,7 +1974,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22291,
+   "t_click": 22151,
    "box": [
     42,
     745,
@@ -1995,7 +1995,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 23198,
+   "t_click": 23058,
    "box": [
     42,
     569,
@@ -2016,7 +2016,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23752,
+   "t_click": 23609,
    "box": [
     42,
     766,
@@ -2037,7 +2037,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 24659,
+   "t_click": 24515,
    "box": [
     42,
     570,
@@ -2058,7 +2058,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25211,
+   "t_click": 25067,
    "box": [
     42,
     750,
@@ -2079,7 +2079,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 26118,
+   "t_click": 25974,
    "box": [
     42,
     570,
@@ -2100,7 +2100,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26672,
+   "t_click": 26526,
    "box": [
     42,
     750,
@@ -2121,7 +2121,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 27578,
+   "t_click": 27432,
    "box": [
     42,
     570,
@@ -2142,7 +2142,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 28485,
+   "t_click": 28339,
    "box": [
     42,
     582,
@@ -2163,7 +2163,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 29391,
+   "t_click": 29256,
    "box": [
     42,
     509,
@@ -2184,10 +2184,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29945,
+   "t_click": 29810,
    "box": [
     93,
-    489,
+    523,
     215,
     52
    ],
@@ -2205,7 +2205,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 30855,
+   "t_click": 30717,
    "box": [
     42,
     377,
@@ -2226,7 +2226,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31409,
+   "t_click": 31270,
    "box": [
     42,
     773,
@@ -2247,7 +2247,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 32318,
+   "t_click": 32176,
    "box": [
     42,
     377,
@@ -2268,7 +2268,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 32872,
+   "t_click": 32729,
    "box": [
     42,
     794,
@@ -2289,7 +2289,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33426,
+   "t_click": 33282,
    "box": [
     42,
     785,
@@ -2310,7 +2310,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33977,
+   "t_click": 33834,
    "box": [
     42,
     750,
@@ -2331,7 +2331,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 34884,
+   "t_click": 34740,
    "box": [
     42,
     377,
@@ -2352,7 +2352,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35436,
+   "t_click": 35292,
    "box": [
     42,
     778,
@@ -2373,7 +2373,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 36342,
+   "t_click": 36198,
    "box": [
     42,
     377,
@@ -2394,7 +2394,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36895,
+   "t_click": 36750,
    "box": [
     42,
     788,
@@ -2415,7 +2415,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 37802,
+   "t_click": 37657,
    "box": [
     42,
     509,
@@ -2436,10 +2436,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38355,
+   "t_click": 38212,
    "box": [
     93,
-    489,
+    523,
     215,
     52
    ],
@@ -2457,7 +2457,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 39262,
+   "t_click": 39118,
    "box": [
     42,
     469,
@@ -2478,7 +2478,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39814,
+   "t_click": 39669,
    "box": [
     42,
     745,
@@ -2499,7 +2499,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 40721,
+   "t_click": 40575,
    "box": [
     42,
     469,
@@ -2520,7 +2520,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41274,
+   "t_click": 41128,
    "box": [
     42,
     794,
@@ -2541,7 +2541,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 42181,
+   "t_click": 42034,
    "box": [
     42,
     469,
@@ -2562,7 +2562,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42734,
+   "t_click": 42586,
    "box": [
     42,
     750,
@@ -2583,7 +2583,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 43641,
+   "t_click": 43491,
    "box": [
     42,
     469,
@@ -2604,7 +2604,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44193,
+   "t_click": 44043,
    "box": [
     42,
     750,
@@ -2625,7 +2625,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 45105,
+   "t_click": 44949,
    "box": [
     42,
     470,
@@ -2646,7 +2646,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45658,
+   "t_click": 45501,
    "box": [
     42,
     788,
@@ -2667,7 +2667,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 46564,
+   "t_click": 46407,
    "box": [
     42,
     509,
@@ -2688,10 +2688,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47117,
+   "t_click": 46961,
    "box": [
     93,
-    489,
+    523,
     215,
     52
    ],
@@ -2709,7 +2709,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 48023,
+   "t_click": 47867,
    "box": [
     42,
     570,
@@ -2730,7 +2730,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48576,
+   "t_click": 48420,
    "box": [
     42,
     745,
@@ -2751,7 +2751,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 49482,
+   "t_click": 49326,
    "box": [
     42,
     569,
@@ -2772,7 +2772,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50037,
+   "t_click": 49878,
    "box": [
     42,
     766,
@@ -2793,7 +2793,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 50943,
+   "t_click": 50783,
    "box": [
     42,
     570,
@@ -2814,7 +2814,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51495,
+   "t_click": 51335,
    "box": [
     42,
     750,
@@ -2835,7 +2835,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 52402,
+   "t_click": 52241,
    "box": [
     42,
     570,
@@ -2856,7 +2856,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52955,
+   "t_click": 52793,
    "box": [
     42,
     750,
@@ -2877,7 +2877,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 53861,
+   "t_click": 53699,
    "box": [
     42,
     570,
@@ -2898,7 +2898,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 54767,
+   "t_click": 54605,
    "box": [
     42,
     582,
@@ -2919,7 +2919,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 55674,
+   "t_click": 55511,
    "box": [
     42,
     509,
@@ -2940,10 +2940,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56227,
+   "t_click": 56065,
    "box": [
     93,
-    489,
+    523,
     215,
     52
    ],
@@ -2961,7 +2961,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 57132,
+   "t_click": 56972,
    "box": [
     42,
     377,
@@ -2982,7 +2982,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57684,
+   "t_click": 57524,
    "box": [
     42,
     773,
@@ -3003,7 +3003,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 58590,
+   "t_click": 58430,
    "box": [
     42,
     377,
@@ -3024,7 +3024,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59142,
+   "t_click": 58982,
    "box": [
     42,
     794,
@@ -3045,7 +3045,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59694,
+   "t_click": 59534,
    "box": [
     42,
     785,
@@ -3066,7 +3066,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60246,
+   "t_click": 60087,
    "box": [
     42,
     750,
@@ -3087,7 +3087,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 61152,
+   "t_click": 60993,
    "box": [
     42,
     377,
@@ -3108,7 +3108,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61703,
+   "t_click": 61544,
    "box": [
     42,
     778,
@@ -3129,7 +3129,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 62609,
+   "t_click": 62450,
    "box": [
     42,
     377,
@@ -3150,7 +3150,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63162,
+   "t_click": 63002,
    "box": [
     42,
     788,
@@ -3171,7 +3171,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 64069,
+   "t_click": 63907,
    "box": [
     42,
     509,
@@ -3192,10 +3192,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64622,
+   "t_click": 64461,
    "box": [
     93,
-    489,
+    523,
     215,
     52
    ],
@@ -3213,7 +3213,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 65528,
+   "t_click": 65368,
    "box": [
     42,
     469,
@@ -3234,7 +3234,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66079,
+   "t_click": 65919,
    "box": [
     42,
     745,
@@ -3255,7 +3255,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 66986,
+   "t_click": 66826,
    "box": [
     42,
     469,
@@ -3276,7 +3276,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67538,
+   "t_click": 67379,
    "box": [
     42,
     794,
@@ -3297,7 +3297,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 68445,
+   "t_click": 68289,
    "box": [
     42,
     469,
@@ -3318,7 +3318,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68998,
+   "t_click": 68842,
    "box": [
     42,
     750,
@@ -3339,7 +3339,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 69905,
+   "t_click": 69748,
    "box": [
     42,
     469,
@@ -3360,7 +3360,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70457,
+   "t_click": 70300,
    "box": [
     42,
     750,
@@ -3381,7 +3381,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 71362,
+   "t_click": 71207,
    "box": [
     42,
     470,
@@ -3402,7 +3402,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71914,
+   "t_click": 71760,
    "box": [
     42,
     788,
@@ -3423,7 +3423,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 72821,
+   "t_click": 72666,
    "box": [
     42,
     509,
@@ -3444,10 +3444,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 73373,
+   "t_click": 73220,
    "box": [
     93,
-    489,
+    523,
     215,
     52
    ],
@@ -3465,7 +3465,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 74280,
+   "t_click": 74127,
    "box": [
     42,
     570,
@@ -3486,7 +3486,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 74832,
+   "t_click": 74679,
    "box": [
     42,
     745,
@@ -3507,7 +3507,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 75739,
+   "t_click": 75586,
    "box": [
     42,
     569,
@@ -3528,7 +3528,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 76291,
+   "t_click": 76138,
    "box": [
     42,
     766,
@@ -3549,7 +3549,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 77197,
+   "t_click": 77044,
    "box": [
     42,
     570,
@@ -3570,7 +3570,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 77749,
+   "t_click": 77596,
    "box": [
     42,
     750,
@@ -3591,7 +3591,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 78655,
+   "t_click": 78503,
    "box": [
     42,
     570,
@@ -3612,7 +3612,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 79207,
+   "t_click": 79055,
    "box": [
     42,
     750,
@@ -3633,7 +3633,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 80113,
+   "t_click": 79960,
    "box": [
     42,
     570,
@@ -3654,7 +3654,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 81019,
+   "t_click": 80866,
    "box": [
     42,
     582,
@@ -3675,7 +3675,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 81927,
+   "t_click": 81780,
    "box": [
     42,
     509,
@@ -3696,10 +3696,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 82479,
+   "t_click": 82334,
    "box": [
     93,
-    489,
+    523,
     215,
     52
    ],
@@ -3717,7 +3717,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 83385,
+   "t_click": 83240,
    "box": [
     42,
     377,
@@ -3738,7 +3738,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 83937,
+   "t_click": 83792,
    "box": [
     42,
     773,
@@ -3759,7 +3759,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 84844,
+   "t_click": 84698,
    "box": [
     42,
     377,
@@ -3780,7 +3780,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 85396,
+   "t_click": 85250,
    "box": [
     42,
     794,
@@ -3801,7 +3801,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 85949,
+   "t_click": 85803,
    "box": [
     42,
     785,
@@ -3822,7 +3822,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 86501,
+   "t_click": 86355,
    "box": [
     42,
     750,
@@ -3843,7 +3843,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 87407,
+   "t_click": 87261,
    "box": [
     42,
     377,
@@ -3864,7 +3864,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 87959,
+   "t_click": 87813,
    "box": [
     42,
     778,
@@ -3885,7 +3885,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 88866,
+   "t_click": 88720,
    "box": [
     42,
     377,
@@ -3906,7 +3906,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 89418,
+   "t_click": 89271,
    "box": [
     42,
     788,
@@ -3927,7 +3927,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 90325,
+   "t_click": 90177,
    "box": [
     42,
     509,
@@ -4120,7 +4120,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1683,
+  "first_gesture_ms": 1587.1000000000058,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

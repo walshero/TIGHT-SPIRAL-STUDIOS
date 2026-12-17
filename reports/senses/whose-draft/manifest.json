@@ -1,17 +1,17 @@
 {
  "build": "whose-draft.html",
- "md5": "a8754b70b1daf8dd7ab1af7af0d67f47",
- "sha256": "30c12a230d1453c39984654f5269cb0abb780532b34df64b6e974c0944575b5c",
+ "md5": "b87549671dc03fc4feb9975e9655908d",
+ "sha256": "725f6310d98fbed52de58a9e26f5bc1b30b4d166c66da80bc2d5df5b7cac9972",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T19:26:33+0000",
+ "crawled": "2026-12-17T15:23:37+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
    "n": 0,
-   "sig": "05d56facd8ee",
+   "sig": "19934c0d47b9",
    "reached_by": "cold load",
    "png": "states/00.png",
    "aria": "states/00.aria.txt",
@@ -64,12 +64,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP TWO The Evidence",
@@ -82,12 +82,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP THREE The Draft",
@@ -100,7 +100,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -118,7 +118,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -136,7 +136,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1093,
+     "y": 1364,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -154,7 +154,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1175,
+     "y": 1446,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -172,7 +172,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1257,
+     "y": 1528,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -190,7 +190,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 254,
-     "y": 1439,
+     "y": 1710,
      "w": 124,
      "h": 44,
      "hw": 124,
@@ -208,7 +208,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 1595,
+     "y": 1866,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -226,7 +226,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1595,
+     "y": 1866,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -234,7 +234,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 1 \u00b7 GETTING THE IDEAS\n\nThe Ideas\n\nThe assignment's real target is SLO #2 \u2014 \"generate ideas for original texts.\" That's the muscle. How do you start?\n\nBrainstorm your own list first, then ask AI to poke holes in it.\nGive AI your rough seed and have it expand it into options.\nAsk AI for a thesis and three points, and run with those.\nMake the call\nNext step \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 1 \u00b7 GETTING THE IDEAS\n\nThe Ideas\n\nThe assignment's real target is SLO #2 \u2014 \"generate ideas for original texts.\" That's the muscle. How do you start?\n\nBrainstorm your own list first, then ask AI to poke holes in it.\nGive AI your rough seed and have it expand it into options.\nAsk AI for a thesis and three points, and run with those.\nMake the call\nNext step \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Ideas"
@@ -242,7 +242,7 @@
   },
   {
    "n": 1,
-   "sig": "66719b81bdd8",
+   "sig": "dfdbd6d9cfc8",
    "reached_by": "step 1: STEP TWO The Evidence",
    "png": "states/01.png",
    "aria": "states/01.aria.txt",
@@ -295,12 +295,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP TWO The Evidence",
@@ -313,12 +313,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP THREE The Draft",
@@ -331,7 +331,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -349,7 +349,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -367,7 +367,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1093,
+     "y": 1364,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -385,7 +385,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1175,
+     "y": 1446,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -403,7 +403,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1257,
+     "y": 1528,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -421,7 +421,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1439,
+     "y": 1710,
      "w": 90,
      "h": 44,
      "hw": 90,
@@ -439,7 +439,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 254,
-     "y": 1439,
+     "y": 1710,
      "w": 124,
      "h": 44,
      "hw": 124,
@@ -457,7 +457,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 1595,
+     "y": 1866,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -475,7 +475,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1595,
+     "y": 1866,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -483,7 +483,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 2 \u00b7 FINDING THE EVIDENCE\n\nThe Evidence\n\nYou need credible sources. This is where AI is most quietly dangerous \u2014 because it will make things up that look real.\n\nSearch the library databases and read the sources yourself.\nAsk AI for search terms and where to look, then find and verify the real sources.\nAsk AI to give you quotes and citations to drop in.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 2 \u00b7 FINDING THE EVIDENCE\n\nThe Evidence\n\nYou need credible sources. This is where AI is most quietly dangerous \u2014 because it will make things up that look real.\n\nSearch the library databases and read the sources yourself.\nAsk AI for search terms and where to look, then find and verify the real sources.\nAsk AI to give you quotes and citations to drop in.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Evidence"
@@ -491,7 +491,7 @@
   },
   {
    "n": 2,
-   "sig": "cd29d53528c9",
+   "sig": "81a01d48d8f3",
    "reached_by": "step 2: STEP THREE The Draft",
    "png": "states/02.png",
    "aria": "states/02.aria.txt",
@@ -544,12 +544,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP TWO The Evidence",
@@ -562,12 +562,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP THREE The Draft",
@@ -580,7 +580,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -598,7 +598,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -616,7 +616,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1070,
+     "y": 1341,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -634,7 +634,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1152,
+     "y": 1423,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -652,7 +652,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1234,
+     "y": 1505,
      "w": 356,
      "h": 50,
      "hw": 356,
@@ -670,7 +670,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1393,
+     "y": 1664,
      "w": 90,
      "h": 44,
      "hw": 90,
@@ -688,7 +688,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 254,
-     "y": 1393,
+     "y": 1664,
      "w": 124,
      "h": 44,
      "hw": 124,
@@ -706,7 +706,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 1549,
+     "y": 1820,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -724,7 +724,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1549,
+     "y": 1820,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -732,7 +732,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 3 \u00b7 WRITING THE PARAGRAPH\n\nThe Draft\n\nTime to put words down. This is where your voice lives \u2014 and where the clearest tell hides.\n\nDraft the paragraph yourself, then ask AI to critique it.\nAsk AI for an outline, then write the prose in your own words.\nAsk AI to write the paragraph, then submit it.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 3 \u00b7 WRITING THE PARAGRAPH\n\nThe Draft\n\nTime to put words down. This is where your voice lives \u2014 and where the clearest tell hides.\n\nDraft the paragraph yourself, then ask AI to critique it.\nAsk AI for an outline, then write the prose in your own words.\nAsk AI to write the paragraph, then submit it.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Draft"
@@ -740,7 +740,7 @@
   },
   {
    "n": 3,
-   "sig": "e3f46a87aa70",
+   "sig": "f1aaddab0431",
    "reached_by": "step 3: STEP FOUR The Polish",
    "png": "states/03.png",
    "aria": "states/03.aria.txt",
@@ -793,12 +793,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP TWO The Evidence",
@@ -811,12 +811,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP THREE The Draft",
@@ -829,7 +829,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -847,7 +847,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -865,7 +865,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1070,
+     "y": 1341,
      "w": 356,
      "h": 50,
      "hw": 356,
@@ -883,7 +883,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1129,
+     "y": 1400,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -901,7 +901,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1211,
+     "y": 1482,
      "w": 356,
      "h": 50,
      "hw": 356,
@@ -919,7 +919,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1371,
+     "y": 1642,
      "w": 90,
      "h": 44,
      "hw": 90,
@@ -937,7 +937,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 137,
-     "y": 1371,
+     "y": 1642,
      "w": 241,
      "h": 44,
      "hw": 241,
@@ -955,7 +955,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 1527,
+     "y": 1798,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -973,7 +973,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1527,
+     "y": 1798,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -981,7 +981,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 4 \u00b7 POLISHING IT\n\nThe Polish\n\nLast pass. Surface help is normal and mostly fine; a full rewrite is a different thing.\n\nRevise and proofread it yourself.\nRun it through Grammarly / an AI checker for surface errors.\nAsk AI to rewrite it to sound \"better.\"\nMake the call\n\u2039 Back\nSee your draft, read back \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 4 \u00b7 POLISHING IT\n\nThe Polish\n\nLast pass. Surface help is normal and mostly fine; a full rewrite is a different thing.\n\nRevise and proofread it yourself.\nRun it through Grammarly / an AI checker for surface errors.\nAsk AI to rewrite it to sound \"better.\"\nMake the call\n\u2039 Back\nSee your draft, read back \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Polish"
@@ -1248,7 +1248,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 4 \u00b7 POLISHING IT\n\nThe Polish\n\nLast pass. Surface help is normal and mostly fine; a full rewrite is a different thing.\n\nRevise and proofread it yourself.\nRun it through Grammarly / an AI checker for surface errors.\nAsk AI to rewrite it to sound \"better.\"\nMake the call\n\u2039 Back\nSee your draft, read back \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 4 \u00b7 POLISHING IT\n\nThe Polish\n\nLast pass. Surface help is normal and mostly fine; a full rewrite is a different thing.\n\nRevise and proofread it yourself.\nRun it through Grammarly / an AI checker for surface errors.\nAsk AI to rewrite it to sound \"better.\"\nMake the call\n\u2039 Back\nSee your draft, read back \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Polish"
@@ -1515,7 +1515,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 4 \u00b7 POLISHING IT\n\nThe Polish\n\nLast pass. Surface help is normal and mostly fine; a full rewrite is a different thing.\n\nRevise and proofread it yourself.\nRun it through Grammarly / an AI checker for surface errors.\nAsk AI to rewrite it to sound \"better.\"\nMake the call\n\u2039 Back\nSee your draft, read back \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 4 \u00b7 POLISHING IT\n\nThe Polish\n\nLast pass. Surface help is normal and mostly fine; a full rewrite is a different thing.\n\nRevise and proofread it yourself.\nRun it through Grammarly / an AI checker for surface errors.\nAsk AI to rewrite it to sound \"better.\"\nMake the call\n\u2039 Back\nSee your draft, read back \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Polish"
@@ -1782,7 +1782,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 4 \u00b7 POLISHING IT\n\nThe Polish\n\nLast pass. Surface help is normal and mostly fine; a full rewrite is a different thing.\n\nRevise and proofread it yourself.\nRun it through Grammarly / an AI checker for surface errors.\nAsk AI to rewrite it to sound \"better.\"\nMake the call\n\nWHAT STAYED YOURS\n\nkept most\n\nTHE TELL\n\nminor\n\nWHAT THAT TRADE DOES\n\nGrammar and spelling tools are near-universal (about 42% of your classmates use them) and generally fine \u2014 they fix the surface without changing your ideas. Low risk; a one-line disclosure is plenty.\n\nTrains \u2014 appropriate, honest use of AI \u00b7 protecting your own agency and voice.\n\n\u2039 Back\nSee your draft, read back \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 4 \u00b7 POLISHING IT\n\nThe Polish\n\nLast pass. Surface help is normal and mostly fine; a full rewrite is a different thing.\n\nRevise and proofread it yourself.\nRun it through Grammarly / an AI checker for surface errors.\nAsk AI to rewrite it to sound \"better.\"\nMake the call\n\nWHAT STAYED YOURS\n\nkept most\n\nTHE TELL\n\nminor\n\nWHAT THAT TRADE DOES\n\nGrammar and spelling tools are near-universal (about 42% of your classmates use them) and generally fine \u2014 they fix the surface without changing your ideas. Low risk; a one-line disclosure is plenty.\n\nTrains \u2014 appropriate, honest use of AI \u00b7 protecting your own agency and voice.\n\n\u2039 Back\nSee your draft, read back \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Polish"
@@ -2049,7 +2049,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 3 \u00b7 WRITING THE PARAGRAPH\n\nThe Draft\n\nTime to put words down. This is where your voice lives \u2014 and where the clearest tell hides.\n\nDraft the paragraph yourself, then ask AI to critique it.\nAsk AI for an outline, then write the prose in your own words.\nAsk AI to write the paragraph, then submit it.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 3 \u00b7 WRITING THE PARAGRAPH\n\nThe Draft\n\nTime to put words down. This is where your voice lives \u2014 and where the clearest tell hides.\n\nDraft the paragraph yourself, then ask AI to critique it.\nAsk AI for an outline, then write the prose in your own words.\nAsk AI to write the paragraph, then submit it.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Draft"
@@ -2316,7 +2316,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 3 \u00b7 WRITING THE PARAGRAPH\n\nThe Draft\n\nTime to put words down. This is where your voice lives \u2014 and where the clearest tell hides.\n\nDraft the paragraph yourself, then ask AI to critique it.\nAsk AI for an outline, then write the prose in your own words.\nAsk AI to write the paragraph, then submit it.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 3 \u00b7 WRITING THE PARAGRAPH\n\nThe Draft\n\nTime to put words down. This is where your voice lives \u2014 and where the clearest tell hides.\n\nDraft the paragraph yourself, then ask AI to critique it.\nAsk AI for an outline, then write the prose in your own words.\nAsk AI to write the paragraph, then submit it.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Draft"
@@ -2583,7 +2583,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 3 \u00b7 WRITING THE PARAGRAPH\n\nThe Draft\n\nTime to put words down. This is where your voice lives \u2014 and where the clearest tell hides.\n\nDraft the paragraph yourself, then ask AI to critique it.\nAsk AI for an outline, then write the prose in your own words.\nAsk AI to write the paragraph, then submit it.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 3 \u00b7 WRITING THE PARAGRAPH\n\nThe Draft\n\nTime to put words down. This is where your voice lives \u2014 and where the clearest tell hides.\n\nDraft the paragraph yourself, then ask AI to critique it.\nAsk AI for an outline, then write the prose in your own words.\nAsk AI to write the paragraph, then submit it.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Draft"
@@ -2591,7 +2591,7 @@
   },
   {
    "n": 10,
-   "sig": "7d625d91f8a3",
+   "sig": "2555718adaf2",
    "reached_by": "step 11: Next step \u203a",
    "png": "states/10.png",
    "aria": "states/10.aria.txt",
@@ -2644,12 +2644,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP TWO The Evidence",
@@ -2662,12 +2662,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP THREE The Draft",
@@ -2680,7 +2680,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -2698,7 +2698,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -2716,7 +2716,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1070,
+     "y": 1341,
      "w": 356,
      "h": 50,
      "hw": 356,
@@ -2734,7 +2734,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1129,
+     "y": 1400,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -2752,7 +2752,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1211,
+     "y": 1482,
      "w": 356,
      "h": 50,
      "hw": 356,
@@ -2770,7 +2770,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1276,
+     "y": 1547,
      "w": 140,
      "h": 44,
      "hw": 140,
@@ -2788,7 +2788,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1833,
+     "y": 2104,
      "w": 90,
      "h": 44,
      "hw": 90,
@@ -2806,7 +2806,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 137,
-     "y": 1833,
+     "y": 2104,
      "w": 241,
      "h": 44,
      "hw": 241,
@@ -2824,7 +2824,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 1989,
+     "y": 2260,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -2842,7 +2842,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1989,
+     "y": 2260,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -2850,7 +2850,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 4 \u00b7 POLISHING IT\n\nThe Polish\n\nLast pass. Surface help is normal and mostly fine; a full rewrite is a different thing.\n\nRevise and proofread it yourself.\nRun it through Grammarly / an AI checker for surface errors.\nAsk AI to rewrite it to sound \"better.\"\nMake the call\n\nWHAT STAYED YOURS\n\nkept most\n\nTHE TELL\n\nminor\n\nWHAT THAT TRADE DOES\n\nGrammar and spelling tools are near-universal (about 42% of your classmates use them) and generally fine \u2014 they fix the surface without changing your ideas. Low risk; a one-line disclosure is plenty.\n\nTrains \u2014 appropriate, honest use of AI \u00b7 protecting your own agency and voice.\n\n\u2039 Back\nSee your draft, read back \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 4 \u00b7 POLISHING IT\n\nThe Polish\n\nLast pass. Surface help is normal and mostly fine; a full rewrite is a different thing.\n\nRevise and proofread it yourself.\nRun it through Grammarly / an AI checker for surface errors.\nAsk AI to rewrite it to sound \"better.\"\nMake the call\n\nWHAT STAYED YOURS\n\nkept most\n\nTHE TELL\n\nminor\n\nWHAT THAT TRADE DOES\n\nGrammar and spelling tools are near-universal (about 42% of your classmates use them) and generally fine \u2014 they fix the surface without changing your ideas. Low risk; a one-line disclosure is plenty.\n\nTrains \u2014 appropriate, honest use of AI \u00b7 protecting your own agency and voice.\n\n\u2039 Back\nSee your draft, read back \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Polish"
@@ -2858,7 +2858,7 @@
   },
   {
    "n": 11,
-   "sig": "c39e6be5438e",
+   "sig": "65d5f7e6e817",
    "reached_by": "step 12: See your draft, read back \u203a",
    "png": "states/11.png",
    "aria": "states/11.aria.txt",
@@ -2911,12 +2911,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP TWO The Evidence",
@@ -2929,12 +2929,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP THREE The Draft",
@@ -2947,7 +2947,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -2965,7 +2965,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -2983,7 +2983,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 42,
-     "y": 1715,
+     "y": 1986,
      "w": 94,
      "h": 44,
      "hw": 94,
@@ -3001,7 +3001,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 2624,
+     "y": 2895,
      "w": 104,
      "h": 16,
      "hw": 104,
@@ -3019,7 +3019,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 146,
-     "y": 2624,
+     "y": 2895,
      "w": 52,
      "h": 16,
      "hw": 52,
@@ -3037,7 +3037,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 219,
-     "y": 2624,
+     "y": 2895,
      "w": 84,
      "h": 16,
      "hw": 84,
@@ -3055,7 +3055,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2791,
+     "y": 3062,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -3073,7 +3073,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2791,
+     "y": 3062,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -3081,7 +3081,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nYOUR DRAFT, YOUR CALL\n\nWhat you kept, and what you'd owe a reader.\n\nThere's no score and no winner here \u2014 the point is to see the trade you made at each step, and to be able to say it out loud. Here's your essay, read back.\n\nWHAT STAYED YOURS\n\n2 / 12\n\nA lot of the thinking got outsourced \u2014 you saved time and gave learning away. Worth a look before you rely on it.\n\nTHE TELL / WHAT TO DISCLOSE\n\n4 / 12\n\nEnough that being upfront protects you. Say what you used, plainly.\n\nA DISCLOSURE STATEMENT YOU CAN ADAPT\n\nOn this assignment I submitted AI-written paragraphs; and used a grammar/spell checker. I did the rest of the thinking, drafting, and revising myself, and I verified any sources against the originals.\n\nCopy it\nTHE LINE, IN ONE SENTENCE\n\nAI that extends your thinking is a tool; AI that replaces it is a trade \u2014 you get time back and give learning away. Neither is automatically \"cheating.\" What makes it honest is (1) doing the thinking the assignment is actually trying to build in you, and (2) being able to say plainly what you used and how.\n\nYour instructors are still working out their rules \u2014 the reports show most syllabi and assignments haven't said. Until they do, disclosing protects you from the exact fear students keep naming: being misread as dishonest when you weren't.\n\nWhere this comes from. The choices and \"tells\" are grounded in MassBay's own English department assessment reports (AY24-25 / 2025): students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing tools) while most report it wasn't addressed in class, syllabus, or assignment; and in the department's academic-integrity indicators \u2014 fabricate",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nYOUR DRAFT, YOUR CALL\n\nWhat you kept, and what you'd owe a reader.\n\nThere's no score and no winner here \u2014 the point is to see the trade you made at each step, and to be able to say it out loud. Here's your essay, read back.\n\nWHAT STAYED YOURS\n\n2 / 12\n\nA lot of the thinking got outsourced \u2014 you saved time and gave learning away. Worth a look before you rely on it.\n\nTHE TELL / WHAT TO DISCLOSE\n\n4 / 12\n\nEnough that being upfront protects you. Say what you used, plainly.\n\nA DISCLOSURE STATEMENT YOU CAN ADAPT\n\nOn this assignment I submitted AI-written paragraphs; and used a grammar/spell checker. I did the rest of the thinking, drafting, and revising myself, and I verified any sources against the originals.\n\nCopy it\nTHE LINE, IN ONE SENTENCE\n\nAI that extends your thinking is a tool; AI that replaces it is a trade \u2014 you get time back and give learning away. Neither is automatically \"cheating.\" What makes it honest is (1) doing the thinking the assignment is actually trying to build in you, and (2) being able to say plainly what you used and how.\n\nYour instructors are still working out their rules \u2014 the reports show most syllabi and assignments haven't said. Until they do, disclosing protects you from the exact fear students keep naming: being misread as dishonest when you weren't.\n\nWhere this comes from. The choices and \"tells\" are grounded in MassBay's own English department assessment reports (AY24-25 / 2025): students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing tools) while most report it wasn't addressed in class, syllabus, or assignment; and in the department's academic-integrity indicators \u2014 fabricate",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "What you kept, and what you'd owe a reader.",
@@ -3313,7 +3313,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nYOUR DRAFT, YOUR CALL\n\nWhat you kept, and what you'd owe a reader.\n\nThere's no score and no winner here \u2014 the point is to see the trade you made at each step, and to be able to say it out loud. Here's your essay, read back.\n\nWHAT STAYED YOURS\n\n2 / 12\n\nA lot of the thinking got outsourced \u2014 you saved time and gave learning away. Worth a look before you rely on it.\n\nTHE TELL / WHAT TO DISCLOSE\n\n4 / 12\n\nEnough that being upfront protects you. Say what you used, plainly.\n\nA DISCLOSURE STATEMENT YOU CAN ADAPT\n\nOn this assignment I submitted AI-written paragraphs; and used a grammar/spell checker. I did the rest of the thinking, drafting, and revising myself, and I verified any sources against the originals.\n\nCopy it\nCopied.\nTHE LINE, IN ONE SENTENCE\n\nAI that extends your thinking is a tool; AI that replaces it is a trade \u2014 you get time back and give learning away. Neither is automatically \"cheating.\" What makes it honest is (1) doing the thinking the assignment is actually trying to build in you, and (2) being able to say plainly what you used and how.\n\nYour instructors are still working out their rules \u2014 the reports show most syllabi and assignments haven't said. Until they do, disclosing protects you from the exact fear students keep naming: being misread as dishonest when you weren't.\n\nWhere this comes from. The choices and \"tells\" are grounded in MassBay's own English department assessment reports (AY24-25 / 2025): students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing tools) while most report it wasn't addressed in class, syllabus, or assignment; and in the department's academic-integrity indicators \u2014 f",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nYOUR DRAFT, YOUR CALL\n\nWhat you kept, and what you'd owe a reader.\n\nThere's no score and no winner here \u2014 the point is to see the trade you made at each step, and to be able to say it out loud. Here's your essay, read back.\n\nWHAT STAYED YOURS\n\n2 / 12\n\nA lot of the thinking got outsourced \u2014 you saved time and gave learning away. Worth a look before you rely on it.\n\nTHE TELL / WHAT TO DISCLOSE\n\n4 / 12\n\nEnough that being upfront protects you. Say what you used, plainly.\n\nA DISCLOSURE STATEMENT YOU CAN ADAPT\n\nOn this assignment I submitted AI-written paragraphs; and used a grammar/spell checker. I did the rest of the thinking, drafting, and revising myself, and I verified any sources against the originals.\n\nCopy it\nCopied.\nTHE LINE, IN ONE SENTENCE\n\nAI that extends your thinking is a tool; AI that replaces it is a trade \u2014 you get time back and give learning away. Neither is automatically \"cheating.\" What makes it honest is (1) doing the thinking the assignment is actually trying to build in you, and (2) being able to say plainly what you used and how.\n\nYour instructors are still working out their rules \u2014 the reports show most syllabi and assignments haven't said. Until they do, disclosing protects you from the exact fear students keep naming: being misread as dishonest when you weren't.\n\nWhere this comes from. The choices and \"tells\" are grounded in MassBay's own English department assessment reports (AY24-25 / 2025): students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing tools) while most report it wasn't addressed in class, syllabus, or assignment; and in the department's academic-integrity indicators \u2014 f",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "What you kept, and what you'd owe a reader.",
@@ -3581,7 +3581,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 2 \u00b7 FINDING THE EVIDENCE\n\nThe Evidence\n\nYou need credible sources. This is where AI is most quietly dangerous \u2014 because it will make things up that look real.\n\nSearch the library databases and read the sources yourself.\nAsk AI for search terms and where to look, then find and verify the real sources.\nAsk AI to give you quotes and citations to drop in.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 2 \u00b7 FINDING THE EVIDENCE\n\nThe Evidence\n\nYou need credible sources. This is where AI is most quietly dangerous \u2014 because it will make things up that look real.\n\nSearch the library databases and read the sources yourself.\nAsk AI for search terms and where to look, then find and verify the real sources.\nAsk AI to give you quotes and citations to drop in.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Evidence"
@@ -3848,7 +3848,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 2 \u00b7 FINDING THE EVIDENCE\n\nThe Evidence\n\nYou need credible sources. This is where AI is most quietly dangerous \u2014 because it will make things up that look real.\n\nSearch the library databases and read the sources yourself.\nAsk AI for search terms and where to look, then find and verify the real sources.\nAsk AI to give you quotes and citations to drop in.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 2 \u00b7 FINDING THE EVIDENCE\n\nThe Evidence\n\nYou need credible sources. This is where AI is most quietly dangerous \u2014 because it will make things up that look real.\n\nSearch the library databases and read the sources yourself.\nAsk AI for search terms and where to look, then find and verify the real sources.\nAsk AI to give you quotes and citations to drop in.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Evidence"
@@ -4115,7 +4115,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 2 \u00b7 FINDING THE EVIDENCE\n\nThe Evidence\n\nYou need credible sources. This is where AI is most quietly dangerous \u2014 because it will make things up that look real.\n\nSearch the library databases and read the sources yourself.\nAsk AI for search terms and where to look, then find and verify the real sources.\nAsk AI to give you quotes and citations to drop in.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 2 \u00b7 FINDING THE EVIDENCE\n\nThe Evidence\n\nYou need credible sources. This is where AI is most quietly dangerous \u2014 because it will make things up that look real.\n\nSearch the library databases and read the sources yourself.\nAsk AI for search terms and where to look, then find and verify the real sources.\nAsk AI to give you quotes and citations to drop in.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Evidence"
@@ -4123,7 +4123,7 @@
   },
   {
    "n": 16,
-   "sig": "a407a915062e",
+   "sig": "050b47895dce",
    "reached_by": "step 19: STEP THREE The Draft",
    "png": "states/16.png",
    "aria": "states/16.aria.txt",
@@ -4176,12 +4176,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP TWO The Evidence",
@@ -4194,12 +4194,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP THREE The Draft",
@@ -4212,7 +4212,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -4230,7 +4230,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -4248,7 +4248,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1070,
+     "y": 1341,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -4266,7 +4266,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1152,
+     "y": 1423,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -4284,7 +4284,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1234,
+     "y": 1505,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -4302,7 +4302,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1321,
+     "y": 1592,
      "w": 140,
      "h": 44,
      "hw": 140,
@@ -4320,7 +4320,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1416,
+     "y": 1687,
      "w": 90,
      "h": 44,
      "hw": 90,
@@ -4338,7 +4338,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 254,
-     "y": 1416,
+     "y": 1687,
      "w": 124,
      "h": 44,
      "hw": 124,
@@ -4356,7 +4356,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 1572,
+     "y": 1843,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -4374,7 +4374,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1572,
+     "y": 1843,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -4382,7 +4382,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 3 \u00b7 WRITING THE PARAGRAPH\n\nThe Draft\n\nTime to put words down. This is where your voice lives \u2014 and where the clearest tell hides.\n\nDraft the paragraph yourself, then ask AI to critique it.\nAsk AI for an outline, then write the prose in your own words.\nAsk AI to write the paragraph, then submit it.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 3 \u00b7 WRITING THE PARAGRAPH\n\nThe Draft\n\nTime to put words down. This is where your voice lives \u2014 and where the clearest tell hides.\n\nDraft the paragraph yourself, then ask AI to critique it.\nAsk AI for an outline, then write the prose in your own words.\nAsk AI to write the paragraph, then submit it.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Draft"
@@ -4390,7 +4390,7 @@
   },
   {
    "n": 17,
-   "sig": "630ce27597a4",
+   "sig": "3ef24a6e7cfb",
    "reached_by": "step 25: STEP TWO The Evidence",
    "png": "states/17.png",
    "aria": "states/17.aria.txt",
@@ -4443,12 +4443,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP TWO The Evidence",
@@ -4461,12 +4461,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 793,
+     "y": 1064,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "STEP THREE The Draft",
@@ -4479,7 +4479,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -4497,7 +4497,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 859,
+     "y": 1130,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -4515,7 +4515,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1093,
+     "y": 1364,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -4533,7 +4533,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1175,
+     "y": 1446,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -4551,7 +4551,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1257,
+     "y": 1528,
      "w": 356,
      "h": 73,
      "hw": 356,
@@ -4569,7 +4569,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1344,
+     "y": 1615,
      "w": 140,
      "h": 44,
      "hw": 140,
@@ -4587,7 +4587,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1439,
+     "y": 1710,
      "w": 90,
      "h": 44,
      "hw": 90,
@@ -4605,7 +4605,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 254,
-     "y": 1439,
+     "y": 1710,
      "w": 124,
      "h": 44,
      "hw": 124,
@@ -4623,7 +4623,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 1595,
+     "y": 1866,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -4641,7 +4641,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1595,
+     "y": 1866,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -4649,7 +4649,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 2 \u00b7 FINDING THE EVIDENCE\n\nThe Evidence\n\nYou need credible sources. This is where AI is most quietly dangerous \u2014 because it will make things up that look real.\n\nSearch the library databases and read the sources yourself.\nAsk AI for search terms and where to look, then find and verify the real sources.\nAsk AI to give you quotes and citations to drop in.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 & 3 \u00b7 USING AI HONESTLY\n\nWhose draft is it \u2014 where AI extends your thinking, and where it replaces it.\n\nYou've got an essay to write and an AI in your pocket. This isn't about whether you're allowed to use it \u2014 it's about what you keep and what you give away at each step. Two things move as you choose: what stays yours (your thinking, your voice) and the tell a reader or a rubric would catch.\n\nNo account, no judgment, nothing recorded. At the end you'll walk away with a plain-English disclosure statement you can actually use \u2014 the thing students keep saying they want.\n\nWALK THE ESSAY \u00b7 CHOOSE AT EACH STEP \u00b7 KEEP WHAT'S YOURS \u00b7 SAY HOW YOU USED IT\n\nSTEP ONE\nThe Ideas\nSTEP TWO\nThe Evidence\nSTEP THREE\nThe Draft\nSTEP FOUR\nThe Polish\n\nSTEP 2 \u00b7 FINDING THE EVIDENCE\n\nThe Evidence\n\nYou need credible sources. This is where AI is most quietly dangerous \u2014 because it will make things up that look real.\n\nSearch the library databases and read the sources yourself.\nAsk AI for search terms and where to look, then find and verify the real sources.\nAsk AI to give you quotes and citations to drop in.\nMake the call\n\u2039 Back\nNext step \u203a\nBack\nHome",
    "headings": [
     "Whose draft is it \u2014 where AI extends your thinking, and where it replaces it.",
     "The Evidence"
@@ -4663,11 +4663,11 @@
    "from": 0,
    "to": 0,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 1480,
+   "needs_scroll": true,
+   "t_click": 1817,
    "box": [
     22,
-    793,
+    391,
     174,
     58
    ],
@@ -4684,11 +4684,11 @@
    "from": 0,
    "to": 1,
    "new_state": true,
-   "needs_scroll": false,
-   "t_click": 2040,
+   "needs_scroll": true,
+   "t_click": 2748,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -4706,7 +4706,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 3057,
+   "t_click": 3751,
    "box": [
     22,
     391,
@@ -4727,7 +4727,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 4040,
+   "t_click": 4752,
    "box": [
     204,
     391,
@@ -4748,7 +4748,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 5044,
+   "t_click": 5768,
    "box": [
     22,
     395,
@@ -4769,7 +4769,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5668,
+   "t_click": 6392,
    "box": [
     22,
     454,
@@ -4790,7 +4790,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6285,
+   "t_click": 7008,
    "box": [
     22,
     601,
@@ -4811,7 +4811,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 7281,
+   "t_click": 7988,
    "box": [
     22,
     616,
@@ -4832,7 +4832,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 8196,
+   "t_click": 8901,
    "box": [
     22,
     383,
@@ -4853,7 +4853,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 8823,
+   "t_click": 9527,
    "box": [
     22,
     465,
@@ -4874,7 +4874,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 9452,
+   "t_click": 10142,
    "box": [
     22,
     547,
@@ -4895,7 +4895,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 10068,
+   "t_click": 10757,
    "box": [
     254,
     729,
@@ -4916,7 +4916,7 @@
    "to": 11,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 11060,
+   "t_click": 11750,
    "box": [
     137,
     616,
@@ -4937,7 +4937,7 @@
    "to": 12,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 12062,
+   "t_click": 12748,
    "box": [
     42,
     398,
@@ -4960,7 +4960,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 12699,
+   "t_click": 13388,
    "box": [
     42,
     398,
@@ -4981,7 +4981,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 13612,
+   "t_click": 14298,
    "box": [
     204,
     391,
@@ -5002,7 +5002,7 @@
    "to": 13,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 14526,
+   "t_click": 15211,
    "box": [
     22,
     383,
@@ -5023,7 +5023,7 @@
    "to": 14,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 15154,
+   "t_click": 15844,
    "box": [
     22,
     465,
@@ -5044,7 +5044,7 @@
    "to": 15,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 15767,
+   "t_click": 16461,
    "box": [
     22,
     547,
@@ -5065,7 +5065,7 @@
    "to": 16,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 16387,
+   "t_click": 17077,
    "box": [
     22,
     149,
@@ -5086,7 +5086,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 17391,
+   "t_click": 18081,
    "box": [
     204,
     391,
@@ -5107,7 +5107,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 18306,
+   "t_click": 18995,
    "box": [
     22,
     398,
@@ -5128,7 +5128,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 19218,
+   "t_click": 19905,
    "box": [
     22,
     616,
@@ -5149,7 +5149,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 20138,
+   "t_click": 20817,
    "box": [
     254,
     616,
@@ -5170,7 +5170,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 21054,
+   "t_click": 21728,
    "box": [
     137,
     616,
@@ -5190,11 +5190,11 @@
    "from": 11,
    "to": 17,
    "new_state": true,
-   "needs_scroll": false,
-   "t_click": 21613,
+   "needs_scroll": true,
+   "t_click": 22650,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -5212,7 +5212,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 22614,
+   "t_click": 23648,
    "box": [
     22,
     391,
@@ -5233,7 +5233,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 23526,
+   "t_click": 24560,
    "box": [
     204,
     391,
@@ -5254,7 +5254,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 24440,
+   "t_click": 25472,
    "box": [
     22,
     616,
@@ -5275,7 +5275,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 25353,
+   "t_click": 26384,
    "box": [
     254,
     616,
@@ -5296,7 +5296,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 26266,
+   "t_click": 27296,
    "box": [
     137,
     616,
@@ -5316,11 +5316,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 26824,
+   "needs_scroll": true,
+   "t_click": 28208,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -5338,7 +5338,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 27737,
+   "t_click": 29120,
    "box": [
     22,
     391,
@@ -5359,7 +5359,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 28661,
+   "t_click": 30032,
    "box": [
     204,
     391,
@@ -5380,7 +5380,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 29575,
+   "t_click": 30945,
    "box": [
     22,
     616,
@@ -5401,7 +5401,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 30489,
+   "t_click": 31858,
    "box": [
     254,
     616,
@@ -5422,7 +5422,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 31406,
+   "t_click": 32772,
    "box": [
     137,
     616,
@@ -5442,11 +5442,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 31964,
+   "needs_scroll": true,
+   "t_click": 33686,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -5464,7 +5464,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 32878,
+   "t_click": 34599,
    "box": [
     22,
     391,
@@ -5485,7 +5485,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 33796,
+   "t_click": 35512,
    "box": [
     204,
     391,
@@ -5506,7 +5506,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 34710,
+   "t_click": 36424,
    "box": [
     22,
     616,
@@ -5527,7 +5527,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 35624,
+   "t_click": 37335,
    "box": [
     254,
     616,
@@ -5548,7 +5548,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 36540,
+   "t_click": 38250,
    "box": [
     137,
     616,
@@ -5568,11 +5568,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 37097,
+   "needs_scroll": true,
+   "t_click": 39163,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -5590,7 +5590,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 38010,
+   "t_click": 40075,
    "box": [
     22,
     391,
@@ -5611,7 +5611,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 38924,
+   "t_click": 40987,
    "box": [
     204,
     391,
@@ -5632,7 +5632,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 39838,
+   "t_click": 41900,
    "box": [
     22,
     616,
@@ -5653,7 +5653,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 40752,
+   "t_click": 42812,
    "box": [
     254,
     616,
@@ -5674,7 +5674,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 41666,
+   "t_click": 43724,
    "box": [
     137,
     616,
@@ -5694,11 +5694,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 42224,
+   "needs_scroll": true,
+   "t_click": 44635,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -5716,7 +5716,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 43138,
+   "t_click": 45548,
    "box": [
     22,
     391,
@@ -5737,7 +5737,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 44051,
+   "t_click": 46459,
    "box": [
     204,
     391,
@@ -5758,7 +5758,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 44966,
+   "t_click": 47372,
    "box": [
     22,
     616,
@@ -5779,7 +5779,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 45879,
+   "t_click": 48284,
    "box": [
     254,
     616,
@@ -5800,7 +5800,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 46793,
+   "t_click": 49196,
    "box": [
     137,
     616,
@@ -5820,11 +5820,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 47351,
+   "needs_scroll": true,
+   "t_click": 50107,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -5842,7 +5842,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 48263,
+   "t_click": 51018,
    "box": [
     22,
     391,
@@ -5863,7 +5863,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 49177,
+   "t_click": 51932,
    "box": [
     204,
     391,
@@ -5884,7 +5884,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 50094,
+   "t_click": 52843,
    "box": [
     22,
     616,
@@ -5905,7 +5905,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 51007,
+   "t_click": 53757,
    "box": [
     254,
     616,
@@ -5926,7 +5926,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 51923,
+   "t_click": 54669,
    "box": [
     137,
     616,
@@ -5946,11 +5946,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 52480,
+   "needs_scroll": true,
+   "t_click": 55580,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -5968,7 +5968,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 53395,
+   "t_click": 56490,
    "box": [
     22,
     391,
@@ -5989,7 +5989,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 54308,
+   "t_click": 57403,
    "box": [
     204,
     391,
@@ -6010,7 +6010,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 55222,
+   "t_click": 58315,
    "box": [
     22,
     616,
@@ -6031,7 +6031,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 56138,
+   "t_click": 59228,
    "box": [
     254,
     616,
@@ -6052,7 +6052,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 57050,
+   "t_click": 60141,
    "box": [
     137,
     616,
@@ -6072,11 +6072,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 57606,
+   "needs_scroll": true,
+   "t_click": 61053,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -6094,7 +6094,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 58518,
+   "t_click": 61964,
    "box": [
     22,
     391,
@@ -6115,7 +6115,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 59430,
+   "t_click": 62876,
    "box": [
     204,
     391,
@@ -6136,7 +6136,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 60342,
+   "t_click": 63788,
    "box": [
     22,
     616,
@@ -6157,7 +6157,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 61254,
+   "t_click": 64700,
    "box": [
     254,
     616,
@@ -6178,7 +6178,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 62166,
+   "t_click": 65617,
    "box": [
     137,
     616,
@@ -6198,11 +6198,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 62723,
+   "needs_scroll": true,
+   "t_click": 66529,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -6220,7 +6220,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 63636,
+   "t_click": 67441,
    "box": [
     22,
     391,
@@ -6241,7 +6241,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 64548,
+   "t_click": 68356,
    "box": [
     204,
     391,
@@ -6262,7 +6262,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 65462,
+   "t_click": 69268,
    "box": [
     22,
     616,
@@ -6283,7 +6283,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 66375,
+   "t_click": 70181,
    "box": [
     254,
     616,
@@ -6304,7 +6304,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 67287,
+   "t_click": 71094,
    "box": [
     137,
     616,
@@ -6324,11 +6324,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 67844,
+   "needs_scroll": true,
+   "t_click": 72006,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -6346,7 +6346,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 68758,
+   "t_click": 72918,
    "box": [
     22,
     391,
@@ -6367,7 +6367,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 69671,
+   "t_click": 73830,
    "box": [
     204,
     391,
@@ -6388,7 +6388,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 70586,
+   "t_click": 74743,
    "box": [
     22,
     616,
@@ -6409,7 +6409,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 71499,
+   "t_click": 75656,
    "box": [
     254,
     616,
@@ -6430,7 +6430,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 72414,
+   "t_click": 76567,
    "box": [
     137,
     616,
@@ -6450,11 +6450,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 72970,
+   "needs_scroll": true,
+   "t_click": 77479,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -6472,7 +6472,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 73881,
+   "t_click": 78390,
    "box": [
     22,
     391,
@@ -6493,7 +6493,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 74799,
+   "t_click": 79302,
    "box": [
     204,
     391,
@@ -6514,7 +6514,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 75712,
+   "t_click": 80213,
    "box": [
     22,
     616,
@@ -6535,7 +6535,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 76624,
+   "t_click": 81124,
    "box": [
     254,
     616,
@@ -6556,7 +6556,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 77538,
+   "t_click": 82036,
    "box": [
     137,
     616,
@@ -6576,11 +6576,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 78093,
+   "needs_scroll": true,
+   "t_click": 82949,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -6598,7 +6598,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 79004,
+   "t_click": 83860,
    "box": [
     22,
     391,
@@ -6619,7 +6619,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 79916,
+   "t_click": 84772,
    "box": [
     204,
     391,
@@ -6640,7 +6640,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 80830,
+   "t_click": 85685,
    "box": [
     22,
     616,
@@ -6661,7 +6661,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 81742,
+   "t_click": 86597,
    "box": [
     254,
     616,
@@ -6682,7 +6682,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 82656,
+   "t_click": 87510,
    "box": [
     137,
     616,
@@ -6702,11 +6702,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 83213,
+   "needs_scroll": true,
+   "t_click": 88422,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -6724,7 +6724,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 84128,
+   "t_click": 89335,
    "box": [
     22,
     391,
@@ -6745,7 +6745,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 85042,
+   "t_click": 90247,
    "box": [
     204,
     391,
@@ -6766,7 +6766,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 85954,
+   "t_click": 91160,
    "box": [
     22,
     616,
@@ -6787,7 +6787,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 86866,
+   "t_click": 92071,
    "box": [
     254,
     616,
@@ -6808,7 +6808,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 87778,
+   "t_click": 92982,
    "box": [
     137,
     616,
@@ -6828,11 +6828,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 88334,
+   "needs_scroll": true,
+   "t_click": 93894,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -6850,7 +6850,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 89246,
+   "t_click": 94807,
    "box": [
     22,
     391,
@@ -6871,7 +6871,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 90159,
+   "t_click": 95717,
    "box": [
     204,
     391,
@@ -6892,7 +6892,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 91071,
+   "t_click": 96630,
    "box": [
     22,
     616,
@@ -6913,7 +6913,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 91982,
+   "t_click": 97541,
    "box": [
     254,
     616,
@@ -6934,7 +6934,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 92894,
+   "t_click": 98452,
    "box": [
     137,
     616,
@@ -6954,11 +6954,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 93451,
+   "needs_scroll": true,
+   "t_click": 99363,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -6976,7 +6976,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 94363,
+   "t_click": 100275,
    "box": [
     22,
     391,
@@ -6997,7 +6997,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 95277,
+   "t_click": 101188,
    "box": [
     204,
     391,
@@ -7018,7 +7018,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 96197,
+   "t_click": 102100,
    "box": [
     22,
     616,
@@ -7039,7 +7039,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 97111,
+   "t_click": 103014,
    "box": [
     254,
     616,
@@ -7060,7 +7060,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 98028,
+   "t_click": 103926,
    "box": [
     137,
     616,
@@ -7080,11 +7080,11 @@
    "from": 11,
    "to": 17,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 98585,
+   "needs_scroll": true,
+   "t_click": 104838,
    "box": [
     204,
-    793,
+    391,
     174,
     58
    ],
@@ -7102,7 +7102,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 99499,
+   "t_click": 105749,
    "box": [
     22,
     391,
@@ -7123,7 +7123,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 100416,
+   "t_click": 106661,
    "box": [
     204,
     391,
@@ -7144,7 +7144,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 101328,
+   "t_click": 107573,
    "box": [
     22,
     616,
@@ -7165,7 +7165,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 102241,
+   "t_click": 108484,
    "box": [
     254,
     616,
@@ -7382,7 +7382,7 @@
   "after_second_press_dbfs": null
  },
  "audio": {
-  "first_gesture_ms": 1482.4000000000233,
+  "first_gesture_ms": 1819.1000000000058,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

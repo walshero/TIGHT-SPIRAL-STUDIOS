@@ -5,34 +5,38 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./close-the-loop.html
-  SENSES CRAWL  close-the-loop.html  md5 c97c3ed2e892032117addc379e937686
-    states 11 · steps 34 · audio sources 0 · page errors 0 · external requests 0
+  SENSES CRAWL  close-the-loop.html  md5 5433c870246b333c7e6b1aa8f6656d5f
+    states 10 · steps 33 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/close-the-loop/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- ears
-  STUDIO EARS · LAYER 1  close-the-loop.html  md5 c97c3ed2e892032117addc379e937686
+  STUDIO EARS · LAYER 1  close-the-loop.html  md5 5433c870246b333c7e6b1aa8f6656d5f
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  close-the-loop.html  md5 c97c3ed2e892032117addc379e937686  (34 taps, 11 states)
+  STUDIO FINGERS · PLAY  close-the-loop.html  md5 5433c870246b333c7e6b1aa8f6656d5f  (33 taps, 10 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  close-the-loop.html
     taps 6  answered 6  median first answer ~60 ms
-    frames 261  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 266  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
+-- access
+  WARN A4 DRAG_ONLY a.se-home is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
+  WARN A4 DRAG_ONLY a is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
 -- top floor
   PASS ./close-the-loop.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
-         IMAGE_FLOOR [default] first screen is 0% image (floor 50). 1 scene element(s): svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
        ADAPTIVITY — 4 advisory (not a HALT; OS §3.1 selectable profiles):
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  close-the-loop.html  md5 c97c3ed2e892032117addc379e937686
-    sighted.md 119 lines · ear.md 106 lines · fingers-states.json: 0 under-floor targets across 11 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/close-the-loop; they predict, the founder's play grades)
-exit=1
+  PERSONAS  close-the-loop.html  md5 5433c870246b333c7e6b1aa8f6656d5f
+    sighted.md 111 lines · ear.md 100 lines · fingers-states.json: 0 under-floor targets across 10 states
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/close-the-loop; they predict, the founder's play grades)
+exit=0

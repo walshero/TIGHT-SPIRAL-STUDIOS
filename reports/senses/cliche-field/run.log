@@ -5,9 +5,12 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./cliche-field.html
   SENSES CRAWL  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f
-    states 3 · steps 37 · audio sources 0 · page errors 0 · external requests 0
+    states 3 · steps 34 · audio sources 0 · page errors 0 · external requests 0
     coverage SHALLOW  2/3 screens reached: startScreen, winScreen  (never reached: overScreen)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-field/manifest.json
 -- ears
@@ -15,15 +18,22 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f  (37 taps, 3 states)
+  STUDIO FINGERS · PLAY  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f  (34 taps, 3 states)
   HALT  P3 shallow: never reached overScreen
   VERDICT HALT
 -- feel
   FEEL PROBE  cliche-field.html
     taps 7  answered 7  median first answer ~60 ms
-    frames 425  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 401  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under p.rules in this state, so a tap cannot reach it
+    WARN F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)
+    WARN F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)
     == PASS
+-- access
+  WARN A4 DRAG_ONLY a.se-home is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
+  WARN A4 DRAG_ONLY a is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
+  WARN A4 DRAG_ONLY a.se-rail-back is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
+  WARN R REFLOW_320 the page is 334 px wide at a 320 px screen, so a zoomed-in reader scrolls sideways; WCAG 1.4.10
 -- top floor
   PASS ./cliche-field.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
@@ -31,6 +41,6 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f
-    sighted.md 66 lines · ear.md 69 lines · fingers-states.json: 0 under-floor targets across 3 states
+    sighted.md 63 lines · ear.md 66 lines · fingers-states.json: 0 under-floor targets across 3 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-field; they predict, the founder's play grades)
 exit=1

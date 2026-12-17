@@ -1,14 +1,21 @@
 # Studio Senses: play-lane run
 
-1 builds. 0 pass all senses.
+6 builds. 4 pass all senses.
 
-| Build | Verdict | Blocking findings | By sense |
-|---|---|---|---|
-| review-confluence-v50 | HALT | 3 | eyes 2, fingers play 1 |
+| Build | Verdict | Blocking findings | Access warnings | Coverage | By sense |
+|---|---|---|---|---|---|
+| behind-this-door | HALT | 2 | 2 | 3/3 (was 3/3) | fingers play 2 |
+| cliche-field | HALT | 1 | 4 | 2/3 (was 2/3) | fingers play 1 |
+| close-the-loop | PASS | 0 | 2 | not judged | none |
+| dad-energy | PASS | 0 | 1 | not judged | none |
+| the-viscosity | PASS | 0 | 2 | not judged | none |
+| whose-draft | PASS | 0 | 2 | not judged | none |
 
 ## First blocking line per sense
 
-### review-confluence-v50
-- **fingers play:** HALT  P1 verb in view: core verb 'About / Scope' needed a scroll again after the first tap
-- **eyes:** OBSCURED [default] button#progFab covers 94% of a line of "Back" at the bottom of the page, where no scroll ca
+### behind-this-door
+- **fingers play:** HALT  P2 path in view: 'Knock: World Doors' (title -> round) needed a scroll
+
+### cliche-field
+- **fingers play:** HALT  P3 shallow: never reached overScreen
 
