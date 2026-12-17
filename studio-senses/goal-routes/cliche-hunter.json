@@ -1,0 +1,59 @@
+{
+ "game": "cliche-hunter.html",
+ "viewport": [
+  390,
+  844
+ ],
+ "note": "Tap game. Route 'done' (Explorer) proves the whole six-form loop can be finished by touch: on every form it pulls the first line (.slug), sets the first offered candidate (.cand), takes the impression and taps Next form; the sixth Next ('Close the drawer') opens #s-done. It passes through #s-set on every form, so it also covers the setting screen. It does not try to find the right plates (slugs carry no stable data attribute naming the plate, and candidate order is shuffled), so it proves reachability, not skill. Traced from the script (buildForm, buildSet, takeImpression, nextBtn handler; POEMS has 6 entries); not run in a browser. Unconfirmed: whether the sticky header ever covers a button at 390x844 (Playwright scrolls targets into view, so it should not). A player who pulls nothing also reaches #s-done (toSetBtn with nothing pulled goes straight to the impression); that path is not written as a route.",
+ "routes": [
+  {
+   "id": "done",
+   "persona": "Explorer",
+   "goal": "#s-done",
+   "budget_s": 120,
+   "steps": [
+    {
+     "tap": "#beginBtn"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "repeat": 6,
+     "steps": [
+      {
+       "tap": ".slug"
+      },
+      {
+       "wait_ms": 250
+      },
+      {
+       "tap": "#toSetBtn"
+      },
+      {
+       "wait_ms": 400
+      },
+      {
+       "tap": ".cand"
+      },
+      {
+       "wait_ms": 250
+      },
+      {
+       "tap": "#printBtn"
+      },
+      {
+       "wait_ms": 400
+      },
+      {
+       "tap": "#nextBtn"
+      },
+      {
+       "wait_ms": 400
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

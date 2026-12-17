@@ -1,0 +1,88 @@
+{
+ "game": "cliche-line.html",
+ "viewport": [
+  1280,
+  800
+ ],
+ "note": "Keyboard game (arrows move, Space fires). There is NO read-only test hook: grep for 'window.__' finds none, and all state (ship, formation, tiles) lives inside a closure. So no seek/avoid route and no 'sense' is written; nothing is invented. Route 'over' (Struggler) needs no steering: a player who taps Start and never cuts the cliche loses a life each time a line reaches the press line, and the third loss opens #overScreen. Traced timing at 1200x800 stage (chapter 1: hspeed 33, descend 9 px/s, dropStep 23, PRINT_Y = H-70) and simulated with the two likely fallback fonts for 'Georgia, serif' on Linux: about 54 to 62 s per line plus a 3.6 s read each, 178 to 182 s in total. That is AT the 180 s cap, so this route may HALT G1 at the cap even when the game works; it is a real finding (a losing player waits about three minutes for Game over) and the cap may need raising for this one route. Nothing a player can press makes a line fall faster. Route 'wave' (Masher) is open-loop, not steering: after the 3.6 s read it sweeps the ship left and right in fixed 800 ms holds and fires twice at each stop. Every token sits in one row and bullets stop at the first tile they meet, so blind fire lands on the formation, and the line-0 cliche ('at the end of the day', rightmost tile) passes over the swept band once the formation drifts left. Simulated hit at about 15 to 21 s, long before the line reaches print (about 58 s). Pale words get wounded on the way, which costs Control and score but never a life, so #waveScreen shows as 'Line held (with scars)'. That itself is a design finding: mashing wins a line. If routes must be closed-loop only, delete 'wave' and treat #waveScreen as needing a hook such as window.__tspRoute. Key 'Space' relies on Playwright sending e.key ' ', which the game checks. Not run in a browser.",
+ "routes": [
+  {
+   "id": "wave",
+   "persona": "Masher",
+   "goal": "#waveScreen",
+   "budget_s": 90,
+   "steps": [
+    {
+     "tap": "#startBtn"
+    },
+    {
+     "wait_ms": 3800
+    },
+    {
+     "repeat": 40,
+     "steps": [
+      {
+       "key": "ArrowLeft",
+       "hold_ms": 800
+      },
+      {
+       "key": "Space"
+      },
+      {
+       "key": "Space"
+      },
+      {
+       "key": "ArrowRight",
+       "hold_ms": 800
+      },
+      {
+       "key": "Space"
+      },
+      {
+       "key": "Space"
+      },
+      {
+       "key": "ArrowRight",
+       "hold_ms": 800
+      },
+      {
+       "key": "Space"
+      },
+      {
+       "key": "Space"
+      },
+      {
+       "key": "ArrowLeft",
+       "hold_ms": 800
+      },
+      {
+       "key": "Space"
+      },
+      {
+       "key": "Space"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "over",
+   "persona": "Struggler",
+   "goal": "#overScreen",
+   "budget_s": 230,
+   "steps": [
+    {
+     "tap": "#startBtn"
+    },
+    {
+     "repeat": 200,
+     "steps": [
+      {
+       "wait_ms": 1000
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

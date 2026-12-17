@@ -1,0 +1,104 @@
+{
+ "game": "found.html",
+ "viewport": [
+  390,
+  844
+ ],
+ "note": "Tap game. Route 'table' (Explorer) proves a player can reach the light table using the shelf's 'Deal me three' button (#shuffleBtn), which picks three random sources and enables #toTableBtn. Route 'poem' (Completer) proves the full make-a-poem path with chosen sources: taps the shelf cards [data-src=darwin], [data-src=lincoln], [data-src=dubois] in that order (sheet order 0, 1, 2), keeps 'entangled' (0:6) and 'bank,' (0:7, tapped twice so the line breaks there), 'brought forth' (1:8, 1:9) and 'lie buried' (2:1, 2:2), then taps #printBtn ('Black out the rest') to open #s-poem. Word buttons are .w[data-k='sheet:index'], built by buildTable; indices checked against the source texts. Both routes only tap #toTableBtn and #printBtn after the script has enabled them (three picks; at least one kept word), because a tap on a disabled button would stall the runner. Traced from the script, not run in a browser. Unconfirmed: that each small inline word button is clickable without a sticky-header overlap at 390x844.",
+ "routes": [
+  {
+   "id": "table",
+   "persona": "Explorer",
+   "goal": "#s-table",
+   "budget_s": 45,
+   "steps": [
+    {
+     "tap": "#beginBtn"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#shuffleBtn"
+    },
+    {
+     "wait_ms": 300
+    },
+    {
+     "tap": "#toTableBtn"
+    },
+    {
+     "wait_ms": 500
+    }
+   ]
+  },
+  {
+   "id": "poem",
+   "persona": "Completer",
+   "goal": "#s-poem",
+   "budget_s": 60,
+   "steps": [
+    {
+     "tap": "#beginBtn"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "[data-src='darwin']"
+    },
+    {
+     "wait_ms": 150
+    },
+    {
+     "tap": "[data-src='lincoln']"
+    },
+    {
+     "wait_ms": 150
+    },
+    {
+     "tap": "[data-src='dubois']"
+    },
+    {
+     "wait_ms": 150
+    },
+    {
+     "tap": "#toTableBtn"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": ".w[data-k='0:6']"
+    },
+    {
+     "tap": ".w[data-k='0:7']"
+    },
+    {
+     "tap": ".w[data-k='0:7']"
+    },
+    {
+     "tap": ".w[data-k='1:8']"
+    },
+    {
+     "tap": ".w[data-k='1:9']"
+    },
+    {
+     "tap": ".w[data-k='2:1']"
+    },
+    {
+     "tap": ".w[data-k='2:2']"
+    },
+    {
+     "wait_ms": 200
+    },
+    {
+     "tap": "#printBtn"
+    },
+    {
+     "wait_ms": 600
+    }
+   ]
+  }
+ ]
+}

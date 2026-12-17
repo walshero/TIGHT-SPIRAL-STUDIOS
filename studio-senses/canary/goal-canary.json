@@ -59,6 +59,32 @@
      "wait_ms": 5000
     }
    ]
+  },
+  {
+   "id": "typed",
+   "persona": "Writer",
+   "goal": "#named",
+   "budget_s": 10,
+   "steps": [
+    {
+     "type": "#nm",
+     "text": "Ada"
+    },
+    {
+     "tap": "#nameGo"
+    }
+   ]
+  },
+  {
+   "id": "gated",
+   "persona": "Skipper",
+   "goal": "#named",
+   "budget_s": 10,
+   "steps": [
+    {
+     "tap": "#nameGo"
+    }
+   ]
   }
  ]
 }

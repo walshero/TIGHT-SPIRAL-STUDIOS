@@ -19,6 +19,7 @@ ROUTE FILES  studio-senses/goal-routes/<stem>.json
 STEPS (a player's inputs only; the bot never calls the game's own functions)
   {"tap": "<selector>"}                     tap the first visible match
   {"tap_text": "<words>"}                   tap the first visible button/link whose text has the words
+  {"type": "<selector>", "text": "<words>"} fill a field as a player typing (fires its input event)
   {"key": "Space", "hold_ms": 120}          press (and hold) a key
   {"wait_ms": 800}
   {"repeat": 20, "steps": [...]}            repeat a block, stopping early at the goal
@@ -98,7 +99,15 @@ def run_route(page, r, sense):
             if 'tap' in st:
                 el = page.query_selector(st['tap'])
                 if not el or not page.evaluate(VISIBLE, st['tap']): raise Broken(f"tap {st['tap']} not on screen")
-                el.click(); n[0] += 1
+                if not el.is_enabled(): raise Broken(f"tap {st['tap']} is on screen but disabled")
+                try: el.click(timeout=5000)
+                except Exception as e: raise Broken(f"tap {st['tap']} could not be clicked: {str(e).splitlines()[0][:90]}")
+                n[0] += 1
+            elif 'type' in st:
+                if not page.evaluate(VISIBLE, st['type']): raise Broken(f"field {st['type']} not on screen")
+                try: page.fill(st['type'], st.get('text', ''), timeout=5000)
+                except Exception as e: raise Broken(f"field {st['type']} would not take text: {str(e).splitlines()[0][:90]}")
+                n[0] += 1
             elif 'tap_text' in st:
                 if not page.evaluate(TAP_TEXT, st['tap_text']): raise Broken(f"no visible control says \"{st['tap_text']}\"")
                 page.click('[data-goal-tap]'); page.evaluate("()=>document.querySelectorAll('[data-goal-tap]').forEach(e=>e.removeAttribute('data-goal-tap'))"); n[0] += 1
@@ -109,13 +118,15 @@ def run_route(page, r, sense):
                     if over(): return
                     do(st['steps'])
             elif 'seek' in st: seek(st['seek'], st.get('avoid'))
+            else: raise Broken(f"unknown step {json.dumps(st)[:80]}")
             page.wait_for_timeout(st.get('then_ms', 120))
     try:
         do(r['steps'])
         if not at_goal(): page.wait_for_timeout(600)     # let a closing animation land
-    except Broken as e:
+    except Exception as e:     # Broken, or a page error: this route fails, the others still run
+        for k in list(held): page.keyboard.up(k)
         return {'id': r['id'], 'persona': r.get('persona', ''), 'goal': goal, 'reached': False,
-                'broken': str(e), 'seconds': round(time.time() - t0, 1), 'inputs': n[0]}
+                'broken': (str(e) if isinstance(e, Broken) else 'page error: ' + str(e).splitlines()[0][:100]), 'seconds': round(time.time() - t0, 1), 'inputs': n[0]}
     ok = at_goal()
     return {'id': r['id'], 'persona': r.get('persona', ''), 'goal': goal, 'reached': ok,
             'seconds': round(time.time() - t0, 1), 'inputs': n[0]}
@@ -179,10 +190,10 @@ def self_test():
     c = os.path.join(HERE, 'canary')
     spec = json.load(open(os.path.join(c, 'goal-canary.json')))
     res = play(os.path.join(c, 'goal-canary.html'), spec)
-    want = {'win': True, 'lose': True, 'stale': False, 'idle': False}
+    want = {'win': True, 'lose': True, 'stale': False, 'idle': False, 'typed': True, 'gated': False}
     ok = True
     for g in res:
-        good = g['reached'] == want[g['id']] and (g['id'] != 'stale' or bool(g.get('broken')))
+        good = g['reached'] == want[g['id']] and (g['id'] not in ('stale', 'gated') or bool(g.get('broken')))
         if g['id'] == 'idle': good = good and g.get('expect') is False
         ok &= good
         print(f"  {'ok  ' if good else 'FAIL'} route {g['id']:6} reached={g['reached']} {g.get('broken', '')}")

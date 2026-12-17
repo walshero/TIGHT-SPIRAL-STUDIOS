@@ -1,0 +1,118 @@
+{
+ "game": "the-tell.html",
+ "viewport": [
+  390,
+  844
+ ],
+ "note": "Tap play. No window.__ test hook exists and none is needed (no real-time steering). Route 'close' proves a reader can call all three tagged spots in one lens and reach the carry-out screen #close. It CANNOT finish yet: every spot's 'Commit & flip' button (#commitCall) stays disabled until the player types at least 3 characters into the why box (#callHost #why), and #toClose stays disabled until all three spots in the lens are committed. The runner has no typing step, so 'steps' go only as far as taps allow (scene, lens, first spot, first card) and the route will report HALT G1 ENDING_UNREACHED, not G2, until a typing step exists. 'pending_steps' holds the rest of the route, written for a step the runner would need: {\"type\": \"<selector>\", \"text\": \"<words>\"} (fill a field and fire its input event). They are kept out of 'steps' on purpose: the runner silently skips step keys it does not know, and a tap on the still-disabled #commitCall would make Playwright's click wait for 'enabled' and throw a TimeoutError that run_route does not catch (it only catches Broken), which would end the whole run. Card picks follow the game's own preset reads for the writerly lens (A detail, C weather, E turn), so each flip shows 'Same read'; any card would do. Root and review/ copies differ only in a CSS media query for screens under 300px wide, so the same selectors hold for both.",
+ "routes": [
+  {
+   "id": "close",
+   "persona": "Completer",
+   "goal": "#close",
+   "budget_s": 90,
+   "note": "Needs typed text: 3+ characters in #why for each of spans A, C, E. Steps stop at the first card pick.",
+   "steps": [
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#toLens"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#lensWriterly"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#pieceBody .tagspot[data-span=\"A\"]"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#callHost .pick[data-card=\"detail\"]"
+    },
+    {
+     "wait_ms": 300
+    },
+    {
+     "type": "#callHost #why",
+     "text": "Eleven years on a nail carries the loss."
+    },
+    {
+     "tap": "#commitCall"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#nextSpot"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#pieceBody .tagspot[data-span=\"C\"]"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#callHost .pick[data-card=\"weather\"]"
+    },
+    {
+     "type": "#callHost #why",
+     "text": "The cold coffee holds the grief without naming it."
+    },
+    {
+     "tap": "#commitCall"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#nextSpot"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#pieceBody .tagspot[data-span=\"E\"]"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#callHost .pick[data-card=\"turn\"]"
+    },
+    {
+     "type": "#callHost #why",
+     "text": "He chooses to leave the key; the piece turns there."
+    },
+    {
+     "tap": "#commitCall"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#nextSpot"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#toClose"
+    },
+    {
+     "wait_ms": 500
+    }
+   ]
+  }
+ ]
+}

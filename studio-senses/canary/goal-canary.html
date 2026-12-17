@@ -8,6 +8,8 @@
 <div class="screen" id="startScreen"><h1>Goal canary</h1><button id="startBtn">Start</button></div>
 <div class="screen hidden" id="winScreen"><h1>You win</h1></div>
 <div class="screen hidden" id="overScreen"><h1>Game over</h1></div>
+<div class="screen hidden" id="named"><h1>Named</h1></div>
+<div style="position:fixed;top:4px;left:4px;z-index:9"><label>Name <input id="nm"></label> <button id="nameGo" disabled>Go</button></div>
 <script>
 const F=document.getElementById('field'),S=document.getElementById('ship');
 const things=[{x:120,y:110,kind:'gem'},{x:480,y:140,kind:'gem'},{x:470,y:480,kind:'gem'},
@@ -25,6 +27,8 @@ function step(){requestAnimationFrame(step);if(!play)return;
  for(let i=things.length-1;i>=0;i--){const t=things[i];if(Math.hypot(t.x-ship.x,t.y-ship.y)<18){
    if(t.kind==='gem'){gems++;t.el.remove();things.splice(i,1);if(gems>=3)end('winScreen')}
    else if(inv<=0){hits++;inv=40;ship.vx=-ship.vx*2;ship.vy=-ship.vy*2;if(hits>=3)end('overScreen')}}}}
+document.getElementById('nm').addEventListener('input',e=>document.getElementById('nameGo').disabled=e.target.value.length<3);
+document.getElementById('nameGo').onclick=()=>document.getElementById('named').classList.remove('hidden');
 requestAnimationFrame(step);
 window.__tspRoute=()=>({player:{x:ship.x,y:ship.y,angle:ship.a},things:things.map(t=>({x:t.x,y:t.y,kind:t.kind}))});
 </script></body></html>

@@ -1,0 +1,90 @@
+{
+ "game": "workshop-in-a-box.html",
+ "viewport": [
+  390,
+  844
+ ],
+ "note": "Tap play. The game lives at the root AND in review/ (byte-identical, md5 a6cfd5e5). Screens s0 to s10 run strictly in order through go(n); there are no branch screens (every other button is Back, Start over, Copy or Download). One route to #s10 covers s4 to s10. Why the crawl stops at s3: 'Commit my response' (#respNext) is disabled until #resp holds at least 8 words, and later 'Respond to this piece' (#partnerNext) on s7 is disabled until #partner holds at least 20 words (or a .txt file is loaded through the file input on s7). s6 (#resp2) and s8 (#margins, #endnote) are not gated: 'Start the real round' and 'My response is ready' work with empty boxes. The runner has no typing step, so 'steps' go as far as taps allow (s0 to s3) and the route will report HALT G1 ENDING_UNREACHED, not G2, until one exists. 'pending_steps' holds the rest, written for the step the runner would need: {\"type\": \"<selector>\", \"text\": \"<words>\"} (fill a field and fire its input event; the gates listen on oninput). An upload step ({\"upload\": \"input[type=file]\", ...}) would be the other way past s7. The pending taps are kept out of 'steps' on purpose: the runner silently skips step keys it does not know, and a tap on the still-disabled #respNext would make Playwright's click wait for 'enabled' and throw a TimeoutError that run_route does not catch, ending the whole run. Buttons other than #respNext and #partnerNext have no ids, so taps use the screen id plus the button's onclick, which is visible only while that screen is active.",
+ "routes": [
+  {
+   "id": "finish",
+   "persona": "Completer",
+   "goal": "#s10",
+   "budget_s": 120,
+   "note": "Needs typed text: 8+ words in #resp (s3) and 20+ words in #partner (s7). Steps stop on s3.",
+   "steps": [
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s0 button[onclick=\"go(1)\"]"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": "#s1 button[onclick=\"go(2)\"]"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": "#s2 button[onclick=\"go(3)\"]"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "type": "#resp",
+     "text": "The moment that landed hardest for me was the unheld hand at the crosswalk, because she thinks she does not need it."
+    },
+    {
+     "tap": "#respNext"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": "#s4 button[onclick=\"go(5)\"]"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": "#s5 button[onclick=\"go(6)\"]"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": "#s6 button[onclick=\"go(7)\"]"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "type": "#partner",
+     "text": "The bus was late again, so Nora walked the long way past the bakery her father used to own. The windows were papered over now. She stopped anyway and read the faded hours on the door, then kept going."
+    },
+    {
+     "tap": "#partnerNext"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": "#s8 button[onclick=\"finishReal()\"]"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": "#s9 button[onclick=\"go(10)\"]"
+    },
+    {
+     "wait_ms": 500
+    }
+   ]
+  }
+ ]
+}

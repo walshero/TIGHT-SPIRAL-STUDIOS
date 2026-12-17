@@ -1,0 +1,472 @@
+{
+ "game": "choose-your-leader-v7.html",
+ "viewport": [
+  390,
+  844
+ ],
+ "note": "Tap game. Each scene: tap a notice chip (#noticeRow .chip), 'Listen' (#toAddress), a blind-trust button on #s-address, a re-trust button on #s-record, 'Walk the house' (#toWalk), the room this scene needs (.cellbox[data-id=...], from SCENES[].walkNeed: shelf, shift, back, shift, shelf, back), wait while the dot walks there (walkTo steps every 46 ms, under 1.2 s), then 'Back to the set' (#walkDone). Scene 3's #walkDone opens #s-shift; #shiftGo starts scene 4; scene 6's #walkDone opens #s-arc. Route 'shift' (Believer) answers 'Fully' (data-t 4) before and after the record: it never brakes, lands on rung 2, so the house walk runs at high viscosity (rooms about 150 px out, slower steps). This proves the walk is still finishable from the thick floor. Route 'arc' (Noticer) answers 'Fully' then 'Not much' (4 then 1): it names every gap, lands on rung 5, and plays all six scenes to the arc. Route 'skip' (Skipper) is a control, expect false: it never taps a notice and never walks, tapping only #toAddress, trust buttons, #toWalk and #walkDone. It SHOULD fail, because the script keeps #toAddress and #walkDone hidden until the player acts. But .btn{display:block} in the page's CSS overrides the browser's [hidden]{display:none}, so those two buttons appear to render all the time; if so this route reaches #s-shift and prints WARN G3 (the notice and the walk can be skipped). If the bug is fixed, the route breaks at its first tap and reports 'held', which is the right outcome. Traced from the script; not run in a browser. Unconfirmed: at 390x844 the right-hand room (The shelf) sits near the fixed Home/Comfort corner and partly outside the walk box at high viscosity; its centre stays inside the box, so the tap should land, but this was not checked by eye.",
+ "routes": [
+  {
+   "id": "shift",
+   "persona": "Believer",
+   "goal": "#s-shift",
+   "budget_s": 90,
+   "steps": [
+    {
+     "tap": "#enter"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#noticeRow .chip"
+    },
+    {
+     "wait_ms": 300
+    },
+    {
+     "tap": "#toAddress"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-address .trust .btn[data-t='4']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-record .trust .btn[data-t='4']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#toWalk"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": ".cellbox[data-id='shelf']"
+    },
+    {
+     "wait_ms": 1800
+    },
+    {
+     "tap": "#walkDone"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#noticeRow .chip"
+    },
+    {
+     "wait_ms": 300
+    },
+    {
+     "tap": "#toAddress"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-address .trust .btn[data-t='4']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-record .trust .btn[data-t='4']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#toWalk"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": ".cellbox[data-id='shift']"
+    },
+    {
+     "wait_ms": 1800
+    },
+    {
+     "tap": "#walkDone"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#noticeRow .chip"
+    },
+    {
+     "wait_ms": 300
+    },
+    {
+     "tap": "#toAddress"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-address .trust .btn[data-t='4']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-record .trust .btn[data-t='4']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#toWalk"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": ".cellbox[data-id='back']"
+    },
+    {
+     "wait_ms": 1800
+    },
+    {
+     "tap": "#walkDone"
+    },
+    {
+     "wait_ms": 400
+    }
+   ]
+  },
+  {
+   "id": "arc",
+   "persona": "Noticer",
+   "goal": "#s-arc",
+   "budget_s": 150,
+   "steps": [
+    {
+     "tap": "#enter"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#noticeRow .chip"
+    },
+    {
+     "wait_ms": 300
+    },
+    {
+     "tap": "#toAddress"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-address .trust .btn[data-t='4']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-record .trust .btn[data-t='1']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#toWalk"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": ".cellbox[data-id='shelf']"
+    },
+    {
+     "wait_ms": 1800
+    },
+    {
+     "tap": "#walkDone"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#noticeRow .chip"
+    },
+    {
+     "wait_ms": 300
+    },
+    {
+     "tap": "#toAddress"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-address .trust .btn[data-t='4']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-record .trust .btn[data-t='1']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#toWalk"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": ".cellbox[data-id='shift']"
+    },
+    {
+     "wait_ms": 1800
+    },
+    {
+     "tap": "#walkDone"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#noticeRow .chip"
+    },
+    {
+     "wait_ms": 300
+    },
+    {
+     "tap": "#toAddress"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-address .trust .btn[data-t='4']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-record .trust .btn[data-t='1']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#toWalk"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": ".cellbox[data-id='back']"
+    },
+    {
+     "wait_ms": 1800
+    },
+    {
+     "tap": "#walkDone"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#shiftGo"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#noticeRow .chip"
+    },
+    {
+     "wait_ms": 300
+    },
+    {
+     "tap": "#toAddress"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-address .trust .btn[data-t='4']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-record .trust .btn[data-t='1']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#toWalk"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": ".cellbox[data-id='shift']"
+    },
+    {
+     "wait_ms": 1800
+    },
+    {
+     "tap": "#walkDone"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#noticeRow .chip"
+    },
+    {
+     "wait_ms": 300
+    },
+    {
+     "tap": "#toAddress"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-address .trust .btn[data-t='4']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-record .trust .btn[data-t='1']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#toWalk"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": ".cellbox[data-id='shelf']"
+    },
+    {
+     "wait_ms": 1800
+    },
+    {
+     "tap": "#walkDone"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#noticeRow .chip"
+    },
+    {
+     "wait_ms": 300
+    },
+    {
+     "tap": "#toAddress"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-address .trust .btn[data-t='4']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#s-record .trust .btn[data-t='1']"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "tap": "#toWalk"
+    },
+    {
+     "wait_ms": 500
+    },
+    {
+     "tap": ".cellbox[data-id='back']"
+    },
+    {
+     "wait_ms": 1800
+    },
+    {
+     "tap": "#walkDone"
+    },
+    {
+     "wait_ms": 400
+    }
+   ]
+  },
+  {
+   "id": "skip",
+   "persona": "Skipper",
+   "goal": "#s-shift",
+   "budget_s": 45,
+   "expect": false,
+   "steps": [
+    {
+     "tap": "#enter"
+    },
+    {
+     "wait_ms": 400
+    },
+    {
+     "repeat": 3,
+     "steps": [
+      {
+       "tap": "#toAddress"
+      },
+      {
+       "wait_ms": 300
+      },
+      {
+       "tap": "#s-address .trust .btn[data-t='2']"
+      },
+      {
+       "wait_ms": 300
+      },
+      {
+       "tap": "#s-record .trust .btn[data-t='2']"
+      },
+      {
+       "wait_ms": 300
+      },
+      {
+       "tap": "#toWalk"
+      },
+      {
+       "wait_ms": 400
+      },
+      {
+       "tap": "#walkDone"
+      },
+      {
+       "wait_ms": 300
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

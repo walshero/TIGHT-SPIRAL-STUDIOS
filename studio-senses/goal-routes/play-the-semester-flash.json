@@ -1,0 +1,8 @@
+{"game": "play-the-semester-flash.html",
+ "viewport": [390, 844],
+ "note": "Tap play, no test hook needed. Why the crawl misses #instructor: the role screen (#role) is the only way in, and nothing on #student or #unlock leads back to #role (backToTiers returns to #student), so a crawl that taps 'I'm a student' first can never reach the instructor screen without a reload. Route 'instructor' proves the instructor role choice opens its screen. Past #instructor there is no further screen: 'Load the board' (#loadPaste) only fills #boardOut on the same screen and needs a score block typed into #paste (needs a typing step, e.g. {\"type\": \"#paste\", \"text\": \"A1, ready\"}); not part of this goal. Root and review/ copies are byte-identical (md5 def986b3).",
+ "routes": [
+  {"id": "instructor", "persona": "Instructor", "goal": "#instructor", "budget_s": 30,
+   "note": "One tap on the first screen: #asInstructor (button on #role, visible at load).",
+   "steps": [{"wait_ms": 400}, {"tap": "#asInstructor"}, {"wait_ms": 500}]}
+ ]}
