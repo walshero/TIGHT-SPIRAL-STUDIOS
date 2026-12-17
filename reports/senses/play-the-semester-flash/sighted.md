@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — play-the-semester-flash.html
 
-build play-the-semester-flash.html · md5 def986b32986f4ae5d6b734fb1d226ce · crawled 2026-12-14T19:16:43+0000 · viewport 400x840
+build play-the-semester-flash.html · md5 def986b32986f4ae5d6b734fb1d226ce · crawled 2026-12-17T22:59:49+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

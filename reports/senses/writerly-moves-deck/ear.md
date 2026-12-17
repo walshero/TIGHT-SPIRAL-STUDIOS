@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — writerly-moves-deck.html
 
-build writerly-moves-deck.html · md5 07b8a10b799ac754b9b97a6b4bf69209 · crawled 2026-12-14T19:27:57+0000 · viewport 400x840
+build writerly-moves-deck.html · md5 07b8a10b799ac754b9b97a6b4bf69209 · crawled 2026-12-17T23:10:37+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -627,15 +627,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Turn / Shift, front of card":
-    - img "Cut-paper picture for Turn / Shift"
+  - article "Interior Weather, front of card":
+    - img "Cut-paper picture for Interior Weather"
     - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Turn / Shift" [level=2]
+    - heading "Interior Weather" [level=2]
     - button "Edit Move name"
-    - paragraph: The situation or understanding changes direction
+    - paragraph: What is going on inside the character
     - button "Edit One-line hook"
-    - text: No. 20 / 30
+    - text: No. 18 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -682,7 +682,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Deck tools"
   - region "Deck tools":
     - heading "This card" [level=2]
-    - paragraph: Turn / Shift
+    - paragraph: Interior Weather
     - paragraph:
       - text: Group
       - combobox "Group":
@@ -707,7 +707,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - heading "How this deck works" [level=2]
     - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
     - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
-    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads cle
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads
 ```
 
 ## State 15  (reached by: step 19: Edit the small note under the hook)
@@ -720,20 +720,20 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Turn / Shift, front of card":
-    - img "Cut-paper picture for Turn / Shift"
+  - article "Interior Weather, front of card":
+    - img "Cut-paper picture for Interior Weather"
     - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Turn / Shift" [level=2]
+    - heading "Interior Weather" [level=2]
     - button "Edit Move name"
-    - paragraph: The situation or understanding changes direction
+    - paragraph: What is going on inside the character
     - button "Edit One-line hook"
     - text: Small note under the hook
     - textbox "Small note under the hook"
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - text: No. 20 / 30
+    - text: No. 18 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -779,7 +779,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Shuffle"
     - button "Deck tools"
   - region "Choose a picture":
-    - heading "Pick a picture for Turn / Shift" [level=2]
+    - heading "Pick a picture for Interior Weather" [level=2]
     - paragraph: Tap a picture. It saves right away and takes you back to the card.
     - button "First Domino"
     - button "Character North Star"
@@ -798,9 +798,9 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Friction / Obstacle"
     - button "Micro-Tension"
     - button "World Detail That Matters"
-    - button "Interior Weather"
+    - button "Interior Weather" [pressed]
     - button "Stakes Signal"
-    - button "Turn / Shift" [pressed]
+    - button "Turn / Shift"
     - button "Overpacked Suitcase"
     - button "Floating Camera"
     - button "Dropped Thread"
@@ -829,15 +829,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Turn / Shift, front of card":
-    - img "Cut-paper picture for Turn / Shift"
+  - article "Interior Weather, front of card":
+    - img "Cut-paper picture for Interior Weather"
     - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Turn / Shift" [level=2]
+    - heading "Interior Weather" [level=2]
     - button "Edit Move name"
-    - paragraph: The situation or understanding changes direction
+    - paragraph: What is going on inside the character
     - button "Edit One-line hook"
-    - text: No. 20 / 30
+    - text: No. 18 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -870,17 +870,17 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Turn / Shift, front of card":
-    - img "Cut-paper picture for Turn / Shift"
+  - article "Interior Weather, front of card":
+    - img "Cut-paper picture for Interior Weather"
     - text: Workshop Diagnostic
     - button "Change the picture"
     - text: Move name
-    - textbox "Move name": Turn / Shift
+    - textbox "Move name": Interior Weather
     - button "Done"
     - button "Cancel"
-    - paragraph: The situation or understanding changes direction
+    - paragraph: What is going on inside the character
     - button "Edit One-line hook"
-    - text: No. 20 / 30
+    - text: No. 18 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -913,18 +913,18 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Turn / Shift, front of card":
-    - img "Cut-paper picture for Turn / Shift"
+  - article "Interior Weather, front of card":
+    - img "Cut-paper picture for Interior Weather"
     - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Turn / Shift" [level=2]
+    - heading "Interior Weather" [level=2]
     - button "Edit Move name"
     - text: One-line hook
-    - textbox "One-line hook": The situation or understanding changes direction
+    - textbox "One-line hook": What is going on inside the character
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - text: No. 20 / 30
+    - text: No. 18 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -957,20 +957,20 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Turn / Shift, back of card":
-    - img "Small picture for Turn / Shift"
+  - article "Interior Weather, back of card":
+    - img "Small picture for Interior Weather"
     - paragraph: Workshop Diagnostic
-    - heading "Turn / Shift" [level=2]
+    - heading "Interior Weather" [level=2]
     - paragraph: What it is
-    - paragraph: The situation or understanding changes direction through a reveal, reversal, decision, or emotional flip.
+    - paragraph: "Shows what is going on inside: thought, feeling, judgment, rationalizing, surprise."
     - button "Edit What it is"
     - paragraph: Try this
-    - paragraph: "Test: If you cut this, would the story stay the same? If yes, it's not a real turn."
+    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
     - button "Edit Try this"
     - paragraph: Literary lens
     - paragraph: No lens yet
     - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 20 / 30
+    - text: No. 18 / 30
     - button "Turn back"
   - button "Previous card": Back
   - button "Next card"
@@ -1003,22 +1003,22 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Turn / Shift, back of card":
-    - img "Small picture for Turn / Shift"
+  - article "Interior Weather, back of card":
+    - img "Small picture for Interior Weather"
     - paragraph: Workshop Diagnostic
-    - heading "Turn / Shift" [level=2]
+    - heading "Interior Weather" [level=2]
     - text: What it is
-    - textbox "What it is": The situation or understanding changes direction through a reveal, reversal, decision, or emotional flip.
+    - textbox "What it is": "Shows what is going on inside: thought, feeling, judgment, rationalizing, surprise."
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
     - paragraph: Try this
-    - paragraph: "Test: If you cut this, would the story stay the same? If yes, it's not a real turn."
+    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
     - button "Edit Try this"
     - paragraph: Literary lens
     - paragraph: No lens yet
     - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 20 / 30
+    - text: No. 18 / 30
     - button "Turn back"
   - button "Previous card": Back
   - button "Next card"
@@ -1041,7 +1041,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 22  (reached by: step 29: Edit Try this)
+## State 22  (reached by: step 28: Clear this field)
 ```
 - banner:
   - link "The cabinet":
@@ -1051,22 +1051,68 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Turn / Shift, back of card":
-    - img "Small picture for Turn / Shift"
+  - article "Interior Weather, back of card":
+    - img "Small picture for Interior Weather"
     - paragraph: Workshop Diagnostic
-    - heading "Turn / Shift" [level=2]
+    - heading "Interior Weather" [level=2]
+    - paragraph: What it is
+    - paragraph: Add a definition
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 18 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 23  (reached by: step 29: Edit Try this)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Interior Weather, back of card":
+    - img "Small picture for Interior Weather"
+    - paragraph: Workshop Diagnostic
+    - heading "Interior Weather" [level=2]
     - paragraph: What it is
     - paragraph: Add a definition
     - button "Edit What it is"
     - text: Try this
-    - textbox "Try this": "Test: If you cut this, would the story stay the same? If yes, it's not a real turn."
+    - textbox "Try this": "Test: Could we guess the emotional state from this alone? Show it through what they notice."
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
     - paragraph: Literary lens
     - paragraph: No lens yet
     - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 20 / 30
+    - text: No. 18 / 30
     - button "Turn back"
   - button "Previous card": Back
   - button "Next card"
@@ -1089,7 +1135,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 23  (reached by: step 30: Edit Literary lens (quote; use " / " between lines))
+## State 24  (reached by: step 30: Edit Literary lens (quote; use " / " between lines))
 ```
 - banner:
   - link "The cabinet":
@@ -1099,22 +1145,22 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Turn / Shift, back of card":
-    - img "Small picture for Turn / Shift"
+  - article "Interior Weather, back of card":
+    - img "Small picture for Interior Weather"
     - paragraph: Workshop Diagnostic
-    - heading "Turn / Shift" [level=2]
+    - heading "Interior Weather" [level=2]
     - paragraph: What it is
     - paragraph: Add a definition
     - button "Edit What it is"
     - paragraph: Try this
-    - paragraph: "Test: If you cut this, would the story stay the same? If yes, it's not a real turn."
+    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
     - button "Edit Try this"
     - text: Literary lens (quote; use " / " between lines)
     - textbox "Literary lens (quote; use \" / \" between lines)"
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - text: No. 20 / 30
+    - text: No. 18 / 30
     - button "Turn back"
   - button "Previous card": Back
   - button "Next card"
@@ -1137,7 +1183,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 24  (reached by: step 32: Previous card)
+## State 25  (reached by: step 32: Previous card)
 ```
 - banner:
   - link "The cabinet":
@@ -1147,15 +1193,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "First Thought, Fourth Try, front of card":
-    - img "Cut-paper picture for First Thought, Fourth Try"
-    - text: Cliché Clinic
+  - article "Noticeable Info Dump, front of card":
+    - img "Cut-paper picture for Noticeable Info Dump"
+    - text: Drafty Air
     - button "Change the picture"
-    - heading "First Thought, Fourth Try" [level=2]
+    - heading "Noticeable Info Dump" [level=2]
     - button "Edit Move name"
-    - paragraph: Force past the obvious image
+    - paragraph: Exposition stalling momentum
     - button "Edit One-line hook"
-    - text: No. 27 / 30
+    - text: No. 26 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1178,7 +1224,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 25  (reached by: step 34: Browse)
+## State 26  (reached by: step 34: Browse)
 ```
 - banner:
   - link "The cabinet":
@@ -1201,43 +1247,43 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Shuffle"
     - button "Deck tools"
   - region "All cards in this group":
-    - button "Turn / Shift Workshop Diagnostic · edited"
-    - button "Kishōtenketsu Turn Core Craft"
-    - button "Retroactive Setup Core Craft"
-    - button "Noticeable Info Dump Drafty Air"
-    - button "Floating Camera Drafty Air"
-    - button "The Disclosure Map Core Craft"
-    - button "Status Drift Core Craft"
-    - button "Stakes Signal Workshop Diagnostic"
-    - button "Body Knows Best Cliché Clinic"
+    - button "Interior Weather Workshop Diagnostic · edited"
     - button "Friction / Obstacle Workshop Diagnostic"
-    - button "Micro-Tension Workshop Diagnostic"
-    - button "First Domino Core Craft · edited"
-    - button "Overpacked Suitcase Drafty Air"
-    - button "Misbelief Engine Core Craft"
-    - button "Residue Beat Core Craft"
-    - button "Frictive Want Core Craft"
-    - button "Dropped Thread Drafty Air"
-    - button "Anchor in Reality Workshop Diagnostic"
-    - button "The Mind's Eye Core Craft"
     - button "Make the Familiar Strange Cliché Clinic"
-    - button "Concrete Over Cloudy Cliché Clinic"
-    - button "Character North Star Core Craft"
-    - button "Interior Weather Workshop Diagnostic"
-    - button "Character Hunger Workshop Diagnostic"
-    - button "World Detail That Matters Workshop Diagnostic"
-    - button "Driving Too Fast Drafty Air"
-    - button "Start After the Storm Core Craft"
-    - button "Honne & Tatemae Core Craft"
+    - button "Dropped Thread Drafty Air"
+    - button "Misbelief Engine Core Craft"
     - button "Stock Footage Moment Drafty Air"
+    - button "World Detail That Matters Workshop Diagnostic"
+    - button "Residue Beat Core Craft"
+    - button "Stakes Signal Workshop Diagnostic"
     - button "First Thought, Fourth Try Cliché Clinic"
+    - button "Turn / Shift Workshop Diagnostic"
+    - button "Concrete Over Cloudy Cliché Clinic"
+    - button "Micro-Tension Workshop Diagnostic"
+    - button "Frictive Want Core Craft"
+    - button "Honne & Tatemae Core Craft"
+    - button "Driving Too Fast Drafty Air"
+    - button "Overpacked Suitcase Drafty Air"
+    - button "The Disclosure Map Core Craft"
+    - button "Character Hunger Workshop Diagnostic"
+    - button "Kishōtenketsu Turn Core Craft"
+    - button "Anchor in Reality Workshop Diagnostic"
+    - button "Character North Star Core Craft"
+    - button "Body Knows Best Cliché Clinic"
+    - button "Start After the Storm Core Craft"
+    - button "Floating Camera Drafty Air"
+    - button "Retroactive Setup Core Craft"
+    - button "The Mind's Eye Core Craft"
+    - button "First Domino Core Craft · edited"
+    - button "Status Drift Core Craft"
+    - button "Noticeable Info Dump Drafty Air"
 - navigation "Page navigation":
   - link "Back to the arcade":
     - /url: arcade.html
 - contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Not
 ```
 
-## State 26  (reached by: step 36: Pencils on)
+## State 27  (reached by: step 36: Pencils on)
 ```
 - banner:
   - link "The cabinet":
@@ -1247,12 +1293,12 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Turn / Shift, front of card":
-    - img "Cut-paper picture for Turn / Shift"
+  - article "Interior Weather, front of card":
+    - img "Cut-paper picture for Interior Weather"
     - text: Workshop Diagnostic
-    - heading "Turn / Shift" [level=2]
-    - paragraph: The situation or understanding changes direction
-    - text: No. 20 / 30
+    - heading "Interior Weather" [level=2]
+    - paragraph: What is going on inside the character
+    - text: No. 18 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1275,47 +1321,6 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 27  (reached by: step 38: Shuffle)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - text: IN BUILD
-  - 'button "Mode: Light. Tap for Dark."'
-- heading "Writerly Moves v1.0" [level=1]
-- main:
-  - article "Stock Footage Moment, front of card":
-    - img "Cut-paper picture for Stock Footage Moment"
-    - text: Drafty Air
-    - button "Change the picture"
-    - heading "Stock Footage Moment" [level=2]
-    - button "Edit Move name"
-    - paragraph: Generic where specific is needed
-    - button "Edit One-line hook"
-    - text: No. 24 / 30
-    - button "Turn over"
-  - button "Previous card": Back
-  - button "Next card"
-  - navigation "Deck controls":
-    - text: Group
-    - combobox "Group":
-      - option "All cards (30)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (6)"
-      - option "Cliché Clinic (4)"
-    - button "Browse"
-    - button "Pencils on" [pressed]
-    - button "Shuffle"
-    - button "Deck tools"
-- navigation "Page navigation":
-  - link "Back to the arcade":
-    - /url: arcade.html
-- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
-- status: Shuffled
-```
-
 ## State 28  (reached by: step 40: Duplicate this card)
 ```
 - banner:
@@ -1326,15 +1331,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Stock Footage Moment (copy), front of card":
-    - img "Cut-paper picture for Stock Footage Moment (copy)"
-    - text: Drafty Air
+  - article "Interior Weather (copy), front of card":
+    - img "Cut-paper picture for Interior Weather (copy)"
+    - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Stock Footage Moment (copy)" [level=2]
+    - heading "Interior Weather (copy)" [level=2]
     - button "Edit Move name"
-    - paragraph: Generic where specific is needed
+    - paragraph: What is going on inside the character
     - button "Edit One-line hook"
-    - text: No. 25 / 31
+    - text: No. 19 / 31
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1343,8 +1348,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -1372,17 +1377,17 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
     - button "Shuffle"
     - button "Deck tools"
   - region "Choose a picture":
-    - heading "Pick a picture for Stock Footage Moment (copy)" [level=2]
+    - heading "Pick a picture for Interior Weather (copy)" [level=2]
     - paragraph: Tap a picture. It saves right away and takes you back to the card.
-    - button "First Domino"
+    - button "First Domino" [pressed]
     - button "Character North Star"
     - button "Misbelief Engine"
     - button "Frictive Want"
@@ -1405,7 +1410,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Overpacked Suitcase"
     - button "Floating Camera"
     - button "Dropped Thread"
-    - button "Stock Footage Moment" [pressed]
+    - button "Stock Footage Moment"
     - button "Driving Too Fast"
     - button "Noticeable Info Dump"
     - button "First Thought, Fourth Try"
@@ -1430,17 +1435,17 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Stock Footage Moment (copy), front of card":
-    - img "Cut-paper picture for Stock Footage Moment (copy)"
-    - text: Drafty Air
+  - article "Interior Weather (copy), front of card":
+    - img "Cut-paper picture for Interior Weather (copy)"
+    - text: Workshop Diagnostic
     - button "Change the picture"
     - text: Move name
-    - textbox "Move name": Stock Footage Moment (copy)
+    - textbox "Move name": Interior Weather (copy)
     - button "Done"
     - button "Cancel"
-    - paragraph: Generic where specific is needed
+    - paragraph: What is going on inside the character
     - button "Edit One-line hook"
-    - text: No. 25 / 31
+    - text: No. 19 / 31
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1449,8 +1454,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -1473,18 +1478,18 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Stock Footage Moment (copy), front of card":
-    - img "Cut-paper picture for Stock Footage Moment (copy)"
-    - text: Drafty Air
+  - article "Interior Weather (copy), front of card":
+    - img "Cut-paper picture for Interior Weather (copy)"
+    - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Stock Footage Moment (copy)" [level=2]
+    - heading "Interior Weather (copy)" [level=2]
     - button "Edit Move name"
     - text: One-line hook
-    - textbox "One-line hook": Generic where specific is needed
+    - textbox "One-line hook": What is going on inside the character
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - text: No. 25 / 31
+    - text: No. 19 / 31
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1493,8 +1498,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -1517,15 +1522,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Stock Footage Moment (copy), front of card":
-    - img "Cut-paper picture for Stock Footage Moment (copy)"
-    - text: Drafty Air
+  - article "Interior Weather (copy), front of card":
+    - img "Cut-paper picture for Interior Weather (copy)"
+    - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Stock Footage Moment (copy)" [level=2]
+    - heading "Interior Weather (copy)" [level=2]
     - button "Edit Move name"
-    - paragraph: Generic where specific is needed
+    - paragraph: What is going on inside the character
     - button "Edit One-line hook"
-    - text: No. 25 / 31
+    - text: No. 19 / 31
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1534,8 +1539,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -1558,20 +1563,20 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Stock Footage Moment (copy), back of card":
-    - img "Small picture for Stock Footage Moment (copy)"
-    - paragraph: Drafty Air
-    - heading "Stock Footage Moment (copy)" [level=2]
+  - article "Interior Weather (copy), back of card":
+    - img "Small picture for Interior Weather (copy)"
+    - paragraph: Workshop Diagnostic
+    - heading "Interior Weather (copy)" [level=2]
     - paragraph: What it is
-    - paragraph: A beat that feels generic, like borrowed movie stock instead of this specific story.
+    - paragraph: Add a definition
     - button "Edit What it is"
     - paragraph: Try this
-    - paragraph: "Reader test: Could this drop into a dozen other stories? Make it specific to this character."
+    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
     - button "Edit Try this"
     - paragraph: Literary lens
     - paragraph: No lens yet
     - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 25 / 31
+    - text: No. 19 / 31
     - button "Turn back"
   - button "Previous card": Back
   - button "Next card"
@@ -1580,8 +1585,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -1604,22 +1609,22 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Stock Footage Moment (copy), back of card":
-    - img "Small picture for Stock Footage Moment (copy)"
-    - paragraph: Drafty Air
-    - heading "Stock Footage Moment (copy)" [level=2]
+  - article "Interior Weather (copy), back of card":
+    - img "Small picture for Interior Weather (copy)"
+    - paragraph: Workshop Diagnostic
+    - heading "Interior Weather (copy)" [level=2]
     - text: What it is
-    - textbox "What it is": A beat that feels generic, like borrowed movie stock instead of this specific story.
+    - textbox "What it is"
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
     - paragraph: Try this
-    - paragraph: "Reader test: Could this drop into a dozen other stories? Make it specific to this character."
+    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
     - button "Edit Try this"
     - paragraph: Literary lens
     - paragraph: No lens yet
     - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 25 / 31
+    - text: No. 19 / 31
     - button "Turn back"
   - button "Previous card": Back
   - button "Next card"
@@ -1628,8 +1633,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -1652,22 +1657,22 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Stock Footage Moment (copy), back of card":
-    - img "Small picture for Stock Footage Moment (copy)"
-    - paragraph: Drafty Air
-    - heading "Stock Footage Moment (copy)" [level=2]
+  - article "Interior Weather (copy), back of card":
+    - img "Small picture for Interior Weather (copy)"
+    - paragraph: Workshop Diagnostic
+    - heading "Interior Weather (copy)" [level=2]
     - paragraph: What it is
     - paragraph: Add a definition
     - button "Edit What it is"
     - text: Try this
-    - textbox "Try this": "Reader test: Could this drop into a dozen other stories? Make it specific to this character."
+    - textbox "Try this": "Test: Could we guess the emotional state from this alone? Show it through what they notice."
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
     - paragraph: Literary lens
     - paragraph: No lens yet
     - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 25 / 31
+    - text: No. 19 / 31
     - button "Turn back"
   - button "Previous card": Back
   - button "Next card"
@@ -1676,8 +1681,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -1700,22 +1705,22 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Stock Footage Moment (copy), back of card":
-    - img "Small picture for Stock Footage Moment (copy)"
-    - paragraph: Drafty Air
-    - heading "Stock Footage Moment (copy)" [level=2]
+  - article "Interior Weather (copy), back of card":
+    - img "Small picture for Interior Weather (copy)"
+    - paragraph: Workshop Diagnostic
+    - heading "Interior Weather (copy)" [level=2]
     - paragraph: What it is
     - paragraph: Add a definition
     - button "Edit What it is"
     - paragraph: Try this
-    - paragraph: "Reader test: Could this drop into a dozen other stories? Make it specific to this character."
+    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
     - button "Edit Try this"
     - text: Literary lens (quote; use " / " between lines)
     - textbox "Literary lens (quote; use \" / \" between lines)"
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - text: No. 25 / 31
+    - text: No. 19 / 31
     - button "Turn back"
   - button "Previous card": Back
   - button "Next card"
@@ -1724,8 +1729,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -1738,7 +1743,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 37  (reached by: step 52: Turn back)
+## State 37  (reached by: step 53: Previous card)
 ```
 - banner:
   - link "The cabinet":
@@ -1748,15 +1753,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Stock Footage Moment (copy), front of card":
-    - img "Cut-paper picture for Stock Footage Moment (copy)"
-    - text: Drafty Air
+  - article "Interior Weather, front of card":
+    - img "Cut-paper picture for Interior Weather"
+    - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Stock Footage Moment (copy)" [level=2]
+    - heading "Interior Weather" [level=2]
     - button "Edit Move name"
-    - paragraph: Generic where specific is needed
+    - paragraph: What is going on inside the character
     - button "Edit One-line hook"
-    - text: No. 25 / 31
+    - text: No. 18 / 31
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1765,8 +1770,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -1779,48 +1784,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 38  (reached by: step 53: Previous card)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - text: IN BUILD
-  - 'button "Mode: Light. Tap for Dark."'
-- heading "Writerly Moves v1.0" [level=1]
-- main:
-  - article "Stock Footage Moment, front of card":
-    - img "Cut-paper picture for Stock Footage Moment"
-    - text: Drafty Air
-    - button "Change the picture"
-    - heading "Stock Footage Moment" [level=2]
-    - button "Edit Move name"
-    - paragraph: Generic where specific is needed
-    - button "Edit One-line hook"
-    - text: No. 24 / 31
-    - button "Turn over"
-  - button "Previous card": Back
-  - button "Next card"
-  - navigation "Deck controls":
-    - text: Group
-    - combobox "Group":
-      - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
-      - option "Cliché Clinic (4)"
-    - button "Browse"
-    - button "Pencils on" [pressed]
-    - button "Shuffle"
-    - button "Deck tools"
-- navigation "Page navigation":
-  - link "Back to the arcade":
-    - /url: arcade.html
-- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
-- status: Cleared
-```
-
-## State 39  (reached by: step 55: Browse)
+## State 38  (reached by: step 55: Browse)
 ```
 - banner:
   - link "The cabinet":
@@ -1835,8 +1799,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "One card"
     - button "Pencils on" [pressed]
@@ -1860,14 +1824,14 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Friction / Obstacle Workshop Diagnostic"
     - button "Micro-Tension Workshop Diagnostic"
     - button "World Detail That Matters Workshop Diagnostic"
-    - button "Interior Weather Workshop Diagnostic"
+    - button "Interior Weather Workshop Diagnostic · edited"
+    - button "Interior Weather (copy) Workshop Diagnostic · edited"
     - button "Stakes Signal Workshop Diagnostic"
-    - button "Turn / Shift Workshop Diagnostic · edited"
+    - button "Turn / Shift Workshop Diagnostic"
     - button "Overpacked Suitcase Drafty Air"
     - button "Floating Camera Drafty Air"
     - button "Dropped Thread Drafty Air"
     - button "Stock Footage Moment Drafty Air"
-    - button "Stock Footage Moment (copy) Drafty Air · edited"
     - button "Driving Too Fast Drafty Air"
     - button "Noticeable Info Dump Drafty Air"
     - button "First Thought, Fourth Try Cliché Clinic"
@@ -1877,10 +1841,10 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - navigation "Page navigation":
   - link "Back to the arcade":
     - /url: arcade.html
-- contentinfo: Writerly Moves v1.0 ·
+- contentinfo: Writerly Moves v
 ```
 
-## State 40  (reached by: step 57: Pencils on)
+## State 39  (reached by: step 57: Pencils on)
 ```
 - banner:
   - link "The cabinet":
@@ -1904,8 +1868,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils off"
@@ -1918,7 +1882,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 41  (reached by: step 58: Pencils off)
+## State 40  (reached by: step 58: Pencils off)
 ```
 - banner:
   - link "The cabinet":
@@ -1945,8 +1909,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -1959,7 +1923,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 42  (reached by: step 59: Shuffle)
+## State 41  (reached by: step 59: Shuffle)
 ```
 - banner:
   - link "The cabinet":
@@ -1969,15 +1933,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Stakes Signal, front of card":
-    - img "Cut-paper picture for Stakes Signal"
+  - article "World Detail That Matters, front of card":
+    - img "Cut-paper picture for World Detail That Matters"
     - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Stakes Signal" [level=2]
+    - heading "World Detail That Matters" [level=2]
     - button "Edit Move name"
-    - paragraph: Why this matters, what could be gained or lost
+    - paragraph: A specific detail that quietly carries meaning
     - button "Edit One-line hook"
-    - text: No. 19 / 31
+    - text: No. 17 / 31
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1986,8 +1950,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2000,7 +1964,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Shuffled
 ```
 
-## State 43  (reached by: step 60: Deck tools)
+## State 42  (reached by: step 60: Deck tools)
 ```
 - banner:
   - link "The cabinet":
@@ -2015,8 +1979,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2024,7 +1988,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Deck tools"
   - region "Deck tools":
     - heading "This card" [level=2]
-    - paragraph: Stakes Signal
+    - paragraph: World Detail That Matters
     - paragraph:
       - text: Group
       - combobox "Group":
@@ -2049,10 +2013,10 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - heading "How this deck works" [level=2]
     - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
     - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
-    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads cl
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the c
 ```
 
-## State 44  (reached by: step 62: Delete this card)
+## State 43  (reached by: step 62: Delete this card)
 ```
 - banner:
   - link "The cabinet":
@@ -2067,8 +2031,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (9)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2076,7 +2040,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Deck tools"
   - region "Deck tools":
     - heading "This card" [level=2]
-    - paragraph: Stakes Signal
+    - paragraph: World Detail That Matters
     - paragraph:
       - text: Group
       - combobox "Group":
@@ -2101,10 +2065,10 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - heading "How this deck works" [level=2]
     - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
     - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
-    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so th
 ```
 
-## State 45  (reached by: step 64: Add a new card)
+## State 44  (reached by: step 64: Add a new card)
 ```
 - banner:
   - link "The cabinet":
@@ -2133,8 +2097,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2147,7 +2111,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Deleted
 ```
 
-## State 46  (reached by: step 65: Change the picture)
+## State 45  (reached by: step 65: Change the picture)
 ```
 - banner:
   - link "The cabinet":
@@ -2162,8 +2126,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2210,7 +2174,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Deleted
 ```
 
-## State 47  (reached by: step 66: Misbelief Engine)
+## State 46  (reached by: step 66: Misbelief Engine)
 ```
 - banner:
   - link "The cabinet":
@@ -2237,8 +2201,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2251,7 +2215,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Picture changed
 ```
 
-## State 48  (reached by: step 69: Edit One-line hook)
+## State 47  (reached by: step 69: Edit One-line hook)
 ```
 - banner:
   - link "The cabinet":
@@ -2281,8 +2245,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2295,7 +2259,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 49  (reached by: step 71: Turn over)
+## State 48  (reached by: step 71: Turn over)
 ```
 - banner:
   - link "The cabinet":
@@ -2327,8 +2291,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2341,7 +2305,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 50  (reached by: step 72: Edit What it is)
+## State 49  (reached by: step 72: Edit What it is)
 ```
 - banner:
   - link "The cabinet":
@@ -2375,8 +2339,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2389,7 +2353,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 51  (reached by: step 74: Edit Try this)
+## State 50  (reached by: step 74: Edit Try this)
 ```
 - banner:
   - link "The cabinet":
@@ -2423,8 +2387,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2437,7 +2401,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 52  (reached by: step 75: Edit Literary lens (quote; use " / " between lines))
+## State 51  (reached by: step 75: Edit Literary lens (quote; use " / " between lines))
 ```
 - banner:
   - link "The cabinet":
@@ -2471,8 +2435,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2485,7 +2449,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 53  (reached by: step 76: Turn back)
+## State 52  (reached by: step 76: Turn back)
 ```
 - banner:
   - link "The cabinet":
@@ -2512,8 +2476,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2526,7 +2490,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 54  (reached by: step 77: Previous card)
+## State 53  (reached by: step 77: Previous card)
 ```
 - banner:
   - link "The cabinet":
@@ -2553,8 +2517,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2567,7 +2531,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 55  (reached by: step 79: Browse)
+## State 54  (reached by: step 79: Browse)
 ```
 - banner:
   - link "The cabinet":
@@ -2582,8 +2546,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "One card"
     - button "Pencils on" [pressed]
@@ -2606,14 +2570,14 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Character Hunger Workshop Diagnostic"
     - button "Friction / Obstacle Workshop Diagnostic"
     - button "Micro-Tension Workshop Diagnostic"
-    - button "World Detail That Matters Workshop Diagnostic"
-    - button "Interior Weather Workshop Diagnostic"
-    - button "Turn / Shift Workshop Diagnostic · edited"
+    - button "Interior Weather Workshop Diagnostic · edited"
+    - button "Interior Weather (copy) Workshop Diagnostic · edited"
+    - button "Stakes Signal Workshop Diagnostic"
+    - button "Turn / Shift Workshop Diagnostic"
     - button "Overpacked Suitcase Drafty Air"
     - button "Floating Camera Drafty Air"
     - button "Dropped Thread Drafty Air"
     - button "Stock Footage Moment Drafty Air"
-    - button "Stock Footage Moment (copy) Drafty Air · edited"
     - button "Driving Too Fast Drafty Air"
     - button "Noticeable Info Dump Drafty Air"
     - button "First Thought, Fourth Try Cliché Clinic"
@@ -2624,10 +2588,10 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - navigation "Page navigation":
   - link "Back to the arcade":
     - /url: arcade.html
-- contentinfo: Writerly Moves v1.0 · 30 m
+- contentinfo: Writerly Moves v1.0 · 30 moves fr
 ```
 
-## State 56  (reached by: step 80: Character North Star Core Craft)
+## State 55  (reached by: step 80: Character North Star Core Craft)
 ```
 - banner:
   - link "The cabinet":
@@ -2656,8 +2620,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2670,7 +2634,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 57  (reached by: step 81: Edit Small note under the hook)
+## State 56  (reached by: step 81: Edit Small note under the hook)
 ```
 - banner:
   - link "The cabinet":
@@ -2702,8 +2666,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2716,7 +2680,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 58  (reached by: step 82: Pencils on)
+## State 57  (reached by: step 82: Pencils on)
 ```
 - banner:
   - link "The cabinet":
@@ -2741,8 +2705,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils off"
@@ -2755,7 +2719,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 59  (reached by: step 83: Pencils off)
+## State 58  (reached by: step 83: Pencils off)
 ```
 - banner:
   - link "The cabinet":
@@ -2784,8 +2748,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2798,7 +2762,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 60  (reached by: step 84: Edit Small note under the hook)
+## State 59  (reached by: step 84: Edit Small note under the hook)
 ```
 - banner:
   - link "The cabinet":
@@ -2830,8 +2794,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2842,6 +2806,47 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - /url: arcade.html
 - contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
 - status: Cleared
+```
+
+## State 60  (reached by: step 85: Shuffle)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Kishōtenketsu Turn, front of card":
+    - img "Cut-paper picture for Kishōtenketsu Turn"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Kishōtenketsu Turn" [level=2]
+    - button "Edit Move name"
+    - paragraph: Surprise through juxtaposition, not conflict
+    - button "Edit One-line hook"
+    - text: No. 05 / 31
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (31)" [selected]
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Shuffled
 ```
 
 ## State 61  (reached by: step 86: Deck tools)
@@ -2859,8 +2864,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2868,7 +2873,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Deck tools"
   - region "Deck tools":
     - heading "This card" [level=2]
-    - paragraph: New Move
+    - paragraph: Kishōtenketsu Turn
     - paragraph:
       - text: Group
       - combobox "Group":
@@ -2893,8 +2898,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - heading "How this deck works" [level=2]
     - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
     - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
-    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads clean.
-
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card rea
 ```
 
 ## State 62  (reached by: step 87: Start over from the original 30)
@@ -2912,8 +2916,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -2921,7 +2925,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Deck tools"
   - region "Deck tools":
     - heading "This card" [level=2]
-    - paragraph: New Move
+    - paragraph: Kishōtenketsu Turn
     - paragraph:
       - text: Group
       - combobox "Group":
@@ -2946,8 +2950,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - heading "How this deck works" [level=2]
     - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
     - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
-    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads clean.
-  
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads
 ```
 
 ## State 63  (reached by: step 88: Tap again to erase every edit)
@@ -2965,8 +2968,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -3017,8 +3020,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - combobox "Group":
       - option "All cards (31)" [selected]
       - option "Core Craft (13)"
-      - option "Workshop Diagnostic (7)"
-      - option "Drafty Air (7)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
     - button "Pencils on" [pressed]
@@ -3330,15 +3333,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Floating Camera, front of card":
-    - img "Cut-paper picture for Floating Camera"
-    - text: Drafty Air
+  - article "Anchor in Reality, front of card":
+    - img "Cut-paper picture for Anchor in Reality"
+    - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Floating Camera" [level=2]
+    - heading "Anchor in Reality" [level=2]
     - button "Edit Move name"
-    - paragraph: Lost POV or ungrounded space
+    - paragraph: Grounds us in who, where, and when
     - button "Edit One-line hook"
-    - text: No. 22 / 30
+    - text: No. 13 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -3371,20 +3374,20 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Floating Camera, front of card":
-    - img "Cut-paper picture for Floating Camera"
-    - text: Drafty Air
+  - article "Anchor in Reality, front of card":
+    - img "Cut-paper picture for Anchor in Reality"
+    - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Floating Camera" [level=2]
+    - heading "Anchor in Reality" [level=2]
     - button "Edit Move name"
-    - paragraph: Lost POV or ungrounded space
+    - paragraph: Grounds us in who, where, and when
     - button "Edit One-line hook"
     - text: Small note under the hook
     - textbox "Small note under the hook"
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - text: No. 22 / 30
+    - text: No. 13 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -3430,7 +3433,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Shuffle"
     - button "Deck tools"
   - region "Choose a picture":
-    - heading "Pick a picture for Floating Camera" [level=2]
+    - heading "Pick a picture for Anchor in Reality" [level=2]
     - paragraph: Tap a picture. It saves right away and takes you back to the card.
     - button "First Domino"
     - button "Character North Star"
@@ -3444,7 +3447,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Retroactive Setup"
     - button "Status Drift"
     - button "Honne & Tatemae"
-    - button "Anchor in Reality"
+    - button "Anchor in Reality" [pressed]
     - button "Character Hunger"
     - button "Friction / Obstacle"
     - button "Micro-Tension"
@@ -3453,7 +3456,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Stakes Signal"
     - button "Turn / Shift"
     - button "Overpacked Suitcase"
-    - button "Floating Camera" [pressed]
+    - button "Floating Camera"
     - button "Dropped Thread"
     - button "Stock Footage Moment"
     - button "Driving Too Fast"
@@ -3480,17 +3483,17 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Floating Camera, front of card":
-    - img "Cut-paper picture for Floating Camera"
-    - text: Drafty Air
+  - article "Anchor in Reality, front of card":
+    - img "Cut-paper picture for Anchor in Reality"
+    - text: Workshop Diagnostic
     - button "Change the picture"
     - text: Move name
-    - textbox "Move name": Floating Camera
+    - textbox "Move name": Anchor in Reality
     - button "Done"
     - button "Cancel"
-    - paragraph: Lost POV or ungrounded space
+    - paragraph: Grounds us in who, where, and when
     - button "Edit One-line hook"
-    - text: No. 22 / 30
+    - text: No. 13 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -3523,18 +3526,18 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Floating Camera, front of card":
-    - img "Cut-paper picture for Floating Camera"
-    - text: Drafty Air
+  - article "Anchor in Reality, front of card":
+    - img "Cut-paper picture for Anchor in Reality"
+    - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Floating Camera" [level=2]
+    - heading "Anchor in Reality" [level=2]
     - button "Edit Move name"
     - text: One-line hook
-    - textbox "One-line hook": Lost POV or ungrounded space
+    - textbox "One-line hook": Grounds us in who, where, and when
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - text: No. 22 / 30
+    - text: No. 13 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -3576,75 +3579,75 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - step 14: pressed "Next card" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
 - step 15: pressed "Pencils on" -> state 12. Heard: no sound. Announced: nothing announced
 - step 16: pressed "Pencils off" -> state 5. Heard: no sound. Announced: nothing announced
-- step 17: pressed "Shuffle" -> state 13. Heard: no sound. Announced: Workshop Diagnostic Turn / Shift The situation or understanding changes direction No. 20 / 30Turn over Back Next card | Shuffled
+- step 17: pressed "Shuffle" -> state 13. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 30Turn over Back Next card | Shuffled
 - step 18: pressed "Deck tools" -> state 14. Heard: no sound. Announced: nothing announced
-- step 19: pressed "Edit the small note under the hook" -> state 15. Heard: no sound. Announced: Workshop Diagnostic Turn / Shift The situation or understanding changes direction Small note under the hook DoneCancel Clear this field No. 20 / 30Turn over Back Next card
+- step 19: pressed "Edit the small note under the hook" -> state 15. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character Small note under the hook DoneCancel Clear this field No. 18 / 30Turn over Back Next card
 - step 20: pressed "Change the picture" -> state 16. Heard: no sound. Announced: nothing announced
-- step 21: pressed "First Domino" -> state 17. Heard: no sound. Announced: Workshop Diagnostic Turn / Shift The situation or understanding changes direction No. 20 / 30Turn over Back Next card | Picture changed
-- step 22: pressed "Edit Move name" -> state 18. Heard: no sound. Announced: Workshop Diagnostic Move name DoneCancel The situation or understanding changes direction No. 20 / 30Turn over Back Next card
-- step 23: pressed "Done" -> state 17. Heard: no sound. Announced: Workshop Diagnostic Turn / Shift The situation or understanding changes direction No. 20 / 30Turn over Back Next card | Saved
-- step 24: pressed "Edit One-line hook" -> state 19. Heard: no sound. Announced: Workshop Diagnostic Turn / Shift One-line hook The situation or understanding changes direction DoneCancel Clear this field No. 20 / 30Turn over Back Next card
-- step 25: pressed "Cancel" -> state 13. Heard: no sound. Announced: Workshop Diagnostic Turn / Shift The situation or understanding changes direction No. 20 / 30Turn over Back Next card
-- step 26: pressed "Turn over" -> state 20. Heard: no sound. Announced: Workshop DiagnosticTurn / Shift What it isThe situation or understanding changes direction through a reveal, reversal, decision, or emotional flip. Try thisTest: If you cut this, would the story stay 
-- step 27: pressed "Edit What it is" -> state 21. Heard: no sound. Announced: Workshop DiagnosticTurn / Shift What it is The situation or understanding changes direction through a reveal, reversal, decision, or emotional flip. DoneCancel Clear this field Try thisTest: If you cu
-- step 28: pressed "Clear this field" -> state 20. Heard: no sound. Announced: Workshop DiagnosticTurn / Shift What it isAdd a definition Try thisTest: If you cut this, would the story stay the same? If yes, it's not a real turn. Literary lensNo lens yet No. 20 / 30Turn back Bac | Cleared
-- step 29: pressed "Edit Try this" -> state 22. Heard: no sound. Announced: Workshop DiagnosticTurn / Shift What it isAdd a definition Try this Test: If you cut this, would the story stay the same? If yes, it's not a real turn. DoneCancel Clear this field Literary lensNo lens
-- step 30: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 23. Heard: no sound. Announced: Workshop DiagnosticTurn / Shift What it isAdd a definition Try thisTest: If you cut this, would the story stay the same? If yes, it's not a real turn. Literary lens (quote; use " / " between lines) Do
-- step 31: pressed "Turn back" -> state 13. Heard: no sound. Announced: Workshop Diagnostic Turn / Shift The situation or understanding changes direction No. 20 / 30Turn over Back Next card
-- step 32: pressed "Previous card" -> state 24. Heard: no sound. Announced: Cliché Clinic First Thought, Fourth Try Force past the obvious image No. 27 / 30Turn over Back Next card
-- step 33: pressed "Next card" -> state 13. Heard: no sound. Announced: Workshop Diagnostic Turn / Shift The situation or understanding changes direction No. 20 / 30Turn over Back Next card
-- step 34: pressed "Browse" -> state 25. Heard: no sound. Announced: nothing announced
-- step 35: pressed "Turn / Shift Workshop Diagnostic · edited" -> state 17. Heard: no sound. Announced: nothing announced
-- step 36: pressed "Pencils on" -> state 26. Heard: no sound. Announced: nothing announced
+- step 21: pressed "First Domino" -> state 17. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 30Turn over Back Next card | Picture changed
+- step 22: pressed "Edit Move name" -> state 18. Heard: no sound. Announced: Workshop Diagnostic Move name DoneCancel What is going on inside the character No. 18 / 30Turn over Back Next card
+- step 23: pressed "Done" -> state 17. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 30Turn over Back Next card | Saved
+- step 24: pressed "Edit One-line hook" -> state 19. Heard: no sound. Announced: Workshop Diagnostic Interior Weather One-line hook What is going on inside the character DoneCancel Clear this field No. 18 / 30Turn over Back Next card
+- step 25: pressed "Cancel" -> state 13. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 30Turn over Back Next card
+- step 26: pressed "Turn over" -> state 20. Heard: no sound. Announced: Workshop DiagnosticInterior Weather What it isShows what is going on inside: thought, feeling, judgment, rationalizing, surprise. Try thisTest: Could we guess the emotional state from this alone? Show
+- step 27: pressed "Edit What it is" -> state 21. Heard: no sound. Announced: Workshop DiagnosticInterior Weather What it is Shows what is going on inside: thought, feeling, judgment, rationalizing, surprise. DoneCancel Clear this field Try thisTest: Could we guess the emotiona
+- step 28: pressed "Clear this field" -> state 22. Heard: no sound. Announced: Workshop DiagnosticInterior Weather What it isAdd a definition Try thisTest: Could we guess the emotional state from this alone? Show it through what they notice. Literary lensNo lens yet No. 18 / 30T | Cleared
+- step 29: pressed "Edit Try this" -> state 23. Heard: no sound. Announced: Workshop DiagnosticInterior Weather What it isAdd a definition Try this Test: Could we guess the emotional state from this alone? Show it through what they notice. DoneCancel Clear this field Literary
+- step 30: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 24. Heard: no sound. Announced: Workshop DiagnosticInterior Weather What it isAdd a definition Try thisTest: Could we guess the emotional state from this alone? Show it through what they notice. Literary lens (quote; use " / " betwe
+- step 31: pressed "Turn back" -> state 17. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 30Turn over Back Next card
+- step 32: pressed "Previous card" -> state 25. Heard: no sound. Announced: Drafty Air Noticeable Info Dump Exposition stalling momentum No. 26 / 30Turn over Back Next card
+- step 33: pressed "Next card" -> state 13. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 30Turn over Back Next card
+- step 34: pressed "Browse" -> state 26. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Interior Weather Workshop Diagnostic · edited" -> state 17. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Pencils on" -> state 27. Heard: no sound. Announced: nothing announced
 - step 37: pressed "Pencils off" -> state 13. Heard: no sound. Announced: nothing announced
-- step 38: pressed "Shuffle" -> state 27. Heard: no sound. Announced: Drafty Air Stock Footage Moment Generic where specific is needed No. 24 / 30Turn over Back Next card | Shuffled
+- step 38: pressed "Shuffle" -> state 13. Heard: no sound. Announced: Shuffled
 - step 39: pressed "Deck tools" -> state 14. Heard: no sound. Announced: nothing announced
-- step 40: pressed "Duplicate this card" -> state 28. Heard: no sound. Announced: Drafty Air Stock Footage Moment (copy) Generic where specific is needed No. 25 / 31Turn over Back Next card | Duplicated
+- step 40: pressed "Duplicate this card" -> state 28. Heard: no sound. Announced: Workshop Diagnostic Interior Weather (copy) What is going on inside the character No. 19 / 31Turn over Back Next card | Duplicated
 - step 41: pressed "Change the picture" -> state 29. Heard: no sound. Announced: nothing announced
 - step 42: pressed "Character North Star" -> state 28. Heard: no sound. Announced: Picture changed
-- step 43: pressed "Edit Move name" -> state 30. Heard: no sound. Announced: Drafty Air Move name DoneCancel Generic where specific is needed No. 25 / 31Turn over Back Next card
-- step 44: pressed "Done" -> state 28. Heard: no sound. Announced: Drafty Air Stock Footage Moment (copy) Generic where specific is needed No. 25 / 31Turn over Back Next card | Saved
-- step 45: pressed "Edit One-line hook" -> state 31. Heard: no sound. Announced: Drafty Air Stock Footage Moment (copy) One-line hook Generic where specific is needed DoneCancel Clear this field No. 25 / 31Turn over Back Next card
-- step 46: pressed "Cancel" -> state 32. Heard: no sound. Announced: Drafty Air Stock Footage Moment (copy) Generic where specific is needed No. 25 / 31Turn over Back Next card
-- step 47: pressed "Turn over" -> state 33. Heard: no sound. Announced: Drafty AirStock Footage Moment (copy) What it isA beat that feels generic, like borrowed movie stock instead of this specific story. Try thisReader test: Could this drop into a dozen other stories? Ma
-- step 48: pressed "Edit What it is" -> state 34. Heard: no sound. Announced: Drafty AirStock Footage Moment (copy) What it is A beat that feels generic, like borrowed movie stock instead of this specific story. DoneCancel Clear this field Try thisReader test: Could this drop i
-- step 49: pressed "Clear this field" -> state 33. Heard: no sound. Announced: Drafty AirStock Footage Moment (copy) What it isAdd a definition Try thisReader test: Could this drop into a dozen other stories? Make it specific to this character. Literary lensNo lens yet No. 25 /  | Cleared
-- step 50: pressed "Edit Try this" -> state 35. Heard: no sound. Announced: Drafty AirStock Footage Moment (copy) What it isAdd a definition Try this Reader test: Could this drop into a dozen other stories? Make it specific to this character. DoneCancel Clear this field Liter
-- step 51: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 36. Heard: no sound. Announced: Drafty AirStock Footage Moment (copy) What it isAdd a definition Try thisReader test: Could this drop into a dozen other stories? Make it specific to this character. Literary lens (quote; use " / " be
-- step 52: pressed "Turn back" -> state 37. Heard: no sound. Announced: Drafty Air Stock Footage Moment (copy) Generic where specific is needed No. 25 / 31Turn over Back Next card
-- step 53: pressed "Previous card" -> state 38. Heard: no sound. Announced: Drafty Air Stock Footage Moment Generic where specific is needed No. 24 / 31Turn over Back Next card
-- step 54: pressed "Next card" -> state 37. Heard: no sound. Announced: Drafty Air Stock Footage Moment (copy) Generic where specific is needed No. 25 / 31Turn over Back Next card
-- step 55: pressed "Browse" -> state 39. Heard: no sound. Announced: nothing announced
+- step 43: pressed "Edit Move name" -> state 30. Heard: no sound. Announced: Workshop Diagnostic Move name DoneCancel What is going on inside the character No. 19 / 31Turn over Back Next card
+- step 44: pressed "Done" -> state 28. Heard: no sound. Announced: Workshop Diagnostic Interior Weather (copy) What is going on inside the character No. 19 / 31Turn over Back Next card | Saved
+- step 45: pressed "Edit One-line hook" -> state 31. Heard: no sound. Announced: Workshop Diagnostic Interior Weather (copy) One-line hook What is going on inside the character DoneCancel Clear this field No. 19 / 31Turn over Back Next card
+- step 46: pressed "Cancel" -> state 32. Heard: no sound. Announced: Workshop Diagnostic Interior Weather (copy) What is going on inside the character No. 19 / 31Turn over Back Next card
+- step 47: pressed "Turn over" -> state 33. Heard: no sound. Announced: Workshop DiagnosticInterior Weather (copy) What it isAdd a definition Try thisTest: Could we guess the emotional state from this alone? Show it through what they notice. Literary lensNo lens yet No. 1
+- step 48: pressed "Edit What it is" -> state 34. Heard: no sound. Announced: Workshop DiagnosticInterior Weather (copy) What it is DoneCancel Clear this field Try thisTest: Could we guess the emotional state from this alone? Show it through what they notice. Literary lensNo le
+- step 49: pressed "Clear this field" -> state 33. Heard: no sound. Announced: Workshop DiagnosticInterior Weather (copy) What it isAdd a definition Try thisTest: Could we guess the emotional state from this alone? Show it through what they notice. Literary lensNo lens yet No. 1 | Cleared
+- step 50: pressed "Edit Try this" -> state 35. Heard: no sound. Announced: Workshop DiagnosticInterior Weather (copy) What it isAdd a definition Try this Test: Could we guess the emotional state from this alone? Show it through what they notice. DoneCancel Clear this field L
+- step 51: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 36. Heard: no sound. Announced: Workshop DiagnosticInterior Weather (copy) What it isAdd a definition Try thisTest: Could we guess the emotional state from this alone? Show it through what they notice. Literary lens (quote; use " / 
+- step 52: pressed "Turn back" -> state 32. Heard: no sound. Announced: Workshop Diagnostic Interior Weather (copy) What is going on inside the character No. 19 / 31Turn over Back Next card
+- step 53: pressed "Previous card" -> state 37. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 31Turn over Back Next card
+- step 54: pressed "Next card" -> state 32. Heard: no sound. Announced: Workshop Diagnostic Interior Weather (copy) What is going on inside the character No. 19 / 31Turn over Back Next card
+- step 55: pressed "Browse" -> state 38. Heard: no sound. Announced: nothing announced
 - step 56: pressed "First Domino Core Craft · edited" -> state 0. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 31Turn over Back Next card
-- step 57: pressed "Pencils on" -> state 40. Heard: no sound. Announced: nothing announced
-- step 58: pressed "Pencils off" -> state 41. Heard: no sound. Announced: nothing announced
-- step 59: pressed "Shuffle" -> state 42. Heard: no sound. Announced: Workshop Diagnostic Stakes Signal Why this matters, what could be gained or lost No. 19 / 31Turn over Back Next card | Shuffled
-- step 60: pressed "Deck tools" -> state 43. Heard: no sound. Announced: nothing announced
-- step 61: pressed "Undo my edits on this card" -> state 43. Heard: no sound. Announced: Card restored
-- step 62: pressed "Delete this card" -> state 44. Heard: no sound. Announced: nothing announced
-- step 63: pressed "Tap again to delete" -> state 43. Heard: no sound. Announced: Deleted
-- step 64: pressed "Add a new card" -> state 45. Heard: no sound. Announced: Core Craft Move name DoneCancel Add a one-line hook No. 31 / 31Turn over Back Next card
-- step 65: pressed "Change the picture" -> state 46. Heard: no sound. Announced: nothing announced
-- step 66: pressed "Misbelief Engine" -> state 47. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card | Picture changed
-- step 67: pressed "Edit Move name" -> state 45. Heard: no sound. Announced: Core Craft Move name DoneCancel Add a one-line hook No. 31 / 31Turn over Back Next card
-- step 68: pressed "Done" -> state 47. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card | Saved
-- step 69: pressed "Edit One-line hook" -> state 48. Heard: no sound. Announced: Core Craft New Move One-line hook DoneCancel Clear this field No. 31 / 31Turn over Back Next card
-- step 70: pressed "Cancel" -> state 47. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
-- step 71: pressed "Turn over" -> state 49. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card
-- step 72: pressed "Edit What it is" -> state 50. Heard: no sound. Announced: Core CraftNew Move What it is DoneCancel Clear this field Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card
-- step 73: pressed "Clear this field" -> state 49. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card | Cleared
-- step 74: pressed "Edit Try this" -> state 51. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try this DoneCancel Clear this field Literary lensNo lens yet No. 31 / 31Turn back Back Next card
-- step 75: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 52. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lens (quote; use " / " between lines) DoneCancel Clear this field No. 31 / 31Turn back Back Next card
-- step 76: pressed "Turn back" -> state 53. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
-- step 77: pressed "Previous card" -> state 54. Heard: no sound. Announced: Cliché Clinic Body Knows Best Embodied emotion, not named emotion No. 30 / 31Turn over Back Next card
-- step 78: pressed "Next card" -> state 53. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
-- step 79: pressed "Browse" -> state 55. Heard: no sound. Announced: nothing announced
-- step 80: pressed "Character North Star Core Craft" -> state 56. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by was Volitional Torque No. 02 / 31Turn over Back Next card
-- step 81: pressed "Edit Small note under the hook" -> state 57. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by Small note under the hook DoneCancel Clear this field No. 02 / 31Turn over Back Next card
-- step 82: pressed "Pencils on" -> state 58. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by was Volitional Torque No. 02 / 31Turn over Back Next card
-- step 83: pressed "Pencils off" -> state 59. Heard: no sound. Announced: nothing announced
-- step 84: pressed "Edit Small note under the hook" -> state 60. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by Small note under the hook DoneCancel Clear this field No. 02 / 31Turn over Back Next card
-- step 85: pressed "Shuffle" -> state 47. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card | Shuffled
+- step 57: pressed "Pencils on" -> state 39. Heard: no sound. Announced: nothing announced
+- step 58: pressed "Pencils off" -> state 40. Heard: no sound. Announced: nothing announced
+- step 59: pressed "Shuffle" -> state 41. Heard: no sound. Announced: Workshop Diagnostic World Detail That Matters A specific detail that quietly carries meaning No. 17 / 31Turn over Back Next card | Shuffled
+- step 60: pressed "Deck tools" -> state 42. Heard: no sound. Announced: nothing announced
+- step 61: pressed "Undo my edits on this card" -> state 42. Heard: no sound. Announced: Card restored
+- step 62: pressed "Delete this card" -> state 43. Heard: no sound. Announced: nothing announced
+- step 63: pressed "Tap again to delete" -> state 42. Heard: no sound. Announced: Deleted
+- step 64: pressed "Add a new card" -> state 44. Heard: no sound. Announced: Core Craft Move name DoneCancel Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 65: pressed "Change the picture" -> state 45. Heard: no sound. Announced: nothing announced
+- step 66: pressed "Misbelief Engine" -> state 46. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card | Picture changed
+- step 67: pressed "Edit Move name" -> state 44. Heard: no sound. Announced: Core Craft Move name DoneCancel Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 68: pressed "Done" -> state 46. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card | Saved
+- step 69: pressed "Edit One-line hook" -> state 47. Heard: no sound. Announced: Core Craft New Move One-line hook DoneCancel Clear this field No. 31 / 31Turn over Back Next card
+- step 70: pressed "Cancel" -> state 46. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 71: pressed "Turn over" -> state 48. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card
+- step 72: pressed "Edit What it is" -> state 49. Heard: no sound. Announced: Core CraftNew Move What it is DoneCancel Clear this field Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card
+- step 73: pressed "Clear this field" -> state 48. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card | Cleared
+- step 74: pressed "Edit Try this" -> state 50. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try this DoneCancel Clear this field Literary lensNo lens yet No. 31 / 31Turn back Back Next card
+- step 75: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 51. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lens (quote; use " / " between lines) DoneCancel Clear this field No. 31 / 31Turn back Back Next card
+- step 76: pressed "Turn back" -> state 52. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 77: pressed "Previous card" -> state 53. Heard: no sound. Announced: Cliché Clinic Body Knows Best Embodied emotion, not named emotion No. 30 / 31Turn over Back Next card
+- step 78: pressed "Next card" -> state 52. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 79: pressed "Browse" -> state 54. Heard: no sound. Announced: nothing announced
+- step 80: pressed "Character North Star Core Craft" -> state 55. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by was Volitional Torque No. 02 / 31Turn over Back Next card
+- step 81: pressed "Edit Small note under the hook" -> state 56. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by Small note under the hook DoneCancel Clear this field No. 02 / 31Turn over Back Next card
+- step 82: pressed "Pencils on" -> state 57. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by was Volitional Torque No. 02 / 31Turn over Back Next card
+- step 83: pressed "Pencils off" -> state 58. Heard: no sound. Announced: nothing announced
+- step 84: pressed "Edit Small note under the hook" -> state 59. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by Small note under the hook DoneCancel Clear this field No. 02 / 31Turn over Back Next card
+- step 85: pressed "Shuffle" -> state 60. Heard: no sound. Announced: Core Craft Kishōtenketsu Turn Surprise through juxtaposition, not conflict No. 05 / 31Turn over Back Next card | Shuffled
 - step 86: pressed "Deck tools" -> state 61. Heard: no sound. Announced: nothing announced
 - step 87: pressed "Start over from the original 30" -> state 62. Heard: no sound. Announced: nothing announced
 - step 88: pressed "Tap again to erase every edit" -> state 63. Heard: no sound. Announced: Back to the original 30
@@ -3670,15 +3673,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - step 108: pressed "Misbelief Engine Core Craft" -> state 68. Heard: no sound. Announced: Core Craft Misbelief Engine The false survival rule that distorts every choice No. 03 / 30Turn over Back Next card
 - step 109: pressed "Pencils on" -> state 69. Heard: no sound. Announced: nothing announced
 - step 110: pressed "Pencils off" -> state 70. Heard: no sound. Announced: nothing announced
-- step 111: pressed "Shuffle" -> state 71. Heard: no sound. Announced: Drafty Air Floating Camera Lost POV or ungrounded space No. 22 / 30Turn over Back Next card | Shuffled
+- step 111: pressed "Shuffle" -> state 71. Heard: no sound. Announced: Workshop Diagnostic Anchor in Reality Grounds us in who, where, and when No. 13 / 30Turn over Back Next card | Shuffled
 - step 112: pressed "Deck tools" -> state 14. Heard: no sound. Announced: nothing announced
-- step 113: pressed "Edit the small note under the hook" -> state 72. Heard: no sound. Announced: Drafty Air Floating Camera Lost POV or ungrounded space Small note under the hook DoneCancel Clear this field No. 22 / 30Turn over Back Next card
+- step 113: pressed "Edit the small note under the hook" -> state 72. Heard: no sound. Announced: Workshop Diagnostic Anchor in Reality Grounds us in who, where, and when Small note under the hook DoneCancel Clear this field No. 13 / 30Turn over Back Next card
 - step 114: pressed "Change the picture" -> state 73. Heard: no sound. Announced: nothing announced
-- step 115: pressed "Kishōtenketsu Turn" -> state 71. Heard: no sound. Announced: Drafty Air Floating Camera Lost POV or ungrounded space No. 22 / 30Turn over Back Next card | Picture changed
-- step 116: pressed "Edit Move name" -> state 74. Heard: no sound. Announced: Drafty Air Move name DoneCancel Lost POV or ungrounded space No. 22 / 30Turn over Back Next card
-- step 117: pressed "Done" -> state 71. Heard: no sound. Announced: Drafty Air Floating Camera Lost POV or ungrounded space No. 22 / 30Turn over Back Next card | Saved
-- step 118: pressed "Edit One-line hook" -> state 75. Heard: no sound. Announced: Drafty Air Floating Camera One-line hook Lost POV or ungrounded space DoneCancel Clear this field No. 22 / 30Turn over Back Next card
-- step 119: pressed "Cancel" -> state 71. Heard: no sound. Announced: Drafty Air Floating Camera Lost POV or ungrounded space No. 22 / 30Turn over Back Next card
+- step 115: pressed "Kishōtenketsu Turn" -> state 71. Heard: no sound. Announced: Workshop Diagnostic Anchor in Reality Grounds us in who, where, and when No. 13 / 30Turn over Back Next card | Picture changed
+- step 116: pressed "Edit Move name" -> state 74. Heard: no sound. Announced: Workshop Diagnostic Move name DoneCancel Grounds us in who, where, and when No. 13 / 30Turn over Back Next card
+- step 117: pressed "Done" -> state 71. Heard: no sound. Announced: Workshop Diagnostic Anchor in Reality Grounds us in who, where, and when No. 13 / 30Turn over Back Next card | Saved
+- step 118: pressed "Edit One-line hook" -> state 75. Heard: no sound. Announced: Workshop Diagnostic Anchor in Reality One-line hook Grounds us in who, where, and when DoneCancel Clear this field No. 13 / 30Turn over Back Next card
+- step 119: pressed "Cancel" -> state 71. Heard: no sound. Announced: Workshop Diagnostic Anchor in Reality Grounds us in who, where, and when No. 13 / 30Turn over Back Next card
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

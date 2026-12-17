@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — sandbags.html
 
-build sandbags.html · md5 b5333c69a38286bbf3fe975614361d15 · crawled 2026-12-14T19:20:38+0000 · viewport 400x840
+build sandbags.html · md5 b5333c69a38286bbf3fe975614361d15 · crawled 2026-12-17T23:03:55+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -227,7 +227,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> drop the word A -> drop 
 - button "Fly the next piece"
 - button "Fly this one again"
 - paragraph: "Sandbags, a Tight Spiral Studios production for EN195 Creative Writing, MassBay Community College. Stagecraft: Matt Walsh. Tight Spiral Studios · walshero@gmail.com. Single-file, offline, stores nothing. A strike is never shame. That word was holding the piece up, and now you know it by feel. Excerpts from four pieces by Matt Walsh, used by the author. Art: original cut-paper SVG, CC0, Tight Spiral Paper Craft."
-- paragraph: Last updated December 14, 2026 · v46 ac1602f · v49
+- paragraph: Last updated December 17, 2026 · v46 ac1602f · v49
 - text: TIGHT SPIRAL STUDIOS Play. Notice. Design.
 - navigation "Page navigation":
   - link "Back to the arcade":
@@ -260,7 +260,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> drop the word A -> drop 
 - button "Fly the next piece"
 - button "Fly this one again"
 - paragraph: "Sandbags, a Tight Spiral Studios production for EN195 Creative Writing, MassBay Community College. Stagecraft: Matt Walsh. Tight Spiral Studios · walshero@gmail.com. Single-file, offline, stores nothing. A strike is never shame. That word was holding the piece up, and now you know it by feel. Excerpts from four pieces by Matt Walsh, used by the author. Art: original cut-paper SVG, CC0, Tight Spiral Paper Craft."
-- paragraph: Last updated December 14, 2026 · v46 ac1602f · v49
+- paragraph: Last updated December 17, 2026 · v46 ac1602f · v49
 - text: TIGHT SPIRAL STUDIOS Play. Notice. Design.
 - navigation "Page navigation":
   - link "Back to the arcade":

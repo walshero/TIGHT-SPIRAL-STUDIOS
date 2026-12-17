@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — ai-resilient-assignment.html
 
-build ai-resilient-assignment.html · md5 d2346cf4ca3ae3e1ea5efa051b8ffd9c · crawled 2026-12-14T19:11:38+0000 · viewport 400x840
+build ai-resilient-assignment.html · md5 e81dd8c38922408908902b98213ff481 · crawled 2026-12-17T22:53:18+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -16,8 +16,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -46,11 +47,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Not yet"
   - text: "2"
   - heading "Process collected" [level=3]
-  - paragraph: Are drafts, outlines, notes, or annotations submitted and actually counted toward the grade?
-  - group "Process collected — your answer":
-    - button "Built in"
-    - button "Partly"
-    - butto
+  - paragraph: Are drafts, outlines, notes, or annotations submitted and actually counted towa
 ```
 
 ## State 1  (reached by: step 0: BUILT IN)
@@ -59,8 +56,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -89,11 +87,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Not yet"
   - text: "2"
   - heading "Process collected" [level=3]
-  - paragraph: Are drafts, outlines, notes, or annotations submitted and actually counted toward the grade?
-  - group "Process collected — your answer":
-    - button "Built in"
-    - button "Partly"
- 
+  - paragraph: Are drafts, outlines, notes, or annotations submitted and actually co
 ```
 
 ## State 2  (reached by: step 1: PARTLY)
@@ -102,8 +96,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -130,8 +125,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Built in"
     - button "Partly" [pressed]
     - button "Not yet"
-  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing — silence is the exact gap students named, and it's the cheapest fix here. 2
-  - 
+  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports foun
 ```
 
 ## State 3  (reached by: step 2: NOT YET)
@@ -140,8 +134,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -168,8 +163,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Built in"
     - button "Partly"
     - button "Not yet" [pressed]
-  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing — silence is the exact gap students named, and it's the cheapest fix here. 2
-  - 
+  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports foun
 ```
 
 ## State 4  (reached by: step 3: STANCE A Encouraged, with disclosure)
@@ -178,8 +172,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -206,8 +201,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Built in"
     - button "Partly"
     - button "Not yet" [pressed]
-  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing — silence is the exact gap students named, and it's the cheapest fix here. 2
-  - 
+  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports foun
 ```
 
 ## State 5  (reached by: step 4: STANCE B Allowed for specific stages only)
@@ -216,8 +210,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -244,8 +239,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Built in"
     - button "Partly"
     - button "Not yet" [pressed]
-  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing — silence is the exact gap students named, and it's the cheapest fix here. 2
-  - 
+  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports foun
 ```
 
 ## State 6  (reached by: step 5: STANCE C Not permitted on this work)
@@ -254,8 +248,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -282,8 +277,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Built in"
     - button "Partly"
     - button "Not yet" [pressed]
-  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing — silence is the exact gap students named, and it's the cheapest fix here. 2
-  - 
+  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports foun
 ```
 
 ## State 7  (reached by: step 6: Copy the packet)
@@ -292,8 +286,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -320,8 +315,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Built in"
     - button "Partly"
     - button "Not yet" [pressed]
-  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing — silence is the exact gap students named, and it's the cheapest fix here. 2
-  - 
+  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports foun
 ```
 
 ## State 8  (reached by: step 10: BUILT IN)
@@ -330,8 +324,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -360,11 +355,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Not yet"
   - text: "2"
   - heading "Process collected" [level=3]
-  - paragraph: Are drafts, outlines, notes, or annotations submitted and actually counted toward the grade?
-  - group "Process collected — your answer":
-    - button "Built in"
-    - button "Partly"
- 
+  - paragraph: Are drafts, outlines, notes, or annotations submitted and actually co
 ```
 
 ## State 9  (reached by: step 11: PARTLY)
@@ -373,8 +364,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -401,8 +393,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Built in"
     - button "Partly" [pressed]
     - button "Not yet"
-  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing — silence is the exact gap students named, and it's the cheapest fix here. 2
-  - 
+  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports foun
 ```
 
 ## State 10  (reached by: step 12: NOT YET)
@@ -411,8 +402,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -439,8 +431,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Built in"
     - button "Partly"
     - button "Not yet" [pressed]
-  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing — silence is the exact gap students named, and it's the cheapest fix here. 2
-  - 
+  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports foun
 ```
 
 ## State 11  (reached by: step 13: STANCE B Allowed for specific stages only)
@@ -449,8 +440,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -477,8 +469,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Built in"
     - button "Partly"
     - button "Not yet" [pressed]
-  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing — silence is the exact gap students named, and it's the cheapest fix here. 2
-  - 
+  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports foun
 ```
 
 ## State 12  (reached by: step 16: BUILT IN)
@@ -487,8 +478,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -517,11 +509,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Not yet"
   - text: "2"
   - heading "Process collected" [level=3]
-  - paragraph: Are drafts, outlines, notes, or annotations submitted and actually counted toward the grade?
-  - group "Process collected — your answer":
-    - button "Built in"
-    - button "Partly"
- 
+  - paragraph: Are drafts, outlines, notes, or annotations submitted and actually co
 ```
 
 ## State 13  (reached by: step 17: PARTLY)
@@ -530,8 +518,9 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
   - heading "Make the assignment AI-resilient — and say so on the syllabus." [level=1]:
     - text: Make the assignment
@@ -558,8 +547,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
     - button "Built in"
     - button "Partly" [pressed]
     - button "Not yet"
-  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing — silence is the exact gap students named, and it's the cheapest fix here. 2
-  - 
+  - text: Redesign move Add one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports foun
 ```
 
 ## Steps: what you pressed, what you heard

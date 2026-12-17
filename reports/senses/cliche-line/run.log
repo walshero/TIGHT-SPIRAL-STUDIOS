@@ -5,26 +5,41 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./cliche-line.html
   SENSES CRAWL  cliche-line.html  md5 80ed25f21c7806bc249ff35651aa3581
     states 2 · steps 11 · audio sources 0 · page errors 0 · external requests 0
     coverage SHALLOW  1/3 screens reached: startScreen  (never reached: waveScreen, overScreen)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-line/manifest.json
+-- goal routes
+  ROUTE wave (Masher) REACHED #waveScreen in 19.8 s, 35 inputs
+  ROUTE over (Struggler) REACHED #overScreen in 181.4 s, 1 inputs
+  coverage with routes FULL  3/3
 -- ears
   STUDIO EARS · LAYER 1  cliche-line.html  md5 80ed25f21c7806bc249ff35651aa3581
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
   STUDIO FINGERS · PLAY  cliche-line.html  md5 80ed25f21c7806bc249ff35651aa3581  (11 taps, 2 states)
-  HALT  P3 shallow: never reached waveScreen, overScreen
-  VERDICT HALT
+  VERDICT PASS
 -- feel
   FEEL PROBE  cliche-line.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 319  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 320  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under div#startScreen.screen in this state, so a tap cannot reach it
     WARN F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./cliche-line.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
@@ -33,5 +48,5 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
 -- personas
   PERSONAS  cliche-line.html  md5 80ed25f21c7806bc249ff35651aa3581
     sighted.md 33 lines · ear.md 39 lines · fingers-states.json: 0 under-floor targets across 2 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-line; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-line; they predict, the founder's play grades)
+exit=0

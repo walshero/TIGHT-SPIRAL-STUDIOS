@@ -5,30 +5,46 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./xenos-mail-drop.html
   SENSES CRAWL  xenos-mail-drop.html  md5 e5b9a190925a554c3caf3409b7ba1fc2
-    states 40 · steps 120 · audio sources 511 · page errors 0 · external requests 0
+    states 47 · steps 120 · audio sources 614 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-mail-drop/manifest.json
   (no .screen census: single-scene build, coverage not judged)
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/xenos-mail-drop.json)
 -- ears
   STUDIO EARS · LAYER 1  xenos-mail-drop.html  md5 e5b9a190925a554c3caf3409b7ba1fc2
-  VERDICT  PASS
-    WARN  E5 SIGHT ALONE  5 of 39 state changes carry no sound, vibration or announcement: step 2 "Ready"; step 68 "3: Pizza Parlor"; step 71 "Read aloud"; step 74 "3: Pizza Parlor"; step 99 "Send to 1, Pizza Parlor". [CITED] XAG 103.
-    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Your inbox', 'before_dbfs': -180, 'after_press_dbfs': -180, 'action_spent': True, 'after_second_press_dbfs': -180}
-    fact  channels: {'state_changes': 39, 'with_sound': 31, 'with_vibration': 0, 'with_announcement': 25, 'sight_only': 5}
-    fact  level: {'peak_linear': 0.3093, 'rms_max_dbfs': -19.7}
+  VERDICT  HALT
+    HALT  E2 MUTE WORKS  pressing "Sound on" left the speaker at -40.1 dBFS (floor -70). [CITED] WCAG 2.2 SC 1.4.2.
+    WARN  E2 MUTE RESTORE  second press gave -180 dBFS against -22.5 before muting.
+    WARN  E5 SIGHT ALONE  5 of 46 state changes carry no sound, vibration or announcement: step 2 "Ready"; step 54 "1: Cab Driver (you, saves th"; step 76 "Read aloud"; step 86 "3: Cab Driver"; step 96 "4: Animal Nutritionist". [CITED] XAG 103.
+    fact  mute: {'found': True, 'control': 'Sound on', 'before_dbfs': -22.5, 'after_press_dbfs': -40.1, 'label_after': 'Sound off', 'after_second_press_dbfs': -180}
+    fact  channels: {'state_changes': 46, 'with_sound': 41, 'with_vibration': 0, 'with_announcement': 31, 'sight_only': 5}
+    fact  level: {'peak_linear': 0.3131, 'rms_max_dbfs': -19.7}
 -- fingers play
-  STUDIO FINGERS · PLAY  xenos-mail-drop.html  md5 e5b9a190925a554c3caf3409b7ba1fc2  (120 taps, 40 states)
+  STUDIO FINGERS · PLAY  xenos-mail-drop.html  md5 e5b9a190925a554c3caf3409b7ba1fc2  (120 taps, 47 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  xenos-mail-drop.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 299  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 305  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap summary: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./xenos-mail-drop.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
@@ -36,6 +52,6 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  xenos-mail-drop.html  md5 e5b9a190925a554c3caf3409b7ba1fc2
-    sighted.md 408 lines · ear.md 339 lines · fingers-states.json: 0 under-floor targets across 40 states
-== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-mail-drop; they predict, the founder's play grades)
-exit=0
+    sighted.md 457 lines · ear.md 376 lines · fingers-states.json: 0 under-floor targets across 47 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-mail-drop; they predict, the founder's play grades)
+exit=1

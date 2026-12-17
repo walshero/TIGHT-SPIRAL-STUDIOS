@@ -1,0 +1,20 @@
+[
+ {
+  "id": "table",
+  "persona": "Explorer",
+  "goal": "#s-table",
+  "reached": true,
+  "seconds": 1.4,
+  "inputs": 3,
+  "expect": true
+ },
+ {
+  "id": "poem",
+  "persona": "Completer",
+  "goal": "#s-poem",
+  "reached": true,
+  "seconds": 4.3,
+  "inputs": 13,
+  "expect": true
+ }
+]

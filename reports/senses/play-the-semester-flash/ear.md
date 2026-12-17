@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — play-the-semester-flash.html
 
-build play-the-semester-flash.html · md5 def986b32986f4ae5d6b734fb1d226ce · crawled 2026-12-14T19:16:43+0000 · viewport 400x840
+build play-the-semester-flash.html · md5 def986b32986f4ae5d6b734fb1d226ce · crawled 2026-12-17T22:59:49+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -26,7 +26,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
   - paragraph: The semester plays the same either way. This just sets how a score gets in.
   - button "I'm a student I'll say where I am with the flash piece — honor system, no proof needed."
   - button "I'm the instructor I'll paste a score block I exported from my Google Sheet."
-- text: "Tight Spiral Studios · walshero@gmail.com — Play the Semester, Flash Fiction slice. A score (your own, or pasted from the instructor's Sheet) opens the tool that fits. No proof, no verifying, no roster, nothing sent or stored. Single file, offline. Privacy: seat labels only, never full names. The real grade still lives in the gradebook, entered by the instructor. How this was made: the founder's playable-semester idea, scoped to one genre and built on the honor system (Carry-Out pattern) so it stays FERPA-clean and offline. Green-free slate placeholder pending the palette pick. Last updated December 14, 2026 · v14 d701f4e"
+- text: "Tight Spiral Studios · walshero@gmail.com — Play the Semester, Flash Fiction slice. A score (your own, or pasted from the instructor's Sheet) opens the tool that fits. No proof, no verifying, no roster, nothing sent or stored. Single file, offline. Privacy: seat labels only, never full names. The real grade still lives in the gradebook, entered by the instructor. How this was made: the founder's playable-semester idea, scoped to one genre and built on the honor system (Carry-Out pattern) so it stays FERPA-clean and offline. Green-free slate placeholder pending the palette pick. Last updated December 17, 2026 · v14 d701f4e"
 - navigation "Page navigation":
   - link "Back to Play the Semester":
     - /url: play-the-semester.html
@@ -55,7 +55,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - radio "I have a rough draft — it's probably too long / baggy"
     - radio "It's drafted and I want to sharpen it for workshop"
   - button "Open what fits →" [disabled]
-- text: "Tight Spiral Studios · walshero@gmail.com — Play the Semester, Flash Fiction slice. A score (your own, or pasted from the instructor's Sheet) opens the tool that fits. No proof, no verifying, no roster, nothing sent or stored. Single file, offline. Privacy: seat labels only, never full names. The real grade still lives in the gradebook, entered by the instructor. How this was made: the founder's playable-semester idea, scoped to one genre and built on the honor system (Carry-Out pattern) so it stays FERPA-clean and offline. Green-free slate placeholder pending the palette pick. Last updated December 14, 2026 · v14 d701f4e"
+- text: "Tight Spiral Studios · walshero@gmail.com — Play the Semester, Flash Fiction slice. A score (your own, or pasted from the instructor's Sheet) opens the tool that fits. No proof, no verifying, no roster, nothing sent or stored. Single file, offline. Privacy: seat labels only, never full names. The real grade still lives in the gradebook, entered by the instructor. How this was made: the founder's playable-semester idea, scoped to one genre and built on the honor system (Carry-Out pattern) so it stays FERPA-clean and offline. Green-free slate placeholder pending the palette pick. Last updated December 17, 2026 · v14 d701f4e"
 - navigation "Page navigation":
   - link "Back to Play the Semester":
     - /url: play-the-semester.html
@@ -84,7 +84,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - radio "I have a rough draft — it's probably too long / baggy"
     - radio "It's drafted and I want to sharpen it for workshop"
   - button "Open what fits →"
-- text: "Tight Spiral Studios · walshero@gmail.com — Play the Semester, Flash Fiction slice. A score (your own, or pasted from the instructor's Sheet) opens the tool that fits. No proof, no verifying, no roster, nothing sent or stored. Single file, offline. Privacy: seat labels only, never full names. The real grade still lives in the gradebook, entered by the instructor. How this was made: the founder's playable-semester idea, scoped to one genre and built on the honor system (Carry-Out pattern) so it stays FERPA-clean and offline. Green-free slate placeholder pending the palette pick. Last updated December 14, 2026 · v14 d701f4e"
+- text: "Tight Spiral Studios · walshero@gmail.com — Play the Semester, Flash Fiction slice. A score (your own, or pasted from the instructor's Sheet) opens the tool that fits. No proof, no verifying, no roster, nothing sent or stored. Single file, offline. Privacy: seat labels only, never full names. The real grade still lives in the gradebook, entered by the instructor. How this was made: the founder's playable-semester idea, scoped to one genre and built on the honor system (Carry-Out pattern) so it stays FERPA-clean and offline. Green-free slate placeholder pending the palette pick. Last updated December 17, 2026 · v14 d701f4e"
 - navigation "Page navigation":
   - link "Back to Play the Semester":
     - /url: play-the-semester.html
@@ -115,7 +115,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: workshop-wall.html
   - paragraph: If a game doesn’t open, it needs to be saved in the same folder as this file.
   - button "Pick a different spot"
-- text: "Tight Spiral Studios · walshero@gmail.com — Play the Semester, Flash Fiction slice. A score (your own, or pasted from the instructor's Sheet) opens the tool that fits. No proof, no verifying, no roster, nothing sent or stored. Single file, offline. Privacy: seat labels only, never full names. The real grade still lives in the gradebook, entered by the instructor. How this was made: the founder's playable-semester idea, scoped to one genre and built on the honor system (Carry-Out pattern) so it stays FERPA-clean and offline. Green-free slate placeholder pending the palette pick. Last updated December 14, 2026 · v14 d701f4e"
+- text: "Tight Spiral Studios · walshero@gmail.com — Play the Semester, Flash Fiction slice. A score (your own, or pasted from the instructor's Sheet) opens the tool that fits. No proof, no verifying, no roster, nothing sent or stored. Single file, offline. Privacy: seat labels only, never full names. The real grade still lives in the gradebook, entered by the instructor. How this was made: the founder's playable-semester idea, scoped to one genre and built on the honor system (Carry-Out pattern) so it stays FERPA-clean and offline. Green-free slate placeholder pending the palette pick. Last updated December 17, 2026 · v14 d701f4e"
 - navigation "Page navigation":
   - link "Back to Play the Semester":
     - /url: play-the-semester.html

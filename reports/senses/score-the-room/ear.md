@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — score-the-room.html
 
-build score-the-room.html · md5 b6395e765ddf785654945cc812885f6a · crawled 2026-12-17T15:31:00+0000 · viewport 400x840
+build score-the-room.html · md5 b6395e765ddf785654945cc812885f6a · crawled 2026-12-17T23:03:45+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

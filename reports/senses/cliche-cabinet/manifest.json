@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T19:11:30+0000",
+ "crawled": "2026-12-17T22:53:17+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -144,7 +144,7 @@
      "inView": false
     }
    ],
-   "text": "Turn your phone sideways\nto play The Clich\u00e9 Cabinet\nStudio\nCabinet\n\nLast updated December 14, 2026\n\nThe Clich\u00e9 Cabinet LAB\nKILL YOUR CLICH\u00c9S\nTIGHT SPIRAL STUDIOS\nARCADE \u00b7 3 CARTRIDGES\n1\nClich\u00e9 Field\nAFTER ASTEROIDS\n\nRead the drifting phrases. Fire the clich\u00e9s onto the pile; beam the living lines in to build a microfiction.\n\nRecognize. Fire vs. beam.\nINSERT \u00b7 PLAY\n2\nClich\u00e9 Line\nAFTER SPACE INVADERS\n\nA sentence locks behind a force field. Read it, then cut the clich\u00e9 before it reaches press \u2014 and spare every honest word.\n\nDiscipline. Read, then fire.\nINSERT \u00b7 PLAY\n3\nClich\u00e9 City\nAFTER TETRIS\n\nStack the clich\u00e9s you collected into a skyline. Rotate to fit, complete a floor, zone a district and raise a landmark.\n\nBuild. Place & rotate.\nINSERT \u00b7 PLAY\nCABINET DRAWER\n0 filed yet \u2014 every clich\u00e9 you clear in a game drops in here\nBack\nHome",
+   "text": "Turn your phone sideways\nto play The Clich\u00e9 Cabinet\nStudio\nCabinet\n\nLast updated December 17, 2026\n\nThe Clich\u00e9 Cabinet LAB\nKILL YOUR CLICH\u00c9S\nTIGHT SPIRAL STUDIOS\nARCADE \u00b7 3 CARTRIDGES\n1\nClich\u00e9 Field\nAFTER ASTEROIDS\n\nRead the drifting phrases. Fire the clich\u00e9s onto the pile; beam the living lines in to build a microfiction.\n\nRecognize. Fire vs. beam.\nINSERT \u00b7 PLAY\n2\nClich\u00e9 Line\nAFTER SPACE INVADERS\n\nA sentence locks behind a force field. Read it, then cut the clich\u00e9 before it reaches press \u2014 and spare every honest word.\n\nDiscipline. Read, then fire.\nINSERT \u00b7 PLAY\n3\nClich\u00e9 City\nAFTER TETRIS\n\nStack the clich\u00e9s you collected into a skyline. Rotate to fit, complete a floor, zone a district and raise a landmark.\n\nBuild. Place & rotate.\nINSERT \u00b7 PLAY\nCABINET DRAWER\n0 filed yet \u2014 every clich\u00e9 you clear in a game drops in here\nBack\nHome",
    "headings": [
     "The Clich\u00e9 Cabinet LAB",
     "Clich\u00e9 Field",
@@ -287,7 +287,7 @@
      "inView": true
     }
    ],
-   "text": "Turn your phone sideways\nto play The Clich\u00e9 Cabinet\nStudio\nCabinet\n\nLast updated December 14, 2026\n\nThe Clich\u00e9 Cabinet LAB\nKILL YOUR CLICH\u00c9S\nTIGHT SPIRAL STUDIOS\nARCADE \u00b7 3 CARTRIDGES\n1\nClich\u00e9 Field\nAFTER ASTEROIDS\n\nRead the drifting phrases. Fire the clich\u00e9s onto the pile; beam the living lines in to build a microfiction.\n\nRecognize. Fire vs. beam.\nINSERT \u00b7 PLAY\n2\nClich\u00e9 Line\nAFTER SPACE INVADERS\n\nA sentence locks behind a force field. Read it, then cut the clich\u00e9 before it reaches press \u2014 and spare every honest word.\n\nDiscipline. Read, then fire.\nINSERT \u00b7 PLAY\n3\nClich\u00e9 City\nAFTER TETRIS\n\nStack the clich\u00e9s you collected into a skyline. Rotate to fit, complete a floor, zone a district and raise a landmark.\n\nBuild. Place & rotate.\nINSERT \u00b7 PLAY\nCABINET DRAWER\n0 filed yet \u2014 every clich\u00e9 you clear in a game drops in here\nBack\nHome",
+   "text": "Turn your phone sideways\nto play The Clich\u00e9 Cabinet\nStudio\nCabinet\n\nLast updated December 17, 2026\n\nThe Clich\u00e9 Cabinet LAB\nKILL YOUR CLICH\u00c9S\nTIGHT SPIRAL STUDIOS\nARCADE \u00b7 3 CARTRIDGES\n1\nClich\u00e9 Field\nAFTER ASTEROIDS\n\nRead the drifting phrases. Fire the clich\u00e9s onto the pile; beam the living lines in to build a microfiction.\n\nRecognize. Fire vs. beam.\nINSERT \u00b7 PLAY\n2\nClich\u00e9 Line\nAFTER SPACE INVADERS\n\nA sentence locks behind a force field. Read it, then cut the clich\u00e9 before it reaches press \u2014 and spare every honest word.\n\nDiscipline. Read, then fire.\nINSERT \u00b7 PLAY\n3\nClich\u00e9 City\nAFTER TETRIS\n\nStack the clich\u00e9s you collected into a skyline. Rotate to fit, complete a floor, zone a district and raise a landmark.\n\nBuild. Place & rotate.\nINSERT \u00b7 PLAY\nCABINET DRAWER\n0 filed yet \u2014 every clich\u00e9 you clear in a game drops in here\nBack\nHome",
    "headings": [
     "The Clich\u00e9 Cabinet LAB",
     "Clich\u00e9 Field",
@@ -304,7 +304,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 1457,
+   "t_click": 1454,
    "box": [
     20,
     287,
@@ -325,7 +325,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2013,
+   "t_click": 2010,
    "box": [
     20,
     549,
@@ -346,7 +346,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 2939,
+   "t_click": 2931,
    "box": [
     20,
     412,
@@ -367,7 +367,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 3915,
+   "t_click": 3897,
    "box": [
     20,
     287,
@@ -388,7 +388,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4469,
+   "t_click": 4451,
    "box": [
     20,
     549,
@@ -409,7 +409,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 5377,
+   "t_click": 5360,
    "box": [
     20,
     412,
@@ -430,7 +430,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 6285,
+   "t_click": 6268,
    "box": [
     20,
     287,
@@ -451,7 +451,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6838,
+   "t_click": 6822,
    "box": [
     20,
     549,
@@ -472,7 +472,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 7746,
+   "t_click": 7731,
    "box": [
     20,
     412,
@@ -677,7 +677,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1458.6000000000058,
+  "first_gesture_ms": 1455.6000000000058,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

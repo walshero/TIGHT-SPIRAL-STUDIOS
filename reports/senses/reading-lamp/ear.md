@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — reading-lamp.html
 
-build reading-lamp.html · md5 eedddab2e62bd323946df86867f1536b · crawled 2026-12-14T19:17:01+0000 · viewport 400x840
+build reading-lamp.html · md5 eedddab2e62bd323946df86867f1536b · crawled 2026-12-17T23:00:57+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -141,9 +141,9 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - dialog "“quiet as a tomb”":
   - paragraph: “quiet as a tomb”
   - button "Back"
-  - button "filled with a silence that seemed to hold its breath"
   - button "quiet except for the fridge"
   - button "so quiet you could hear a pin drop"
+  - button "filled with a silence that seemed to hold its breath"
   - button "Keep it"
 - text: Tap a tired phrase. Watch the prints.
 ```
@@ -186,95 +186,14 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - dialog "“grinning from ear to ear”":
   - paragraph: “grinning from ear to ear”
   - button "Back"
-  - button "squinting into the sun, one hand hooked through the dog's collar"
-  - button "radiating pure happiness"
   - button "happy as a clam"
+  - button "radiating pure happiness"
+  - button "squinting into the sun, one hand hooked through the dog's collar"
   - button "Keep it"
 - text: Tap a tired phrase. Watch the prints.
 ```
 
-## State 6  (reached by: step 11: filled with a silence that seemed to hold its breath)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - 'button "Mode: Paper. Tap for Dim."'
-- button "Read it to the room"
-- main:
-  - paragraph:
-    - text: The kitchen was
-    - 'button "Change this line: filled with a silence that seemed to hold its breath"': filled with a silence that seemed to hold its breath
-    - text: .
-  - paragraph:
-    - text: I opened the shoebox and
-    - 'button "Change this line: the years came flooding back"': the years came flooding back
-    - text: .
-  - paragraph:
-    - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: grinning from ear to ear"': grinning from ear to ear
-    - text: ", the dog half out of frame."
-  - paragraph:
-    - text: Under it, the two of them on the porch steps,
-    - 'button "Change this line: young and carefree"': young and carefree
-    - text: .
-  - paragraph:
-    - text: We loaded the truck, and
-    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
-    - text: .
-  - paragraph: "Passage: studio draft for this prototype."
-  - navigation "Page navigation":
-    - link "Back to the arcade":
-      - /url: arcade.html
-      - text: Back
-- text: "Line updated: filled with a silence that seemed to hold its breath"
-```
-
-## State 7  (reached by: step 12: Change this line: filled with a silence that seemed to hold )
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - 'button "Mode: Paper. Tap for Dim."'
-- button "Read it to the room"
-- main:
-  - paragraph:
-    - text: The kitchen was
-    - 'button "Change this line: filled with a silence that seemed to hold its breath"': filled with a silence that seemed to hold its breath
-    - text: .
-  - paragraph:
-    - text: I opened the shoebox and
-    - 'button "Change this line: the years came flooding back"': the years came flooding back
-    - text: .
-  - paragraph:
-    - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: grinning from ear to ear"': grinning from ear to ear
-    - text: ", the dog half out of frame."
-  - paragraph:
-    - text: Under it, the two of them on the porch steps,
-    - 'button "Change this line: young and carefree"': young and carefree
-    - text: .
-  - paragraph:
-    - text: We loaded the truck, and
-    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
-    - text: .
-  - paragraph: "Passage: studio draft for this prototype."
-  - navigation "Page navigation":
-    - link "Back to the arcade":
-      - /url: arcade.html
-      - text: Back
-- dialog "“filled with a silence that seemed to hold its breath”":
-  - paragraph: “filled with a silence that seemed to hold its breath”
-  - button "Back"
-  - button "filled with a silence that seemed to hold its breath"
-  - button "quiet except for the fridge"
-  - button "so quiet you could hear a pin drop"
-  - button "Keep it"
-- text: "Line updated: filled with a silence that seemed to hold its breath"
-```
-
-## State 8  (reached by: step 13: quiet except for the fridge)
+## State 6  (reached by: step 11: quiet except for the fridge)
 ```
 - banner:
   - link "The cabinet":
@@ -311,7 +230,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - text: "Line updated: quiet except for the fridge"
 ```
 
-## State 9  (reached by: step 14: Change this line: quiet except for the fridge)
+## State 7  (reached by: step 12: Change this line: quiet except for the fridge)
 ```
 - banner:
   - link "The cabinet":
@@ -348,14 +267,14 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - dialog "“quiet except for the fridge”":
   - paragraph: “quiet except for the fridge”
   - button "Back"
-  - button "filled with a silence that seemed to hold its breath"
   - button "quiet except for the fridge"
   - button "so quiet you could hear a pin drop"
+  - button "filled with a silence that seemed to hold its breath"
   - button "Keep it"
 - text: "Line updated: quiet except for the fridge"
 ```
 
-## State 10  (reached by: step 15: so quiet you could hear a pin drop)
+## State 8  (reached by: step 13: so quiet you could hear a pin drop)
 ```
 - banner:
   - link "The cabinet":
@@ -392,7 +311,132 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - text: "Line updated: so quiet you could hear a pin drop"
 ```
 
-## State 11  (reached by: step 16: Change this line: so quiet you could hear a pin drop)
+## State 9  (reached by: step 14: Change this line: so quiet you could hear a pin drop)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Paper. Tap for Dim."'
+- button "Read it to the room"
+- main:
+  - paragraph:
+    - text: The kitchen was
+    - 'button "Change this line: so quiet you could hear a pin drop"': so quiet you could hear a pin drop
+    - text: .
+  - paragraph:
+    - text: I opened the shoebox and
+    - 'button "Change this line: the years came flooding back"': the years came flooding back
+    - text: .
+  - paragraph:
+    - text: On top was a Polaroid of my father at the lake,
+    - 'button "Change this line: grinning from ear to ear"': grinning from ear to ear
+    - text: ", the dog half out of frame."
+  - paragraph:
+    - text: Under it, the two of them on the porch steps,
+    - 'button "Change this line: young and carefree"': young and carefree
+    - text: .
+  - paragraph:
+    - text: We loaded the truck, and
+    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
+    - text: .
+  - paragraph: "Passage: studio draft for this prototype."
+  - navigation "Page navigation":
+    - link "Back to the arcade":
+      - /url: arcade.html
+      - text: Back
+- dialog "“so quiet you could hear a pin drop”":
+  - paragraph: “so quiet you could hear a pin drop”
+  - button "Back"
+  - button "quiet except for the fridge"
+  - button "so quiet you could hear a pin drop"
+  - button "filled with a silence that seemed to hold its breath"
+  - button "Keep it"
+- text: "Line updated: so quiet you could hear a pin drop"
+```
+
+## State 10  (reached by: step 15: filled with a silence that seemed to hold its breath)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Paper. Tap for Dim."'
+- button "Read it to the room"
+- main:
+  - paragraph:
+    - text: The kitchen was
+    - 'button "Change this line: filled with a silence that seemed to hold its breath"': filled with a silence that seemed to hold its breath
+    - text: .
+  - paragraph:
+    - text: I opened the shoebox and
+    - 'button "Change this line: the years came flooding back"': the years came flooding back
+    - text: .
+  - paragraph:
+    - text: On top was a Polaroid of my father at the lake,
+    - 'button "Change this line: grinning from ear to ear"': grinning from ear to ear
+    - text: ", the dog half out of frame."
+  - paragraph:
+    - text: Under it, the two of them on the porch steps,
+    - 'button "Change this line: young and carefree"': young and carefree
+    - text: .
+  - paragraph:
+    - text: We loaded the truck, and
+    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
+    - text: .
+  - paragraph: "Passage: studio draft for this prototype."
+  - navigation "Page navigation":
+    - link "Back to the arcade":
+      - /url: arcade.html
+      - text: Back
+- text: "Line updated: filled with a silence that seemed to hold its breath"
+```
+
+## State 11  (reached by: step 16: Change this line: filled with a silence that seemed to hold )
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Paper. Tap for Dim."'
+- button "Read it to the room"
+- main:
+  - paragraph:
+    - text: The kitchen was
+    - 'button "Change this line: filled with a silence that seemed to hold its breath"': filled with a silence that seemed to hold its breath
+    - text: .
+  - paragraph:
+    - text: I opened the shoebox and
+    - 'button "Change this line: the years came flooding back"': the years came flooding back
+    - text: .
+  - paragraph:
+    - text: On top was a Polaroid of my father at the lake,
+    - 'button "Change this line: grinning from ear to ear"': grinning from ear to ear
+    - text: ", the dog half out of frame."
+  - paragraph:
+    - text: Under it, the two of them on the porch steps,
+    - 'button "Change this line: young and carefree"': young and carefree
+    - text: .
+  - paragraph:
+    - text: We loaded the truck, and
+    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
+    - text: .
+  - paragraph: "Passage: studio draft for this prototype."
+  - navigation "Page navigation":
+    - link "Back to the arcade":
+      - /url: arcade.html
+      - text: Back
+- dialog "“filled with a silence that seemed to hold its breath”":
+  - paragraph: “filled with a silence that seemed to hold its breath”
+  - button "Back"
+  - button "quiet except for the fridge"
+  - button "so quiet you could hear a pin drop"
+  - button "filled with a silence that seemed to hold its breath"
+  - button "Keep it"
+- text: "Line updated: filled with a silence that seemed to hold its breath"
+```
+
+## State 12  (reached by: step 19: happy as a clam)
 ```
 - banner:
   - link "The cabinet":
@@ -407,7 +451,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
   - button "Next passage"
   - paragraph:
     - text: The kitchen was
-    - 'button "Change this line: so quiet you could hear a pin drop"': so quiet you could hear a pin drop
+    - 'button "Change this line: quiet as a tomb"': quiet as a tomb
     - text: .
   - paragraph:
     - text: I opened the shoebox and
@@ -415,7 +459,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - text: .
   - paragraph:
     - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: grinning from ear to ear"': grinning from ear to ear
+    - 'button "Change this line: happy as a clam"': happy as a clam
     - text: ", the dog half out of frame."
   - paragraph:
     - text: Under it, the two of them on the porch steps,
@@ -430,61 +474,10 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - link "Back to the arcade":
       - /url: arcade.html
       - text: Back
-- dialog "“so quiet you could hear a pin drop”":
-  - paragraph: “so quiet you could hear a pin drop”
-  - button "Back"
-  - button "filled with a silence that seemed to hold its breath"
-  - button "quiet except for the fridge"
-  - button "so quiet you could hear a pin drop"
-  - button "Keep it"
 - text: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
 ```
 
-## State 12  (reached by: step 17: Read it again)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - 'button "Mode: Paper. Tap for Dim."'
-- button "Read it to the room"
-- main:
-  - paragraph:
-    - text: The kitchen was
-    - 'button "Change this line: so quiet you could hear a pin drop"': so quiet you could hear a pin drop
-    - text: .
-  - paragraph:
-    - text: I opened the shoebox and
-    - 'button "Change this line: the years came flooding back"': the years came flooding back
-    - text: .
-  - paragraph:
-    - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: grinning from ear to ear"': grinning from ear to ear
-    - text: ", the dog half out of frame."
-  - paragraph:
-    - text: Under it, the two of them on the porch steps,
-    - 'button "Change this line: young and carefree"': young and carefree
-    - text: .
-  - paragraph:
-    - text: We loaded the truck, and
-    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
-    - text: .
-  - paragraph: "Passage: studio draft for this prototype."
-  - navigation "Page navigation":
-    - link "Back to the arcade":
-      - /url: arcade.html
-      - text: Back
-- dialog "“so quiet you could hear a pin drop”":
-  - paragraph: “so quiet you could hear a pin drop”
-  - button "Back"
-  - button "filled with a silence that seemed to hold its breath"
-  - button "quiet except for the fridge"
-  - button "so quiet you could hear a pin drop"
-  - button "Keep it"
-- text: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
-```
-
-## State 13  (reached by: step 20: squinting into the sun, one hand hooked through the dog's co)
+## State 13  (reached by: step 20: Read it again)
 ```
 - banner:
   - link "The cabinet":
@@ -503,7 +496,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - text: .
   - paragraph:
     - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: squinting into the sun, one hand hooked through the dog''s collar"': squinting into the sun, one hand hooked through the dog's collar
+    - 'button "Change this line: happy as a clam"': happy as a clam
     - text: ", the dog half out of frame."
   - paragraph:
     - text: Under it, the two of them on the porch steps,
@@ -518,10 +511,10 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - link "Back to the arcade":
       - /url: arcade.html
       - text: Back
-- text: "Line updated: squinting into the sun, one hand hooked through the dog's collar"
+- text: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
 ```
 
-## State 14  (reached by: step 21: Change this line: squinting into the sun, one hand hooked th)
+## State 14  (reached by: step 21: Change this line: happy as a clam)
 ```
 - banner:
   - link "The cabinet":
@@ -540,7 +533,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - text: .
   - paragraph:
     - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: squinting into the sun, one hand hooked through the dog''s collar"': squinting into the sun, one hand hooked through the dog's collar
+    - 'button "Change this line: happy as a clam"': happy as a clam
     - text: ", the dog half out of frame."
   - paragraph:
     - text: Under it, the two of them on the porch steps,
@@ -555,14 +548,14 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - link "Back to the arcade":
       - /url: arcade.html
       - text: Back
-- dialog "“squinting into the sun, one hand hooked through the dog's collar”":
-  - paragraph: “squinting into the sun, one hand hooked through the dog's collar”
+- dialog "“happy as a clam”":
+  - paragraph: “happy as a clam”
   - button "Back"
-  - button "squinting into the sun, one hand hooked through the dog's collar"
-  - button "radiating pure happiness"
   - button "happy as a clam"
+  - button "radiating pure happiness"
+  - button "squinting into the sun, one hand hooked through the dog's collar"
   - button "Keep it"
-- text: "Line updated: squinting into the sun, one hand hooked through the dog's collar"
+- text: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
 ```
 
 ## State 15  (reached by: step 22: radiating pure happiness)
@@ -639,14 +632,14 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - dialog "“radiating pure happiness”":
   - paragraph: “radiating pure happiness”
   - button "Back"
-  - button "squinting into the sun, one hand hooked through the dog's collar"
-  - button "radiating pure happiness"
   - button "happy as a clam"
+  - button "radiating pure happiness"
+  - button "squinting into the sun, one hand hooked through the dog's collar"
   - button "Keep it"
 - text: "Line updated: radiating pure happiness"
 ```
 
-## State 17  (reached by: step 24: happy as a clam)
+## State 17  (reached by: step 24: squinting into the sun, one hand hooked through the dog's co)
 ```
 - banner:
   - link "The cabinet":
@@ -655,10 +648,6 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
   - 'button "Mode: Paper. Tap for Dim."'
 - button "Read it to the room"
 - main:
-  - paragraph: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
-  - button "Read it again"
-  - button "Revise the page"
-  - button "Next passage"
   - paragraph:
     - text: The kitchen was
     - 'button "Change this line: quiet as a tomb"': quiet as a tomb
@@ -669,7 +658,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - text: .
   - paragraph:
     - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: happy as a clam"': happy as a clam
+    - 'button "Change this line: squinting into the sun, one hand hooked through the dog''s collar"': squinting into the sun, one hand hooked through the dog's collar
     - text: ", the dog half out of frame."
   - paragraph:
     - text: Under it, the two of them on the porch steps,
@@ -684,10 +673,10 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - link "Back to the arcade":
       - /url: arcade.html
       - text: Back
-- text: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
+- text: "Line updated: squinting into the sun, one hand hooked through the dog's collar"
 ```
 
-## State 18  (reached by: step 26: Change this line: happy as a clam)
+## State 18  (reached by: step 25: Change this line: squinting into the sun, one hand hooked th)
 ```
 - banner:
   - link "The cabinet":
@@ -706,7 +695,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - text: .
   - paragraph:
     - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: happy as a clam"': happy as a clam
+    - 'button "Change this line: squinting into the sun, one hand hooked through the dog''s collar"': squinting into the sun, one hand hooked through the dog's collar
     - text: ", the dog half out of frame."
   - paragraph:
     - text: Under it, the two of them on the porch steps,
@@ -721,14 +710,14 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - link "Back to the arcade":
       - /url: arcade.html
       - text: Back
-- dialog "“happy as a clam”":
-  - paragraph: “happy as a clam”
+- dialog "“squinting into the sun, one hand hooked through the dog's collar”":
+  - paragraph: “squinting into the sun, one hand hooked through the dog's collar”
   - button "Back"
-  - button "squinting into the sun, one hand hooked through the dog's collar"
-  - button "radiating pure happiness"
   - button "happy as a clam"
+  - button "radiating pure happiness"
+  - button "squinting into the sun, one hand hooked through the dog's collar"
   - button "Keep it"
-- text: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
+- text: "Line updated: squinting into the sun, one hand hooked through the dog's collar"
 ```
 
 ## State 19  (reached by: step 28: Change this line: quiet as a tomb)
@@ -750,7 +739,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - text: .
   - paragraph:
     - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: happy as a clam"': happy as a clam
+    - 'button "Change this line: squinting into the sun, one hand hooked through the dog''s collar"': squinting into the sun, one hand hooked through the dog's collar
     - text: ", the dog half out of frame."
   - paragraph:
     - text: Under it, the two of them on the porch steps,
@@ -768,132 +757,14 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - dialog "“quiet as a tomb”":
   - paragraph: “quiet as a tomb”
   - button "Back"
-  - button "filled with a silence that seemed to hold its breath"
   - button "quiet except for the fridge"
   - button "so quiet you could hear a pin drop"
-  - button "Keep it"
-- text: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
-```
-
-## State 20  (reached by: step 29: filled with a silence that seemed to hold its breath)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - 'button "Mode: Paper. Tap for Dim."'
-- button "Read it to the room"
-- main:
-  - paragraph:
-    - text: The kitchen was
-    - 'button "Change this line: filled with a silence that seemed to hold its breath"': filled with a silence that seemed to hold its breath
-    - text: .
-  - paragraph:
-    - text: I opened the shoebox and
-    - 'button "Change this line: the years came flooding back"': the years came flooding back
-    - text: .
-  - paragraph:
-    - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: happy as a clam"': happy as a clam
-    - text: ", the dog half out of frame."
-  - paragraph:
-    - text: Under it, the two of them on the porch steps,
-    - 'button "Change this line: young and carefree"': young and carefree
-    - text: .
-  - paragraph:
-    - text: We loaded the truck, and
-    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
-    - text: .
-  - paragraph: "Passage: studio draft for this prototype."
-  - navigation "Page navigation":
-    - link "Back to the arcade":
-      - /url: arcade.html
-      - text: Back
-- text: "Line updated: filled with a silence that seemed to hold its breath"
-```
-
-## State 21  (reached by: step 30: Change this line: filled with a silence that seemed to hold )
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - 'button "Mode: Paper. Tap for Dim."'
-- button "Read it to the room"
-- main:
-  - paragraph:
-    - text: The kitchen was
-    - 'button "Change this line: filled with a silence that seemed to hold its breath"': filled with a silence that seemed to hold its breath
-    - text: .
-  - paragraph:
-    - text: I opened the shoebox and
-    - 'button "Change this line: the years came flooding back"': the years came flooding back
-    - text: .
-  - paragraph:
-    - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: happy as a clam"': happy as a clam
-    - text: ", the dog half out of frame."
-  - paragraph:
-    - text: Under it, the two of them on the porch steps,
-    - 'button "Change this line: young and carefree"': young and carefree
-    - text: .
-  - paragraph:
-    - text: We loaded the truck, and
-    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
-    - text: .
-  - paragraph: "Passage: studio draft for this prototype."
-  - navigation "Page navigation":
-    - link "Back to the arcade":
-      - /url: arcade.html
-      - text: Back
-- dialog "“filled with a silence that seemed to hold its breath”":
-  - paragraph: “filled with a silence that seemed to hold its breath”
-  - button "Back"
   - button "filled with a silence that seemed to hold its breath"
-  - button "quiet except for the fridge"
-  - button "so quiet you could hear a pin drop"
   - button "Keep it"
-- text: "Line updated: filled with a silence that seemed to hold its breath"
+- text: "Line updated: squinting into the sun, one hand hooked through the dog's collar"
 ```
 
-## State 22  (reached by: step 31: quiet except for the fridge)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - 'button "Mode: Paper. Tap for Dim."'
-- button "Read it to the room"
-- main:
-  - paragraph:
-    - text: The kitchen was
-    - 'button "Change this line: quiet except for the fridge"': quiet except for the fridge
-    - text: .
-  - paragraph:
-    - text: I opened the shoebox and
-    - 'button "Change this line: the years came flooding back"': the years came flooding back
-    - text: .
-  - paragraph:
-    - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: happy as a clam"': happy as a clam
-    - text: ", the dog half out of frame."
-  - paragraph:
-    - text: Under it, the two of them on the porch steps,
-    - 'button "Change this line: young and carefree"': young and carefree
-    - text: .
-  - paragraph:
-    - text: We loaded the truck, and
-    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
-    - text: .
-  - paragraph: "Passage: studio draft for this prototype."
-  - navigation "Page navigation":
-    - link "Back to the arcade":
-      - /url: arcade.html
-      - text: Back
-- text: "Line updated: quiet except for the fridge"
-```
-
-## State 23  (reached by: step 32: Change this line: quiet except for the fridge)
+## State 20  (reached by: step 29: quiet except for the fridge)
 ```
 - banner:
   - link "The cabinet":
@@ -916,7 +787,83 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - text: .
   - paragraph:
     - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: happy as a clam"': happy as a clam
+    - 'button "Change this line: squinting into the sun, one hand hooked through the dog''s collar"': squinting into the sun, one hand hooked through the dog's collar
+    - text: ", the dog half out of frame."
+  - paragraph:
+    - text: Under it, the two of them on the porch steps,
+    - 'button "Change this line: young and carefree"': young and carefree
+    - text: .
+  - paragraph:
+    - text: We loaded the truck, and
+    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
+    - text: .
+  - paragraph: "Passage: studio draft for this prototype."
+  - navigation "Page navigation":
+    - link "Back to the arcade":
+      - /url: arcade.html
+      - text: Back
+- text: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
+```
+
+## State 21  (reached by: step 30: Revise the page)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Paper. Tap for Dim."'
+- button "Read it to the room"
+- main:
+  - paragraph: Tap a tired phrase. Watch the prints.
+  - paragraph:
+    - text: The kitchen was
+    - 'button "Change this line: quiet except for the fridge"': quiet except for the fridge
+    - text: .
+  - paragraph:
+    - text: I opened the shoebox and
+    - 'button "Change this line: the years came flooding back"': the years came flooding back
+    - text: .
+  - paragraph:
+    - text: On top was a Polaroid of my father at the lake,
+    - 'button "Change this line: squinting into the sun, one hand hooked through the dog''s collar"': squinting into the sun, one hand hooked through the dog's collar
+    - text: ", the dog half out of frame."
+  - paragraph:
+    - text: Under it, the two of them on the porch steps,
+    - 'button "Change this line: young and carefree"': young and carefree
+    - text: .
+  - paragraph:
+    - text: We loaded the truck, and
+    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
+    - text: .
+  - paragraph: "Passage: studio draft for this prototype."
+  - navigation "Page navigation":
+    - link "Back to the arcade":
+      - /url: arcade.html
+      - text: Back
+- text: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
+```
+
+## State 22  (reached by: step 31: Change this line: quiet except for the fridge)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Paper. Tap for Dim."'
+- button "Read it to the room"
+- main:
+  - paragraph: Tap a tired phrase. Watch the prints.
+  - paragraph:
+    - text: The kitchen was
+    - 'button "Change this line: quiet except for the fridge"': quiet except for the fridge
+    - text: .
+  - paragraph:
+    - text: I opened the shoebox and
+    - 'button "Change this line: the years came flooding back"': the years came flooding back
+    - text: .
+  - paragraph:
+    - text: On top was a Polaroid of my father at the lake,
+    - 'button "Change this line: squinting into the sun, one hand hooked through the dog''s collar"': squinting into the sun, one hand hooked through the dog's collar
     - text: ", the dog half out of frame."
   - paragraph:
     - text: Under it, the two of them on the porch steps,
@@ -934,14 +881,14 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - dialog "“quiet except for the fridge”":
   - paragraph: “quiet except for the fridge”
   - button "Back"
-  - button "filled with a silence that seemed to hold its breath"
   - button "quiet except for the fridge"
   - button "so quiet you could hear a pin drop"
+  - button "filled with a silence that seemed to hold its breath"
   - button "Keep it"
 - text: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
 ```
 
-## State 24  (reached by: step 33: so quiet you could hear a pin drop)
+## State 23  (reached by: step 32: so quiet you could hear a pin drop)
 ```
 - banner:
   - link "The cabinet":
@@ -950,10 +897,6 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
   - 'button "Mode: Paper. Tap for Dim."'
 - button "Read it to the room"
 - main:
-  - paragraph: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
-  - button "Read it again"
-  - button "Revise the page"
-  - button "Next passage"
   - paragraph:
     - text: The kitchen was
     - 'button "Change this line: so quiet you could hear a pin drop"': so quiet you could hear a pin drop
@@ -964,7 +907,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - text: .
   - paragraph:
     - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: happy as a clam"': happy as a clam
+    - 'button "Change this line: squinting into the sun, one hand hooked through the dog''s collar"': squinting into the sun, one hand hooked through the dog's collar
     - text: ", the dog half out of frame."
   - paragraph:
     - text: Under it, the two of them on the porch steps,
@@ -982,7 +925,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - text: "Line updated: so quiet you could hear a pin drop"
 ```
 
-## State 25  (reached by: step 34: Revise the page)
+## State 24  (reached by: step 33: Change this line: so quiet you could hear a pin drop)
 ```
 - banner:
   - link "The cabinet":
@@ -991,7 +934,6 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
   - 'button "Mode: Paper. Tap for Dim."'
 - button "Read it to the room"
 - main:
-  - paragraph: Tap a tired phrase. Watch the prints.
   - paragraph:
     - text: The kitchen was
     - 'button "Change this line: so quiet you could hear a pin drop"': so quiet you could hear a pin drop
@@ -1002,45 +944,7 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
     - text: .
   - paragraph:
     - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: happy as a clam"': happy as a clam
-    - text: ", the dog half out of frame."
-  - paragraph:
-    - text: Under it, the two of them on the porch steps,
-    - 'button "Change this line: young and carefree"': young and carefree
-    - text: .
-  - paragraph:
-    - text: We loaded the truck, and
-    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
-    - text: .
-  - paragraph: "Passage: studio draft for this prototype."
-  - navigation "Page navigation":
-    - link "Back to the arcade":
-      - /url: arcade.html
-      - text: Back
-- text: "Line updated: so quiet you could hear a pin drop"
-```
-
-## State 26  (reached by: step 35: Change this line: so quiet you could hear a pin drop)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - 'button "Mode: Paper. Tap for Dim."'
-- button "Read it to the room"
-- main:
-  - paragraph: Tap a tired phrase. Watch the prints.
-  - paragraph:
-    - text: The kitchen was
-    - 'button "Change this line: so quiet you could hear a pin drop"': so quiet you could hear a pin drop
-    - text: .
-  - paragraph:
-    - text: I opened the shoebox and
-    - 'button "Change this line: the years came flooding back"': the years came flooding back
-    - text: .
-  - paragraph:
-    - text: On top was a Polaroid of my father at the lake,
-    - 'button "Change this line: happy as a clam"': happy as a clam
+    - 'button "Change this line: squinting into the sun, one hand hooked through the dog''s collar"': squinting into the sun, one hand hooked through the dog's collar
     - text: ", the dog half out of frame."
   - paragraph:
     - text: Under it, the two of them on the porch steps,
@@ -1058,11 +962,92 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - dialog "“so quiet you could hear a pin drop”":
   - paragraph: “so quiet you could hear a pin drop”
   - button "Back"
-  - button "filled with a silence that seemed to hold its breath"
   - button "quiet except for the fridge"
   - button "so quiet you could hear a pin drop"
+  - button "filled with a silence that seemed to hold its breath"
   - button "Keep it"
 - text: "Line updated: so quiet you could hear a pin drop"
+```
+
+## State 25  (reached by: step 34: filled with a silence that seemed to hold its breath)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Paper. Tap for Dim."'
+- button "Read it to the room"
+- main:
+  - paragraph:
+    - text: The kitchen was
+    - 'button "Change this line: filled with a silence that seemed to hold its breath"': filled with a silence that seemed to hold its breath
+    - text: .
+  - paragraph:
+    - text: I opened the shoebox and
+    - 'button "Change this line: the years came flooding back"': the years came flooding back
+    - text: .
+  - paragraph:
+    - text: On top was a Polaroid of my father at the lake,
+    - 'button "Change this line: squinting into the sun, one hand hooked through the dog''s collar"': squinting into the sun, one hand hooked through the dog's collar
+    - text: ", the dog half out of frame."
+  - paragraph:
+    - text: Under it, the two of them on the porch steps,
+    - 'button "Change this line: young and carefree"': young and carefree
+    - text: .
+  - paragraph:
+    - text: We loaded the truck, and
+    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
+    - text: .
+  - paragraph: "Passage: studio draft for this prototype."
+  - navigation "Page navigation":
+    - link "Back to the arcade":
+      - /url: arcade.html
+      - text: Back
+- text: "Line updated: filled with a silence that seemed to hold its breath"
+```
+
+## State 26  (reached by: step 35: Change this line: filled with a silence that seemed to hold )
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - 'button "Mode: Paper. Tap for Dim."'
+- button "Read it to the room"
+- main:
+  - paragraph:
+    - text: The kitchen was
+    - 'button "Change this line: filled with a silence that seemed to hold its breath"': filled with a silence that seemed to hold its breath
+    - text: .
+  - paragraph:
+    - text: I opened the shoebox and
+    - 'button "Change this line: the years came flooding back"': the years came flooding back
+    - text: .
+  - paragraph:
+    - text: On top was a Polaroid of my father at the lake,
+    - 'button "Change this line: squinting into the sun, one hand hooked through the dog''s collar"': squinting into the sun, one hand hooked through the dog's collar
+    - text: ", the dog half out of frame."
+  - paragraph:
+    - text: Under it, the two of them on the porch steps,
+    - 'button "Change this line: young and carefree"': young and carefree
+    - text: .
+  - paragraph:
+    - text: We loaded the truck, and
+    - 'button "Change this line: it was time to say goodbye"': it was time to say goodbye
+    - text: .
+  - paragraph: "Passage: studio draft for this prototype."
+  - navigation "Page navigation":
+    - link "Back to the arcade":
+      - /url: arcade.html
+      - text: Back
+- dialog "“filled with a silence that seemed to hold its breath”":
+  - paragraph: “filled with a silence that seemed to hold its breath”
+  - button "Back"
+  - button "quiet except for the fridge"
+  - button "so quiet you could hear a pin drop"
+  - button "filled with a silence that seemed to hold its breath"
+  - button "Keep it"
+- text: "Line updated: filled with a silence that seemed to hold its breath"
 ```
 
 ## Steps: what you pressed, what you heard
@@ -1078,115 +1063,115 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - step 8: pressed "Change this line: it was time to say goodbye" -> state 3. Heard: no sound. Announced: nothing announced
 - step 9: pressed "Read it to the room" -> state 3. Heard: no sound. Announced: nothing announced
 - step 10: pressed "Change this line: quiet as a tomb" -> state 4. Heard: no sound. Announced: nothing announced
-- step 11: pressed "filled with a silence that seemed to hold its breath" -> state 6. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, grinning from ear to ear, the | Line updated: filled with a silence that seemed to hold its breath
-- step 12: pressed "Change this line: filled with a silence that seemed to hold " -> state 7. Heard: no sound. Announced: nothing announced
-- step 13: pressed "quiet except for the fridge" -> state 8. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, grinning from ear to ear, the dog half out of frame.Un | Line updated: quiet except for the fridge
-- step 14: pressed "Change this line: quiet except for the fridge" -> state 9. Heard: no sound. Announced: nothing announced
-- step 15: pressed "so quiet you could hear a pin drop" -> state 10. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, grinning from ear to ear, the dog half out of f | Line updated: so quiet you could hear a pin drop
-- step 16: pressed "Change this line: so quiet you could hear a pin drop" -> state 11. Heard: no sound. Announced: The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
-- step 17: pressed "Read it again" -> state 12. Heard: no sound. Announced: nothing announced
-- step 18: pressed "Keep it" -> state 3. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, grinning from ear to ear, the dog half out of frame.Under it, the  | Line updated: quiet as a tomb
-- step 19: pressed "Change this line: grinning from ear to ear" -> state 5. Heard: no sound. Announced: nothing announced
-- step 20: pressed "squinting into the sun, one hand hooked through the dog's co" -> state 13. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: squinting into the sun, one hand hooked through the dog's collar
-- step 21: pressed "Change this line: squinting into the sun, one hand hooked th" -> state 14. Heard: no sound. Announced: nothing announced
+- step 11: pressed "quiet except for the fridge" -> state 6. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, grinning from ear to ear, the dog half out of frame.Un | Line updated: quiet except for the fridge
+- step 12: pressed "Change this line: quiet except for the fridge" -> state 7. Heard: no sound. Announced: nothing announced
+- step 13: pressed "so quiet you could hear a pin drop" -> state 8. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, grinning from ear to ear, the dog half out of f | Line updated: so quiet you could hear a pin drop
+- step 14: pressed "Change this line: so quiet you could hear a pin drop" -> state 9. Heard: no sound. Announced: nothing announced
+- step 15: pressed "filled with a silence that seemed to hold its breath" -> state 10. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, grinning from ear to ear, the | Line updated: filled with a silence that seemed to hold its breath
+- step 16: pressed "Change this line: filled with a silence that seemed to hold " -> state 11. Heard: no sound. Announced: nothing announced
+- step 17: pressed "Keep it" -> state 3. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, grinning from ear to ear, the dog half out of frame.Under it, the  | Line updated: quiet as a tomb
+- step 18: pressed "Change this line: grinning from ear to ear" -> state 5. Heard: no sound. Announced: nothing announced
+- step 19: pressed "happy as a clam" -> state 12. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: happy as a clam | The gallery came out covered in pictures anyone could have taken. Clean frames, and nothing in them that belongs to anyone. The page waits.
+- step 20: pressed "Read it again" -> state 13. Heard: no sound. Announced: nothing announced
+- step 21: pressed "Change this line: happy as a clam" -> state 14. Heard: no sound. Announced: nothing announced
 - step 22: pressed "radiating pure happiness" -> state 15. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, radiating pure happiness, the dog half out of frame.Under it, the  | Line updated: radiating pure happiness
 - step 23: pressed "Change this line: radiating pure happiness" -> state 16. Heard: no sound. Announced: nothing announced
-- step 24: pressed "happy as a clam" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: happy as a clam
-- step 25: pressed "Change this line: happy as a clam" -> state 17. Heard: no sound. Announced: nothing announced
-- step 26: pressed "Change this line: happy as a clam" -> state 18. Heard: no sound. Announced: nothing announced
+- step 24: pressed "squinting into the sun, one hand hooked through the dog's co" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: squinting into the sun, one hand hooked through the dog's collar
+- step 25: pressed "Change this line: squinting into the sun, one hand hooked th" -> state 18. Heard: no sound. Announced: nothing announced
+- step 26: pressed "Change this line: squinting into the sun, one hand hooked th" -> state 18. Heard: no sound. Announced: nothing announced
 - step 27: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
 - step 28: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
-- step 29: pressed "filled with a silence that seemed to hold its breath" -> state 20. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half | Line updated: filled with a silence that seemed to hold its breath
-- step 30: pressed "Change this line: filled with a silence that seemed to hold " -> state 21. Heard: no sound. Announced: nothing announced
-- step 31: pressed "quiet except for the fridge" -> state 22. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, t | Line updated: quiet except for the fridge
-- step 32: pressed "Change this line: quiet except for the fridge" -> state 23. Heard: no sound. Announced: nothing announced
-- step 33: pressed "so quiet you could hear a pin drop" -> state 24. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Unde | Line updated: so quiet you could hear a pin drop
-- step 34: pressed "Revise the page" -> state 25. Heard: no sound. Announced: nothing announced
-- step 35: pressed "Change this line: so quiet you could hear a pin drop" -> state 26. Heard: no sound. Announced: nothing announced
-- step 36: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: quiet as a tomb
-- step 37: pressed "Change this line: happy as a clam" -> state 18. Heard: no sound. Announced: nothing announced
-- step 38: pressed "squinting into the sun, one hand hooked through the dog's co" -> state 13. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: squinting into the sun, one hand hooked through the dog's collar
-- step 39: pressed "Change this line: squinting into the sun, one hand hooked th" -> state 14. Heard: no sound. Announced: nothing announced
-- step 40: pressed "radiating pure happiness" -> state 15. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, radiating pure happiness, the dog half out of frame.Under it, the  | Line updated: radiating pure happiness
-- step 41: pressed "Change this line: radiating pure happiness" -> state 16. Heard: no sound. Announced: nothing announced
-- step 42: pressed "happy as a clam" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: happy as a clam
-- step 43: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
-- step 44: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
-- step 45: pressed "Change this line: happy as a clam" -> state 18. Heard: no sound. Announced: nothing announced
-- step 46: pressed "squinting into the sun, one hand hooked through the dog's co" -> state 13. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: squinting into the sun, one hand hooked through the dog's collar
-- step 47: pressed "Change this line: squinting into the sun, one hand hooked th" -> state 14. Heard: no sound. Announced: nothing announced
-- step 48: pressed "radiating pure happiness" -> state 15. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, radiating pure happiness, the dog half out of frame.Under it, the  | Line updated: radiating pure happiness
-- step 49: pressed "Change this line: radiating pure happiness" -> state 16. Heard: no sound. Announced: nothing announced
-- step 50: pressed "happy as a clam" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: happy as a clam
-- step 51: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
-- step 52: pressed "filled with a silence that seemed to hold its breath" -> state 20. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half | Line updated: filled with a silence that seemed to hold its breath
-- step 53: pressed "Change this line: filled with a silence that seemed to hold " -> state 21. Heard: no sound. Announced: nothing announced
-- step 54: pressed "quiet except for the fridge" -> state 22. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, t | Line updated: quiet except for the fridge
-- step 55: pressed "Change this line: quiet except for the fridge" -> state 23. Heard: no sound. Announced: nothing announced
-- step 56: pressed "so quiet you could hear a pin drop" -> state 25. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Unde | Line updated: so quiet you could hear a pin drop
-- step 57: pressed "Change this line: so quiet you could hear a pin drop" -> state 26. Heard: no sound. Announced: nothing announced
-- step 58: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: quiet as a tomb
-- step 59: pressed "Change this line: happy as a clam" -> state 18. Heard: no sound. Announced: nothing announced
-- step 60: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
-- step 61: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
-- step 62: pressed "filled with a silence that seemed to hold its breath" -> state 20. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half | Line updated: filled with a silence that seemed to hold its breath
-- step 63: pressed "Change this line: filled with a silence that seemed to hold " -> state 21. Heard: no sound. Announced: nothing announced
-- step 64: pressed "quiet except for the fridge" -> state 22. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, t | Line updated: quiet except for the fridge
-- step 65: pressed "Change this line: quiet except for the fridge" -> state 23. Heard: no sound. Announced: nothing announced
-- step 66: pressed "so quiet you could hear a pin drop" -> state 25. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Unde | Line updated: so quiet you could hear a pin drop
-- step 67: pressed "Change this line: so quiet you could hear a pin drop" -> state 26. Heard: no sound. Announced: nothing announced
-- step 68: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: quiet as a tomb
-- step 69: pressed "Change this line: happy as a clam" -> state 18. Heard: no sound. Announced: nothing announced
-- step 70: pressed "squinting into the sun, one hand hooked through the dog's co" -> state 13. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: squinting into the sun, one hand hooked through the dog's collar
-- step 71: pressed "Change this line: squinting into the sun, one hand hooked th" -> state 14. Heard: no sound. Announced: nothing announced
-- step 72: pressed "radiating pure happiness" -> state 15. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, radiating pure happiness, the dog half out of frame.Under it, the  | Line updated: radiating pure happiness
-- step 73: pressed "Change this line: radiating pure happiness" -> state 16. Heard: no sound. Announced: nothing announced
-- step 74: pressed "happy as a clam" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: happy as a clam
-- step 75: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
-- step 76: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
-- step 77: pressed "Change this line: happy as a clam" -> state 18. Heard: no sound. Announced: nothing announced
-- step 78: pressed "squinting into the sun, one hand hooked through the dog's co" -> state 13. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: squinting into the sun, one hand hooked through the dog's collar
-- step 79: pressed "Change this line: squinting into the sun, one hand hooked th" -> state 14. Heard: no sound. Announced: nothing announced
-- step 80: pressed "radiating pure happiness" -> state 15. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, radiating pure happiness, the dog half out of frame.Under it, the  | Line updated: radiating pure happiness
-- step 81: pressed "Change this line: radiating pure happiness" -> state 16. Heard: no sound. Announced: nothing announced
-- step 82: pressed "happy as a clam" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: happy as a clam
-- step 83: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
-- step 84: pressed "filled with a silence that seemed to hold its breath" -> state 20. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half | Line updated: filled with a silence that seemed to hold its breath
-- step 85: pressed "Change this line: filled with a silence that seemed to hold " -> state 21. Heard: no sound. Announced: nothing announced
-- step 86: pressed "quiet except for the fridge" -> state 22. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, t | Line updated: quiet except for the fridge
-- step 87: pressed "Change this line: quiet except for the fridge" -> state 23. Heard: no sound. Announced: nothing announced
-- step 88: pressed "so quiet you could hear a pin drop" -> state 25. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Unde | Line updated: so quiet you could hear a pin drop
-- step 89: pressed "Change this line: so quiet you could hear a pin drop" -> state 26. Heard: no sound. Announced: nothing announced
-- step 90: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: quiet as a tomb
-- step 91: pressed "Change this line: happy as a clam" -> state 18. Heard: no sound. Announced: nothing announced
-- step 92: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
-- step 93: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
-- step 94: pressed "filled with a silence that seemed to hold its breath" -> state 20. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half | Line updated: filled with a silence that seemed to hold its breath
-- step 95: pressed "Change this line: filled with a silence that seemed to hold " -> state 21. Heard: no sound. Announced: nothing announced
-- step 96: pressed "quiet except for the fridge" -> state 22. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, t | Line updated: quiet except for the fridge
-- step 97: pressed "Change this line: quiet except for the fridge" -> state 23. Heard: no sound. Announced: nothing announced
-- step 98: pressed "so quiet you could hear a pin drop" -> state 25. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Unde | Line updated: so quiet you could hear a pin drop
-- step 99: pressed "Change this line: so quiet you could hear a pin drop" -> state 26. Heard: no sound. Announced: nothing announced
-- step 100: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: quiet as a tomb
-- step 101: pressed "Change this line: happy as a clam" -> state 18. Heard: no sound. Announced: nothing announced
-- step 102: pressed "squinting into the sun, one hand hooked through the dog's co" -> state 13. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: squinting into the sun, one hand hooked through the dog's collar
-- step 103: pressed "Change this line: squinting into the sun, one hand hooked th" -> state 14. Heard: no sound. Announced: nothing announced
-- step 104: pressed "radiating pure happiness" -> state 15. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, radiating pure happiness, the dog half out of frame.Under it, the  | Line updated: radiating pure happiness
-- step 105: pressed "Change this line: radiating pure happiness" -> state 16. Heard: no sound. Announced: nothing announced
-- step 106: pressed "happy as a clam" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: happy as a clam
+- step 29: pressed "quiet except for the fridge" -> state 20. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the do | Line updated: quiet except for the fridge
+- step 30: pressed "Revise the page" -> state 21. Heard: no sound. Announced: nothing announced
+- step 31: pressed "Change this line: quiet except for the fridge" -> state 22. Heard: no sound. Announced: nothing announced
+- step 32: pressed "so quiet you could hear a pin drop" -> state 23. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through | Line updated: so quiet you could hear a pin drop
+- step 33: pressed "Change this line: so quiet you could hear a pin drop" -> state 24. Heard: no sound. Announced: nothing announced
+- step 34: pressed "filled with a silence that seemed to hold its breath" -> state 25. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one h | Line updated: filled with a silence that seemed to hold its breath
+- step 35: pressed "Change this line: filled with a silence that seemed to hold " -> state 26. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: quiet as a tomb
+- step 37: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 38: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
+- step 39: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 40: pressed "quiet except for the fridge" -> state 21. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the do | Line updated: quiet except for the fridge
+- step 41: pressed "Change this line: quiet except for the fridge" -> state 22. Heard: no sound. Announced: nothing announced
+- step 42: pressed "so quiet you could hear a pin drop" -> state 23. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through | Line updated: so quiet you could hear a pin drop
+- step 43: pressed "Change this line: so quiet you could hear a pin drop" -> state 24. Heard: no sound. Announced: nothing announced
+- step 44: pressed "filled with a silence that seemed to hold its breath" -> state 25. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one h | Line updated: filled with a silence that seemed to hold its breath
+- step 45: pressed "Change this line: filled with a silence that seemed to hold " -> state 26. Heard: no sound. Announced: nothing announced
+- step 46: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: quiet as a tomb
+- step 47: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 48: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
+- step 49: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 50: pressed "quiet except for the fridge" -> state 21. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the do | Line updated: quiet except for the fridge
+- step 51: pressed "Change this line: quiet except for the fridge" -> state 22. Heard: no sound. Announced: nothing announced
+- step 52: pressed "so quiet you could hear a pin drop" -> state 23. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through | Line updated: so quiet you could hear a pin drop
+- step 53: pressed "Change this line: so quiet you could hear a pin drop" -> state 24. Heard: no sound. Announced: nothing announced
+- step 54: pressed "filled with a silence that seemed to hold its breath" -> state 25. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one h | Line updated: filled with a silence that seemed to hold its breath
+- step 55: pressed "Change this line: filled with a silence that seemed to hold " -> state 26. Heard: no sound. Announced: nothing announced
+- step 56: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: quiet as a tomb
+- step 57: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 58: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
+- step 59: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 60: pressed "quiet except for the fridge" -> state 21. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the do | Line updated: quiet except for the fridge
+- step 61: pressed "Change this line: quiet except for the fridge" -> state 22. Heard: no sound. Announced: nothing announced
+- step 62: pressed "so quiet you could hear a pin drop" -> state 23. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through | Line updated: so quiet you could hear a pin drop
+- step 63: pressed "Change this line: so quiet you could hear a pin drop" -> state 24. Heard: no sound. Announced: nothing announced
+- step 64: pressed "filled with a silence that seemed to hold its breath" -> state 25. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one h | Line updated: filled with a silence that seemed to hold its breath
+- step 65: pressed "Change this line: filled with a silence that seemed to hold " -> state 26. Heard: no sound. Announced: nothing announced
+- step 66: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: quiet as a tomb
+- step 67: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 68: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
+- step 69: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 70: pressed "quiet except for the fridge" -> state 21. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the do | Line updated: quiet except for the fridge
+- step 71: pressed "Change this line: quiet except for the fridge" -> state 22. Heard: no sound. Announced: nothing announced
+- step 72: pressed "so quiet you could hear a pin drop" -> state 23. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through | Line updated: so quiet you could hear a pin drop
+- step 73: pressed "Change this line: so quiet you could hear a pin drop" -> state 24. Heard: no sound. Announced: nothing announced
+- step 74: pressed "filled with a silence that seemed to hold its breath" -> state 25. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one h | Line updated: filled with a silence that seemed to hold its breath
+- step 75: pressed "Change this line: filled with a silence that seemed to hold " -> state 26. Heard: no sound. Announced: nothing announced
+- step 76: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: quiet as a tomb
+- step 77: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 78: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
+- step 79: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 80: pressed "quiet except for the fridge" -> state 21. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the do | Line updated: quiet except for the fridge
+- step 81: pressed "Change this line: quiet except for the fridge" -> state 22. Heard: no sound. Announced: nothing announced
+- step 82: pressed "so quiet you could hear a pin drop" -> state 23. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through | Line updated: so quiet you could hear a pin drop
+- step 83: pressed "Change this line: so quiet you could hear a pin drop" -> state 24. Heard: no sound. Announced: nothing announced
+- step 84: pressed "filled with a silence that seemed to hold its breath" -> state 25. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one h | Line updated: filled with a silence that seemed to hold its breath
+- step 85: pressed "Change this line: filled with a silence that seemed to hold " -> state 26. Heard: no sound. Announced: nothing announced
+- step 86: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: quiet as a tomb
+- step 87: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 88: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
+- step 89: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 90: pressed "quiet except for the fridge" -> state 21. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the do | Line updated: quiet except for the fridge
+- step 91: pressed "Change this line: quiet except for the fridge" -> state 22. Heard: no sound. Announced: nothing announced
+- step 92: pressed "so quiet you could hear a pin drop" -> state 23. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through | Line updated: so quiet you could hear a pin drop
+- step 93: pressed "Change this line: so quiet you could hear a pin drop" -> state 24. Heard: no sound. Announced: nothing announced
+- step 94: pressed "filled with a silence that seemed to hold its breath" -> state 25. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one h | Line updated: filled with a silence that seemed to hold its breath
+- step 95: pressed "Change this line: filled with a silence that seemed to hold " -> state 26. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: quiet as a tomb
+- step 97: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 98: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
+- step 99: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 100: pressed "quiet except for the fridge" -> state 21. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the do | Line updated: quiet except for the fridge
+- step 101: pressed "Change this line: quiet except for the fridge" -> state 22. Heard: no sound. Announced: nothing announced
+- step 102: pressed "so quiet you could hear a pin drop" -> state 23. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through | Line updated: so quiet you could hear a pin drop
+- step 103: pressed "Change this line: so quiet you could hear a pin drop" -> state 24. Heard: no sound. Announced: nothing announced
+- step 104: pressed "filled with a silence that seemed to hold its breath" -> state 25. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one h | Line updated: filled with a silence that seemed to hold its breath
+- step 105: pressed "Change this line: filled with a silence that seemed to hold " -> state 26. Heard: no sound. Announced: nothing announced
+- step 106: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: quiet as a tomb
 - step 107: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
 - step 108: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
-- step 109: pressed "Change this line: happy as a clam" -> state 18. Heard: no sound. Announced: nothing announced
-- step 110: pressed "squinting into the sun, one hand hooked through the dog's co" -> state 13. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: squinting into the sun, one hand hooked through the dog's collar
-- step 111: pressed "Change this line: squinting into the sun, one hand hooked th" -> state 14. Heard: no sound. Announced: nothing announced
-- step 112: pressed "radiating pure happiness" -> state 15. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, radiating pure happiness, the dog half out of frame.Under it, the  | Line updated: radiating pure happiness
-- step 113: pressed "Change this line: radiating pure happiness" -> state 16. Heard: no sound. Announced: nothing announced
-- step 114: pressed "happy as a clam" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, the two of th | Line updated: happy as a clam
-- step 115: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
-- step 116: pressed "filled with a silence that seemed to hold its breath" -> state 20. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half | Line updated: filled with a silence that seemed to hold its breath
-- step 117: pressed "Change this line: filled with a silence that seemed to hold " -> state 21. Heard: no sound. Announced: nothing announced
-- step 118: pressed "quiet except for the fridge" -> state 22. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, happy as a clam, the dog half out of frame.Under it, t | Line updated: quiet except for the fridge
-- step 119: pressed "Change this line: quiet except for the fridge" -> state 23. Heard: no sound. Announced: nothing announced
+- step 109: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 110: pressed "quiet except for the fridge" -> state 21. Heard: no sound. Announced: The kitchen was quiet except for the fridge.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the do | Line updated: quiet except for the fridge
+- step 111: pressed "Change this line: quiet except for the fridge" -> state 22. Heard: no sound. Announced: nothing announced
+- step 112: pressed "so quiet you could hear a pin drop" -> state 23. Heard: no sound. Announced: The kitchen was so quiet you could hear a pin drop.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through | Line updated: so quiet you could hear a pin drop
+- step 113: pressed "Change this line: so quiet you could hear a pin drop" -> state 24. Heard: no sound. Announced: nothing announced
+- step 114: pressed "filled with a silence that seemed to hold its breath" -> state 25. Heard: no sound. Announced: The kitchen was filled with a silence that seemed to hold its breath.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one h | Line updated: filled with a silence that seemed to hold its breath
+- step 115: pressed "Change this line: filled with a silence that seemed to hold " -> state 26. Heard: no sound. Announced: nothing announced
+- step 116: pressed "Keep it" -> state 17. Heard: no sound. Announced: The kitchen was quiet as a tomb.I opened the shoebox and the years came flooding back.On top was a Polaroid of my father at the lake, squinting into the sun, one hand hooked through the dog's collar,  | Line updated: quiet as a tomb
+- step 117: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
+- step 118: pressed "Back" -> state 17. Heard: no sound. Announced: nothing announced
+- step 119: pressed "Change this line: quiet as a tomb" -> state 19. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

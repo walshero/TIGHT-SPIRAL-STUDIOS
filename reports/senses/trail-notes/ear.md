@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — trail-notes.html
 
-build trail-notes.html · md5 77d537197bb8eafbc2783b31f35c3673 · crawled 2026-12-14T19:25:54+0000 · viewport 400x840
+build trail-notes.html · md5 77d537197bb8eafbc2783b31f35c3673 · crawled 2026-12-17T23:06:42+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -20,7 +20,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v9 75e938c
+- paragraph: Last updated December 17, 2026 · v9 75e938c
 - banner:
   - text: Labor Day weekend · Boston to the Blue Ridge
   - heading "Trail Notes" [level=1]
@@ -49,7 +49,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v9 75e938c
+- paragraph: Last updated December 17, 2026 · v9 75e938c
 - banner:
   - text: Labor Day weekend · Boston to the Blue Ridge
   - heading "Trail Notes" [level=1]
@@ -96,7 +96,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v9 75e938c
+- paragraph: Last updated December 17, 2026 · v9 75e938c
 - banner:
   - text: Labor Day weekend · Boston to the Blue Ridge
   - heading "Trail Notes" [level=1]
@@ -139,7 +139,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v9 75e938c
+- paragraph: Last updated December 17, 2026 · v9 75e938c
 - banner:
   - text: Labor Day weekend · Boston to the Blue Ridge
   - heading "Trail Notes" [level=1]
@@ -182,7 +182,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v9 75e938c
+- paragraph: Last updated December 17, 2026 · v9 75e938c
 - banner:
   - text: Labor Day weekend · Boston to the Blue Ridge
   - heading "Trail Notes" [level=1]

@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — the-tell.html
 
-build the-tell.html · md5 04a3de34268d60a8fa8b957060f1fd2a · crawled 2026-12-14T19:22:43+0000 · viewport 400x840
+build the-tell.html · md5 04a3de34268d60a8fa8b957060f1fd2a · crawled 2026-12-17T23:06:11+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -9,63 +9,63 @@ screenshot: states/00.png
 headings: ['Somebody read this before you.']
 controls in view: ['The studio', 'The cabinet', 'Pick your lens →']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 14, 2026 / · v16 75e938c /  / THE READING ROOM / Somebody read this before you. /  / They tagged a moment in the piece — named the move they saw working, or the thing it needs. Their tag is face-down. You don't get to see it yet. /  / Your job: read, tap a tagged spot, call the move and say why — your evidence. Then flip, and see what the last reader called. /  / The point isn't a right answer. Two good readers can tag the same line differently and both be right. The flip shows you a defensible read next to yours — and asks whose evidence is stronger. / Pick your lens → / Tig
+> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v16 75e938c /  / THE READING ROOM / Somebody read this before you. /  / They tagged a moment in the piece — named the move they saw working, or the thing it needs. Their tag is face-down. You don't get to see it yet. /  / Your job: read, tap a tagged spot, call the move and say why — your evidence. Then flip, and see what the last reader called. /  / The point isn't a right answer. Two good readers can tag the same line differently and both be right. The flip shows you a defensible read next to yours — and asks whose evidence is stronger. / Pick your lens → / Tig
 
 ## State 1  (reached by: step 0: Pick your lens →)
 screenshot: states/01.png
 headings: ['What are you reading for?']
 controls in view: ['The studio', 'The cabinet', 'Writerly moves What craft move is working here? The apprecia', "Workshop moves What is the piece asking for? The reviewer's ", 'walshero@gmail.com', 'Back to the arcade', 'Home']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 14, 2026 / · v16 75e938c /  / TWO WAYS TO READ / What are you reading for? /  / Same piece, two lenses. You can play the other one after. /  / Writerly moves / What craft move is working here? The appreciative read. / Workshop moves / What is the piece asking for? The reviewer's read. / Tight Spiral Productions · walshero@gmail.com — The Tell, an async workshop game for EN195. Single file, offline, nothing leaves the page. "The Spare Key" is original studio text, not a published work. Cards are Matt's own Writerly Moves and Observation Tags. / How this was made: the loop is Mat
+> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v16 75e938c /  / TWO WAYS TO READ / What are you reading for? /  / Same piece, two lenses. You can play the other one after. /  / Writerly moves / What craft move is working here? The appreciative read. / Workshop moves / What is the piece asking for? The reviewer's read. / Tight Spiral Productions · walshero@gmail.com — The Tell, an async workshop game for EN195. Single file, offline, nothing leaves the page. "The Spare Key" is original studio text, not a published work. Cards are Matt's own Writerly Moves and Observation Tags. / How this was made: the loop is Mat
 
 ## State 2  (reached by: step 1: Writerly moves What craft move is working here? The apprecia)
 screenshot: states/02.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'A prior reader tagged this. Call the move: where it had hung', 'A prior reader tagged this. Call the move: The kitchen smell', 'A prior reader tagged this. Call the move: He left it where ']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 14, 2026 / · v16 75e938c /  / THE READING — WRITERLY MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
+> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v16 75e938c /  / THE READING — WRITERLY MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
 
 ## State 3  (reached by: step 2: A prior reader tagged this. Call the move: where it had hung)
 screenshot: states/03.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'Anchor in Reality who / where / when, made solid', 'Character Want what they are trying to get', 'Friction / Obstacle something in the way', 'Micro-Tension a small itch of unease', 'World Detail That Matters a detail that quietly carries weig', 'Interior Weather the felt-state made visible', 'Stakes Signal why it matters, what could be lost', 'Turn / Shift the moment it changes direction', '', 'Not yet']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 14, 2026 / · v16 75e938c /  / THE READING — WRITERLY MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
+> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v16 75e938c /  / THE READING — WRITERLY MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
 
 ## State 4  (reached by: step 11: Not yet)
 screenshot: states/04.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'A prior reader tagged this. Call the move: He left it where ', 'Read it the other way', 'walshero@gmail.com', 'Back to the arcade', 'Home']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 14, 2026 / · v16 75e938c /  / THE READING — WRITERLY MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
+> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v16 75e938c /  / THE READING — WRITERLY MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
 
 ## State 5  (reached by: step 13: Read it the other way)
 screenshot: states/05.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'A prior reader tagged this. Call the move: Marcus', 'A prior reader tagged this. Call the move: three of them', 'A prior reader tagged this. Call the move: a car slowed at t']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 14, 2026 / · v16 75e938c /  / THE READING — WORKSHOP MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
+> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v16 75e938c /  / THE READING — WORKSHOP MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
 
 ## State 6  (reached by: step 14: A prior reader tagged this. Call the move: Marcus)
 screenshot: states/06.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'Overpacked Suitcase a detail that may not earn its keep', 'Floating Camera unsure where we are or whose eyes', 'Blurry Stakes unsure what is at risk here', 'Dropped Thread felt important, then vanished', 'Emotional Static feelings do not match the moment', 'Stock Footage Moment generic, not specific to this story', 'Driving Too Fast an important beat feels rushed', 'Info Dump a block of info stalls momentum', '', 'Not yet']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 14, 2026 / · v16 75e938c /  / THE READING — WORKSHOP MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
+> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v16 75e938c /  / THE READING — WORKSHOP MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
 
 ## State 7  (reached by: step 24: A prior reader tagged this. Call the move: a car slowed at t)
 screenshot: states/07.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'A prior reader tagged this. Call the move: Marcus', 'A prior reader tagged this. Call the move: three of them', 'A prior reader tagged this. Call the move: a car slowed at t', 'Overpacked Suitcase a detail that may not earn its keep', 'Floating Camera unsure where we are or whose eyes']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 14, 2026 / · v16 75e938c /  / THE READING — WORKSHOP MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
+> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v16 75e938c /  / THE READING — WORKSHOP MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
 
 ## State 8  (reached by: step 26: Not yet)
 screenshot: states/08.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'A prior reader tagged this. Call the move: a car slowed at t', 'Read it the other way', 'walshero@gmail.com', 'Back to the arcade', 'Home']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 14, 2026 / · v16 75e938c /  / THE READING — WORKSHOP MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
+> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v16 75e938c /  / THE READING — WORKSHOP MOVES /  / Tagged spots read: 0 of 3. Tap a highlighted spot to call it. /  / A NEUTRAL STUDIO PIECE — READ IT, THEN TAG IT / "The Spare Key" / The spare key still hung on the nail by the door, where it had hung for eleven years. Nobody used it anymore. Marcus jangled his own keys in his pocket, three of them, and did not reach for it. /  / The kitchen smelled like the coffee she used to make, though the pot had been cold since morning and he had made it himself, badly. He drank it anyway. /  / Outside, a car slowed at the cu
 
 ## Steps (what was tapped, where it led)
 

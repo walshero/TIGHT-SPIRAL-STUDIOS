@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — the-tell.html
 
-build the-tell.html · md5 04a3de34268d60a8fa8b957060f1fd2a · crawled 2026-12-14T19:22:43+0000 · viewport 400x840
+build the-tell.html · md5 04a3de34268d60a8fa8b957060f1fd2a · crawled 2026-12-17T23:06:11+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -21,7 +21,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v16 75e938c
+- paragraph: Last updated December 17, 2026 · v16 75e938c
 - region "Somebody read this before you.":
   - text: The reading room
   - heading "Somebody read this before you." [level=1]
@@ -51,7 +51,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v16 75e938c
+- paragraph: Last updated December 17, 2026 · v16 75e938c
 - region "What are you reading for?":
   - text: Two ways to read
   - heading "What are you reading for?" [level=1]
@@ -80,7 +80,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v16 75e938c
+- paragraph: Last updated December 17, 2026 · v16 75e938c
 - region:
   - text: The reading — writerly moves
   - paragraph: "Tagged spots read: 0 of 3. Tap a highlighted spot to call it."
@@ -115,7 +115,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v16 75e938c
+- paragraph: Last updated December 17, 2026 · v16 75e938c
 - region:
   - text: The reading — writerly moves
   - paragraph: "Tagged spots read: 0 of 3. Tap a highlighted spot to call it."
@@ -151,7 +151,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v16 75e938c
+- paragraph: Last updated December 17, 2026 · v16 75e938c
 - region:
   - text: The reading — writerly moves
   - paragraph: "Tagged spots read: 0 of 3. Tap a highlighted spot to call it."
@@ -186,7 +186,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v16 75e938c
+- paragraph: Last updated December 17, 2026 · v16 75e938c
 - region:
   - text: The reading — workshop moves
   - paragraph: "Tagged spots read: 0 of 3. Tap a highlighted spot to call it."
@@ -222,7 +222,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v16 75e938c
+- paragraph: Last updated December 17, 2026 · v16 75e938c
 - region:
   - text: The reading — workshop moves
   - paragraph: "Tagged spots read: 0 of 3. Tap a highlighted spot to call it."
@@ -260,7 +260,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v16 75e938c
+- paragraph: Last updated December 17, 2026 · v16 75e938c
 - region:
   - text: The reading — workshop moves
   - paragraph: "Tagged spots read: 0 of 3. Tap a highlighted spot to call it."
@@ -297,7 +297,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v16 75e938c
+- paragraph: Last updated December 17, 2026 · v16 75e938c
 - region:
   - text: The reading — workshop moves
   - paragraph: "Tagged spots read: 0 of 3. Tap a highlighted spot to call it."

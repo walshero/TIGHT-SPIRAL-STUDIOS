@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — fys_fys-treasure-trove.html
 
-build fys_fys-treasure-trove.html · md5 128696dff855b38735c45c737b8b0e8a · crawled 2026-12-14T19:32:29+0000 · viewport 400x840
+build fys_fys-treasure-trove.html · md5 128696dff855b38735c45c737b8b0e8a · crawled 2026-12-17T22:58:37+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -9,21 +9,21 @@ screenshot: states/00.png
 headings: ['The FYS Treasure Trove', 'The Map Legend', 'The Compass', 'The Workshop Vault', 'The Skills Constellation', 'The Common Reading', 'The Calendar Engine', 'The Evidence Chest']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Skip to the map legend (contents) / Studio / Cabinet / LAB /  / Last updated December 14, 2026 /  / N / MASSBAY COMMUNITY COLLEGE · FIRST-YEAR SEMINAR / The FYS Treasure Trove /  / A ready-to-teach kit for the faculty who take on first-year students. Steal freely. The map is drawn; you just have to sail it. /  / INSTRUCTOR FIELD EDITION · 2026 / The Map Legend /  / Nine landings. Each one is a chest you can open in the middle of a busy week — a workshop you can run tomorrow, a template you can paste tonight, or the evidence you need for the next committee. Pick a landing and go. /  / The Compass / What FYS is for — the outcomes th
+> Skip to the map legend (contents) / Studio / Cabinet / LAB /  / Last updated December 17, 2026 /  / N / MASSBAY COMMUNITY COLLEGE · FIRST-YEAR SEMINAR / The FYS Treasure Trove /  / A ready-to-teach kit for the faculty who take on first-year students. Steal freely. The map is drawn; you just have to sail it. /  / INSTRUCTOR FIELD EDITION · 2026 / The Map Legend /  / Nine landings. Each one is a chest you can open in the middle of a busy week — a workshop you can run tomorrow, a template you can paste tonight, or the evidence you need for the next committee. Pick a landing and go. /  / The Compass / What FYS is for — the outcomes th
 
 ## State 1  (reached by: step 1: The Compass What FYS is for — the outcomes that point every )
 screenshot: states/01.png
 headings: ['The FYS Treasure Trove', 'The Map Legend', 'The Compass', 'The Workshop Vault', 'The Skills Constellation', 'The Common Reading', 'The Calendar Engine', 'The Evidence Chest']
 controls in view: ['The studio', 'The cabinet', 'The Logbook Faculty voices from the field — why this work is']
 visible text (first 600 chars):
-> Skip to the map legend (contents) / Studio / Cabinet / LAB /  / Last updated December 14, 2026 /  / N / MASSBAY COMMUNITY COLLEGE · FIRST-YEAR SEMINAR / The FYS Treasure Trove /  / A ready-to-teach kit for the faculty who take on first-year students. Steal freely. The map is drawn; you just have to sail it. /  / INSTRUCTOR FIELD EDITION · 2026 / The Map Legend /  / Nine landings. Each one is a chest you can open in the middle of a busy week — a workshop you can run tomorrow, a template you can paste tonight, or the evidence you need for the next committee. Pick a landing and go. /  / The Compass / What FYS is for — the outcomes th
+> Skip to the map legend (contents) / Studio / Cabinet / LAB /  / Last updated December 17, 2026 /  / N / MASSBAY COMMUNITY COLLEGE · FIRST-YEAR SEMINAR / The FYS Treasure Trove /  / A ready-to-teach kit for the faculty who take on first-year students. Steal freely. The map is drawn; you just have to sail it. /  / INSTRUCTOR FIELD EDITION · 2026 / The Map Legend /  / Nine landings. Each one is a chest you can open in the middle of a busy week — a workshop you can run tomorrow, a template you can paste tonight, or the evidence you need for the next committee. Pick a landing and go. /  / The Compass / What FYS is for — the outcomes th
 
 ## State 2  (reached by: step 10: Back to the map legend)
 screenshot: states/02.png
 headings: ['The FYS Treasure Trove', 'The Map Legend', 'The Compass', 'The Workshop Vault', 'The Skills Constellation', 'The Common Reading', 'The Calendar Engine', 'The Evidence Chest']
 controls in view: ['The studio', 'The cabinet', 'The Compass What FYS is for — the outcomes that point every ', 'The Workshop Vault Ten field-tested workshops, ready to run.']
 visible text (first 600 chars):
-> Skip to the map legend (contents) / Studio / Cabinet / LAB /  / Last updated December 14, 2026 /  / N / MASSBAY COMMUNITY COLLEGE · FIRST-YEAR SEMINAR / The FYS Treasure Trove /  / A ready-to-teach kit for the faculty who take on first-year students. Steal freely. The map is drawn; you just have to sail it. /  / INSTRUCTOR FIELD EDITION · 2026 / The Map Legend /  / Nine landings. Each one is a chest you can open in the middle of a busy week — a workshop you can run tomorrow, a template you can paste tonight, or the evidence you need for the next committee. Pick a landing and go. /  / The Compass / What FYS is for — the outcomes th
+> Skip to the map legend (contents) / Studio / Cabinet / LAB /  / Last updated December 17, 2026 /  / N / MASSBAY COMMUNITY COLLEGE · FIRST-YEAR SEMINAR / The FYS Treasure Trove /  / A ready-to-teach kit for the faculty who take on first-year students. Steal freely. The map is drawn; you just have to sail it. /  / INSTRUCTOR FIELD EDITION · 2026 / The Map Legend /  / Nine landings. Each one is a chest you can open in the middle of a busy week — a workshop you can run tomorrow, a template you can paste tonight, or the evidence you need for the next committee. Pick a landing and go. /  / The Compass / What FYS is for — the outcomes th
 
 ## Steps (what was tapped, where it led)
 

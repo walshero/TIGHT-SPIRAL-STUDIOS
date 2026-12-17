@@ -1,0 +1,20 @@
+[
+ {
+  "id": "wave",
+  "persona": "Masher",
+  "goal": "#waveScreen",
+  "reached": true,
+  "seconds": 19.8,
+  "inputs": 35,
+  "expect": true
+ },
+ {
+  "id": "over",
+  "persona": "Struggler",
+  "goal": "#overScreen",
+  "reached": true,
+  "seconds": 181.4,
+  "inputs": 1,
+  "expect": true
+ }
+]

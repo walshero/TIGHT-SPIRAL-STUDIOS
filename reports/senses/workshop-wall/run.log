@@ -5,11 +5,23 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./workshop-wall.html
   SENSES CRAWL  workshop-wall.html  md5 bae72f5143d6227021bff8194e91b501
     states 2 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  1/1 screens reached: wall
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/workshop-wall/manifest.json
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/workshop-wall.json)
 -- ears
   STUDIO EARS · LAYER 1  workshop-wall.html  md5 bae72f5143d6227021bff8194e91b501
   VERDICT  SILENT
@@ -20,8 +32,10 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
 -- feel
   FEEL PROBE  workshop-wall.html
     taps 7  answered 7  median first answer ~60 ms
-    frames 294  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 291  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./workshop-wall.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)

@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — who-holds-the-room.html
 
-build who-holds-the-room.html · md5 9e45550696c68ba5d85698592d515686 · crawled 2026-12-14T19:27:01+0000 · viewport 400x840
+build who-holds-the-room.html · md5 d18be70c9079232164df43fea8675bc3 · crawled 2026-12-17T23:09:49+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -19,8 +19,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -41,9 +42,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: The plan assumes each student…
   - paragraph: There's no trick here — read each one against the sentence the professor said.
   - group "Assumptions in the plan":
-    - button "has reliable transportation and can get to campus (or anywhere) on an evening or weekend"
-    - button "has hours free of paid work whenever the group happens to pick"
-    - button "
+    - button "has reliable tran
 ```
 
 ## State 1  (reached by: step 1: READ TWO How it lands)
@@ -55,8 +54,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -75,7 +75,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - heading "One sentence. Four different landings." [level=2]
   - paragraph: "The professor's sentence was identical for everyone: “meet outside class and figure it out.” Watch it land on each person in the group. Open all four — each is a whole person doing their best, not a problem to be solved."
   - button "MarisolCarrying a 32-hour week on top of full-time classes Open +"
-  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a time she's on the clock — and that asking them to work around her shift will make her sound like the difficult one. She's not less committed. She's carrying more, and the plan makes her 
+  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a time she's on the clo
 ```
 
 ## State 2  (reached by: step 2: READ THREE The move)
@@ -87,8 +87,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -108,9 +109,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: You've seen the structure and felt the landings. Now the group is picking a time and looking at their phones. What do you actually do? There's no gotcha — pick the one closest to what you'd really say, then see what it does and where the college's rubric places it. You can try another.
   - group "What do you do":
     - button "Say nothing. Everyone's an adult; managing your own schedule is your own business."
-    - button "Quietly message the professor afterward that the plan is hard for you personally."
-    - button "Suggest the group use a shared doc and rotating roles, so no one has to be in the same room at the same time."
-    - 'button "S
+    - button "Quietly message the professor afterward that the plan is ha
 ```
 
 ## State 3  (reached by: step 3: Say nothing. Everyone's an adult; managing your own schedule)
@@ -122,8 +121,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -143,9 +143,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: You've seen the structure and felt the landings. Now the group is picking a time and looking at their phones. What do you actually do? There's no gotcha — pick the one closest to what you'd really say, then see what it does and where the college's rubric places it. You can try another.
   - group "What do you do":
     - button "Say nothing. Everyone's an adult; managing your own schedule is your own business." [pressed]
-    - button "Quietly message the professor afterward that the plan is hard for you personally."
-    - button "Suggest the group use a shared doc and rotating roles, so no one has to be in the same room at the same time."
-    - 
+    - button "Quietly message the professor afterward that the 
 ```
 
 ## State 4  (reached by: step 4: Quietly message the professor afterward that the plan is har)
@@ -157,8 +155,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -178,9 +177,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: You've seen the structure and felt the landings. Now the group is picking a time and looking at their phones. What do you actually do? There's no gotcha — pick the one closest to what you'd really say, then see what it does and where the college's rubric places it. You can try another.
   - group "What do you do":
     - button "Say nothing. Everyone's an adult; managing your own schedule is your own business."
-    - button "Quietly message the professor afterward that the plan is hard for you personally." [pressed]
-    - button "Suggest the group use a shared doc and rotating roles, so no one has to be in the same room at the same time."
-    - 
+    - button "Quietly message the professor afterward that the plan is ha
 ```
 
 ## State 5  (reached by: step 5: Suggest the group use a shared doc and rotating roles, so no)
@@ -192,8 +189,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -213,9 +211,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: You've seen the structure and felt the landings. Now the group is picking a time and looking at their phones. What do you actually do? There's no gotcha — pick the one closest to what you'd really say, then see what it does and where the college's rubric places it. You can try another.
   - group "What do you do":
     - button "Say nothing. Everyone's an adult; managing your own schedule is your own business."
-    - button "Quietly message the professor afterward that the plan is hard for you personally."
-    - button "Suggest the group use a shared doc and rotating roles, so no one has to be in the same room at the same time." [pressed]
-    - 
+    - button "Quietly message the professor afterward that the plan is ha
 ```
 
 ## State 6  (reached by: step 6: Say it to the group: let's build the work so it doesn't depe)
@@ -227,8 +223,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -248,9 +245,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: You've seen the structure and felt the landings. Now the group is picking a time and looking at their phones. What do you actually do? There's no gotcha — pick the one closest to what you'd really say, then see what it does and where the college's rubric places it. You can try another.
   - group "What do you do":
     - button "Say nothing. Everyone's an adult; managing your own schedule is your own business."
-    - button "Quietly message the professor afterward that the plan is hard for you personally."
-    - button "Suggest the group use a shared doc and rotating roles, so no one has to be in the same room at the same time."
-    - 'button "S
+    - button "Quietly message the professor afterward that the plan is ha
 ```
 
 ## State 7  (reached by: step 7: See what that move does)
@@ -262,8 +257,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -283,9 +279,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: You've seen the structure and felt the landings. Now the group is picking a time and looking at their phones. What do you actually do? There's no gotcha — pick the one closest to what you'd really say, then see what it does and where the college's rubric places it. You can try another.
   - group "What do you do":
     - button "Say nothing. Everyone's an adult; managing your own schedule is your own business."
-    - button "Quietly message the professor afterward that the plan is hard for you personally."
-    - button "Suggest the group use a shared doc and rotating roles, so no one has to be in the same room at the same time."
-    - 'bu
+    - button "Quietly message the professor afterward that the pla
 ```
 
 ## State 8  (reached by: step 9: MarisolCarrying a 32-hour week on top of full-time classes O)
@@ -297,8 +291,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -317,7 +312,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - heading "One sentence. Four different landings." [level=2]
   - paragraph: "The professor's sentence was identical for everyone: “meet outside class and figure it out.” Watch it land on each person in the group. Open all four — each is a whole person doing their best, not a problem to be solved."
   - button "MarisolCarrying a 32-hour week on top of full-time classes Close –" [expanded]
-  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a time she's on the clock — and that asking them to work around her shift will make her sound like the difficult one. She's not less committed. She's carrying more, and 
+  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a ti
 ```
 
 ## State 9  (reached by: step 10: MarisolCarrying a 32-hour week on top of full-time classes C)
@@ -329,8 +324,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -349,7 +345,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - heading "One sentence. Four different landings." [level=2]
   - paragraph: "The professor's sentence was identical for everyone: “meet outside class and figure it out.” Watch it land on each person in the group. Open all four — each is a whole person doing their best, not a problem to be solved."
   - button "MarisolCarrying a 32-hour week on top of full-time classes Open +"
-  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a time she's on the clock — and that asking them to work around her shift will make her sound like the difficult one. She's not less committed. She's carrying more, and the plan mak
+  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a time she's on 
 ```
 
 ## State 10  (reached by: step 11: DennisParenting two kids; class is his second shift Open +)
@@ -361,8 +357,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -381,7 +378,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - heading "One sentence. Four different landings." [level=2]
   - paragraph: "The professor's sentence was identical for everyone: “meet outside class and figure it out.” Watch it land on each person in the group. Open all four — each is a whole person doing their best, not a problem to be solved."
   - button "MarisolCarrying a 32-hour week on top of full-time classes Open +"
-  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a time she's on the clock — and that asking them to work around her shift will make her sound like the difficult one. She's not less committed. She's carrying more, and the plan mak
+  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a time she's on 
 ```
 
 ## State 11  (reached by: step 13: AigerimSecond year in the U.S.; strong writer, still gaining)
@@ -393,8 +390,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -413,7 +411,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - heading "One sentence. Four different landings." [level=2]
   - paragraph: "The professor's sentence was identical for everyone: “meet outside class and figure it out.” Watch it land on each person in the group. Open all four — each is a whole person doing their best, not a problem to be solved."
   - button "MarisolCarrying a 32-hour week on top of full-time classes Open +"
-  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a time she's on the clock — and that asking them to work around her shift will make her sound like the difficult one. She's not less committed. She's carrying more, and the plan mak
+  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a time she's on 
 ```
 
 ## State 12  (reached by: step 16: has reliable transportation and can get to campus (or anywhe)
@@ -425,8 +423,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -447,8 +446,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: The plan assumes each student…
   - paragraph: There's no trick here — read each one against the sentence the professor said.
   - group "Assumptions in the plan":
-    - button "has reliable transportation and can get to campus (or anywhere) on an evening or weekend" [pressed]
-    - button "has hours free of paid work whenever the group happens to pic
+    - button "has reliab
 ```
 
 ## State 13  (reached by: step 17: has hours free of paid work whenever the group happens to pi)
@@ -460,8 +458,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -482,8 +481,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: The plan assumes each student…
   - paragraph: There's no trick here — read each one against the sentence the professor said.
   - group "Assumptions in the plan":
-    - button "has reliable transportation and can get to campus (or anywhere) on an evening or weekend" [pressed]
-    - button "has hours free of paid work whenever the group happens to pic
+    - button "has reliab
 ```
 
 ## State 14  (reached by: step 18: has no children or family members depending on their time)
@@ -495,8 +493,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -517,8 +516,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: The plan assumes each student…
   - paragraph: There's no trick here — read each one against the sentence the professor said.
   - group "Assumptions in the plan":
-    - button "has reliable transportation and can get to campus (or anywhere) on an evening or weekend" [pressed]
-    - button "has hours free of paid work whenever the group happens to pic
+    - button "has reliab
 ```
 
 ## State 15  (reached by: step 19: is confident speaking up and negotiating in English, on the )
@@ -530,8 +528,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -552,8 +551,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: The plan assumes each student…
   - paragraph: There's no trick here — read each one against the sentence the professor said.
   - group "Assumptions in the plan":
-    - button "has reliable transportation and can get to campus (or anywhere) on an evening or weekend" [pressed]
-    - button "has hours free of paid work whenever the group happens to pic
+    - button "has reliab
 ```
 
 ## State 16  (reached by: step 20: can organize a group without having been taught how, and fee)
@@ -565,8 +563,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -587,8 +586,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: The plan assumes each student…
   - paragraph: There's no trick here — read each one against the sentence the professor said.
   - group "Assumptions in the plan":
-    - button "has reliable transportation and can get to campus (or anywhere) on an evening or weekend" [pressed]
-    - button "has hours free of paid work whenever the group happens to pic
+    - button "has reliab
 ```
 
 ## State 17  (reached by: step 21: Read the structure)
@@ -600,8 +598,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -622,8 +621,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: The plan assumes each student…
   - paragraph: There's no trick here — read each one against the sentence the professor said.
   - group "Assumptions in the plan":
-    - button "has reliable transportation and can get to campus (or anywhere) on an evening or weekend" [pressed]
-    - button "has hours free of paid work whenever the group happens
+    - button "has
 ```
 
 ## State 18  (reached by: step 23: Read three: the move ›)
@@ -635,8 +633,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -656,9 +655,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: You've seen the structure and felt the landings. Now the group is picking a time and looking at their phones. What do you actually do? There's no gotcha — pick the one closest to what you'd really say, then see what it does and where the college's rubric places it. You can try another.
   - group "What do you do":
     - button "Say nothing. Everyone's an adult; managing your own schedule is your own business."
-    - button "Quietly message the professor afterward that the plan is hard for you personally."
-    - button "Suggest the group use a shared doc and rotating roles, so no one has to be in the same room at the same time."
-  
+    - button "Quietly message the professor afterward that 
 ```
 
 ## State 19  (reached by: step 24: See the whole rubric ›)
@@ -670,8 +667,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -689,7 +687,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: The instrument you were just read on
   - heading "This is the college's own DEI rubric." [level=2]
   - paragraph: "Every read you just did maps to one row of the MassBay ISLO #5 rubric — the same one faculty use to score the graduation portfolio, reproduced word for word. It measures growth against these levels and your own earlier work. It never ranks you against a classmate."
-  - text: Read one Systems of Power 4 Demonstrates an advanced understanding and ability to critically analyze historical, organizational, institutional, political, and/or global structures that determine who holds power and privilege and see their position within it. 3 Able to effectively analyze various aspects of those structures that determine who
+  - text: Read one Systems of Power 4 Demonstrates an advanced understanding and ability to critically analyze historical, organizational, institutional, political, and/or global structure
 ```
 
 ## State 20  (reached by: step 29: MarisolCarrying a 32-hour week on top of full-time classes O)
@@ -701,8 +699,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -721,7 +720,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - heading "One sentence. Four different landings." [level=2]
   - paragraph: "The professor's sentence was identical for everyone: “meet outside class and figure it out.” Watch it land on each person in the group. Open all four — each is a whole person doing their best, not a problem to be solved."
   - button "MarisolCarrying a 32-hour week on top of full-time classes Close –" [expanded]
-  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a time she's on the clock — and that asking them to work around her shift will make her sound like the difficult one. She's not less committed. She's carrying mor
+  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will 
 ```
 
 ## State 21  (reached by: step 31: DennisParenting two kids; class is his second shift Open +)
@@ -733,8 +732,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -753,7 +753,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - heading "One sentence. Four different landings." [level=2]
   - paragraph: "The professor's sentence was identical for everyone: “meet outside class and figure it out.” Watch it land on each person in the group. Open all four — each is a whole person doing their best, not a problem to be solved."
   - button "MarisolCarrying a 32-hour week on top of full-time classes Open +"
-  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a time she's on the clock — and that asking them to work around her shift will make her sound like the difficult one. She's not less committed. She's carrying more, and the p
+  - paragraph: She's up at 5, closes the store at 11. She hears “figure out a time” and already knows every time the group picks will be a time sh
 ```
 
 ## State 22  (reached by: step 35: ‹ Read one)
@@ -765,8 +765,9 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
   - heading "Who holds the room?" [level=1]:
     - text: Who holds
@@ -787,8 +788,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - paragraph: The plan assumes each student…
   - paragraph: There's no trick here — read each one against the sentence the professor said.
   - group "Assumptions in the plan":
-    - button "has reliable transportation and can get to campus (or anywhere) on an evening or weekend" [pressed]
-    - button "has hours free of paid work whenever the group happens
+    - button "has
 ```
 
 ## Steps: what you pressed, what you heard

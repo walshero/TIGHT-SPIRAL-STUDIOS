@@ -5,11 +5,23 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./cliche-city.html
   SENSES CRAWL  cliche-city.html  md5 25538605bae2b0766c0be6bfe74beb1f
     states 3 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  2/2 screens reached: startScreen, overScreen
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-city/manifest.json
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/cliche-city.json)
 -- ears
   STUDIO EARS · LAYER 1  cliche-city.html  md5 25538605bae2b0766c0be6bfe74beb1f
   VERDICT  SILENT
@@ -20,10 +32,12 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
 -- feel
   FEEL PROBE  cliche-city.html
     taps 5  answered 5  median first answer ~60 ms
-    frames 334  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 343  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under span.strike in this state, so a tap cannot reach it
     WARN F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./cliche-city.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)

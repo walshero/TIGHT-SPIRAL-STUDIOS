@@ -5,18 +5,30 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./the-console.html
   SENSES CRAWL  the-console.html  md5 879750d3f9b2cce83060ec5fb5005c0b
     states 23 · steps 120 · audio sources 90 · page errors 0 · external requests 0
     coverage FULL  6/6 screens reached: sc-hire, sc-play, sc-train, sc-rank, sc-flip-seat, sc-about
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-console/manifest.json
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/the-console.json)
 -- ears
   STUDIO EARS · LAYER 1  the-console.html  md5 879750d3f9b2cce83060ec5fb5005c0b
   VERDICT  PASS
     WARN  E5 SIGHT ALONE  7 of 22 state changes carry no sound, vibration or announcement: step 0 "Clock in"; step 10 "Continue →"; step 17 "Continue →"; step 24 "Continue →"; step 31 "Continue →"; step 34 "'Seen' receipts" .... [CITED] XAG 103.
-    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Release notifications', 'before_dbfs': -25.5, 'after_press_dbfs': -180, 'action_spent': False, 'after_second_press_dbfs': -25.6}
+    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Release notifications', 'before_dbfs': -25.7, 'after_press_dbfs': -180, 'action_spent': False, 'after_second_press_dbfs': -25.5}
     fact  channels: {'state_changes': 22, 'with_sound': 0, 'with_vibration': 0, 'with_announcement': 15, 'sight_only': 7}
-    fact  level: {'peak_linear': 0.1718, 'rms_max_dbfs': -25.5}
+    fact  level: {'peak_linear': 0.1719, 'rms_max_dbfs': -25.5}
 -- fingers play
   STUDIO FINGERS · PLAY  the-console.html  md5 879750d3f9b2cce83060ec5fb5005c0b  (120 taps, 23 states)
   WARN  P2 path in view: 'About the photos' (sc-hire -> sc-about) needed a scroll
@@ -30,11 +42,13 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
 -- feel
   FEEL PROBE  the-console.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
     == PASS
+-- access
+  WARN A4 DRAG_ONLY img#storyImg.story-img is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
 -- top floor
   PASS ./the-console.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)

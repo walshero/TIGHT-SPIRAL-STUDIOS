@@ -1,0 +1,11 @@
+{
+ "build": "./the-asking-room.html",
+ "warns": [],
+ "info": {
+  "idle_change_under_reduce": 0.0007,
+  "looping_animations_under_reduce": [],
+  "drag_only": [],
+  "page_gestures": [],
+  "scroll_width_at_320": 320
+ }
+}

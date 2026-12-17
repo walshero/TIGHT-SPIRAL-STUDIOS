@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — real-cost.html
 
-build real-cost.html · md5 8b44452f137b70b0ee122767a6c6d37e · crawled 2026-12-17T15:30:45+0000 · viewport 400x840
+build real-cost.html · md5 8b44452f137b70b0ee122767a6c6d37e · crawled 2026-12-17T23:01:51+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

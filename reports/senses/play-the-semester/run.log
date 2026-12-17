@@ -5,11 +5,23 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./play-the-semester.html
   SENSES CRAWL  play-the-semester.html  md5 01235c4b33b61f2e790f23564c6f2a07
     states 5 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  5/5 screens reached: river, w1, w2, w3, w4
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/play-the-semester/manifest.json
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/play-the-semester.json)
 -- ears
   STUDIO EARS · LAYER 1  play-the-semester.html  md5 01235c4b33b61f2e790f23564c6f2a07
   VERDICT  SILENT
@@ -22,7 +34,7 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
 -- feel
   FEEL PROBE  play-the-semester.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -33,6 +45,8 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
   Call log:
     -
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./play-the-semester.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)

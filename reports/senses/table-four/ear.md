@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — table-four.html
 
-build table-four.html · md5 1ddab6755c71e07670f74385e324fdb3 · crawled 2026-12-14T19:21:10+0000 · viewport 400x840
+build table-four.html · md5 1ddab6755c71e07670f74385e324fdb3 · crawled 2026-12-17T23:05:44+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -22,7 +22,7 @@ Tab stops: Skip to the room -> The studio -> The cabinet -> SERVE Run the corner
     - /url: arcade.html
     - text: Cabinet
 - paragraph
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - text: · v12 a3cda75
 - paragraph
 - heading "Table Four" [level=1]
@@ -56,7 +56,7 @@ Tab stops: Skip to the room -> The studio -> The cabinet -> SERVE Run the corner
     - /url: arcade.html
     - text: Cabinet
 - paragraph
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - text: · v12 a3cda75
 - paragraph
 - heading "Table Four" [level=1]
@@ -90,7 +90,7 @@ Tab stops: Skip to the room -> The studio -> The cabinet -> SERVE Run the corner
     - /url: arcade.html
     - text: Cabinet
 - paragraph
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - text: · v12 a3cda75
 - paragraph
 - heading "Table Four" [level=1]
@@ -124,7 +124,7 @@ Tab stops: Skip to the room -> The studio -> The cabinet -> SERVE Run the corner
     - /url: arcade.html
     - text: Cabinet
 - paragraph
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - text: · v12 a3cda75
 - paragraph
 - heading "Table Four" [level=1]
@@ -158,7 +158,7 @@ Tab stops: Skip to the room -> The studio -> The cabinet -> SERVE Run the corner
     - /url: arcade.html
     - text: Cabinet
 - paragraph
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - text: · v12 a3cda75
 - paragraph
 - heading "Table Four" [level=1]
@@ -192,7 +192,7 @@ Tab stops: Skip to the room -> The studio -> The cabinet -> SERVE Run the corner
     - /url: arcade.html
     - text: Cabinet
 - paragraph
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - text: · v12 a3cda75
 - paragraph
 - heading "Table Four" [level=1]
@@ -226,7 +226,7 @@ Tab stops: Skip to the room -> The studio -> The cabinet -> SERVE Run the corner
     - /url: arcade.html
     - text: Cabinet
 - paragraph
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - text: · v12 a3cda75
 - paragraph
 - heading "Table Four" [level=1]
@@ -260,7 +260,7 @@ Tab stops: Skip to the room -> The studio -> The cabinet -> SERVE Run the corner
     - /url: arcade.html
     - text: Cabinet
 - paragraph
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - text: · v12 a3cda75
 - paragraph
 - heading "Table Four" [level=1]
@@ -294,7 +294,7 @@ Tab stops: Skip to the room -> The studio -> The cabinet -> SERVE Run the corner
     - /url: arcade.html
     - text: Cabinet
 - paragraph
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - text: · v12 a3cda75
 - paragraph
 - 'img "Diagram of the cascade: eight linked nodes running from a missed plate at the corner table to a couple leaving the empty door."': 1 2 3 4 5 6 7 8

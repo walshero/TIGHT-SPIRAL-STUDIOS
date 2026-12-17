@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — trail-notes.html
 
-build trail-notes.html · md5 77d537197bb8eafbc2783b31f35c3673 · crawled 2026-12-14T19:25:54+0000 · viewport 400x840
+build trail-notes.html · md5 77d537197bb8eafbc2783b31f35c3673 · crawled 2026-12-17T23:06:42+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -9,35 +9,35 @@ screenshot: states/00.png
 headings: ['Trail Notes', 'The four days']
 controls in view: ['The studio', 'The cabinet', 'Plan', 'Colleges', 'Ideas']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 14, 2026 / · v9 75e938c /  / LABOR DAY WEEKEND · BOSTON TO THE BLUE RIDGE / Trail Notes / You and Evan, planning from the Ash cabin in Nantahala / The four days /  / Flying Boston to Asheville, based at the cabin the whole trip. /  / Friday / SEPT 4 · GET THERE / 9:00 AM / Fly Boston (BOS) to Asheville (AVL) / Land around noon / ~12:30 / Pick up the car, drive to the cabin / About 90 minutes, AVL to Nantahala / Evening / Settle in · open slot / Bryson City for dinner is 20 min out / Saturday / SEPT 5 · THE TRAIN / 10:30 AM / Nantahala Gorge train, departs Bryson City / ~4.5 hr round trip · 1 hr layover at
+> Studio / Cabinet /  / Last updated December 17, 2026 / · v9 75e938c /  / LABOR DAY WEEKEND · BOSTON TO THE BLUE RIDGE / Trail Notes / You and Evan, planning from the Ash cabin in Nantahala / The four days /  / Flying Boston to Asheville, based at the cabin the whole trip. /  / Friday / SEPT 4 · GET THERE / 9:00 AM / Fly Boston (BOS) to Asheville (AVL) / Land around noon / ~12:30 / Pick up the car, drive to the cabin / About 90 minutes, AVL to Nantahala / Evening / Settle in · open slot / Bryson City for dinner is 20 min out / Saturday / SEPT 5 · THE TRAIN / 10:30 AM / Nantahala Gorge train, departs Bryson City / ~4.5 hr round trip · 1 hr layover at
 
 ## State 1  (reached by: step 1: Colleges)
 screenshot: states/01.png
 headings: ['Trail Notes', 'Colleges']
 controls in view: ['The studio', 'The cabinet', 'School name', 'Drive minutes from cabin', 'Add school', 'Remove', 'Plan', 'Colleges', 'Ideas']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 14, 2026 / · v9 75e938c /  / LABOR DAY WEEKEND · BOSTON TO THE BLUE RIDGE / Trail Notes / You and Evan, planning from the Ash cabin in Nantahala / Colleges /  / Add a school and the minutes from the cabin. It sorts by drive and shows which day it fits. /  / Under 1 hr / 1 to 2.5 hr / Farther /  / Minutes one way from the Ash cabin. Confirm the number before you commit a morning to it. /  / Add school / Western Carolina / Cullowhee, NC / 45 min / UNDER 1 HR / Fits a slot. Fits Saturday afternoon or Monday on the way out. / Remove / UNC Asheville / Asheville, NC / 1.5 hr / 1–2.5 HR / Fits a slot. Tight but doab
+> Studio / Cabinet /  / Last updated December 17, 2026 / · v9 75e938c /  / LABOR DAY WEEKEND · BOSTON TO THE BLUE RIDGE / Trail Notes / You and Evan, planning from the Ash cabin in Nantahala / Colleges /  / Add a school and the minutes from the cabin. It sorts by drive and shows which day it fits. /  / Under 1 hr / 1 to 2.5 hr / Farther /  / Minutes one way from the Ash cabin. Confirm the number before you commit a morning to it. /  / Add school / Western Carolina / Cullowhee, NC / 45 min / UNDER 1 HR / Fits a slot. Fits Saturday afternoon or Monday on the way out. / Remove / UNC Asheville / Asheville, NC / 1.5 hr / 1–2.5 HR / Fits a slot. Tight but doab
 
 ## State 2  (reached by: step 3: Ideas)
 screenshot: states/02.png
 headings: ['Trail Notes', 'Ideas board']
 controls in view: ['The studio', 'The cabinet', 'Dad', 'Evan', '', 'Add idea', 'Like', 'Plan', 'Colleges', 'Ideas']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 14, 2026 / · v9 75e938c /  / LABOR DAY WEEKEND · BOSTON TO THE BLUE RIDGE / Trail Notes / You and Evan, planning from the Ash cabin in Nantahala / Ideas board / Dad / Evan / Add idea / DAD /  / Drive the Blue Ridge Parkway stretch near Cherokee on Saturday after the train. /  / Like / 1 / EVAN /  / Look at Western Carolina Saturday afternoon &mdash; it's the closest one. /  / Like / 1 /  / Trading the board with Evan: save it, send the file (text, email, AirDrop), and the other person loads it back in. Schools and ideas both travel. /  / Save board / Load a board /  / Everything stays on this page — nothing is 
+> Studio / Cabinet /  / Last updated December 17, 2026 / · v9 75e938c /  / LABOR DAY WEEKEND · BOSTON TO THE BLUE RIDGE / Trail Notes / You and Evan, planning from the Ash cabin in Nantahala / Ideas board / Dad / Evan / Add idea / DAD /  / Drive the Blue Ridge Parkway stretch near Cherokee on Saturday after the train. /  / Like / 1 / EVAN /  / Look at Western Carolina Saturday afternoon &mdash; it's the closest one. /  / Like / 1 /  / Trading the board with Evan: save it, send the file (text, email, AirDrop), and the other person loads it back in. Schools and ideas both travel. /  / Save board / Load a board /  / Everything stays on this page — nothing is 
 
 ## State 3  (reached by: step 5: Evan)
 screenshot: states/03.png
 headings: ['Trail Notes', 'Ideas board']
 controls in view: ['The studio', 'The cabinet', 'Dad', 'Evan', '', 'Add idea', 'Like', 'Plan', 'Colleges', 'Ideas']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 14, 2026 / · v9 75e938c /  / LABOR DAY WEEKEND · BOSTON TO THE BLUE RIDGE / Trail Notes / You and Evan, planning from the Ash cabin in Nantahala / Ideas board / Dad / Evan / Add idea / DAD /  / Drive the Blue Ridge Parkway stretch near Cherokee on Saturday after the train. /  / Like / 1 / EVAN /  / Look at Western Carolina Saturday afternoon &mdash; it's the closest one. /  / Like / 1 /  / Trading the board with Evan: save it, send the file (text, email, AirDrop), and the other person loads it back in. Schools and ideas both travel. /  / Save board / Load a board /  / Everything stays on this page — nothing is 
+> Studio / Cabinet /  / Last updated December 17, 2026 / · v9 75e938c /  / LABOR DAY WEEKEND · BOSTON TO THE BLUE RIDGE / Trail Notes / You and Evan, planning from the Ash cabin in Nantahala / Ideas board / Dad / Evan / Add idea / DAD /  / Drive the Blue Ridge Parkway stretch near Cherokee on Saturday after the train. /  / Like / 1 / EVAN /  / Look at Western Carolina Saturday afternoon &mdash; it's the closest one. /  / Like / 1 /  / Trading the board with Evan: save it, send the file (text, email, AirDrop), and the other person loads it back in. Schools and ideas both travel. /  / Save board / Load a board /  / Everything stays on this page — nothing is 
 
 ## State 4  (reached by: step 8: Save board)
 screenshot: states/04.png
 headings: ['Trail Notes', 'Ideas board']
 controls in view: ['The studio', 'The cabinet', 'Add idea', 'Like', 'Like', 'Save board', 'Load a board', '', 'Back', 'Home', 'Plan', 'Colleges', 'Ideas']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 14, 2026 / · v9 75e938c /  / LABOR DAY WEEKEND · BOSTON TO THE BLUE RIDGE / Trail Notes / You and Evan, planning from the Ash cabin in Nantahala / Ideas board / Dad / Evan / Add idea / DAD /  / Drive the Blue Ridge Parkway stretch near Cherokee on Saturday after the train. /  / Like / 2 / EVAN /  / Look at Western Carolina Saturday afternoon &mdash; it's the closest one. /  / Like / 1 /  / Trading the board with Evan: save it, send the file (text, email, AirDrop), and the other person loads it back in. Schools and ideas both travel. /  / Save board / Load a board /  / Everything stays on this page — nothing is 
+> Studio / Cabinet /  / Last updated December 17, 2026 / · v9 75e938c /  / LABOR DAY WEEKEND · BOSTON TO THE BLUE RIDGE / Trail Notes / You and Evan, planning from the Ash cabin in Nantahala / Ideas board / Dad / Evan / Add idea / DAD /  / Drive the Blue Ridge Parkway stretch near Cherokee on Saturday after the train. /  / Like / 2 / EVAN /  / Look at Western Carolina Saturday afternoon &mdash; it's the closest one. /  / Like / 1 /  / Trading the board with Evan: save it, send the file (text, email, AirDrop), and the other person loads it back in. Schools and ideas both travel. /  / Save board / Load a board /  / Everything stays on this page — nothing is 
 
 ## Steps (what was tapped, where it led)
 

@@ -5,23 +5,37 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./the-asking-room.html
   SENSES CRAWL  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af
-    states 78 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    states 81 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  1/1 screens reached: room
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-asking-room/manifest.json
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/the-asking-room.json)
 -- ears
   STUDIO EARS · LAYER 1  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af  (120 taps, 78 states)
+  STUDIO FINGERS · PLAY  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af  (120 taps, 81 states)
   VERDICT PASS
 -- feel
   FEEL PROBE  the-asking-room.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 265  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 259  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./the-asking-room.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
@@ -29,6 +43,6 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  the-asking-room.html  md5 cc765e246474fa367a66bcb0a3aba6af
-    sighted.md 674 lines · ear.md 527 lines · fingers-states.json: 52 under-floor targets across 78 states
+    sighted.md 695 lines · ear.md 542 lines · fingers-states.json: 64 under-floor targets across 81 states
 == SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-asking-room; they predict, the founder's play grades)
 exit=0

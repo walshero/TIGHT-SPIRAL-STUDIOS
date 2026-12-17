@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — cliche-cabinet.html
 
-build cliche-cabinet.html · md5 e679f8c9d8d61ec0d3eeede32631b0a2 · crawled 2026-12-14T19:11:30+0000 · viewport 400x840
+build cliche-cabinet.html · md5 e679f8c9d8d61ec0d3eeede32631b0a2 · crawled 2026-12-17T22:53:17+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -21,7 +21,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - img "Tight Spiral Studios"
 - heading "The Cliché Cabinet Lab" [level=1]
 - text: Kill your clichés Tight Spiral Studios Arcade · 3 cartridges
@@ -60,7 +60,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - img "Tight Spiral Studios"
 - heading "The Cliché Cabinet Lab" [level=1]
 - text: Kill your clichés Tight Spiral Studios Arcade · 3 cartridges

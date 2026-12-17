@@ -1,5 +1,5 @@
 {
- "stamp": "build xenos-loteria.html \u00b7 md5 62f9e4fd47d80d0df7f6149f6877181e \u00b7 crawled 2026-12-14T19:36:55+0000 \u00b7 viewport 400x840",
+ "stamp": "build xenos-loteria.html \u00b7 md5 62f9e4fd47d80d0df7f6149f6877181e \u00b7 crawled 2026-12-17T23:11:31+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -27,8 +27,8 @@
      8
     ],
     [
-     "Clue 1. My grandmother says th",
-     239
+     "Clue 1. You can find this near",
+     261
     ]
    ]
   },
@@ -42,8 +42,8 @@
      8
     ],
     [
-     "Clue 1. My grandmother says th",
-     239
+     "Clue 1. You can find this near",
+     261
     ]
    ]
   },
@@ -57,8 +57,8 @@
      8
     ],
     [
-     "Clue 1. My grandmother says th",
-     239
+     "Clue 1. You can find this near",
+     261
     ]
    ]
   },
@@ -73,11 +73,11 @@
     ],
     [
      "Hear again (R)",
-     106
+     128
     ],
     [
      "Next clue (N)",
-     106
+     128
     ]
    ]
   },
@@ -92,50 +92,16 @@
     ],
     [
      "Hear again (R)",
-     106
+     150
     ],
     [
      "Next clue (N)",
-     106
+     150
     ]
    ]
   },
   {
    "state": 6,
-   "controls_in_view": 20,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Hear again (R)",
-     106
-    ],
-    [
-     "Next clue (N)",
-     106
-    ]
-   ]
-  },
-  {
-   "state": 7,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Clue 1. This helps give us foo",
-     297
-    ]
-   ]
-  },
-  {
-   "state": 8,
    "controls_in_view": 6,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -144,317 +110,39 @@
      8
     ],
     [
-     "Clue 1. This helps give us foo",
+     "Clue 1. My friend says this on",
      297
-    ]
-   ]
-  },
-  {
-   "state": 9,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Clue 1. My grandfather says he",
-     297
-    ]
-   ]
-  },
-  {
-   "state": 10,
-   "controls_in_view": 18,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Use card (C)",
-     -16
-    ],
-    [
-     "Row 1, column 1: bridge, on th",
-     81
-    ],
-    [
-     "Row 1, column 2: airplane, bea",
-     81
-    ],
-    [
-     "Row 1, column 3: tractor",
-     81
-    ],
-    [
-     "Row 1, column 4: monkey, on th",
-     81
-    ],
-    [
-     "Row 2, column 1: bicycle",
-     179
-    ],
-    [
-     "Row 2, column 2: chef, on the ",
-     179
-    ],
-    [
-     "Row 2, column 3: horse, on the",
-     179
-    ],
-    [
-     "Row 2, column 4: fisherman",
-     179
-    ],
-    [
-     "Row 3, column 1: plumber",
-     277
-    ],
-    [
-     "Row 3, column 2: canoe, on the",
-     277
-    ],
-    [
-     "Row 3, column 3: skateboarder,",
-     277
-    ],
-    [
-     "Row 3, column 4: farmer",
-     277
-    ]
-   ]
-  },
-  {
-   "state": 11,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Clue 1. My uncle says this is ",
-     297
-    ]
-   ]
-  },
-  {
-   "state": 12,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Clue 1. My sister says it stan",
-     297
-    ]
-   ]
-  },
-  {
-   "state": 13,
-   "controls_in_view": 20,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Use card (C)",
-     -16
-    ],
-    [
-     "Row 1, column 1: bridge, on th",
-     80
-    ],
-    [
-     "Row 1, column 2: airplane, bea",
-     80
-    ],
-    [
-     "Row 1, column 3: tractor",
-     80
-    ],
-    [
-     "Row 1, column 4: monkey, on th",
-     80
-    ],
-    [
-     "Row 2, column 1: bicycle",
-     179
-    ],
-    [
-     "Row 2, column 2: chef, on the ",
-     179
-    ],
-    [
-     "Row 2, column 3: horse, on the",
-     179
-    ],
-    [
-     "Row 2, column 4: fisherman",
-     179
-    ],
-    [
-     "Row 3, column 1: plumber",
-     277
-    ],
-    [
-     "Row 3, column 2: canoe, on the",
-     277
-    ],
-    [
-     "Row 3, column 3: skateboarder,",
-     277
-    ],
-    [
-     "Row 3, column 4: farmer",
-     277
-    ]
-   ]
-  },
-  {
-   "state": 14,
-   "controls_in_view": 19,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Use card (C)",
-     -16
-    ],
-    [
-     "Row 1, column 1: bridge, on th",
-     80
-    ],
-    [
-     "Row 1, column 2: airplane, bea",
-     80
-    ],
-    [
-     "Row 1, column 3: tractor",
-     80
-    ],
-    [
-     "Row 1, column 4: monkey, on th",
-     80
-    ],
-    [
-     "Row 2, column 1: bicycle",
-     179
-    ],
-    [
-     "Row 2, column 2: chef, on the ",
-     179
-    ],
-    [
-     "Row 2, column 3: horse, on the",
-     179
-    ],
-    [
-     "Row 2, column 4: fisherman",
-     179
-    ],
-    [
-     "Row 3, column 1: plumber",
-     277
-    ],
-    [
-     "Row 3, column 2: canoe, on the",
-     277
-    ],
-    [
-     "Row 3, column 3: skateboarder,",
-     277
-    ],
-    [
-     "Row 3, column 4: farmer",
-     277
-    ]
-   ]
-  },
-  {
-   "state": 15,
-   "controls_in_view": 6,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Clue 1. My sister says it stan",
-     297
-    ]
-   ]
-  },
-  {
-   "state": 16,
-   "controls_in_view": 21,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Hear again (R)",
-     65
-    ],
-    [
-     "Next clue (N)",
-     65
-    ],
-    [
-     "Use card (C)",
-     279
     ]
    ]
   }
  ],
  "taps_to_first_press_of": {
   "Sit down and play": 1,
-  "Clue 1. My grandmother says there is a g": 2,
+  "Clue 1. You can find this near water.": 2,
   "Hear again (R)": 3,
   "Next clue (N)": 4,
-  "Clue 2. My aunt says she always sees thi": 5,
-  "Clue 3. This is great exercise.": 6,
-  "Clue 4. You use a paddle to move it acro": 7,
-  "Row 1, column 1: bridge, on the X": 8,
-  "Row 1, column 2: airplane": 9,
-  "Use card (C)": 10,
-  "Row 1, column 2: airplane, bean placed": 11,
-  "Row 1, column 3: tractor": 12,
-  "Row 1, column 4: monkey, on the X": 13,
-  "Row 2, column 1: bicycle": 14,
-  "Row 2, column 2: chef, on the X": 15,
-  "Row 2, column 3: horse, on the X": 16,
-  "Row 2, column 4: fisherman": 17,
-  "Row 3, column 1: plumber": 18,
-  "Row 3, column 2: canoe, on the X": 19,
-  "Row 3, column 3: skateboarder, on the X": 20,
-  "Row 3, column 4: farmer": 21,
-  "Row 4, column 1: cafe, on the X": 22,
-  "Row 4, column 2: duck": 23,
-  "Row 4, column 3: taxi cab": 24,
-  "Row 4, column 4: pilot, on the X": 25,
-  "Clue 1. This helps give us food.": 26,
-  "Clue 2. My mom says you go in and out th": 29,
-  "Clue 1. My grandfather says he saw this ": 32,
-  "Clue 1. My uncle says this is how a lot ": 35,
-  "Clue 1. My sister says it stands on two ": 38,
-  "Row 4, column 4: pilot, on the X, bean p": 41,
-  "Keep Rebuild": 42,
-  "Next picture": 43
+  "Clue 2. This one uses tools.": 5,
+  "Clue 3. When you are hungry, this one ca": 6,
+  "Clue 4. This person casts a line into th": 7,
+  "Row 1, column 1: duck, on the X": 8,
+  "Row 1, column 2: horse": 9,
+  "Row 1, column 3: airplane": 10,
+  "Row 1, column 4: bridge, on the X": 11,
+  "Row 2, column 1: fisherman": 12,
+  "Row 2, column 2: canoe, on the X": 13,
+  "Row 2, column 3: bicycle, on the X": 14,
+  "Row 2, column 4: chef": 15,
+  "Row 3, column 1: farmer": 16,
+  "Row 3, column 2: monkey, on the X": 17,
+  "Row 3, column 3: taxi cab, on the X": 18,
+  "Row 3, column 4: plumber": 19,
+  "Row 4, column 1: skateboarder, on the X": 20,
+  "Use card (C)": 21,
+  "Next picture": 22,
+  "Row 4, column 1: skateboarder, on the X,": 23,
+  "Row 4, column 2: cafe": 24,
+  "Row 4, column 3: pilot": 25,
+  "Row 4, column 4: tractor, on the X": 26,
+  "Clue 1. My friend says this one can get ": 27
  }
 }

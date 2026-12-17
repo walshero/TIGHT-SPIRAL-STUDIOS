@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — score-the-room.html
 
-build score-the-room.html · md5 b6395e765ddf785654945cc812885f6a · crawled 2026-12-17T15:31:00+0000 · viewport 400x840
+build score-the-room.html · md5 b6395e765ddf785654945cc812885f6a · crawled 2026-12-17T23:03:45+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

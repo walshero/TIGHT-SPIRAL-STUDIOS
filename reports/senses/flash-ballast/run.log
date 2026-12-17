@@ -5,11 +5,23 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./flash-ballast.html
   SENSES CRAWL  flash-ballast.html  md5 16dbfb567e3e8661cdec1057b9e13a9b
     states 20 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  3/3 screens reached: scene, play, reveal
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/flash-ballast/manifest.json
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/flash-ballast.json)
 -- ears
   STUDIO EARS · LAYER 1  flash-ballast.html  md5 16dbfb567e3e8661cdec1057b9e13a9b
   VERDICT  SILENT
@@ -23,6 +35,8 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
     taps 2  answered 2  median first answer ~60 ms
     frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./flash-ballast.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)

@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — your-rp-world.html
 
-build your-rp-world.html · md5 25c707ba4894fc49de15b087fc6ab2c1 · crawled 2026-12-14T19:31:08+0000 · viewport 400x840
+build your-rp-world.html · md5 25c707ba4894fc49de15b087fc6ab2c1 · crawled 2026-12-17T23:12:17+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -9,350 +9,350 @@ screenshot: states/00.png
 headings: ['Your RP World']
 controls in view: ['The studio', 'The cabinet', 'Begin', 'What is this?']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / A NOTICING GAME /  / Your RP World /  / Retinitis pigmentosa doesn't look the same to any two people. This is a short, private game about your world — what you notice, what's changed, what still works. Along the way you'll learn what RP actually is, and what's being studied right now. /  / Begin What is this? /  / Private and offline. Nothing you enter leaves this page unless you choose to send it. /  / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / A NOTICING GAME /  / Your RP World /  / Retinitis pigmentosa doesn't look the same to any two people. This is a short, private game about your world — what you notice, what's changed, what still works. Along the way you'll learn what RP actually is, and what's being studied right now. /  / Begin What is this? /  / Private and offline. Nothing you enter leaves this page unless you choose to send it. /  / ← Back / Home
 
 ## State 1  (reached by: step 0: Begin)
 screenshot: states/01.png
 headings: ['Do you know your type?']
 controls in view: ['The studio', 'The cabinet', 'Yes, I know my type or gene E.G. RPGR, USH2A, RHO…', 'I have a diagnosis, but not the specific gene']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / ← Back / Home
 
 ## State 2  (reached by: step 1: Yes, I know my type or gene E.G. RPGR, USH2A, RHO…)
 screenshot: states/02.png
 headings: ['Do you know your type?']
 controls in view: ['The studio', 'The cabinet', 'Yes, I know my type or gene E.G. RPGR, USH2A, RHO…', 'I have a diagnosis, but not the specific gene']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → Knowing your g
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → Knowing your g
 
 ## State 3  (reached by: step 2: I have a diagnosis, but not the specific gene)
 screenshot: states/03.png
 headings: ['Do you know your type?']
 controls in view: ['The studio', 'The cabinet', 'Yes, I know my type or gene E.G. RPGR, USH2A, RHO…', 'I have a diagnosis, but not the specific gene']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → A diagnosis wi
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → A diagnosis wi
 
 ## State 4  (reached by: step 4: No — it's undiagnosed or unknown A FULL, VALID ANSWER)
 screenshot: states/04.png
 headings: ['Do you know your type?']
 controls in view: ['The studio', 'The cabinet', 'Yes, I know my type or gene E.G. RPGR, USH2A, RHO…', 'I have a diagnosis, but not the specific gene', "No — it's undiagnosed or unknown A FULL, VALID ANSWER", "I don't have RP — I'm here for family or research", 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → You're in the 
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → You're in the 
 
 ## State 5  (reached by: step 5: I don't have RP — I'm here for family or research)
 screenshot: states/05.png
 headings: ['Do you know your type?']
 controls in view: ['The studio', 'The cabinet', 'Yes, I know my type or gene E.G. RPGR, USH2A, RHO…', 'I have a diagnosis, but not the specific gene', "No — it's undiagnosed or unknown A FULL, VALID ANSWER", "I don't have RP — I'm here for family or research", 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → Welcome. Seein
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → Welcome. Seein
 
 ## State 6  (reached by: step 6: Next)
 screenshot: states/06.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / ← Back / Home
 
 ## State 7  (reached by: step 7: As a child)
 screenshot: states/07.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Early onset often means you've built a lifetime of your own strategies. Those strategies are worth naming. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Early onset often means you've built a lifetime of your own strategies. Those strategies are worth naming. / Next / ← Back / Home
 
 ## State 8  (reached by: step 8: Teens or twenties)
 screenshot: states/08.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Noticing in your teens or twenties is one of the most common patterns in the research. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Noticing in your teens or twenties is one of the most common patterns in the research. / Next / ← Back / Home
 
 ## State 9  (reached by: step 9: Thirties or forties)
 screenshot: states/09.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Later noticing can mean a longer road to a name for it — you're far from alone in that. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Later noticing can mean a longer road to a name for it — you're far from alone in that. / Next / ← Back / Home
 
 ## State 10  (reached by: step 10: Later than that)
 screenshot: states/10.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties', 'Later than that', "Not sure / doesn't apply", 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Every timeline is real. What matters is your world now. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Every timeline is real. What matters is your world now. / Next / ← Back / Home
 
 ## State 11  (reached by: step 11: Not sure / doesn't apply)
 screenshot: states/11.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties', 'Later than that', "Not sure / doesn't apply", 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → That's fine. We'll build the picture from the rest. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → That's fine. We'll build the picture from the rest. / Next / ← Back / Home
 
 ## State 12  (reached by: step 12: As a child)
 screenshot: states/12.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties', 'Later than that', "Not sure / doesn't apply", 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Early onset often means you've built a lifetime of your own strategies. Those strategies are worth naming. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Early onset often means you've built a lifetime of your own strategies. Those strategies are worth naming. / Next / ← Back / Home
 
 ## State 13  (reached by: step 13: Teens or twenties)
 screenshot: states/13.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties', 'Later than that', "Not sure / doesn't apply", 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Noticing in your teens or twenties is one of the most common patterns in the research. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Noticing in your teens or twenties is one of the most common patterns in the research. / Next / ← Back / Home
 
 ## State 14  (reached by: step 14: Thirties or forties)
 screenshot: states/14.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties', 'Later than that', "Not sure / doesn't apply", 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Later noticing can mean a longer road to a name for it — you're far from alone in that. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Later noticing can mean a longer road to a name for it — you're far from alone in that. / Next / ← Back / Home
 
 ## State 15  (reached by: step 17: Next)
 screenshot: states/15.png
 headings: ['What went first?']
 controls in view: ['The studio', 'The cabinet', 'Night vision — the dark got harder THE MOST COMMON FIRST SIG', "The edges — bumping things I didn't see", 'Adjusting — moving between bright and dark']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / ← Back / Home
 
 ## State 16  (reached by: step 18: Night vision — the dark got harder THE MOST COMMON FIRST SIG)
 screenshot: states/16.png
 headings: ['What went first?']
 controls in view: ['The studio', 'The cabinet', 'Night vision — the dark got harder THE MOST COMMON FIRST SIG', "The edges — bumping things I didn't see", 'Adjusting — moving between bright and dark']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Night vision is the single most common first sign of RP — nearly everyone in the studies names it. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Night vision is the single most common first sign of RP — nearly everyone in the studies names it. / Next / ← Back / Home
 
 ## State 17  (reached by: step 19: The edges — bumping things I didn't see)
 screenshot: states/17.png
 headings: ['What went first?']
 controls in view: ['The studio', 'The cabinet', 'Night vision — the dark got harder THE MOST COMMON FIRST SIG', "The edges — bumping things I didn't see", 'Adjusting — moving between bright and dark']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Peripheral loss is the classic RP signature — the world narrowing from the edges in. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Peripheral loss is the classic RP signature — the world narrowing from the edges in. / Next / ← Back / Home
 
 ## State 18  (reached by: step 20: Adjusting — moving between bright and dark)
 screenshot: states/18.png
 headings: ['What went first?']
 controls in view: ['The studio', 'The cabinet', 'Night vision — the dark got harder THE MOST COMMON FIRST SIG', "The edges — bumping things I didn't see", 'Adjusting — moving between bright and dark']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Trouble adjusting between bright and dark is reported by most people with RP. It's not clumsiness; it's the retina. / Ne
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Trouble adjusting between bright and dark is reported by most people with RP. It's not clumsiness; it's the retina. / Ne
 
 ## State 19  (reached by: step 21: Low contrast — faces, steps, curbs)
 screenshot: states/19.png
 headings: ['What went first?']
 controls in view: ['The studio', 'The cabinet', 'Night vision — the dark got harder THE MOST COMMON FIRST SIG', "The edges — bumping things I didn't see", 'Adjusting — moving between bright and dark', 'Low contrast — faces, steps, curbs', 'Central detail — reading, small print', 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Contrast loss is real and under-discussed — it's why curbs and faces get hard before print does. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Contrast loss is real and under-discussed — it's why curbs and faces get hard before print does. / Next / ← Back / Home
 
 ## State 20  (reached by: step 22: Central detail — reading, small print)
 screenshot: states/20.png
 headings: ['What went first?']
 controls in view: ['The studio', 'The cabinet', 'Night vision — the dark got harder THE MOST COMMON FIRST SIG', "The edges — bumping things I didn't see", 'Adjusting — moving between bright and dark', 'Low contrast — faces, steps, curbs', 'Central detail — reading, small print', 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Central detail usually holds longest in RP, so losing it early is worth telling your doctor about. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Central detail usually holds longest in RP, so losing it early is worth telling your doctor about. / Next / ← Back / Home
 
 ## State 21  (reached by: step 23: Night vision — the dark got harder THE MOST COMMON FIRST SIG)
 screenshot: states/21.png
 headings: ['What went first?']
 controls in view: ['The studio', 'The cabinet', 'Night vision — the dark got harder THE MOST COMMON FIRST SIG', "The edges — bumping things I didn't see", 'Adjusting — moving between bright and dark', 'Low contrast — faces, steps, curbs', 'Central detail — reading, small print', 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Night vision is the single most common first sign of RP — nearly everyone in the studies names it. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Night vision is the single most common first sign of RP — nearly everyone in the studies names it. / Next / ← Back / Home
 
 ## State 22  (reached by: step 24: The edges — bumping things I didn't see)
 screenshot: states/22.png
 headings: ['What went first?']
 controls in view: ['The studio', 'The cabinet', 'Night vision — the dark got harder THE MOST COMMON FIRST SIG', "The edges — bumping things I didn't see", 'Adjusting — moving between bright and dark', 'Low contrast — faces, steps, curbs', 'Central detail — reading, small print', 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Peripheral loss is the classic RP signature — the world narrowing from the edges in. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Peripheral loss is the classic RP signature — the world narrowing from the edges in. / Next / ← Back / Home
 
 ## State 23  (reached by: step 25: Adjusting — moving between bright and dark)
 screenshot: states/23.png
 headings: ['What went first?']
 controls in view: ['The studio', 'The cabinet', 'Night vision — the dark got harder THE MOST COMMON FIRST SIG', "The edges — bumping things I didn't see", 'Adjusting — moving between bright and dark', 'Low contrast — faces, steps, curbs', 'Central detail — reading, small print', 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Trouble adjusting between bright and dark is reported by most people with RP. It's not clumsiness; it's the retina. / Ne
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Trouble adjusting between bright and dark is reported by most people with RP. It's not clumsiness; it's the retina. / Ne
 
 ## State 24  (reached by: step 33: Next)
 screenshot: states/24.png
 headings: ["What's hardest in your day?"]
 controls in view: ['The studio', 'The cabinet', 'Getting around — new places, crowds, steps', 'Screens — phones, small text, glare', 'People — missing a face, a wave, a hand']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / ← Back / Home
 
 ## State 25  (reached by: step 34: Getting around — new places, crowds, steps)
 screenshot: states/25.png
 headings: ["What's hardest in your day?"]
 controls in view: ['The studio', 'The cabinet', 'Getting around — new places, crowds, steps', 'Screens — phones, small text, glare', 'People — missing a face, a wave, a hand']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Getting around is the number-one reported daily impact in the research — you named the big one. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Getting around is the number-one reported daily impact in the research — you named the big one. / Next / ← Back / Home
 
 ## State 26  (reached by: step 35: Screens — phones, small text, glare)
 screenshot: states/26.png
 headings: ["What's hardest in your day?"]
 controls in view: ['The studio', 'The cabinet', 'Getting around — new places, crowds, steps', 'Screens — phones, small text, glare', 'People — missing a face, a wave, a hand']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Screens are the other thing everyone names. This whole game is built to be a screen that doesn't fight you. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Screens are the other thing everyone names. This whole game is built to be a screen that doesn't fight you. / Next / ← Back / Home
 
 ## State 27  (reached by: step 36: People — missing a face, a wave, a hand)
 screenshot: states/27.png
 headings: ["What's hardest in your day?"]
 controls in view: ['The studio', 'The cabinet', 'Getting around — new places, crowds, steps', 'Screens — phones, small text, glare', 'People — missing a face, a wave, a hand']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Missing faces and gestures is a quiet, heavy part of RP that rarely gets designed for. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Missing faces and gestures is a quiet, heavy part of RP that rarely gets designed for. / Next / ← Back / Home
 
 ## State 28  (reached by: step 37: Work or school tasks)
 screenshot: states/28.png
 headings: ["What's hardest in your day?"]
 controls in view: ['The studio', 'The cabinet', 'Getting around — new places, crowds, steps', 'Screens — phones, small text, glare', 'People — missing a face, a wave, a hand', 'Work or school tasks', 'Something else', 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Work and school tasks are where RP costs the most time — and where good tools help most. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Work and school tasks are where RP costs the most time — and where good tools help most. / Next / ← Back / Home
 
 ## State 29  (reached by: step 38: Something else)
 screenshot: states/29.png
 headings: ["What's hardest in your day?"]
 controls in view: ['The studio', 'The cabinet', 'Getting around — new places, crowds, steps', 'Screens — phones, small text, glare', 'People — missing a face, a wave, a hand', 'Work or school tasks', 'Something else', 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Noted. The 'something else' answers are often where the best design ideas hide. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Noted. The 'something else' answers are often where the best design ideas hide. / Next / ← Back / Home
 
 ## State 30  (reached by: step 39: Getting around — new places, crowds, steps)
 screenshot: states/30.png
 headings: ["What's hardest in your day?"]
 controls in view: ['The studio', 'The cabinet', 'Getting around — new places, crowds, steps', 'Screens — phones, small text, glare', 'People — missing a face, a wave, a hand', 'Work or school tasks', 'Something else', 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Getting around is the number-one reported daily impact in the research — you named the big one. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Getting around is the number-one reported daily impact in the research — you named the big one. / Next / ← Back / Home
 
 ## State 31  (reached by: step 40: Screens — phones, small text, glare)
 screenshot: states/31.png
 headings: ["What's hardest in your day?"]
 controls in view: ['The studio', 'The cabinet', 'Getting around — new places, crowds, steps', 'Screens — phones, small text, glare', 'People — missing a face, a wave, a hand', 'Work or school tasks', 'Something else', 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Screens are the other thing everyone names. This whole game is built to be a screen that doesn't fight you. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Screens are the other thing everyone names. This whole game is built to be a screen that doesn't fight you. / Next / ← Back / Home
 
 ## State 32  (reached by: step 41: People — missing a face, a wave, a hand)
 screenshot: states/32.png
 headings: ["What's hardest in your day?"]
 controls in view: ['The studio', 'The cabinet', 'Getting around — new places, crowds, steps', 'Screens — phones, small text, glare', 'People — missing a face, a wave, a hand', 'Work or school tasks', 'Something else', 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Missing faces and gestures is a quiet, heavy part of RP that rarely gets designed for. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 4/5 /  / What's hardest in your day? /  / In the studies, two things get named more than anything else: getting around, and using screens. Which is heaviest for you right now? /  / Getting around — new places, crowds, steps / Screens — phones, small text, glare / People — missing a face, a wave, a hand / Work or school tasks / Something else / → Missing faces and gestures is a quiet, heavy part of RP that rarely gets designed for. / Next / ← Back / Home
 
 ## State 33  (reached by: step 54: Next)
 screenshot: states/33.png
 headings: ['And what still works?']
 controls in view: ['The studio', 'The cabinet', 'Daylight and bright rooms', 'My central, straight-ahead detail', 'Voice, audio, listening', 'Knowing my own spaces cold']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 5/5 /  / And what still works? /  / RP takes things unevenly. Naming what's still strong isn't a consolation prize — it's real information, and it's how good tools get designed. What do you still trust? /  / Daylight and bright rooms / My central, straight-ahead detail / Voice, audio, listening / Knowing my own spaces cold / High-contrast, big-text setups / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 5/5 /  / And what still works? /  / RP takes things unevenly. Naming what's still strong isn't a consolation prize — it's real information, and it's how good tools get designed. What do you still trust? /  / Daylight and bright rooms / My central, straight-ahead detail / Voice, audio, listening / Knowing my own spaces cold / High-contrast, big-text setups / ← Back / Home
 
 ## State 34  (reached by: step 55: Daylight and bright rooms)
 screenshot: states/34.png
 headings: ['And what still works?']
 controls in view: ['The studio', 'The cabinet', 'Daylight and bright rooms', 'My central, straight-ahead detail', 'Voice, audio, listening', 'Knowing my own spaces cold']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 5/5 /  / And what still works? /  / RP takes things unevenly. Naming what's still strong isn't a consolation prize — it's real information, and it's how good tools get designed. What do you still trust? /  / Daylight and bright rooms / My central, straight-ahead detail / Voice, audio, listening / Knowing my own spaces cold / High-contrast, big-text setups / → Daylight strength is a real asset — tools can be tuned to lean on it. / See your world / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 5/5 /  / And what still works? /  / RP takes things unevenly. Naming what's still strong isn't a consolation prize — it's real information, and it's how good tools get designed. What do you still trust? /  / Daylight and bright rooms / My central, straight-ahead detail / Voice, audio, listening / Knowing my own spaces cold / High-contrast, big-text setups / → Daylight strength is a real asset — tools can be tuned to lean on it. / See your world / ← Back / Home
 
 ## State 35  (reached by: step 56: My central, straight-ahead detail)
 screenshot: states/35.png
 headings: ['And what still works?']
 controls in view: ['The studio', 'The cabinet', 'Daylight and bright rooms', 'My central, straight-ahead detail', 'Voice, audio, listening', 'Knowing my own spaces cold']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 5/5 /  / And what still works? /  / RP takes things unevenly. Naming what's still strong isn't a consolation prize — it's real information, and it's how good tools get designed. What do you still trust? /  / Daylight and bright rooms / My central, straight-ahead detail / Voice, audio, listening / Knowing my own spaces cold / High-contrast, big-text setups / → Strong central detail is something a good interface can put everything important inside. / See your world / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 5/5 /  / And what still works? /  / RP takes things unevenly. Naming what's still strong isn't a consolation prize — it's real information, and it's how good tools get designed. What do you still trust? /  / Daylight and bright rooms / My central, straight-ahead detail / Voice, audio, listening / Knowing my own spaces cold / High-contrast, big-text setups / → Strong central detail is something a good interface can put everything important inside. / See your world / ← Back / Home
 
 ## State 36  (reached by: step 57: Knowing my own spaces cold)
 screenshot: states/36.png
 headings: ['And what still works?']
 controls in view: ['The studio', 'The cabinet', 'Daylight and bright rooms', 'My central, straight-ahead detail', 'Voice, audio, listening', 'Knowing my own spaces cold', 'High-contrast, big-text setups', 'See your world']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 5/5 /  / And what still works? /  / RP takes things unevenly. Naming what's still strong isn't a consolation prize — it's real information, and it's how good tools get designed. What do you still trust? /  / Daylight and bright rooms / My central, straight-ahead detail / Voice, audio, listening / Knowing my own spaces cold / High-contrast, big-text setups / → Spatial memory of your own places is a superpower worth designing around. / See your world / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 5/5 /  / And what still works? /  / RP takes things unevenly. Naming what's still strong isn't a consolation prize — it's real information, and it's how good tools get designed. What do you still trust? /  / Daylight and bright rooms / My central, straight-ahead detail / Voice, audio, listening / Knowing my own spaces cold / High-contrast, big-text setups / → Spatial memory of your own places is a superpower worth designing around. / See your world / ← Back / Home
 
 ## State 37  (reached by: step 58: High-contrast, big-text setups)
 screenshot: states/37.png
 headings: ['And what still works?']
 controls in view: ['The studio', 'The cabinet', 'Daylight and bright rooms', 'My central, straight-ahead detail', 'Voice, audio, listening', 'Knowing my own spaces cold', 'High-contrast, big-text setups', 'See your world']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 5/5 /  / And what still works? /  / RP takes things unevenly. Naming what's still strong isn't a consolation prize — it's real information, and it's how good tools get designed. What do you still trust? /  / Daylight and bright rooms / My central, straight-ahead detail / Voice, audio, listening / Knowing my own spaces cold / High-contrast, big-text setups / → High-contrast, big-text is exactly the floor this game is built on — you and it agree. / See your world / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 5/5 /  / And what still works? /  / RP takes things unevenly. Naming what's still strong isn't a consolation prize — it's real information, and it's how good tools get designed. What do you still trust? /  / Daylight and bright rooms / My central, straight-ahead detail / Voice, audio, listening / Knowing my own spaces cold / High-contrast, big-text setups / → High-contrast, big-text is exactly the floor this game is built on — you and it agree. / See your world / ← Back / Home
 
 ## State 38  (reached by: step 59: See your world)
 screenshot: states/38.png
 headings: ["Here's your world"]
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 2 of 3 · your world, reflected /  / Here's your world /  / Not a diagnosis — a picture, in your own answers. This is what a designer would need to build something that actually fits you. /  / You have here for family or research. For you, central detail went first. Right now, something else is hardest now. And high-contrast/big-text still works — that's what good tools should lean on. /  / That last line matters most: design starts from what still works. /  / What's being studied? / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 2 of 3 · your world, reflected /  / Here's your world /  / Not a diagnosis — a picture, in your own answers. This is what a designer would need to build something that actually fits you. /  / You have here for family or research. For you, central detail went first. Right now, something else is hardest now. And high-contrast/big-text still works — that's what good tools should lean on. /  / That last line matters most: design starts from what still works. /  / What's being studied? / ← Back / Home
 
 ## State 39  (reached by: step 60: What's being studied?)
 screenshot: states/39.png
 headings: ["What's being studied right now", 'Gene therapy', 'Broad-spectrum approaches', 'Retinal implants & aids', 'Find a real trial or study']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 3 of 3 · what's being studied /  / E / F P / What's being studied right now /  / This teaches what's being researched. It is not medical advice. For anything about your own eyes, talk to your eye doctor. /  / Gene therapy /  / For a few specific RP genes, therapies now exist that add a working copy of the gene. They only apply to certain types — which is one big reason knowing your gene matters. /  / Broad-spectrum approaches /  / Because up to two in five people with RP have no genetic diagnosis, researchers — including teams at Mass Eye 
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 3 of 3 · what's being studied /  / E / F P / What's being studied right now /  / This teaches what's being researched. It is not medical advice. For anything about your own eyes, talk to your eye doctor. /  / Gene therapy /  / For a few specific RP genes, therapies now exist that add a working copy of the gene. They only apply to certain types — which is one big reason knowing your gene matters. /  / Broad-spectrum approaches /  / Because up to two in five people with RP have no genetic diagnosis, researchers — including teams at Mass Eye 
 
 ## State 40  (reached by: step 61: Last part)
 screenshot: states/40.png
 headings: ['Want to help design better tools?', 'Send my world (my choice)']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Your call · nothing is sent without you /  / Want to help design better tools? /  / Your answers can help build games, apps, and interfaces that actually fit RP eyes — including at MassBay. Sharing is optional and entirely yours: the button below opens your own email with your answers filled in. You read it, you decide, you send. Nothing leaves this page any other way. /  / Send my world (my choice) /  / Opens your email app with your answers as the message. Edit or delete anything before sending. /  / Open my email /  / No account, no trac
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Your call · nothing is sent without you /  / Want to help design better tools? /  / Your answers can help build games, apps, and interfaces that actually fit RP eyes — including at MassBay. Sharing is optional and entirely yours: the button below opens your own email with your answers filled in. You read it, you decide, you send. Nothing leaves this page any other way. /  / Send my world (my choice) /  / Opens your email app with your answers as the message. Edit or delete anything before sending. /  / Open my email /  / No account, no trac
 
 ## State 41  (reached by: step 66: What is this?)
 screenshot: states/41.png
 headings: ['Made by someone who lives it']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / WHAT THIS IS /  / Made by someone who lives it /  / This game is built by a teacher with retinitis pigmentosa. It has three parts: it maps your world (a few questions, no wrong answers), it reflects it back so you can see it named, and it shows what's being studied — with real links to find a trial. Your answers stay on this page. If you'd like to share them — to help design better tools — there's a button at the end that opens your own email. Nothing is sent without you. /  / Start mapping / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / WHAT THIS IS /  / Made by someone who lives it /  / This game is built by a teacher with retinitis pigmentosa. It has three parts: it maps your world (a few questions, no wrong answers), it reflects it back so you can see it named, and it shows what's being studied — with real links to find a trial. Your answers stay on this page. If you'd like to share them — to help design better tools — there's a button at the end that opens your own email. Nothing is sent without you. /  / Start mapping / ← Back / Home
 
 ## State 42  (reached by: step 67: Start mapping)
 screenshot: states/42.png
 headings: ['Do you know your type?']
 controls in view: ['The studio', 'The cabinet', 'Yes, I know my type or gene E.G. RPGR, USH2A, RHO…', 'I have a diagnosis, but not the specific gene']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → Welcome. Seein
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → Welcome. Seein
 
 ## State 43  (reached by: step 72: Yes, I know my type or gene E.G. RPGR, USH2A, RHO…)
 screenshot: states/43.png
 headings: ['Do you know your type?']
 controls in view: ['The studio', 'The cabinet', 'Yes, I know my type or gene E.G. RPGR, USH2A, RHO…', 'I have a diagnosis, but not the specific gene', "No — it's undiagnosed or unknown A FULL, VALID ANSWER", "I don't have RP — I'm here for family or research", 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → Knowing your g
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → Knowing your g
 
 ## State 44  (reached by: step 73: I have a diagnosis, but not the specific gene)
 screenshot: states/44.png
 headings: ['Do you know your type?']
 controls in view: ['The studio', 'The cabinet', 'Yes, I know my type or gene E.G. RPGR, USH2A, RHO…', 'I have a diagnosis, but not the specific gene', "No — it's undiagnosed or unknown A FULL, VALID ANSWER", "I don't have RP — I'm here for family or research", 'Next']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → A diagnosis wi
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 1/5 /  / Do you know your type? /  / RP comes from many different genetic causes. Many people — by some estimates up to two in five — never get a genetic diagnosis at all. That's not a gap in you. It's a gap in the science, and it's exactly what researchers want to understand better. /  / Yes, I know my type or gene / E.G. RPGR, USH2A, RHO… / I have a diagnosis, but not the specific gene / No — it's undiagnosed or unknown / A FULL, VALID ANSWER / I don't have RP — I'm here for family or research / → A diagnosis wi
 
 ## State 45  (reached by: step 84: Next)
 screenshot: states/45.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties', 'Later than that']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → That's fine. We'll build the picture from the rest. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → That's fine. We'll build the picture from the rest. / Next / ← Back / Home
 
 ## State 46  (reached by: step 85: As a child)
 screenshot: states/46.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties', 'Later than that']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Early onset often means you've built a lifetime of your own strategies. Those strategies are worth naming. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Early onset often means you've built a lifetime of your own strategies. Those strategies are worth naming. / Next / ← Back / Home
 
 ## State 47  (reached by: step 86: Teens or twenties)
 screenshot: states/47.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties', 'Later than that']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Noticing in your teens or twenties is one of the most common patterns in the research. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Noticing in your teens or twenties is one of the most common patterns in the research. / Next / ← Back / Home
 
 ## State 48  (reached by: step 87: Thirties or forties)
 screenshot: states/48.png
 headings: ['When did you first notice something?']
 controls in view: ['The studio', 'The cabinet', 'As a child', 'Teens or twenties', 'Thirties or forties', 'Later than that']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Later noticing can mean a longer road to a name for it — you're far from alone in that. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 2/5 /  / When did you first notice something? /  / Not when a doctor named it — when you first noticed. Trouble at dusk, bumping things at the edges, a night that got harder than it used to be. /  / As a child / Teens or twenties / Thirties or forties / Later than that / Not sure / doesn't apply / → Later noticing can mean a longer road to a name for it — you're far from alone in that. / Next / ← Back / Home
 
 ## State 49  (reached by: step 105: Next)
 screenshot: states/49.png
 headings: ['What went first?']
 controls in view: ['The studio', 'The cabinet', 'Night vision — the dark got harder THE MOST COMMON FIRST SIG', "The edges — bumping things I didn't see", 'Adjusting — moving between bright and dark']
 visible text (first 600 chars):
-> Skip to content / Studio / Cabinet /  / Last updated December 14, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Central detail usually holds longest in RP, so losing it early is worth telling your doctor about. / Next / ← Back / Home
+> Skip to content / Studio / Cabinet /  / Last updated December 17, 2026 / · v12 d701f4e /  / Part 1 of 3 · your world · 3/5 /  / What went first? /  / Most people with RP lose one thing before the others. In the research, nearly everyone names one of these. Which came first for you? /  / Night vision — the dark got harder / THE MOST COMMON FIRST SIGN / The edges — bumping things I didn't see / Adjusting — moving between bright and dark / Low contrast — faces, steps, curbs / Central detail — reading, small print / → Central detail usually holds longest in RP, so losing it early is worth telling your doctor about. / Next / ← Back / Home
 
 ## Steps (what was tapped, where it led)
 

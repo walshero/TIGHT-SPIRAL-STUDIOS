@@ -5,11 +5,23 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./fys_fys-treasure-trove.html
   SENSES CRAWL  fys_fys-treasure-trove.html  md5 128696dff855b38735c45c737b8b0e8a
     states 3 · steps 33 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/fys_fys-treasure-trove/manifest.json
   (no .screen census: single-scene build, coverage not judged)
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/fys_fys-treasure-trove.json)
 -- ears
   STUDIO EARS · LAYER 1  fys_fys-treasure-trove.html  md5 128696dff855b38735c45c737b8b0e8a
   VERDICT  SILENT
@@ -20,9 +32,17 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
   VERDICT PASS
 -- feel
   FEEL PROBE  fys_fys-treasure-trove.html
-    taps 12  answered 12  median first answer ~60 ms
-    frames 1260  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    taps 10  answered 10  median first answer ~60 ms
+    frames 1109  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    WARN could not tap a: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./fys_fys-treasure-trove.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)

@@ -5,27 +5,39 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./xenos-loteria.html
   SENSES CRAWL  xenos-loteria.html  md5 62f9e4fd47d80d0df7f6149f6877181e
-    states 17 · steps 90 · audio sources 14 · page errors 0 · external requests 0
+    states 7 · steps 82 · audio sources 17 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-loteria/manifest.json
   (no .screen census: single-scene build, coverage not judged)
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/xenos-loteria.json)
 -- ears
   STUDIO EARS · LAYER 1  xenos-loteria.html  md5 62f9e4fd47d80d0df7f6149f6877181e
   VERDICT  PASS
     WARN  E2 MUTE RESTORE UNTESTED  "Next clue (N)" was used up before the last press, so turning sound back on could not be heard.
-    WARN  E5 SIGHT ALONE  10 of 16 state changes carry no sound, vibration or announcement: step 0 "Sit down and play"; step 4 "Clue 2. My aunt says she alw"; step 21 "Row 4, column 1: cafe, on th"; step 25 "Clue 1. This helps give us f"; step 31 "Clue 1. My grandfather says "; step 34 "Clue 1. My uncle says this i" .... [CITED] XAG 103.
-    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Next clue (N)', 'before_dbfs': -34.2, 'after_press_dbfs': -180, 'action_spent': True, 'after_second_press_dbfs': -180}
-    fact  channels: {'state_changes': 16, 'with_sound': 6, 'with_vibration': 0, 'with_announcement': 1, 'sight_only': 10}
-    fact  level: {'peak_linear': 0.1456, 'rms_max_dbfs': -26.1}
+    WARN  E5 SIGHT ALONE  3 of 6 state changes carry no sound, vibration or announcement: step 0 "Sit down and play"; step 4 "Clue 2. This one uses tools."; step 26 "Clue 1. My friend says this ". [CITED] XAG 103.
+    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Next clue (N)', 'before_dbfs': -32.1, 'after_press_dbfs': -180, 'action_spent': True, 'after_second_press_dbfs': -180}
+    fact  channels: {'state_changes': 6, 'with_sound': 3, 'with_vibration': 0, 'with_announcement': 1, 'sight_only': 3}
+    fact  level: {'peak_linear': 0.1115, 'rms_max_dbfs': -26.5}
 -- fingers play
-  STUDIO FINGERS · PLAY  xenos-loteria.html  md5 62f9e4fd47d80d0df7f6149f6877181e  (90 taps, 17 states)
+  STUDIO FINGERS · PLAY  xenos-loteria.html  md5 62f9e4fd47d80d0df7f6149f6877181e  (82 taps, 7 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  xenos-loteria.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 975  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 971  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap summary: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -54,6 +66,8 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
   Call log:
     -
     == PASS
+-- access
+  WARN A4 DRAG_ONLY img is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
 -- top floor
   PASS ./xenos-loteria.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
@@ -61,6 +75,6 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  xenos-loteria.html  md5 62f9e4fd47d80d0df7f6149f6877181e
-    sighted.md 217 lines · ear.md 195 lines · fingers-states.json: 0 under-floor targets across 17 states
+    sighted.md 139 lines · ear.md 137 lines · fingers-states.json: 0 under-floor targets across 7 states
 == SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-loteria; they predict, the founder's play grades)
 exit=0

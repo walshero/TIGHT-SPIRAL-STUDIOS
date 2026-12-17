@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — cliche-line.html
 
-build cliche-line.html · md5 80ed25f21c7806bc249ff35651aa3581 · crawled 2026-12-14T19:11:36+0000 · viewport 400x840
+build cliche-line.html · md5 80ed25f21c7806bc249ff35651aa3581 · crawled 2026-12-17T22:53:17+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -36,7 +36,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - text: Back
   - link "Home":
     - /url: index.html
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - button "Move left": ◀
 - button "Move right": ▶
 - button "Fire": FIRE
@@ -61,7 +61,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - text: Back
   - link "Home":
     - /url: index.html
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - button "Move left": ◀
 - button "Move right": ▶
 - button "Fire": FIRE

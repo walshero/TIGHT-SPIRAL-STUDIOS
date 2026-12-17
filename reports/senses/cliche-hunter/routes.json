@@ -1,0 +1,11 @@
+[
+ {
+  "id": "done",
+  "persona": "Explorer",
+  "goal": "#s-done",
+  "reached": true,
+  "seconds": 18.5,
+  "inputs": 31,
+  "expect": true
+ }
+]

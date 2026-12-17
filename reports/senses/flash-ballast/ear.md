@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — flash-ballast.html
 
-build flash-ballast.html · md5 16dbfb567e3e8661cdec1057b9e13a9b · crawled 2026-12-14T19:15:28+0000 · viewport 400x840
+build flash-ballast.html · md5 16dbfb567e3e8661cdec1057b9e13a9b · crawled 2026-12-17T22:57:34+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -21,7 +21,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region "You're going to make it fly.":
   - text: The launch field One night only · The astounding OVERWRITTEN BALLOON CO.
   - paragraph: A balloon sits on the ground. It is roped to the dirt by every extra word in the draft tied to it.
@@ -51,7 +51,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 0 words. Balloon rising.
@@ -105,7 +105,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 3 words. Balloon rising.
@@ -156,7 +156,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 4 words. Balloon rising.
@@ -205,7 +205,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 5 words. Balloon rising.
@@ -252,7 +252,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 6 words. Balloon rising.
@@ -297,7 +297,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 7 words. Balloon rising.
@@ -340,7 +340,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 8 words. Balloon rising.
@@ -382,7 +382,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 9 words. The balloon has lifted off.
@@ -423,7 +423,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 10 words. The balloon has lifted off.
@@ -463,7 +463,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 11 words. The balloon has lifted off.
@@ -502,7 +502,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 12 words. The balloon has lifted off.
@@ -539,7 +539,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 13 words. The balloon has lifted off.
@@ -574,7 +574,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 14 words. The balloon has lifted off.
@@ -607,7 +607,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 15 words. The balloon has lifted off.
@@ -639,7 +639,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 16 words. The balloon has lifted off.
@@ -669,7 +669,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region:
   - text: The climb
   - paragraph: Dropped 15 words. The balloon has lifted off.
@@ -701,7 +701,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region "It flew.":
   - text: Liftoff
   - heading "It flew." [level=1]
@@ -740,7 +740,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region "It flew.":
   - text: Liftoff
   - heading "It flew." [level=1]
@@ -779,7 +779,7 @@ The walk CYCLES every 7 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026 · v17 75e938c
+- paragraph: Last updated December 17, 2026 · v17 75e938c
 - region "It flew.":
   - text: Liftoff
   - heading "It flew." [level=1]

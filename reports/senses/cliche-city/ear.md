@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — cliche-city.html
 
-build cliche-city.html · md5 25538605bae2b0766c0be6bfe74beb1f · crawled 2026-12-14T19:11:27+0000 · viewport 400x840
+build cliche-city.html · md5 25538605bae2b0766c0be6bfe74beb1f · crawled 2026-12-17T22:53:13+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -20,7 +20,7 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v16 75e938c
+- paragraph: Last updated December 17, 2026 · v16 75e938c
 - main:
   - text: Tight Spiral Studios
   - heading "Cliché City Lab" [level=1]
@@ -53,7 +53,7 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v16 75e938c
+- paragraph: Last updated December 17, 2026 · v16 75e938c
 - main:
   - text: Score0 Floors0 Landmarks0 Placed0 Tight Spiral Studios · city build
   - link "‹ Cabinet":
@@ -70,7 +70,7 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
 - button "Drop / place": DROP
 ```
 
-## State 2  (reached by: step 14: Drop / place)
+## State 2  (reached by: step 16: Drop / place)
 ```
 - banner:
   - link "The studio":
@@ -79,7 +79,7 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v16 75e938c
+- paragraph: Last updated December 17, 2026 · v16 75e938c
 - main:
   - text: Urban sprawl
   - heading "Game over" [level=1]
@@ -116,10 +116,10 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
 - step 11: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 12: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 13: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 14: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 15: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
-- step 16: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 17: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 14: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 15: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 16: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 17: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
 - step 18: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 19: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 20: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
@@ -131,10 +131,10 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
 - step 26: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 27: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 28: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 29: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 30: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
-- step 31: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 32: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 29: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 30: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 31: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 32: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
 - step 33: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 34: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 35: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
@@ -146,10 +146,10 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
 - step 41: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 42: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 43: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 44: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 45: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
-- step 46: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 47: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 44: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 45: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 46: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 47: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
 - step 48: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 49: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 50: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
@@ -161,10 +161,10 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
 - step 56: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 57: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 58: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 59: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 60: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
-- step 61: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 62: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 59: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 60: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 61: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 62: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
 - step 63: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 64: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 65: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
@@ -176,10 +176,10 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
 - step 71: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 72: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 73: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 74: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 75: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
-- step 76: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 77: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 74: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 75: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 76: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 77: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
 - step 78: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 79: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 80: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
@@ -191,10 +191,10 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
 - step 86: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 87: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 88: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 89: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 90: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
-- step 91: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 92: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 89: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 90: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 91: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 92: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
 - step 93: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 94: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 95: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
@@ -206,10 +206,10 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
 - step 101: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 102: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 103: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 104: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
-- step 105: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
-- step 106: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 107: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 104: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 105: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
+- step 106: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 107: pressed "REZONE" -> state 1. Heard: no sound. Announced: nothing announced
 - step 108: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 109: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 110: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
@@ -221,7 +221,7 @@ The walk CYCLES every 11 stops from a cold load: only these are reachable by key
 - step 116: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 117: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 - step 118: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
-- step 119: pressed "Drop / place" -> state 2. Heard: no sound. Announced: nothing announced
+- step 119: pressed "Drop / place" -> state 1. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

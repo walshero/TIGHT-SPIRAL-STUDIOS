@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — found.html
 
-build found.html · md5 14682ac9090eafc8c6357a557c6db7f7 · crawled 2026-12-14T19:15:33+0000 · viewport 400x840
+build found.html · md5 14682ac9090eafc8c6357a557c6db7f7 · crawled 2026-12-17T22:57:50+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -69,183 +69,13 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Dealt three: Letter to a Landlord, Second Notice, On the Origin of Species, Abstract: Sleep Duration and Recall in Adults"
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter Home, Third Week, Letter to a Landlord, Second Notice"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Letter to a Landlord, Second Notice then On the Origin of Species then Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it." [pressed]
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a
-```
-
-## State 3  (reached by: step 2: 2 PDResearch On the Origin of Species Charles Darwin · 1859 )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: On the Origin of Species"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Letter to a Landlord, Second Notice then Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "ST
-```
-
-## State 4  (reached by: step 3: PDResearch On the Origin of Species Charles Darwin · 1859 A )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: On the Origin of Species"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Letter to a Landlord, Second Notice then Abstract: Sleep Duration and Recall in Adults then On the Origin of Species"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it." [pressed]
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material.
-```
-
-## State 5  (reached by: step 5: PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutt)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: The Souls of Black Folk"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Letter to a Landlord, Second Notice then Abstract: Sleep Duration and Recall in Adults then The Souls of Black Folk"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene." [pressed]
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. R
-```
-
-## State 6  (reached by: step 7: PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: The Gettysburg Address"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Letter to a Landlord, Second Notice then Abstract: Sleep Duration and Recall in Adults then The Gettysburg Address"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work." [pressed]
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Rec
-```
-
-## State 7  (reached by: step 8: 3 PDOratory The Gettysburg Address Abraham Lincoln · 1863 Wo)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: The Gettysburg Address"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Letter to a Landlord, Second Notice then Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUD
-```
-
-## State 8  (reached by: step 9: STUDIOLetter Letter Home, Third Week written for this game ·)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: Letter Home, Third Week"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Letter to a Landlord, Second Notice then Abstract: Sleep Duration and Recall in Adults then Letter Home, Third Week"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter Home, Third Week then Letter to a Landlord, Second Notice"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -253,213 +83,11 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. R
-```
-
-## State 9  (reached by: step 11: 1 STUDIOLetter Letter to a Landlord, Second Notice written f)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Letter to a Landlord, Second Notice"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community
-```
-
-## State 10  (reached by: step 12: STUDIOLetter Letter to a Landlord, Second Notice written for)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Letter to a Landlord, Second Notice"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Letter to a Landlord, Second Notice"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    -
-```
-
-## State 11  (reached by: step 14: STUDIOAdvice column Ask the Column: Worried in the Suburbs w)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Ask the Column: Worried in the Suburbs"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Ask the Column: Worried in the Suburbs"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it." [pressed]'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-```
-
-## State 12  (reached by: step 16: Skip to the game)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Ask the Column: Worried in the Suburbs"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Commun
-```
-
-## State 13  (reached by: step 17: STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Blog Post, Untitled, Posted at 2:14am"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
- 
-```
-
-## State 14  (reached by: step 18: 2 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Blog Post, Untitled, Posted at 2:14am"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Communi
-```
-
-## State 15  (reached by: step 19: 1 STUDIOResearch Abstract: Sleep Duration and Recall in Adul)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Abstract: Sleep Duration and Recall in Adults"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop respons
 ```
 
-## State 16  (reached by: step 20: STUDIOResearch Abstract: Sleep Duration and Recall in Adults)
+## State 3  (reached by: step 4: PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -469,1238 +97,25 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: Abstract: Sleep Duration and Recall in Adults"
+- status: Three sources is the limit. Put one back first.
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard,
-```
-
-## State 17  (reached by: step 21: STUDIOWorkshop comment End Comment on a Draft written for th)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: End Comment on a Draft"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then End Comment on a Draft"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose." [pressed]
-    - button "STUDIO Found mate
-```
-
-## State 18  (reached by: step 22: 2 STUDIOWorkshop comment End Comment on a Draft written for )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: End Comment on a Draft"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entra
-```
-
-## State 19  (reached by: step 23: STUDIOFound material Corkboard, Community Centre Entrance wr)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Corkboard, Community Centre Entrance"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Corkboard, Community Centre Entrance"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button 
-```
-
-## State 20  (reached by: step 24: 2 STUDIOFound material Corkboard, Community Centre Entrance )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Corkboard, Community Centre Entrance"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Communit
-```
-
-## State 21  (reached by: step 25: STUDIOObituary Notice, Deaths Column written for this game ·)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Notice, Deaths Column"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Notice, Deaths Column"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboa
-```
-
-## State 22  (reached by: step 26: 2 STUDIOObituary Notice, Deaths Column written for this game)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Notice, Deaths Column"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entran
-```
-
-## State 23  (reached by: step 27: STUDIORecipe To Keep Fruit Through the Winter written for th)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: To Keep Fruit Through the Winter"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then To Keep Fruit Through the Winter"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO 
-```
-
-## State 24  (reached by: step 28: 2 STUDIORecipe To Keep Fruit Through the Winter written for )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: To Keep Fruit Through the Winter"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Ce
-```
-
-## State 25  (reached by: step 29: STUDIOPatent Application for a Device for Retaining Heat wri)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Application for a Device for Retaining Heat"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Application for a Device for Retaining Heat"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-```
-
-## State 26  (reached by: step 30: 2 STUDIOPatent Application for a Device for Retaining Heat w)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Application for a Device for Retaining Heat"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, C
-```
-
-## State 27  (reached by: step 31: STUDIOCatalogue Seed Catalogue, Spring Listing written for t)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Seed Catalogue, Spring Listing"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Seed Catalogue, Spring Listing"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Foun
-```
-
-## State 28  (reached by: step 33: STUDIOManual Field Repair Manual, Section 7 written for this)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Field Repair Manual, Section 7"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Foun
-```
-
-## State 29  (reached by: step 34: 2 STUDIOManual Field Repair Manual, Section 7 written for th)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Field Repair Manual, Section 7"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Cent
-```
-
-## State 30  (reached by: step 35: STUDIOBulletin Coastal Weather Bulletin written for this gam)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Coastal Weather Bulletin"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Coastal Weather Bulletin"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material C
-```
-
-## State 31  (reached by: step 37: STUDIOWall label Museum Label, Case 4 written for this game )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Museum Label, Case 4"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Museum Label, Case 4"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard
-```
-
-## State 32  (reached by: step 38: 2 STUDIOWall label Museum Label, Case 4 written for this gam)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Museum Label, Case 4"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entranc
-```
-
-## State 33  (reached by: step 39: STUDIOTerms of service Terms of Service, Section 9: Terminat)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Terms of Service, Section 9: Termination"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Terms of Service, Section 9: Termination"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    -
-```
-
-## State 34  (reached by: step 40: 2 STUDIOTerms of service Terms of Service, Section 9: Termin)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Terms of Service, Section 9: Termination"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Comm
-```
-
-## State 35  (reached by: step 41: STUDIOManual Field Repair Manual, Section 7 written for this)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Field Repair Manual, Section 7"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Foun
-```
-
-## State 36  (reached by: step 42: STUDIOPatent Application for a Device for Retaining Heat wri)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: Application for a Device for Retaining Heat"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7 then Application for a Device for Retaining Heat"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into 
-```
-
-## State 37  (reached by: step 43: 3 STUDIOPatent Application for a Device for Retaining Heat w)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Application for a Device for Retaining Heat"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button
-```
-
-## State 38  (reached by: step 44: STUDIOObituary Notice, Deaths Column written for this game ·)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: Notice, Deaths Column"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7 then Notice, Deaths Column"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - b
-```
-
-## State 39  (reached by: step 45: 3 STUDIOObituary Notice, Deaths Column written for this game)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Notice, Deaths Column"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found materia
-```
-
-## State 40  (reached by: step 46: STUDIOWorkshop comment End Comment on a Draft written for th)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: End Comment on a Draft"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7 then End Comment on a Draft"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose." [pres
-```
-
-## State 41  (reached by: step 47: 3 STUDIOWorkshop comment End Comment on a Draft written for )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: End Comment on a Draft"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found materi
-```
-
-## State 42  (reached by: step 48: STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: Blog Post, Untitled, Posted at 2:14am"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7 then Blog Post, Untitled, Posted at 2:14am"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into ra
-```
-
-## State 43  (reached by: step 49: 3 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Blog Post, Untitled, Posted at 2:14am"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUD
-```
-
-## State 44  (reached by: step 50: STUDIOAdvice column Ask the Column: Worried in the Suburbs w)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 3: Ask the Column: Worried in the Suburbs"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Field Repair Manual, Section 7 then Ask the Column: Worried in the Suburbs"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it." [pressed]'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into 
-```
-
-## State 45  (reached by: step 52: 1 STUDIOResearch Abstract: Sleep Duration and Recall in Adul)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Abstract: Sleep Duration and Recall in Adults"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Field Repair Manual, Section 7"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entranc
-```
-
-## State 46  (reached by: step 53: 1 STUDIOManual Field Repair Manual, Section 7 written for th)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Field Repair Manual, Section 7"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned notices
-```
-
-## State 47  (reached by: step 54: STUDIOCatalogue Seed Catalogue, Spring Listing written for t)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: Seed Catalogue, Spring Listing"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Seed Catalogue, Spring Listing"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for t
-```
-
-## State 48  (reached by: step 56: STUDIOBulletin Coastal Weather Bulletin written for this gam)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: Coastal Weather Bulletin"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Coastal Weather Bulletin"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · i
-```
-
-## State 49  (reached by: step 58: STUDIOWall label Museum Label, Case 4 written for this game )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: Museum Label, Case 4"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Museum Label, Case 4"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the re
-```
-
-## State 50  (reached by: step 59: 1 STUDIOWall label Museum Label, Case 4 written for this gam)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Museum Label, Case 4"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned notices Literally
-```
-
-## State 51  (reached by: step 60: STUDIOTerms of service Terms of Service, Section 9: Terminat)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: Terms of Service, Section 9: Termination"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre En
-```
-
-## State 52  (reached by: step 62: Deal me three)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Dealt three: Corkboard, Community Centre Entrance, Terms of Service, Section 9: Termination, The Souls of Black Folk"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Corkboard, Community Centre Entrance then Terms of Service, Section 9: Termination then The Souls of Black Folk"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene." [pressed]
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The re
-```
-
-## State 53  (reached by: step 63: 1 STUDIOFound material Corkboard, Community Centre Entrance )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Corkboard, Community Centre Entrance"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination then The Souls of Black Folk"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene." [pressed]
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found mate
-```
-
-## State 54  (reached by: step 64: 2 PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cu)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: The Souls of Black Folk"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written fo
-```
-
-## State 55  (reached by: step 65: PDResearch On the Origin of Species Charles Darwin · 1859 A )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: On the Origin of Species"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination then On the Origin of Species"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it." [pressed]
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkbo
-```
-
-## State 56  (reached by: step 67: PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutt)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: The Souls of Black Folk"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination then The Souls of Black Folk"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene." [pressed]
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboar
-```
-
-## State 57  (reached by: step 69: PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: The Gettysburg Address"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination then The Gettysburg Address"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work." [pressed]
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard,
-```
-
-## State 58  (reached by: step 71: STUDIOLetter Letter Home, Third Week written for this game ·)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Letter Home, Third Week"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter Home, Third Week"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter Home, Third Week then Letter to a Landlord, Second Notice"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
     - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it." [pressed]
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboar
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recu
 ```
 
-## State 59  (reached by: step 72: 2 STUDIOLetter Letter Home, Third Week written for this game)
+## State 4  (reached by: step 5: 2 STUDIOLetter Letter Home, Third Week written for this game)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1716,6 +131,63 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found mater
+```
+
+## State 5  (reached by: step 6: STUDIOLetter Letter Home, Third Week written for this game ·)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Letter Home, Third Week"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then Letter Home, Third Week"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it." [pressed]
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on pur
+```
+
+## State 6  (reached by: step 8: 2 STUDIOLetter Letter to a Landlord, Second Notice written f)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Letter to a Landlord, Second Notice"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
     - paragraph: "In order: Terms of Service, Section 9: Termination"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
@@ -1726,10 +198,10 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written fo
+    - button "STUDIO Found material Corkboard, Community Centre Entranc
 ```
 
-## State 60  (reached by: step 73: STUDIOLetter Letter to a Landlord, Second Notice written for)
+## State 7  (reached by: step 9: STUDIOLetter Letter to a Landlord, Second Notice written for)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1758,7 +230,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO
 ```
 
-## State 61  (reached by: step 74: 2 STUDIOLetter Letter to a Landlord, Second Notice written f)
+## State 8  (reached by: step 10: STUDIOAdvice column Ask the Column: Worried in the Suburbs w)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -1768,518 +240,25 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Put back: Letter to a Landlord, Second Notice"
+- status: "Chosen 3: Ask the Column: Worried in the Suburbs"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then Ask the Column: Worried in the Suburbs"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
     - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entranc
-```
-
-## State 62  (reached by: step 75: STUDIOResearch Abstract: Sleep Duration and Recall in Adults)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Abstract: Sleep Duration and Recall in Adults"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination then Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-
-```
-
-## State 63  (reached by: step 76: 2 STUDIOResearch Abstract: Sleep Duration and Recall in Adul)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Abstract: Sleep Duration and Recall in Adults"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Cent
-```
-
-## State 64  (reached by: step 77: STUDIOFound material Corkboard, Community Centre Entrance wr)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Corkboard, Community Centre Entrance"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination then Corkboard, Community Centre Entrance"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found m
-```
-
-## State 65  (reached by: step 78: 2 STUDIOFound material Corkboard, Community Centre Entrance )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Corkboard, Community Centre Entrance"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entran
-```
-
-## State 66  (reached by: step 79: STUDIORecipe To Keep Fruit Through the Winter written for th)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: To Keep Fruit Through the Winter"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination then To Keep Fruit Through the Winter"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material 
-```
-
-## State 67  (reached by: step 80: 2 STUDIORecipe To Keep Fruit Through the Winter written for )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: To Keep Fruit Through the Winter"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Terms of Service, Section 9: Termination"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance w
-```
-
-## State 68  (reached by: step 81: 1 STUDIOTerms of service Terms of Service, Section 9: Termin)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Terms of Service, Section 9: Termination"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinn
-```
-
-## State 69  (reached by: step 82: STUDIOBulletin Coastal Weather Bulletin written for this gam)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: Coastal Weather Bulletin"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Coastal Weather Bulletin"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · i
-```
-
-## State 70  (reached by: step 83: 1 STUDIOBulletin Coastal Weather Bulletin written for this g)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Coastal Weather Bulletin"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned notices Liter
-```
-
-## State 71  (reached by: step 84: STUDIOCatalogue Seed Catalogue, Spring Listing written for t)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: Seed Catalogue, Spring Listing"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Seed Catalogue, Spring Listing"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for t
-```
-
-## State 72  (reached by: step 85: 1 STUDIOCatalogue Seed Catalogue, Spring Listing written for)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Seed Catalogue, Spring Listing"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned notices
-```
-
-## State 73  (reached by: step 86: STUDIORecipe To Keep Fruit Through the Winter written for th)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: To Keep Fruit Through the Winter"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: To Keep Fruit Through the Winter"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written f
-```
-
-## State 74  (reached by: step 87: 1 STUDIORecipe To Keep Fruit Through the Winter written for )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: To Keep Fruit Through the Winter"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned notic
-```
-
-## State 75  (reached by: step 88: STUDIOFound material Corkboard, Community Centre Entrance wr)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: Corkboard, Community Centre Entrance"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Corkboard, Community Centre Entrance"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance w
-```
-
-## State 76  (reached by: step 89: 1 STUDIOFound material Corkboard, Community Centre Entrance )
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Corkboard, Community Centre Entrance"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned n
-```
-
-## State 77  (reached by: step 90: STUDIOResearch Abstract: Sleep Duration and Recall in Adults)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: Abstract: Sleep Duration and Recall in Adults"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard,
-```
-
-## State 78  (reached by: step 91: STUDIOAdvice column Ask the Column: Worried in the Suburbs w)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Ask the Column: Worried in the Suburbs"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Ask the Column: Worried in the Suburbs"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it." [pressed]'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into 
 ```
 
-## State 79  (reached by: step 92: 2 STUDIOAdvice column Ask the Column: Worried in the Suburbs)
+## State 9  (reached by: step 11: 3 STUDIOAdvice column Ask the Column: Worried in the Suburbs)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2295,123 +274,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Commun
-```
-
-## State 80  (reached by: step 93: STUDIOLetter Letter Home, Third Week written for this game ·)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: Letter Home, Third Week"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then Letter Home, Third Week"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it." [pressed]
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found ma
-```
-
-## State 81  (reached by: step 94: 2 STUDIOLetter Letter Home, Third Week written for this game)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Letter Home, Third Week"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entr
-```
-
-## State 82  (reached by: step 95: PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutt)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 2: The Souls of Black Folk"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Abstract: Sleep Duration and Recall in Adults then The Souls of Black Folk"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene." [pressed]
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found ma
-```
-
-## State 83  (reached by: step 96: Deal me three)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Dealt three: Notice, Deaths Column, Letter to a Landlord, Second Notice, Museum Label, Case 4"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column then Letter to a Landlord, Second Notice then Museum Label, Case 4"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -2419,11 +282,69 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STU
+```
+
+## State 10  (reached by: step 12: Skip to the game)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Ask the Column: Worried in the Suburbs"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STU
+```
+
+## State 11  (reached by: step 13: STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then Blog Post, Untitled, Posted at 2:14am"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into ra
 ```
 
-## State 84  (reached by: step 97: 1 STUDIOObituary Notice, Deaths Column written for this game)
+## State 12  (reached by: step 14: 3 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2433,13 +354,13 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Put back: Notice, Deaths Column"
+- status: "Put back: Blog Post, Untitled, Posted at 2:14am"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Letter to a Landlord, Second Notice then Museum Label, Case 4"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
@@ -2449,10 +370,10 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Communi
+    - button "STUD
 ```
 
-## State 85  (reached by: step 98: 1 STUDIOLetter Letter to a Landlord, Second Notice written f)
+## State 13  (reached by: step 15: STUDIOResearch Abstract: Sleep Duration and Recall in Adults)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2462,26 +383,25 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Put back: Letter to a Landlord, Second Notice"
+- status: "Chosen 3: Abstract: Sleep Duration and Recall in Adults"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Museum Label, Case 4"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then Abstract: Sleep Duration and Recall in Adults"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
     - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this g
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people." [pressed]'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs 
 ```
 
-## State 86  (reached by: step 100: STUDIOManual Field Repair Manual, Section 7 written for this)
+## State 14  (reached by: step 17: STUDIOWorkshop comment End Comment on a Draft written for th)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2491,171 +411,25 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: Field Repair Manual, Section 7"
+- status: "Chosen 3: End Comment on a Draft"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Field Repair Manual, Section 7"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then End Comment on a Draft"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
     - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for t
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose." [pres
 ```
 
-## State 87  (reached by: step 102: STUDIOPatent Application for a Device for Retaining Heat wri)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: Application for a Device for Retaining Heat"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Application for a Device for Retaining Heat"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Cen
-```
-
-## State 88  (reached by: step 103: 1 STUDIOPatent Application for a Device for Retaining Heat w)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Application for a Device for Retaining Heat"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of p
-```
-
-## State 89  (reached by: step 104: STUDIOObituary Notice, Deaths Column written for this game ·)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: Notice, Deaths Column"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: Notice, Deaths Column"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the 
-```
-
-## State 90  (reached by: step 105: 1 STUDIOObituary Notice, Deaths Column written for this game)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Put back: Notice, Deaths Column"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned notices Literall
-```
-
-## State 91  (reached by: step 106: STUDIOWorkshop comment End Comment on a Draft written for th)
-```
-- link "Skip to the game":
-  - /url: "#main"
-- banner:
-  - text: Found
-  - link "Studio":
-    - /url: index.html
-  - link "Cabinet":
-    - /url: arcade.html
-- status: "Chosen 1: End Comment on a Draft"
-- main:
-  - region "The shelf":
-    - heading "Pick three" [level=2]
-    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
-    - button "Deal me three"
-    - paragraph: "In order: End Comment on a Draft"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
-    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
-    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
-    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
-    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose." [pressed]
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this ga
-```
-
-## State 92  (reached by: step 107: 1 STUDIOWorkshop comment End Comment on a Draft written for )
+## State 15  (reached by: step 18: 3 STUDIOWorkshop comment End Comment on a Draft written for )
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2671,20 +445,20 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
     - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned notices Literal
+    - button "STUDIO Found materi
 ```
 
-## State 93  (reached by: step 108: STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for)
+## State 16  (reached by: step 19: STUDIOFound material Corkboard, Community Centre Entrance wr)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2694,26 +468,25 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: Blog Post, Untitled, Posted at 2:14am"
+- status: "Chosen 3: Corkboard, Community Centre Entrance"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: Blog Post, Untitled, Posted at 2:14am"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then Corkboard, Community Centre Entrance"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
     - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
-    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
-    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centr
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. 
 ```
 
-## State 94  (reached by: step 110: PDResearch On the Origin of Species Charles Darwin · 1859 A )
+## State 17  (reached by: step 20: 3 STUDIOFound material Corkboard, Community Centre Entrance )
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2723,26 +496,26 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: On the Origin of Species"
+- status: "Put back: Corkboard, Community Centre Entrance"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: On the Origin of Species"
-    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it." [pressed]
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
     - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for thi
+    - button "STUDI
 ```
 
-## State 95  (reached by: step 112: PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word)
+## State 18  (reached by: step 21: STUDIOObituary Notice, Deaths Column written for this game ·)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2752,26 +525,26 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: The Gettysburg Address"
+- status: "Chosen 3: Notice, Deaths Column"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph: "In order: The Gettysburg Address"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then Notice, Deaths Column"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
-    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work." [pressed]
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
     - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this ga
+    - b
 ```
 
-## State 96  (reached by: step 113: 1 PDOratory The Gettysburg Address Abraham Lincoln · 1863 Wo)
+## State 19  (reached by: step 22: 3 STUDIOObituary Notice, Deaths Column written for this game)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2781,26 +554,26 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Put back: The Gettysburg Address"
+- status: "Put back: Notice, Deaths Column"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
     - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
     - button "Deal me three"
-    - paragraph
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice"
     - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
     - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
     - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
     - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
-    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
     - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned notices Literal
+    - button "STUDIO Found materia
 ```
 
-## State 97  (reached by: step 114: STUDIOLetter Letter to a Landlord, Second Notice written for)
+## State 20  (reached by: step 23: STUDIORecipe To Keep Fruit Through the Winter written for th)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2810,7 +583,264 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: index.html
   - link "Cabinet":
     - /url: arcade.html
-- status: "Chosen 1: Letter to a Landlord, Second Notice"
+- status: "Chosen 3: To Keep Fruit Through the Winter"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then To Keep Fruit Through the Winter"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursiv
+```
+
+## State 21  (reached by: step 25: STUDIOPatent Application for a Device for Retaining Heat wri)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Application for a Device for Retaining Heat"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then Application for a Device for Retaining Heat"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into 
+```
+
+## State 22  (reached by: step 26: 3 STUDIOPatent Application for a Device for Retaining Heat w)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Application for a Device for Retaining Heat"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button
+```
+
+## State 23  (reached by: step 27: STUDIOCatalogue Seed Catalogue, Spring Listing written for t)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Seed Catalogue, Spring Listing"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then Seed Catalogue, Spring Listing"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on
+```
+
+## State 24  (reached by: step 29: STUDIOManual Field Repair Manual, Section 7 written for this)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Field Repair Manual, Section 7"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then Field Repair Manual, Section 7"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on
+```
+
+## State 25  (reached by: step 30: 3 STUDIOManual Field Repair Manual, Section 7 written for th)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Field Repair Manual, Section 7"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Foun
+```
+
+## State 26  (reached by: step 31: STUDIOBulletin Coastal Weather Bulletin written for this gam)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Coastal Weather Bulletin"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then Coastal Weather Bulletin"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+ 
+```
+
+## State 27  (reached by: step 33: STUDIOWall label Museum Label, Case 4 written for this game )
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 3: Museum Label, Case 4"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then Museum Label, Case 4"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - but
+```
+
+## State 28  (reached by: step 34: 3 STUDIOWall label Museum Label, Case 4 written for this gam)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Museum Label, Case 4"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material
+```
+
+## State 29  (reached by: step 35: 1 STUDIOTerms of service Terms of Service, Section 9: Termin)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Put back: Terms of Service, Section 9: Termination"
 - main:
   - region "The shelf":
     - heading "Pick three" [level=2]
@@ -2826,10 +856,39 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
     - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
     - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
-    - button "STUDIO Found material Corkboard, Community Centre En
+    - button "STUDIO Found material Corkboard, Community Cent
 ```
 
-## State 98  (reached by: step 115: 1 STUDIOLetter Letter to a Landlord, Second Notice written f)
+## State 30  (reached by: step 36: STUDIOTerms of service Terms of Service, Section 9: Terminat)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 2: Terms of Service, Section 9: Termination"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Letter to a Landlord, Second Notice then Terms of Service, Section 9: Termination"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "S
+```
+
+## State 31  (reached by: step 38: 1 STUDIOLetter Letter to a Landlord, Second Notice written f)
 ```
 - link "Skip to the game":
   - /url: "#main"
@@ -2858,128 +917,5759 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - button "STUDIO Found material Corkboard, Community Centre Entrance written for this game · in the register of pinned no
 ```
 
+## State 32  (reached by: step 39: STUDIOLetter Letter Home, Third Week written for this game ·)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 1: Letter Home, Third Week"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Letter Home, Third Week"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it." [pressed]
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material Corkboard, Community Centre Entrance written for this 
+```
+
+## State 33  (reached by: step 41: STUDIOLetter Letter to a Landlord, Second Notice written for)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 1: Letter to a Landlord, Second Notice"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Letter to a Landlord, Second Notice"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material Corkboard, Community Centre En
+```
+
+## State 34  (reached by: step 43: STUDIOAdvice column Ask the Column: Worried in the Suburbs w)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Chosen 1: Ask the Column: Worried in the Suburbs"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Ask the Column: Worried in the Suburbs"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage."
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it." [pressed]'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material."
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the register of a peer workshop response The register this whole course runs on, made into raw material. Recursive on purpose."
+    - button "STUDIO Found material Corkboard, Community Cen
+```
+
+## State 35  (reached by: step 45: Deal me three)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The shelf":
+    - heading "Pick three" [level=2]
+    - paragraph: The poem will run through them in the order you pick, so the order is a decision. Put two far apart and see what happens in the gap.
+    - button "Deal me three"
+    - paragraph: "In order: Terms of Service, Section 9: Termination then Letter to a Landlord, Second Notice then Blog Post, Untitled, Posted at 2:14am"
+    - button "PD Research On the Origin of Species Charles Darwin · 1859 A scientist looking at a bank of weeds and refusing to be bored by it."
+    - button "PD Essay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutting an argument is a different job from cutting a scene."
+    - button "PD Oratory The Gettysburg Address Abraham Lincoln · 1863 Words worn so smooth that finding anything new in them is real work."
+    - button "STUDIO Letter Letter Home, Third Week written for this game · in the register of a letter home Someone reassuring somebody else, and not quite managing it."
+    - button "STUDIO Letter Letter to a Landlord, Second Notice written for this game · in the register of a tenant complaint Rage in a form that will not permit rage." [pressed]
+    - 'button "STUDIO Advice column Ask the Column: Worried in the Suburbs written for this game · in the register of a newspaper advice column A question that is not the real question, and an answer that knows it."'
+    - button "STUDIO Blog Blog Post, Untitled, Posted at 2:14am written for this game · in the register of a personal blog Nobody edited this and it shows, which is the raw material." [pressed]
+    - 'button "STUDIO Research Abstract: Sleep Duration and Recall in Adults written for this game · in the register of a journal abstract A form designed to remove every trace of a person from a finding about people."'
+    - button "STUDIO Workshop comment End Comment on a Draft written for this game · in the registe
+```
+
+## State 36  (reached by: step 46: Take these three to the table)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 0 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We"
+      - button "may"
+      - button "suspend"
+      - button "or"
+      - button "terminate"
+      - button "your"
+      - button "access"
+      - button "at"
+      - button "any"
+      - button "time,"
+      - button "with"
+      - button "or"
+      - button "without"
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "section."
+    - heading "2 Letter to a Landlord, Second Notice written for this game, in the register of a tenant complain
+```
+
+## State 37  (reached by: step 47: We)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 1 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may"
+      - button "suspend"
+      - button "or"
+      - button "terminate"
+      - button "your"
+      - button "access"
+      - button "at"
+      - button "any"
+      - button "time,"
+      - button "with"
+      - button "or"
+      - button "without"
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "section."
+    - heading "2 Letter to a Landlord, Second Notice written for this game, in the register of a tenan
+```
+
+## State 38  (reached by: step 48: may)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 2 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend"
+      - button "or"
+      - button "terminate"
+      - button "your"
+      - button "access"
+      - button "at"
+      - button "any"
+      - button "time,"
+      - button "with"
+      - button "or"
+      - button "without"
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "section."
+    - heading "2 Letter to a Landlord, Second Notice written for this game, in the register 
+```
+
+## State 39  (reached by: step 49: suspend)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 3 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or"
+      - button "terminate"
+      - button "your"
+      - button "access"
+      - button "at"
+      - button "any"
+      - button "time,"
+      - button "with"
+      - button "or"
+      - button "without"
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "section."
+    - heading "2 Letter to a Landlord, Second Notice written for this game, in the
+```
+
+## State 40  (reached by: step 50: or)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 4 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate"
+      - button "your"
+      - button "access"
+      - button "at"
+      - button "any"
+      - button "time,"
+      - button "with"
+      - button "or"
+      - button "without"
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "section."
+    - heading "2 Letter to a Landlord, Second Notice written for this ga
+```
+
+## State 41  (reached by: step 51: terminate)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 5 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your"
+      - button "access"
+      - button "at"
+      - button "any"
+      - button "time,"
+      - button "with"
+      - button "or"
+      - button "without"
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "section."
+    - heading "2 Letter to a Landlord, Second Notice written f
+```
+
+## State 42  (reached by: step 52: your)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 6 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access"
+      - button "at"
+      - button "any"
+      - button "time,"
+      - button "with"
+      - button "or"
+      - button "without"
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "section."
+    - heading "2 Letter to a Landlord, Second Notice
+```
+
+## State 43  (reached by: step 53: access)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 7 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at"
+      - button "any"
+      - button "time,"
+      - button "with"
+      - button "or"
+      - button "without"
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "section."
+    - heading "2 Letter to a Landlord, Sec
+```
+
+## State 44  (reached by: step 54: at)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 8 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any"
+      - button "time,"
+      - button "with"
+      - button "or"
+      - button "without"
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "section."
+    - heading "2 Letter to a Lan
+```
+
+## State 45  (reached by: step 55: any)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 9 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time,"
+      - button "with"
+      - button "or"
+      - button "without"
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "section."
+    - heading "2 Lette
+```
+
+## State 46  (reached by: step 56: time,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 10 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with"
+      - button "or"
+      - button "without"
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "section."
+    - headi
+```
+
+## State 47  (reached by: step 57: with)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 11 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without"
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "section."
+ 
+```
+
+## State 48  (reached by: step 58: without)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 12 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice,"
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      - button "s
+```
+
+## State 49  (reached by: step 59: notice,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 13 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for"
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "this"
+      -
+```
+
+## State 50  (reached by: step 60: for)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 14 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason"
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - button "thi
+```
+
+## State 51  (reached by: step 61: reason)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 15 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no"
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+      - b
+```
+
+## State 52  (reached by: step 62: no)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 16 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason."
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "understood"
+```
+
+## State 53  (reached by: step 63: reason.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 17 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon"
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      - button "u
+```
+
+## State 54  (reached by: step 64: Upon)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 18 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination"
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "and"
+      -
+```
+
+## State 55  (reached by: step 65: termination)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 19 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right"
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - button "an
+```
+
+## State 56  (reached by: step 66: right)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 20 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to"
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read"
+      - 
+```
+
+## State 57  (reached by: step 67: to)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 21 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use"
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - button "read
+```
+
+## State 58  (reached by: step 68: use)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 22 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the"
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+      - bu
+```
+
+## State 59  (reached by: step 69: the)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 23 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service"
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - button "have"
+
+```
+
+## State 60  (reached by: step 70: service)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 24 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases"
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+      - butt
+```
+
+## State 61  (reached by: step 71: ceases)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 25 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately."
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - button "you"
+  
+```
+
+## State 62  (reached by: step 72: immediately.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 26 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content"
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+      - butto
+```
+
+## State 63  (reached by: step 73: Content)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 27 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you"
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button "that"
+   
+```
+
+## State 64  (reached by: step 74: you)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 28 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have"
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+      - button 
+```
+
+## State 65  (reached by: step 75: have)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 29 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored"
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowledge"
+     
+```
+
+## State 66  (reached by: step 76: stored)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 30 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be"
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button "acknowle
+```
+
+## State 67  (reached by: step 77: be)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 31 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted"
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+      - button
+```
+
+## State 68  (reached by: step 78: deleted)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 32 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and"
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button "You"
+    
+```
+
+## State 69  (reached by: step 79: and)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 33 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot"
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+      - button 
+```
+
+## State 70  (reached by: step 80: cannot)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 34 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered."
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survive."
+     
+```
+
+## State 71  (reached by: step 81: recovered.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 35 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions"
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - button "survi
+```
+
+## State 72  (reached by: step 82: Provisions)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 36 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which"
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+      - but
+```
+
+## State 73  (reached by: step 83: which)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 37 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by"
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button "shall"
+ 
+```
+
+## State 74  (reached by: step 84: by)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 38 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their"
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+      - button
+```
+
+## State 75  (reached by: step 85: their)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 39 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature"
+      - button "should"
+      - button "survive"
+      - button "termination"
+    
+```
+
+## State 76  (reached by: step 86: nature)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 40 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should"
+      - button "survive"
+      - button "termina
+```
+
+## State 77  (reached by: step 87: should)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 41 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive"
+      - butto
+```
+
+## State 78  (reached by: step 88: survive)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 42 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 79  (reached by: step 89: shall)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 43 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 80  (reached by: step 90: survive.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 44 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 81  (reached by: step 91: You)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 45 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 82  (reached by: step 92: acknowledge)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 46 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 83  (reached by: step 93: that)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 47 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 84  (reached by: step 94: read)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 48 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 85  (reached by: step 95: understood)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 49 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 86  (reached by: step 96: this)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 50 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 87  (reached by: step 97: section.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 51 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 88  (reached by: step 98: Further)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 52 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 89  (reached by: step 99: my)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 53 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 90  (reached by: step 100: letter)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 54 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 91  (reached by: step 101: of)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 55 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 92  (reached by: step 102: 4th,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 56 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 93  (reached by: step 103: I)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 57 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 94  (reached by: step 104: received)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 58 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 95  (reached by: step 105: response,)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 59 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 96  (reached by: step 106: write)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 60 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 97  (reached by: step 107: again)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 61 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 98  (reached by: step 108: regarding)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 62 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 99  (reached by: step 109: heating.)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 63 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 100  (reached by: step 110: The)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 64 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 101  (reached by: step 111: temperature)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 65 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 102  (reached by: step 112: in)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 66 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 103  (reached by: step 113: front)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 67 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 104  (reached by: step 114: room)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 68 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 105  (reached by: step 115: was)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 69 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 106  (reached by: step 116: recorded)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 70 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 107  (reached by: step 117: eleven)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 71 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 108  (reached by: step 118: degrees)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 72 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
+## State 109  (reached by: step 119: on)
+```
+- link "Skip to the game":
+  - /url: "#main"
+- banner:
+  - text: Found
+  - link "Studio":
+    - /url: index.html
+  - link "Cabinet":
+    - /url: arcade.html
+- status: "Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am"
+- main:
+  - region "The light table":
+    - heading "Find the poem" [level=2]
+    - paragraph: Tap a word to keep it. Tap it again to end a line there. Tap once more to let it go.
+    - text: 73 words kept
+    - 'heading "1 Terms of Service, Section 9: Termination written for this game, in the register of a service agreement" [level=3]'
+    - paragraph:
+      - button "We" [pressed]
+      - button "may" [pressed]
+      - button "suspend" [pressed]
+      - button "or" [pressed]
+      - button "terminate" [pressed]
+      - button "your" [pressed]
+      - button "access" [pressed]
+      - button "at" [pressed]
+      - button "any" [pressed]
+      - button "time," [pressed]
+      - button "with" [pressed]
+      - button "or"
+      - button "without" [pressed]
+      - button "notice," [pressed]
+      - button "for" [pressed]
+      - button "any"
+      - button "reason" [pressed]
+      - button "or"
+      - button "for"
+      - button "no" [pressed]
+      - button "reason." [pressed]
+      - button "Upon" [pressed]
+      - button "termination" [pressed]
+      - button "your"
+      - button "right" [pressed]
+      - button "to" [pressed]
+      - button "use" [pressed]
+      - button "the" [pressed]
+      - button "service" [pressed]
+      - button "ceases" [pressed]
+      - button "immediately." [pressed]
+      - button "Content" [pressed]
+      - button "you" [pressed]
+      - button "have" [pressed]
+      - button "stored" [pressed]
+      - button "may"
+      - button "be" [pressed]
+      - button "deleted" [pressed]
+      - button "and" [pressed]
+      - button "cannot" [pressed]
+      - button "be"
+      - button "recovered." [pressed]
+      - button "Provisions" [pressed]
+      - button "which" [pressed]
+      - button "by" [pressed]
+      - button "their" [pressed]
+      - button "nature" [pressed]
+      - button "should" [pressed]
+      - button "survive" [pressed]
+   
+```
+
 ## Steps: what you pressed, what you heard
 
 - step 0: pressed "Open the shelf" -> state 1. Heard: no sound. Announced: nothing announced
-- step 1: pressed "Deal me three" -> state 2. Heard: no sound. Announced: Dealt three: Letter to a Landlord, Second Notice, On the Origin of Species, Abstract: Sleep Duration and Recall in Adults
-- step 2: pressed "2 PDResearch On the Origin of Species Charles Darwin · 1859 " -> state 3. Heard: no sound. Announced: Put back: On the Origin of Species
-- step 3: pressed "PDResearch On the Origin of Species Charles Darwin · 1859 A " -> state 4. Heard: no sound. Announced: Chosen 3: On the Origin of Species
-- step 4: pressed "3 PDResearch On the Origin of Species Charles Darwin · 1859 " -> state 3. Heard: no sound. Announced: Put back: On the Origin of Species
-- step 5: pressed "PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutt" -> state 5. Heard: no sound. Announced: Chosen 3: The Souls of Black Folk
-- step 6: pressed "3 PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cu" -> state 3. Heard: no sound. Announced: Put back: The Souls of Black Folk
-- step 7: pressed "PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word" -> state 6. Heard: no sound. Announced: Chosen 3: The Gettysburg Address
-- step 8: pressed "3 PDOratory The Gettysburg Address Abraham Lincoln · 1863 Wo" -> state 7. Heard: no sound. Announced: Put back: The Gettysburg Address
-- step 9: pressed "STUDIOLetter Letter Home, Third Week written for this game ·" -> state 8. Heard: no sound. Announced: Chosen 3: Letter Home, Third Week
-- step 10: pressed "3 STUDIOLetter Letter Home, Third Week written for this game" -> state 7. Heard: no sound. Announced: Put back: Letter Home, Third Week
-- step 11: pressed "1 STUDIOLetter Letter to a Landlord, Second Notice written f" -> state 9. Heard: no sound. Announced: Put back: Letter to a Landlord, Second Notice
-- step 12: pressed "STUDIOLetter Letter to a Landlord, Second Notice written for" -> state 10. Heard: no sound. Announced: Chosen 2: Letter to a Landlord, Second Notice
-- step 13: pressed "2 STUDIOLetter Letter to a Landlord, Second Notice written f" -> state 9. Heard: no sound. Announced: Put back: Letter to a Landlord, Second Notice
-- step 14: pressed "STUDIOAdvice column Ask the Column: Worried in the Suburbs w" -> state 11. Heard: no sound. Announced: Chosen 2: Ask the Column: Worried in the Suburbs
-- step 15: pressed "2 STUDIOAdvice column Ask the Column: Worried in the Suburbs" -> state 9. Heard: no sound. Announced: Put back: Ask the Column: Worried in the Suburbs
-- step 16: pressed "Skip to the game" -> state 12. Heard: no sound. Announced: nothing announced
-- step 17: pressed "STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for" -> state 13. Heard: no sound. Announced: Chosen 2: Blog Post, Untitled, Posted at 2:14am
-- step 18: pressed "2 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f" -> state 14. Heard: no sound. Announced: Put back: Blog Post, Untitled, Posted at 2:14am
-- step 19: pressed "1 STUDIOResearch Abstract: Sleep Duration and Recall in Adul" -> state 15. Heard: no sound. Announced: Put back: Abstract: Sleep Duration and Recall in Adults
-- step 20: pressed "STUDIOResearch Abstract: Sleep Duration and Recall in Adults" -> state 16. Heard: no sound. Announced: Chosen 1: Abstract: Sleep Duration and Recall in Adults
-- step 21: pressed "STUDIOWorkshop comment End Comment on a Draft written for th" -> state 17. Heard: no sound. Announced: Chosen 2: End Comment on a Draft
-- step 22: pressed "2 STUDIOWorkshop comment End Comment on a Draft written for " -> state 18. Heard: no sound. Announced: Put back: End Comment on a Draft
-- step 23: pressed "STUDIOFound material Corkboard, Community Centre Entrance wr" -> state 19. Heard: no sound. Announced: Chosen 2: Corkboard, Community Centre Entrance
-- step 24: pressed "2 STUDIOFound material Corkboard, Community Centre Entrance " -> state 20. Heard: no sound. Announced: Put back: Corkboard, Community Centre Entrance
-- step 25: pressed "STUDIOObituary Notice, Deaths Column written for this game ·" -> state 21. Heard: no sound. Announced: Chosen 2: Notice, Deaths Column
-- step 26: pressed "2 STUDIOObituary Notice, Deaths Column written for this game" -> state 22. Heard: no sound. Announced: Put back: Notice, Deaths Column
-- step 27: pressed "STUDIORecipe To Keep Fruit Through the Winter written for th" -> state 23. Heard: no sound. Announced: Chosen 2: To Keep Fruit Through the Winter
-- step 28: pressed "2 STUDIORecipe To Keep Fruit Through the Winter written for " -> state 24. Heard: no sound. Announced: Put back: To Keep Fruit Through the Winter
-- step 29: pressed "STUDIOPatent Application for a Device for Retaining Heat wri" -> state 25. Heard: no sound. Announced: Chosen 2: Application for a Device for Retaining Heat
-- step 30: pressed "2 STUDIOPatent Application for a Device for Retaining Heat w" -> state 26. Heard: no sound. Announced: Put back: Application for a Device for Retaining Heat
-- step 31: pressed "STUDIOCatalogue Seed Catalogue, Spring Listing written for t" -> state 27. Heard: no sound. Announced: Chosen 2: Seed Catalogue, Spring Listing
-- step 32: pressed "2 STUDIOCatalogue Seed Catalogue, Spring Listing written for" -> state 26. Heard: no sound. Announced: Put back: Seed Catalogue, Spring Listing
-- step 33: pressed "STUDIOManual Field Repair Manual, Section 7 written for this" -> state 28. Heard: no sound. Announced: Chosen 2: Field Repair Manual, Section 7
-- step 34: pressed "2 STUDIOManual Field Repair Manual, Section 7 written for th" -> state 29. Heard: no sound. Announced: Put back: Field Repair Manual, Section 7
-- step 35: pressed "STUDIOBulletin Coastal Weather Bulletin written for this gam" -> state 30. Heard: no sound. Announced: Chosen 2: Coastal Weather Bulletin
-- step 36: pressed "2 STUDIOBulletin Coastal Weather Bulletin written for this g" -> state 29. Heard: no sound. Announced: Put back: Coastal Weather Bulletin
-- step 37: pressed "STUDIOWall label Museum Label, Case 4 written for this game " -> state 31. Heard: no sound. Announced: Chosen 2: Museum Label, Case 4
-- step 38: pressed "2 STUDIOWall label Museum Label, Case 4 written for this gam" -> state 32. Heard: no sound. Announced: Put back: Museum Label, Case 4
-- step 39: pressed "STUDIOTerms of service Terms of Service, Section 9: Terminat" -> state 33. Heard: no sound. Announced: Chosen 2: Terms of Service, Section 9: Termination
-- step 40: pressed "2 STUDIOTerms of service Terms of Service, Section 9: Termin" -> state 34. Heard: no sound. Announced: Put back: Terms of Service, Section 9: Termination
-- step 41: pressed "STUDIOManual Field Repair Manual, Section 7 written for this" -> state 35. Heard: no sound. Announced: Chosen 2: Field Repair Manual, Section 7
-- step 42: pressed "STUDIOPatent Application for a Device for Retaining Heat wri" -> state 36. Heard: no sound. Announced: Chosen 3: Application for a Device for Retaining Heat
-- step 43: pressed "3 STUDIOPatent Application for a Device for Retaining Heat w" -> state 37. Heard: no sound. Announced: Put back: Application for a Device for Retaining Heat
-- step 44: pressed "STUDIOObituary Notice, Deaths Column written for this game ·" -> state 38. Heard: no sound. Announced: Chosen 3: Notice, Deaths Column
-- step 45: pressed "3 STUDIOObituary Notice, Deaths Column written for this game" -> state 39. Heard: no sound. Announced: Put back: Notice, Deaths Column
-- step 46: pressed "STUDIOWorkshop comment End Comment on a Draft written for th" -> state 40. Heard: no sound. Announced: Chosen 3: End Comment on a Draft
-- step 47: pressed "3 STUDIOWorkshop comment End Comment on a Draft written for " -> state 41. Heard: no sound. Announced: Put back: End Comment on a Draft
-- step 48: pressed "STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for" -> state 42. Heard: no sound. Announced: Chosen 3: Blog Post, Untitled, Posted at 2:14am
-- step 49: pressed "3 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f" -> state 43. Heard: no sound. Announced: Put back: Blog Post, Untitled, Posted at 2:14am
-- step 50: pressed "STUDIOAdvice column Ask the Column: Worried in the Suburbs w" -> state 44. Heard: no sound. Announced: Chosen 3: Ask the Column: Worried in the Suburbs
-- step 51: pressed "3 STUDIOAdvice column Ask the Column: Worried in the Suburbs" -> state 43. Heard: no sound. Announced: Put back: Ask the Column: Worried in the Suburbs
-- step 52: pressed "1 STUDIOResearch Abstract: Sleep Duration and Recall in Adul" -> state 45. Heard: no sound. Announced: Put back: Abstract: Sleep Duration and Recall in Adults
-- step 53: pressed "1 STUDIOManual Field Repair Manual, Section 7 written for th" -> state 46. Heard: no sound. Announced: Put back: Field Repair Manual, Section 7
-- step 54: pressed "STUDIOCatalogue Seed Catalogue, Spring Listing written for t" -> state 47. Heard: no sound. Announced: Chosen 1: Seed Catalogue, Spring Listing
-- step 55: pressed "1 STUDIOCatalogue Seed Catalogue, Spring Listing written for" -> state 46. Heard: no sound. Announced: Put back: Seed Catalogue, Spring Listing
-- step 56: pressed "STUDIOBulletin Coastal Weather Bulletin written for this gam" -> state 48. Heard: no sound. Announced: Chosen 1: Coastal Weather Bulletin
-- step 57: pressed "1 STUDIOBulletin Coastal Weather Bulletin written for this g" -> state 46. Heard: no sound. Announced: Put back: Coastal Weather Bulletin
-- step 58: pressed "STUDIOWall label Museum Label, Case 4 written for this game " -> state 49. Heard: no sound. Announced: Chosen 1: Museum Label, Case 4
-- step 59: pressed "1 STUDIOWall label Museum Label, Case 4 written for this gam" -> state 50. Heard: no sound. Announced: Put back: Museum Label, Case 4
-- step 60: pressed "STUDIOTerms of service Terms of Service, Section 9: Terminat" -> state 51. Heard: no sound. Announced: Chosen 1: Terms of Service, Section 9: Termination
-- step 61: pressed "1 STUDIOTerms of service Terms of Service, Section 9: Termin" -> state 50. Heard: no sound. Announced: Put back: Terms of Service, Section 9: Termination
-- step 62: pressed "Deal me three" -> state 52. Heard: no sound. Announced: Dealt three: Corkboard, Community Centre Entrance, Terms of Service, Section 9: Termination, The Souls of Black Folk
-- step 63: pressed "1 STUDIOFound material Corkboard, Community Centre Entrance " -> state 53. Heard: no sound. Announced: Put back: Corkboard, Community Centre Entrance
-- step 64: pressed "2 PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cu" -> state 54. Heard: no sound. Announced: Put back: The Souls of Black Folk
-- step 65: pressed "PDResearch On the Origin of Species Charles Darwin · 1859 A " -> state 55. Heard: no sound. Announced: Chosen 2: On the Origin of Species
-- step 66: pressed "2 PDResearch On the Origin of Species Charles Darwin · 1859 " -> state 54. Heard: no sound. Announced: Put back: On the Origin of Species
-- step 67: pressed "PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutt" -> state 56. Heard: no sound. Announced: Chosen 2: The Souls of Black Folk
-- step 68: pressed "2 PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cu" -> state 54. Heard: no sound. Announced: Put back: The Souls of Black Folk
-- step 69: pressed "PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word" -> state 57. Heard: no sound. Announced: Chosen 2: The Gettysburg Address
-- step 70: pressed "2 PDOratory The Gettysburg Address Abraham Lincoln · 1863 Wo" -> state 54. Heard: no sound. Announced: Put back: The Gettysburg Address
-- step 71: pressed "STUDIOLetter Letter Home, Third Week written for this game ·" -> state 58. Heard: no sound. Announced: Chosen 2: Letter Home, Third Week
-- step 72: pressed "2 STUDIOLetter Letter Home, Third Week written for this game" -> state 59. Heard: no sound. Announced: Put back: Letter Home, Third Week
-- step 73: pressed "STUDIOLetter Letter to a Landlord, Second Notice written for" -> state 60. Heard: no sound. Announced: Chosen 2: Letter to a Landlord, Second Notice
-- step 74: pressed "2 STUDIOLetter Letter to a Landlord, Second Notice written f" -> state 61. Heard: no sound. Announced: Put back: Letter to a Landlord, Second Notice
-- step 75: pressed "STUDIOResearch Abstract: Sleep Duration and Recall in Adults" -> state 62. Heard: no sound. Announced: Chosen 2: Abstract: Sleep Duration and Recall in Adults
-- step 76: pressed "2 STUDIOResearch Abstract: Sleep Duration and Recall in Adul" -> state 63. Heard: no sound. Announced: Put back: Abstract: Sleep Duration and Recall in Adults
-- step 77: pressed "STUDIOFound material Corkboard, Community Centre Entrance wr" -> state 64. Heard: no sound. Announced: Chosen 2: Corkboard, Community Centre Entrance
-- step 78: pressed "2 STUDIOFound material Corkboard, Community Centre Entrance " -> state 65. Heard: no sound. Announced: Put back: Corkboard, Community Centre Entrance
-- step 79: pressed "STUDIORecipe To Keep Fruit Through the Winter written for th" -> state 66. Heard: no sound. Announced: Chosen 2: To Keep Fruit Through the Winter
-- step 80: pressed "2 STUDIORecipe To Keep Fruit Through the Winter written for " -> state 67. Heard: no sound. Announced: Put back: To Keep Fruit Through the Winter
-- step 81: pressed "1 STUDIOTerms of service Terms of Service, Section 9: Termin" -> state 68. Heard: no sound. Announced: Put back: Terms of Service, Section 9: Termination
-- step 82: pressed "STUDIOBulletin Coastal Weather Bulletin written for this gam" -> state 69. Heard: no sound. Announced: Chosen 1: Coastal Weather Bulletin
-- step 83: pressed "1 STUDIOBulletin Coastal Weather Bulletin written for this g" -> state 70. Heard: no sound. Announced: Put back: Coastal Weather Bulletin
-- step 84: pressed "STUDIOCatalogue Seed Catalogue, Spring Listing written for t" -> state 71. Heard: no sound. Announced: Chosen 1: Seed Catalogue, Spring Listing
-- step 85: pressed "1 STUDIOCatalogue Seed Catalogue, Spring Listing written for" -> state 72. Heard: no sound. Announced: Put back: Seed Catalogue, Spring Listing
-- step 86: pressed "STUDIORecipe To Keep Fruit Through the Winter written for th" -> state 73. Heard: no sound. Announced: Chosen 1: To Keep Fruit Through the Winter
-- step 87: pressed "1 STUDIORecipe To Keep Fruit Through the Winter written for " -> state 74. Heard: no sound. Announced: Put back: To Keep Fruit Through the Winter
-- step 88: pressed "STUDIOFound material Corkboard, Community Centre Entrance wr" -> state 75. Heard: no sound. Announced: Chosen 1: Corkboard, Community Centre Entrance
-- step 89: pressed "1 STUDIOFound material Corkboard, Community Centre Entrance " -> state 76. Heard: no sound. Announced: Put back: Corkboard, Community Centre Entrance
-- step 90: pressed "STUDIOResearch Abstract: Sleep Duration and Recall in Adults" -> state 77. Heard: no sound. Announced: Chosen 1: Abstract: Sleep Duration and Recall in Adults
-- step 91: pressed "STUDIOAdvice column Ask the Column: Worried in the Suburbs w" -> state 78. Heard: no sound. Announced: Chosen 2: Ask the Column: Worried in the Suburbs
-- step 92: pressed "2 STUDIOAdvice column Ask the Column: Worried in the Suburbs" -> state 79. Heard: no sound. Announced: Put back: Ask the Column: Worried in the Suburbs
-- step 93: pressed "STUDIOLetter Letter Home, Third Week written for this game ·" -> state 80. Heard: no sound. Announced: Chosen 2: Letter Home, Third Week
-- step 94: pressed "2 STUDIOLetter Letter Home, Third Week written for this game" -> state 81. Heard: no sound. Announced: Put back: Letter Home, Third Week
-- step 95: pressed "PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutt" -> state 82. Heard: no sound. Announced: Chosen 2: The Souls of Black Folk
-- step 96: pressed "Deal me three" -> state 83. Heard: no sound. Announced: Dealt three: Notice, Deaths Column, Letter to a Landlord, Second Notice, Museum Label, Case 4
-- step 97: pressed "1 STUDIOObituary Notice, Deaths Column written for this game" -> state 84. Heard: no sound. Announced: Put back: Notice, Deaths Column
-- step 98: pressed "1 STUDIOLetter Letter to a Landlord, Second Notice written f" -> state 85. Heard: no sound. Announced: Put back: Letter to a Landlord, Second Notice
-- step 99: pressed "1 STUDIOWall label Museum Label, Case 4 written for this gam" -> state 50. Heard: no sound. Announced: Put back: Museum Label, Case 4
-- step 100: pressed "STUDIOManual Field Repair Manual, Section 7 written for this" -> state 86. Heard: no sound. Announced: Chosen 1: Field Repair Manual, Section 7
-- step 101: pressed "1 STUDIOManual Field Repair Manual, Section 7 written for th" -> state 46. Heard: no sound. Announced: Put back: Field Repair Manual, Section 7
-- step 102: pressed "STUDIOPatent Application for a Device for Retaining Heat wri" -> state 87. Heard: no sound. Announced: Chosen 1: Application for a Device for Retaining Heat
-- step 103: pressed "1 STUDIOPatent Application for a Device for Retaining Heat w" -> state 88. Heard: no sound. Announced: Put back: Application for a Device for Retaining Heat
-- step 104: pressed "STUDIOObituary Notice, Deaths Column written for this game ·" -> state 89. Heard: no sound. Announced: Chosen 1: Notice, Deaths Column
-- step 105: pressed "1 STUDIOObituary Notice, Deaths Column written for this game" -> state 90. Heard: no sound. Announced: Put back: Notice, Deaths Column
-- step 106: pressed "STUDIOWorkshop comment End Comment on a Draft written for th" -> state 91. Heard: no sound. Announced: Chosen 1: End Comment on a Draft
-- step 107: pressed "1 STUDIOWorkshop comment End Comment on a Draft written for " -> state 92. Heard: no sound. Announced: Put back: End Comment on a Draft
-- step 108: pressed "STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for" -> state 93. Heard: no sound. Announced: Chosen 1: Blog Post, Untitled, Posted at 2:14am
-- step 109: pressed "1 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f" -> state 15. Heard: no sound. Announced: Put back: Blog Post, Untitled, Posted at 2:14am
-- step 110: pressed "PDResearch On the Origin of Species Charles Darwin · 1859 A " -> state 94. Heard: no sound. Announced: Chosen 1: On the Origin of Species
-- step 111: pressed "1 PDResearch On the Origin of Species Charles Darwin · 1859 " -> state 1. Heard: no sound. Announced: Put back: On the Origin of Species
-- step 112: pressed "PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word" -> state 95. Heard: no sound. Announced: Chosen 1: The Gettysburg Address
-- step 113: pressed "1 PDOratory The Gettysburg Address Abraham Lincoln · 1863 Wo" -> state 96. Heard: no sound. Announced: Put back: The Gettysburg Address
-- step 114: pressed "STUDIOLetter Letter to a Landlord, Second Notice written for" -> state 97. Heard: no sound. Announced: Chosen 1: Letter to a Landlord, Second Notice
-- step 115: pressed "1 STUDIOLetter Letter to a Landlord, Second Notice written f" -> state 98. Heard: no sound. Announced: Put back: Letter to a Landlord, Second Notice
-- step 116: pressed "STUDIOWall label Museum Label, Case 4 written for this game " -> state 49. Heard: no sound. Announced: Chosen 1: Museum Label, Case 4
-- step 117: pressed "1 STUDIOWall label Museum Label, Case 4 written for this gam" -> state 50. Heard: no sound. Announced: Put back: Museum Label, Case 4
-- step 118: pressed "STUDIOTerms of service Terms of Service, Section 9: Terminat" -> state 51. Heard: no sound. Announced: Chosen 1: Terms of Service, Section 9: Termination
-- step 119: pressed "1 STUDIOTerms of service Terms of Service, Section 9: Termin" -> state 50. Heard: no sound. Announced: Put back: Terms of Service, Section 9: Termination
+- step 1: pressed "Deal me three" -> state 2. Heard: no sound. Announced: Dealt three: Terms of Service, Section 9: Termination, Letter Home, Third Week, Letter to a Landlord, Second Notice
+- step 2: pressed "PDResearch On the Origin of Species Charles Darwin · 1859 A " -> state 2. Heard: no sound. Announced: Three sources is the limit. Put one back first.
+- step 3: pressed "PDEssay The Souls of Black Folk W. E. B. Du Bois · 1903 Cutt" -> state 2. Heard: no sound. Announced: nothing announced
+- step 4: pressed "PDOratory The Gettysburg Address Abraham Lincoln · 1863 Word" -> state 3. Heard: no sound. Announced: nothing announced
+- step 5: pressed "2 STUDIOLetter Letter Home, Third Week written for this game" -> state 4. Heard: no sound. Announced: Put back: Letter Home, Third Week
+- step 6: pressed "STUDIOLetter Letter Home, Third Week written for this game ·" -> state 5. Heard: no sound. Announced: Chosen 3: Letter Home, Third Week
+- step 7: pressed "3 STUDIOLetter Letter Home, Third Week written for this game" -> state 4. Heard: no sound. Announced: Put back: Letter Home, Third Week
+- step 8: pressed "2 STUDIOLetter Letter to a Landlord, Second Notice written f" -> state 6. Heard: no sound. Announced: Put back: Letter to a Landlord, Second Notice
+- step 9: pressed "STUDIOLetter Letter to a Landlord, Second Notice written for" -> state 7. Heard: no sound. Announced: Chosen 2: Letter to a Landlord, Second Notice
+- step 10: pressed "STUDIOAdvice column Ask the Column: Worried in the Suburbs w" -> state 8. Heard: no sound. Announced: Chosen 3: Ask the Column: Worried in the Suburbs
+- step 11: pressed "3 STUDIOAdvice column Ask the Column: Worried in the Suburbs" -> state 9. Heard: no sound. Announced: Put back: Ask the Column: Worried in the Suburbs
+- step 12: pressed "Skip to the game" -> state 10. Heard: no sound. Announced: nothing announced
+- step 13: pressed "STUDIOBlog Blog Post, Untitled, Posted at 2:14am written for" -> state 11. Heard: no sound. Announced: Chosen 3: Blog Post, Untitled, Posted at 2:14am
+- step 14: pressed "3 STUDIOBlog Blog Post, Untitled, Posted at 2:14am written f" -> state 12. Heard: no sound. Announced: Put back: Blog Post, Untitled, Posted at 2:14am
+- step 15: pressed "STUDIOResearch Abstract: Sleep Duration and Recall in Adults" -> state 13. Heard: no sound. Announced: Chosen 3: Abstract: Sleep Duration and Recall in Adults
+- step 16: pressed "3 STUDIOResearch Abstract: Sleep Duration and Recall in Adul" -> state 12. Heard: no sound. Announced: Put back: Abstract: Sleep Duration and Recall in Adults
+- step 17: pressed "STUDIOWorkshop comment End Comment on a Draft written for th" -> state 14. Heard: no sound. Announced: Chosen 3: End Comment on a Draft
+- step 18: pressed "3 STUDIOWorkshop comment End Comment on a Draft written for " -> state 15. Heard: no sound. Announced: Put back: End Comment on a Draft
+- step 19: pressed "STUDIOFound material Corkboard, Community Centre Entrance wr" -> state 16. Heard: no sound. Announced: Chosen 3: Corkboard, Community Centre Entrance
+- step 20: pressed "3 STUDIOFound material Corkboard, Community Centre Entrance " -> state 17. Heard: no sound. Announced: Put back: Corkboard, Community Centre Entrance
+- step 21: pressed "STUDIOObituary Notice, Deaths Column written for this game ·" -> state 18. Heard: no sound. Announced: Chosen 3: Notice, Deaths Column
+- step 22: pressed "3 STUDIOObituary Notice, Deaths Column written for this game" -> state 19. Heard: no sound. Announced: Put back: Notice, Deaths Column
+- step 23: pressed "STUDIORecipe To Keep Fruit Through the Winter written for th" -> state 20. Heard: no sound. Announced: Chosen 3: To Keep Fruit Through the Winter
+- step 24: pressed "3 STUDIORecipe To Keep Fruit Through the Winter written for " -> state 19. Heard: no sound. Announced: Put back: To Keep Fruit Through the Winter
+- step 25: pressed "STUDIOPatent Application for a Device for Retaining Heat wri" -> state 21. Heard: no sound. Announced: Chosen 3: Application for a Device for Retaining Heat
+- step 26: pressed "3 STUDIOPatent Application for a Device for Retaining Heat w" -> state 22. Heard: no sound. Announced: Put back: Application for a Device for Retaining Heat
+- step 27: pressed "STUDIOCatalogue Seed Catalogue, Spring Listing written for t" -> state 23. Heard: no sound. Announced: Chosen 3: Seed Catalogue, Spring Listing
+- step 28: pressed "3 STUDIOCatalogue Seed Catalogue, Spring Listing written for" -> state 22. Heard: no sound. Announced: Put back: Seed Catalogue, Spring Listing
+- step 29: pressed "STUDIOManual Field Repair Manual, Section 7 written for this" -> state 24. Heard: no sound. Announced: Chosen 3: Field Repair Manual, Section 7
+- step 30: pressed "3 STUDIOManual Field Repair Manual, Section 7 written for th" -> state 25. Heard: no sound. Announced: Put back: Field Repair Manual, Section 7
+- step 31: pressed "STUDIOBulletin Coastal Weather Bulletin written for this gam" -> state 26. Heard: no sound. Announced: Chosen 3: Coastal Weather Bulletin
+- step 32: pressed "3 STUDIOBulletin Coastal Weather Bulletin written for this g" -> state 25. Heard: no sound. Announced: Put back: Coastal Weather Bulletin
+- step 33: pressed "STUDIOWall label Museum Label, Case 4 written for this game " -> state 27. Heard: no sound. Announced: Chosen 3: Museum Label, Case 4
+- step 34: pressed "3 STUDIOWall label Museum Label, Case 4 written for this gam" -> state 28. Heard: no sound. Announced: Put back: Museum Label, Case 4
+- step 35: pressed "1 STUDIOTerms of service Terms of Service, Section 9: Termin" -> state 29. Heard: no sound. Announced: Put back: Terms of Service, Section 9: Termination
+- step 36: pressed "STUDIOTerms of service Terms of Service, Section 9: Terminat" -> state 30. Heard: no sound. Announced: Chosen 2: Terms of Service, Section 9: Termination
+- step 37: pressed "2 STUDIOTerms of service Terms of Service, Section 9: Termin" -> state 29. Heard: no sound. Announced: Put back: Terms of Service, Section 9: Termination
+- step 38: pressed "1 STUDIOLetter Letter to a Landlord, Second Notice written f" -> state 31. Heard: no sound. Announced: Put back: Letter to a Landlord, Second Notice
+- step 39: pressed "STUDIOLetter Letter Home, Third Week written for this game ·" -> state 32. Heard: no sound. Announced: Chosen 1: Letter Home, Third Week
+- step 40: pressed "1 STUDIOLetter Letter Home, Third Week written for this game" -> state 31. Heard: no sound. Announced: Put back: Letter Home, Third Week
+- step 41: pressed "STUDIOLetter Letter to a Landlord, Second Notice written for" -> state 33. Heard: no sound. Announced: Chosen 1: Letter to a Landlord, Second Notice
+- step 42: pressed "1 STUDIOLetter Letter to a Landlord, Second Notice written f" -> state 31. Heard: no sound. Announced: Put back: Letter to a Landlord, Second Notice
+- step 43: pressed "STUDIOAdvice column Ask the Column: Worried in the Suburbs w" -> state 34. Heard: no sound. Announced: Chosen 1: Ask the Column: Worried in the Suburbs
+- step 44: pressed "1 STUDIOAdvice column Ask the Column: Worried in the Suburbs" -> state 31. Heard: no sound. Announced: Put back: Ask the Column: Worried in the Suburbs
+- step 45: pressed "Deal me three" -> state 35. Heard: no sound. Announced: Dealt three: Terms of Service, Section 9: Termination, Letter to a Landlord, Second Notice, Blog Post, Untitled, Posted at 2:14am
+- step 46: pressed "Take these three to the table" -> state 36. Heard: no sound. Announced: The poem so far Tap any word to lift it into the poem. Tap it again to end a line there.
+- step 47: pressed "We" -> state 37. Heard: no sound. Announced: The poem so far We
+- step 48: pressed "may" -> state 38. Heard: no sound. Announced: The poem so far We may
+- step 49: pressed "suspend" -> state 39. Heard: no sound. Announced: The poem so far We may suspend
+- step 50: pressed "or" -> state 40. Heard: no sound. Announced: The poem so far We may suspend or
+- step 51: pressed "terminate" -> state 41. Heard: no sound. Announced: The poem so far We may suspend or terminate
+- step 52: pressed "your" -> state 42. Heard: no sound. Announced: The poem so far We may suspend or terminate your
+- step 53: pressed "access" -> state 43. Heard: no sound. Announced: The poem so far We may suspend or terminate your access
+- step 54: pressed "at" -> state 44. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at
+- step 55: pressed "any" -> state 45. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any
+- step 56: pressed "time," -> state 46. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time,
+- step 57: pressed "with" -> state 47. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with
+- step 58: pressed "without" -> state 48. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without
+- step 59: pressed "notice," -> state 49. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice,
+- step 60: pressed "for" -> state 50. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for
+- step 61: pressed "reason" -> state 51. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason
+- step 62: pressed "no" -> state 52. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no
+- step 63: pressed "reason." -> state 53. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason.
+- step 64: pressed "Upon" -> state 54. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon
+- step 65: pressed "termination" -> state 55. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination
+- step 66: pressed "right" -> state 56. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination right
+- step 67: pressed "to" -> state 57. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination right to
+- step 68: pressed "use" -> state 58. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination right to use
+- step 69: pressed "the" -> state 59. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination right to use the
+- step 70: pressed "service" -> state 60. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination right to use the service
+- step 71: pressed "ceases" -> state 61. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination right to use the service ceases
+- step 72: pressed "immediately." -> state 62. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination right to use the service ceases immediately.
+- step 73: pressed "Content" -> state 63. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination right to use the service ceases immediately. Content
+- step 74: pressed "you" -> state 64. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination right to use the service ceases immediately. Content you
+- step 75: pressed "have" -> state 65. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination right to use the service ceases immediately. Content you have
+- step 76: pressed "stored" -> state 66. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination right to use the service ceases immediately. Content you have stored
+- step 77: pressed "be" -> state 67. Heard: no sound. Announced: The poem so far We may suspend or terminate your access at any time, with without notice, for reason no reason. Upon termination right to use the service ceases immediately. Content you have stored be
+- step 78: pressed "deleted" -> state 68. Heard: no sound. Announced: nothing announced
+- step 79: pressed "and" -> state 69. Heard: no sound. Announced: nothing announced
+- step 80: pressed "cannot" -> state 70. Heard: no sound. Announced: nothing announced
+- step 81: pressed "recovered." -> state 71. Heard: no sound. Announced: nothing announced
+- step 82: pressed "Provisions" -> state 72. Heard: no sound. Announced: nothing announced
+- step 83: pressed "which" -> state 73. Heard: no sound. Announced: nothing announced
+- step 84: pressed "by" -> state 74. Heard: no sound. Announced: nothing announced
+- step 85: pressed "their" -> state 75. Heard: no sound. Announced: nothing announced
+- step 86: pressed "nature" -> state 76. Heard: no sound. Announced: nothing announced
+- step 87: pressed "should" -> state 77. Heard: no sound. Announced: nothing announced
+- step 88: pressed "survive" -> state 78. Heard: no sound. Announced: nothing announced
+- step 89: pressed "shall" -> state 79. Heard: no sound. Announced: nothing announced
+- step 90: pressed "survive." -> state 80. Heard: no sound. Announced: nothing announced
+- step 91: pressed "You" -> state 81. Heard: no sound. Announced: nothing announced
+- step 92: pressed "acknowledge" -> state 82. Heard: no sound. Announced: nothing announced
+- step 93: pressed "that" -> state 83. Heard: no sound. Announced: nothing announced
+- step 94: pressed "read" -> state 84. Heard: no sound. Announced: nothing announced
+- step 95: pressed "understood" -> state 85. Heard: no sound. Announced: nothing announced
+- step 96: pressed "this" -> state 86. Heard: no sound. Announced: nothing announced
+- step 97: pressed "section." -> state 87. Heard: no sound. Announced: nothing announced
+- step 98: pressed "Further" -> state 88. Heard: no sound. Announced: nothing announced
+- step 99: pressed "my" -> state 89. Heard: no sound. Announced: nothing announced
+- step 100: pressed "letter" -> state 90. Heard: no sound. Announced: nothing announced
+- step 101: pressed "of" -> state 91. Heard: no sound. Announced: nothing announced
+- step 102: pressed "4th," -> state 92. Heard: no sound. Announced: nothing announced
+- step 103: pressed "I" -> state 93. Heard: no sound. Announced: nothing announced
+- step 104: pressed "received" -> state 94. Heard: no sound. Announced: nothing announced
+- step 105: pressed "response," -> state 95. Heard: no sound. Announced: nothing announced
+- step 106: pressed "write" -> state 96. Heard: no sound. Announced: nothing announced
+- step 107: pressed "again" -> state 97. Heard: no sound. Announced: nothing announced
+- step 108: pressed "regarding" -> state 98. Heard: no sound. Announced: nothing announced
+- step 109: pressed "heating." -> state 99. Heard: no sound. Announced: nothing announced
+- step 110: pressed "The" -> state 100. Heard: no sound. Announced: nothing announced
+- step 111: pressed "temperature" -> state 101. Heard: no sound. Announced: nothing announced
+- step 112: pressed "in" -> state 102. Heard: no sound. Announced: nothing announced
+- step 113: pressed "front" -> state 103. Heard: no sound. Announced: nothing announced
+- step 114: pressed "room" -> state 104. Heard: no sound. Announced: nothing announced
+- step 115: pressed "was" -> state 105. Heard: no sound. Announced: nothing announced
+- step 116: pressed "recorded" -> state 106. Heard: no sound. Announced: nothing announced
+- step 117: pressed "eleven" -> state 107. Heard: no sound. Announced: nothing announced
+- step 118: pressed "degrees" -> state 108. Heard: no sound. Announced: nothing announced
+- step 119: pressed "on" -> state 109. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

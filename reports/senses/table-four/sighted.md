@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — table-four.html
 
-build table-four.html · md5 1ddab6755c71e07670f74385e324fdb3 · crawled 2026-12-14T19:21:10+0000 · viewport 400x840
+build table-four.html · md5 1ddab6755c71e07670f74385e324fdb3 · crawled 2026-12-17T23:05:44+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -9,63 +9,63 @@ screenshot: states/00.png
 headings: ['TABLE FOUR']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Skip to the room / Studio / Cabinet /  / Last updated December 14, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 1 OF 8 /  / A plate for the corner table never left the pass. It is still under the lamp. /  / SERVE / Run the corner plate before it dies under the lamp / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
+> Skip to the room / Studio / Cabinet /  / Last updated December 17, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 1 OF 8 /  / A plate for the corner table never left the pass. It is still under the lamp. /  / SERVE / Run the corner plate before it dies under the lamp / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
 
 ## State 1  (reached by: step 1: SERVE Run the corner plate before it dies under the lamp)
 screenshot: states/01.png
 headings: ['TABLE FOUR']
 controls in view: ['The studio', 'The cabinet', 'SERVE Go to the wall table and give them a real number', 'NOTICE TABLE 1 Two-top by the window', 'NOTICE TABLE 2 The wall table', 'NOTICE TABLE 3 Four-top, working dinner', 'NOTICE TABLE 4 The family — two children, two and four', 'NOTICE TABLE 5 The corner table']
 visible text (first 600 chars):
-> Skip to the room / Studio / Cabinet /  / Last updated December 14, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 2 OF 8 /  / The wall table wants to know how long. Nobody has told them anything. /  / SERVE / Go to the wall table and give them a real number / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
+> Skip to the room / Studio / Cabinet /  / Last updated December 17, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 2 OF 8 /  / The wall table wants to know how long. Nobody has told them anything. /  / SERVE / Go to the wall table and give them a real number / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
 
 ## State 2  (reached by: step 2: SERVE Go to the wall table and give them a real number)
 screenshot: states/02.png
 headings: ['TABLE FOUR']
 controls in view: ['The studio', 'The cabinet', 'SERVE Take the round to the bar yourself, right now', 'NOTICE TABLE 1 Two-top by the window', 'NOTICE TABLE 2 The wall table', 'NOTICE TABLE 3 Four-top, working dinner', 'NOTICE TABLE 4 The family — two children, two and four', 'NOTICE TABLE 5 The corner table']
 visible text (first 600 chars):
-> Skip to the room / Studio / Cabinet /  / Last updated December 14, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 3 OF 8 /  / Done waiting, the wall table orders a round instead. /  / SERVE / Take the round to the bar yourself, right now / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
+> Skip to the room / Studio / Cabinet /  / Last updated December 17, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 3 OF 8 /  / Done waiting, the wall table orders a round instead. /  / SERVE / Take the round to the bar yourself, right now / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
 
 ## State 3  (reached by: step 3: SERVE Take the round to the bar yourself, right now)
 screenshot: states/03.png
 headings: ['TABLE FOUR']
 controls in view: ['The studio', 'The cabinet', 'SERVE Get the bottle from the cellar so the bartender stays ', 'NOTICE TABLE 1 Two-top by the window', 'NOTICE TABLE 2 The wall table', 'NOTICE TABLE 3 Four-top, working dinner', 'NOTICE TABLE 4 The family — two children, two and four', 'NOTICE TABLE 5 The corner table']
 visible text (first 600 chars):
-> Skip to the room / Studio / Cabinet /  / Last updated December 14, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 4 OF 8 /  / The bar is out of the bottle that round needs. It lives in the cellar. /  / SERVE / Get the bottle from the cellar so the bartender stays behind the bar / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
+> Skip to the room / Studio / Cabinet /  / Last updated December 17, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 4 OF 8 /  / The bar is out of the bottle that round needs. It lives in the cellar. /  / SERVE / Get the bottle from the cellar so the bartender stays behind the bar / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
 
 ## State 4  (reached by: step 4: SERVE Get the bottle from the cellar so the bartender stays )
 screenshot: states/04.png
 headings: ['TABLE FOUR']
 controls in view: ['The studio', 'The cabinet', 'SERVE Drop the check on the four-top before they have to ask', 'NOTICE TABLE 1 Two-top by the window', 'NOTICE TABLE 2 The wall table', 'NOTICE TABLE 3 Four-top, working dinner', 'NOTICE TABLE 4 The family — two children, two and four', 'NOTICE TABLE 5 The corner table']
 visible text (first 600 chars):
-> Skip to the room / Studio / Cabinet /  / Last updated December 14, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 5 OF 8 /  / The four-top has closed their laptops. They want the check, not dessert. /  / SERVE / Drop the check on the four-top before they have to ask twice / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
+> Skip to the room / Studio / Cabinet /  / Last updated December 17, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 5 OF 8 /  / The four-top has closed their laptops. They want the check, not dessert. /  / SERVE / Drop the check on the four-top before they have to ask twice / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
 
 ## State 5  (reached by: step 5: SERVE Drop the check on the four-top before they have to ask)
 screenshot: states/05.png
 headings: ['TABLE FOUR']
 controls in view: ['The studio', 'The cabinet', 'SERVE Get to table four', 'NOTICE TABLE 1 Two-top by the window', 'NOTICE TABLE 2 The wall table', 'NOTICE TABLE 3 Four-top, working dinner', 'NOTICE TABLE 4 The family — two children, two and four', 'NOTICE TABLE 5 The corner table']
 visible text (first 600 chars):
-> Skip to the room / Studio / Cabinet /  / Last updated December 14, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 6 OF 8 /  / Table four is seated. The four-year-old is already out of the chair. /  / SERVE / Get to table four / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
+> Skip to the room / Studio / Cabinet /  / Last updated December 17, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 6 OF 8 /  / Table four is seated. The four-year-old is already out of the chair. /  / SERVE / Get to table four / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
 
 ## State 6  (reached by: step 6: SERVE Get to table four)
 screenshot: states/06.png
 headings: ['TABLE FOUR']
 controls in view: ['The studio', 'The cabinet', 'SERVE Cover the door yourself and seat them', 'NOTICE TABLE 1 Two-top by the window', 'NOTICE TABLE 2 The wall table', 'NOTICE TABLE 3 Four-top, working dinner', 'NOTICE TABLE 4 The family — two children, two and four']
 visible text (first 600 chars):
-> Skip to the room / Studio / Cabinet /  / Last updated December 14, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 7 OF 8 /  / Two people are standing at the door. The stand is empty — the manager is behind the bar. /  / SERVE / Cover the door yourself and seat them / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
+> Skip to the room / Studio / Cabinet /  / Last updated December 17, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 7 OF 8 /  / Two people are standing at the door. The stand is empty — the manager is behind the bar. /  / SERVE / Cover the door yourself and seat them / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
 
 ## State 7  (reached by: step 7: SERVE Cover the door yourself and seat them)
 screenshot: states/07.png
 headings: ['TABLE FOUR']
 controls in view: ['The studio', 'The cabinet', 'SERVE Stop at the window table and learn who they are', 'NOTICE TABLE 1 Two-top by the window', 'NOTICE TABLE 2 The wall table', 'NOTICE TABLE 3 Four-top, working dinner', 'NOTICE TABLE 4 The family — two children, two and four', 'NOTICE TABLE 5 The corner table']
 visible text (first 600 chars):
-> Skip to the room / Studio / Cabinet /  / Last updated December 14, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 8 OF 8 /  / The window two-top is finished, and still has not been spoken to by name. /  / SERVE / Stop at the window table and learn who they are / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
+> Skip to the room / Studio / Cabinet /  / Last updated December 17, 2026 /  / · v12 a3cda75 /  / TABLE FOUR / KITCHEN / BAR / DOOR / 1 / 2 / 3 / 4 / 5 / SERVICE — BEAT 8 OF 8 /  / The window two-top is finished, and still has not been spoken to by name. /  / SERVE / Stop at the window table and learn who they are / NOTICE TABLE 1 / Two-top by the window / NOTICE TABLE 2 / The wall table / NOTICE TABLE 3 / Four-top, working dinner / NOTICE TABLE 4 / The family — two children, two and four / NOTICE TABLE 5 / The corner table /  / One action per beat. Serving clears the thing that is shouting. Noticing does not. /  / Back a beat / Start over / Back / Home
 
 ## State 8  (reached by: step 8: SERVE Stop at the window table and learn who they are)
 screenshot: states/08.png
 headings: ['WHAT YOU SET IN MOTION']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Skip to the room / Studio / Cabinet /  / Last updated December 14, 2026 /  / · v12 a3cda75 /  / 1 / 2 / 3 / 4 / 5 / 6 / 7 / 8 / WHAT YOU SET IN MOTION / Prevented: The missed plate at the corner table went out cold, so the kitchen cooked it twice / Prevented: The wall table waited on food that got pushed behind a re-cook / Prevented: Impatient, the wall table ordered drinks the bar was not staffed for / Prevented: The bartender went downstairs for a bottle and left the bar unattended / Prevented: The working four-top had to ask twice and sat on a table someone was waiting for / Prevented: Table four was handled only after they asked, li
+> Skip to the room / Studio / Cabinet /  / Last updated December 17, 2026 /  / · v12 a3cda75 /  / 1 / 2 / 3 / 4 / 5 / 6 / 7 / 8 / WHAT YOU SET IN MOTION / Prevented: The missed plate at the corner table went out cold, so the kitchen cooked it twice / Prevented: The wall table waited on food that got pushed behind a re-cook / Prevented: Impatient, the wall table ordered drinks the bar was not staffed for / Prevented: The bartender went downstairs for a bottle and left the bar unattended / Prevented: The working four-top had to ask twice and sat on a table someone was waiting for / Prevented: Table four was handled only after they asked, li
 
 ## Steps (what was tapped, where it led)
 

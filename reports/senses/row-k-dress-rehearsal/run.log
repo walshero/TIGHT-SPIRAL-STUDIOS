@@ -5,40 +5,51 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./row-k-dress-rehearsal.html
-  SENSES CRAWL  row-k-dress-rehearsal.html  md5 b60e7de7f0b49c1b24fcf9d73991eda9
-    states 40 · steps 120 · audio sources 98 · page errors 0 · external requests 0
+  SENSES CRAWL  row-k-dress-rehearsal.html  md5 a7b821e8002e9cf44da6d16c5bd9d1c3
+    states 37 · steps 120 · audio sources 98 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/row-k-dress-rehearsal/manifest.json
   (no .screen census: single-scene build, coverage not judged)
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/row-k-dress-rehearsal.json)
 -- ears
-  STUDIO EARS · LAYER 1  row-k-dress-rehearsal.html  md5 b60e7de7f0b49c1b24fcf9d73991eda9
+  STUDIO EARS · LAYER 1  row-k-dress-rehearsal.html  md5 a7b821e8002e9cf44da6d16c5bd9d1c3
   VERDICT  PASS
-    WARN  E2 MUTE RESTORE  second press gave -92.9 dBFS against -70.5 before muting.
+    WARN  E2 MUTE RESTORE  second press gave -84.8 dBFS against -74.5 before muting.
     WARN  E4 SOUND ALONE  step 0 "HOME": sound, no visible change, no announcement. [CITED] XAG 104.
-    WARN  E5 SIGHT ALONE  12 of 39 state changes carry no sound, vibration or announcement: step 2 "Dark mode"; step 4 "EXTENDED RUN: 6 MORE"; step 6 "TO THE STAGE"; step 9 "NEXT"; step 13 "Kevin feels his stomach drop"; step 19 "NEXT" .... [CITED] XAG 103.
-    WARN  E7 LEVEL BAND  loudest short-term RMS -37.1 dBFS, outside -36.0..-12.0. [PROXY] unweighted RMS standing in for ASWG-R001 loudness.
-    fact  mute: {'found': True, 'control': 'Sound', 'kind': 'oneshot', 'action': 'HOME', 'before_dbfs': -70.5, 'after_press_dbfs': -85.3, 'action_spent': False, 'after_second_press_dbfs': -92.9}
-    fact  channels: {'state_changes': 39, 'with_sound': 3, 'with_vibration': 0, 'with_announcement': 24, 'sight_only': 12}
-    fact  level: {'peak_linear': 0.1631, 'rms_max_dbfs': -37.1}
+    WARN  E5 SIGHT ALONE  12 of 36 state changes carry no sound, vibration or announcement: step 2 "Dark mode"; step 4 "EXTENDED RUN: 6 MORE"; step 6 "TO THE STAGE"; step 9 "NEXT"; step 12 "Kevin feels his stomach drop"; step 18 "NEXT" .... [CITED] XAG 103.
+    fact  mute: {'found': True, 'control': 'Sound', 'kind': 'oneshot', 'action': 'HOME', 'before_dbfs': -74.5, 'after_press_dbfs': -80.3, 'action_spent': False, 'after_second_press_dbfs': -84.8}
+    fact  channels: {'state_changes': 36, 'with_sound': 3, 'with_vibration': 0, 'with_announcement': 21, 'sight_only': 12}
+    fact  level: {'peak_linear': 0.1226, 'rms_max_dbfs': -30.6}
 -- fingers play
-  STUDIO FINGERS · PLAY  row-k-dress-rehearsal.html  md5 b60e7de7f0b49c1b24fcf9d73991eda9  (120 taps, 40 states)
+  STUDIO FINGERS · PLAY  row-k-dress-rehearsal.html  md5 a7b821e8002e9cf44da6d16c5bd9d1c3  (120 taps, 37 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  row-k-dress-rehearsal.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 217  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 210  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./row-k-dress-rehearsal.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
-         IMAGE_FLOOR [default] first screen is 4% image (floor 50). 5 scene element(s): svg, svg, svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
        ADAPTIVITY — 1 advisory (not a HALT; OS §3.1 selectable profiles):
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  row-k-dress-rehearsal.html  md5 b60e7de7f0b49c1b24fcf9d73991eda9
-    sighted.md 408 lines · ear.md 341 lines · fingers-states.json: 0 under-floor targets across 40 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/row-k-dress-rehearsal; they predict, the founder's play grades)
-exit=1
+  PERSONAS  row-k-dress-rehearsal.html  md5 a7b821e8002e9cf44da6d16c5bd9d1c3
+    sighted.md 387 lines · ear.md 325 lines · fingers-states.json: 0 under-floor targets across 37 states
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/row-k-dress-rehearsal; they predict, the founder's play grades)
+exit=0

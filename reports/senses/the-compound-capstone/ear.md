@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — the-compound-capstone.html
 
-build the-compound-capstone.html · md5 fe0d029864e624959e7971756596a1e7 · crawled 2026-12-14T19:22:27+0000 · viewport 400x840
+build the-compound-capstone.html · md5 fe0d029864e624959e7971756596a1e7 · crawled 2026-12-17T23:06:08+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -20,7 +20,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - region "How does thinking move?":
   - text: Choose your metaphor · 1 of 2
   - heading "How does thinking move?" [level=1]
@@ -46,7 +46,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - region "How does thinking move?":
   - text: Choose your metaphor · 1 of 2
   - heading "How does thinking move?" [level=1]
@@ -72,7 +72,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - region "Now stack a second one on top.":
   - text: Choose your lens · 2 of 2
   - heading "Now stack a second one on top." [level=1]
@@ -100,7 +100,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - region "Now stack a second one on top.":
   - text: Choose your lens · 2 of 2
   - heading "Now stack a second one on top." [level=1]
@@ -128,7 +128,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - region "You just built a thinking tool.":
   - text: Your instrument
   - heading "You just built a thinking tool." [level=2]
@@ -155,7 +155,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "Notice — the problem a real person has.":
   - text: Station 1
@@ -183,7 +183,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "Frame — make many readings converge.":
   - text: Station 2
@@ -214,7 +214,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "Frame — make many readings converge.":
   - text: Station 2
@@ -245,7 +245,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "Frame — make many readings converge.":
   - text: Station 2
@@ -276,7 +276,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "Frame — make many readings converge.":
   - text: Station 2
@@ -307,7 +307,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "Build — let the noise subtract to what counts.":
   - text: Station 3
@@ -339,7 +339,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "Build — let the noise subtract to what counts.":
   - text: Station 3
@@ -371,7 +371,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "Build — let the noise subtract to what counts.":
   - text: Station 3
@@ -403,7 +403,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "Read the gap — between what was said and what was true.":
   - text: Station 4
@@ -440,7 +440,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "Read the gap — between what was said and what was true.":
   - text: Station 4
@@ -472,7 +472,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "See your own frame — the move you can't make from inside.":
   - text: Station 5
@@ -501,7 +501,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "See your own frame — the move you can't make from inside.":
   - text: Station 5
@@ -532,7 +532,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "The method leaves the building.":
   - text: Station 6 · the spur
@@ -569,7 +569,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Reconfiguring Circuit
 - region "Why publish a paper this way.":
   - text: The argument you just lived
@@ -597,7 +597,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Calibrated River
 - region "Build — let the noise subtract to what counts.":
   - text: Station 3
@@ -629,7 +629,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v18 246aeaf
+- paragraph: Last updated December 17, 2026 · v18 246aeaf
 - text: Your line The Calibrated River
 - region "See your own frame — the move you can't make from inside.":
   - text: Station 5

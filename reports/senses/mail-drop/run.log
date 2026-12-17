@@ -5,11 +5,23 @@ feel-selftest:   ok   feel-live.html   expect PASS got PASS
 feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
 feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
 feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./mail-drop.html
   SENSES CRAWL  mail-drop.html  md5 639c0cc79c03a9ed907a9f1d31fc510f
     states 5 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  4/4 screens reached: s-entry, play, s-sort, s-tally
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/mail-drop/manifest.json
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/mail-drop.json)
 -- ears
   STUDIO EARS · LAYER 1  mail-drop.html  md5 639c0cc79c03a9ed907a9f1d31fc510f
   VERDICT  SILENT
@@ -20,13 +32,15 @@ feel-selftest:   FEEL PROBE SELF-TEST PASSED
 -- feel
   FEEL PROBE  mail-drop.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 133  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 131  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./mail-drop.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       ADAPTIVITY — 1 advisory (not a HALT; OS §3.1 selectable profiles):
+       ADAPTIVITY — 2 advisory (not a HALT; OS §3.1 selectable profiles):
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  mail-drop.html  md5 639c0cc79c03a9ed907a9f1d31fc510f

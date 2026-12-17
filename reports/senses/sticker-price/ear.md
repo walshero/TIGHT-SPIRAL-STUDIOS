@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — sticker-price.html
 
-build sticker-price.html · md5 0d272512aa6b204153af63385d2776f6 · crawled 2026-12-14T19:20:57+0000 · viewport 400x840
+build sticker-price.html · md5 0d272512aa6b204153af63385d2776f6 · crawled 2026-12-17T23:04:01+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -19,7 +19,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -70,7 +70,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -122,7 +122,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -175,7 +175,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -226,7 +226,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -277,7 +277,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -328,7 +328,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -379,7 +379,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -429,7 +429,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -481,7 +481,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -533,7 +533,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -584,7 +584,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -634,7 +634,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -684,7 +684,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -734,7 +734,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -784,7 +784,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -834,7 +834,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -885,7 +885,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -935,7 +935,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.
@@ -975,7 +975,7 @@ Tab stops: The studio -> The cabinet -> ONE The Loan -> TWO The Sticker -> THREE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 17, 2026
 - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
 - heading "Every number is a headline. Read the fine print." [level=1]:
   - text: Every number is a headline.

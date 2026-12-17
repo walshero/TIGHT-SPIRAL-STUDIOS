@@ -1,17 +1,17 @@
 {
  "build": "update-the-model.html",
- "md5": "b2517a9ab2e09a28b96e2796a116eb59",
- "sha256": "c99f8095265b38a79b20c01ec897b2a04b59a01cf08cf4bfc8f98ca66127e315",
+ "md5": "a97d76a39f341f8e9a29a6f3aec898a0",
+ "sha256": "1f09f5957459c7c2a17c529e1d0b58f7206589424169971de5394a8fbca7b610",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T19:26:28+0000",
+ "crawled": "2026-12-17T23:08:35+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
    "n": 0,
-   "sig": "7ba230c37bd8",
+   "sig": "0578e1b67f39",
    "reached_by": "cold load",
    "png": "states/00.png",
    "aria": "states/00.aria.txt",
@@ -64,12 +64,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO The 10% Brain",
@@ -82,12 +82,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE The Full Moon",
@@ -100,12 +100,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 797,
+     "y": 1013,
      "w": 356,
      "h": 59,
      "hw": 356,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Prior confidence, percent",
@@ -118,7 +118,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1297,
+     "y": 1512,
      "w": 285,
      "h": 44,
      "hw": 285,
@@ -136,7 +136,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1454,
+     "y": 1669,
      "w": 315,
      "h": 66,
      "hw": 315,
@@ -154,7 +154,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1528,
+     "y": 1743,
      "w": 315,
      "h": 45,
      "hw": 315,
@@ -172,7 +172,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1581,
+     "y": 1796,
      "w": 315,
      "h": 66,
      "hw": 315,
@@ -190,7 +190,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1655,
+     "y": 1870,
      "w": 315,
      "h": 45,
      "hw": 315,
@@ -208,7 +208,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 178,
-     "y": 1823,
+     "y": 2038,
      "w": 200,
      "h": 44,
      "hw": 200,
@@ -226,7 +226,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 1979,
+     "y": 2194,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -244,7 +244,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1979,
+     "y": 2194,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -252,7 +252,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF ONE \u00b7 THE DROP TEST\n\nThe Drop Test\n\nAristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are \u2014 then name what would actually settle it.\n\nTHE CLAIM\n\nDrop a bowling ball and a feather together, and the ball hits the ground first.\n\nBecause it is heavier. Right?\n\nRight now, how likely is the claim TRUE?\n\n60%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would actually change your mind?\n\nA drop test with the air removed \u2014 so weight is the only thing left to matter.\nA famous scientist saying the opposite.\nNothing \u2014 I've watched heavy things land first my whole life.\nI'm honestly not sure what would.\nMeet the evidence\nNext: the 10% brain \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF ONE \u00b7 THE DROP TEST\n\nThe Drop Test\n\nAristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are \u2014 then name what would actually settle it.\n\nTHE CLAIM\n\nDrop a bowling ball and a feather together, and the ball hits the ground first.\n\nBecause it is heavier. Right?\n\nRight now, how likely is the claim TRUE?\n\n60%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would actually change your mind?\n\nA drop test with the air removed \u2014 so weight is the only thing left to matter.\nA famous scientist saying the opposite.\nNothing \u2014 I've watched heavy things land first my whole life.\nI'm honestly not sure what would.\nMeet the evidence\nNext: the 10% brain \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Drop Test"
@@ -260,7 +260,7 @@
   },
   {
    "n": 1,
-   "sig": "a34759858a97",
+   "sig": "29aff48e4fc3",
    "reached_by": "step 1: TWO The 10% Brain",
    "png": "states/01.png",
    "aria": "states/01.aria.txt",
@@ -313,12 +313,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO The 10% Brain",
@@ -331,12 +331,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE The Full Moon",
@@ -349,12 +349,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 797,
+     "y": 1013,
      "w": 356,
      "h": 59,
      "hw": 356,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Prior confidence, percent",
@@ -367,7 +367,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1297,
+     "y": 1512,
      "w": 285,
      "h": 44,
      "hw": 285,
@@ -385,7 +385,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1454,
+     "y": 1669,
      "w": 315,
      "h": 87,
      "hw": 315,
@@ -403,7 +403,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1549,
+     "y": 1764,
      "w": 315,
      "h": 45,
      "hw": 315,
@@ -421,7 +421,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1602,
+     "y": 1817,
      "w": 315,
      "h": 66,
      "hw": 315,
@@ -439,7 +439,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1676,
+     "y": 1891,
      "w": 315,
      "h": 45,
      "hw": 315,
@@ -457,7 +457,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1844,
+     "y": 2059,
      "w": 172,
      "h": 60,
      "hw": 172,
@@ -475,7 +475,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 206,
-     "y": 1844,
+     "y": 2059,
      "w": 172,
      "h": 60,
      "hw": 172,
@@ -493,7 +493,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2016,
+     "y": 2231,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -511,7 +511,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2016,
+     "y": 2231,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -519,7 +519,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF TWO \u00b7 THE 10% BRAIN\n\nThe 10% Brain\n\nIt's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true \u2014 we all know we could focus better. But feeling true and being true are different tests.\n\nTHE CLAIM\n\nWe only use 10% of our brains. The other 90% sits idle.\n\nImagine what you'd do with the rest.\n\nRight now, how likely is the claim TRUE?\n\n50%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nBrain scans of ordinary people doing ordinary things \u2014 to see if 90% really goes dark.\nA convincing TED talk.\nNothing \u2014 it matches how unfocused I feel.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the drop test\nNext: the full moon \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF TWO \u00b7 THE 10% BRAIN\n\nThe 10% Brain\n\nIt's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true \u2014 we all know we could focus better. But feeling true and being true are different tests.\n\nTHE CLAIM\n\nWe only use 10% of our brains. The other 90% sits idle.\n\nImagine what you'd do with the rest.\n\nRight now, how likely is the claim TRUE?\n\n50%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nBrain scans of ordinary people doing ordinary things \u2014 to see if 90% really goes dark.\nA convincing TED talk.\nNothing \u2014 it matches how unfocused I feel.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the drop test\nNext: the full moon \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The 10% Brain"
@@ -527,7 +527,7 @@
   },
   {
    "n": 2,
-   "sig": "44640d49eb86",
+   "sig": "7d6b6cb1345c",
    "reached_by": "step 2: THREE The Full Moon",
    "png": "states/02.png",
    "aria": "states/02.aria.txt",
@@ -580,12 +580,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO The 10% Brain",
@@ -598,12 +598,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE The Full Moon",
@@ -616,12 +616,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 797,
+     "y": 1013,
      "w": 356,
      "h": 59,
      "hw": 356,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Prior confidence, percent",
@@ -634,7 +634,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1346,
+     "y": 1562,
      "w": 285,
      "h": 44,
      "hw": 285,
@@ -652,7 +652,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1503,
+     "y": 1719,
      "w": 315,
      "h": 66,
      "hw": 315,
@@ -670,7 +670,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1577,
+     "y": 1793,
      "w": 315,
      "h": 45,
      "hw": 315,
@@ -688,7 +688,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1630,
+     "y": 1846,
      "w": 315,
      "h": 66,
      "hw": 315,
@@ -706,7 +706,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1704,
+     "y": 1920,
      "w": 315,
      "h": 45,
      "hw": 315,
@@ -724,7 +724,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1872,
+     "y": 2088,
      "w": 168,
      "h": 60,
      "hw": 168,
@@ -742,7 +742,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 202,
-     "y": 1872,
+     "y": 2088,
      "w": 176,
      "h": 60,
      "hw": 176,
@@ -760,7 +760,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2044,
+     "y": 2260,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -778,7 +778,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2044,
+     "y": 2260,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -786,7 +786,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the 10% brain\nSee how you updated \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the 10% brain\nSee how you updated \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Full Moon"
@@ -847,7 +847,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -386,
+     "y": -387,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -865,7 +865,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": -386,
+     "y": -387,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -1071,7 +1071,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the 10% brain\nSee how you updated \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the 10% brain\nSee how you updated \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Full Moon"
@@ -1132,7 +1132,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -386,
+     "y": -387,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -1150,7 +1150,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": -386,
+     "y": -387,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -1356,7 +1356,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the 10% brain\nSee how you updated \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the 10% brain\nSee how you updated \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Full Moon"
@@ -1417,7 +1417,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -386,
+     "y": -387,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -1435,7 +1435,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": -386,
+     "y": -387,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -1641,7 +1641,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the 10% brain\nSee how you updated \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the 10% brain\nSee how you updated \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Full Moon"
@@ -1702,7 +1702,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -386,
+     "y": -387,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -1720,7 +1720,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": -386,
+     "y": -387,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -1926,7 +1926,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the 10% brain\nSee how you updated \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the 10% brain\nSee how you updated \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Full Moon"
@@ -1987,7 +1987,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -1111,
+     "y": -1112,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -2005,7 +2005,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": -1111,
+     "y": -1112,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -2167,7 +2167,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1259,
+     "y": 1258,
      "w": 168,
      "h": 60,
      "hw": 168,
@@ -2185,7 +2185,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 202,
-     "y": 1259,
+     "y": 1258,
      "w": 176,
      "h": 60,
      "hw": 176,
@@ -2203,7 +2203,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 1431,
+     "y": 1430,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -2221,7 +2221,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1431,
+     "y": 1430,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -2229,7 +2229,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\nTHE EVIDENCE\n\nResearchers have done exactly that count, many times. A review pooling dozens of studies found no reliable link between the lunar phase and ER visits, crime, psychiatric admissions, or births. The quiet full-moon nights happen just as often \u2014 they just don't get remembered.\n\nThe belief survives on confirmation bias: a wild night under a full moon gets filed as proof; an identical night under a half moon gets forgotten. Counting beats remembering.\n\nRotton & Kelly, \"Much ado about the full moon,\" Psychological Bulletin 97 (1985), and later reviews.\n\nYOUR CONFIDENCE \u2014 PRIOR TO NOW\n\nHow likely you now say it's true\nWhere you started\n\nNow \u2014 update. How likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nTHE READING\n\nYou held at 55%. Sometimes that's right \u2014 but here the evidence was a clean count, and a clean count has earned a move. You didn't name a test that could settle it in advance \u2014 worth doing next time; it's the part that makes this science and not opinion.\n\nTHE MOVE THAT MATTERED\n\nExperience is real, and it still isn't data. Many honest people, each remembering the dramatic nights, can bui",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\nTHE EVIDENCE\n\nResearchers have done exactly that count, many times. A review pooling dozens of studies found no reliable link between the lunar phase and ER visits, crime, psychiatric admissions, or births. The quiet full-moon nights happen just as often \u2014 they just don't get remembered.\n\nThe belief survives on confirmation bias: a wild night under a full moon gets filed as proof; an identical night under a half moon gets forgotten. Counting beats remembering.\n\nRotton & Kelly, \"Much ado about the full moon,\" Psychological Bulletin 97 (1985), and later reviews.\n\nYOUR CONFIDENCE \u2014 PRIOR TO NOW\n\nHow likely you now say it's true\nWhere you started\n\nNow \u2014 update. How likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nTHE READING\n\nYou held at 55%. Sometimes that's right \u2014 but here the evidence was a clean count, and a clean count has earned a move. You didn't name a test that could settle it in advance \u2014 worth doing next time; it's the part that makes this science and not opinion.\n\nTHE MOVE THAT MATTERED\n\nExperience is real, and it still isn't data. Many honest people, each remembering the dramatic nights, can bui",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Full Moon"
@@ -2326,7 +2326,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -281,
+     "y": -280,
      "w": 356,
      "h": 59,
      "hw": 356,
@@ -2514,7 +2514,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF TWO \u00b7 THE 10% BRAIN\n\nThe 10% Brain\n\nIt's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true \u2014 we all know we could focus better. But feeling true and being true are different tests.\n\nTHE CLAIM\n\nWe only use 10% of our brains. The other 90% sits idle.\n\nImagine what you'd do with the rest.\n\nRight now, how likely is the claim TRUE?\n\n50%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nBrain scans of ordinary people doing ordinary things \u2014 to see if 90% really goes dark.\nA convincing TED talk.\nNothing \u2014 it matches how unfocused I feel.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the drop test\nNext: the full moon \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF TWO \u00b7 THE 10% BRAIN\n\nThe 10% Brain\n\nIt's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true \u2014 we all know we could focus better. But feeling true and being true are different tests.\n\nTHE CLAIM\n\nWe only use 10% of our brains. The other 90% sits idle.\n\nImagine what you'd do with the rest.\n\nRight now, how likely is the claim TRUE?\n\n50%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nBrain scans of ordinary people doing ordinary things \u2014 to see if 90% really goes dark.\nA convincing TED talk.\nNothing \u2014 it matches how unfocused I feel.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the drop test\nNext: the full moon \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The 10% Brain"
@@ -2611,7 +2611,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -281,
+     "y": -280,
      "w": 356,
      "h": 59,
      "hw": 356,
@@ -2799,7 +2799,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF TWO \u00b7 THE 10% BRAIN\n\nThe 10% Brain\n\nIt's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true \u2014 we all know we could focus better. But feeling true and being true are different tests.\n\nTHE CLAIM\n\nWe only use 10% of our brains. The other 90% sits idle.\n\nImagine what you'd do with the rest.\n\nRight now, how likely is the claim TRUE?\n\n50%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nBrain scans of ordinary people doing ordinary things \u2014 to see if 90% really goes dark.\nA convincing TED talk.\nNothing \u2014 it matches how unfocused I feel.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the drop test\nNext: the full moon \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF TWO \u00b7 THE 10% BRAIN\n\nThe 10% Brain\n\nIt's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true \u2014 we all know we could focus better. But feeling true and being true are different tests.\n\nTHE CLAIM\n\nWe only use 10% of our brains. The other 90% sits idle.\n\nImagine what you'd do with the rest.\n\nRight now, how likely is the claim TRUE?\n\n50%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nBrain scans of ordinary people doing ordinary things \u2014 to see if 90% really goes dark.\nA convincing TED talk.\nNothing \u2014 it matches how unfocused I feel.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the drop test\nNext: the full moon \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The 10% Brain"
@@ -2896,7 +2896,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -281,
+     "y": -280,
      "w": 356,
      "h": 59,
      "hw": 356,
@@ -3084,7 +3084,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF TWO \u00b7 THE 10% BRAIN\n\nThe 10% Brain\n\nIt's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true \u2014 we all know we could focus better. But feeling true and being true are different tests.\n\nTHE CLAIM\n\nWe only use 10% of our brains. The other 90% sits idle.\n\nImagine what you'd do with the rest.\n\nRight now, how likely is the claim TRUE?\n\n50%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nBrain scans of ordinary people doing ordinary things \u2014 to see if 90% really goes dark.\nA convincing TED talk.\nNothing \u2014 it matches how unfocused I feel.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the drop test\nNext: the full moon \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF TWO \u00b7 THE 10% BRAIN\n\nThe 10% Brain\n\nIt's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true \u2014 we all know we could focus better. But feeling true and being true are different tests.\n\nTHE CLAIM\n\nWe only use 10% of our brains. The other 90% sits idle.\n\nImagine what you'd do with the rest.\n\nRight now, how likely is the claim TRUE?\n\n50%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nBrain scans of ordinary people doing ordinary things \u2014 to see if 90% really goes dark.\nA convincing TED talk.\nNothing \u2014 it matches how unfocused I feel.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the drop test\nNext: the full moon \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The 10% Brain"
@@ -3181,7 +3181,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -270,
+     "y": -269,
      "w": 356,
      "h": 59,
      "hw": 356,
@@ -3351,7 +3351,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF ONE \u00b7 THE DROP TEST\n\nThe Drop Test\n\nAristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are \u2014 then name what would actually settle it.\n\nTHE CLAIM\n\nDrop a bowling ball and a feather together, and the ball hits the ground first.\n\nBecause it is heavier. Right?\n\nRight now, how likely is the claim TRUE?\n\n60%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would actually change your mind?\n\nA drop test with the air removed \u2014 so weight is the only thing left to matter.\nA famous scientist saying the opposite.\nNothing \u2014 I've watched heavy things land first my whole life.\nI'm honestly not sure what would.\nMeet the evidence\nNext: the 10% brain \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF ONE \u00b7 THE DROP TEST\n\nThe Drop Test\n\nAristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are \u2014 then name what would actually settle it.\n\nTHE CLAIM\n\nDrop a bowling ball and a feather together, and the ball hits the ground first.\n\nBecause it is heavier. Right?\n\nRight now, how likely is the claim TRUE?\n\n60%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would actually change your mind?\n\nA drop test with the air removed \u2014 so weight is the only thing left to matter.\nA famous scientist saying the opposite.\nNothing \u2014 I've watched heavy things land first my whole life.\nI'm honestly not sure what would.\nMeet the evidence\nNext: the 10% brain \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Drop Test"
@@ -3448,7 +3448,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -270,
+     "y": -269,
      "w": 356,
      "h": 59,
      "hw": 356,
@@ -3618,7 +3618,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF ONE \u00b7 THE DROP TEST\n\nThe Drop Test\n\nAristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are \u2014 then name what would actually settle it.\n\nTHE CLAIM\n\nDrop a bowling ball and a feather together, and the ball hits the ground first.\n\nBecause it is heavier. Right?\n\nRight now, how likely is the claim TRUE?\n\n60%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would actually change your mind?\n\nA drop test with the air removed \u2014 so weight is the only thing left to matter.\nA famous scientist saying the opposite.\nNothing \u2014 I've watched heavy things land first my whole life.\nI'm honestly not sure what would.\nMeet the evidence\nNext: the 10% brain \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF ONE \u00b7 THE DROP TEST\n\nThe Drop Test\n\nAristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are \u2014 then name what would actually settle it.\n\nTHE CLAIM\n\nDrop a bowling ball and a feather together, and the ball hits the ground first.\n\nBecause it is heavier. Right?\n\nRight now, how likely is the claim TRUE?\n\n60%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would actually change your mind?\n\nA drop test with the air removed \u2014 so weight is the only thing left to matter.\nA famous scientist saying the opposite.\nNothing \u2014 I've watched heavy things land first my whole life.\nI'm honestly not sure what would.\nMeet the evidence\nNext: the 10% brain \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Drop Test"
@@ -3715,7 +3715,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -270,
+     "y": -269,
      "w": 356,
      "h": 59,
      "hw": 356,
@@ -3885,7 +3885,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF ONE \u00b7 THE DROP TEST\n\nThe Drop Test\n\nAristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are \u2014 then name what would actually settle it.\n\nTHE CLAIM\n\nDrop a bowling ball and a feather together, and the ball hits the ground first.\n\nBecause it is heavier. Right?\n\nRight now, how likely is the claim TRUE?\n\n60%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would actually change your mind?\n\nA drop test with the air removed \u2014 so weight is the only thing left to matter.\nA famous scientist saying the opposite.\nNothing \u2014 I've watched heavy things land first my whole life.\nI'm honestly not sure what would.\nMeet the evidence\nNext: the 10% brain \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF ONE \u00b7 THE DROP TEST\n\nThe Drop Test\n\nAristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are \u2014 then name what would actually settle it.\n\nTHE CLAIM\n\nDrop a bowling ball and a feather together, and the ball hits the ground first.\n\nBecause it is heavier. Right?\n\nRight now, how likely is the claim TRUE?\n\n60%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would actually change your mind?\n\nA drop test with the air removed \u2014 so weight is the only thing left to matter.\nA famous scientist saying the opposite.\nNothing \u2014 I've watched heavy things land first my whole life.\nI'm honestly not sure what would.\nMeet the evidence\nNext: the 10% brain \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Drop Test"
@@ -3982,7 +3982,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -270,
+     "y": -269,
      "w": 356,
      "h": 59,
      "hw": 356,
@@ -4152,7 +4152,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF ONE \u00b7 THE DROP TEST\n\nThe Drop Test\n\nAristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are \u2014 then name what would actually settle it.\n\nTHE CLAIM\n\nDrop a bowling ball and a feather together, and the ball hits the ground first.\n\nBecause it is heavier. Right?\n\nRight now, how likely is the claim TRUE?\n\n60%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would actually change your mind?\n\nA drop test with the air removed \u2014 so weight is the only thing left to matter.\nA famous scientist saying the opposite.\nNothing \u2014 I've watched heavy things land first my whole life.\nI'm honestly not sure what would.\nMeet the evidence\nNext: the 10% brain \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF ONE \u00b7 THE DROP TEST\n\nThe Drop Test\n\nAristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are \u2014 then name what would actually settle it.\n\nTHE CLAIM\n\nDrop a bowling ball and a feather together, and the ball hits the ground first.\n\nBecause it is heavier. Right?\n\nRight now, how likely is the claim TRUE?\n\n60%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would actually change your mind?\n\nA drop test with the air removed \u2014 so weight is the only thing left to matter.\nA famous scientist saying the opposite.\nNothing \u2014 I've watched heavy things land first my whole life.\nI'm honestly not sure what would.\nMeet the evidence\nNext: the 10% brain \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Drop Test"
@@ -4160,7 +4160,7 @@
   },
   {
    "n": 15,
-   "sig": "b2703d24ef06",
+   "sig": "176d76827a4e",
    "reached_by": "step 17: Next: the 10% brain \u203a",
    "png": "states/15.png",
    "aria": "states/15.aria.txt",
@@ -4213,12 +4213,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO The 10% Brain",
@@ -4231,12 +4231,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE The Full Moon",
@@ -4249,12 +4249,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 797,
+     "y": 1013,
      "w": 356,
      "h": 59,
      "hw": 356,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Prior confidence, percent",
@@ -4267,7 +4267,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1297,
+     "y": 1512,
      "w": 285,
      "h": 44,
      "hw": 285,
@@ -4285,7 +4285,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1454,
+     "y": 1669,
      "w": 315,
      "h": 87,
      "hw": 315,
@@ -4303,7 +4303,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1549,
+     "y": 1764,
      "w": 315,
      "h": 45,
      "hw": 315,
@@ -4321,7 +4321,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1602,
+     "y": 1817,
      "w": 315,
      "h": 66,
      "hw": 315,
@@ -4339,7 +4339,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1676,
+     "y": 1891,
      "w": 315,
      "h": 45,
      "hw": 315,
@@ -4357,7 +4357,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1733,
+     "y": 1948,
      "w": 178,
      "h": 44,
      "hw": 178,
@@ -4375,7 +4375,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1844,
+     "y": 2059,
      "w": 172,
      "h": 60,
      "hw": 172,
@@ -4393,7 +4393,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 206,
-     "y": 1844,
+     "y": 2059,
      "w": 172,
      "h": 60,
      "hw": 172,
@@ -4411,7 +4411,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2016,
+     "y": 2231,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -4429,7 +4429,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2016,
+     "y": 2231,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -4437,7 +4437,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF TWO \u00b7 THE 10% BRAIN\n\nThe 10% Brain\n\nIt's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true \u2014 we all know we could focus better. But feeling true and being true are different tests.\n\nTHE CLAIM\n\nWe only use 10% of our brains. The other 90% sits idle.\n\nImagine what you'd do with the rest.\n\nRight now, how likely is the claim TRUE?\n\n50%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nBrain scans of ordinary people doing ordinary things \u2014 to see if 90% really goes dark.\nA convincing TED talk.\nNothing \u2014 it matches how unfocused I feel.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the drop test\nNext: the full moon \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF TWO \u00b7 THE 10% BRAIN\n\nThe 10% Brain\n\nIt's in movies, ads, and self-help books: unlock the other 90% and you'd be a genius. It feels true \u2014 we all know we could focus better. But feeling true and being true are different tests.\n\nTHE CLAIM\n\nWe only use 10% of our brains. The other 90% sits idle.\n\nImagine what you'd do with the rest.\n\nRight now, how likely is the claim TRUE?\n\n50%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nBrain scans of ordinary people doing ordinary things \u2014 to see if 90% really goes dark.\nA convincing TED talk.\nNothing \u2014 it matches how unfocused I feel.\nNot sure what would.\nMeet the evidence\n\u2039 Back: the drop test\nNext: the full moon \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The 10% Brain"
@@ -4445,7 +4445,7 @@
   },
   {
    "n": 16,
-   "sig": "a52005848385",
+   "sig": "fa040a198f89",
    "reached_by": "step 18: Next: the full moon \u203a",
    "png": "states/16.png",
    "aria": "states/16.aria.txt",
@@ -4498,12 +4498,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO The 10% Brain",
@@ -4516,12 +4516,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE The Full Moon",
@@ -4534,12 +4534,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 797,
+     "y": 1013,
      "w": 356,
      "h": 59,
      "hw": 356,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Prior confidence, percent",
@@ -4552,7 +4552,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1346,
+     "y": 1562,
      "w": 285,
      "h": 44,
      "hw": 285,
@@ -4570,7 +4570,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1503,
+     "y": 1719,
      "w": 315,
      "h": 66,
      "hw": 315,
@@ -4588,7 +4588,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1577,
+     "y": 1793,
      "w": 315,
      "h": 45,
      "hw": 315,
@@ -4606,7 +4606,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1630,
+     "y": 1846,
      "w": 315,
      "h": 66,
      "hw": 315,
@@ -4624,7 +4624,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1704,
+     "y": 1920,
      "w": 315,
      "h": 45,
      "hw": 315,
@@ -4642,7 +4642,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1761,
+     "y": 1977,
      "w": 178,
      "h": 44,
      "hw": 178,
@@ -4660,7 +4660,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 2477,
+     "y": 2693,
      "w": 285,
      "h": 44,
      "hw": 285,
@@ -4678,7 +4678,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 3100,
+     "y": 3315,
      "w": 168,
      "h": 60,
      "hw": 168,
@@ -4696,7 +4696,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 202,
-     "y": 3100,
+     "y": 3315,
      "w": 176,
      "h": 60,
      "hw": 176,
@@ -4714,7 +4714,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 3272,
+     "y": 3487,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -4732,7 +4732,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 3272,
+     "y": 3487,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -4740,7 +4740,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\nTHE EVIDENCE\n\nResearchers have done exactly that count, many times. A review pooling dozens of studies found no reliable link between the lunar phase and ER visits, crime, psychiatric admissions, or births. The quiet full-moon nights happen just as often \u2014 they just don't get remembered.\n\nThe belief survives on confirmation bias: a wild night under a full moon gets filed as proof; an identical night under a half moon gets forgotten. Counting beats remembering.\n\nRotton & Kelly, \"Much ado about the full moon,\" Psychological Bulletin 97 (1985), and later reviews.\n\nYOUR CONFIDENCE \u2014 PRIOR TO NOW\n\nHow likely you now say it's true\nWhere you started\n\nNow \u2014 update. How likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nTHE READING\n\nYou held at 55%. Sometimes that's right \u2014 but here the evidence was a clean count, and a clean count has earned a move. You didn't name a test that could settle it in advance \u2014 worth doing next time; it's the part that makes this science and not opinion.\n\nTHE MOVE THAT MATTERED\n\nExperience is real, and it still isn't data. Many honest people, each remembering the dramatic nights, can bui",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF THREE \u00b7 THE FULL MOON\n\nThe Full Moon\n\nNurses swear by it. Police swear by it. The word lunatic is built on it. When a belief is this widely shared by experienced people, it feels settled \u2014 which is exactly when the scientific move is most useful.\n\nTHE CLAIM\n\nA full moon makes people act strangely \u2014 more ER visits, more crime, more chaos.\n\nEverybody who works nights knows it.\n\nRight now, how likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would change your mind?\n\nCounting ER visits on full-moon nights vs. all other nights, across many months.\nMore stories from nurses who were there.\nNothing \u2014 I've felt the full-moon nights myself.\nNot sure what would.\nMeet the evidence\n\nTHE EVIDENCE\n\nResearchers have done exactly that count, many times. A review pooling dozens of studies found no reliable link between the lunar phase and ER visits, crime, psychiatric admissions, or births. The quiet full-moon nights happen just as often \u2014 they just don't get remembered.\n\nThe belief survives on confirmation bias: a wild night under a full moon gets filed as proof; an identical night under a half moon gets forgotten. Counting beats remembering.\n\nRotton & Kelly, \"Much ado about the full moon,\" Psychological Bulletin 97 (1985), and later reviews.\n\nYOUR CONFIDENCE \u2014 PRIOR TO NOW\n\nHow likely you now say it's true\nWhere you started\n\nNow \u2014 update. How likely is the claim TRUE?\n\n55%\ncertainly false\ncertainly true\n\nTHE READING\n\nYou held at 55%. Sometimes that's right \u2014 but here the evidence was a clean count, and a clean count has earned a move. You didn't name a test that could settle it in advance \u2014 worth doing next time; it's the part that makes this science and not opinion.\n\nTHE MOVE THAT MATTERED\n\nExperience is real, and it still isn't data. Many honest people, each remembering the dramatic nights, can bui",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Full Moon"
@@ -4748,7 +4748,7 @@
   },
   {
    "n": 17,
-   "sig": "69a031685f44",
+   "sig": "7095b6d20511",
    "reached_by": "step 19: See how you updated \u203a",
    "png": "states/17.png",
    "aria": "states/17.aria.txt",
@@ -4801,12 +4801,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO The 10% Brain",
@@ -4819,12 +4819,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE The Full Moon",
@@ -4837,12 +4837,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 797,
+     "y": 1013,
      "w": 356,
      "h": 59,
      "hw": 356,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "\u2039 Back to the iSLO Suite",
@@ -4855,7 +4855,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 2208,
+     "y": 2423,
      "w": 159,
      "h": 16,
      "hw": 159,
@@ -4873,7 +4873,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 201,
-     "y": 2208,
+     "y": 2423,
      "w": 142,
      "h": 16,
      "hw": 142,
@@ -4891,7 +4891,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2375,
+     "y": 2591,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -4909,7 +4909,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2375,
+     "y": 2591,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -4917,7 +4917,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nYOUR UPDATING PROFILE\n\nBeing right first was never the point.\n\nHere is what you did with each belief \u2014 where you started, whether you named a real test, and how far the evidence moved you. There is no winning score. Moving honestly is the whole skill.\n\nTHE DROP TEST\nnot played \u2014 go back and meet the evidence\nTHE 10% BRAIN\nnot played \u2014 go back and meet the evidence\nTHE FULL MOON\n55% \u2192 55% \u00b7 held at 55% \u00b7 no test named\nTHE LOOP THAT IS SCIENCE\nHypothesis \u2014 state the belief so it could be proven wrong. \"Heavier falls faster\" is science; \"some things are meant to fall\" is not \u2014 nothing could test it.\nEvidence \u2014 go to the world and weigh what it actually shows. A story, a feeling, or a crowd agreeing are not the same as a count in a vacuum.\nRevision \u2014 move your confidence by however much the evidence earns. Not all the way for a rumor; a long way for a clean test. Then run the loop again.\n\nWhere the evidence comes from. The drop test: NASA's Apollo 15 hammer\u2013feather demonstration (1971) and Galileo's Two New Sciences (1638). The 10% brain: the neuroimaging and lesion literature, plus the brain's well-measured ~20% share of resting energy \u2014 no primary source for the \"10%\" figure has ever been found. The full moon: Rotton & Kelly, \"Much ado about the full moon,\" Psychological Bulletin 97 (1985), and later reviews finding no lunar effect. Source: those works. Last-verified 2026-07-19.\n\nOutcome. Built for MassBay iSLO 4 (Knowledge About the Natural World): use scientific knowledge and methodology to test, validate, and update knowledge about the natural world. Measured on the AAC&U Scientific Reasoning / Inquiry & Analysis dimensions \u2014 Hypothesis, Evidence, Revision. No locally-normed MassBay rubric exists yet; these criteria are suite-proposed.\n\n\u2039 Back to the iSLO Suite \u00a0\u00b7\u00a0 The studio front door \u00a0\u00b7\u00a0 CC BY-NC-ND 4.0\n\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nYOUR UPDATING PROFILE\n\nBeing right first was never the point.\n\nHere is what you did with each belief \u2014 where you started, whether you named a real test, and how far the evidence moved you. There is no winning score. Moving honestly is the whole skill.\n\nTHE DROP TEST\nnot played \u2014 go back and meet the evidence\nTHE 10% BRAIN\nnot played \u2014 go back and meet the evidence\nTHE FULL MOON\n55% \u2192 55% \u00b7 held at 55% \u00b7 no test named\nTHE LOOP THAT IS SCIENCE\nHypothesis \u2014 state the belief so it could be proven wrong. \"Heavier falls faster\" is science; \"some things are meant to fall\" is not \u2014 nothing could test it.\nEvidence \u2014 go to the world and weigh what it actually shows. A story, a feeling, or a crowd agreeing are not the same as a count in a vacuum.\nRevision \u2014 move your confidence by however much the evidence earns. Not all the way for a rumor; a long way for a clean test. Then run the loop again.\n\nWhere the evidence comes from. The drop test: NASA's Apollo 15 hammer\u2013feather demonstration (1971) and Galileo's Two New Sciences (1638). The 10% brain: the neuroimaging and lesion literature, plus the brain's well-measured ~20% share of resting energy \u2014 no primary source for the \"10%\" figure has ever been found. The full moon: Rotton & Kelly, \"Much ado about the full moon,\" Psychological Bulletin 97 (1985), and later reviews finding no lunar effect. Source: those works. Last-verified 2026-07-19.\n\nOutcome. Built for MassBay iSLO 4 (Knowledge About the Natural World): use scientific knowledge and methodology to test, validate, and update knowledge about the natural world. Measured on the AAC&U Scientific Reasoning / Inquiry & Analysis dimensions \u2014 Hypothesis, Evidence, Revision. No locally-normed MassBay rubric exists yet; these criteria are suite-proposed.\n\n\u2039 Back to the iSLO Suite \u00a0\u00b7\u00a0 The studio front door \u00a0\u00b7\u00a0 CC BY-NC-ND 4.0\n\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "Being right first was never the point.",
@@ -4926,7 +4926,7 @@
   },
   {
    "n": 18,
-   "sig": "99e5bd7e2397",
+   "sig": "f15401cf1435",
    "reached_by": "step 24: \u2039 Back: the drop test",
    "png": "states/18.png",
    "aria": "states/18.aria.txt",
@@ -4979,12 +4979,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO The 10% Brain",
@@ -4997,12 +4997,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 730,
+     "y": 945,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE The Full Moon",
@@ -5015,12 +5015,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 797,
+     "y": 1013,
      "w": 356,
      "h": 59,
      "hw": 356,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Prior confidence, percent",
@@ -5033,7 +5033,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1297,
+     "y": 1512,
      "w": 285,
      "h": 44,
      "hw": 285,
@@ -5051,7 +5051,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1454,
+     "y": 1669,
      "w": 315,
      "h": 66,
      "hw": 315,
@@ -5069,7 +5069,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1528,
+     "y": 1743,
      "w": 315,
      "h": 45,
      "hw": 315,
@@ -5087,7 +5087,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1581,
+     "y": 1796,
      "w": 315,
      "h": 66,
      "hw": 315,
@@ -5105,7 +5105,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1655,
+     "y": 1870,
      "w": 315,
      "h": 45,
      "hw": 315,
@@ -5123,7 +5123,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1712,
+     "y": 1927,
      "w": 178,
      "h": 44,
      "hw": 178,
@@ -5141,7 +5141,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 178,
-     "y": 1823,
+     "y": 2038,
      "w": 200,
      "h": 44,
      "hw": 200,
@@ -5159,7 +5159,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 1979,
+     "y": 2194,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -5177,7 +5177,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1979,
+     "y": 2194,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -5185,7 +5185,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF ONE \u00b7 THE DROP TEST\n\nThe Drop Test\n\nAristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are \u2014 then name what would actually settle it.\n\nTHE CLAIM\n\nDrop a bowling ball and a feather together, and the ball hits the ground first.\n\nBecause it is heavier. Right?\n\nRight now, how likely is the claim TRUE?\n\n60%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would actually change your mind?\n\nA drop test with the air removed \u2014 so weight is the only thing left to matter.\nA famous scientist saying the opposite.\nNothing \u2014 I've watched heavy things land first my whole life.\nI'm honestly not sure what would.\nMeet the evidence\nNext: the 10% brain \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 4 \u2014 KNOWLEDGE ABOUT THE NATURAL WORLD\n\nHow sure are you \u2014 and what would change your mind?\n\nScience is not a pile of facts to memorize. It is a loop: hold a belief, name in advance what would prove it wrong, meet the evidence, and update \u2014 by however much the evidence earns.\n\nThree beliefs about the natural world below. Plenty of smart people held each one. Being right first is not the skill. Updating honestly is.\n\nSTATE A PRIOR \u00b7 NAME THE TEST \u00b7 MEET THE EVIDENCE \u00b7 UPDATE\n\nONE\nThe Drop Test\nTWO\nThe 10% Brain\nTHREE\nThe Full Moon\n\nBELIEF ONE \u00b7 THE DROP TEST\n\nThe Drop Test\n\nAristotle taught it for two thousand years, and your own eyes seem to confirm it every time you drop a coin and a tissue. Say how sure you are \u2014 then name what would actually settle it.\n\nTHE CLAIM\n\nDrop a bowling ball and a feather together, and the ball hits the ground first.\n\nBecause it is heavier. Right?\n\nRight now, how likely is the claim TRUE?\n\n60%\ncertainly false\ncertainly true\n\nBefore any evidence \u2014 what would actually change your mind?\n\nA drop test with the air removed \u2014 so weight is the only thing left to matter.\nA famous scientist saying the opposite.\nNothing \u2014 I've watched heavy things land first my whole life.\nI'm honestly not sure what would.\nMeet the evidence\nNext: the 10% brain \u203a\nBack\nHome",
    "headings": [
     "How sure are you \u2014 and what would change your mind?",
     "The Drop Test"
@@ -5199,11 +5199,11 @@
    "from": 0,
    "to": 0,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 1471,
+   "needs_scroll": true,
+   "t_click": 1775,
    "box": [
     22,
-    730,
+    390,
     174,
     59
    ],
@@ -5220,11 +5220,11 @@
    "from": 0,
    "to": 1,
    "new_state": true,
-   "needs_scroll": false,
-   "t_click": 2031,
+   "needs_scroll": true,
+   "t_click": 2693,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -5241,11 +5241,11 @@
    "from": 1,
    "to": 2,
    "new_state": true,
-   "needs_scroll": false,
-   "t_click": 2707,
+   "needs_scroll": true,
+   "t_click": 3674,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -5263,7 +5263,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 3715,
+   "t_click": 4658,
    "box": [
     45,
     387,
@@ -5284,7 +5284,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4370,
+   "t_click": 5266,
    "box": [
     45,
     482,
@@ -5305,7 +5305,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5018,
+   "t_click": 5881,
    "box": [
     45,
     535,
@@ -5326,7 +5326,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5651,
+   "t_click": 6498,
    "box": [
     45,
     588,
@@ -5347,7 +5347,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6284,
+   "t_click": 7114,
    "box": [
     45,
     645,
@@ -5368,7 +5368,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 7301,
+   "t_click": 8092,
    "box": [
     22,
     600,
@@ -5389,7 +5389,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 8216,
+   "t_click": 8998,
    "box": [
     45,
     376,
@@ -5410,7 +5410,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 8850,
+   "t_click": 9614,
    "box": [
     45,
     471,
@@ -5431,7 +5431,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 9483,
+   "t_click": 10232,
    "box": [
     45,
     524,
@@ -5452,7 +5452,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10117,
+   "t_click": 10848,
    "box": [
     22,
     766,
@@ -5473,7 +5473,7 @@
    "to": 11,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 11030,
+   "t_click": 11753,
    "box": [
     45,
     387,
@@ -5494,7 +5494,7 @@
    "to": 12,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 11684,
+   "t_click": 12364,
    "box": [
     45,
     461,
@@ -5515,7 +5515,7 @@
    "to": 13,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 12316,
+   "t_click": 12981,
    "box": [
     45,
     514,
@@ -5536,7 +5536,7 @@
    "to": 14,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 12950,
+   "t_click": 13598,
    "box": [
     45,
     588,
@@ -5557,7 +5557,7 @@
    "to": 15,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 13583,
+   "t_click": 14214,
    "box": [
     178,
     756,
@@ -5578,7 +5578,7 @@
    "to": 16,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 14578,
+   "t_click": 15189,
    "box": [
     206,
     600,
@@ -5599,7 +5599,7 @@
    "to": 17,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 15577,
+   "t_click": 16156,
    "box": [
     202,
     600,
@@ -5619,11 +5619,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 16225,
+   "needs_scroll": true,
+   "t_click": 17123,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -5640,11 +5640,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 16783,
+   "needs_scroll": true,
+   "t_click": 18027,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -5662,7 +5662,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 17697,
+   "t_click": 18932,
    "box": [
     45,
     398,
@@ -5683,7 +5683,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 18609,
+   "t_click": 19836,
    "box": [
     22,
     600,
@@ -5704,7 +5704,7 @@
    "to": 18,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 19523,
+   "t_click": 20740,
    "box": [
     22,
     600,
@@ -5725,7 +5725,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 20530,
+   "t_click": 21708,
    "box": [
     178,
     616,
@@ -5746,7 +5746,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 21439,
+   "t_click": 22612,
    "box": [
     206,
     600,
@@ -5767,7 +5767,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 22352,
+   "t_click": 23524,
    "box": [
     202,
     600,
@@ -5787,11 +5787,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 22908,
+   "needs_scroll": true,
+   "t_click": 24429,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -5808,11 +5808,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 23466,
+   "needs_scroll": true,
+   "t_click": 25334,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -5830,7 +5830,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 24389,
+   "t_click": 26239,
    "box": [
     22,
     600,
@@ -5851,7 +5851,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 25301,
+   "t_click": 27144,
    "box": [
     22,
     600,
@@ -5872,7 +5872,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 26213,
+   "t_click": 28048,
    "box": [
     178,
     616,
@@ -5893,7 +5893,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 27125,
+   "t_click": 28952,
    "box": [
     206,
     600,
@@ -5914,7 +5914,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 28037,
+   "t_click": 29858,
    "box": [
     202,
     600,
@@ -5934,11 +5934,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 28593,
+   "needs_scroll": true,
+   "t_click": 30764,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -5955,11 +5955,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 29156,
+   "needs_scroll": true,
+   "t_click": 31669,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -5977,7 +5977,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 30071,
+   "t_click": 32575,
    "box": [
     22,
     600,
@@ -5998,7 +5998,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 30987,
+   "t_click": 33479,
    "box": [
     22,
     600,
@@ -6019,7 +6019,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 31901,
+   "t_click": 34383,
    "box": [
     178,
     616,
@@ -6040,7 +6040,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 32815,
+   "t_click": 35287,
    "box": [
     206,
     600,
@@ -6061,7 +6061,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 33728,
+   "t_click": 36193,
    "box": [
     202,
     600,
@@ -6081,11 +6081,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 34284,
+   "needs_scroll": true,
+   "t_click": 37097,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -6102,11 +6102,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 34840,
+   "needs_scroll": true,
+   "t_click": 38000,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -6124,7 +6124,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 35754,
+   "t_click": 38905,
    "box": [
     22,
     600,
@@ -6145,7 +6145,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 36666,
+   "t_click": 39809,
    "box": [
     22,
     600,
@@ -6166,7 +6166,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 37577,
+   "t_click": 40714,
    "box": [
     178,
     616,
@@ -6187,7 +6187,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 38489,
+   "t_click": 41617,
    "box": [
     206,
     600,
@@ -6208,7 +6208,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 39401,
+   "t_click": 42522,
    "box": [
     202,
     600,
@@ -6228,11 +6228,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 39958,
+   "needs_scroll": true,
+   "t_click": 43426,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -6249,11 +6249,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 40514,
+   "needs_scroll": true,
+   "t_click": 44331,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -6271,7 +6271,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 41428,
+   "t_click": 45236,
    "box": [
     22,
     600,
@@ -6292,7 +6292,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 42340,
+   "t_click": 46140,
    "box": [
     22,
     600,
@@ -6313,7 +6313,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 43252,
+   "t_click": 47045,
    "box": [
     178,
     616,
@@ -6334,7 +6334,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 44164,
+   "t_click": 47947,
    "box": [
     206,
     600,
@@ -6355,7 +6355,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 45077,
+   "t_click": 48852,
    "box": [
     202,
     600,
@@ -6375,11 +6375,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 45633,
+   "needs_scroll": true,
+   "t_click": 49755,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -6396,11 +6396,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 46189,
+   "needs_scroll": true,
+   "t_click": 50660,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -6418,7 +6418,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 47102,
+   "t_click": 51565,
    "box": [
     22,
     600,
@@ -6439,7 +6439,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 48014,
+   "t_click": 52470,
    "box": [
     22,
     600,
@@ -6460,7 +6460,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 48926,
+   "t_click": 53374,
    "box": [
     178,
     616,
@@ -6481,7 +6481,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 49840,
+   "t_click": 54278,
    "box": [
     206,
     600,
@@ -6502,7 +6502,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 50752,
+   "t_click": 55184,
    "box": [
     202,
     600,
@@ -6522,11 +6522,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 51308,
+   "needs_scroll": true,
+   "t_click": 56089,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -6543,11 +6543,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 51864,
+   "needs_scroll": true,
+   "t_click": 56993,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -6565,7 +6565,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 52777,
+   "t_click": 57903,
    "box": [
     22,
     600,
@@ -6586,7 +6586,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 53690,
+   "t_click": 58810,
    "box": [
     22,
     600,
@@ -6607,7 +6607,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 54603,
+   "t_click": 59713,
    "box": [
     178,
     616,
@@ -6628,7 +6628,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 55515,
+   "t_click": 60617,
    "box": [
     206,
     600,
@@ -6649,7 +6649,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 56428,
+   "t_click": 61522,
    "box": [
     202,
     600,
@@ -6669,11 +6669,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 56985,
+   "needs_scroll": true,
+   "t_click": 62425,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -6690,11 +6690,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 57542,
+   "needs_scroll": true,
+   "t_click": 63329,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -6712,7 +6712,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 58456,
+   "t_click": 64234,
    "box": [
     22,
     600,
@@ -6733,7 +6733,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 59369,
+   "t_click": 65138,
    "box": [
     22,
     600,
@@ -6754,7 +6754,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 60280,
+   "t_click": 66042,
    "box": [
     178,
     616,
@@ -6775,7 +6775,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 61192,
+   "t_click": 66946,
    "box": [
     206,
     600,
@@ -6796,7 +6796,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 62106,
+   "t_click": 67850,
    "box": [
     202,
     600,
@@ -6816,11 +6816,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 62661,
+   "needs_scroll": true,
+   "t_click": 68754,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -6837,11 +6837,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 63217,
+   "needs_scroll": true,
+   "t_click": 69661,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -6859,7 +6859,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 64130,
+   "t_click": 70565,
    "box": [
     22,
     600,
@@ -6880,7 +6880,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 65042,
+   "t_click": 71469,
    "box": [
     22,
     600,
@@ -6901,7 +6901,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 65954,
+   "t_click": 72372,
    "box": [
     178,
     616,
@@ -6922,7 +6922,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 66866,
+   "t_click": 73276,
    "box": [
     206,
     600,
@@ -6943,7 +6943,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 67779,
+   "t_click": 74182,
    "box": [
     202,
     600,
@@ -6963,11 +6963,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 68335,
+   "needs_scroll": true,
+   "t_click": 75086,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -6984,11 +6984,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 68892,
+   "needs_scroll": true,
+   "t_click": 75991,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -7006,7 +7006,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 69805,
+   "t_click": 76895,
    "box": [
     22,
     600,
@@ -7027,7 +7027,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 70717,
+   "t_click": 77800,
    "box": [
     22,
     600,
@@ -7048,7 +7048,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 71628,
+   "t_click": 78704,
    "box": [
     178,
     616,
@@ -7069,7 +7069,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 72540,
+   "t_click": 79608,
    "box": [
     206,
     600,
@@ -7090,7 +7090,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 73453,
+   "t_click": 80513,
    "box": [
     202,
     600,
@@ -7110,11 +7110,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 74009,
+   "needs_scroll": true,
+   "t_click": 81418,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -7131,11 +7131,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 74566,
+   "needs_scroll": true,
+   "t_click": 82323,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -7153,7 +7153,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 75479,
+   "t_click": 83229,
    "box": [
     22,
     600,
@@ -7174,7 +7174,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 76392,
+   "t_click": 84134,
    "box": [
     22,
     600,
@@ -7195,7 +7195,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 77304,
+   "t_click": 85039,
    "box": [
     178,
     616,
@@ -7216,7 +7216,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 78217,
+   "t_click": 85947,
    "box": [
     206,
     600,
@@ -7237,7 +7237,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 79132,
+   "t_click": 86852,
    "box": [
     202,
     600,
@@ -7257,11 +7257,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 79688,
+   "needs_scroll": true,
+   "t_click": 87756,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -7278,11 +7278,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 80244,
+   "needs_scroll": true,
+   "t_click": 88662,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -7300,7 +7300,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 81158,
+   "t_click": 89571,
    "box": [
     22,
     600,
@@ -7321,7 +7321,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 82070,
+   "t_click": 90476,
    "box": [
     22,
     600,
@@ -7342,7 +7342,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 82982,
+   "t_click": 91389,
    "box": [
     178,
     616,
@@ -7363,7 +7363,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 83893,
+   "t_click": 92294,
    "box": [
     206,
     600,
@@ -7384,7 +7384,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 84807,
+   "t_click": 93199,
    "box": [
     202,
     600,
@@ -7404,11 +7404,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 85363,
+   "needs_scroll": true,
+   "t_click": 94102,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -7425,11 +7425,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 85919,
+   "needs_scroll": true,
+   "t_click": 95006,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -7447,7 +7447,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 86833,
+   "t_click": 95911,
    "box": [
     22,
     600,
@@ -7468,7 +7468,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 87746,
+   "t_click": 96816,
    "box": [
     22,
     600,
@@ -7489,7 +7489,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 88657,
+   "t_click": 97719,
    "box": [
     178,
     616,
@@ -7510,7 +7510,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 89569,
+   "t_click": 98623,
    "box": [
     206,
     600,
@@ -7531,7 +7531,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 90482,
+   "t_click": 99527,
    "box": [
     202,
     600,
@@ -7551,11 +7551,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 91037,
+   "needs_scroll": true,
+   "t_click": 100431,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -7572,11 +7572,11 @@
    "from": 15,
    "to": 16,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 91593,
+   "needs_scroll": true,
+   "t_click": 101334,
    "box": [
     22,
-    797,
+    390,
     356,
     59
    ],
@@ -7594,7 +7594,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 92506,
+   "t_click": 102238,
    "box": [
     22,
     600,
@@ -7615,7 +7615,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 93418,
+   "t_click": 103142,
    "box": [
     22,
     600,
@@ -7636,7 +7636,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 94330,
+   "t_click": 104046,
    "box": [
     178,
     616,
@@ -7657,7 +7657,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 95242,
+   "t_click": 104950,
    "box": [
     206,
     600,
@@ -7678,7 +7678,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 96155,
+   "t_click": 105854,
    "box": [
     202,
     600,
@@ -7698,11 +7698,11 @@
    "from": 17,
    "to": 15,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 96711,
+   "needs_scroll": true,
+   "t_click": 106757,
    "box": [
     204,
-    730,
+    390,
     174,
     59
    ],
@@ -7916,7 +7916,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1473.3999999999942,
+  "first_gesture_ms": 1777.1000000000058,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,
