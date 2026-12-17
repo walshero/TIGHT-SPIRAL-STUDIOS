@@ -1,0 +1,29 @@
+[
+ {
+  "id": "win",
+  "persona": "Completer",
+  "goal": "#winScreen",
+  "reached": true,
+  "seconds": 17.5,
+  "inputs": 56,
+  "expect": true
+ },
+ {
+  "id": "lose",
+  "persona": "Struggler",
+  "goal": "#overScreen",
+  "reached": true,
+  "seconds": 20.2,
+  "inputs": 67,
+  "expect": true
+ },
+ {
+  "id": "idle",
+  "persona": "Bystander",
+  "goal": "#winScreen",
+  "reached": false,
+  "seconds": 70.9,
+  "inputs": 1,
+  "expect": false
+ }
+]

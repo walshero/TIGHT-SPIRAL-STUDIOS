@@ -1,5 +1,5 @@
 {
- "stamp": "build cliche-field.html \u00b7 md5 73b0f06b9197e3f95e2e22406ab2cc1f \u00b7 crawled 2026-12-17T15:31:02+0000 \u00b7 viewport 400x840",
+ "stamp": "build cliche-field.html \u00b7 md5 73b0f06b9197e3f95e2e22406ab2cc1f \u00b7 crawled 2026-12-17T22:44:58+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -23,7 +23,7 @@
   },
   {
    "state": 1,
-   "controls_in_view": 11,
+   "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -38,7 +38,7 @@
   },
   {
    "state": 2,
-   "controls_in_view": 12,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -55,11 +55,11 @@
  "taps_to_first_press_of": {
   "Beam \u00b7 hold to keep": 1,
   "ENTER THE FIELD": 2,
-  "Thrust": 3,
-  "Fire": 4,
-  "Turn left": 5,
-  "Turn right": 6,
-  "Hyperspace": 7,
-  "PLAY AGAIN": 15
+  "PLAY AGAIN": 3,
+  "Thrust": 4,
+  "Fire": 5,
+  "Turn left": 6,
+  "Turn right": 7,
+  "Hyperspace": 8
  }
 }
