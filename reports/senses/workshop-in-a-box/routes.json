@@ -1,0 +1,11 @@
+[
+ {
+  "id": "finish",
+  "persona": "Completer",
+  "goal": "#s10",
+  "reached": true,
+  "seconds": 7.9,
+  "inputs": 12,
+  "expect": true
+ }
+]

@@ -1,0 +1,52 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
+== STUDIO SENSES  ./workshop-in-a-box.html
+  SENSES CRAWL  workshop-in-a-box.html  md5 a6cfd5e5c2e68f0f467a548feecd7e50
+    states 4 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage SHALLOW  4/11 screens reached: s0, s1, s2, s3  (never reached: s4, s5, s6, s7, s8, s9, s10)
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/workshop-in-a-box/manifest.json
+-- goal routes
+  ROUTE finish (Completer) REACHED #s10 in 7.9 s, 12 inputs
+  coverage with routes SHALLOW  5/11  (never reached: s4, s5, s6, s7, s8, s9)
+-- ears
+  STUDIO EARS · LAYER 1  workshop-in-a-box.html  md5 a6cfd5e5c2e68f0f467a548feecd7e50
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  workshop-in-a-box.html  md5 a6cfd5e5c2e68f0f467a548feecd7e50  (120 taps, 4 states)
+  HALT  P2 path in view: 'Read the warm-up piece' (s1 -> s2) needed a scroll
+  HALT  P2 path in view: 'I've read it — let me respond' (s2 -> s3) needed a scroll
+  HALT  P3 shallow: never reached s4, s5, s6, s7, s8, s9
+  VERDICT HALT
+-- feel
+  FEEL PROBE  workshop-in-a-box.html
+    taps 2  answered 2  median first answer ~60 ms
+    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
+-- top floor
+  PASS ./workshop-in-a-box.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
+-- eyes
+    === 0 of 1 at HALT ===
+-- personas
+  PERSONAS  workshop-in-a-box.html  md5 a6cfd5e5c2e68f0f467a548feecd7e50
+    sighted.md 156 lines · ear.md 158 lines · fingers-states.json: 0 under-floor targets across 4 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/workshop-in-a-box; they predict, the founder's play grades)
+exit=1
