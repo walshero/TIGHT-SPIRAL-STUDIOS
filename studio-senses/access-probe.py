@@ -67,6 +67,8 @@ DRAG = r"""() => {
     const s = types(el);
     if (!(DOWN.some(t => s.has(t)) && MOVE.some(t => s.has(t)))) return;
     if (el.matches('input,select,textarea')) return;                // native controls have keys
+    // a link or button already answers a tap and a key; its move listener is a flourish
+    if (el.closest('a[href],button,summary,label,[role=button],[role=link],[role=tab]')) return;
     let alt = false;
     for (let a = el; a && a !== document.documentElement; a = a.parentElement) {
       const t = types(a); if (ALT.some(x => t.has(x))) { alt = true; break; }
