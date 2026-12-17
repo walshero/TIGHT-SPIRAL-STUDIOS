@@ -24,7 +24,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- feel
   FEEL PROBE  whose-draft.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 578  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 577  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -39,8 +39,7 @@ access-selftest: ACCESS SELF-TEST PASSED
     -
     == PASS
 -- access
-  WARN A4 DRAG_ONLY a.se-home is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
-  WARN A4 DRAG_ONLY a is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./whose-draft.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)

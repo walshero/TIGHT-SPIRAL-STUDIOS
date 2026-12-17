@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — score-the-room.html
 
-build score-the-room.html · md5 2e52a8954d0de130ae46cdf6d94620ad · crawled 2026-12-14T19:21:20+0000 · viewport 400x840
+build score-the-room.html · md5 b6395e765ddf785654945cc812885f6a · crawled 2026-12-17T15:31:00+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -19,8 +19,9 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
   - heading "Score the room — read a delivery, not just a transcript." [level=1]:
     - text: Score the room —
@@ -38,7 +39,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - paragraph: Delivery is the how — posture, gesture, eye contact, and voice. Score the delivery, not the story.
   - text: The rubric · Delivery 4 Delivery techniques (posture, gesture, eye contact, vocal expressiveness) make the talk compelling; the speaker appears polished and confident. 3 Delivery techniques make the talk interesting; the speaker appears comfortable. 2 Delivery techniques make the talk understandable; the speaker appears tentative. 1 Delivery techniques detract from understandability; the speaker appears uncomfortable.
   - paragraph: The delivery — what was said
-  - paragraph: “So the reason I switched to nursing — okay, um, the reason is my grandmother. When she was in the hospital, I saw how the, um, night-shift nurses actually explained things to her in plain language. That's the whole thing, right? That's care you can understand
+  - paragraph: “So the reason I switched to nursing — okay, um, the reason is my grandmother. When she was in the hospital, I saw how the, um, night-shift nurses actuall
 ```
 
 ## State 1  (reached by: step 1: TWO · ORGANIZATION The Food Pantry)
@@ -50,8 +51,9 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
   - heading "Score the room — read a delivery, not just a transcript." [level=1]:
     - text: Score the room —
@@ -69,7 +71,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - paragraph: Organization is the visible skeleton — a preview, transitions, a conclusion. Can you see the pattern?
   - text: The rubric · Organization 4 A clear pattern (specific intro, transitions, conclusion) is consistently observable and skillful, making the content cohesive. 3 An organizational pattern is clearly and consistently observable within the talk. 2 An organizational pattern is intermittently observable. 1 An organizational pattern is not observable.
   - paragraph: The delivery — what was said
-  - paragraph: "“Today I'll cover three things about our campus food pantry: what it is, who it's for, and how to use it. First, what it is — a free, no-questions-asked shelf in Building 9. Second, who it's for — any enrolled student, part-time included. Third, how to use it — bring your student ID, take what you need, come back weekly. So: what
+  - paragraph: "“Today I'll cover three things about our campus food pantry: what it is, who it's for, and how to use it. First, what it is — a free, no-questions-asked shelf in Building 9. Second, who it's for — any enrolled student, part-t
 ```
 
 ## State 2  (reached by: step 2: THREE · MESSAGE The Commute)
@@ -81,8 +83,9 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
   - heading "Score the room — read a delivery, not just a transcript." [level=1]:
     - text: Score the room —
@@ -100,7 +103,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - paragraph: The central message is the one thing they keep. Is it stated and sharp — or only inferable?
   - text: The rubric · Central Message 4 The central message is compelling — precisely stated, appropriately repeated, memorable, and strongly supported. 3 The central message is clear and consistent with the supporting material. 2 The central message is basically understandable but is not often repeated and is not memorable. 1 The central message can be deduced, but is not explicitly stated.
   - paragraph: The delivery — what was said
-  - paragraph: “I want to talk about commuting. A lot of us drive forty minutes, park, go to class, drive home. There are apps for carpools and the shuttle runs hourly, and parking passes went up this year, and some people take the commuter rail. There's also a bike rack near the gym. Anyway, transportation is a big
+  - paragraph: “I want to talk about commuting. A lot of us drive forty minutes, park, go to class, drive home. There are apps for carpools and the shuttle runs hourly, and parking passes went up this year, and 
 ```
 
 ## State 3  (reached by: step 3: FOUR · SUPPORT The Tutoring Pitch)
@@ -112,8 +115,9 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
   - heading "Score the room — read a delivery, not just a transcript." [level=1]:
     - text: Score the room —
@@ -131,7 +135,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - paragraph: Supporting material is the evidence — examples, statistics, authorities. Is the claim backed, or just asserted?
   - text: The rubric · Supporting Material 4 A variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority. 3 Supporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility. 2 Supporting materials make appropriate reference to information/analysis that partially supports the talk. 1 Insufficient supporting materials make reference to information/analysis that minimally supports the talk.
   - paragraph: The delivery — what was said
-  - paragraph: "“Free tutoring pays off, and here's the evidence. Our center's own data shows students who visited three
+  - paragraph:
 ```
 
 ## State 4  (reached by: step 4: Score 4)
@@ -143,8 +147,9 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
   - heading "Score the room — read a delivery, not just a transcript." [level=1]:
     - text: Score the room —
@@ -162,7 +167,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - paragraph: Supporting material is the evidence — examples, statistics, authorities. Is the claim backed, or just asserted?
   - text: The rubric · Supporting Material 4 A variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority. 3 Supporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility. 2 Supporting materials make appropriate reference to information/analysis that partially supports the talk. 1 Insufficient supporting materials make reference to information/analysis that minimally supports the talk.
   - paragraph: The delivery — what was said
-  - paragraph: "“Free tutoring pays off, and here's the evidence. Our center's own data shows students who visited three
+  - paragraph:
 ```
 
 ## State 5  (reached by: step 5: Score 3)
@@ -174,8 +179,9 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
   - heading "Score the room — read a delivery, not just a transcript." [level=1]:
     - text: Score the room —
@@ -193,7 +199,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - paragraph: Supporting material is the evidence — examples, statistics, authorities. Is the claim backed, or just asserted?
   - text: The rubric · Supporting Material 4 A variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority. 3 Supporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility. 2 Supporting materials make appropriate reference to information/analysis that partially supports the talk. 1 Insufficient supporting materials make reference to information/analysis that minimally supports the talk.
   - paragraph: The delivery — what was said
-  - paragraph: "“Free tutoring pays off, and here's the evidence. Our center's own data shows students who visited three
+  - paragraph:
 ```
 
 ## State 6  (reached by: step 6: Score 2)
@@ -205,8 +211,9 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
   - heading "Score the room — read a delivery, not just a transcript." [level=1]:
     - text: Score the room —
@@ -224,7 +231,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - paragraph: Supporting material is the evidence — examples, statistics, authorities. Is the claim backed, or just asserted?
   - text: The rubric · Supporting Material 4 A variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority. 3 Supporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility. 2 Supporting materials make appropriate reference to information/analysis that partially supports the talk. 1 Insufficient supporting materials make reference to information/analysis that minimally supports the talk.
   - paragraph: The delivery — what was said
-  - paragraph: "“Free tutoring pays off, and here's the evidence. Our center's own data shows students who visited three
+  - paragraph:
 ```
 
 ## State 7  (reached by: step 7: Score 1)
@@ -236,8 +243,9 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
   - heading "Score the room — read a delivery, not just a transcript." [level=1]:
     - text: Score the room —
@@ -255,7 +263,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - paragraph: Supporting material is the evidence — examples, statistics, authorities. Is the claim backed, or just asserted?
   - text: The rubric · Supporting Material 4 A variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority. 3 Supporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility. 2 Supporting materials make appropriate reference to information/analysis that partially supports the talk. 1 Insufficient supporting materials make reference to information/analysis that minimally supports the talk.
   - paragraph: The delivery — what was said
-  - paragraph: "“Free tutoring pays off, and here's the evidence. Our center's own data shows students who visited three
+  - paragraph:
 ```
 
 ## State 8  (reached by: step 8: Meet the normed score)
@@ -267,8 +275,9 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
   - heading "Score the room — read a delivery, not just a transcript." [level=1]:
     - text: Score the room —
@@ -286,7 +295,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - paragraph: Supporting material is the evidence — examples, statistics, authorities. Is the claim backed, or just asserted?
   - text: The rubric · Supporting Material 4 A variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority. 3 Supporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility. 2 Supporting materials make appropriate reference to information/analysis that partially supports the talk. 1 Insufficient supporting materials make reference to information/analysis that minimally supports the talk.
   - paragraph: The delivery — what was said
-  - paragraph: "“Free tutoring pays off, and here's the evidence. Our center's own data shows students who visi
+  - p
 ```
 
 ## State 9  (reached by: step 10: Next ›)
@@ -298,8 +307,9 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
   - heading "Score the room — read a delivery, not just a transcript." [level=1]:
     - text: Score the room —
@@ -317,7 +327,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - paragraph: Supporting material is the evidence — examples, statistics, authorities. Is the claim backed, or just asserted?
   - text: The rubric · Supporting Material 4 A variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority. 3 Supporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility. 2 Supporting materials make appropriate reference to information/analysis that partially supports the talk. 1 Insufficient supporting materials make reference to information/analysis that minimally supports the talk.
   - paragraph: The delivery — what was said
-  - paragraph: "“Free tutoring pays off, and here's the evidence. Our center's own data shows students who visi
+  - p
 ```
 
 ## State 10  (reached by: step 11: See your calibration ›)
@@ -329,8 +339,9 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 14, 2026 · v3 d25ebb4
+- paragraph: Last updated December 17, 2026 · v3 d25ebb4
 - main:
+  - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
   - heading "Score the room — read a delivery, not just a transcript." [level=1]:
     - text: Score the room —
@@ -349,8 +360,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - text: Delivery not scored Organization not scored Central Message not scored Supporting Material you 1 · anchor 3 · 2 apart
   - paragraph: Exact on 0/1, within one on 0/1. The gaps are where the rubric language is worth a second read.
   - heading "What \"the room\" is really measuring" [level=3]
-  - paragraph: "Oral communication isn't performance or personality — the rubric asks a plain question: could the audience follow it, and were they moved? Organization, a clear central message, real supporting material, and delivery you can adjust — those are learnable moves, not fixed traits."
-  - paragraph: Because it scores described deli
+  - paragraph: "Oral communication isn't performance or personality — the rubric asks a plain question: could the audience follow it, and were they moved? Organization, a clear central message, real supporting material, and delivery you 
 ```
 
 ## Steps: what you pressed, what you heard

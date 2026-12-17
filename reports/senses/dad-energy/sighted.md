@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — dad-energy.html
 
-build dad-energy.html · md5 c9d4e3db177d5d05fec807aedf7c059c · crawled 2026-12-17T15:23:18+0000 · viewport 400x840
+build dad-energy.html · md5 c9d4e3db177d5d05fec807aedf7c059c · crawled 2026-12-17T15:30:27+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

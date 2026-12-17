@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-17T15:23:29+0000",
+ "crawled": "2026-12-17T15:31:02+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -452,7 +452,7 @@
   {
    "n": 2,
    "sig": "c01379f69d45",
-   "reached_by": "step 14: Hyperspace",
+   "reached_by": "step 13: Turn left",
    "png": "states/02.png",
    "aria": "states/02.aria.txt",
    "screen": "",
@@ -576,7 +576,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 14,
-     "y": 762,
+     "y": 761,
      "w": 62,
      "h": 62,
      "hw": 62,
@@ -666,7 +666,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 302,
-     "y": 761,
+     "y": 762,
      "w": 84,
      "h": 62,
      "hw": 84,
@@ -674,7 +674,7 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v15 75e938c\n\nSTORY RECOVERED\nYou win\n\n\u201cThe bell rang. No one moved. She set down the chalk. One word waited on the board. A student read it twice. The room felt larger.\u201d\n\nYou cleared 220 and kept 10 shields. Clich\u00e9s piled: 4.\n\nPLAY AGAIN\n\u2039 CABINET\nBack\nHome\n\u21ba\n\u21bb\nBEAM\nTHRUST\nFIRE\nHYPER",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v15 75e938c\n\nSTORY RECOVERED\nYou win\n\n\u201cThe bell rang. No one moved. She set down the chalk. One word waited on the board. A student read it twice. The room felt larger.\u201d\n\nYou cleared 200 and kept 8 shields. Clich\u00e9s piled: 4.\n\nPLAY AGAIN\n\u2039 CABINET\nBack\nHome\n\u21ba\n\u21bb\nBEAM\nTHRUST\nFIRE\nHYPER",
    "headings": [
     "You win"
    ]
@@ -688,7 +688,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 1485,
+   "t_click": 1500,
    "box": [
     310,
     574,
@@ -709,7 +709,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2042,
+   "t_click": 2056,
    "box": [
     89,
     611,
@@ -730,7 +730,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2713,
+   "t_click": 2732,
    "box": [
     288,
     648,
@@ -751,7 +751,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3266,
+   "t_click": 3287,
    "box": [
     208,
     742,
@@ -772,7 +772,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3821,
+   "t_click": 3840,
    "box": [
     14,
     762,
@@ -793,7 +793,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4378,
+   "t_click": 4394,
    "box": [
     88,
     762,
@@ -814,7 +814,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4931,
+   "t_click": 4948,
    "box": [
     302,
     762,
@@ -835,7 +835,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5484,
+   "t_click": 5502,
    "box": [
     208,
     742,
@@ -856,7 +856,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6036,
+   "t_click": 6055,
    "box": [
     208,
     741,
@@ -877,7 +877,28 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6591,
+   "t_click": 6608,
+   "box": [
+    208,
+    741,
+    82,
+    82
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 10,
+   "label": "Fire",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 7160,
    "box": [
     208,
     741,
@@ -892,13 +913,13 @@
    "vibrate": []
   },
   {
-   "n": 10,
+   "n": 11,
    "label": "Beam \u00b7 hold to keep",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7147,
+   "t_click": 7714,
    "box": [
     310,
     574,
@@ -913,13 +934,13 @@
    "vibrate": []
   },
   {
-   "n": 11,
+   "n": 12,
    "label": "Thrust",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7701,
+   "t_click": 8269,
    "box": [
     288,
     648,
@@ -934,41 +955,20 @@
    "vibrate": []
   },
   {
-   "n": 12,
+   "n": 13,
    "label": "Turn left",
    "from": 1,
-   "to": 1,
-   "new_state": false,
+   "to": 2,
+   "new_state": true,
    "needs_scroll": false,
-   "t_click": 8253,
+   "t_click": 8822,
    "box": [
     14,
     762,
     62,
     62
    ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 13,
-   "label": "Turn right",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 8807,
-   "box": [
-    88,
-    762,
-    62,
-    62
-   ],
-   "text_changed": false,
+   "text_changed": true,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -977,17 +977,17 @@
   },
   {
    "n": 14,
-   "label": "Hyperspace",
-   "from": 1,
+   "label": "PLAY AGAIN",
+   "from": 2,
    "to": 2,
-   "new_state": true,
+   "new_state": false,
    "needs_scroll": false,
-   "t_click": 9360,
+   "t_click": 9450,
    "box": [
-    302,
-    762,
-    84,
-    62
+    113,
+    542,
+    173,
+    44
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1003,10 +1003,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9986,
+   "t_click": 10004,
    "box": [
     113,
-    542,
+    541,
     173,
     44
    ],
@@ -1019,19 +1019,19 @@
   },
   {
    "n": 16,
-   "label": "Beam \u00b7 hold to keep",
+   "label": "Turn right",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10540,
+   "t_click": 10557,
    "box": [
-    310,
-    574,
-    76,
+    88,
+    762,
+    62,
     62
    ],
-   "text_changed": false,
+   "text_changed": true,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -1045,7 +1045,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11096,
+   "t_click": 11109,
    "box": [
     302,
     762,
@@ -1061,19 +1061,19 @@
   },
   {
    "n": 18,
-   "label": "Hyperspace",
+   "label": "Beam \u00b7 hold to keep",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11649,
+   "t_click": 11663,
    "box": [
-    302,
-    761,
-    84,
+    310,
+    574,
+    76,
     62
    ],
-   "text_changed": true,
+   "text_changed": false,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -1082,96 +1082,12 @@
   },
   {
    "n": 19,
-   "label": "Fire",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 12201,
-   "box": [
-    208,
-    742,
-    82,
-    82
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 20,
-   "label": "Hyperspace",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 12752,
-   "box": [
-    302,
-    762,
-    84,
-    62
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 21,
-   "label": "Hyperspace",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 13305,
-   "box": [
-    302,
-    761,
-    84,
-    62
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 22,
-   "label": "Thrust",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 13860,
-   "box": [
-    288,
-    648,
-    98,
-    82
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 23,
    "label": "Turn left",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14414,
+   "t_click": 12217,
    "box": [
     14,
     762,
@@ -1186,13 +1102,13 @@
    "vibrate": []
   },
   {
-   "n": 24,
+   "n": 20,
    "label": "Turn right",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14968,
+   "t_click": 12770,
    "box": [
     88,
     762,
@@ -1207,13 +1123,97 @@
    "vibrate": []
   },
   {
+   "n": 21,
+   "label": "Hyperspace",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 13323,
+   "box": [
+    302,
+    762,
+    84,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 22,
+   "label": "Fire",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 13874,
+   "box": [
+    208,
+    742,
+    82,
+    82
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 23,
+   "label": "Thrust",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 14426,
+   "box": [
+    288,
+    648,
+    98,
+    82
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 24,
+   "label": "PLAY AGAIN",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 14979,
+   "box": [
+    113,
+    542,
+    173,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
    "n": 25,
    "label": "Beam \u00b7 hold to keep",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15521,
+   "t_click": 15533,
    "box": [
     310,
     574,
@@ -1229,19 +1229,19 @@
   },
   {
    "n": 26,
-   "label": "Beam \u00b7 hold to keep",
+   "label": "Thrust",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16074,
+   "t_click": 16086,
    "box": [
-    310,
-    573,
-    76,
-    62
+    288,
+    648,
+    98,
+    82
    ],
-   "text_changed": false,
+   "text_changed": true,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -1250,17 +1250,17 @@
   },
   {
    "n": 27,
-   "label": "Fire",
+   "label": "Turn left",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16628,
+   "t_click": 16640,
    "box": [
-    208,
-    742,
-    82,
-    82
+    14,
+    762,
+    62,
+    62
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1271,19 +1271,19 @@
   },
   {
    "n": 28,
-   "label": "Fire",
+   "label": "Turn right",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17180,
+   "t_click": 17192,
    "box": [
-    208,
-    741,
-    82,
-    82
+    88,
+    762,
+    62,
+    62
    ],
-   "text_changed": true,
+   "text_changed": false,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -1297,7 +1297,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17731,
+   "t_click": 17743,
    "box": [
     302,
     762,
@@ -1313,12 +1313,75 @@
   },
   {
    "n": 30,
+   "label": "Beam \u00b7 hold to keep",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 18296,
+   "box": [
+    310,
+    574,
+    76,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 31,
+   "label": "Thrust",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 18849,
+   "box": [
+    288,
+    648,
+    98,
+    82
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 32,
+   "label": "Turn left",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 19402,
+   "box": [
+    14,
+    762,
+    62,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 33,
    "label": "Fire",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18299,
+   "t_click": 19954,
    "box": [
     208,
     742,
@@ -1333,13 +1396,13 @@
    "vibrate": []
   },
   {
-   "n": 31,
+   "n": 34,
    "label": "Fire",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18855,
+   "t_click": 20507,
    "box": [
     208,
     741,
@@ -1354,34 +1417,13 @@
    "vibrate": []
   },
   {
-   "n": 32,
+   "n": 35,
    "label": "Fire",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19409,
-   "box": [
-    208,
-    741,
-    82,
-    82
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 33,
-   "label": "Fire",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 19963,
+   "t_click": 21059,
    "box": [
     208,
     741,
@@ -1597,7 +1639,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1486.5,
+  "first_gesture_ms": 1501.7000000000116,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — close-the-loop.html
 
-build close-the-loop.html · md5 5433c870246b333c7e6b1aa8f6656d5f · crawled 2026-12-17T15:23:19+0000 · viewport 400x840
+build close-the-loop.html · md5 5433c870246b333c7e6b1aa8f6656d5f · crawled 2026-12-17T15:31:01+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

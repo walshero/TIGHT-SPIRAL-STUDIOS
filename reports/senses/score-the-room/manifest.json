@@ -1,17 +1,17 @@
 {
  "build": "score-the-room.html",
- "md5": "2e52a8954d0de130ae46cdf6d94620ad",
- "sha256": "f5cf1b04811ed92f12f071aec72a3374165bb757dc60938426dd7cff7228ed28",
+ "md5": "b6395e765ddf785654945cc812885f6a",
+ "sha256": "64b3cdbae23fe6e3c96c8778fc367934df36411b1d7b2084419a0704b13b69a8",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T19:21:20+0000",
+ "crawled": "2026-12-17T15:31:00+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
    "n": 0,
-   "sig": "bae42aa9e63e",
+   "sig": "46f7937da697",
    "reached_by": "cold load",
    "png": "states/00.png",
    "aria": "states/00.aria.txt",
@@ -64,12 +64,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 779,
+     "y": 1020,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO \u00b7 ORGANIZATION The Food Pantry",
@@ -82,12 +82,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 779,
+     "y": 1020,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE \u00b7 MESSAGE The Commute",
@@ -100,7 +100,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 845,
+     "y": 1086,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -118,7 +118,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 845,
+     "y": 1086,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -136,7 +136,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1922,
+     "y": 2163,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -154,7 +154,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 82,
-     "y": 1922,
+     "y": 2163,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -172,7 +172,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 142,
-     "y": 1922,
+     "y": 2163,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -190,7 +190,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 202,
-     "y": 1922,
+     "y": 2163,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -208,7 +208,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 292,
-     "y": 2083,
+     "y": 2324,
      "w": 86,
      "h": 44,
      "hw": 86,
@@ -226,7 +226,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2239,
+     "y": 2480,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -244,7 +244,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2239,
+     "y": 2480,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -252,7 +252,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 1 \u00b7 SCORING DELIVERY\n\nThe Career Switch\n\nDelivery is the how \u2014 posture, gesture, eye contact, and voice. Score the delivery, not the story.\n\nTHE RUBRIC \u00b7 DELIVERY\n4\nDelivery techniques (posture, gesture, eye contact, vocal expressiveness) make the talk compelling; the speaker appears polished and confident.\n3\nDelivery techniques make the talk interesting; the speaker appears comfortable.\n2\nDelivery techniques make the talk understandable; the speaker appears tentative.\n1\nDelivery techniques detract from understandability; the speaker appears uncomfortable.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cSo the reason I switched to nursing \u2014 okay, um, the reason is my grandmother. When she was in the hospital, I saw how the, um, night-shift nurses actually explained things to her in plain language. That's the whole thing, right? That's care you can understand. I did two years in retail before this, and, uh, that taught me to read a room fast. Nursing needs that too. Um, that's basically, that's why I'm here and, yeah, why I'll finish.\u201d\n\nHOW IT WAS SAID\nRapid pace, races through the pauses; frequent \u201cum/uh\u201d fillers; eye contact drops to notes at each transition; hands stay clasped; volume strong and warm throughout.\n\nYour score on Delivery \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\nNext \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 1 \u00b7 SCORING DELIVERY\n\nThe Career Switch\n\nDelivery is the how \u2014 posture, gesture, eye contact, and voice. Score the delivery, not the story.\n\nTHE RUBRIC \u00b7 DELIVERY\n4\nDelivery techniques (posture, gesture, eye contact, vocal expressiveness) make the talk compelling; the speaker appears polished and confident.\n3\nDelivery techniques make the talk interesting; the speaker appears comfortable.\n2\nDelivery techniques make the talk understandable; the speaker appears tentative.\n1\nDelivery techniques detract from understandability; the speaker appears uncomfortable.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cSo the reason I switched to nursing \u2014 okay, um, the reason is my grandmother. When she was in the hospital, I saw how the, um, night-shift nurses actually explained things to her in plain language. That's the whole thing, right? That's care you can understand. I did two years in retail before this, and, uh, that taught me to read a room fast. Nursing needs that too. Um, that's basically, that's why I'm here and, yeah, why I'll finish.\u201d\n\nHOW IT WAS SAID\nRapid pace, races through the pauses; frequent \u201cum/uh\u201d fillers; eye contact drops to notes at each transition; hands stay clasped; volume strong and warm throughout.\n\nYour score on Delivery \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\nNext \u203a\nBack\nHome",
    "headings": [
     "Score the room \u2014 read a delivery, not just a transcript.",
     "The Career Switch"
@@ -260,7 +260,7 @@
   },
   {
    "n": 1,
-   "sig": "a65d37743953",
+   "sig": "bdcd07aaf6b2",
    "reached_by": "step 1: TWO \u00b7 ORGANIZATION The Food Pantry",
    "png": "states/01.png",
    "aria": "states/01.aria.txt",
@@ -313,12 +313,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 779,
+     "y": 1020,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO \u00b7 ORGANIZATION The Food Pantry",
@@ -331,12 +331,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 779,
+     "y": 1020,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE \u00b7 MESSAGE The Commute",
@@ -349,7 +349,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 845,
+     "y": 1086,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -367,7 +367,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 845,
+     "y": 1086,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -385,7 +385,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1836,
+     "y": 2077,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -403,7 +403,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 82,
-     "y": 1836,
+     "y": 2077,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -421,7 +421,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 142,
-     "y": 1836,
+     "y": 2077,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -439,7 +439,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 202,
-     "y": 1836,
+     "y": 2077,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -457,7 +457,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1997,
+     "y": 2238,
      "w": 90,
      "h": 44,
      "hw": 90,
@@ -475,7 +475,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 292,
-     "y": 1997,
+     "y": 2238,
      "w": 86,
      "h": 44,
      "hw": 86,
@@ -493,7 +493,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2153,
+     "y": 2394,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -511,7 +511,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2153,
+     "y": 2394,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -519,7 +519,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 2 \u00b7 SCORING ORGANIZATION\n\nThe Food Pantry\n\nOrganization is the visible skeleton \u2014 a preview, transitions, a conclusion. Can you see the pattern?\n\nTHE RUBRIC \u00b7 ORGANIZATION\n4\nA clear pattern (specific intro, transitions, conclusion) is consistently observable and skillful, making the content cohesive.\n3\nAn organizational pattern is clearly and consistently observable within the talk.\n2\nAn organizational pattern is intermittently observable.\n1\nAn organizational pattern is not observable.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cToday I'll cover three things about our campus food pantry: what it is, who it's for, and how to use it. First, what it is \u2014 a free, no-questions-asked shelf in Building 9. Second, who it's for \u2014 any enrolled student, part-time included. Third, how to use it \u2014 bring your student ID, take what you need, come back weekly. So: what, who, how. If you remember one door on this campus, make it Building 9.\u201d\n\nHOW IT WAS SAID\nSteady, measured pace; deliberate pauses at each \u201cfirst/second/third\u201d; sustained eye contact sweeping the room; open hand gestures marking each point; even volume.\n\nYour score on Organization \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nNext \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 2 \u00b7 SCORING ORGANIZATION\n\nThe Food Pantry\n\nOrganization is the visible skeleton \u2014 a preview, transitions, a conclusion. Can you see the pattern?\n\nTHE RUBRIC \u00b7 ORGANIZATION\n4\nA clear pattern (specific intro, transitions, conclusion) is consistently observable and skillful, making the content cohesive.\n3\nAn organizational pattern is clearly and consistently observable within the talk.\n2\nAn organizational pattern is intermittently observable.\n1\nAn organizational pattern is not observable.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cToday I'll cover three things about our campus food pantry: what it is, who it's for, and how to use it. First, what it is \u2014 a free, no-questions-asked shelf in Building 9. Second, who it's for \u2014 any enrolled student, part-time included. Third, how to use it \u2014 bring your student ID, take what you need, come back weekly. So: what, who, how. If you remember one door on this campus, make it Building 9.\u201d\n\nHOW IT WAS SAID\nSteady, measured pace; deliberate pauses at each \u201cfirst/second/third\u201d; sustained eye contact sweeping the room; open hand gestures marking each point; even volume.\n\nYour score on Organization \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nNext \u203a\nBack\nHome",
    "headings": [
     "Score the room \u2014 read a delivery, not just a transcript.",
     "The Food Pantry"
@@ -527,7 +527,7 @@
   },
   {
    "n": 2,
-   "sig": "bca83364df7f",
+   "sig": "cee74e7b278f",
    "reached_by": "step 2: THREE \u00b7 MESSAGE The Commute",
    "png": "states/02.png",
    "aria": "states/02.aria.txt",
@@ -580,12 +580,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 779,
+     "y": 1020,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO \u00b7 ORGANIZATION The Food Pantry",
@@ -598,12 +598,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 779,
+     "y": 1020,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE \u00b7 MESSAGE The Commute",
@@ -616,7 +616,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 845,
+     "y": 1086,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -634,7 +634,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 845,
+     "y": 1086,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -652,7 +652,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1862,
+     "y": 2103,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -670,7 +670,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 82,
-     "y": 1862,
+     "y": 2103,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -688,7 +688,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 142,
-     "y": 1862,
+     "y": 2103,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -706,7 +706,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 202,
-     "y": 1862,
+     "y": 2103,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -724,7 +724,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 2023,
+     "y": 2264,
      "w": 90,
      "h": 44,
      "hw": 90,
@@ -742,7 +742,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 292,
-     "y": 2023,
+     "y": 2264,
      "w": 86,
      "h": 44,
      "hw": 86,
@@ -760,7 +760,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2179,
+     "y": 2420,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -778,7 +778,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2179,
+     "y": 2420,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -786,7 +786,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 3 \u00b7 SCORING CENTRAL MESSAGE\n\nThe Commute\n\nThe central message is the one thing they keep. Is it stated and sharp \u2014 or only inferable?\n\nTHE RUBRIC \u00b7 CENTRAL MESSAGE\n4\nThe central message is compelling \u2014 precisely stated, appropriately repeated, memorable, and strongly supported.\n3\nThe central message is clear and consistent with the supporting material.\n2\nThe central message is basically understandable but is not often repeated and is not memorable.\n1\nThe central message can be deduced, but is not explicitly stated.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cI want to talk about commuting. A lot of us drive forty minutes, park, go to class, drive home. There are apps for carpools and the shuttle runs hourly, and parking passes went up this year, and some people take the commuter rail. There's also a bike rack near the gym. Anyway, transportation is a big part of student life and there are a lot of options people could look into if they wanted, so it's worth thinking about, I guess.\u201d\n\nHOW IT WAS SAID\nEven pace; a few natural pauses; consistent eye contact; relaxed gestures; comfortable volume.\n\nYour score on Central Message \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nNext \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 3 \u00b7 SCORING CENTRAL MESSAGE\n\nThe Commute\n\nThe central message is the one thing they keep. Is it stated and sharp \u2014 or only inferable?\n\nTHE RUBRIC \u00b7 CENTRAL MESSAGE\n4\nThe central message is compelling \u2014 precisely stated, appropriately repeated, memorable, and strongly supported.\n3\nThe central message is clear and consistent with the supporting material.\n2\nThe central message is basically understandable but is not often repeated and is not memorable.\n1\nThe central message can be deduced, but is not explicitly stated.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cI want to talk about commuting. A lot of us drive forty minutes, park, go to class, drive home. There are apps for carpools and the shuttle runs hourly, and parking passes went up this year, and some people take the commuter rail. There's also a bike rack near the gym. Anyway, transportation is a big part of student life and there are a lot of options people could look into if they wanted, so it's worth thinking about, I guess.\u201d\n\nHOW IT WAS SAID\nEven pace; a few natural pauses; consistent eye contact; relaxed gestures; comfortable volume.\n\nYour score on Central Message \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nNext \u203a\nBack\nHome",
    "headings": [
     "Score the room \u2014 read a delivery, not just a transcript.",
     "The Commute"
@@ -794,7 +794,7 @@
   },
   {
    "n": 3,
-   "sig": "0314e9b6197a",
+   "sig": "97650bec17f3",
    "reached_by": "step 3: FOUR \u00b7 SUPPORT The Tutoring Pitch",
    "png": "states/03.png",
    "aria": "states/03.aria.txt",
@@ -847,12 +847,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 779,
+     "y": 1020,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO \u00b7 ORGANIZATION The Food Pantry",
@@ -865,12 +865,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 779,
+     "y": 1020,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE \u00b7 MESSAGE The Commute",
@@ -883,7 +883,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 845,
+     "y": 1086,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -901,7 +901,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 845,
+     "y": 1086,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -919,7 +919,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1964,
+     "y": 2205,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -937,7 +937,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 82,
-     "y": 1964,
+     "y": 2205,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -955,7 +955,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 142,
-     "y": 1964,
+     "y": 2205,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -973,7 +973,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 202,
-     "y": 1964,
+     "y": 2205,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -991,7 +991,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 2125,
+     "y": 2366,
      "w": 90,
      "h": 44,
      "hw": 90,
@@ -1009,7 +1009,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 175,
-     "y": 2125,
+     "y": 2366,
      "w": 203,
      "h": 44,
      "hw": 203,
@@ -1027,7 +1027,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2281,
+     "y": 2522,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -1045,7 +1045,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2281,
+     "y": 2522,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -1053,7 +1053,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nSee your calibration \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nSee your calibration \u203a\nBack\nHome",
    "headings": [
     "Score the room \u2014 read a delivery, not just a transcript.",
     "The Tutoring Pitch"
@@ -1338,7 +1338,7 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nSee your calibration \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nSee your calibration \u203a\nBack\nHome",
    "headings": [
     "Score the room \u2014 read a delivery, not just a transcript.",
     "The Tutoring Pitch"
@@ -1623,7 +1623,7 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nSee your calibration \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nSee your calibration \u203a\nBack\nHome",
    "headings": [
     "Score the room \u2014 read a delivery, not just a transcript.",
     "The Tutoring Pitch"
@@ -1908,7 +1908,7 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nSee your calibration \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nSee your calibration \u203a\nBack\nHome",
    "headings": [
     "Score the room \u2014 read a delivery, not just a transcript.",
     "The Tutoring Pitch"
@@ -2193,7 +2193,7 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nSee your calibration \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n\u2039 Back\nSee your calibration \u203a\nBack\nHome",
    "headings": [
     "Score the room \u2014 read a delivery, not just a transcript.",
     "The Tutoring Pitch"
@@ -2254,7 +2254,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -940,
+     "y": -939,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -2272,7 +2272,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": -940,
+     "y": -939,
      "w": 174,
      "h": 58,
      "hw": 174,
@@ -2290,7 +2290,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -874,
+     "y": -873,
      "w": 174,
      "h": 69,
      "hw": 174,
@@ -2308,7 +2308,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": -874,
+     "y": -873,
      "w": 174,
      "h": 69,
      "hw": 174,
@@ -2326,7 +2326,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 256,
+     "y": 257,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -2344,7 +2344,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 82,
-     "y": 256,
+     "y": 257,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -2362,7 +2362,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 142,
-     "y": 256,
+     "y": 257,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -2380,7 +2380,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 202,
-     "y": 256,
+     "y": 257,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -2398,7 +2398,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 322,
+     "y": 323,
      "w": 215,
      "h": 44,
      "hw": 215,
@@ -2478,7 +2478,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n3\nTwo or more apart. You scored 1; the anchor is 3. Re-read the level language below and see where it pulled you.\n\nWHY IT SCORED THERE\n\nThe speaker draws on a variety of support \u2014 local statistics, an external study, and an illus",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n3\nTwo or more apart. You scored 1; the anchor is 3. Re-read the level language below and see where it pulled you.\n\nWHY IT SCORED THERE\n\nThe speaker draws on a variety of support \u2014 local statistics, an external study, and an illus",
    "headings": [
     "Score the room \u2014 read a delivery, not just a transcript.",
     "The Tutoring Pitch"
@@ -2486,7 +2486,7 @@
   },
   {
    "n": 9,
-   "sig": "fea395cb6794",
+   "sig": "01c6be5585ec",
    "reached_by": "step 10: Next \u203a",
    "png": "states/09.png",
    "aria": "states/09.aria.txt",
@@ -2539,12 +2539,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 779,
+     "y": 1020,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO \u00b7 ORGANIZATION The Food Pantry",
@@ -2557,12 +2557,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 779,
+     "y": 1020,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE \u00b7 MESSAGE The Commute",
@@ -2575,7 +2575,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 845,
+     "y": 1086,
      "w": 174,
      "h": 69,
      "hw": 174,
@@ -2593,7 +2593,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 845,
+     "y": 1086,
      "w": 174,
      "h": 69,
      "hw": 174,
@@ -2611,7 +2611,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1975,
+     "y": 2216,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -2629,7 +2629,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 82,
-     "y": 1975,
+     "y": 2216,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -2647,7 +2647,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 142,
-     "y": 1975,
+     "y": 2216,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -2665,7 +2665,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 202,
-     "y": 1975,
+     "y": 2216,
      "w": 52,
      "h": 52,
      "hw": 52,
@@ -2683,7 +2683,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 2041,
+     "y": 2282,
      "w": 215,
      "h": 44,
      "hw": 215,
@@ -2701,7 +2701,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 2610,
+     "y": 2850,
      "w": 90,
      "h": 44,
      "hw": 90,
@@ -2719,7 +2719,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 175,
-     "y": 2610,
+     "y": 2850,
      "w": 203,
      "h": 44,
      "hw": 203,
@@ -2737,7 +2737,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2766,
+     "y": 3006,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -2755,7 +2755,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2766,
+     "y": 3006,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -2763,7 +2763,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n3\nTwo or more apart. You scored 1; the anchor is 3. Re-read the level language below and see where it pulled you.\n\nWHY IT SCORED THERE\n\nThe speaker draws on a variety of support \u2014 local statistics, an external study, and an illus",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nDELIVERY 4 \u00b7 SCORING SUPPORTING MATERIAL\n\nThe Tutoring Pitch\n\nSupporting material is the evidence \u2014 examples, statistics, authorities. Is the claim backed, or just asserted?\n\nTHE RUBRIC \u00b7 SUPPORTING MATERIAL\n4\nA variety of supporting materials makes appropriate reference to information/analysis that significantly supports the talk and establishes the speaker's authority.\n3\nSupporting materials make appropriate reference to information/analysis that generally supports the talk and establishes credibility.\n2\nSupporting materials make appropriate reference to information/analysis that partially supports the talk.\n1\nInsufficient supporting materials make reference to information/analysis that minimally supports the talk.\n\nTHE DELIVERY \u2014 WHAT WAS SAID\n\n\u201cFree tutoring pays off, and here's the evidence. Our center's own data shows students who visited three or more times last term passed at 82 percent, versus 61 percent for non-visitors. A 2019 Community College Review study found similar gains. And here's Marcus, a peer I tutored: he went from a D to a B-minus in one semester. Numbers, research, and a real face \u2014 three reasons to book a session before midterms.\u201d\n\nHOW IT WAS SAID\nConfident pace; purposeful pauses before each figure; strong eye contact; counts the reasons on fingers; clear, projecting volume.\n\nYour score on Supporting Material \u2014 pick the level that best fits.\n\n4\n3\n2\n1\nMeet the normed score\n3\nTwo or more apart. You scored 1; the anchor is 3. Re-read the level language below and see where it pulled you.\n\nWHY IT SCORED THERE\n\nThe speaker draws on a variety of support \u2014 local statistics, an external study, and an illus",
    "headings": [
     "Score the room \u2014 read a delivery, not just a transcript.",
     "The Tutoring Pitch"
@@ -2771,7 +2771,7 @@
   },
   {
    "n": 10,
-   "sig": "a83649d0c3b4",
+   "sig": "c8cf2bd8ebae",
    "reached_by": "step 11: See your calibration \u203a",
    "png": "states/10.png",
    "aria": "states/10.aria.txt",
@@ -2824,12 +2824,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 779,
+     "y": 1020,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO \u00b7 ORGANIZATION The Food Pantry",
@@ -2842,12 +2842,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 779,
+     "y": 1020,
      "w": 174,
      "h": 58,
      "hw": 174,
      "hh": 58,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE \u00b7 MESSAGE The Commute",
@@ -2860,7 +2860,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 845,
+     "y": 1086,
      "w": 174,
      "h": 69,
      "hw": 174,
@@ -2878,7 +2878,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 845,
+     "y": 1086,
      "w": 174,
      "h": 69,
      "hw": 174,
@@ -2896,7 +2896,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 2340,
+     "y": 2580,
      "w": 104,
      "h": 16,
      "hw": 104,
@@ -2914,7 +2914,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 146,
-     "y": 2340,
+     "y": 2580,
      "w": 126,
      "h": 16,
      "hw": 126,
@@ -2932,7 +2932,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 2340,
+     "y": 2580,
      "w": 348,
      "h": 38,
      "hw": 348,
@@ -2950,7 +2950,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2507,
+     "y": 2748,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -2968,7 +2968,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2507,
+     "y": 2748,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -2976,7 +2976,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nYOUR CALIBRATION\n\nHow close were you to the rubric?\n\nScoring delivery is a skill you build the same way scorers do \u2014 by reading closely against the rubric and comparing. Here's where you landed. Every gap is a place to re-read the level language.\n\nDELIVERY\nnot scored\nORGANIZATION\nnot scored\nCENTRAL MESSAGE\nnot scored\nSUPPORTING MATERIAL\nyou 1 \u00b7 anchor 3 \u00b7 2 apart\n\nExact on 0/1, within one on 0/1. The gaps are where the rubric language is worth a second read.\n\nWHAT \"THE ROOM\" IS REALLY MEASURING\n\nOral communication isn't performance or personality \u2014 the rubric asks a plain question: could the audience follow it, and were they moved? Organization, a clear central message, real supporting material, and delivery you can adjust \u2014 those are learnable moves, not fixed traits.\n\nBecause it scores described delivery, this tool never grades how someone sounds \u2014 no accent, no dialect, no first-language word choice treated as an error. It scores what a speaker can change. That's the whole point of assessing oral communication for equity instead of against it.\n\nSource: AAC&U Oral Communication VALUE rubric (\u00a9 AAC&U) \u2014 dimensions Organization, Language, Delivery, Supporting Material, Central Message; levels 4 Capstone / 3\u20132 Milestone / 1 Benchmark. Level language is condensed and attributed; not yet MassBay-normed, so the sample scores are provisional teaching anchors, not institutional cut-scores. Sample deliveries are fictional/composite \u2014 no real speaker. Last-verified 2026-07-30.\n\nOutcome. Built for MassBay iSLO 1 \u2014 the oral half of \"explain, persuade, advocate, and argue effectively when engaged with a variety of audiences in written",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 1 \u2014 THE ORAL HALF OF COMMUNICATION\n\nScore the room \u2014 read a delivery, not just a transcript.\n\nA talk is more than its words. Here you read a short delivery \u2014 what was said, and how it was said (pace, pauses, eye contact, fillers) \u2014 and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed.\n\nNo microphone, no recording, nothing stored. And it never scores accent or dialect \u2014 only the choices a speaker can change. That's the honest way to do this offline, and the fair way to do it at all.\n\nREAD THE DELIVERY \u00b7 SCORE ON THE RUBRIC \u00b7 MEET THE NORMED SCORE\n\nONE \u00b7 DELIVERY\nThe Career Switch\nTWO \u00b7 ORGANIZATION\nThe Food Pantry\nTHREE \u00b7 MESSAGE\nThe Commute\nFOUR \u00b7 SUPPORT\nThe Tutoring Pitch\n\nYOUR CALIBRATION\n\nHow close were you to the rubric?\n\nScoring delivery is a skill you build the same way scorers do \u2014 by reading closely against the rubric and comparing. Here's where you landed. Every gap is a place to re-read the level language.\n\nDELIVERY\nnot scored\nORGANIZATION\nnot scored\nCENTRAL MESSAGE\nnot scored\nSUPPORTING MATERIAL\nyou 1 \u00b7 anchor 3 \u00b7 2 apart\n\nExact on 0/1, within one on 0/1. The gaps are where the rubric language is worth a second read.\n\nWHAT \"THE ROOM\" IS REALLY MEASURING\n\nOral communication isn't performance or personality \u2014 the rubric asks a plain question: could the audience follow it, and were they moved? Organization, a clear central message, real supporting material, and delivery you can adjust \u2014 those are learnable moves, not fixed traits.\n\nBecause it scores described delivery, this tool never grades how someone sounds \u2014 no accent, no dialect, no first-language word choice treated as an error. It scores what a speaker can change. That's the whole point of assessing oral communication for equity instead of against it.\n\nSource: AAC&U Oral Communication VALUE rubric (\u00a9 AAC&U) \u2014 dimensions Organization, Language, Delivery, Supporting Material, Central Message; levels 4 Capstone / 3\u20132 Milestone / 1 Benchmark. Level language is condensed and attributed; not yet MassBay-normed, so the sample scores are provisional teaching anchors, not institutional cut-scores. Sample deliveries are fictional/composite \u2014 no real speaker. Last-verified 2026-07-30.\n\nOutcome. Built for MassBay iSLO 1 \u2014 the oral half of \"explain, persuade, advocate, and argue effectively when engaged with a variety of audiences in written",
    "headings": [
     "Score the room \u2014 read a delivery, not just a transcript.",
     "How close were you to the rubric?",
@@ -2991,11 +2991,11 @@
    "from": 0,
    "to": 0,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 1446,
+   "needs_scroll": true,
+   "t_click": 1827,
    "box": [
     22,
-    779,
+    391,
     174,
     58
    ],
@@ -3012,11 +3012,11 @@
    "from": 0,
    "to": 1,
    "new_state": true,
-   "needs_scroll": false,
-   "t_click": 2002,
+   "needs_scroll": true,
+   "t_click": 2753,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -3034,7 +3034,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 2993,
+   "t_click": 3757,
    "box": [
     22,
     391,
@@ -3055,7 +3055,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 3958,
+   "t_click": 4739,
    "box": [
     204,
     391,
@@ -3076,7 +3076,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 4928,
+   "t_click": 5739,
    "box": [
     22,
     455,
@@ -3097,7 +3097,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5549,
+   "t_click": 6357,
    "box": [
     82,
     455,
@@ -3118,7 +3118,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6147,
+   "t_click": 6956,
    "box": [
     142,
     455,
@@ -3139,7 +3139,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6747,
+   "t_click": 7557,
    "box": [
     202,
     455,
@@ -3160,7 +3160,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 7364,
+   "t_click": 8156,
    "box": [
     22,
     521,
@@ -3181,7 +3181,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 8344,
+   "t_click": 9137,
    "box": [
     22,
     616,
@@ -3202,7 +3202,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 9254,
+   "t_click": 10047,
    "box": [
     292,
     616,
@@ -3223,7 +3223,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 10226,
+   "t_click": 11022,
    "box": [
     175,
     616,
@@ -3243,11 +3243,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 10886,
+   "needs_scroll": true,
+   "t_click": 12037,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -3265,7 +3265,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 11797,
+   "t_click": 12949,
    "box": [
     22,
     385,
@@ -3286,7 +3286,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 12708,
+   "t_click": 13860,
    "box": [
     204,
     385,
@@ -3307,7 +3307,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 13618,
+   "t_click": 14771,
    "box": [
     22,
     398,
@@ -3328,7 +3328,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 14527,
+   "t_click": 15680,
    "box": [
     22,
     616,
@@ -3349,7 +3349,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 15436,
+   "t_click": 16592,
    "box": [
     292,
     616,
@@ -3370,7 +3370,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 16346,
+   "t_click": 17503,
    "box": [
     175,
     616,
@@ -3390,11 +3390,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 16900,
+   "needs_scroll": true,
+   "t_click": 18414,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -3412,7 +3412,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 17810,
+   "t_click": 19323,
    "box": [
     22,
     385,
@@ -3433,7 +3433,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 18720,
+   "t_click": 20234,
    "box": [
     204,
     385,
@@ -3454,7 +3454,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 19630,
+   "t_click": 21151,
    "box": [
     22,
     616,
@@ -3475,7 +3475,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 20539,
+   "t_click": 22061,
    "box": [
     292,
     616,
@@ -3496,7 +3496,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 21457,
+   "t_click": 22971,
    "box": [
     175,
     616,
@@ -3516,11 +3516,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 22011,
+   "needs_scroll": true,
+   "t_click": 23882,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -3538,7 +3538,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 22918,
+   "t_click": 24792,
    "box": [
     22,
     385,
@@ -3559,7 +3559,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 23828,
+   "t_click": 25702,
    "box": [
     204,
     385,
@@ -3580,7 +3580,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 24738,
+   "t_click": 26613,
    "box": [
     22,
     616,
@@ -3601,7 +3601,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 25647,
+   "t_click": 27524,
    "box": [
     292,
     616,
@@ -3622,7 +3622,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 26556,
+   "t_click": 28434,
    "box": [
     175,
     616,
@@ -3642,11 +3642,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 27109,
+   "needs_scroll": true,
+   "t_click": 29343,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -3664,7 +3664,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 28020,
+   "t_click": 30254,
    "box": [
     22,
     385,
@@ -3685,7 +3685,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 28929,
+   "t_click": 31168,
    "box": [
     204,
     385,
@@ -3706,7 +3706,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 29840,
+   "t_click": 32080,
    "box": [
     22,
     616,
@@ -3727,7 +3727,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 30751,
+   "t_click": 32990,
    "box": [
     292,
     616,
@@ -3748,7 +3748,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 31663,
+   "t_click": 33902,
    "box": [
     175,
     616,
@@ -3768,11 +3768,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 32219,
+   "needs_scroll": true,
+   "t_click": 34811,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -3790,7 +3790,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 33127,
+   "t_click": 35722,
    "box": [
     22,
     385,
@@ -3811,7 +3811,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 34036,
+   "t_click": 36633,
    "box": [
     204,
     385,
@@ -3832,7 +3832,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 34948,
+   "t_click": 37543,
    "box": [
     22,
     616,
@@ -3853,7 +3853,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 35858,
+   "t_click": 38454,
    "box": [
     292,
     616,
@@ -3874,7 +3874,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 36768,
+   "t_click": 39364,
    "box": [
     175,
     616,
@@ -3894,11 +3894,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 37323,
+   "needs_scroll": true,
+   "t_click": 40275,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -3916,7 +3916,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 38233,
+   "t_click": 41184,
    "box": [
     22,
     385,
@@ -3937,7 +3937,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 39143,
+   "t_click": 42094,
    "box": [
     204,
     385,
@@ -3958,7 +3958,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 40053,
+   "t_click": 43004,
    "box": [
     22,
     616,
@@ -3979,7 +3979,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 40963,
+   "t_click": 43915,
    "box": [
     292,
     616,
@@ -4000,7 +4000,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 41874,
+   "t_click": 44826,
    "box": [
     175,
     616,
@@ -4020,11 +4020,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 42428,
+   "needs_scroll": true,
+   "t_click": 45735,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -4042,7 +4042,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 43338,
+   "t_click": 46645,
    "box": [
     22,
     385,
@@ -4063,7 +4063,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 44248,
+   "t_click": 47556,
    "box": [
     204,
     385,
@@ -4084,7 +4084,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 45159,
+   "t_click": 48467,
    "box": [
     22,
     616,
@@ -4105,7 +4105,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 46069,
+   "t_click": 49376,
    "box": [
     292,
     616,
@@ -4126,7 +4126,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 46978,
+   "t_click": 50285,
    "box": [
     175,
     616,
@@ -4146,11 +4146,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 47534,
+   "needs_scroll": true,
+   "t_click": 51196,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -4168,7 +4168,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 48442,
+   "t_click": 52106,
    "box": [
     22,
     385,
@@ -4189,7 +4189,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 49353,
+   "t_click": 53018,
    "box": [
     204,
     385,
@@ -4210,7 +4210,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 50263,
+   "t_click": 53930,
    "box": [
     22,
     616,
@@ -4231,7 +4231,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 51173,
+   "t_click": 54840,
    "box": [
     292,
     616,
@@ -4252,7 +4252,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 52084,
+   "t_click": 55750,
    "box": [
     175,
     616,
@@ -4272,11 +4272,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 52638,
+   "needs_scroll": true,
+   "t_click": 56661,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -4294,7 +4294,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 53546,
+   "t_click": 57571,
    "box": [
     22,
     385,
@@ -4315,7 +4315,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 54457,
+   "t_click": 58481,
    "box": [
     204,
     385,
@@ -4336,7 +4336,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 55367,
+   "t_click": 59391,
    "box": [
     22,
     616,
@@ -4357,7 +4357,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 56276,
+   "t_click": 60301,
    "box": [
     292,
     616,
@@ -4378,7 +4378,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 57186,
+   "t_click": 61212,
    "box": [
     175,
     616,
@@ -4398,11 +4398,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 57740,
+   "needs_scroll": true,
+   "t_click": 62122,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -4420,7 +4420,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 58650,
+   "t_click": 63032,
    "box": [
     22,
     385,
@@ -4441,7 +4441,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 59560,
+   "t_click": 63941,
    "box": [
     204,
     385,
@@ -4462,7 +4462,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 60470,
+   "t_click": 64852,
    "box": [
     22,
     616,
@@ -4483,7 +4483,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 61379,
+   "t_click": 65763,
    "box": [
     292,
     616,
@@ -4504,7 +4504,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 62289,
+   "t_click": 66671,
    "box": [
     175,
     616,
@@ -4524,11 +4524,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 62843,
+   "needs_scroll": true,
+   "t_click": 67582,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -4546,7 +4546,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 63754,
+   "t_click": 68491,
    "box": [
     22,
     385,
@@ -4567,7 +4567,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 64664,
+   "t_click": 69402,
    "box": [
     204,
     385,
@@ -4588,7 +4588,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 65574,
+   "t_click": 70312,
    "box": [
     22,
     616,
@@ -4609,7 +4609,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 66483,
+   "t_click": 71222,
    "box": [
     292,
     616,
@@ -4630,7 +4630,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 67392,
+   "t_click": 72131,
    "box": [
     175,
     616,
@@ -4650,11 +4650,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 67947,
+   "needs_scroll": true,
+   "t_click": 73042,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -4672,7 +4672,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 68854,
+   "t_click": 73952,
    "box": [
     22,
     385,
@@ -4693,7 +4693,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 69764,
+   "t_click": 74861,
    "box": [
     204,
     385,
@@ -4714,7 +4714,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 70674,
+   "t_click": 75772,
    "box": [
     22,
     616,
@@ -4735,7 +4735,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 71583,
+   "t_click": 76682,
    "box": [
     292,
     616,
@@ -4756,7 +4756,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 72492,
+   "t_click": 77592,
    "box": [
     175,
     616,
@@ -4776,11 +4776,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 73047,
+   "needs_scroll": true,
+   "t_click": 78500,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -4798,7 +4798,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 73956,
+   "t_click": 79411,
    "box": [
     22,
     385,
@@ -4819,7 +4819,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 74865,
+   "t_click": 80320,
    "box": [
     204,
     385,
@@ -4840,7 +4840,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 75775,
+   "t_click": 81231,
    "box": [
     22,
     616,
@@ -4861,7 +4861,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 76685,
+   "t_click": 82141,
    "box": [
     292,
     616,
@@ -4882,7 +4882,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 77594,
+   "t_click": 83051,
    "box": [
     175,
     616,
@@ -4902,11 +4902,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 78148,
+   "needs_scroll": true,
+   "t_click": 83960,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -4924,7 +4924,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 79058,
+   "t_click": 84869,
    "box": [
     22,
     385,
@@ -4945,7 +4945,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 79967,
+   "t_click": 85778,
    "box": [
     204,
     385,
@@ -4966,7 +4966,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 80877,
+   "t_click": 86687,
    "box": [
     22,
     616,
@@ -4987,7 +4987,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 81786,
+   "t_click": 87596,
    "box": [
     292,
     616,
@@ -5008,7 +5008,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 82695,
+   "t_click": 88506,
    "box": [
     175,
     616,
@@ -5028,11 +5028,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 83250,
+   "needs_scroll": true,
+   "t_click": 89416,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -5050,7 +5050,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 84159,
+   "t_click": 90326,
    "box": [
     22,
     385,
@@ -5071,7 +5071,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 85069,
+   "t_click": 91235,
    "box": [
     204,
     385,
@@ -5092,7 +5092,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 85979,
+   "t_click": 92146,
    "box": [
     22,
     616,
@@ -5113,7 +5113,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 86889,
+   "t_click": 93056,
    "box": [
     292,
     616,
@@ -5134,7 +5134,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 87798,
+   "t_click": 93966,
    "box": [
     175,
     616,
@@ -5154,11 +5154,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 88351,
+   "needs_scroll": true,
+   "t_click": 94875,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -5176,7 +5176,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 89259,
+   "t_click": 95783,
    "box": [
     22,
     385,
@@ -5197,7 +5197,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 90169,
+   "t_click": 96693,
    "box": [
     204,
     385,
@@ -5218,7 +5218,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 91079,
+   "t_click": 97602,
    "box": [
     22,
     616,
@@ -5239,7 +5239,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 91988,
+   "t_click": 98512,
    "box": [
     292,
     616,
@@ -5260,7 +5260,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 92899,
+   "t_click": 99421,
    "box": [
     175,
     616,
@@ -5280,11 +5280,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 93452,
+   "needs_scroll": true,
+   "t_click": 100330,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -5302,7 +5302,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 94361,
+   "t_click": 101240,
    "box": [
     22,
     385,
@@ -5323,7 +5323,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 95269,
+   "t_click": 102150,
    "box": [
     204,
     385,
@@ -5344,7 +5344,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 96179,
+   "t_click": 103062,
    "box": [
     22,
     616,
@@ -5365,7 +5365,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 97089,
+   "t_click": 103971,
    "box": [
     292,
     616,
@@ -5386,7 +5386,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 97999,
+   "t_click": 104882,
    "box": [
     175,
     616,
@@ -5406,11 +5406,11 @@
    "from": 10,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 98552,
+   "needs_scroll": true,
+   "t_click": 105791,
    "box": [
     204,
-    779,
+    391,
     174,
     58
    ],
@@ -5428,7 +5428,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 99462,
+   "t_click": 106700,
    "box": [
     22,
     385,
@@ -5449,7 +5449,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 100370,
+   "t_click": 107610,
    "box": [
     204,
     385,
@@ -5470,7 +5470,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 101280,
+   "t_click": 108522,
    "box": [
     22,
     616,
@@ -5491,7 +5491,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 102189,
+   "t_click": 109430,
    "box": [
     292,
     616,
@@ -5708,7 +5708,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1447.600000000035,
+  "first_gesture_ms": 1829.1000000000058,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

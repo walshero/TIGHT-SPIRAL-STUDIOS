@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — whose-draft.html
 
-build whose-draft.html · md5 b87549671dc03fc4feb9975e9655908d · crawled 2026-12-17T15:23:37+0000 · viewport 400x840
+build whose-draft.html · md5 b87549671dc03fc4feb9975e9655908d · crawled 2026-12-17T15:31:07+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

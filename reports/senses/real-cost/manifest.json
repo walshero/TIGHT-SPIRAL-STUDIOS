@@ -1,17 +1,17 @@
 {
  "build": "real-cost.html",
- "md5": "041f4192fd13e7425b4cc9a5853e608e",
- "sha256": "6d3d3d505568f3c2b18cf471bb8efd411d596c10082c4ec0aade4254daf27c21",
+ "md5": "8b44452f137b70b0ee122767a6c6d37e",
+ "sha256": "b36744494ac6811714e4d947b4dbceb6fa3c871a134d750dba2796c4a47269c9",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T19:17:26+0000",
+ "crawled": "2026-12-17T15:30:45+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
    "n": 0,
-   "sig": "bc06d04a8025",
+   "sig": "46c2df7803b3",
    "reached_by": "cold load",
    "png": "states/00.png",
    "aria": "states/00.aria.txt",
@@ -64,12 +64,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 737,
+     "y": 996,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO The Hours",
@@ -82,12 +82,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 737,
+     "y": 996,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE The Book",
@@ -100,12 +100,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 804,
+     "y": 1063,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "FOUR The Whole Bill",
@@ -118,12 +118,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 804,
+     "y": 1063,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Cost per round trip",
@@ -136,7 +136,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1308,
+     "y": 1567,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -154,7 +154,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1402,
+     "y": 1661,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -172,7 +172,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1527,
+     "y": 1785,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -190,7 +190,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1665,
+     "y": 1923,
      "w": 150,
      "h": 44,
      "hw": 150,
@@ -208,7 +208,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1723,
+     "y": 1981,
      "w": 177,
      "h": 44,
      "hw": 177,
@@ -226,7 +226,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 209,
-     "y": 1834,
+     "y": 2092,
      "w": 169,
      "h": 44,
      "hw": 169,
@@ -244,7 +244,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 1990,
+     "y": 2248,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -262,7 +262,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1990,
+     "y": 2248,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -270,7 +270,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER ONE \u00b7 SHOWING UP\n\nThe Commute\n\nGetting to campus costs a little each day. That \"little,\" times every time you show up, is a number worth seeing whole \u2014 because it's the cost of consistency, and you're already paying it.\n\nONE ROUND TRIP TO CAMPUS (YOUR EXAMPLE)\n\n$8.00\n\nGas + parking, or a transit fare \u2014 set it to yours.\n\nCost per round trip\n\n$8.00\n\nClass meetings you travel to per week\n\n3\n\nWeeks you're counting\n\n15 is one semester. Slide to 60 to see a two-year degree.\n\n15\n\nBefore the arithmetic \u2014 what does showing up add to over that time?\n\nShow me the total\nNext: the hours \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER ONE \u00b7 SHOWING UP\n\nThe Commute\n\nGetting to campus costs a little each day. That \"little,\" times every time you show up, is a number worth seeing whole \u2014 because it's the cost of consistency, and you're already paying it.\n\nONE ROUND TRIP TO CAMPUS (YOUR EXAMPLE)\n\n$8.00\n\nGas + parking, or a transit fare \u2014 set it to yours.\n\nCost per round trip\n\n$8.00\n\nClass meetings you travel to per week\n\n3\n\nWeeks you're counting\n\n15 is one semester. Slide to 60 to see a two-year degree.\n\n15\n\nBefore the arithmetic \u2014 what does showing up add to over that time?\n\nShow me the total\nNext: the hours \u203a\nBack\nHome",
    "headings": [
     "Real cost \u2014 the small number, at the size of a whole semester.",
     "The Commute"
@@ -278,7 +278,7 @@
   },
   {
    "n": 1,
-   "sig": "8e747aa255bd",
+   "sig": "3edcbed2dda7",
    "reached_by": "step 1: TWO The Hours",
    "png": "states/01.png",
    "aria": "states/01.aria.txt",
@@ -331,12 +331,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 737,
+     "y": 996,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO The Hours",
@@ -349,12 +349,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 737,
+     "y": 996,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE The Book",
@@ -367,12 +367,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 804,
+     "y": 1063,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "FOUR The Whole Bill",
@@ -385,12 +385,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 804,
+     "y": 1063,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Study hours",
@@ -403,7 +403,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1333,
+     "y": 1592,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -421,7 +421,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1479,
+     "y": 1737,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -439,7 +439,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1572,
+     "y": 1831,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -457,7 +457,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1718,
+     "y": 1977,
      "w": 266,
      "h": 44,
      "hw": 266,
@@ -475,7 +475,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1856,
+     "y": 2115,
      "w": 150,
      "h": 44,
      "hw": 150,
@@ -493,7 +493,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1914,
+     "y": 2173,
      "w": 188,
      "h": 44,
      "hw": 188,
@@ -511,7 +511,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 2025,
+     "y": 2284,
      "w": 189,
      "h": 60,
      "hw": 189,
@@ -529,7 +529,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 223,
-     "y": 2025,
+     "y": 2284,
      "w": 155,
      "h": 60,
      "hw": 155,
@@ -547,7 +547,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2197,
+     "y": 2456,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -565,7 +565,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2197,
+     "y": 2456,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -573,7 +573,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER TWO \u00b7 WHAT YOU'RE ALREADY GIVING\n\nThe Hours\n\nA course has a price in dollars. It also has a price in hours \u2014 most of them the wrap-around no syllabus counts. Here's the whole investment you're already making, and what one hour of it is worth against the credential.\n\nHOURS ONE 3-CREDIT COURSE ASKS OF A TERM (YOUR EXAMPLE)\n\n135\n\nSeat, study, commute, childcare \u2014 the real total.\n\nSeat + study hours per week\n\n6\n\nCommute + childcare hours per week\n\nThe invisible wrap-around \u2014 the labor that gets you to the seat.\n\n3\n\nWeeks in the term\n\n15\n\nWhat finishing this course is worth to you\n\nToward the degree, the job, the transfer \u2014 your number, not a market price.\n\n$3,500\n\nBefore the arithmetic \u2014 how many total hours does the term ask?\n\nShow me the hours\n\u2039 Back: the commute\nNext: the book \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER TWO \u00b7 WHAT YOU'RE ALREADY GIVING\n\nThe Hours\n\nA course has a price in dollars. It also has a price in hours \u2014 most of them the wrap-around no syllabus counts. Here's the whole investment you're already making, and what one hour of it is worth against the credential.\n\nHOURS ONE 3-CREDIT COURSE ASKS OF A TERM (YOUR EXAMPLE)\n\n135\n\nSeat, study, commute, childcare \u2014 the real total.\n\nSeat + study hours per week\n\n6\n\nCommute + childcare hours per week\n\nThe invisible wrap-around \u2014 the labor that gets you to the seat.\n\n3\n\nWeeks in the term\n\n15\n\nWhat finishing this course is worth to you\n\nToward the degree, the job, the transfer \u2014 your number, not a market price.\n\n$3,500\n\nBefore the arithmetic \u2014 how many total hours does the term ask?\n\nShow me the hours\n\u2039 Back: the commute\nNext: the book \u203a\nBack\nHome",
    "headings": [
     "Real cost \u2014 the small number, at the size of a whole semester.",
     "The Hours"
@@ -581,7 +581,7 @@
   },
   {
    "n": 2,
-   "sig": "11b8fdca73c4",
+   "sig": "b46e48853ed7",
    "reached_by": "step 2: THREE The Book",
    "png": "states/02.png",
    "aria": "states/02.aria.txt",
@@ -634,12 +634,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 737,
+     "y": 996,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO The Hours",
@@ -652,12 +652,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 737,
+     "y": 996,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE The Book",
@@ -670,12 +670,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 804,
+     "y": 1063,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "FOUR The Whole Bill",
@@ -688,12 +688,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 804,
+     "y": 1063,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Sticker price",
@@ -706,7 +706,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1308,
+     "y": 1567,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -724,7 +724,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1454,
+     "y": 1713,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -742,7 +742,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1548,
+     "y": 1806,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -760,7 +760,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1686,
+     "y": 1944,
      "w": 150,
      "h": 44,
      "hw": 150,
@@ -778,7 +778,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1744,
+     "y": 2002,
      "w": 209,
      "h": 44,
      "hw": 209,
@@ -796,7 +796,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1855,
+     "y": 2113,
      "w": 161,
      "h": 60,
      "hw": 161,
@@ -814,7 +814,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 195,
-     "y": 1855,
+     "y": 2113,
      "w": 183,
      "h": 60,
      "hw": 183,
@@ -832,7 +832,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2027,
+     "y": 2285,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -850,7 +850,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2027,
+     "y": 2285,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -858,7 +858,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER THREE \u00b7 COST PER USE\n\nThe Book\n\nThe sticker on a textbook is one number. What it actually costs you each time it does its job is another \u2014 and the smart path you chose is a number the sticker never shows.\n\nA TEXTBOOK'S LIST PRICE (YOUR EXAMPLE)\n\n$220\n\nSet the sticker, then the path you actually took.\n\nSticker (new) price\n\n$220\n\nWhat your path actually cost\n\nUsed, rental, OER, or the library reserve \u2014 slide to $0 if it was free.\n\n$45\n\nTimes you'll open it this term\n\n40\n\nBefore the arithmetic \u2014 what does it cost each time you open it?\n\nShow me cost per use\n\u2039 Back: the hours\nNext: the whole bill \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER THREE \u00b7 COST PER USE\n\nThe Book\n\nThe sticker on a textbook is one number. What it actually costs you each time it does its job is another \u2014 and the smart path you chose is a number the sticker never shows.\n\nA TEXTBOOK'S LIST PRICE (YOUR EXAMPLE)\n\n$220\n\nSet the sticker, then the path you actually took.\n\nSticker (new) price\n\n$220\n\nWhat your path actually cost\n\nUsed, rental, OER, or the library reserve \u2014 slide to $0 if it was free.\n\n$45\n\nTimes you'll open it this term\n\n40\n\nBefore the arithmetic \u2014 what does it cost each time you open it?\n\nShow me cost per use\n\u2039 Back: the hours\nNext: the whole bill \u203a\nBack\nHome",
    "headings": [
     "Real cost \u2014 the small number, at the size of a whole semester.",
     "The Book"
@@ -866,7 +866,7 @@
   },
   {
    "n": 3,
-   "sig": "97efa2423735",
+   "sig": "5c36b8901c2c",
    "reached_by": "step 3: FOUR The Whole Bill",
    "png": "states/03.png",
    "aria": "states/03.aria.txt",
@@ -919,12 +919,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 737,
+     "y": 996,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO The Hours",
@@ -937,12 +937,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 737,
+     "y": 996,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE The Book",
@@ -955,12 +955,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 804,
+     "y": 1063,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "FOUR The Whole Bill",
@@ -973,12 +973,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 804,
+     "y": 1063,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Tuition",
@@ -991,7 +991,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1312,
+     "y": 1571,
      "w": 266,
      "h": 44,
      "hw": 266,
@@ -1009,7 +1009,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1437,
+     "y": 1695,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -1027,7 +1027,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": 1530,
+     "y": 1789,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -1045,7 +1045,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1668,
+     "y": 1927,
      "w": 150,
      "h": 44,
      "hw": 150,
@@ -1063,7 +1063,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 1726,
+     "y": 1985,
      "w": 252,
      "h": 44,
      "hw": 252,
@@ -1081,7 +1081,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 1837,
+     "y": 2096,
      "w": 161,
      "h": 60,
      "hw": 161,
@@ -1099,7 +1099,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 195,
-     "y": 1837,
+     "y": 2096,
      "w": 183,
      "h": 60,
      "hw": 183,
@@ -1117,7 +1117,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2009,
+     "y": 2268,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -1135,7 +1135,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2009,
+     "y": 2268,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -1143,7 +1143,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER FOUR \u00b7 THE WHOLE NUMBER\n\nThe Whole Bill\n\nA tuition line is rarely the whole number. Fees and materials get added later; aid comes off. Put every piece on screen at once and you see the real total early enough to plan for it \u2014 which is the whole point.\n\nA COURSE'S TUITION LINE (YOUR EXAMPLE)\n\n$1,050\n\nThen the add-ons, then the aid.\n\nTuition line you were quoted\n\n$1,050\n\nAdd-ons nobody names up front\n\nLab fee, materials, course fee.\n\n$180\n\nAid / scholarship applied to this course\n\n$600\n\nBefore the arithmetic \u2014 what's the real total, before aid?\n\nShow me the whole number\n\u2039 Back: the book\nSee what you read \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER FOUR \u00b7 THE WHOLE NUMBER\n\nThe Whole Bill\n\nA tuition line is rarely the whole number. Fees and materials get added later; aid comes off. Put every piece on screen at once and you see the real total early enough to plan for it \u2014 which is the whole point.\n\nA COURSE'S TUITION LINE (YOUR EXAMPLE)\n\n$1,050\n\nThen the add-ons, then the aid.\n\nTuition line you were quoted\n\n$1,050\n\nAdd-ons nobody names up front\n\nLab fee, materials, course fee.\n\n$180\n\nAid / scholarship applied to this course\n\n$600\n\nBefore the arithmetic \u2014 what's the real total, before aid?\n\nShow me the whole number\n\u2039 Back: the book\nSee what you read \u203a\nBack\nHome",
    "headings": [
     "Real cost \u2014 the small number, at the size of a whole semester.",
     "The Whole Bill"
@@ -1294,7 +1294,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": -277,
+     "y": -278,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -1428,7 +1428,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER FOUR \u00b7 THE WHOLE NUMBER\n\nThe Whole Bill\n\nA tuition line is rarely the whole number. Fees and materials get added later; aid comes off. Put every piece on screen at once and you see the real total early enough to plan for it \u2014 which is the whole point.\n\nA COURSE'S TUITION LINE (YOUR EXAMPLE)\n\n$1,050\n\nThen the add-ons, then the aid.\n\nTuition line you were quoted\n\n$1,050\n\nAdd-ons nobody names up front\n\nLab fee, materials, course fee.\n\n$180\n\nAid / scholarship applied to this course\n\n$600\n\nBefore the arithmetic \u2014 what's the real total, before aid?\n\nShow me the whole number\n\nTHE WHOLE NUMBER \u2014 WHAT YOU PAY, AND WHAT AID ALREADY COVERS\n\nThe gap after aid\nAid, already working for you\n\nTHE READING\n\nThe whole number is $1,230. The tuition line read $1,050, but once fees and materials are named it's $1,230. Aid already covers $600 \u2014 about 49% \u2014 leaving a $630 gap you can now see in time to plan for.\n\nWHAT THE TUITION LINE HID\n\nA tuition quote hid the add-ons ($180) and the real denominator aid is measured against: aid covers 49% of the whole number, not of tuition alone. Naming every piece turns a later surprise into an early, plannable figure.\n\nSAY IT PLAINLY\n\n\u201cNow I know the real total up front \u2014 not the half of it they printed first.\u201d\n\nTrains \u2014 Assumptions (aid's real denominator is the whole number, not tuition) \u00b7 Communication (name the total up front).\n\n\u2039 Back: the book\nSee what you read \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER FOUR \u00b7 THE WHOLE NUMBER\n\nThe Whole Bill\n\nA tuition line is rarely the whole number. Fees and materials get added later; aid comes off. Put every piece on screen at once and you see the real total early enough to plan for it \u2014 which is the whole point.\n\nA COURSE'S TUITION LINE (YOUR EXAMPLE)\n\n$1,050\n\nThen the add-ons, then the aid.\n\nTuition line you were quoted\n\n$1,050\n\nAdd-ons nobody names up front\n\nLab fee, materials, course fee.\n\n$180\n\nAid / scholarship applied to this course\n\n$600\n\nBefore the arithmetic \u2014 what's the real total, before aid?\n\nShow me the whole number\n\nTHE WHOLE NUMBER \u2014 WHAT YOU PAY, AND WHAT AID ALREADY COVERS\n\nThe gap after aid\nAid, already working for you\n\nTHE READING\n\nThe whole number is $1,230. The tuition line read $1,050, but once fees and materials are named it's $1,230. Aid already covers $600 \u2014 about 49% \u2014 leaving a $630 gap you can now see in time to plan for.\n\nWHAT THE TUITION LINE HID\n\nA tuition quote hid the add-ons ($180) and the real denominator aid is measured against: aid covers 49% of the whole number, not of tuition alone. Naming every piece turns a later surprise into an early, plannable figure.\n\nSAY IT PLAINLY\n\n\u201cNow I know the real total up front \u2014 not the half of it they printed first.\u201d\n\nTrains \u2014 Assumptions (aid's real denominator is the whole number, not tuition) \u00b7 Communication (name the total up front).\n\n\u2039 Back: the book\nSee what you read \u203a\nBack\nHome",
    "headings": [
     "Real cost \u2014 the small number, at the size of a whole semester.",
     "The Whole Bill"
@@ -1489,7 +1489,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -1028,
+     "y": -1027,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -1507,7 +1507,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": -1028,
+     "y": -1027,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -1525,7 +1525,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": -961,
+     "y": -960,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -1543,7 +1543,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": -961,
+     "y": -960,
      "w": 174,
      "h": 59,
      "hw": 174,
@@ -1561,7 +1561,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": -457,
+     "y": -456,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -1579,7 +1579,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": -311,
+     "y": -310,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -1713,7 +1713,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER THREE \u00b7 COST PER USE\n\nThe Book\n\nThe sticker on a textbook is one number. What it actually costs you each time it does its job is another \u2014 and the smart path you chose is a number the sticker never shows.\n\nA TEXTBOOK'S LIST PRICE (YOUR EXAMPLE)\n\n$220\n\nSet the sticker, then the path you actually took.\n\nSticker (new) price\n\n$220\n\nWhat your path actually cost\n\nUsed, rental, OER, or the library reserve \u2014 slide to $0 if it was free.\n\n$45\n\nTimes you'll open it this term\n\n40\n\nBefore the arithmetic \u2014 what does it cost each time you open it?\n\nShow me cost per use\n\nTHE STICKER, AND WHAT YOUR RESOURCEFULNESS KEPT\n\nWhat the path actually cost\nWhat smart sourcing kept in your pocket\n\nTHE READING\n\nIt's $1.13 each time. The path you chose cost $45; opened 40 times, that's $1.13 each \u2014 versus $5.50 at the $220 sticker. The $175 difference is what smart sourcing kept.\n\nWHAT THE STICKER HID\n\nThe sticker hid cost per use \u2014 the number that matters for a tool you reuse. And re-reading in a second language isn't slower, it's thorough: more opens push the cost-per-use down, so extra passes make each dollar work harder.\n\nSAY IT PLAINLY\n\n\u201cI didn't pay $220 \u2014 I paid about $1.13 each time I actually used it.\u201d\n\nTrains \u2014 Calculation (cost per use) \u00b7 Assumptions (re-reading is thoroughness \u2014 more uses, lower cost each).\n\n\u2039 Back: the hours\nNext: the whole bill \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER THREE \u00b7 COST PER USE\n\nThe Book\n\nThe sticker on a textbook is one number. What it actually costs you each time it does its job is another \u2014 and the smart path you chose is a number the sticker never shows.\n\nA TEXTBOOK'S LIST PRICE (YOUR EXAMPLE)\n\n$220\n\nSet the sticker, then the path you actually took.\n\nSticker (new) price\n\n$220\n\nWhat your path actually cost\n\nUsed, rental, OER, or the library reserve \u2014 slide to $0 if it was free.\n\n$45\n\nTimes you'll open it this term\n\n40\n\nBefore the arithmetic \u2014 what does it cost each time you open it?\n\nShow me cost per use\n\nTHE STICKER, AND WHAT YOUR RESOURCEFULNESS KEPT\n\nWhat the path actually cost\nWhat smart sourcing kept in your pocket\n\nTHE READING\n\nIt's $1.13 each time. The path you chose cost $45; opened 40 times, that's $1.13 each \u2014 versus $5.50 at the $220 sticker. The $175 difference is what smart sourcing kept.\n\nWHAT THE STICKER HID\n\nThe sticker hid cost per use \u2014 the number that matters for a tool you reuse. And re-reading in a second language isn't slower, it's thorough: more opens push the cost-per-use down, so extra passes make each dollar work harder.\n\nSAY IT PLAINLY\n\n\u201cI didn't pay $220 \u2014 I paid about $1.13 each time I actually used it.\u201d\n\nTrains \u2014 Calculation (cost per use) \u00b7 Assumptions (re-reading is thoroughness \u2014 more uses, lower cost each).\n\n\u2039 Back: the hours\nNext: the whole bill \u203a\nBack\nHome",
    "headings": [
     "Real cost \u2014 the small number, at the size of a whole semester.",
     "The Book"
@@ -1864,7 +1864,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": -439,
+     "y": -440,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -2016,7 +2016,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER TWO \u00b7 WHAT YOU'RE ALREADY GIVING\n\nThe Hours\n\nA course has a price in dollars. It also has a price in hours \u2014 most of them the wrap-around no syllabus counts. Here's the whole investment you're already making, and what one hour of it is worth against the credential.\n\nHOURS ONE 3-CREDIT COURSE ASKS OF A TERM (YOUR EXAMPLE)\n\n135\n\nSeat, study, commute, childcare \u2014 the real total.\n\nSeat + study hours per week\n\n6\n\nCommute + childcare hours per week\n\nThe invisible wrap-around \u2014 the labor that gets you to the seat.\n\n3\n\nWeeks in the term\n\n15\n\nWhat finishing this course is worth to you\n\nToward the degree, the job, the transfer \u2014 your number, not a market price.\n\n$3,500\n\nBefore the arithmetic \u2014 how many total hours does the term ask?\n\nShow me the hours\n\nTHE HOURS, AND THE HALF NOBODY COUNTS\n\nHours the syllabus counts\nWrap-around it never counts\n\nTHE READING\n\nIt's 135 hours. This course runs on 9 hours a week across 15 weeks. Measured against the $3,500 finishing is worth to you, each hour carries about $25.93.\n\nWHAT THE DOLLAR STICKER HID\n\nThe dollar sticker hid the real denominator \u2014 hours, and most of them unpaid: 45 of these 135 are commute and childcare no syllabus counts. The $25.93/hour only lands when the course finishes, so the hidden variable is persistence, not the rate.\n\nSAY IT PLAINLY\n\n\u201cI'm already putting in the hours \u2014 this just shows me what each one is worth.\u201d\n\nTrains \u2014 Interpretation (a course priced in hours) \u00b7 Communication (name the value of your own time).\n\n\u2039 Back: the commute\nNext: the book \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER TWO \u00b7 WHAT YOU'RE ALREADY GIVING\n\nThe Hours\n\nA course has a price in dollars. It also has a price in hours \u2014 most of them the wrap-around no syllabus counts. Here's the whole investment you're already making, and what one hour of it is worth against the credential.\n\nHOURS ONE 3-CREDIT COURSE ASKS OF A TERM (YOUR EXAMPLE)\n\n135\n\nSeat, study, commute, childcare \u2014 the real total.\n\nSeat + study hours per week\n\n6\n\nCommute + childcare hours per week\n\nThe invisible wrap-around \u2014 the labor that gets you to the seat.\n\n3\n\nWeeks in the term\n\n15\n\nWhat finishing this course is worth to you\n\nToward the degree, the job, the transfer \u2014 your number, not a market price.\n\n$3,500\n\nBefore the arithmetic \u2014 how many total hours does the term ask?\n\nShow me the hours\n\nTHE HOURS, AND THE HALF NOBODY COUNTS\n\nHours the syllabus counts\nWrap-around it never counts\n\nTHE READING\n\nIt's 135 hours. This course runs on 9 hours a week across 15 weeks. Measured against the $3,500 finishing is worth to you, each hour carries about $25.93.\n\nWHAT THE DOLLAR STICKER HID\n\nThe dollar sticker hid the real denominator \u2014 hours, and most of them unpaid: 45 of these 135 are commute and childcare no syllabus counts. The $25.93/hour only lands when the course finishes, so the hidden variable is persistence, not the rate.\n\nSAY IT PLAINLY\n\n\u201cI'm already putting in the hours \u2014 this just shows me what each one is worth.\u201d\n\nTrains \u2014 Interpretation (a course priced in hours) \u00b7 Communication (name the value of your own time).\n\n\u2039 Back: the commute\nNext: the book \u203a\nBack\nHome",
    "headings": [
     "Real cost \u2014 the small number, at the size of a whole semester.",
     "The Hours"
@@ -2185,7 +2185,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 24,
-     "y": -147,
+     "y": -148,
      "w": 278,
      "h": 44,
      "hw": 278,
@@ -2203,7 +2203,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": -9,
+     "y": -10,
      "w": 150,
      "h": 44,
      "hw": 150,
@@ -2221,7 +2221,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 45,
-     "y": 49,
+     "y": 48,
      "w": 177,
      "h": 44,
      "hw": 177,
@@ -2283,7 +2283,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER ONE \u00b7 SHOWING UP\n\nThe Commute\n\nGetting to campus costs a little each day. That \"little,\" times every time you show up, is a number worth seeing whole \u2014 because it's the cost of consistency, and you're already paying it.\n\nONE ROUND TRIP TO CAMPUS (YOUR EXAMPLE)\n\n$8.00\n\nGas + parking, or a transit fare \u2014 set it to yours.\n\nCost per round trip\n\n$8.00\n\nClass meetings you travel to per week\n\n3\n\nWeeks you're counting\n\n15 is one semester. Slide to 60 to see a two-year degree.\n\n15\n\nBefore the arithmetic \u2014 what does showing up add to over that time?\n\nShow me the total\n\nONE TRIP VS. EVERY OTHER TRIP YOU MAKE\n\nThe trip you see today\nThe trips the day doesn't show\n\nTHE READING\n\nIt comes to $360. At $8.00 a trip, showing up 3 times a week for 15 weeks is 45 trips \u2014 the cost of consistency.\n\nWHAT THE DAY HID\n\nThe hidden variable is how often, not how much. $8.00 feels like nothing; the 45-trip denominator is what makes it real. And there's a second cost the money never shows: at ~50 minutes a round trip, that's about 38 hours \u2014 time you've invested getting to the seat.\n\nSAY IT PLAINLY\n\n\u201cIt's not the $8.00 \u2014 it's the $8.00 times every time I show up.\u201d\n\nTrains \u2014 Calculation (scale by frequency) \u00b7 Assumptions (the hidden variable is how often, not how much).\n\nNext: the hours \u203a\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nNUMBER ONE \u00b7 SHOWING UP\n\nThe Commute\n\nGetting to campus costs a little each day. That \"little,\" times every time you show up, is a number worth seeing whole \u2014 because it's the cost of consistency, and you're already paying it.\n\nONE ROUND TRIP TO CAMPUS (YOUR EXAMPLE)\n\n$8.00\n\nGas + parking, or a transit fare \u2014 set it to yours.\n\nCost per round trip\n\n$8.00\n\nClass meetings you travel to per week\n\n3\n\nWeeks you're counting\n\n15 is one semester. Slide to 60 to see a two-year degree.\n\n15\n\nBefore the arithmetic \u2014 what does showing up add to over that time?\n\nShow me the total\n\nONE TRIP VS. EVERY OTHER TRIP YOU MAKE\n\nThe trip you see today\nThe trips the day doesn't show\n\nTHE READING\n\nIt comes to $360. At $8.00 a trip, showing up 3 times a week for 15 weeks is 45 trips \u2014 the cost of consistency.\n\nWHAT THE DAY HID\n\nThe hidden variable is how often, not how much. $8.00 feels like nothing; the 45-trip denominator is what makes it real. And there's a second cost the money never shows: at ~50 minutes a round trip, that's about 38 hours \u2014 time you've invested getting to the seat.\n\nSAY IT PLAINLY\n\n\u201cIt's not the $8.00 \u2014 it's the $8.00 times every time I show up.\u201d\n\nTrains \u2014 Calculation (scale by frequency) \u00b7 Assumptions (the hidden variable is how often, not how much).\n\nNext: the hours \u203a\nBack\nHome",
    "headings": [
     "Real cost \u2014 the small number, at the size of a whole semester.",
     "The Commute"
@@ -2291,7 +2291,7 @@
   },
   {
    "n": 8,
-   "sig": "28df4132773e",
+   "sig": "74991bf4d394",
    "reached_by": "step 14: See what you read \u203a",
    "png": "states/08.png",
    "aria": "states/08.aria.txt",
@@ -2344,12 +2344,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 737,
+     "y": 996,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "TWO The Hours",
@@ -2362,12 +2362,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 737,
+     "y": 996,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "THREE The Book",
@@ -2380,12 +2380,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 804,
+     "y": 1063,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "FOUR The Whole Bill",
@@ -2398,12 +2398,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 204,
-     "y": 804,
+     "y": 1063,
      "w": 174,
      "h": 59,
      "hw": 174,
      "hh": 59,
-     "inView": true
+     "inView": false
     },
     {
      "name": "\u2039 the iSLO Suite",
@@ -2416,7 +2416,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 22,
-     "y": 2133,
+     "y": 2392,
      "w": 104,
      "h": 16,
      "hw": 104,
@@ -2434,7 +2434,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 146,
-     "y": 2133,
+     "y": 2392,
      "w": 85,
      "h": 16,
      "hw": 85,
@@ -2452,7 +2452,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 252,
-     "y": 2133,
+     "y": 2392,
      "w": 113,
      "h": 16,
      "hw": 113,
@@ -2470,7 +2470,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 2301,
+     "y": 2559,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -2488,7 +2488,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 2301,
+     "y": 2559,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -2496,7 +2496,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 14, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nYOUR REAL-COST READING\n\nFour small numbers, four real ones.\n\nEvery one of these was already true about your life \u2014 the arithmetic just made it visible and plannable. Change any control and it re-reads: the numbers follow you, not the other way around.\n\nTHE COMMUTE\nThe commute: $8.00/trip \u00d7 45 trips = $360 (+~38 hrs).\nTHE HOURS\nThe hours: 135 hrs (45 uncounted) \u00b7 ~$25.93/hr.\nTHE BOOK\nThe book: $45 \u00f7 40 uses = $1.13/use ($175 kept).\nTHE WHOLE BILL\nThe bill: $1,230 whole \u2212 $600 aid = $630 gap.\nTHE ONE MOVE, FOUR TIMES\n\nTake the number they show you. Ask what it really is \u2014 times how often, over how long, out of what whole. The answer is almost never the headline, and seeing it isn't bad news: it's the difference between a surprise and a plan. Your time, your resourcefulness, and the aid already working for you are assets on this ledger \u2014 name them, and the whole number stops being scary and starts being yours.\n\nMethod, not market. Every headline on this page is an editable example you set; the page only multiplies, divides, and adds the numbers you give it \u2014 it asserts no prices about MassBay or anywhere. Source: your own inputs and simple arithmetic. Last-verified 2026-07-30.\n\nOutcome. Built for MassBay iSLO 2 (Quantitative Skills), for the lives MassBay students actually lead. Measured on the AAC&U Quantitative Literacy VALUE dimensions \u2014 Interpretation, Calculation, Assumptions, Communication. No locally-normed MassBay QL rubric exists yet; these criteria are suite-proposed.\n\n\u2039 the iSLO Suite \u00a0\u00b7\u00a0 Sticker Price \u00a0\u00b7\u00a0 studio front door \u00a0\u00b7\u00a0 CC BY-NC-ND 4.0\n\nBack\nHome",
+   "text": "Studio\nCabinet\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY ISLO 2 \u2014 QUANTITATIVE SKILLS\n\nReal cost \u2014 the small number, at the size of a whole semester.\n\nA trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life \u2014 commuting, working, parenting, learning in a second language \u2014 and it becomes something you can actually plan around.\n\nYou set every number. The page only multiplies, divides, and adds what you tell it \u2014 no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart.\n\nGUESS \u00b7 DO THE ARITHMETIC \u00b7 SEE WHAT IT HID \u00b7 SAY IT PLAINLY\n\nONE\nThe Commute\nTWO\nThe Hours\nTHREE\nThe Book\nFOUR\nThe Whole Bill\n\nYOUR REAL-COST READING\n\nFour small numbers, four real ones.\n\nEvery one of these was already true about your life \u2014 the arithmetic just made it visible and plannable. Change any control and it re-reads: the numbers follow you, not the other way around.\n\nTHE COMMUTE\nThe commute: $8.00/trip \u00d7 45 trips = $360 (+~38 hrs).\nTHE HOURS\nThe hours: 135 hrs (45 uncounted) \u00b7 ~$25.93/hr.\nTHE BOOK\nThe book: $45 \u00f7 40 uses = $1.13/use ($175 kept).\nTHE WHOLE BILL\nThe bill: $1,230 whole \u2212 $600 aid = $630 gap.\nTHE ONE MOVE, FOUR TIMES\n\nTake the number they show you. Ask what it really is \u2014 times how often, over how long, out of what whole. The answer is almost never the headline, and seeing it isn't bad news: it's the difference between a surprise and a plan. Your time, your resourcefulness, and the aid already working for you are assets on this ledger \u2014 name them, and the whole number stops being scary and starts being yours.\n\nMethod, not market. Every headline on this page is an editable example you set; the page only multiplies, divides, and adds the numbers you give it \u2014 it asserts no prices about MassBay or anywhere. Source: your own inputs and simple arithmetic. Last-verified 2026-07-30.\n\nOutcome. Built for MassBay iSLO 2 (Quantitative Skills), for the lives MassBay students actually lead. Measured on the AAC&U Quantitative Literacy VALUE dimensions \u2014 Interpretation, Calculation, Assumptions, Communication. No locally-normed MassBay QL rubric exists yet; these criteria are suite-proposed.\n\n\u2039 the iSLO Suite \u00a0\u00b7\u00a0 Sticker Price \u00a0\u00b7\u00a0 studio front door \u00a0\u00b7\u00a0 CC BY-NC-ND 4.0\n\nBack\nHome",
    "headings": [
     "Real cost \u2014 the small number, at the size of a whole semester.",
     "Four small numbers, four real ones.",
@@ -2511,11 +2511,11 @@
    "from": 0,
    "to": 0,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 1455,
+   "needs_scroll": true,
+   "t_click": 1832,
    "box": [
     22,
-    737,
+    390,
     174,
     59
    ],
@@ -2532,11 +2532,11 @@
    "from": 0,
    "to": 1,
    "new_state": true,
-   "needs_scroll": false,
-   "t_click": 2014,
+   "needs_scroll": true,
+   "t_click": 2764,
    "box": [
     204,
-    737,
+    390,
     174,
     59
    ],
@@ -2553,11 +2553,11 @@
    "from": 1,
    "to": 2,
    "new_state": true,
-   "needs_scroll": false,
-   "t_click": 2662,
+   "needs_scroll": true,
+   "t_click": 3776,
    "box": [
     22,
-    804,
+    390,
     174,
     59
    ],
@@ -2574,11 +2574,11 @@
    "from": 2,
    "to": 3,
    "new_state": true,
-   "needs_scroll": false,
-   "t_click": 3310,
+   "needs_scroll": true,
+   "t_click": 4774,
    "box": [
     204,
-    804,
+    390,
     174,
     59
    ],
@@ -2596,7 +2596,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 4315,
+   "t_click": 5776,
    "box": [
     45,
     489,
@@ -2617,7 +2617,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 5352,
+   "t_click": 6806,
    "box": [
     22,
     600,
@@ -2638,7 +2638,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 6263,
+   "t_click": 7722,
    "box": [
     45,
     489,
@@ -2659,7 +2659,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 7267,
+   "t_click": 8721,
    "box": [
     22,
     600,
@@ -2680,7 +2680,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 8179,
+   "t_click": 9634,
    "box": [
     45,
     489,
@@ -2701,7 +2701,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 9186,
+   "t_click": 10638,
    "box": [
     22,
     600,
@@ -2722,7 +2722,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 10096,
+   "t_click": 11553,
    "box": [
     45,
     505,
@@ -2743,7 +2743,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 11098,
+   "t_click": 12554,
    "box": [
     209,
     616,
@@ -2764,7 +2764,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 12011,
+   "t_click": 13469,
    "box": [
     223,
     600,
@@ -2785,7 +2785,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 12923,
+   "t_click": 14384,
    "box": [
     195,
     600,
@@ -2806,7 +2806,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 13834,
+   "t_click": 15299,
    "box": [
     195,
     600,
@@ -2826,11 +2826,11 @@
    "from": 8,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 14476,
+   "needs_scroll": true,
+   "t_click": 16305,
    "box": [
     204,
-    737,
+    390,
     174,
     59
    ],
@@ -2847,11 +2847,11 @@
    "from": 1,
    "to": 2,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 15031,
+   "needs_scroll": true,
+   "t_click": 17221,
    "box": [
     22,
-    804,
+    390,
     174,
     59
    ],
@@ -2868,11 +2868,11 @@
    "from": 2,
    "to": 3,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 15586,
+   "needs_scroll": true,
+   "t_click": 18134,
    "box": [
     204,
-    804,
+    390,
     174,
     59
    ],
@@ -2890,7 +2890,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 16498,
+   "t_click": 19047,
    "box": [
     45,
     398,
@@ -2911,7 +2911,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 17407,
+   "t_click": 19960,
    "box": [
     22,
     600,
@@ -2932,7 +2932,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 18318,
+   "t_click": 20882,
    "box": [
     45,
     398,
@@ -2953,7 +2953,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 19229,
+   "t_click": 21794,
    "box": [
     22,
     600,
@@ -2974,7 +2974,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 20141,
+   "t_click": 22706,
    "box": [
     45,
     398,
@@ -2995,7 +2995,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 21051,
+   "t_click": 23618,
    "box": [
     22,
     600,
@@ -3016,7 +3016,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 21969,
+   "t_click": 24531,
    "box": [
     45,
     398,
@@ -3037,7 +3037,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 22879,
+   "t_click": 25443,
    "box": [
     209,
     616,
@@ -3058,7 +3058,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 23792,
+   "t_click": 26356,
    "box": [
     223,
     600,
@@ -3079,7 +3079,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 24702,
+   "t_click": 27269,
    "box": [
     195,
     600,
@@ -3100,7 +3100,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 25613,
+   "t_click": 28184,
    "box": [
     195,
     600,
@@ -3120,11 +3120,11 @@
    "from": 8,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 26167,
+   "needs_scroll": true,
+   "t_click": 29095,
    "box": [
     204,
-    737,
+    390,
     174,
     59
    ],
@@ -3141,11 +3141,11 @@
    "from": 1,
    "to": 2,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 26723,
+   "needs_scroll": true,
+   "t_click": 30009,
    "box": [
     22,
-    804,
+    390,
     174,
     59
    ],
@@ -3162,11 +3162,11 @@
    "from": 2,
    "to": 3,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 27278,
+   "needs_scroll": true,
+   "t_click": 30923,
    "box": [
     204,
-    804,
+    390,
     174,
     59
    ],
@@ -3184,7 +3184,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 28190,
+   "t_click": 31837,
    "box": [
     22,
     600,
@@ -3205,7 +3205,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 29103,
+   "t_click": 32750,
    "box": [
     22,
     600,
@@ -3226,7 +3226,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 30015,
+   "t_click": 33665,
    "box": [
     22,
     600,
@@ -3247,7 +3247,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 30928,
+   "t_click": 34579,
    "box": [
     209,
     616,
@@ -3268,7 +3268,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 31842,
+   "t_click": 35491,
    "box": [
     223,
     600,
@@ -3289,7 +3289,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 32753,
+   "t_click": 36406,
    "box": [
     195,
     600,
@@ -3310,7 +3310,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 33665,
+   "t_click": 37320,
    "box": [
     195,
     600,
@@ -3330,11 +3330,11 @@
    "from": 8,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 34221,
+   "needs_scroll": true,
+   "t_click": 38232,
    "box": [
     204,
-    737,
+    390,
     174,
     59
    ],
@@ -3351,11 +3351,11 @@
    "from": 1,
    "to": 2,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 34777,
+   "needs_scroll": true,
+   "t_click": 39147,
    "box": [
     22,
-    804,
+    390,
     174,
     59
    ],
@@ -3372,11 +3372,11 @@
    "from": 2,
    "to": 3,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 35334,
+   "needs_scroll": true,
+   "t_click": 40059,
    "box": [
     204,
-    804,
+    390,
     174,
     59
    ],
@@ -3394,7 +3394,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 36246,
+   "t_click": 40973,
    "box": [
     22,
     600,
@@ -3415,7 +3415,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 37159,
+   "t_click": 41887,
    "box": [
     22,
     600,
@@ -3436,7 +3436,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 38072,
+   "t_click": 42802,
    "box": [
     22,
     600,
@@ -3457,7 +3457,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 38984,
+   "t_click": 43714,
    "box": [
     209,
     616,
@@ -3478,7 +3478,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 39896,
+   "t_click": 44628,
    "box": [
     223,
     600,
@@ -3499,7 +3499,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 40809,
+   "t_click": 45540,
    "box": [
     195,
     600,
@@ -3520,7 +3520,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 41721,
+   "t_click": 46453,
    "box": [
     195,
     600,
@@ -3540,11 +3540,11 @@
    "from": 8,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 42276,
+   "needs_scroll": true,
+   "t_click": 47364,
    "box": [
     204,
-    737,
+    390,
     174,
     59
    ],
@@ -3561,11 +3561,11 @@
    "from": 1,
    "to": 2,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 42834,
+   "needs_scroll": true,
+   "t_click": 48276,
    "box": [
     22,
-    804,
+    390,
     174,
     59
    ],
@@ -3582,11 +3582,11 @@
    "from": 2,
    "to": 3,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 43391,
+   "needs_scroll": true,
+   "t_click": 49191,
    "box": [
     204,
-    804,
+    390,
     174,
     59
    ],
@@ -3604,7 +3604,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 44302,
+   "t_click": 50103,
    "box": [
     22,
     600,
@@ -3625,7 +3625,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 45214,
+   "t_click": 51015,
    "box": [
     22,
     600,
@@ -3646,7 +3646,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 46126,
+   "t_click": 51929,
    "box": [
     22,
     600,
@@ -3667,7 +3667,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 47036,
+   "t_click": 52843,
    "box": [
     209,
     616,
@@ -3688,7 +3688,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 47947,
+   "t_click": 53756,
    "box": [
     223,
     600,
@@ -3709,7 +3709,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 48858,
+   "t_click": 54670,
    "box": [
     195,
     600,
@@ -3730,7 +3730,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 49769,
+   "t_click": 55584,
    "box": [
     195,
     600,
@@ -3750,11 +3750,11 @@
    "from": 8,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 50326,
+   "needs_scroll": true,
+   "t_click": 56497,
    "box": [
     204,
-    737,
+    390,
     174,
     59
    ],
@@ -3771,11 +3771,11 @@
    "from": 1,
    "to": 2,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 50882,
+   "needs_scroll": true,
+   "t_click": 57410,
    "box": [
     22,
-    804,
+    390,
     174,
     59
    ],
@@ -3792,11 +3792,11 @@
    "from": 2,
    "to": 3,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 51438,
+   "needs_scroll": true,
+   "t_click": 58322,
    "box": [
     204,
-    804,
+    390,
     174,
     59
    ],
@@ -3814,7 +3814,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 52349,
+   "t_click": 59236,
    "box": [
     22,
     600,
@@ -3835,7 +3835,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 53261,
+   "t_click": 60149,
    "box": [
     22,
     600,
@@ -3856,7 +3856,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 54173,
+   "t_click": 61063,
    "box": [
     22,
     600,
@@ -3877,7 +3877,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 55085,
+   "t_click": 61976,
    "box": [
     209,
     616,
@@ -3898,7 +3898,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 55997,
+   "t_click": 62890,
    "box": [
     223,
     600,
@@ -3919,7 +3919,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 56909,
+   "t_click": 63802,
    "box": [
     195,
     600,
@@ -3940,7 +3940,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 57819,
+   "t_click": 64715,
    "box": [
     195,
     600,
@@ -3960,11 +3960,11 @@
    "from": 8,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 58373,
+   "needs_scroll": true,
+   "t_click": 65628,
    "box": [
     204,
-    737,
+    390,
     174,
     59
    ],
@@ -3981,11 +3981,11 @@
    "from": 1,
    "to": 2,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 58929,
+   "needs_scroll": true,
+   "t_click": 66541,
    "box": [
     22,
-    804,
+    390,
     174,
     59
    ],
@@ -4002,11 +4002,11 @@
    "from": 2,
    "to": 3,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 59485,
+   "needs_scroll": true,
+   "t_click": 67454,
    "box": [
     204,
-    804,
+    390,
     174,
     59
    ],
@@ -4024,7 +4024,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 60396,
+   "t_click": 68366,
    "box": [
     22,
     600,
@@ -4045,7 +4045,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 61307,
+   "t_click": 69278,
    "box": [
     22,
     600,
@@ -4066,7 +4066,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 62218,
+   "t_click": 70191,
    "box": [
     22,
     600,
@@ -4087,7 +4087,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 63128,
+   "t_click": 71104,
    "box": [
     209,
     616,
@@ -4108,7 +4108,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 64040,
+   "t_click": 72018,
    "box": [
     223,
     600,
@@ -4129,7 +4129,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 64949,
+   "t_click": 72932,
    "box": [
     195,
     600,
@@ -4150,7 +4150,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 65860,
+   "t_click": 73845,
    "box": [
     195,
     600,
@@ -4170,11 +4170,11 @@
    "from": 8,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 66414,
+   "needs_scroll": true,
+   "t_click": 74757,
    "box": [
     204,
-    737,
+    390,
     174,
     59
    ],
@@ -4191,11 +4191,11 @@
    "from": 1,
    "to": 2,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 66969,
+   "needs_scroll": true,
+   "t_click": 75670,
    "box": [
     22,
-    804,
+    390,
     174,
     59
    ],
@@ -4212,11 +4212,11 @@
    "from": 2,
    "to": 3,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 67525,
+   "needs_scroll": true,
+   "t_click": 76584,
    "box": [
     204,
-    804,
+    390,
     174,
     59
    ],
@@ -4234,7 +4234,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 68436,
+   "t_click": 77498,
    "box": [
     22,
     600,
@@ -4255,7 +4255,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 69346,
+   "t_click": 78412,
    "box": [
     22,
     600,
@@ -4276,7 +4276,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 70256,
+   "t_click": 79326,
    "box": [
     22,
     600,
@@ -4297,7 +4297,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 71166,
+   "t_click": 80239,
    "box": [
     209,
     616,
@@ -4318,7 +4318,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 72078,
+   "t_click": 81152,
    "box": [
     223,
     600,
@@ -4339,7 +4339,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 72989,
+   "t_click": 82066,
    "box": [
     195,
     600,
@@ -4360,7 +4360,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 73899,
+   "t_click": 82979,
    "box": [
     195,
     600,
@@ -4380,11 +4380,11 @@
    "from": 8,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 74453,
+   "needs_scroll": true,
+   "t_click": 83891,
    "box": [
     204,
-    737,
+    390,
     174,
     59
    ],
@@ -4401,11 +4401,11 @@
    "from": 1,
    "to": 2,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 75009,
+   "needs_scroll": true,
+   "t_click": 84804,
    "box": [
     22,
-    804,
+    390,
     174,
     59
    ],
@@ -4422,11 +4422,11 @@
    "from": 2,
    "to": 3,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 75564,
+   "needs_scroll": true,
+   "t_click": 85717,
    "box": [
     204,
-    804,
+    390,
     174,
     59
    ],
@@ -4444,7 +4444,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 76474,
+   "t_click": 86631,
    "box": [
     22,
     600,
@@ -4465,7 +4465,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 77385,
+   "t_click": 87546,
    "box": [
     22,
     600,
@@ -4486,7 +4486,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 78296,
+   "t_click": 88458,
    "box": [
     22,
     600,
@@ -4507,7 +4507,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 79207,
+   "t_click": 89370,
    "box": [
     209,
     616,
@@ -4528,7 +4528,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 80119,
+   "t_click": 90283,
    "box": [
     223,
     600,
@@ -4549,7 +4549,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 81029,
+   "t_click": 91196,
    "box": [
     195,
     600,
@@ -4570,7 +4570,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 81940,
+   "t_click": 92108,
    "box": [
     195,
     600,
@@ -4590,11 +4590,11 @@
    "from": 8,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 82494,
+   "needs_scroll": true,
+   "t_click": 93019,
    "box": [
     204,
-    737,
+    390,
     174,
     59
    ],
@@ -4611,11 +4611,11 @@
    "from": 1,
    "to": 2,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 83049,
+   "needs_scroll": true,
+   "t_click": 93933,
    "box": [
     22,
-    804,
+    390,
     174,
     59
    ],
@@ -4632,11 +4632,11 @@
    "from": 2,
    "to": 3,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 83604,
+   "needs_scroll": true,
+   "t_click": 94847,
    "box": [
     204,
-    804,
+    390,
     174,
     59
    ],
@@ -4654,7 +4654,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 84514,
+   "t_click": 95761,
    "box": [
     22,
     600,
@@ -4675,7 +4675,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 85426,
+   "t_click": 96674,
    "box": [
     22,
     600,
@@ -4696,7 +4696,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 86337,
+   "t_click": 97588,
    "box": [
     22,
     600,
@@ -4717,7 +4717,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 87248,
+   "t_click": 98500,
    "box": [
     209,
     616,
@@ -4738,7 +4738,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 88159,
+   "t_click": 99413,
    "box": [
     223,
     600,
@@ -4759,7 +4759,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 89070,
+   "t_click": 100326,
    "box": [
     195,
     600,
@@ -4780,7 +4780,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 89981,
+   "t_click": 101238,
    "box": [
     195,
     600,
@@ -4800,11 +4800,11 @@
    "from": 8,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 90535,
+   "needs_scroll": true,
+   "t_click": 102150,
    "box": [
     204,
-    737,
+    390,
     174,
     59
    ],
@@ -4821,11 +4821,11 @@
    "from": 1,
    "to": 2,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 91090,
+   "needs_scroll": true,
+   "t_click": 103063,
    "box": [
     22,
-    804,
+    390,
     174,
     59
    ],
@@ -4842,11 +4842,11 @@
    "from": 2,
    "to": 3,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 91646,
+   "needs_scroll": true,
+   "t_click": 103980,
    "box": [
     204,
-    804,
+    390,
     174,
     59
    ],
@@ -4864,7 +4864,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 92558,
+   "t_click": 104892,
    "box": [
     22,
     600,
@@ -4885,7 +4885,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 93468,
+   "t_click": 105804,
    "box": [
     22,
     600,
@@ -4906,7 +4906,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 94379,
+   "t_click": 106716,
    "box": [
     22,
     600,
@@ -4927,7 +4927,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 95289,
+   "t_click": 107629,
    "box": [
     209,
     616,
@@ -4948,7 +4948,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 96200,
+   "t_click": 108542,
    "box": [
     223,
     600,
@@ -4969,7 +4969,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 97110,
+   "t_click": 109455,
    "box": [
     195,
     600,
@@ -4990,7 +4990,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 98021,
+   "t_click": 110368,
    "box": [
     195,
     600,
@@ -5010,11 +5010,11 @@
    "from": 8,
    "to": 1,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 98576,
+   "needs_scroll": true,
+   "t_click": 111279,
    "box": [
     204,
-    737,
+    390,
     174,
     59
    ],
@@ -5228,7 +5228,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1457.4000000000233,
+  "first_gesture_ms": 1834.8999999999942,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

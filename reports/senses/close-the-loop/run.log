@@ -24,11 +24,10 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- feel
   FEEL PROBE  close-the-loop.html
     taps 6  answered 6  median first answer ~60 ms
-    frames 266  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 271  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- access
-  WARN A4 DRAG_ONLY a.se-home is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
-  WARN A4 DRAG_ONLY a is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./close-the-loop.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)

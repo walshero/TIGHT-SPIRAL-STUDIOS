@@ -38,7 +38,7 @@
    "control": "button#bookBtn",
    "label": "Read the book by the stairs",
    "first_ms": 60,
-   "ambient": 0.0018
+   "ambient": 0.0009
   },
   {
    "control": "button",

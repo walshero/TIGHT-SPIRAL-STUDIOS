@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — the-viscosity.html
 
-build the-viscosity.html · md5 c8211f7d57cc246649b42ee6c65bdcfa · crawled 2026-12-17T15:23:47+0000 · viewport 400x840
+build the-viscosity.html · md5 c8211f7d57cc246649b42ee6c65bdcfa · crawled 2026-12-17T15:39:37+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
