@@ -50,7 +50,7 @@ DRAG = r"""() => {
   const L = window.__acc || new Map();
   const types = el => { const s = new Set(L.get(el) || []);
     for (const a of el.getAttributeNames ? el.getAttributeNames() : []) if (a.startsWith('on')) s.add(a.slice(2));
-    if (el.draggable) { s.add('dragstart'); } return s; };
+    if (el.getAttribute && el.getAttribute('draggable') === 'true') { s.add('dragstart'); } return s; };   // images and links are draggable by default; only a draggable the page asked for counts
   const DOWN = ['pointerdown', 'touchstart', 'mousedown', 'dragstart'];
   const MOVE = ['pointermove', 'touchmove', 'mousemove', 'drag', 'dragstart'];
   const ALT = ['click', 'keydown', 'keyup', 'keypress'];
