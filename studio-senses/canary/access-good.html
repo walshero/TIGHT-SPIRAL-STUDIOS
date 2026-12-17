@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>access canary: good</title>
+<style>body{margin:0;font:18px sans-serif;background:#111;color:#eee}
+.wrap{max-width:100%;padding:16px;box-sizing:border-box}
+.spin{width:120px;height:120px;background:#e8b04a;margin:20px}
+@media (prefers-reduced-motion: no-preference){.spin{animation:sp 1.2s linear infinite}}
+@keyframes sp{to{transform:rotate(360deg)}}
+#knob{width:120px;height:60px;background:#4a8ae8;margin:20px}</style></head>
+<body><div class="wrap"><h1>Good canary</h1><p>Reflows, honors reduced motion, and the knob also moves on a tap or an arrow key.</p>
+<div class="spin"></div><div id="knob" tabindex="0" role="slider" aria-valuenow="0" aria-label="Knob"></div></div>
+<script>const k=document.getElementById('knob');let on=false,x=0;const set=v=>{x=Math.max(0,Math.min(160,v));k.style.marginLeft=x+'px';k.setAttribute('aria-valuenow',x)};
+k.addEventListener('pointerdown',()=>on=true);k.addEventListener('pointermove',e=>{if(on)set(e.clientX)});
+addEventListener('pointerup',()=>on=false);k.addEventListener('click',()=>set(x+20));
+k.addEventListener('keydown',e=>{if(e.key==='ArrowRight')set(x+20);if(e.key==='ArrowLeft')set(x-20)});</script></body></html>

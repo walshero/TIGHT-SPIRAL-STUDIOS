@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>access canary: bad</title>
+<style>body{margin:0;font:18px sans-serif;background:#111;color:#eee}
+.wide{width:700px;padding:20px}
+.spin{width:160px;height:160px;background:#e8b04a;animation:sp 1.2s linear infinite;margin:20px}
+@keyframes sp{to{transform:rotate(360deg)}}
+#knob{width:120px;height:60px;background:#4a8ae8;margin:20px}</style></head>
+<body><div class="wide"><h1>Bad canary</h1><p>A fixed 700 px layout, a spinner that ignores reduced motion, and a drag-only knob.</p>
+<div class="spin"></div><div id="knob"></div></div>
+<script>const k=document.getElementById('knob');let on=false,x=0;
+k.addEventListener('pointerdown',()=>on=true);k.addEventListener('pointermove',e=>{if(on){x=e.clientX;k.style.marginLeft=x+'px'}});
+addEventListener('pointerup',()=>on=false);</script></body></html>

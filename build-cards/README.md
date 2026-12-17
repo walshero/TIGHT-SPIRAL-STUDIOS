@@ -31,6 +31,11 @@ change in one line, and nothing else from the build conversation. The helper:
 2. Writes the DIRECTOR section: who sees this screen and what they carry in; what this
    moment must do to them; which studio pieces the builder must reuse; the game's spine in
    one line and the founder rulings it checked.
+   From 2026-12-17 (card v2) it also fills the five lines in `DIRECTOR-CHECKLIST.md`:
+   Target feeling (MDA), Freedom protected (freedoms of play), Heuristic sweep (H, A
+   and L codes), Evidence (paths it looked at, ideally the senses bundle) and Bet and
+   test (the change as a hypothesis a playtest could prove wrong). The gate refuses a v2
+   card whose Evidence names no file or whose bet has no "If ..., then".
 3. Says **Verdict: HALT** with the reason when the change breaks the spine, contradicts a
    founder ruling, says something the rest of the game does not, or adds an image that
    advances nothing (Shot Director's test: name what changed, are we pushed in on it).

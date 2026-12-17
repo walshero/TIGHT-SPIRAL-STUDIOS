@@ -72,6 +72,9 @@ Also on PUSH (2026-11-08, founder phone screenshot of lab/en195-course.html, dar
 |---|---|---|
 | A director signs every build before the edit (fresh helper, not the builder) | `build-card-gate.py` as preship step 4/4 | **DISCIPLINE** - preship is run by agent compliance; the gate is arithmetic once run, self-test 9/9 |
 | A producer signs the exact bytes before they go live | `build-card-gate.py --live` (md5 must match) in tsp-game-build 4c | **DISCIPLINE** - same; the honest next step is a play-lane CI check that a changed root game has a card whose producer md5 matches |
+| A director's verdict cites what it looked at: target feeling (MDA), freedom protected, heuristic sweep, evidence paths, a bet a playtest could prove wrong (card v2, 2026-12-17, research pass) | `build-card-gate.py` refuses a card signed 2026-12-17 or later without the five lines, with no path under Evidence, or with no "If ..., then" bet; self-test 13/13 | **DISCIPLINE** - same as above; the gate checks presence, the founder judges quality |
+| Reduced motion, drag-only controls and reflow at 320 px are looked at on every senses run (2026-12-17) | `studio-senses/access-probe.py` in senses-run.sh, canaries self-tested in CI | **WARN** - informs the director's A4/A5 lines; never blocks |
+| A crawl that reaches fewer screens than last run is flagged (2026-12-17) | `senses-summary.py --previous` in senses.yml collect | **ENFORCED in CI report** - shown as DROP in SUMMARY.md; blocks nothing |
 
 ### Wired to WEEKLY (verified live on the scheduler)
 

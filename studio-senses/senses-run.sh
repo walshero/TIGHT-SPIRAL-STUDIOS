@@ -10,6 +10,7 @@
 #   -> fingers-play.py  every tap as a thumb made it  (verb in view, path in view, coverage)
 #   -> feedback-floor.py the subject in its window, the result still on screen (builds with #receipt)
 #   -> feel-probe.py    every tap answers on screen <400 ms, errors, frame pacing, motion
+#   -> access-probe.py  reduced motion, drag-only, reflow at 320 px (WARN only)
 #   -> studio-eyes.py   real-pixel contrast + clip + non-text + obscured (every light mode)
 #   -> personas.py      sighted.md / ear.md / fingers-states.json for the seats
 #
@@ -37,6 +38,9 @@ fi
 # feel probe (2026-11-08): every tap answers on screen within 400 ms, no script errors,
 # steady frames, no NaN or escaped motion. Thresholds and sources in the file header.
 echo "-- feel";          python3 "$HERE/feel-probe.py" "$B" --json "$OUT/feel.json" 2>/dev/null | sed 's/^/  /'; [ "${PIPESTATUS[0]}" -ne 0 ] && fail=1
+# access probe (2026-12-17, research pass): reduced motion, drag-only controls, reflow at
+# 320 px. WARN only; the director's card reads them (build-cards/DIRECTOR-CHECKLIST.md A4, A5).
+echo "-- access";        python3 "$HERE/access-probe.py" "$B" --json "$OUT/access.json" 2>/dev/null | sed 's/^/  /'
 echo "-- top floor";     python3 "$HERE/top-floor.py" "$B" | sed 's/^/  /'; [ "${PIPESTATUS[0]}" -ne 0 ] && fail=1
 echo "-- eyes";          python3 "$ROOT/studio-eyes/studio-eyes.py" "$B" 2>/dev/null | grep -E 'HALT|CONTRAST|CLIP|NONTEXT|OBSCURED|EMOJI|ESCAPED_TEXT|FOCUS|IMAGE_FLOOR|OFFLINE|OPENING_WALL|STOP_SEPARATION|TOKEN_ROLE|TOUCH_TARGET|more$|of [0-9]+ at HALT' | grep -v 'SELF-TEST' | sed 's/^/  /'
                          python3 "$ROOT/studio-eyes/studio-eyes.py" "$B" >/dev/null 2>&1 || fail=1

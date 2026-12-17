@@ -69,6 +69,7 @@ jobs:
           # The eyes grade themselves first; a misgraded canary voids the eyes' verdict.
           python3 studio-eyes/studio-eyes.py --self-test 2>&1 | grep -E 'FAIL|SELF-TEST|expected|^ +- ' | sed 's/^/eyes-selftest: /' | tee "senses-$BUILD.log"
           python3 studio-senses/feel-probe.py --self-test 2>&1 | sed 's/^/feel-selftest: /' | tee -a "senses-$BUILD.log"
+          python3 studio-senses/access-probe.py --self-test 2>&1 | sed 's/^/access-selftest: /' | tee -a "senses-$BUILD.log"
           bash studio-senses/senses-run.sh "./$BUILD" 2>&1 | tee -a "senses-$BUILD.log"
           echo "exit=${PIPESTATUS[0]}" >> "senses-$BUILD.log"
           STEM="${BUILD%.html}"
@@ -100,12 +101,12 @@ jobs:
           pattern: senses-*
           merge-multiple: true
           path: bundles
-      - name: Rank the findings
-        run: python3 canon/studio-senses/senses-summary.py bundles > SUMMARY.md && cat SUMMARY.md
-      - name: Publish text bundles to the senses-reports branch
+      - name: Rank the findings and compare coverage with the last run
         env:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
+          # 2026-12-17: the last published bundles are read BEFORE this run overwrites them,
+          # so a build whose crawl reaches fewer screens than last time is flagged (coverage memory).
           git clone --quiet --no-checkout "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" out
           cd out
           if git ls-remote --exit-code --heads origin senses-reports >/dev/null; then
@@ -113,6 +114,13 @@ jobs:
           else
             git checkout --quiet --orphan senses-reports && git rm -rqf . || true
           fi
+          cd ..
+          python3 canon/studio-senses/senses-summary.py bundles --previous out/reports/senses > SUMMARY.md && cat SUMMARY.md
+      - name: Publish text bundles to the senses-reports branch
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          cd out
           mkdir -p reports/senses
           (cd ../bundles && find . -type f \( -name '*.json' -o -name '*.md' -o -name '*.log' -o -name '*.md5' \) -print0 | xargs -0 -I{} cp --parents {} ../out/reports/senses/)
           cp ../SUMMARY.md reports/senses/SUMMARY.md

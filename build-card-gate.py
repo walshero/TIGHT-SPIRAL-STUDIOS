@@ -31,6 +31,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 MIN_BODY = 200
 DIRECTOR_FIELDS = ["Who sees this screen:", "What the change must do:",
                    "Studio pieces reused:", "Spine and rulings checked:"]
+# Card v2 (2026-12-17, research pass; build-cards/DIRECTOR-CHECKLIST.md): five lines that
+# make a verdict cite what it looked at. Required on cards signed on or after V2_FROM;
+# older cards keep the v1 shape, so no live card breaks.
+V2_FROM = "2026-12-17"
+DIRECTOR_V2 = ["Target feeling:", "Freedom protected:", "Heuristic sweep:", "Evidence:", "Bet and test:"]
+EVIDENCE_RX = r'([\w./-]+\.(png|md|json|log|html|txt)\b|reports/senses/|:\d{2,})'
 PRODUCER_FIELDS = ["Ships md5:", "Replaces:", "Scope held:", "Ledger:", "Next action:"]
 
 TEMPLATE = """# BUILD CARD: {name}
@@ -42,6 +48,11 @@ Who sees this screen: <who, and what they carry in>
 What the change must do: <what this moment must do to them>
 Studio pieces reused: <art bible, convening file, founder rulings, text bank, lab index ... by path>
 Spine and rulings checked: <the game's spine in one line; founder rulings read for this file; any conflict>
+Target feeling: <one or two MDA aesthetics and why this screen serves them>
+Freedom protected: <fail / experiment / identity / effort / interpretation, and how>
+Heuristic sweep: <codes from DIRECTOR-CHECKLIST.md that FAIL, with a few words, or none fail>
+Evidence: <paths: reports/senses/<stem>/sighted.md, a screenshot, file.html:1234>
+Bet and test: <If the change, then the player does X; it is wrong if a playtest shows Y>
 Notes for the builder: <what to keep, what to avoid>
 Verdict: PASS
 SIGNED Director: <helper id or session>, not the builder, <YYYY-MM-DD>
@@ -103,6 +114,18 @@ def check(target, live=False, root=HERE):
         probs.append("CHANGE line missing or empty")
     d = section(src, "DIRECTOR")
     probs += check_section(d, "DIRECTOR", DIRECTOR_FIELDS)
+    sd = re.search(r'^SIGNED Director:.*?(\d{4}-\d{2}-\d{2})', d or '', re.M | re.I)
+    if d is not None and (not sd or sd.group(1) >= V2_FROM):
+        for f in DIRECTOR_V2:
+            m = re.search(r'^' + re.escape(f) + r'\s*(.*)$', d, re.M)
+            if not m or len(m.group(1).strip()) < 3 or m.group(1).strip().startswith("<"):
+                probs.append("DIRECTOR: card v2 line '%s' empty or missing (see build-cards/DIRECTOR-CHECKLIST.md)" % f)
+        ev = re.search(r'^Evidence:\s*(.*)$', d, re.M)
+        if ev and not ev.group(1).strip().startswith("<") and not re.search(EVIDENCE_RX, ev.group(1)):
+            probs.append("DIRECTOR: Evidence names no file, bundle or line; a verdict cites what it looked at")
+        bt = re.search(r'^Bet and test:\s*(.*)$', d, re.M)
+        if bt and not bt.group(1).strip().startswith("<") and not (re.search(r'\bif\b.+\bthen\b', bt.group(1), re.I) and re.search(r'\bwrong\b|\bdisprove|\bshow', bt.group(1), re.I)):
+            probs.append("DIRECTOR: Bet and test must say 'If ..., then ...' and what would show it wrong")
     sl = re.search(r'^SIGNED Director:(.*)$', d or '', re.M | re.I)
     if sl and 'builder' in sl.group(1).lower() and 'not the builder' not in sl.group(1).lower():
         probs.append("DIRECTOR: signed by the builder; a fresh helper signs this pass")
@@ -132,6 +155,11 @@ def selftest():
             "<art bible, convening file, founder rulings, text bank, lab index ... by path>": "art-bible.md; founder-vision row v12",
             "<the game's spine in one line; founder rulings read for this file; any conflict>": "the loop is the point; no conflict",
             "<what to keep, what to avoid>": "keep the copy as is",
+            "<one or two MDA aesthetics and why this screen serves them>": "discovery: the picture holds the idea before the words",
+            "<fail / experiment / identity / effort / interpretation, and how>": "interpretation: the panel shows, it does not tell",
+            "<codes from DIRECTOR-CHECKLIST.md that FAIL, with a few words, or none fail>": "none fail; rest n/a",
+            "<paths: reports/senses/<stem>/sighted.md, a screenshot, file.html:1234>": "reports/senses/g/sighted.md; g.html:12",
+            "<If the change, then the player does X; it is wrong if a playtest shows Y>": "If the panel shows the loop, then players tap Start sooner; it is wrong if time_to_tap rises",
             "<helper id or session>, not the builder, <YYYY-MM-DD>": "helper-1, not the builder, 2026-12-15",
             "<first 8 hex of md5sum of the file that goes live>": md5,
             "<what live version this replaces, and on which lane>": "v3 on the play lane root",
@@ -162,6 +190,13 @@ def selftest():
     run(good.split("## PRODUCER")[0], True, False, "live with no producer")
     run(good.split("## PRODUCER")[0], False, True, "preship with no producer yet")
     run(good.replace("helper-1, not the builder", "the builder"), False, False, "director signed by builder")
+    v1 = "\n".join(l for l in good.split("\n") if not l.split(":")[0] in [f[:-1] for f in DIRECTOR_V2])
+    run(v1, False, True, "v1 card signed before v2 date")
+    run(v1.replace("2026-12-15", "2026-12-17"), False, False, "v1 card signed on v2 date")
+    g2 = good.replace("2026-12-15", "2026-12-17")
+    run(g2, False, True, "v2 card filled, on v2 date")
+    run(g2.replace("reports/senses/g/sighted.md; g.html:12", "I looked at it"), False, False, "evidence with no path")
+    run(g2.replace("If the panel", "The panel"), False, False, "bet with no if")
     print("BUILD-CARD SELF-TEST %s" % ("PASSED" if all(cases) else "FAILED"))
     return 0 if all(cases) else 1
 
