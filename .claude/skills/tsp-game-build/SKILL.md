@@ -96,6 +96,15 @@ Before any link goes to Matt, do the look by hand (founder yes, 2026-12-13):
 5. Send Matt the live URL with the two screenshots, and say what was not checked
    (390px width, 3x density, measured contrast and touch sizes).
 
+## 4d. Studio-wide re-check: ask first, never on a schedule
+
+Matt, 2026-12-18: "I don't want to burn credits needlessly prompt me when it's advisable
+to run." So there is no recurring run of all play-lane games. A senses run of the one
+build you just made is part of this build and needs no ask. A full run of every game
+(`inputs[builds]=all`) happens only on Matt's yes. Ask in your report when it is worth it:
+after a batch of fixes lands, after several new builds ship, or after an agent changes
+in a way that could change verdicts. Say why and what it would show.
+
 ## 4c. Producer pass: sign the bytes that ship, before they go live
 
 Fill the PRODUCER section of the card (the Project Manager in the producer chair):
