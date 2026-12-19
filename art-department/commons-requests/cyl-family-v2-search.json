@@ -1,0 +1,18 @@
+{
+ "mode": "search",
+ "per_query": 12,
+ "queries": {
+  "room2012": "living room flat screen television sofa",
+  "booth": "voting booth polling place United States",
+  "mailballot": "mail-in ballot envelope 2020",
+  "dropbox": "ballot drop box",
+  "laptop": "laptop kitchen table home office",
+  "campus": "community college campus students",
+  "taxform": "Form 1040 tax return",
+  "lockdown": "empty street 2020 COVID-19 United States",
+  "court": "Supreme Court of the United States building",
+  "porch": "front porch house suburban United States",
+  "stimulus": "economic impact payment check 2020",
+  "sticker": "I voted sticker"
+ }
+}
