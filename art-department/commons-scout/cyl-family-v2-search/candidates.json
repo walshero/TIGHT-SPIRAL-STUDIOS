@@ -1,0 +1,487 @@
+{
+ "room2012": {
+  "query": "living room flat screen television sofa",
+  "candidates": []
+ },
+ "booth": {
+  "query": "voting booth polling place United States",
+  "candidates": [
+   {
+    "title": "File:Voting booth - Ohio primary election - March 15, 2016 (25784960616).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AVoting_booth_-_Ohio_primary_election_-_March_15%2C_2016_%2825784960616%29.jpg",
+    "w": 2778,
+    "h": 3762,
+    "license": "CC BY-SA 2.0",
+    "artist": "Tim Evanson from Cleveland Heights, Ohio, USA",
+    "make": "samsung",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Voting_booth_-_Ohio_primary_election_-_March_15%2C_2016_%2825784960616%29.jpg/500px-Voting_booth_-_Ohio_primary_election_-_March_15%2C_2016_%2825784960616%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 4
+   },
+   {
+    "title": "File:Balloting station - Ohio primary election - March 15, 2016 (25184432133).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABalloting_station_-_Ohio_primary_election_-_March_15%2C_2016_%2825184432133%29.jpg",
+    "w": 2988,
+    "h": 5312,
+    "license": "CC BY-SA 2.0",
+    "artist": "Tim Evanson from Cleveland Heights, Ohio, USA",
+    "make": "samsung",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Balloting_station_-_Ohio_primary_election_-_March_15%2C_2016_%2825184432133%29.jpg/500px-Balloting_station_-_Ohio_primary_election_-_March_15%2C_2016_%2825184432133%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 7
+   },
+   {
+    "title": "File:Arrangement of polling place.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AArrangement_of_polling_place.jpg",
+    "w": 696,
+    "h": 392,
+    "license": "Public domain",
+    "artist": "Alexander L. Peterman",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Arrangement_of_polling_place.jpg/500px-Arrangement_of_polling_place.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 1
+   },
+   {
+    "title": "File:1900 New York polling place.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A1900_New_York_polling_place.jpg",
+    "w": 965,
+    "h": 713,
+    "license": "Public domain",
+    "artist": "E. Benjamin Andrews",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/1900_New_York_polling_place.jpg/500px-1900_New_York_polling_place.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 2
+   },
+   {
+    "title": "File:Voting booths inside Combined Polling Place Zion Lutheran Church in Grand Rapids, Minnesota on Election Day (53317086671).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AVoting_booths_inside_Combined_Polling_Place_Zion_Lutheran_Church_in_Grand_Rapids%2C_Minnesota_on_Election_Day_%2853317086671%29.jpg",
+    "w": 8640,
+    "h": 5760,
+    "license": "CC BY 2.0",
+    "artist": "Lorie Shaull from St Paul, United States",
+    "make": "SONY",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Voting_booths_inside_Combined_Polling_Place_Zion_Lutheran_Church_in_Grand_Rapids%2C_Minnesota_on_Election_Day_%2853317086671%29.jpg/500px-Voting_booths_inside_Combined_Polling_Place_Zion_Lutheran_Church_in_Grand_Rapids%2C_Minnesota_on_Election_Day_%2853317086671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 3
+   },
+   {
+    "title": "File:Booths (3002212217).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABooths_%283002212217%29.jpg",
+    "w": 3008,
+    "h": 2000,
+    "license": "CC BY-SA 2.0",
+    "artist": "Heather Katsoulis from Western Mass",
+    "make": "NIKON CORPORATION",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Booths_%283002212217%29.jpg/500px-Booths_%283002212217%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 5
+   },
+   {
+    "title": "File:Election Day08 Wyo2.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File%3AElection_Day08_Wyo2.JPG",
+    "w": 1632,
+    "h": 1232,
+    "license": "CC BY-SA 3.0",
+    "artist": "Leila Monaghan",
+    "make": "EASTMAN KODAK COMPANY",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Election_Day08_Wyo2.JPG/500px-Election_Day08_Wyo2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 6
+   },
+   {
+    "title": "File:Lieutenant-Governor Louis L. Collins Casting Ballot - DPLA - eb066eac832e1f25b2097d596657c6cf.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALieutenant-Governor_Louis_L._Collins_Casting_Ballot_-_DPLA_-_eb066eac832e1f25b2097d596657c6cf.jpg",
+    "w": 3538,
+    "h": 5063,
+    "license": "Public domain",
+    "artist": "",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Lieutenant-Governor_Louis_L._Collins_Casting_Ballot_-_DPLA_-_eb066eac832e1f25b2097d596657c6cf.jpg/500px-Lieutenant-Governor_Louis_L._Collins_Casting_Ballot_-_DPLA_-_eb066eac832e1f25b2097d596657c6cf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 8
+   }
+  ]
+ },
+ "mailballot": {
+  "query": "mail-in ballot envelope 2020",
+  "candidates": [
+   {
+    "title": "File:Casting my vote.png",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACasting_my_vote.png",
+    "w": 474,
+    "h": 525,
+    "license": "CC BY-SA 4.0",
+    "artist": "ShanaKFriend",
+    "make": "",
+    "phone": false,
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/be/Casting_my_vote.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "index": 1
+   },
+   {
+    "title": "File:Signature verification.png",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASignature_verification.png",
+    "w": 4201,
+    "h": 6072,
+    "license": "CC BY-SA 4.0",
+    "artist": "Numbersinstitute",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Signature_verification.png/500px-Signature_verification.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 2
+   },
+   {
+    "title": "File:Election observers.png",
+    "page": "https://commons.wikimedia.org/wiki/File%3AElection_observers.png",
+    "w": 4176,
+    "h": 3976,
+    "license": "CC BY-SA 4.0",
+    "artist": "Numbersinstitute",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Election_observers.png/500px-Election_observers.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 3
+   }
+  ]
+ },
+ "dropbox": {
+  "query": "ballot drop box",
+  "candidates": []
+ },
+ "laptop": {
+  "query": "laptop kitchen table home office",
+  "candidates": []
+ },
+ "campus": {
+  "query": "community college campus students",
+  "candidates": [
+   {
+    "title": "File:Bronx Community College campus IMG 5212a HLG.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABronx_Community_College_campus_IMG_5212a_HLG.jpg",
+    "w": 8149,
+    "h": 3891,
+    "license": "CC BY-SA 4.0",
+    "artist": "Hugo L. González",
+    "make": "Apple",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bronx_Community_College_campus_IMG_5212a_HLG.jpg/500px-Bronx_Community_College_campus_IMG_5212a_HLG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 6
+   },
+   {
+    "title": "File:Mercer County Community College - Summer 2019.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMercer_County_Community_College_-_Summer_2019.jpg",
+    "w": 4032,
+    "h": 3024,
+    "license": "CC BY-SA 4.0",
+    "artist": "Hkcoit",
+    "make": "Apple",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mercer_County_Community_College_-_Summer_2019.jpg/500px-Mercer_County_Community_College_-_Summer_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 7
+   },
+   {
+    "title": "File:SVCC Daniel Campus Student Services Center 2026-07.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASVCC_Daniel_Campus_Student_Services_Center_2026-07.jpg",
+    "w": 5712,
+    "h": 4284,
+    "license": "CC BY 4.0",
+    "artist": "Higher Ed Enthusiast",
+    "make": "Apple",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/SVCC_Daniel_Campus_Student_Services_Center_2026-07.jpg/500px-SVCC_Daniel_Campus_Student_Services_Center_2026-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 24
+   },
+   {
+    "title": "File:Portland Community College Campus, Student Union, North Portland - DPLA - f9865549db5166dc9ffdcad28294aaf9.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APortland_Community_College_Campus%2C_Student_Union%2C_North_Portland_-_DPLA_-_f9865549db5166dc9ffdcad28294aaf9.jpg",
+    "w": 2000,
+    "h": 1335,
+    "license": "CC BY 4.0",
+    "artist": "Gary Halvorson, Oregon State Archives",
+    "make": "NIKON CORPORATION",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Portland_Community_College_Campus%2C_Student_Union%2C_North_Portland_-_DPLA_-_f9865549db5166dc9ffdcad28294aaf9.jpg/500px-Portland_Community_College_Campus%2C_Student_Union%2C_North_Portland_-_DPLA_-_f9865549db5166dc9ffdcad28294aaf9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 1
+   },
+   {
+    "title": "File:Portland Community College Campus, Student Union, North Portland - DPLA - 5fc6e20a3ad02274289bfb6efd1613c0.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APortland_Community_College_Campus%2C_Student_Union%2C_North_Portland_-_DPLA_-_5fc6e20a3ad02274289bfb6efd1613c0.jpg",
+    "w": 2000,
+    "h": 1335,
+    "license": "CC BY 4.0",
+    "artist": "Gary Halvorson, Oregon State Archives",
+    "make": "NIKON CORPORATION",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Portland_Community_College_Campus%2C_Student_Union%2C_North_Portland_-_DPLA_-_5fc6e20a3ad02274289bfb6efd1613c0.jpg/500px-Portland_Community_College_Campus%2C_Student_Union%2C_North_Portland_-_DPLA_-_5fc6e20a3ad02274289bfb6efd1613c0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 2
+   },
+   {
+    "title": "File:Monroe Community College Campus Dorms 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMonroe_Community_College_Campus_Dorms_2.jpg",
+    "w": 3034,
+    "h": 2011,
+    "license": "CC BY-SA 3.0",
+    "artist": "David Maiolo",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Monroe_Community_College_Campus_Dorms_2.jpg/500px-Monroe_Community_College_Campus_Dorms_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 3
+   },
+   {
+    "title": "File:Journalist George Plimpton playing basketball with some students at the Miami-Dade Community College North Campus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJournalist_George_Plimpton_playing_basketball_with_some_students_at_the_Miami-Dade_Community_College_North_Campus.jpg",
+    "w": 600,
+    "h": 425,
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Journalist_George_Plimpton_playing_basketball_with_some_students_at_the_Miami-Dade_Community_College_North_Campus.jpg/500px-Journalist_George_Plimpton_playing_basketball_with_some_students_at_the_Miami-Dade_Community_College_North_Campus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 4
+   },
+   {
+    "title": "File:Miami-Dade Community College North Campus student Warren Cromartie signing with the Montreal Expos baseball team.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMiami-Dade_Community_College_North_Campus_student_Warren_Cromartie_signing_with_the_Montreal_Expos_baseball_team.jpg",
+    "w": 600,
+    "h": 766,
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Miami-Dade_Community_College_North_Campus_student_Warren_Cromartie_signing_with_the_Montreal_Expos_baseball_team.jpg/500px-Miami-Dade_Community_College_North_Campus_student_Warren_Cromartie_signing_with_the_Montreal_Expos_baseball_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 5
+   },
+   {
+    "title": "File:Student Services Building, Lane Community College Campus, Eugene - DPLA - 9d2b061dc2386f1ebce81370fc21b85d.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AStudent_Services_Building%2C_Lane_Community_College_Campus%2C_Eugene_-_DPLA_-_9d2b061dc2386f1ebce81370fc21b85d.jpg",
+    "w": 2000,
+    "h": 1335,
+    "license": "CC BY 4.0",
+    "artist": "Gary Halvorson, Oregon State Archives",
+    "make": "NIKON CORPORATION",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Student_Services_Building%2C_Lane_Community_College_Campus%2C_Eugene_-_DPLA_-_9d2b061dc2386f1ebce81370fc21b85d.jpg/500px-Student_Services_Building%2C_Lane_Community_College_Campus%2C_Eugene_-_DPLA_-_9d2b061dc2386f1ebce81370fc21b85d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 8
+   },
+   {
+    "title": "File:Community College of Aurora Student Centre Rotunda.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACommunity_College_of_Aurora_Student_Centre_Rotunda.jpg",
+    "w": 300,
+    "h": 200,
+    "license": "CC BY 3.0",
+    "artist": "Ccaurora",
+    "make": "",
+    "phone": false,
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Community_College_of_Aurora_Student_Centre_Rotunda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "index": 9
+   },
+   {
+    "title": "File:Student Services Building, Lane Community College Campus, Eugene - DPLA - bab647effd4d4d775e344c6173f37cfa.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AStudent_Services_Building%2C_Lane_Community_College_Campus%2C_Eugene_-_DPLA_-_bab647effd4d4d775e344c6173f37cfa.jpg",
+    "w": 2000,
+    "h": 1335,
+    "license": "CC BY 4.0",
+    "artist": "Gary Halvorson, Oregon State Archives",
+    "make": "NIKON CORPORATION",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Student_Services_Building%2C_Lane_Community_College_Campus%2C_Eugene_-_DPLA_-_bab647effd4d4d775e344c6173f37cfa.jpg/500px-Student_Services_Building%2C_Lane_Community_College_Campus%2C_Eugene_-_DPLA_-_bab647effd4d4d775e344c6173f37cfa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 10
+   },
+   {
+    "title": "File:Community Learning Garden at University of Maryland.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACommunity_Learning_Garden_at_University_of_Maryland.jpg",
+    "w": 6000,
+    "h": 4000,
+    "license": "CC BY 4.0",
+    "artist": "WrenFalcon",
+    "make": "Canon",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Community_Learning_Garden_at_University_of_Maryland.jpg/500px-Community_Learning_Garden_at_University_of_Maryland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 11
+   }
+  ]
+ },
+ "taxform": {
+  "query": "Form 1040 tax return",
+  "candidates": [
+   {
+    "title": "File:Presidential election campaign question, Form 1040.png",
+    "page": "https://commons.wikimedia.org/wiki/File%3APresidential_election_campaign_question%2C_Form_1040.png",
+    "w": 652,
+    "h": 417,
+    "license": "CC0",
+    "artist": "Dtd123",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Presidential_election_campaign_question%2C_Form_1040.png/500px-Presidential_election_campaign_question%2C_Form_1040.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 1
+   }
+  ]
+ },
+ "lockdown": {
+  "query": "empty street 2020 COVID-19 United States",
+  "candidates": [
+   {
+    "title": "File:Empty shelves in the hand sanitizer section of Walmart.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEmpty_shelves_in_the_hand_sanitizer_section_of_Walmart.jpg",
+    "w": 3024,
+    "h": 4032,
+    "license": "CC BY-SA 4.0",
+    "artist": "Grendelkhan",
+    "make": "Google",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Empty_shelves_in_the_hand_sanitizer_section_of_Walmart.jpg/500px-Empty_shelves_in_the_hand_sanitizer_section_of_Walmart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 2
+   },
+   {
+    "title": "File:Empty toilet paper shelves during COVID-19 pandemic at Weis Markets in Huntingdon Valley PA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEmpty_toilet_paper_shelves_during_COVID-19_pandemic_at_Weis_Markets_in_Huntingdon_Valley_PA.jpg",
+    "w": 4032,
+    "h": 3024,
+    "license": "CC BY-SA 4.0",
+    "artist": "Dough4872",
+    "make": "Apple",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Empty_toilet_paper_shelves_during_COVID-19_pandemic_at_Weis_Markets_in_Huntingdon_Valley_PA.jpg/500px-Empty_toilet_paper_shelves_during_COVID-19_pandemic_at_Weis_Markets_in_Huntingdon_Valley_PA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 3
+   },
+   {
+    "title": "File:Costco Empty shelves March 2, 2020.agr.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACostco_Empty_shelves_March_2%2C_2020.agr.jpg",
+    "w": 4032,
+    "h": 3024,
+    "license": "CC BY-SA 4.0",
+    "artist": "ArnoldReinhold",
+    "make": "Apple",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Costco_Empty_shelves_March_2%2C_2020.agr.jpg/500px-Costco_Empty_shelves_March_2%2C_2020.agr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 4
+   },
+   {
+    "title": "File:Empty mall amid COVID19 lockdown.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEmpty_mall_amid_COVID19_lockdown.jpg",
+    "w": 4128,
+    "h": 2322,
+    "license": "CC BY-SA 4.0",
+    "artist": "HAL333",
+    "make": "samsung",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Empty_mall_amid_COVID19_lockdown.jpg/500px-Empty_mall_amid_COVID19_lockdown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 6
+   },
+   {
+    "title": "File:COVID-19 Reno Airport 1876.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACOVID-19_Reno_Airport_1876.jpg",
+    "w": 4032,
+    "h": 3024,
+    "license": "CC BY-SA 4.0",
+    "artist": "Gillfoto",
+    "make": "Apple",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/COVID-19_Reno_Airport_1876.jpg/500px-COVID-19_Reno_Airport_1876.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 8
+   },
+   {
+    "title": "File:COVID-19 SeaTac Mensroom 887.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACOVID-19_SeaTac_Mensroom_887.jpg",
+    "w": 4032,
+    "h": 3024,
+    "license": "CC BY-SA 4.0",
+    "artist": "Gillfoto",
+    "make": "Apple",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/COVID-19_SeaTac_Mensroom_887.jpg/500px-COVID-19_SeaTac_Mensroom_887.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 9
+   },
+   {
+    "title": "File:UNC campus during COVID-19.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AUNC_campus_during_COVID-19.jpg",
+    "w": 4096,
+    "h": 3072,
+    "license": "CC0",
+    "artist": "Mx. Granger",
+    "make": "motorola",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/UNC_campus_during_COVID-19.jpg/500px-UNC_campus_during_COVID-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 10
+   },
+   {
+    "title": "File:COVID-19 SeaTac Mensroom 888.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACOVID-19_SeaTac_Mensroom_888.jpg",
+    "w": 4032,
+    "h": 3024,
+    "license": "CC BY-SA 4.0",
+    "artist": "Gillfoto",
+    "make": "Apple",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/COVID-19_SeaTac_Mensroom_888.jpg/500px-COVID-19_SeaTac_Mensroom_888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 11
+   },
+   {
+    "title": "File:Terminal East gantry sign at DIA with empty freeway during the pandemic. 2020-04-30.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATerminal_East_gantry_sign_at_DIA_with_empty_freeway_during_the_pandemic._2020-04-30.jpg",
+    "w": 3587,
+    "h": 1717,
+    "license": "CC BY-SA 4.0",
+    "artist": "Xnatedawgx",
+    "make": "samsung",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Terminal_East_gantry_sign_at_DIA_with_empty_freeway_during_the_pandemic._2020-04-30.jpg/500px-Terminal_East_gantry_sign_at_DIA_with_empty_freeway_during_the_pandemic._2020-04-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 12
+   },
+   {
+    "title": "File:Empty dining room at Family Thai restaurant at the height of the COVID-19 pandemic, Buffalo, New York - 20200323.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEmpty_dining_room_at_Family_Thai_restaurant_at_the_height_of_the_COVID-19_pandemic%2C_Buffalo%2C_New_York_-_20200323.jpg",
+    "w": 3918,
+    "h": 2938,
+    "license": "CC BY-SA 4.0",
+    "artist": "Andre Carrotflower",
+    "make": "Apple",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Empty_dining_room_at_Family_Thai_restaurant_at_the_height_of_the_COVID-19_pandemic%2C_Buffalo%2C_New_York_-_20200323.jpg/500px-Empty_dining_room_at_Family_Thai_restaurant_at_the_height_of_the_COVID-19_pandemic%2C_Buffalo%2C_New_York_-_20200323.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 18
+   },
+   {
+    "title": "File:Empty Shelves 2 2020-03-15.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEmpty_Shelves_2_2020-03-15.jpeg",
+    "w": 4032,
+    "h": 3024,
+    "license": "CC BY-SA 4.0",
+    "artist": "FASTILY",
+    "make": "Apple",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Empty_Shelves_2_2020-03-15.jpeg/500px-Empty_Shelves_2_2020-03-15.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 20
+   },
+   {
+    "title": "File:Empty Shelves 1 2020-03-15.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEmpty_Shelves_1_2020-03-15.jpeg",
+    "w": 4032,
+    "h": 3024,
+    "license": "CC BY-SA 4.0",
+    "artist": "FASTILY",
+    "make": "Apple",
+    "phone": true,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Empty_Shelves_1_2020-03-15.jpeg/500px-Empty_Shelves_1_2020-03-15.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 21
+   }
+  ]
+ },
+ "court": {
+  "query": "Supreme Court of the United States building",
+  "candidates": []
+ },
+ "porch": {
+  "query": "front porch house suburban United States",
+  "candidates": []
+ },
+ "stimulus": {
+  "query": "economic impact payment check 2020",
+  "candidates": []
+ },
+ "sticker": {
+  "query": "I voted sticker",
+  "candidates": []
+ }
+}
