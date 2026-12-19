@@ -1,0 +1,13 @@
+{
+ "mode": "search",
+ "per_query": 12,
+ "queries": {
+  "livingroom": "living room television",
+  "laptop": "laptop on table",
+  "court": "United States Supreme Court building",
+  "dropbox": "ballot drop box",
+  "kitchen": "kitchen table",
+  "paystub": "pay stub",
+  "porch": "suburban house porch"
+ }
+}
