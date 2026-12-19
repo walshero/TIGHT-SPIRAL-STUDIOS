@@ -1,0 +1,74 @@
+{
+ "room2012": {
+  "title": "File:Laptop on a living room table (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ALaptop_on_a_living_room_table_%28Unsplash%29.jpg",
+  "w": 5184,
+  "h": 3456,
+  "license": "CC0",
+  "artist": "Henry McIntosh henrymcintosh",
+  "make": "Canon",
+  "phone": false,
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Laptop_on_a_living_room_table_%28Unsplash%29.jpg/1280px-Laptop_on_a_living_room_table_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "index": 999
+ },
+ "court": {
+  "title": "File:United States Supreme Court Building at night.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AUnited_States_Supreme_Court_Building_at_night.jpg",
+  "w": 3952,
+  "h": 2362,
+  "license": "CC BY-SA 4.0",
+  "artist": "APK",
+  "make": "Apple",
+  "phone": true,
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/United_States_Supreme_Court_Building_at_night.jpg/1280px-United_States_Supreme_Court_Building_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "index": 999
+ },
+ "booth": {
+  "title": "File:Voting booths inside Combined Polling Place Zion Lutheran Church in Grand Rapids, Minnesota on Election Day (53317086671).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AVoting_booths_inside_Combined_Polling_Place_Zion_Lutheran_Church_in_Grand_Rapids%2C_Minnesota_on_Election_Day_%2853317086671%29.jpg",
+  "w": 8640,
+  "h": 5760,
+  "license": "CC BY 2.0",
+  "artist": "Lorie Shaull from St Paul, United States",
+  "make": "SONY",
+  "phone": false,
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Voting_booths_inside_Combined_Polling_Place_Zion_Lutheran_Church_in_Grand_Rapids%2C_Minnesota_on_Election_Day_%2853317086671%29.jpg/1280px-Voting_booths_inside_Combined_Polling_Place_Zion_Lutheran_Church_in_Grand_Rapids%2C_Minnesota_on_Election_Day_%2853317086671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "index": 999
+ },
+ "campus": {
+  "title": "File:SVCC Daniel Campus Student Services Center 2026-07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ASVCC_Daniel_Campus_Student_Services_Center_2026-07.jpg",
+  "w": 5712,
+  "h": 4284,
+  "license": "CC BY 4.0",
+  "artist": "Higher Ed Enthusiast",
+  "make": "Apple",
+  "phone": true,
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/SVCC_Daniel_Campus_Student_Services_Center_2026-07.jpg/1280px-SVCC_Daniel_Campus_Student_Services_Center_2026-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "index": 999
+ },
+ "shelves": {
+  "title": "File:Empty toilet paper shelves during COVID-19 pandemic at Weis Markets in Huntingdon Valley PA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AEmpty_toilet_paper_shelves_during_COVID-19_pandemic_at_Weis_Markets_in_Huntingdon_Valley_PA.jpg",
+  "w": 4032,
+  "h": 3024,
+  "license": "CC BY-SA 4.0",
+  "artist": "Dough4872",
+  "make": "Apple",
+  "phone": true,
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Empty_toilet_paper_shelves_during_COVID-19_pandemic_at_Weis_Markets_in_Huntingdon_Valley_PA.jpg/1280px-Empty_toilet_paper_shelves_during_COVID-19_pandemic_at_Weis_Markets_in_Huntingdon_Valley_PA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "index": 999
+ },
+ "mailballot": {
+  "title": "File:Casting my vote.png",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACasting_my_vote.png",
+  "w": 474,
+  "h": 525,
+  "license": "CC BY-SA 4.0",
+  "artist": "ShanaKFriend",
+  "make": "",
+  "phone": false,
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/be/Casting_my_vote.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "index": 999
+ }
+}
