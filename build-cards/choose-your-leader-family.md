@@ -18,12 +18,12 @@ SIGNED Director: director-helper-2 (subagent), not the builder, 2026-12-19
 
 ## PRODUCER
 Seat: Project Manager in the producer chair (SCOPE HALT)
-Ships md5: a3fae0de
-Replaces: play lane lab/choose-your-leader-family.html (One Family v1, chapter 1 only). It becomes the CYL link sent to Matt; choose-your-leader-v7.html stays on the lane unchanged.
+Ships md5: 2f9531a8
+Replaces: play lane lab/choose-your-leader-family.html v2 (same day). v2.1 swaps the chapter 2 booth summaries for one verbatim line per candidate, per the founder ruling below. Copy only; no art or layout change.
 Scope held: yes. Founder ask 2026-12-19 was the full game with free art, so chapter 2, the mirror and credits are the ask, not growth. No settled decision reopened; booth wording waits on the founder question below.
 Ledger: FUNES-LEDGER.md row added in the same push.
 Next action: Matt plays it once through on his phone (GATE 1 cold play still owed).
-Founder question: In chapter 2's three booths, should players read one short real line from each candidate, as in chapter 1, or keep the studio's marked summaries?
+Founder question: none. Answered 2026-12-19, Matt: "One real line each." Lines copied from the UCSB acceptance addresses, checked at the source the same day.
 BLIND here: comfort-gate, player-clear and every render tick (no Chromium in this session); cloud-browser look done at 500x900 and 1280x800 instead (skill step 4b).
 Verdict: PASS
 SIGNED Producer: CYL thread session (builder), 2026-12-19
