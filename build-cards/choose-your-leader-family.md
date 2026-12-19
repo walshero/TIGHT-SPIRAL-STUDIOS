@@ -18,12 +18,12 @@ SIGNED Director: director-helper-2 (subagent), not the builder, 2026-12-19
 
 ## PRODUCER
 Seat: Project Manager in the producer chair (SCOPE HALT)
-Ships md5: <first 8 hex of md5sum of the file that goes live>
-Replaces: <what live version this replaces, and on which lane>
-Scope held: <yes, or what grew and why it is still one build>
-Ledger: <FUNES-LEDGER / BUILD-DEBT row written, or why not>
-Next action: <the one next action, not the next project>
-Founder question: <none, or the one question, asked one at a time>
+Ships md5: a3fae0de
+Replaces: play lane lab/choose-your-leader-family.html (One Family v1, chapter 1 only). It becomes the CYL link sent to Matt; choose-your-leader-v7.html stays on the lane unchanged.
+Scope held: yes. Founder ask 2026-12-19 was the full game with free art, so chapter 2, the mirror and credits are the ask, not growth. No settled decision reopened; booth wording waits on the founder question below.
+Ledger: FUNES-LEDGER.md row added in the same push.
+Next action: Matt plays it once through on his phone (GATE 1 cold play still owed).
+Founder question: In chapter 2's three booths, should players read one short real line from each candidate, as in chapter 1, or keep the studio's marked summaries?
+BLIND here: comfort-gate, player-clear and every render tick (no Chromium in this session); cloud-browser look done at 500x900 and 1280x800 instead (skill step 4b).
 Verdict: PASS
-SIGNED Producer: <session>, <YYYY-MM-DD>
-
+SIGNED Producer: CYL thread session (builder), 2026-12-19
