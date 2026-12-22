@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-fys_fys-treasure-trove.html
 
-build review-fys_fys-treasure-trove.html · md5 4db9a1f3798a23f1c5d4ebe88040c6d4 · crawled 2026-12-22T03:34:57+0000 · viewport 400x840
+build review-fys_fys-treasure-trove.html · md5 9534e111500e8fdbd1da1288480d8b20 · crawled 2026-12-22T03:45:05+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,

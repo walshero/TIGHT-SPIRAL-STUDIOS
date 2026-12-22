@@ -1,30 +1,30 @@
 {
  "build": "review-xenos-mail-drop.html",
- "md5": "4e5c11950e25c8dab8019755200f251e",
+ "md5": "44936abfee2a15260543f59532180e55",
  "halt": [],
  "warn": [
-  "E5 SIGHT ALONE  3 of 31 state changes carry no sound, vibration or announcement: step 2 \"Ready\"; step 64 \"2: Dog Walker\"; step 90 \"3: Dog Walker\". [CITED] XAG 103."
+  "E2 MUTE RESTORE  second press gave -180 dBFS against -64.5 before muting.",
+  "E5 SIGHT ALONE  7 of 39 state changes carry no sound, vibration or announcement: step 2 \"Ready\"; step 18 \"3: Cab Driver\"; step 39 \"Your inbox\"; step 48 \"2: Animal Nutritionist\"; step 65 \"4: Cab Driver\"; step 85 \"4: Dog Walker\" .... [CITED] XAG 103."
  ],
  "facts": {
   "mute": {
    "found": true,
    "control": "Sound on",
-   "kind": "oneshot",
-   "action": "2: Animal Nutritionist",
-   "before_dbfs": -28.9,
+   "before_dbfs": -64.5,
    "after_press_dbfs": -180,
-   "after_second_press_dbfs": -27.5
+   "label_after": "Sound off",
+   "after_second_press_dbfs": -180
   },
   "channels": {
-   "state_changes": 31,
-   "with_sound": 28,
+   "state_changes": 39,
+   "with_sound": 32,
    "with_vibration": 0,
-   "with_announcement": 19,
-   "sight_only": 3
+   "with_announcement": 24,
+   "sight_only": 7
   },
   "level": {
    "peak_linear": 0.3093,
-   "rms_max_dbfs": -19.7
+   "rms_max_dbfs": -19.6
   }
  },
  "verdict": "PASS"

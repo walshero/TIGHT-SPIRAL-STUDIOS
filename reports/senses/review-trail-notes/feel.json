@@ -1,0 +1,38 @@
+{
+ "build": "./review-trail-notes.html",
+ "taps": 4,
+ "answered": 4,
+ "median_first_ms": 60,
+ "frames": 146,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [],
+ "rows": [
+  {
+   "control": "button#seBack",
+   "label": "Back",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#tPlan",
+   "label": "Plan",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#tSchools",
+   "label": "Colleges",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#tIdeas",
+   "label": "Ideas",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}

@@ -16,19 +16,19 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./review-cliche-hunter.html
-  SENSES CRAWL  review-cliche-hunter.html  md5 6926f5e231c5ee90615f32c42e1d0a14
+  SENSES CRAWL  review-cliche-hunter.html  md5 96648534916848eaf90055bbfdc5a97d
     states 102 · steps 120 · audio sources 0 · page errors 0 · external requests 0
-    coverage SHALLOW  5/6 screens reached: s-entry, play, s-form, s-set, s-print  (never reached: s-done)
+    coverage FULL  6/6 screens reached: s-entry, play, s-form, s-set, s-print, s-done
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-hunter/manifest.json
 -- goal routes
-  ROUTE done (Explorer) REACHED #s-done in 18.6 s, 31 inputs
+  ROUTE done (Explorer) REACHED #s-done in 18.5 s, 31 inputs
   coverage with routes FULL  6/6
 -- ears
-  STUDIO EARS · LAYER 1  review-cliche-hunter.html  md5 6926f5e231c5ee90615f32c42e1d0a14
+  STUDIO EARS · LAYER 1  review-cliche-hunter.html  md5 96648534916848eaf90055bbfdc5a97d
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-cliche-hunter.html  md5 6926f5e231c5ee90615f32c42e1d0a14  (120 taps, 102 states)
+  STUDIO FINGERS · PLAY  review-cliche-hunter.html  md5 96648534916848eaf90055bbfdc5a97d  (120 taps, 102 states)
   VERDICT PASS
 -- feel
   FEEL PROBE  review-cliche-hunter.html
@@ -41,12 +41,10 @@ access-selftest: ACCESS SELF-TEST PASSED
   PASS ./review-cliche-hunter.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
-         ESCAPED_TEXT [default x2.0] p.kick "Six poems came back from the" leaves div.stage by 120px on the Y axis. A word outside its box is a word the reader has to chase.
        ADAPTIVITY — 2 advisory (not a HALT; OS §3.1 selectable profiles):
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-cliche-hunter.html  md5 6926f5e231c5ee90615f32c42e1d0a14
+  PERSONAS  review-cliche-hunter.html  md5 96648534916848eaf90055bbfdc5a97d
     sighted.md 842 lines · ear.md 648 lines · fingers-states.json: 0 under-floor targets across 102 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-hunter; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-hunter; they predict, the founder's play grades)
+exit=0

@@ -16,24 +16,30 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./review-fys_fys-treasure-trove.html
-  SENSES CRAWL  review-fys_fys-treasure-trove.html  md5 4db9a1f3798a23f1c5d4ebe88040c6d4
+  SENSES CRAWL  review-fys_fys-treasure-trove.html  md5 9534e111500e8fdbd1da1288480d8b20
     states 3 · steps 33 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-fys_fys-treasure-trove/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- goal routes
   no goal routes yet (studio-senses/goal-routes/fys_fys-treasure-trove.json)
 -- ears
-  STUDIO EARS · LAYER 1  review-fys_fys-treasure-trove.html  md5 4db9a1f3798a23f1c5d4ebe88040c6d4
+  STUDIO EARS · LAYER 1  review-fys_fys-treasure-trove.html  md5 9534e111500e8fdbd1da1288480d8b20
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-fys_fys-treasure-trove.html  md5 4db9a1f3798a23f1c5d4ebe88040c6d4  (33 taps, 3 states)
+  STUDIO FINGERS · PLAY  review-fys_fys-treasure-trove.html  md5 9534e111500e8fdbd1da1288480d8b20  (33 taps, 3 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-fys_fys-treasure-trove.html
-    taps 12  answered 12  median first answer ~60 ms
-    frames 1250  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    taps 10  answered 10  median first answer ~60 ms
+    frames 1109  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    WARN could not tap a: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
     == PASS
 -- access
   access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
@@ -41,18 +47,11 @@ access-selftest: ACCESS SELF-TEST PASSED
   PASS ./review-fys_fys-treasure-trove.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 7 defect(s):
-         NONTEXT [default] circle in "svg" = 2.8:1 against what it sits on (floor 3.0, SC 1.4.11). A line or a dot that carries meaning is read, not glimpsed.
-         NONTEXT [default] circle in "svg" = 2.6:1 against what it sits on (floor 3.0, SC 1.4.11). A line or a dot that carries meaning is read, not glimpsed.
-         NONTEXT [default] line in "svg" = 1.3:1 against what it sits on (floor 3.0, SC 1.4.11). A line or a dot that carries meaning is read, not glimpsed.
-         NONTEXT [prefers-dark] circle in "svg" = 2.8:1 against what it sits on (floor 3.0, SC 1.4.11). A line or a dot that carries meaning is read, not glimpsed.
-         NONTEXT [prefers-dark] circle in "svg" = 2.6:1 against what it sits on (floor 3.0, SC 1.4.11). A line or a dot that carries meaning is read, not glimpsed.
-         NONTEXT [prefers-dark] line in "svg" = 1.3:1 against what it sits on (floor 3.0, SC 1.4.11). A line or a dot that carries meaning is read, not glimpsed.
+       HALT — 1 defect(s):
          IMAGE_FLOOR [default] first screen is 8% image (floor 50). 2 scene element(s): svg, svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
-       ADAPTIVITY — 1 advisory (not a HALT; OS §3.1 selectable profiles):
     === 1 of 1 at HALT ===
 -- personas
-  PERSONAS  review-fys_fys-treasure-trove.html  md5 4db9a1f3798a23f1c5d4ebe88040c6d4
+  PERSONAS  review-fys_fys-treasure-trove.html  md5 9534e111500e8fdbd1da1288480d8b20
     sighted.md 62 lines · ear.md 65 lines · fingers-states.json: 0 under-floor targets across 3 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-fys_fys-treasure-trove; they predict, the founder's play grades)
 exit=1

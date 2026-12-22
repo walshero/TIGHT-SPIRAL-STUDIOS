@@ -1,0 +1,63 @@
+eyes-selftest:   STUDIO EYES v3 · SELF-TEST
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
+== STUDIO SENSES  ./review-cliche-cabinet.html
+  SENSES CRAWL  review-cliche-cabinet.html  md5 92126878b378ba51726121e006d84324
+    states 2 · steps 9 · audio sources 0 · page errors 0 · external requests 0
+    bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-cabinet/manifest.json
+  (no .screen census: single-scene build, coverage not judged)
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/cliche-cabinet.json)
+-- ears
+  STUDIO EARS · LAYER 1  review-cliche-cabinet.html  md5 92126878b378ba51726121e006d84324
+  VERDICT  SILENT
+    fact  note: No audio source and no media element started in the crawl.
+-- fingers play
+  STUDIO FINGERS · PLAY  review-cliche-cabinet.html  md5 92126878b378ba51726121e006d84324  (9 taps, 2 states)
+  WARN  P3 single-scene build: no .screen census, coverage not judged
+  VERDICT PASS
+-- feel
+  FEEL PROBE  review-cliche-cabinet.html
+    taps 0  answered 0  median first answer ~None ms
+    frames 173  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    WARN COVERED a "1
+  Cliché Field
+  AFTER ASTEROIDS" sits under div.rotate in this state, so a tap cannot reach it
+    WARN COVERED a "2
+  Cliché Line
+  AFTER SPACE INVA" sits under div.rotate in this state, so a tap cannot reach it
+    WARN COVERED a "3
+  Cliché City
+  AFTER TETRIS
+  
+  St" sits under div.rotate in this state, so a tap cannot reach it
+    WARN COVERED button#seBack "Back" sits under div.rotate in this state, so a tap cannot reach it
+    == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
+-- top floor
+  HALT ./review-cliche-cabinet.html
+    HALT T1 iphone: 2 buried text: se-home "Studio" under rotate; se-home "Cabinet" under rotate
+    HALT T1 iphone-se: 2 buried text: se-home "Studio" under rotate; se-home "Cabinet" under rotate
+  TOP FLOOR: 0 pass, 1 halt, 0 retired (skipped)
+-- eyes
+    === 0 of 1 at HALT ===
+-- personas
+  PERSONAS  review-cliche-cabinet.html  md5 92126878b378ba51726121e006d84324
+    sighted.md 31 lines · ear.md 37 lines · fingers-states.json: 0 under-floor targets across 2 states
+== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-cliche-cabinet; they predict, the founder's play grades)
+exit=1

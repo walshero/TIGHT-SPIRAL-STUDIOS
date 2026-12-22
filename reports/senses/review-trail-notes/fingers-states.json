@@ -1,0 +1,122 @@
+{
+ "stamp": "build review-trail-notes.html \u00b7 md5 a51d6e363220e4c6047c37ed7a3493ef \u00b7 crawled 2026-12-22T03:45:08+0000 \u00b7 viewport 400x840",
+ "floors_from": {
+  "TAP_FLOOR": 44.0,
+  "REACH_ARC": 0.6,
+  "source": "studio-eyes/studio-fingers.py"
+ },
+ "per_state": [
+  {
+   "state": 0,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 1,
+   "controls_in_view": 9,
+   "under_tap_floor": [
+    [
+     "Remove",
+     78,
+     40
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 2,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 3,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 4,
+   "controls_in_view": 13,
+   "under_tap_floor": [
+    [
+     "",
+     1,
+     1
+    ]
+   ],
+   "above_thumb_arc": [
+    [
+     "The studio",
+     9
+    ],
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Add idea",
+     -41
+    ],
+    [
+     "Like",
+     134
+    ],
+    [
+     "Like",
+     311
+    ]
+   ]
+  }
+ ],
+ "taps_to_first_press_of": {
+  "Plan": 1,
+  "Colleges": 2,
+  "Add school": 3,
+  "Ideas": 4,
+  "Dad": 5,
+  "Evan": 6,
+  "Add idea": 7,
+  "Like": 8,
+  "Save board": 9,
+  "Load a board": 10,
+  "Remove": 13
+ }
+}

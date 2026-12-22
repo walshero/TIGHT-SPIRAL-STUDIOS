@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-cliche-hunter.html
 
-build review-cliche-hunter.html · md5 6926f5e231c5ee90615f32c42e1d0a14 · crawled 2026-12-22T03:34:29+0000 · viewport 400x840
+build review-cliche-hunter.html · md5 96648534916848eaf90055bbfdc5a97d · crawled 2026-12-22T03:44:54+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -77,646 +77,646 @@ visible text (first 600 chars):
 ## State 10  (reached by: step 9: Pull 8 lines)
 screenshot: states/10.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['Studio', 'Cabinet', 'so much depends', 'against all odds, come what may', 'and time will heal it all in the end', 'as sure as the sun will rise again', 'a heart as good as gold', 'upon', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'so much depends', 'and time will heal it all in the end', 'against all odds, come what may', 'upon', 'as sure as the sun will rise again', 'a heart as good as gold', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: chickens /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: so much depends /  / so much depends / against all odds, come what may / and time will heal it all in the end / Empty channel, line 2 /  / You pulled: upon /  / as sure as the sun will rise again / a heart as good as gold / upon / Empty channel, line 3 /  / You pulled: a red wheel /  / when all is said and done / a red wheel / in the still of the night / Empty channel, line 4 /  / You pulled: barrow /  / aga
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: chickens /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: so much depends /  / so much depends / and time will heal it all in the end / against all odds, come what may / Empty channel, line 2 /  / You pulled: upon /  / upon / as sure as the sun will rise again / a heart as good as gold / Empty channel, line 3 /  / You pulled: a red wheel /  / when all is said and done / a red wheel / in the still of the night / Empty channel, line 4 /  / You pulled: barrow /  / aga
 
-## State 11  (reached by: step 10: against all odds, come what may)
+## State 11  (reached by: step 10: and time will heal it all in the end)
 screenshot: states/11.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['Studio', 'Cabinet', 'so much depends', 'against all odds, come what may', 'and time will heal it all in the end', 'as sure as the sun will rise again', 'a heart as good as gold', 'upon', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'so much depends', 'and time will heal it all in the end', 'against all odds, come what may', 'upon', 'as sure as the sun will rise again', 'a heart as good as gold', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: against all odds, come what may /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: so much depends /  / so much depends / against all odds, come what may / and time will heal it all in the end / Empty channel, line 2 /  / You pulled: upon /  / as sure as the sun will rise again / a heart as good as gold / upon / Empty channel, line 3 /  / You pulled: a red wheel /  / when all is said and done / a red wheel / in the still of the night / Empty channel, line 4 /  / You
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: and time will heal it all in the end /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: so much depends /  / so much depends / and time will heal it all in the end / against all odds, come what may / Empty channel, line 2 /  / You pulled: upon /  / upon / as sure as the sun will rise again / a heart as good as gold / Empty channel, line 3 /  / You pulled: a red wheel /  / when all is said and done / a red wheel / in the still of the night / Empty channel, line 4
 
-## State 12  (reached by: step 11: and time will heal it all in the end)
+## State 12  (reached by: step 11: against all odds, come what may)
 screenshot: states/12.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['Studio', 'Cabinet', 'so much depends', 'against all odds, come what may', 'and time will heal it all in the end', 'as sure as the sun will rise again', 'a heart as good as gold', 'upon', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'so much depends', 'and time will heal it all in the end', 'against all odds, come what may', 'upon', 'as sure as the sun will rise again', 'a heart as good as gold', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: and time will heal it all in the end /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: so much depends /  / so much depends / against all odds, come what may / and time will heal it all in the end / Empty channel, line 2 /  / You pulled: upon /  / as sure as the sun will rise again / a heart as good as gold / upon / Empty channel, line 3 /  / You pulled: a red wheel /  / when all is said and done / a red wheel / in the still of the night / Empty channel, line 4
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: against all odds, come what may /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: so much depends /  / so much depends / and time will heal it all in the end / against all odds, come what may / Empty channel, line 2 /  / You pulled: upon /  / upon / as sure as the sun will rise again / a heart as good as gold / Empty channel, line 3 /  / You pulled: a red wheel /  / when all is said and done / a red wheel / in the still of the night / Empty channel, line 4 /  / You
 
 ## State 13  (reached by: step 12: as sure as the sun will rise again)
 screenshot: states/13.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['Studio', 'Cabinet', 'so much depends', 'against all odds, come what may', 'and time will heal it all in the end', 'as sure as the sun will rise again', 'a heart as good as gold', 'upon', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'so much depends', 'and time will heal it all in the end', 'against all odds, come what may', 'upon', 'as sure as the sun will rise again', 'a heart as good as gold', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: as sure as the sun will rise again /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: so much depends /  / so much depends / against all odds, come what may / and time will heal it all in the end / Empty channel, line 2 /  / You pulled: upon /  / as sure as the sun will rise again / a heart as good as gold / upon / Empty channel, line 3 /  / You pulled: a red wheel /  / when all is said and done / a red wheel / in the still of the night / Empty channel, line 4 /  / 
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: as sure as the sun will rise again /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: so much depends /  / so much depends / and time will heal it all in the end / against all odds, come what may / Empty channel, line 2 /  / You pulled: upon /  / upon / as sure as the sun will rise again / a heart as good as gold / Empty channel, line 3 /  / You pulled: a red wheel /  / when all is said and done / a red wheel / in the still of the night / Empty channel, line 4 /  / 
 
-## State 14  (reached by: step 13: a heart as good as gold)
+## State 14  (reached by: step 14: Take the impression)
 screenshot: states/14.png
-headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['Studio', 'Cabinet', 'so much depends', 'against all odds, come what may', 'and time will heal it all in the end', 'as sure as the sun will rise again', 'a heart as good as gold', 'upon', 'Take the impression']
-visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: a heart as good as gold /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: so much depends /  / so much depends / against all odds, come what may / and time will heal it all in the end / Empty channel, line 2 /  / You pulled: upon /  / as sure as the sun will rise again / a heart as good as gold / upon / Empty channel, line 3 /  / You pulled: a red wheel /  / when all is said and done / a red wheel / in the still of the night / Empty channel, line 4 /  / You pulled:
-
-## State 15  (reached by: step 14: Take the impression)
-screenshot: states/15.png
 headings: ['The impression', 'In the drawer (1)']
 controls in view: ['Studio', 'Cabinet', 'Next form', 'Set this one again']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 0 of 1 plates found. /  / The impression /  / Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied. /  / and time will heal it all in the end /  / This line was never a plate. You pulled Williams out and set a plate in: so much depends /  / a heart as good as gold /  / This line was never a plate. You pulled Williams out and set a plate in: upon /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / 
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 0 of 1 plates found. /  / The impression /  / Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied. /  / against all odds, come what may /  / This line was never a plate. You pulled Williams out and set a plate in: so much depends /  / as sure as the sun will rise again /  / This line was never a plate. You pulled Williams out and set a plate in: upon /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulled this one and set nothing back. The channel printed empty
 
-## State 16  (reached by: step 15: Next form)
-screenshot: states/16.png
+## State 15  (reached by: step 15: Next form)
+screenshot: states/15.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'The fog comes', 'on little cat feet.', 'It sits there, large as life,', 'over harbor and city', 'as quiet as a mouse', 'and then moves on.', 'Pull nothing, take the impression']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 0 of 1 plates found. /  / Fog / Carl Sandburg, Chicago Poems, 1916. United States public domain. /  / Which lines are plates? /  / One animal, held for six lines. Watch for a line that lets go of it. /  / The fog comes / on little cat feet. / It sits there, large as life, / over harbor and city / as quiet as a mouse / and then moves on. / Pull nothing, take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is
 
-## State 17  (reached by: step 16: The fog comes)
-screenshot: states/17.png
+## State 16  (reached by: step 16: The fog comes)
+screenshot: states/16.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'The fog comes', 'on little cat feet.', 'It sits there, large as life,', 'over harbor and city', 'as quiet as a mouse', 'and then moves on.', 'Pull 1 line']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: The fog comes /  / Fog / Carl Sandburg, Chicago Poems, 1916. United States public domain. /  / Which lines are plates? /  / One animal, held for six lines. Watch for a line that lets go of it. /  / The fog comes / on little cat feet. / It sits there, large as life, / over harbor and city / as quiet as a mouse / and then moves on. / Pull 1 line /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memory and 
 
-## State 18  (reached by: step 17: on little cat feet.)
-screenshot: states/18.png
+## State 17  (reached by: step 17: on little cat feet.)
+screenshot: states/17.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'The fog comes', 'on little cat feet.', 'It sits there, large as life,', 'over harbor and city', 'as quiet as a mouse', 'and then moves on.', 'Pull 2 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: on little cat feet. /  / Fog / Carl Sandburg, Chicago Poems, 1916. United States public domain. /  / Which lines are plates? /  / One animal, held for six lines. Watch for a line that lets go of it. /  / The fog comes / on little cat feet. / It sits there, large as life, / over harbor and city / as quiet as a mouse / and then moves on. / Pull 2 lines /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memo
 
-## State 19  (reached by: step 18: It sits there, large as life,)
-screenshot: states/19.png
+## State 18  (reached by: step 18: It sits there, large as life,)
+screenshot: states/18.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'The fog comes', 'on little cat feet.', 'It sits there, large as life,', 'over harbor and city', 'as quiet as a mouse', 'and then moves on.', 'Pull 3 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: It sits there, large as life, /  / Fog / Carl Sandburg, Chicago Poems, 1916. United States public domain. /  / Which lines are plates? /  / One animal, held for six lines. Watch for a line that lets go of it. /  / The fog comes / on little cat feet. / It sits there, large as life, / over harbor and city / as quiet as a mouse / and then moves on. / Pull 3 lines /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It ru
 
-## State 20  (reached by: step 19: over harbor and city)
-screenshot: states/20.png
+## State 19  (reached by: step 19: over harbor and city)
+screenshot: states/19.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'The fog comes', 'on little cat feet.', 'It sits there, large as life,', 'over harbor and city', 'as quiet as a mouse', 'and then moves on.', 'Pull 4 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: over harbor and city /  / Fog / Carl Sandburg, Chicago Poems, 1916. United States public domain. /  / Which lines are plates? /  / One animal, held for six lines. Watch for a line that lets go of it. /  / The fog comes / on little cat feet. / It sits there, large as life, / over harbor and city / as quiet as a mouse / and then moves on. / Pull 4 lines /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in mem
 
-## State 21  (reached by: step 20: as quiet as a mouse)
-screenshot: states/21.png
+## State 20  (reached by: step 20: as quiet as a mouse)
+screenshot: states/20.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'The fog comes', 'on little cat feet.', 'It sits there, large as life,', 'over harbor and city', 'as quiet as a mouse', 'and then moves on.', 'Pull 5 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: as quiet as a mouse /  / Fog / Carl Sandburg, Chicago Poems, 1916. United States public domain. /  / Which lines are plates? /  / One animal, held for six lines. Watch for a line that lets go of it. /  / The fog comes / on little cat feet. / It sits there, large as life, / over harbor and city / as quiet as a mouse / and then moves on. / Pull 5 lines /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memo
 
-## State 22  (reached by: step 21: and then moves on.)
-screenshot: states/22.png
+## State 21  (reached by: step 21: and then moves on.)
+screenshot: states/21.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'The fog comes', 'on little cat feet.', 'It sits there, large as life,', 'over harbor and city', 'as quiet as a mouse', 'and then moves on.', 'Pull 6 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: and then moves on. /  / Fog / Carl Sandburg, Chicago Poems, 1916. United States public domain. /  / Which lines are plates? /  / One animal, held for six lines. Watch for a line that lets go of it. /  / The fog comes / on little cat feet. / It sits there, large as life, / over harbor and city / as quiet as a mouse / and then moves on. / Pull 6 lines /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent anywhere. It runs in memor
 
-## State 23  (reached by: step 22: Pull 6 lines)
+## State 22  (reached by: step 22: Pull 6 lines)
+screenshot: states/22.png
+headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6']
+controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'The fog comes', 'a heart as good as gold', 'on little cat feet.', 'as sure as the sun will rise again', 'Take the impression']
+visible text (first 600 chars):
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: and then moves on. /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: The fog comes /  / and time will heal it all in the end / against all odds, come what may / The fog comes / Empty channel, line 2 /  / You pulled: on little cat feet. /  / a heart as good as gold / on little cat feet. / as sure as the sun will rise again / Empty channel, line 3 /  / You pulled: It sits there, large as life, /  / It sits as still as death / It sits looking / It sits and bi
+
+## State 23  (reached by: step 24: It sits as still as death)
 screenshot: states/23.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'The fog comes', 'against all odds, come what may', 'as sure as the sun will rise again', 'a heart as good as gold', 'on little cat feet.', 'Take the impression']
+controls in view: ['a heart as good as gold', 'on little cat feet.', 'as sure as the sun will rise again', 'It sits as still as death', 'It sits looking', 'It sits and bides its time', 'over harbor and city', 'when all is said and done', 'in the still of the night', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: and then moves on. /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: The fog comes /  / and time will heal it all in the end / The fog comes / against all odds, come what may / Empty channel, line 2 /  / You pulled: on little cat feet. /  / as sure as the sun will rise again / a heart as good as gold / on little cat feet. / Empty channel, line 3 /  / You pulled: It sits there, large as life, /  / It sits as still as death / It sits and bides its time / It 
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: It sits as still as death /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: The fog comes /  / and time will heal it all in the end / against all odds, come what may / The fog comes / Empty channel, line 2 /  / You pulled: on little cat feet. /  / a heart as good as gold / on little cat feet. / as sure as the sun will rise again / Empty channel, line 3 /  / You pulled: It sits there, large as life, /  / It sits as still as death / It sits looking / It sits an
 
-## State 24  (reached by: step 24: It sits as still as death)
+## State 24  (reached by: step 25: It sits looking)
 screenshot: states/24.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6']
-controls in view: ['as sure as the sun will rise again', 'a heart as good as gold', 'on little cat feet.', 'It sits as still as death', 'It sits and bides its time', 'It sits looking', 'over harbor and city', 'when all is said and done', 'in the still of the night', 'Take the impression']
+controls in view: ['a heart as good as gold', 'on little cat feet.', 'as sure as the sun will rise again', 'It sits as still as death', 'It sits looking', 'It sits and bides its time', 'over harbor and city', 'when all is said and done', 'in the still of the night', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: It sits as still as death /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: The fog comes /  / and time will heal it all in the end / The fog comes / against all odds, come what may / Empty channel, line 2 /  / You pulled: on little cat feet. /  / as sure as the sun will rise again / a heart as good as gold / on little cat feet. / Empty channel, line 3 /  / You pulled: It sits there, large as life, /  / It sits as still as death / It sits and bides its time
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: It sits looking /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: The fog comes /  / and time will heal it all in the end / against all odds, come what may / The fog comes / Empty channel, line 2 /  / You pulled: on little cat feet. /  / a heart as good as gold / on little cat feet. / as sure as the sun will rise again / Empty channel, line 3 /  / You pulled: It sits there, large as life, /  / It sits as still as death / It sits looking / It sits and bides it
 
-## State 25  (reached by: step 25: It sits and bides its time)
+## State 25  (reached by: step 26: It sits and bides its time)
 screenshot: states/25.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6']
-controls in view: ['as sure as the sun will rise again', 'a heart as good as gold', 'on little cat feet.', 'It sits as still as death', 'It sits and bides its time', 'It sits looking', 'over harbor and city', 'when all is said and done', 'in the still of the night', 'Take the impression']
+controls in view: ['a heart as good as gold', 'on little cat feet.', 'as sure as the sun will rise again', 'It sits as still as death', 'It sits looking', 'It sits and bides its time', 'over harbor and city', 'when all is said and done', 'in the still of the night', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: It sits and bides its time /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: The fog comes /  / and time will heal it all in the end / The fog comes / against all odds, come what may / Empty channel, line 2 /  / You pulled: on little cat feet. /  / as sure as the sun will rise again / a heart as good as gold / on little cat feet. / Empty channel, line 3 /  / You pulled: It sits there, large as life, /  / It sits as still as death / It sits and bides its tim
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: It sits and bides its time /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: The fog comes /  / and time will heal it all in the end / against all odds, come what may / The fog comes / Empty channel, line 2 /  / You pulled: on little cat feet. /  / a heart as good as gold / on little cat feet. / as sure as the sun will rise again / Empty channel, line 3 /  / You pulled: It sits there, large as life, /  / It sits as still as death / It sits looking / It sits a
 
-## State 26  (reached by: step 26: It sits looking)
+## State 26  (reached by: step 27: when all is said and done)
 screenshot: states/26.png
-headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6']
-controls in view: ['as sure as the sun will rise again', 'a heart as good as gold', 'on little cat feet.', 'It sits as still as death', 'It sits and bides its time', 'It sits looking', 'over harbor and city', 'when all is said and done', 'in the still of the night', 'Take the impression']
-visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: It sits looking /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: The fog comes /  / and time will heal it all in the end / The fog comes / against all odds, come what may / Empty channel, line 2 /  / You pulled: on little cat feet. /  / as sure as the sun will rise again / a heart as good as gold / on little cat feet. / Empty channel, line 3 /  / You pulled: It sits there, large as life, /  / It sits as still as death / It sits and bides its time / It sits l
-
-## State 27  (reached by: step 27: when all is said and done)
-screenshot: states/27.png
 headings: ['The impression', 'In the drawer (3)']
 controls in view: ['Studio', 'Cabinet', 'Next form', 'Set this one again']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 1 of 2 plates found. /  / The impression /  / Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  / It sits looking /  / Plate pulled, type set. This is the line Sandburg wrote. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulled 
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 1 of 2 plates found. /  / The impression /  / Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  / It sits and bides its time /  / You found the plate and set another plate in its place. Sandburg wrote: It sits looking /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulled this one and set nothing back. 
 
-## State 28  (reached by: step 30: Next form)
-screenshot: states/28.png
+## State 27  (reached by: step 30: Next form)
+screenshot: states/27.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'There will come soft rains and the smell of the ground,', 'And songbirds singing their beautiful sound;', 'And frogs in the pools singing at night,', 'And trees decked out in their Sunday white;', 'Robins will wear their feathery fire,', 'Whistling their whims on a low fence-wire;', 'Pull nothing, take the impression']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 0 of 2 plates found. /  / There Will Come Soft Rains / Sara Teasdale, Flame and Shadow, 1920. United States public domain. /  / Which lines are plates? /  / Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here. /  / There will come soft rains and the smell of the ground, / And songbirds singing their beautiful sound; / And frogs in the pools singing at night, / And trees decked out in their Sunday white; / Robins will wear their feathery fire, / Whistling their whims on a low fence-wire; / And 
 
-## State 29  (reached by: step 31: There will come soft rains and the smell of the ground,)
-screenshot: states/29.png
+## State 28  (reached by: step 31: There will come soft rains and the smell of the ground,)
+screenshot: states/28.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'There will come soft rains and the smell of the ground,', 'And songbirds singing their beautiful sound;', 'And frogs in the pools singing at night,', 'And trees decked out in their Sunday white;', 'Robins will wear their feathery fire,', 'Whistling their whims on a low fence-wire;', 'Pull 1 line']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: There will come soft rains and the smell of the ground, /  / There Will Come Soft Rains / Sara Teasdale, Flame and Shadow, 1920. United States public domain. /  / Which lines are plates? /  / Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here. /  / There will come soft rains and the smell of the ground, / And songbirds singing their beautiful sound; / And frogs in the pools singing at night, / And trees decked out in their Sunday white; / Robins will wear their feathery fire, / Whistling their whims on a low 
 
-## State 30  (reached by: step 32: And frogs in the pools singing at night,)
-screenshot: states/30.png
+## State 29  (reached by: step 32: And frogs in the pools singing at night,)
+screenshot: states/29.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'There will come soft rains and the smell of the ground,', 'And songbirds singing their beautiful sound;', 'And frogs in the pools singing at night,', 'And trees decked out in their Sunday white;', 'Robins will wear their feathery fire,', 'Whistling their whims on a low fence-wire;', 'Pull 2 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: And frogs in the pools singing at night, /  / There Will Come Soft Rains / Sara Teasdale, Flame and Shadow, 1920. United States public domain. /  / Which lines are plates? /  / Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here. /  / There will come soft rains and the smell of the ground, / And songbirds singing their beautiful sound; / And frogs in the pools singing at night, / And trees decked out in their Sunday white; / Robins will wear their feathery fire, / Whistling their whims on a low fence-wire; / And
 
-## State 31  (reached by: step 33: And trees decked out in their Sunday white;)
-screenshot: states/31.png
+## State 30  (reached by: step 33: And trees decked out in their Sunday white;)
+screenshot: states/30.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'There will come soft rains and the smell of the ground,', 'And songbirds singing their beautiful sound;', 'And frogs in the pools singing at night,', 'And trees decked out in their Sunday white;', 'Robins will wear their feathery fire,', 'Whistling their whims on a low fence-wire;', 'Pull 3 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: And trees decked out in their Sunday white; /  / There Will Come Soft Rains / Sara Teasdale, Flame and Shadow, 1920. United States public domain. /  / Which lines are plates? /  / Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here. /  / There will come soft rains and the smell of the ground, / And songbirds singing their beautiful sound; / And frogs in the pools singing at night, / And trees decked out in their Sunday white; / Robins will wear their feathery fire, / Whistling their whims on a low fence-wire; / 
 
-## State 32  (reached by: step 34: Robins will wear their feathery fire,)
-screenshot: states/32.png
+## State 31  (reached by: step 34: Robins will wear their feathery fire,)
+screenshot: states/31.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'There will come soft rains and the smell of the ground,', 'And songbirds singing their beautiful sound;', 'And frogs in the pools singing at night,', 'And trees decked out in their Sunday white;', 'Robins will wear their feathery fire,', 'Whistling their whims on a low fence-wire;', 'Pull 4 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: Robins will wear their feathery fire, /  / There Will Come Soft Rains / Sara Teasdale, Flame and Shadow, 1920. United States public domain. /  / Which lines are plates? /  / Rhymed couplets. A plate can rhyme and scan perfectly and still be a plate, so the ear will not save you here. /  / There will come soft rains and the smell of the ground, / And songbirds singing their beautiful sound; / And frogs in the pools singing at night, / And trees decked out in their Sunday white; / Robins will wear their feathery fire, / Whistling their whims on a low fence-wire; / And no
 
-## State 33  (reached by: step 35: Pull 4 lines)
+## State 32  (reached by: step 35: Pull 4 lines)
+screenshot: states/32.png
+headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
+controls in view: ['Studio', 'Cabinet', 'There will come soft rains and the smell of the ground,', 'and time will heal it all in the end', 'against all odds, come what may', 'And frogs in the pools singing at night,', 'a heart as good as gold', 'as sure as the sun will rise again', 'Take the impression']
+visible text (first 600 chars):
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: Robins will wear their feathery fire, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / There will come soft rains and the smell of the ground, / and time will heal it all in the end / against all odds, come what may / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / And frogs in the pools singing at night, / a heart as good as gold / as sure as t
+
+## State 33  (reached by: step 36: And trees all dressed in their purest white;)
 screenshot: states/33.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'There will come soft rains and the smell of the ground,', 'a heart as good as gold', 'And frogs in the pools singing at night,', 'as sure as the sun will rise again', 'Take the impression']
+controls in view: ['And frogs in the pools singing at night,', 'a heart as good as gold', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And blossoms pure as the driven white;', 'And wild plum trees in tremulous white;', 'when all is said and done', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: Robins will wear their feathery fire, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / against all odds, come what may / and time will heal it all in the end / There will come soft rains and the smell of the ground, / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / a heart as good as gold / And frogs in the pools singing at night, / as sure as t
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And trees all dressed in their purest white; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / There will come soft rains and the smell of the ground, / and time will heal it all in the end / against all odds, come what may / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / And frogs in the pools singing at night, / a heart as good as gold / as sure 
 
-## State 34  (reached by: step 36: And trees all dressed in their purest white;)
+## State 34  (reached by: step 37: And blossoms pure as the driven white;)
 screenshot: states/34.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['a heart as good as gold', 'And frogs in the pools singing at night,', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And wild plum trees in tremulous white;', 'And blossoms pure as the driven white;', 'Robins will wear their feathery fire,', 'Take the impression']
+controls in view: ['And frogs in the pools singing at night,', 'a heart as good as gold', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And blossoms pure as the driven white;', 'And wild plum trees in tremulous white;', 'when all is said and done', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And trees all dressed in their purest white; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / against all odds, come what may / and time will heal it all in the end / There will come soft rains and the smell of the ground, / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / a heart as good as gold / And frogs in the pools singing at night, / as sure 
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And blossoms pure as the driven white; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / There will come soft rains and the smell of the ground, / and time will heal it all in the end / against all odds, come what may / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / And frogs in the pools singing at night, / a heart as good as gold / as sure as the
 
-## State 35  (reached by: step 37: And wild plum trees in tremulous white;)
+## State 35  (reached by: step 38: And wild plum trees in tremulous white;)
 screenshot: states/35.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['a heart as good as gold', 'And frogs in the pools singing at night,', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And wild plum trees in tremulous white;', 'And blossoms pure as the driven white;', 'Robins will wear their feathery fire,', 'Take the impression']
+controls in view: ['And frogs in the pools singing at night,', 'a heart as good as gold', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And blossoms pure as the driven white;', 'And wild plum trees in tremulous white;', 'when all is said and done', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And wild plum trees in tremulous white; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / against all odds, come what may / and time will heal it all in the end / There will come soft rains and the smell of the ground, / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / a heart as good as gold / And frogs in the pools singing at night, / as sure as th
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And wild plum trees in tremulous white; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / There will come soft rains and the smell of the ground, / and time will heal it all in the end / against all odds, come what may / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / And frogs in the pools singing at night, / a heart as good as gold / as sure as th
 
-## State 36  (reached by: step 38: And blossoms pure as the driven white;)
+## State 36  (reached by: step 39: in the still of the night)
 screenshot: states/36.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['a heart as good as gold', 'And frogs in the pools singing at night,', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And wild plum trees in tremulous white;', 'And blossoms pure as the driven white;', 'Robins will wear their feathery fire,', 'Take the impression']
+controls in view: ['And blossoms pure as the driven white;', 'And wild plum trees in tremulous white;', 'when all is said and done', 'Robins will wear their feathery fire,', 'in the still of the night', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And blossoms pure as the driven white; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / against all odds, come what may / and time will heal it all in the end / There will come soft rains and the smell of the ground, / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / a heart as good as gold / And frogs in the pools singing at night, / as sure as the
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: in the still of the night /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / There will come soft rains and the smell of the ground, / and time will heal it all in the end / against all odds, come what may / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / And frogs in the pools singing at night, / a heart as good as gold / as sure as the sun will ris
 
-## State 37  (reached by: step 39: in the still of the night)
+## State 37  (reached by: step 40: And blossoms pure as the driven white;)
 screenshot: states/37.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['And wild plum trees in tremulous white;', 'And blossoms pure as the driven white;', 'Robins will wear their feathery fire,', 'when all is said and done', 'in the still of the night', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'And frogs in the pools singing at night,', 'a heart as good as gold', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And blossoms pure as the driven white;', 'And wild plum trees in tremulous white;', 'when all is said and done', 'Robins will wear their feathery fire,', 'in the still of the night', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: in the still of the night /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / against all odds, come what may / and time will heal it all in the end / There will come soft rains and the smell of the ground, / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / a heart as good as gold / And frogs in the pools singing at night, / as sure as the sun will ris
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And blossoms pure as the driven white; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / There will come soft rains and the smell of the ground, / and time will heal it all in the end / against all odds, come what may / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / And frogs in the pools singing at night, / a heart as good as gold / as sure as the
 
-## State 38  (reached by: step 40: And wild plum trees in tremulous white;)
+## State 38  (reached by: step 41: And frogs in the pools singing at night,)
 screenshot: states/38.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['Studio', 'Cabinet', 'a heart as good as gold', 'And frogs in the pools singing at night,', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And wild plum trees in tremulous white;', 'And blossoms pure as the driven white;', 'Robins will wear their feathery fire,', 'when all is said and done', 'in the still of the night', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'There will come soft rains and the smell of the ground,', 'and time will heal it all in the end', 'against all odds, come what may', 'And frogs in the pools singing at night,', 'a heart as good as gold', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And blossoms pure as the driven white;', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And wild plum trees in tremulous white; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / against all odds, come what may / and time will heal it all in the end / There will come soft rains and the smell of the ground, / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / a heart as good as gold / And frogs in the pools singing at night, / as sure as th
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And frogs in the pools singing at night, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / There will come soft rains and the smell of the ground, / and time will heal it all in the end / against all odds, come what may / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / And frogs in the pools singing at night, / a heart as good as gold / as sure as t
 
-## State 39  (reached by: step 41: a heart as good as gold)
+## State 39  (reached by: step 42: There will come soft rains and the smell of the ground,)
 screenshot: states/39.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'There will come soft rains and the smell of the ground,', 'a heart as good as gold', 'And frogs in the pools singing at night,', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And wild plum trees in tremulous white;', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'There will come soft rains and the smell of the ground,', 'and time will heal it all in the end', 'against all odds, come what may', 'And frogs in the pools singing at night,', 'a heart as good as gold', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And blossoms pure as the driven white;', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: a heart as good as gold /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / against all odds, come what may / and time will heal it all in the end / There will come soft rains and the smell of the ground, / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / a heart as good as gold / And frogs in the pools singing at night, / as sure as the sun will rise 
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: There will come soft rains and the smell of the ground, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / There will come soft rains and the smell of the ground, / and time will heal it all in the end / against all odds, come what may / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / And frogs in the pools singing at night, / a heart as good as go
 
-## State 40  (reached by: step 42: against all odds, come what may)
+## State 40  (reached by: step 43: and time will heal it all in the end)
 screenshot: states/40.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'There will come soft rains and the smell of the ground,', 'a heart as good as gold', 'And frogs in the pools singing at night,', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And wild plum trees in tremulous white;', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'There will come soft rains and the smell of the ground,', 'and time will heal it all in the end', 'against all odds, come what may', 'And frogs in the pools singing at night,', 'a heart as good as gold', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And blossoms pure as the driven white;', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: against all odds, come what may /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / against all odds, come what may / and time will heal it all in the end / There will come soft rains and the smell of the ground, / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / a heart as good as gold / And frogs in the pools singing at night, / as sure as the sun wi
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: and time will heal it all in the end /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / There will come soft rains and the smell of the ground, / and time will heal it all in the end / against all odds, come what may / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / And frogs in the pools singing at night, / a heart as good as gold / as sure as the s
 
-## State 41  (reached by: step 43: and time will heal it all in the end)
+## State 41  (reached by: step 44: against all odds, come what may)
 screenshot: states/41.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'There will come soft rains and the smell of the ground,', 'a heart as good as gold', 'And frogs in the pools singing at night,', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And wild plum trees in tremulous white;', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'There will come soft rains and the smell of the ground,', 'and time will heal it all in the end', 'against all odds, come what may', 'And frogs in the pools singing at night,', 'a heart as good as gold', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And blossoms pure as the driven white;', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: and time will heal it all in the end /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / against all odds, come what may / and time will heal it all in the end / There will come soft rains and the smell of the ground, / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / a heart as good as gold / And frogs in the pools singing at night, / as sure as the s
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: against all odds, come what may /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / There will come soft rains and the smell of the ground, / and time will heal it all in the end / against all odds, come what may / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / And frogs in the pools singing at night, / a heart as good as gold / as sure as the sun wi
 
-## State 42  (reached by: step 44: There will come soft rains and the smell of the ground,)
+## State 42  (reached by: step 45: as sure as the sun will rise again)
 screenshot: states/42.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'There will come soft rains and the smell of the ground,', 'a heart as good as gold', 'And frogs in the pools singing at night,', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And wild plum trees in tremulous white;', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'There will come soft rains and the smell of the ground,', 'and time will heal it all in the end', 'against all odds, come what may', 'And frogs in the pools singing at night,', 'a heart as good as gold', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And blossoms pure as the driven white;', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: There will come soft rains and the smell of the ground, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / against all odds, come what may / and time will heal it all in the end / There will come soft rains and the smell of the ground, / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / a heart as good as gold / And frogs in the pools singing at nigh
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: as sure as the sun will rise again /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / There will come soft rains and the smell of the ground, / and time will heal it all in the end / against all odds, come what may / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / And frogs in the pools singing at night, / a heart as good as gold / as sure as the sun
 
-## State 43  (reached by: step 45: And frogs in the pools singing at night,)
+## State 43  (reached by: step 46: And trees all dressed in their purest white;)
 screenshot: states/43.png
-headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'There will come soft rains and the smell of the ground,', 'a heart as good as gold', 'And frogs in the pools singing at night,', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And wild plum trees in tremulous white;', 'Take the impression']
-visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And frogs in the pools singing at night, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / against all odds, come what may / and time will heal it all in the end / There will come soft rains and the smell of the ground, / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / a heart as good as gold / And frogs in the pools singing at night, / as sure as t
-
-## State 44  (reached by: step 46: as sure as the sun will rise again)
-screenshot: states/44.png
-headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'There will come soft rains and the smell of the ground,', 'a heart as good as gold', 'And frogs in the pools singing at night,', 'as sure as the sun will rise again', 'And trees all dressed in their purest white;', 'And wild plum trees in tremulous white;', 'Take the impression']
-visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: as sure as the sun will rise again /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: There will come soft rains and the smell of the ground, /  / against all odds, come what may / and time will heal it all in the end / There will come soft rains and the smell of the ground, / Empty channel, line 3 /  / You pulled: And frogs in the pools singing at night, /  / a heart as good as gold / And frogs in the pools singing at night, / as sure as the sun
-
-## State 45  (reached by: step 47: And trees all dressed in their purest white;)
-screenshot: states/45.png
 headings: ['The impression', 'In the drawer (4)']
 controls in view: ['Studio', 'Cabinet', 'Next form', 'Set this one again']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 1 of 2 plates found. /  / The impression /  / Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied. /  / There will come soft rains and the smell of the ground, /  / You pulled the poet’s own line and set it straight back. No harm done. /  / And songbirds singing their beautiful sound; /  / This one is a plate and it printed. It could have gone in any poem, which is what a plate is. The line here is: And swallows circling with their shimmering sound; /  / as sure as the sun will rise again /  / This l
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 1 of 2 plates found. /  / The impression /  / Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied. /  / against all odds, come what may /  / This line was never a plate. You pulled Teasdale out and set a plate in: There will come soft rains and the smell of the ground, /  / And songbirds singing their beautiful sound; /  / This one is a plate and it printed. It could have gone in any poem, which is what a plate is. The line here is: And swallows circling with their shimmering sound; /  / as sure 
 
-## State 46  (reached by: step 50: Next form)
-screenshot: states/46.png
+## State 44  (reached by: step 49: Next form)
+screenshot: states/44.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'In the desert', 'I saw a creature, ugly as sin,', 'Who, squatting upon the ground,', 'Held his heart in his hands,', 'And ate of it.', 'I said, "Is it good, friend?"', '"It is a bitter pill," he answered;', '"But I like it', 'Because it is bitter,', 'And because it is my heart."', 'Pull nothing, take the impression']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 0 of 2 plates found. /  / In the Desert / Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain. /  / Which lines are plates? /  / A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up. /  / In the desert / I saw a creature, ugly as sin, / Who, squatting upon the ground, / Held his heart in his hands, / And ate of it. / I said, "Is it good, friend?" / "It is a bitter pill," he answered; / "But I like it / Because it is bitter, / And because it is my heart." / Pull nothing, take the impression /  / 
 
-## State 47  (reached by: step 51: In the desert)
-screenshot: states/47.png
+## State 45  (reached by: step 50: In the desert)
+screenshot: states/45.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'In the desert', 'I saw a creature, ugly as sin,', 'Who, squatting upon the ground,', 'Held his heart in his hands,', 'And ate of it.', 'I said, "Is it good, friend?"', '"It is a bitter pill," he answered;', '"But I like it', 'Because it is bitter,', 'And because it is my heart."', 'Pull 1 line']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: In the desert /  / In the Desert / Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain. /  / Which lines are plates? /  / A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up. /  / In the desert / I saw a creature, ugly as sin, / Who, squatting upon the ground, / Held his heart in his hands, / And ate of it. / I said, "Is it good, friend?" / "It is a bitter pill," he answered; / "But I like it / Because it is bitter, / And because it is my heart." / Pull 1 line /  / All six poems are United States public domain, p
 
-## State 48  (reached by: step 52: I saw a creature, ugly as sin,)
-screenshot: states/48.png
+## State 46  (reached by: step 51: I saw a creature, ugly as sin,)
+screenshot: states/46.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'In the desert', 'I saw a creature, ugly as sin,', 'Who, squatting upon the ground,', 'Held his heart in his hands,', 'And ate of it.', 'I said, "Is it good, friend?"', '"It is a bitter pill," he answered;', '"But I like it', 'Because it is bitter,', 'And because it is my heart."', 'Pull 2 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: I saw a creature, ugly as sin, /  / In the Desert / Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain. /  / Which lines are plates? /  / A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up. /  / In the desert / I saw a creature, ugly as sin, / Who, squatting upon the ground, / Held his heart in his hands, / And ate of it. / I said, "Is it good, friend?" / "It is a bitter pill," he answered; / "But I like it / Because it is bitter, / And because it is my heart." / Pull 2 lines /  / All six poems are United State
 
-## State 49  (reached by: step 53: Who, squatting upon the ground,)
-screenshot: states/49.png
+## State 47  (reached by: step 52: Who, squatting upon the ground,)
+screenshot: states/47.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'In the desert', 'I saw a creature, ugly as sin,', 'Who, squatting upon the ground,', 'Held his heart in his hands,', 'And ate of it.', 'I said, "Is it good, friend?"', '"It is a bitter pill," he answered;', '"But I like it', 'Because it is bitter,', 'And because it is my heart."', 'Pull 3 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: Who, squatting upon the ground, /  / In the Desert / Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain. /  / Which lines are plates? /  / A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up. /  / In the desert / I saw a creature, ugly as sin, / Who, squatting upon the ground, / Held his heart in his hands, / And ate of it. / I said, "Is it good, friend?" / "It is a bitter pill," he answered; / "But I like it / Because it is bitter, / And because it is my heart." / Pull 3 lines /  / All six poems are United Stat
 
-## State 50  (reached by: step 54: Held his heart in his hands,)
-screenshot: states/50.png
+## State 48  (reached by: step 53: Held his heart in his hands,)
+screenshot: states/48.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'In the desert', 'I saw a creature, ugly as sin,', 'Who, squatting upon the ground,', 'Held his heart in his hands,', 'And ate of it.', 'I said, "Is it good, friend?"', '"It is a bitter pill," he answered;', '"But I like it', 'Because it is bitter,', 'And because it is my heart."', 'Pull 4 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: Held his heart in his hands, /  / In the Desert / Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain. /  / Which lines are plates? /  / A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up. /  / In the desert / I saw a creature, ugly as sin, / Who, squatting upon the ground, / Held his heart in his hands, / And ate of it. / I said, "Is it good, friend?" / "It is a bitter pill," he answered; / "But I like it / Because it is bitter, / And because it is my heart." / Pull 4 lines /  / All six poems are United States 
 
-## State 51  (reached by: step 55: And ate of it.)
-screenshot: states/51.png
+## State 49  (reached by: step 54: And ate of it.)
+screenshot: states/49.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'In the desert', 'I saw a creature, ugly as sin,', 'Who, squatting upon the ground,', 'Held his heart in his hands,', 'And ate of it.', 'I said, "Is it good, friend?"', '"It is a bitter pill," he answered;', '"But I like it', 'Because it is bitter,', 'And because it is my heart."', 'Pull 5 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: And ate of it. /  / In the Desert / Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain. /  / Which lines are plates? /  / A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up. /  / In the desert / I saw a creature, ugly as sin, / Who, squatting upon the ground, / Held his heart in his hands, / And ate of it. / I said, "Is it good, friend?" / "It is a bitter pill," he answered; / "But I like it / Because it is bitter, / And because it is my heart." / Pull 5 lines /  / All six poems are United States public domain,
 
-## State 52  (reached by: step 56: I said, "Is it good, friend?")
-screenshot: states/52.png
+## State 50  (reached by: step 55: I said, "Is it good, friend?")
+screenshot: states/50.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'In the desert', 'I saw a creature, ugly as sin,', 'Who, squatting upon the ground,', 'Held his heart in his hands,', 'And ate of it.', 'I said, "Is it good, friend?"', '"It is a bitter pill," he answered;', '"But I like it', 'Because it is bitter,', 'And because it is my heart."', 'Pull 6 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: I said, "Is it good, friend?" /  / In the Desert / Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain. /  / Which lines are plates? /  / A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up. /  / In the desert / I saw a creature, ugly as sin, / Who, squatting upon the ground, / Held his heart in his hands, / And ate of it. / I said, "Is it good, friend?" / "It is a bitter pill," he answered; / "But I like it / Because it is bitter, / And because it is my heart." / Pull 6 lines /  / All six poems are United States
 
-## State 53  (reached by: step 57: "It is a bitter pill," he answered;)
-screenshot: states/53.png
+## State 51  (reached by: step 56: "It is a bitter pill," he answered;)
+screenshot: states/51.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'In the desert', 'I saw a creature, ugly as sin,', 'Who, squatting upon the ground,', 'Held his heart in his hands,', 'And ate of it.', 'I said, "Is it good, friend?"', '"It is a bitter pill," he answered;', '"But I like it', 'Because it is bitter,', 'And because it is my heart."', 'Pull 7 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: "It is a bitter pill," he answered; /  / In the Desert / Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain. /  / Which lines are plates? /  / A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up. /  / In the desert / I saw a creature, ugly as sin, / Who, squatting upon the ground, / Held his heart in his hands, / And ate of it. / I said, "Is it good, friend?" / "It is a bitter pill," he answered; / "But I like it / Because it is bitter, / And because it is my heart." / Pull 7 lines /  / All six poems are United 
 
-## State 54  (reached by: step 58: "But I like it)
-screenshot: states/54.png
+## State 52  (reached by: step 57: "But I like it)
+screenshot: states/52.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'In the desert', 'I saw a creature, ugly as sin,', 'Who, squatting upon the ground,', 'Held his heart in his hands,', 'And ate of it.', 'I said, "Is it good, friend?"', '"It is a bitter pill," he answered;', '"But I like it', 'Because it is bitter,', 'And because it is my heart."', 'Pull 8 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: "But I like it /  / In the Desert / Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain. /  / Which lines are plates? /  / A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up. /  / In the desert / I saw a creature, ugly as sin, / Who, squatting upon the ground, / Held his heart in his hands, / And ate of it. / I said, "Is it good, friend?" / "It is a bitter pill," he answered; / "But I like it / Because it is bitter, / And because it is my heart." / Pull 8 lines /  / All six poems are United States public domain,
 
-## State 55  (reached by: step 59: Because it is bitter,)
+## State 53  (reached by: step 58: Because it is bitter,)
+screenshot: states/53.png
+headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
+controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'In the desert', 'against all odds, come what may', 'I saw a creature, naked, bestial,', 'I saw a creature, wild and free,', 'I saw a creature, mean as a snake,', 'Take the impression']
+visible text (first 600 chars):
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: "But I like it /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / In the desert / against all odds, come what may / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, naked, bestial, / I saw a creature, wild and free, / I saw a creature, mean as a snake, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / as sure as the sun will 
+
+## State 54  (reached by: step 59: I saw a creature, naked, bestial,)
+screenshot: states/54.png
+headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
+controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'In the desert', 'against all odds, come what may', 'I saw a creature, naked, bestial,', 'I saw a creature, wild and free,', 'I saw a creature, mean as a snake,', 'Take the impression']
+visible text (first 600 chars):
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: I saw a creature, naked, bestial, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / In the desert / against all odds, come what may / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, naked, bestial, / I saw a creature, wild and free, / I saw a creature, mean as a snake, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / as sure 
+
+## State 55  (reached by: step 60: I saw a creature, wild and free,)
 screenshot: states/55.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'In the desert', 'I saw a creature, mean as a snake,', 'I saw a creature, naked, bestial,', 'I saw a creature, wild and free,', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'In the desert', 'against all odds, come what may', 'I saw a creature, naked, bestial,', 'I saw a creature, wild and free,', 'I saw a creature, mean as a snake,', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: "But I like it /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / against all odds, come what may / In the desert / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, mean as a snake, / I saw a creature, naked, bestial, / I saw a creature, wild and free, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / Who, squatting upon the 
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: I saw a creature, wild and free, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / In the desert / against all odds, come what may / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, naked, bestial, / I saw a creature, wild and free, / I saw a creature, mean as a snake, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / as sure a
 
-## State 56  (reached by: step 60: I saw a creature, mean as a snake,)
+## State 56  (reached by: step 62: "It is a taste of my own medicine," he answered;)
 screenshot: states/56.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'In the desert', 'I saw a creature, mean as a snake,', 'I saw a creature, naked, bestial,', 'I saw a creature, wild and free,', 'Take the impression']
+controls in view: ['I said, "Is it good, friend?"', 'as sure as the sun will rise again', 'a heart as good as gold', '"It is a taste of my own medicine," he answered;', '"It is hard to swallow," he answered;', '"It is bitter—bitter," he answered;', 'in the still of the night', '"But I like it', 'when all is said and done', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: I saw a creature, mean as a snake, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / against all odds, come what may / In the desert / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, mean as a snake, / I saw a creature, naked, bestial, / I saw a creature, wild and free, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / Who, sq
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: "It is a taste of my own medicine," he answered; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / In the desert / against all odds, come what may / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, naked, bestial, / I saw a creature, wild and free, / I saw a creature, mean as a snake, / Empty channel, line 3 /  / You pulled: Who, squatting upon the gr
 
-## State 57  (reached by: step 61: I saw a creature, naked, bestial,)
+## State 57  (reached by: step 63: "It is hard to swallow," he answered;)
 screenshot: states/57.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'In the desert', 'I saw a creature, mean as a snake,', 'I saw a creature, naked, bestial,', 'I saw a creature, wild and free,', 'Take the impression']
+controls in view: ['I said, "Is it good, friend?"', 'as sure as the sun will rise again', 'a heart as good as gold', '"It is a taste of my own medicine," he answered;', '"It is hard to swallow," he answered;', '"It is bitter—bitter," he answered;', 'in the still of the night', '"But I like it', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: I saw a creature, naked, bestial, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / against all odds, come what may / In the desert / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, mean as a snake, / I saw a creature, naked, bestial, / I saw a creature, wild and free, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / Who, squ
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: "It is hard to swallow," he answered; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / In the desert / against all odds, come what may / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, naked, bestial, / I saw a creature, wild and free, / I saw a creature, mean as a snake, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / as s
 
-## State 58  (reached by: step 63: "It is bitter—bitter," he answered;)
+## State 58  (reached by: step 64: "It is bitter—bitter," he answered;)
 screenshot: states/58.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['as sure as the sun will rise again', 'a heart as good as gold', 'I said, "Is it good, friend?"', '"It is bitter—bitter," he answered;', '"It is hard to swallow," he answered;', '"It is a taste of my own medicine," he answered;', '"But I like it', 'in the still of the night', 'Take the impression']
+controls in view: ['I said, "Is it good, friend?"', 'as sure as the sun will rise again', 'a heart as good as gold', '"It is a taste of my own medicine," he answered;', '"It is hard to swallow," he answered;', '"It is bitter—bitter," he answered;', 'in the still of the night', '"But I like it', 'when all is said and done', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: "It is bitter—bitter," he answered; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / against all odds, come what may / In the desert / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, mean as a snake, / I saw a creature, naked, bestial, / I saw a creature, wild and free, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / Who, s
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: "It is bitter—bitter," he answered; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / In the desert / against all odds, come what may / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, naked, bestial, / I saw a creature, wild and free, / I saw a creature, mean as a snake, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / as sur
 
-## State 59  (reached by: step 64: "It is hard to swallow," he answered;)
+## State 59  (reached by: step 65: I said, "Is it good, friend?")
 screenshot: states/59.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['as sure as the sun will rise again', 'a heart as good as gold', 'I said, "Is it good, friend?"', '"It is bitter—bitter," he answered;', '"It is hard to swallow," he answered;', '"It is a taste of my own medicine," he answered;', '"But I like it', 'in the still of the night', 'Take the impression']
+controls in view: ['I said, "Is it good, friend?"', 'as sure as the sun will rise again', 'a heart as good as gold', '"It is a taste of my own medicine," he answered;', '"It is hard to swallow," he answered;', '"It is bitter—bitter," he answered;', 'in the still of the night', '"But I like it', 'when all is said and done', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: "It is hard to swallow," he answered; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / against all odds, come what may / In the desert / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, mean as a snake, / I saw a creature, naked, bestial, / I saw a creature, wild and free, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / Who,
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: I said, "Is it good, friend?" /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / In the desert / against all odds, come what may / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, naked, bestial, / I saw a creature, wild and free, / I saw a creature, mean as a snake, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / as sure as t
 
-## State 60  (reached by: step 65: "It is a taste of my own medicine," he answered;)
+## State 60  (reached by: step 66: "It is a taste of my own medicine," he answered;)
 screenshot: states/60.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['as sure as the sun will rise again', 'a heart as good as gold', 'I said, "Is it good, friend?"', '"It is bitter—bitter," he answered;', '"It is hard to swallow," he answered;', '"It is a taste of my own medicine," he answered;', '"But I like it', 'in the still of the night', 'Take the impression']
+controls in view: ['I said, "Is it good, friend?"', 'as sure as the sun will rise again', 'a heart as good as gold', '"It is a taste of my own medicine," he answered;', '"It is hard to swallow," he answered;', '"It is bitter—bitter," he answered;', 'in the still of the night', '"But I like it', 'when all is said and done', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: "It is a taste of my own medicine," he answered; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / against all odds, come what may / In the desert / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, mean as a snake, / I saw a creature, naked, bestial, / I saw a creature, wild and free, / Empty channel, line 3 /  / You pulled: Who, squatting upon the gr
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: "It is a taste of my own medicine," he answered; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / In the desert / against all odds, come what may / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, naked, bestial, / I saw a creature, wild and free, / I saw a creature, mean as a snake, / Empty channel, line 3 /  / You pulled: Who, squatting upon the gr
 
-## State 61  (reached by: step 66: I said, "Is it good, friend?")
+## State 61  (reached by: step 67: "It is hard to swallow," he answered;)
 screenshot: states/61.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['as sure as the sun will rise again', 'a heart as good as gold', 'I said, "Is it good, friend?"', '"It is bitter—bitter," he answered;', '"It is hard to swallow," he answered;', '"It is a taste of my own medicine," he answered;', '"But I like it', 'in the still of the night', 'Take the impression']
+controls in view: ['I said, "Is it good, friend?"', 'as sure as the sun will rise again', 'a heart as good as gold', '"It is a taste of my own medicine," he answered;', '"It is hard to swallow," he answered;', '"It is bitter—bitter," he answered;', 'in the still of the night', '"But I like it', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: I said, "Is it good, friend?" /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / against all odds, come what may / In the desert / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, mean as a snake, / I saw a creature, naked, bestial, / I saw a creature, wild and free, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / Who, squatti
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: "It is hard to swallow," he answered; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / In the desert / against all odds, come what may / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, naked, bestial, / I saw a creature, wild and free, / I saw a creature, mean as a snake, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / as s
 
-## State 62  (reached by: step 67: "It is bitter—bitter," he answered;)
+## State 62  (reached by: step 69: in the still of the night)
 screenshot: states/62.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['as sure as the sun will rise again', 'a heart as good as gold', 'I said, "Is it good, friend?"', '"It is bitter—bitter," he answered;', '"It is hard to swallow," he answered;', '"It is a taste of my own medicine," he answered;', '"But I like it', 'in the still of the night', 'Take the impression']
+controls in view: ['I said, "Is it good, friend?"', 'as sure as the sun will rise again', 'a heart as good as gold', '"It is a taste of my own medicine," he answered;', '"It is hard to swallow," he answered;', '"It is bitter—bitter," he answered;', 'in the still of the night', '"But I like it', 'when all is said and done', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: "It is bitter—bitter," he answered; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / against all odds, come what may / In the desert / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, mean as a snake, / I saw a creature, naked, bestial, / I saw a creature, wild and free, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / Who, s
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: in the still of the night /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / In the desert / against all odds, come what may / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, naked, bestial, / I saw a creature, wild and free, / I saw a creature, mean as a snake, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / as sure as the s
 
-## State 63  (reached by: step 68: "It is hard to swallow," he answered;)
+## State 63  (reached by: step 70: Take the impression)
 screenshot: states/63.png
-headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5', 'Empty channel, line 6', 'Empty channel, line 7']
-controls in view: ['as sure as the sun will rise again', 'a heart as good as gold', 'I said, "Is it good, friend?"', '"It is bitter—bitter," he answered;', '"It is hard to swallow," he answered;', '"It is a taste of my own medicine," he answered;', '"But I like it', 'in the still of the night', 'Take the impression']
-visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: "It is hard to swallow," he answered; /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: In the desert /  / and time will heal it all in the end / against all odds, come what may / In the desert / Empty channel, line 2 /  / You pulled: I saw a creature, ugly as sin, /  / I saw a creature, mean as a snake, / I saw a creature, naked, bestial, / I saw a creature, wild and free, / Empty channel, line 3 /  / You pulled: Who, squatting upon the ground, /  / Who,
-
-## State 64  (reached by: step 71: Take the impression)
-screenshot: states/64.png
 headings: ['The impression', 'In the drawer (6)']
 controls in view: ['Studio', 'Cabinet', 'Next form', 'Set this one again']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 2 of 2 plates found. /  / The impression /  / Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  / I saw a creature, naked, bestial, /  / Plate pulled, type set. This is the line Crane wrote. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulled this one and set nothing back. The channel printed empty. / 
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 2 of 2 plates found. /  / The impression /  / Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  / I saw a creature, wild and free, /  / You found the plate and set another plate in its place. Crane wrote: I saw a creature, naked, bestial, /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulled this one a
 
-## State 65  (reached by: step 73: And because it is my heart.")
-screenshot: states/65.png
+## State 64  (reached by: step 72: And because it is my heart.")
+screenshot: states/64.png
 headings: ['Which lines are plates?']
 controls in view: ['Who, squatting upon the ground,', 'Held his heart in his hands,', 'And ate of it.', 'I said, "Is it good, friend?"', '"It is a bitter pill," he answered;', '"But I like it', 'Because it is bitter,', 'And because it is my heart."', 'Pull 1 line']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: And because it is my heart." /  / In the Desert / Stephen Crane, The Black Riders and Other Lines, 1895. United States public domain. /  / Which lines are plates? /  / A plate can be a sentiment as easily as a phrase. One of these lines tidies the horror up. /  / In the desert / I saw a creature, ugly as sin, / Who, squatting upon the ground, / Held his heart in his hands, / And ate of it. / I said, "Is it good, friend?" / "It is a bitter pill," he answered; / "But I like it / Because it is bitter, / And because it is my heart." / Pull 1 line /  / All six poems are United States p
 
-## State 66  (reached by: step 74: Pull 1 line)
+## State 65  (reached by: step 73: Pull 1 line)
+screenshot: states/65.png
+headings: ['Set the type back', 'Empty channel, line 10']
+controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'And because it is my heart."', 'Take the impression']
+visible text (first 600 chars):
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: And because it is my heart." /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 10 /  / You pulled: And because it is my heart." /  / and time will heal it all in the end / against all odds, come what may / And because it is my heart." / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent
+
+## State 66  (reached by: step 74: And because it is my heart.")
 screenshot: states/66.png
 headings: ['Set the type back', 'Empty channel, line 10']
-controls in view: ['Studio', 'Cabinet', 'And because it is my heart."', 'and time will heal it all in the end', 'against all odds, come what may', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'And because it is my heart."', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: And because it is my heart." /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 10 /  / You pulled: And because it is my heart." /  / And because it is my heart." / and time will heal it all in the end / against all odds, come what may / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And because it is my heart." /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 10 /  / You pulled: And because it is my heart." /  / and time will heal it all in the end / against all odds, come what may / And because it is my heart." / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent an
 
-## State 67  (reached by: step 75: And because it is my heart.")
+## State 67  (reached by: step 75: and time will heal it all in the end)
 screenshot: states/67.png
 headings: ['Set the type back', 'Empty channel, line 10']
-controls in view: ['Studio', 'Cabinet', 'And because it is my heart."', 'and time will heal it all in the end', 'against all odds, come what may', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'And because it is my heart."', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And because it is my heart." /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 10 /  / You pulled: And because it is my heart." /  / And because it is my heart." / and time will heal it all in the end / against all odds, come what may / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent an
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: and time will heal it all in the end /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 10 /  / You pulled: And because it is my heart." /  / and time will heal it all in the end / against all odds, come what may / And because it is my heart." / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or
 
-## State 68  (reached by: step 77: and time will heal it all in the end)
+## State 68  (reached by: step 76: against all odds, come what may)
 screenshot: states/68.png
 headings: ['Set the type back', 'Empty channel, line 10']
-controls in view: ['Studio', 'Cabinet', 'And because it is my heart."', 'and time will heal it all in the end', 'against all odds, come what may', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'And because it is my heart."', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: and time will heal it all in the end /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 10 /  / You pulled: And because it is my heart." /  / And because it is my heart." / and time will heal it all in the end / against all odds, come what may / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: against all odds, come what may /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 10 /  / You pulled: And because it is my heart." /  / and time will heal it all in the end / against all odds, come what may / And because it is my heart." / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent
 
-## State 69  (reached by: step 78: against all odds, come what may)
+## State 69  (reached by: step 79: Next form)
 screenshot: states/69.png
-headings: ['Set the type back', 'Empty channel, line 10']
-controls in view: ['Studio', 'Cabinet', 'And because it is my heart."', 'and time will heal it all in the end', 'against all odds, come what may', 'Take the impression']
-visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: against all odds, come what may /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 10 /  / You pulled: And because it is my heart." /  / And because it is my heart." / and time will heal it all in the end / against all odds, come what may / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on this page is stored or sent
-
-## State 70  (reached by: step 80: Next form)
-screenshot: states/70.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', '"Hope" is the thing with feathers—', 'That perches in the soul—', 'And lifts you when you’re feeling down—', 'And never stops—at all—', 'Pull nothing, take the impression']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 0 of 2 plates found. /  / "Hope" is the thing with feathers / Emily Dickinson, Poems by Emily Dickinson, Second Series, first published 1891. United States public domain. /  / Which lines are plates? /  / The hard one. Some of these lines have been quoted so often they sound pre-cast, and one of them is the reason the others sound that way. /  / "Hope" is the thing with feathers— / That perches in the soul— / And lifts you when you’re feeling down— / And never stops—at all— / Pull nothing, take the impression /  / All six poems are United States publ
 
-## State 71  (reached by: step 81: "Hope" is the thing with feathers—)
-screenshot: states/71.png
+## State 70  (reached by: step 80: "Hope" is the thing with feathers—)
+screenshot: states/70.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', '"Hope" is the thing with feathers—', 'That perches in the soul—', 'And lifts you when you’re feeling down—', 'And never stops—at all—', 'Pull 1 line']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: "Hope" is the thing with feathers— /  / "Hope" is the thing with feathers / Emily Dickinson, Poems by Emily Dickinson, Second Series, first published 1891. United States public domain. /  / Which lines are plates? /  / The hard one. Some of these lines have been quoted so often they sound pre-cast, and one of them is the reason the others sound that way. /  / "Hope" is the thing with feathers— / That perches in the soul— / And lifts you when you’re feeling down— / And never stops—at all— / Pull 1 line /  / All six poems are United States public domain, published betwee
 
-## State 72  (reached by: step 82: That perches in the soul—)
-screenshot: states/72.png
+## State 71  (reached by: step 81: That perches in the soul—)
+screenshot: states/71.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', '"Hope" is the thing with feathers—', 'That perches in the soul—', 'And lifts you when you’re feeling down—', 'And never stops—at all—', 'Pull 2 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: That perches in the soul— /  / "Hope" is the thing with feathers / Emily Dickinson, Poems by Emily Dickinson, Second Series, first published 1891. United States public domain. /  / Which lines are plates? /  / The hard one. Some of these lines have been quoted so often they sound pre-cast, and one of them is the reason the others sound that way. /  / "Hope" is the thing with feathers— / That perches in the soul— / And lifts you when you’re feeling down— / And never stops—at all— / Pull 2 lines /  / All six poems are United States public domain, published between 1895 a
 
-## State 73  (reached by: step 83: And lifts you when you’re feeling down—)
-screenshot: states/73.png
+## State 72  (reached by: step 82: And lifts you when you’re feeling down—)
+screenshot: states/72.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', '"Hope" is the thing with feathers—', 'That perches in the soul—', 'And lifts you when you’re feeling down—', 'And never stops—at all—', 'Pull 3 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: And lifts you when you’re feeling down— /  / "Hope" is the thing with feathers / Emily Dickinson, Poems by Emily Dickinson, Second Series, first published 1891. United States public domain. /  / Which lines are plates? /  / The hard one. Some of these lines have been quoted so often they sound pre-cast, and one of them is the reason the others sound that way. /  / "Hope" is the thing with feathers— / That perches in the soul— / And lifts you when you’re feeling down— / And never stops—at all— / Pull 3 lines /  / All six poems are United States public domain, published 
 
-## State 74  (reached by: step 84: And never stops—at all—)
-screenshot: states/74.png
+## State 73  (reached by: step 83: And never stops—at all—)
+screenshot: states/73.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', '"Hope" is the thing with feathers—', 'That perches in the soul—', 'And lifts you when you’re feeling down—', 'And never stops—at all—', 'Pull 4 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: And never stops—at all— /  / "Hope" is the thing with feathers / Emily Dickinson, Poems by Emily Dickinson, Second Series, first published 1891. United States public domain. /  / Which lines are plates? /  / The hard one. Some of these lines have been quoted so often they sound pre-cast, and one of them is the reason the others sound that way. /  / "Hope" is the thing with feathers— / That perches in the soul— / And lifts you when you’re feeling down— / And never stops—at all— / Pull 4 lines /  / All six poems are United States public domain, published between 1895 and
 
-## State 75  (reached by: step 85: "Hope" is the thing with feathers—)
-screenshot: states/75.png
+## State 74  (reached by: step 84: "Hope" is the thing with feathers—)
+screenshot: states/74.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', '"Hope" is the thing with feathers—', 'That perches in the soul—', 'And lifts you when you’re feeling down—', 'And never stops—at all—', 'Pull 3 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set back: "Hope" is the thing with feathers— /  / "Hope" is the thing with feathers / Emily Dickinson, Poems by Emily Dickinson, Second Series, first published 1891. United States public domain. /  / Which lines are plates? /  / The hard one. Some of these lines have been quoted so often they sound pre-cast, and one of them is the reason the others sound that way. /  / "Hope" is the thing with feathers— / That perches in the soul— / And lifts you when you’re feeling down— / And never stops—at all— / Pull 3 lines /  / All six poems are United States public domain, published bet
 
-## State 76  (reached by: step 86: Pull 3 lines)
+## State 75  (reached by: step 85: Pull 3 lines)
+screenshot: states/75.png
+headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
+controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'That perches in the soul—', 'And sings the tune without the words—', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'Take the impression']
+visible text (first 600 chars):
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set back: "Hope" is the thing with feathers— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / against all odds, come what may / and time will heal it all in the end / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And lights the darkness of the soul— / And gives you strength to carry on— / Empty channel, line 4 /  / You p
+
+## State 76  (reached by: step 86: And sings the tune without the words—)
 screenshot: states/76.png
 headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'That perches in the soul—', 'And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'That perches in the soul—', 'And sings the tune without the words—', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set back: "Hope" is the thing with feathers— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You p
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And sings the tune without the words— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / against all odds, come what may / and time will heal it all in the end / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And lights the darkness of the soul— / And gives you strength to carry on— / Empty channel, line 4 /  / You pul
 
-## State 77  (reached by: step 87: And sings the tune without the words—)
+## State 77  (reached by: step 87: And lights the darkness of the soul—)
 screenshot: states/77.png
 headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'That perches in the soul—', 'And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'That perches in the soul—', 'And sings the tune without the words—', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And sings the tune without the words— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You pul
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And lights the darkness of the soul— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / against all odds, come what may / and time will heal it all in the end / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And lights the darkness of the soul— / And gives you strength to carry on— / Empty channel, line 4 /  / You pull
 
-## State 78  (reached by: step 88: And gives you strength to carry on—)
+## State 78  (reached by: step 89: That perches in the soul—)
 screenshot: states/78.png
 headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'That perches in the soul—', 'And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'That perches in the soul—', 'And sings the tune without the words—', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And gives you strength to carry on— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You pulle
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: That perches in the soul— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / against all odds, come what may / and time will heal it all in the end / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And lights the darkness of the soul— / And gives you strength to carry on— / Empty channel, line 4 /  / You pulled: And nev
 
-## State 79  (reached by: step 90: That perches in the soul—)
+## State 79  (reached by: step 90: And sings the tune without the words—)
 screenshot: states/79.png
 headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'That perches in the soul—', 'And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'That perches in the soul—', 'And sings the tune without the words—', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: That perches in the soul— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You pulled: And nev
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And sings the tune without the words— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / against all odds, come what may / and time will heal it all in the end / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And lights the darkness of the soul— / And gives you strength to carry on— / Empty channel, line 4 /  / You pul
 
-## State 80  (reached by: step 91: And sings the tune without the words—)
+## State 80  (reached by: step 92: And never stops—at all—)
 screenshot: states/80.png
 headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'That perches in the soul—', 'And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'Take the impression']
+controls in view: ['And sings the tune without the words—', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'And never stops—at all—', 'as sure as the sun will rise again', 'a heart as good as gold', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And sings the tune without the words— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You pul
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And never stops—at all— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / against all odds, come what may / and time will heal it all in the end / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And lights the darkness of the soul— / And gives you strength to carry on— / Empty channel, line 4 /  / You pulled: And never
 
-## State 81  (reached by: step 93: And never stops—at all—)
+## State 81  (reached by: step 93: And sings the tune without the words—)
 screenshot: states/81.png
 headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'And never stops—at all—', 'a heart as good as gold', 'as sure as the sun will rise again', 'Take the impression']
+controls in view: ['And sings the tune without the words—', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'And never stops—at all—', 'as sure as the sun will rise again', 'a heart as good as gold', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And never stops—at all— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You pulled: And never
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And sings the tune without the words— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / against all odds, come what may / and time will heal it all in the end / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And lights the darkness of the soul— / And gives you strength to carry on— / Empty channel, line 4 /  / You pul
 
-## State 82  (reached by: step 94: And sings the tune without the words—)
+## State 82  (reached by: step 96: as sure as the sun will rise again)
 screenshot: states/82.png
 headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'And never stops—at all—', 'a heart as good as gold', 'as sure as the sun will rise again', 'Take the impression']
+controls in view: ['And sings the tune without the words—', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'And never stops—at all—', 'as sure as the sun will rise again', 'a heart as good as gold', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And sings the tune without the words— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You pul
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: as sure as the sun will rise again /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / against all odds, come what may / and time will heal it all in the end / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And lights the darkness of the soul— / And gives you strength to carry on— / Empty channel, line 4 /  / You pulled
 
-## State 83  (reached by: step 97: a heart as good as gold)
+## State 83  (reached by: step 97: That perches in the soul—)
 screenshot: states/83.png
 headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'And never stops—at all—', 'a heart as good as gold', 'as sure as the sun will rise again', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'That perches in the soul—', 'And sings the tune without the words—', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: a heart as good as gold /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You pulled: And never
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: That perches in the soul— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / against all odds, come what may / and time will heal it all in the end / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And lights the darkness of the soul— / And gives you strength to carry on— / Empty channel, line 4 /  / You pulled: And nev
 
-## State 84  (reached by: step 98: as sure as the sun will rise again)
+## State 84  (reached by: step 98: against all odds, come what may)
 screenshot: states/84.png
 headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'And never stops—at all—', 'a heart as good as gold', 'as sure as the sun will rise again', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'That perches in the soul—', 'And sings the tune without the words—', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: as sure as the sun will rise again /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You pulled
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: against all odds, come what may /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / against all odds, come what may / and time will heal it all in the end / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And lights the darkness of the soul— / And gives you strength to carry on— / Empty channel, line 4 /  / You pulled: A
 
-## State 85  (reached by: step 99: That perches in the soul—)
+## State 85  (reached by: step 99: and time will heal it all in the end)
 screenshot: states/85.png
 headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'That perches in the soul—', 'And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'That perches in the soul—', 'And sings the tune without the words—', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: That perches in the soul— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You pulled: And nev
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: and time will heal it all in the end /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / against all odds, come what may / and time will heal it all in the end / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And lights the darkness of the soul— / And gives you strength to carry on— / Empty channel, line 4 /  / You pull
 
-## State 86  (reached by: step 100: and time will heal it all in the end)
+## State 86  (reached by: step 101: And sings the tune without the words—)
 screenshot: states/86.png
 headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'That perches in the soul—', 'And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'against all odds, come what may', 'and time will heal it all in the end', 'That perches in the soul—', 'And sings the tune without the words—', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: and time will heal it all in the end /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You pull
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And sings the tune without the words— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / against all odds, come what may / and time will heal it all in the end / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And lights the darkness of the soul— / And gives you strength to carry on— / Empty channel, line 4 /  / You pul
 
-## State 87  (reached by: step 101: against all odds, come what may)
+## State 87  (reached by: step 103: Take the impression)
 screenshot: states/87.png
-headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'That perches in the soul—', 'And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'Take the impression']
-visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: against all odds, come what may /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You pulled: A
-
-## State 88  (reached by: step 103: And sings the tune without the words—)
-screenshot: states/88.png
-headings: ['Set the type back', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'against all odds, come what may', 'That perches in the soul—', 'And sings the tune without the words—', 'And gives you strength to carry on—', 'And lights the darkness of the soul—', 'Take the impression']
-visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And sings the tune without the words— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 2 /  / You pulled: That perches in the soul— /  / and time will heal it all in the end / against all odds, come what may / That perches in the soul— / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And sings the tune without the words— / And gives you strength to carry on— / And lights the darkness of the soul— / Empty channel, line 4 /  / You pul
-
-## State 89  (reached by: step 105: Take the impression)
-screenshot: states/89.png
 headings: ['The impression', 'In the drawer (7)']
 controls in view: ['Studio', 'Cabinet', 'Next form', 'Set this one again']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 1 of 1 plates found. /  / The impression /  / Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied. /  / "Hope" is the thing with feathers— /  / That perches in the soul— /  / You pulled the poet’s own line and set it straight back. No harm done. /  / And gives you strength to carry on— /  / You found the plate and set another plate in its place. Dickinson wrote: And sings the tune without the words— /  / as sure as the sun will rise again /  / This line was never a plate. You pulled Dickinson out and set
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 1 of 1 plates found. /  / The impression /  / Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied. /  / "Hope" is the thing with feathers— /  / That perches in the soul— /  / You pulled the poet’s own line and set it straight back. No harm done. /  / And lights the darkness of the soul— /  / You found the plate and set another plate in its place. Dickinson wrote: And sings the tune without the words— /  / as sure as the sun will rise again /  / This line was never a plate. You pulled Dickinson out and se
 
-## State 90  (reached by: step 107: And lifts you when you’re feeling down—)
-screenshot: states/90.png
+## State 88  (reached by: step 105: And lifts you when you’re feeling down—)
+screenshot: states/88.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', '"Hope" is the thing with feathers—', 'That perches in the soul—', 'And lifts you when you’re feeling down—', 'And never stops—at all—', 'Pull 1 line']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: And lifts you when you’re feeling down— /  / "Hope" is the thing with feathers / Emily Dickinson, Poems by Emily Dickinson, Second Series, first published 1891. United States public domain. /  / Which lines are plates? /  / The hard one. Some of these lines have been quoted so often they sound pre-cast, and one of them is the reason the others sound that way. /  / "Hope" is the thing with feathers— / That perches in the soul— / And lifts you when you’re feeling down— / And never stops—at all— / Pull 1 line /  / All six poems are United States public domain, published b
 
-## State 91  (reached by: step 108: Pull 1 line)
+## State 89  (reached by: step 106: Pull 1 line)
+screenshot: states/89.png
+headings: ['Set the type back', 'Empty channel, line 3']
+controls in view: ['Studio', 'Cabinet', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'And sings the tune without the words—', 'Take the impression']
+visible text (first 600 chars):
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: And lifts you when you’re feeling down— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And lights the darkness of the soul— / And gives you strength to carry on— / And sings the tune without the words— / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Noth
+
+## State 90  (reached by: step 107: And lights the darkness of the soul—)
+screenshot: states/90.png
+headings: ['Set the type back', 'Empty channel, line 3']
+controls in view: ['Studio', 'Cabinet', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'And sings the tune without the words—', 'Take the impression']
+visible text (first 600 chars):
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And lights the darkness of the soul— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And lights the darkness of the soul— / And gives you strength to carry on— / And sings the tune without the words— / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on
+
+## State 91  (reached by: step 108: And sings the tune without the words—)
 screenshot: states/91.png
 headings: ['Set the type back', 'Empty channel, line 3']
-controls in view: ['Studio', 'Cabinet', 'And gives you strength to carry on—', 'And sings the tune without the words—', 'And lights the darkness of the soul—', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'And lights the darkness of the soul—', 'And gives you strength to carry on—', 'And sings the tune without the words—', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: And lifts you when you’re feeling down— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And gives you strength to carry on— / And sings the tune without the words— / And lights the darkness of the soul— / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Noth
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And sings the tune without the words— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And lights the darkness of the soul— / And gives you strength to carry on— / And sings the tune without the words— / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing o
 
-## State 92  (reached by: step 109: And gives you strength to carry on—)
+## State 92  (reached by: step 110: Next form)
 screenshot: states/92.png
-headings: ['Set the type back', 'Empty channel, line 3']
-controls in view: ['Studio', 'Cabinet', 'And gives you strength to carry on—', 'And sings the tune without the words—', 'And lights the darkness of the soul—', 'Take the impression']
-visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And gives you strength to carry on— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And gives you strength to carry on— / And sings the tune without the words— / And lights the darkness of the soul— / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing on 
-
-## State 93  (reached by: step 110: And sings the tune without the words—)
-screenshot: states/93.png
-headings: ['Set the type back', 'Empty channel, line 3']
-controls in view: ['Studio', 'Cabinet', 'And gives you strength to carry on—', 'And sings the tune without the words—', 'And lights the darkness of the soul—', 'Take the impression']
-visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: And sings the tune without the words— /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 3 /  / You pulled: And lifts you when you’re feeling down— /  / And gives you strength to carry on— / And sings the tune without the words— / And lights the darkness of the soul— / Take the impression /  / All six poems are United States public domain, published between 1895 and 1923, and are set here exactly as published. The plates are written for this game. Nothing o
-
-## State 94  (reached by: step 112: Next form)
-screenshot: states/94.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'If we must die, let it not be like hogs', 'Hunted and driven to a hopeless spot,', 'While round us bark the mad and hungry dogs,', 'Making their mock at our accursèd lot.', 'If we must die, O let us nobly die,', 'So that our lifeblood be not vainly bled', 'In vain; then even the monsters we defy', 'Pull nothing, take the impression']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 1 of 1 plates found. /  / If We Must Die / Claude McKay, The Liberator, 1919. United States public domain. /  / Which lines are plates? /  / The octave of a sonnet, written in the Red Summer of 1919. Two plates. Both keep the rhyme and both keep the meter. /  / If we must die, let it not be like hogs / Hunted and driven to a hopeless spot, / While round us bark the mad and hungry dogs, / Making their mock at our accursèd lot. / If we must die, O let us nobly die, / So that our lifeblood be not vainly bled / In vain; then even the monsters we defy / Sha
 
-## State 95  (reached by: step 113: If we must die, let it not be like hogs)
-screenshot: states/95.png
+## State 93  (reached by: step 111: If we must die, let it not be like hogs)
+screenshot: states/93.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'If we must die, let it not be like hogs', 'Hunted and driven to a hopeless spot,', 'While round us bark the mad and hungry dogs,', 'Making their mock at our accursèd lot.', 'If we must die, O let us nobly die,', 'So that our lifeblood be not vainly bled', 'In vain; then even the monsters we defy', 'Pull 1 line']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: If we must die, let it not be like hogs /  / If We Must Die / Claude McKay, The Liberator, 1919. United States public domain. /  / Which lines are plates? /  / The octave of a sonnet, written in the Red Summer of 1919. Two plates. Both keep the rhyme and both keep the meter. /  / If we must die, let it not be like hogs / Hunted and driven to a hopeless spot, / While round us bark the mad and hungry dogs, / Making their mock at our accursèd lot. / If we must die, O let us nobly die, / So that our lifeblood be not vainly bled / In vain; then even the monsters we defy / Sha
 
-## State 96  (reached by: step 114: Hunted and driven to a hopeless spot,)
-screenshot: states/96.png
+## State 94  (reached by: step 112: Hunted and driven to a hopeless spot,)
+screenshot: states/94.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'If we must die, let it not be like hogs', 'Hunted and driven to a hopeless spot,', 'While round us bark the mad and hungry dogs,', 'Making their mock at our accursèd lot.', 'If we must die, O let us nobly die,', 'So that our lifeblood be not vainly bled', 'In vain; then even the monsters we defy', 'Pull 2 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: Hunted and driven to a hopeless spot, /  / If We Must Die / Claude McKay, The Liberator, 1919. United States public domain. /  / Which lines are plates? /  / The octave of a sonnet, written in the Red Summer of 1919. Two plates. Both keep the rhyme and both keep the meter. /  / If we must die, let it not be like hogs / Hunted and driven to a hopeless spot, / While round us bark the mad and hungry dogs, / Making their mock at our accursèd lot. / If we must die, O let us nobly die, / So that our lifeblood be not vainly bled / In vain; then even the monsters we defy / Shall
 
-## State 97  (reached by: step 115: While round us bark the mad and hungry dogs,)
-screenshot: states/97.png
+## State 95  (reached by: step 113: While round us bark the mad and hungry dogs,)
+screenshot: states/95.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'If we must die, let it not be like hogs', 'Hunted and driven to a hopeless spot,', 'While round us bark the mad and hungry dogs,', 'Making their mock at our accursèd lot.', 'If we must die, O let us nobly die,', 'So that our lifeblood be not vainly bled', 'In vain; then even the monsters we defy', 'Pull 3 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: While round us bark the mad and hungry dogs, /  / If We Must Die / Claude McKay, The Liberator, 1919. United States public domain. /  / Which lines are plates? /  / The octave of a sonnet, written in the Red Summer of 1919. Two plates. Both keep the rhyme and both keep the meter. /  / If we must die, let it not be like hogs / Hunted and driven to a hopeless spot, / While round us bark the mad and hungry dogs, / Making their mock at our accursèd lot. / If we must die, O let us nobly die, / So that our lifeblood be not vainly bled / In vain; then even the monsters we def
 
-## State 98  (reached by: step 116: Making their mock at our accursèd lot.)
-screenshot: states/98.png
+## State 96  (reached by: step 114: Making their mock at our accursèd lot.)
+screenshot: states/96.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'If we must die, let it not be like hogs', 'Hunted and driven to a hopeless spot,', 'While round us bark the mad and hungry dogs,', 'Making their mock at our accursèd lot.', 'If we must die, O let us nobly die,', 'So that our lifeblood be not vainly bled', 'In vain; then even the monsters we defy', 'Pull 4 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: Making their mock at our accursèd lot. /  / If We Must Die / Claude McKay, The Liberator, 1919. United States public domain. /  / Which lines are plates? /  / The octave of a sonnet, written in the Red Summer of 1919. Two plates. Both keep the rhyme and both keep the meter. /  / If we must die, let it not be like hogs / Hunted and driven to a hopeless spot, / While round us bark the mad and hungry dogs, / Making their mock at our accursèd lot. / If we must die, O let us nobly die, / So that our lifeblood be not vainly bled / In vain; then even the monsters we defy / Shal
 
-## State 99  (reached by: step 117: If we must die, O let us nobly die,)
-screenshot: states/99.png
+## State 97  (reached by: step 115: If we must die, O let us nobly die,)
+screenshot: states/97.png
 headings: ['Which lines are plates?']
 controls in view: ['Studio', 'Cabinet', 'If we must die, let it not be like hogs', 'Hunted and driven to a hopeless spot,', 'While round us bark the mad and hungry dogs,', 'Making their mock at our accursèd lot.', 'If we must die, O let us nobly die,', 'So that our lifeblood be not vainly bled', 'In vain; then even the monsters we defy', 'Pull 5 lines']
 visible text (first 600 chars):
 > Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: If we must die, O let us nobly die, /  / If We Must Die / Claude McKay, The Liberator, 1919. United States public domain. /  / Which lines are plates? /  / The octave of a sonnet, written in the Red Summer of 1919. Two plates. Both keep the rhyme and both keep the meter. /  / If we must die, let it not be like hogs / Hunted and driven to a hopeless spot, / While round us bark the mad and hungry dogs, / Making their mock at our accursèd lot. / If we must die, O let us nobly die, / So that our lifeblood be not vainly bled / In vain; then even the monsters we defy / Shall b
 
-## State 100  (reached by: step 118: So that our lifeblood be not vainly bled)
-screenshot: states/100.png
+## State 98  (reached by: step 116: So that our lifeblood be not vainly bled)
+screenshot: states/98.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'If we must die, let it not be like hogs', 'against all odds, come what may', 'Hunted and penned in an inglorious spot,', 'Hunted and beaten down upon the spot,', 'Hunted and cornered, left to face our lot,', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'If we must die, let it not be like hogs', 'and time will heal it all in the end', 'against all odds, come what may', 'Hunted and beaten down upon the spot,', 'Hunted and penned in an inglorious spot,', 'Hunted and cornered, left to face our lot,', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: If we must die, O let us nobly die, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: If we must die, let it not be like hogs /  / and time will heal it all in the end / If we must die, let it not be like hogs / against all odds, come what may / Empty channel, line 2 /  / You pulled: Hunted and driven to a hopeless spot, /  / Hunted and penned in an inglorious spot, / Hunted and beaten down upon the spot, / Hunted and cornered, left to face o
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Pulled: If we must die, O let us nobly die, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: If we must die, let it not be like hogs /  / If we must die, let it not be like hogs / and time will heal it all in the end / against all odds, come what may / Empty channel, line 2 /  / You pulled: Hunted and driven to a hopeless spot, /  / Hunted and beaten down upon the spot, / Hunted and penned in an inglorious spot, / Hunted and cornered, left to face o
 
-## State 101  (reached by: step 119: Hunted and penned in an inglorious spot,)
-screenshot: states/101.png
+## State 99  (reached by: step 117: Hunted and beaten down upon the spot,)
+screenshot: states/99.png
 headings: ['Set the type back', 'Empty channel, line 1', 'Empty channel, line 2', 'Empty channel, line 3', 'Empty channel, line 4', 'Empty channel, line 5']
-controls in view: ['Studio', 'Cabinet', 'and time will heal it all in the end', 'If we must die, let it not be like hogs', 'against all odds, come what may', 'Hunted and penned in an inglorious spot,', 'Hunted and beaten down upon the spot,', 'Hunted and cornered, left to face our lot,', 'Take the impression']
+controls in view: ['Studio', 'Cabinet', 'If we must die, let it not be like hogs', 'and time will heal it all in the end', 'against all odds, come what may', 'Hunted and beaten down upon the spot,', 'Hunted and penned in an inglorious spot,', 'Hunted and cornered, left to face our lot,', 'Take the impression']
 visible text (first 600 chars):
-> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: Hunted and penned in an inglorious spot, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: If we must die, let it not be like hogs /  / and time will heal it all in the end / If we must die, let it not be like hogs / against all odds, come what may / Empty channel, line 2 /  / You pulled: Hunted and driven to a hopeless spot, /  / Hunted and penned in an inglorious spot, / Hunted and beaten down upon the spot, / Hunted and cornered, left to face
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / Set: Hunted and beaten down upon the spot, /  / Set the type back /  / One of these was cast for this poem. The other two were cast for any poem at all, which is what makes them plates. /  / Empty channel, line 1 /  / You pulled: If we must die, let it not be like hogs /  / If we must die, let it not be like hogs / and time will heal it all in the end / against all odds, come what may / Empty channel, line 2 /  / You pulled: Hunted and driven to a hopeless spot, /  / Hunted and beaten down upon the spot, / Hunted and penned in an inglorious spot, / Hunted and cornered, left to face ou
+
+## State 100  (reached by: step 118: Hunted and penned in an inglorious spot,)
+screenshot: states/100.png
+headings: ['The impression', 'In the drawer (8)']
+controls in view: ['Studio', 'Cabinet', 'Close the drawer', 'Set this one again']
+visible text (first 600 chars):
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 1 of 2 plates found. /  / The impression /  / Read the marked lines. Flat grey printed from a plate; struck-through printed from a channel you emptied. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  / Hunted and beaten down upon the spot, /  / You found the plate and set another plate in its place. McKay wrote: Hunted and penned in an inglorious spot, /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulled this one and set nothing back. The channel printed empty. /  /   /  / You pulle
+
+## State 101  (reached by: step 119: Close the drawer)
+screenshot: states/101.png
+headings: ['Six forms, one drawer', 'Every plate you pulled (8)']
+controls in view: ['Studio', 'Cabinet', 'Run the forms again', 'Back to the arcade']
+visible text (first 600 chars):
+> Skip to the game / Cliche Hunter / Studio / Cabinet /  / The impression is printed. 1 of 2 plates found. /  / Six forms, one drawer /  / Every plate you pulled is in here. Read them together and the thing they have in common is not that they are false. It is that not one of them was written for the poem it was found in. /  / Every plate you pulled (8) / shining like a diamondIt sits there, large as life,as quiet as a mouseAnd trees decked out in their Sunday white;I saw a creature, ugly as sin,"It is a bitter pill," he answered;And lifts you when you’re feeling down—Hunted and driven to a hopeless spot, /  / Where the wo
 
 ## Steps (what was tapped, where it led)
 
@@ -730,113 +730,113 @@ visible text (first 600 chars):
 - step 7: tap "beside the white" at y=644 -> state 8 (new)
 - step 8: tap "chickens" at y=703 -> state 9 (new)
 - step 9: tap "Pull 8 lines" at y=759 -> state 10 (new)
-- step 10: tap "against all odds, come what may" at y=356 -> state 11 (new)
-- step 11: tap "and time will heal it all in the end" at y=418 -> state 12 (new)
-- step 12: tap "as sure as the sun will rise again" at y=597 -> state 13 (new)
-- step 13: tap "a heart as good as gold" at y=659 -> state 14 (new)
-- step 14: tap "Take the impression" at y=759 -> state 15 (new)
-- step 15: tap "Next form" at y=681 -> state 16 (new)
-- step 16: tap "The fog comes" at y=293 -> state 17 (new)
-- step 17: tap "on little cat feet." at y=351 -> state 18 (new)
-- step 18: tap "It sits there, large as life," at y=424 -> state 19 (new)
-- step 19: tap "over harbor and city" at y=482 -> state 20 (new)
-- step 20: tap "as quiet as a mouse" at y=541 -> state 21 (new)
-- step 21: tap "and then moves on." at y=600 -> state 22 (new)
-- step 22: tap "Pull 6 lines" at y=709 -> state 23 (new)
-- step 23: tap "Skip to the game" at y=0 -> state 23 — screen text did not change
-- step 24: tap "It sits as still as death" at y=392 -> state 24 (new)
-- step 25: tap "It sits and bides its time" at y=455 -> state 25 (new)
-- step 26: tap "It sits looking" at y=518 -> state 26 (new)
-- step 27: tap "when all is said and done" at y=759 -> state 27 (new)
-- step 28: tap "Set this one again" at y=759 -> state 16
-- step 29: tap "Pull nothing, take the impression" at y=709 -> state 27
-- step 30: tap "Next form" at y=681 -> state 28 (new)
-- step 31: tap "There will come soft rains and the smell of the ground," at y=320 -> state 29 (new)
-- step 32: tap "And frogs in the pools singing at night," at y=504 -> state 30 (new)
-- step 33: tap "And trees decked out in their Sunday white;" at y=589 -> state 31 (new)
-- step 34: tap "Robins will wear their feathery fire," at y=688 -> state 32 (new)
-- step 35: tap "Pull 4 lines" at y=759 -> state 33 (new)
-- step 36: tap "And trees all dressed in their purest white;" at y=379 -> state 34 (new)
-- step 37: tap "And wild plum trees in tremulous white;" at y=468 -> state 35 (new)
-- step 38: tap "And blossoms pure as the driven white;" at y=558 -> state 36 (new)
-- step 39: tap "in the still of the night" at y=392 -> state 37 (new)
-- step 40: tap "And wild plum trees in tremulous white;" at y=379 -> state 38 (new)
-- step 41: tap "a heart as good as gold" at y=392 -> state 39 (new)
-- step 42: tap "against all odds, come what may" at y=35 -> state 40 (new)
-- step 43: tap "and time will heal it all in the end" at y=98 -> state 41 (new)
-- step 44: tap "There will come soft rains and the smell of the ground," at y=160 -> state 42 (new)
-- step 45: tap "And frogs in the pools singing at night," at y=454 -> state 43 (new)
-- step 46: tap "as sure as the sun will rise again" at y=543 -> state 44 (new)
-- step 47: tap "And trees all dressed in their purest white;" at y=721 -> state 45 (new)
-- step 48: tap "Set this one again" at y=759 -> state 28
-- step 49: tap "Whistling their whims on a low fence-wire;" at y=774 -> state 45
-- step 50: tap "Next form" at y=681 -> state 46 (new)
-- step 51: tap "In the desert" at y=293 -> state 47 (new)
-- step 52: tap "I saw a creature, ugly as sin," at y=351 -> state 48 (new)
-- step 53: tap "Who, squatting upon the ground," at y=410 -> state 49 (new)
-- step 54: tap "Held his heart in his hands," at y=468 -> state 50 (new)
-- step 55: tap "And ate of it." at y=527 -> state 51 (new)
-- step 56: tap "I said, "Is it good, friend?"" at y=586 -> state 52 (new)
-- step 57: tap ""It is a bitter pill," he answered;" at y=644 -> state 53 (new)
-- step 58: tap ""But I like it" at y=703 -> state 54 (new)
-- step 59: tap "Because it is bitter," at y=761 -> state 55 (new)
-- step 60: tap "I saw a creature, mean as a snake," at y=597 -> state 56 (new)
-- step 61: tap "I saw a creature, naked, bestial," at y=659 -> state 57 (new)
-- step 62: tap "I saw a creature, wild and free," at y=722 -> state 57 — screen text did not change
-- step 63: tap ""It is bitter—bitter," he answered;" at y=392 -> state 58 (new)
-- step 64: tap ""It is hard to swallow," he answered;" at y=454 -> state 59 (new)
-- step 65: tap ""It is a taste of my own medicine," he answered;" at y=544 -> state 60 (new)
-- step 66: tap "I said, "Is it good, friend?"" at y=213 -> state 61 (new)
-- step 67: tap ""It is bitter—bitter," he answered;" at y=392 -> state 62 (new)
-- step 68: tap ""It is hard to swallow," he answered;" at y=454 -> state 63 (new)
-- step 69: tap ""It is a taste of my own medicine," he answered;" at y=544 -> state 61
-- step 70: tap ""But I like it" at y=722 -> state 61 — screen text did not change
-- step 71: tap "Take the impression" at y=759 -> state 64 (new)
-- step 72: tap "Set this one again" at y=759 -> state 46
-- step 73: tap "And because it is my heart."" at y=393 -> state 65 (new)
-- step 74: tap "Pull 1 line" at y=503 -> state 66 (new)
-- step 75: tap "And because it is my heart."" at y=293 -> state 67 (new)
-- step 76: tap "And because it is my heart."" at y=293 -> state 67 — screen text did not change
-- step 77: tap "and time will heal it all in the end" at y=356 -> state 68 (new)
-- step 78: tap "against all odds, come what may" at y=418 -> state 69 (new)
-- step 79: tap "Take the impression" at y=528 -> state 64
-- step 80: tap "Next form" at y=681 -> state 70 (new)
-- step 81: tap ""Hope" is the thing with feathers—" at y=346 -> state 71 (new)
-- step 82: tap "That perches in the soul—" at y=404 -> state 72 (new)
-- step 83: tap "And lifts you when you’re feeling down—" at y=463 -> state 73 (new)
-- step 84: tap "And never stops—at all—" at y=548 -> state 74 (new)
-- step 85: tap ""Hope" is the thing with feathers—" at y=346 -> state 75 (new)
-- step 86: tap "Pull 3 lines" at y=658 -> state 76 (new)
-- step 87: tap "And sings the tune without the words—" at y=623 -> state 77 (new)
-- step 88: tap "And gives you strength to carry on—" at y=712 -> state 78 (new)
-- step 89: tap "And lights the darkness of the soul—" at y=801 -> state 78 — screen text did not change
-- step 90: tap "That perches in the soul—" at y=418 -> state 79 (new)
-- step 91: tap "And sings the tune without the words—" at y=623 -> state 80 (new)
-- step 92: tap "And gives you strength to carry on—" at y=712 -> state 79
-- step 93: tap "And never stops—at all—" at y=392 -> state 81 (new)
-- step 94: tap "And sings the tune without the words—" at y=35 -> state 82 (new)
-- step 95: tap "And gives you strength to carry on—" at y=124 -> state 81
-- step 96: tap "And never stops—at all—" at y=392 -> state 81
-- step 97: tap "a heart as good as gold" at y=454 -> state 83 (new)
-- step 98: tap "as sure as the sun will rise again" at y=517 -> state 84 (new)
-- step 99: tap "That perches in the soul—" at y=392 -> state 85 (new)
-- step 100: tap "and time will heal it all in the end" at y=267 -> state 86 (new)
-- step 101: tap "against all odds, come what may" at y=330 -> state 87 (new)
-- step 102: tap "That perches in the soul—" at y=392 -> state 85
-- step 103: tap "And sings the tune without the words—" at y=597 -> state 88 (new)
-- step 104: tap "And gives you strength to carry on—" at y=686 -> state 85
-- step 105: tap "Take the impression" at y=759 -> state 89 (new)
-- step 106: tap "Set this one again" at y=759 -> state 70
-- step 107: tap "And lifts you when you’re feeling down—" at y=463 -> state 90 (new)
-- step 108: tap "Pull 1 line" at y=658 -> state 91 (new)
-- step 109: tap "And gives you strength to carry on—" at y=319 -> state 92 (new)
-- step 110: tap "And sings the tune without the words—" at y=408 -> state 93 (new)
-- step 111: tap "Take the impression" at y=581 -> state 89
-- step 112: tap "Next form" at y=681 -> state 94 (new)
-- step 113: tap "If we must die, let it not be like hogs" at y=320 -> state 95 (new)
-- step 114: tap "Hunted and driven to a hopeless spot," at y=405 -> state 96 (new)
-- step 115: tap "While round us bark the mad and hungry dogs," at y=490 -> state 97 (new)
-- step 116: tap "Making their mock at our accursèd lot." at y=575 -> state 98 (new)
-- step 117: tap "If we must die, O let us nobly die," at y=660 -> state 99 (new)
-- step 118: tap "So that our lifeblood be not vainly bled" at y=719 -> state 100 (new)
-- step 119: tap "Hunted and penned in an inglorious spot," at y=649 -> state 101 (new)
+- step 10: tap "and time will heal it all in the end" at y=356 -> state 11 (new)
+- step 11: tap "against all odds, come what may" at y=418 -> state 12 (new)
+- step 12: tap "as sure as the sun will rise again" at y=659 -> state 13 (new)
+- step 13: tap "a heart as good as gold" at y=722 -> state 13 — screen text did not change
+- step 14: tap "Take the impression" at y=759 -> state 14 (new)
+- step 15: tap "Next form" at y=681 -> state 15 (new)
+- step 16: tap "The fog comes" at y=293 -> state 16 (new)
+- step 17: tap "on little cat feet." at y=351 -> state 17 (new)
+- step 18: tap "It sits there, large as life," at y=424 -> state 18 (new)
+- step 19: tap "over harbor and city" at y=482 -> state 19 (new)
+- step 20: tap "as quiet as a mouse" at y=541 -> state 20 (new)
+- step 21: tap "and then moves on." at y=600 -> state 21 (new)
+- step 22: tap "Pull 6 lines" at y=709 -> state 22 (new)
+- step 23: tap "Skip to the game" at y=0 -> state 22 — screen text did not change
+- step 24: tap "It sits as still as death" at y=392 -> state 23 (new)
+- step 25: tap "It sits looking" at y=455 -> state 24 (new)
+- step 26: tap "It sits and bides its time" at y=518 -> state 25 (new)
+- step 27: tap "when all is said and done" at y=759 -> state 26 (new)
+- step 28: tap "Set this one again" at y=759 -> state 15
+- step 29: tap "Pull nothing, take the impression" at y=709 -> state 26
+- step 30: tap "Next form" at y=681 -> state 27 (new)
+- step 31: tap "There will come soft rains and the smell of the ground," at y=320 -> state 28 (new)
+- step 32: tap "And frogs in the pools singing at night," at y=504 -> state 29 (new)
+- step 33: tap "And trees decked out in their Sunday white;" at y=589 -> state 30 (new)
+- step 34: tap "Robins will wear their feathery fire," at y=688 -> state 31 (new)
+- step 35: tap "Pull 4 lines" at y=759 -> state 32 (new)
+- step 36: tap "And trees all dressed in their purest white;" at y=379 -> state 33 (new)
+- step 37: tap "And blossoms pure as the driven white;" at y=468 -> state 34 (new)
+- step 38: tap "And wild plum trees in tremulous white;" at y=558 -> state 35 (new)
+- step 39: tap "in the still of the night" at y=392 -> state 36 (new)
+- step 40: tap "And blossoms pure as the driven white;" at y=379 -> state 37 (new)
+- step 41: tap "And frogs in the pools singing at night," at y=392 -> state 38 (new)
+- step 42: tap "There will come soft rains and the smell of the ground," at y=35 -> state 39 (new)
+- step 43: tap "and time will heal it all in the end" at y=124 -> state 40 (new)
+- step 44: tap "against all odds, come what may" at y=187 -> state 41 (new)
+- step 45: tap "as sure as the sun will rise again" at y=543 -> state 42 (new)
+- step 46: tap "And trees all dressed in their purest white;" at y=721 -> state 43 (new)
+- step 47: tap "Set this one again" at y=759 -> state 27
+- step 48: tap "Whistling their whims on a low fence-wire;" at y=774 -> state 43
+- step 49: tap "Next form" at y=681 -> state 44 (new)
+- step 50: tap "In the desert" at y=293 -> state 45 (new)
+- step 51: tap "I saw a creature, ugly as sin," at y=351 -> state 46 (new)
+- step 52: tap "Who, squatting upon the ground," at y=410 -> state 47 (new)
+- step 53: tap "Held his heart in his hands," at y=468 -> state 48 (new)
+- step 54: tap "And ate of it." at y=527 -> state 49 (new)
+- step 55: tap "I said, "Is it good, friend?"" at y=586 -> state 50 (new)
+- step 56: tap ""It is a bitter pill," he answered;" at y=644 -> state 51 (new)
+- step 57: tap ""But I like it" at y=703 -> state 52 (new)
+- step 58: tap "Because it is bitter," at y=761 -> state 53 (new)
+- step 59: tap "I saw a creature, naked, bestial," at y=597 -> state 54 (new)
+- step 60: tap "I saw a creature, wild and free," at y=659 -> state 55 (new)
+- step 61: tap "I saw a creature, mean as a snake," at y=722 -> state 55 — screen text did not change
+- step 62: tap ""It is a taste of my own medicine," he answered;" at y=379 -> state 56 (new)
+- step 63: tap ""It is hard to swallow," he answered;" at y=468 -> state 57 (new)
+- step 64: tap ""It is bitter—bitter," he answered;" at y=557 -> state 58 (new)
+- step 65: tap "I said, "Is it good, friend?"" at y=75 -> state 59 (new)
+- step 66: tap ""It is a taste of my own medicine," he answered;" at y=379 -> state 60 (new)
+- step 67: tap ""It is hard to swallow," he answered;" at y=468 -> state 61 (new)
+- step 68: tap ""It is bitter—bitter," he answered;" at y=557 -> state 59
+- step 69: tap "in the still of the night" at y=709 -> state 62 (new)
+- step 70: tap "Take the impression" at y=759 -> state 63 (new)
+- step 71: tap "Set this one again" at y=759 -> state 44
+- step 72: tap "And because it is my heart."" at y=393 -> state 64 (new)
+- step 73: tap "Pull 1 line" at y=503 -> state 65 (new)
+- step 74: tap "And because it is my heart."" at y=418 -> state 66 (new)
+- step 75: tap "and time will heal it all in the end" at y=293 -> state 67 (new)
+- step 76: tap "against all odds, come what may" at y=356 -> state 68 (new)
+- step 77: tap "And because it is my heart."" at y=418 -> state 66
+- step 78: tap "Take the impression" at y=528 -> state 63
+- step 79: tap "Next form" at y=681 -> state 69 (new)
+- step 80: tap ""Hope" is the thing with feathers—" at y=346 -> state 70 (new)
+- step 81: tap "That perches in the soul—" at y=404 -> state 71 (new)
+- step 82: tap "And lifts you when you’re feeling down—" at y=463 -> state 72 (new)
+- step 83: tap "And never stops—at all—" at y=548 -> state 73 (new)
+- step 84: tap ""Hope" is the thing with feathers—" at y=346 -> state 74 (new)
+- step 85: tap "Pull 3 lines" at y=658 -> state 75 (new)
+- step 86: tap "And sings the tune without the words—" at y=623 -> state 76 (new)
+- step 87: tap "And lights the darkness of the soul—" at y=712 -> state 77 (new)
+- step 88: tap "And gives you strength to carry on—" at y=801 -> state 77 — screen text did not change
+- step 89: tap "That perches in the soul—" at y=418 -> state 78 (new)
+- step 90: tap "And sings the tune without the words—" at y=623 -> state 79 (new)
+- step 91: tap "And lights the darkness of the soul—" at y=712 -> state 78
+- step 92: tap "And never stops—at all—" at y=392 -> state 80 (new)
+- step 93: tap "And sings the tune without the words—" at y=35 -> state 81 (new)
+- step 94: tap "And lights the darkness of the soul—" at y=124 -> state 80
+- step 95: tap "And never stops—at all—" at y=392 -> state 80
+- step 96: tap "as sure as the sun will rise again" at y=454 -> state 82 (new)
+- step 97: tap "That perches in the soul—" at y=392 -> state 83 (new)
+- step 98: tap "against all odds, come what may" at y=267 -> state 84 (new)
+- step 99: tap "and time will heal it all in the end" at y=330 -> state 85 (new)
+- step 100: tap "That perches in the soul—" at y=392 -> state 83
+- step 101: tap "And sings the tune without the words—" at y=597 -> state 86 (new)
+- step 102: tap "And lights the darkness of the soul—" at y=686 -> state 83
+- step 103: tap "Take the impression" at y=759 -> state 87 (new)
+- step 104: tap "Set this one again" at y=759 -> state 69
+- step 105: tap "And lifts you when you’re feeling down—" at y=463 -> state 88 (new)
+- step 106: tap "Pull 1 line" at y=658 -> state 89 (new)
+- step 107: tap "And lights the darkness of the soul—" at y=319 -> state 90 (new)
+- step 108: tap "And sings the tune without the words—" at y=471 -> state 91 (new)
+- step 109: tap "Take the impression" at y=581 -> state 87
+- step 110: tap "Next form" at y=681 -> state 92 (new)
+- step 111: tap "If we must die, let it not be like hogs" at y=320 -> state 93 (new)
+- step 112: tap "Hunted and driven to a hopeless spot," at y=405 -> state 94 (new)
+- step 113: tap "While round us bark the mad and hungry dogs," at y=490 -> state 95 (new)
+- step 114: tap "Making their mock at our accursèd lot." at y=575 -> state 96 (new)
+- step 115: tap "If we must die, O let us nobly die," at y=660 -> state 97 (new)
+- step 116: tap "So that our lifeblood be not vainly bled" at y=719 -> state 98 (new)
+- step 117: tap "Hunted and beaten down upon the spot," at y=649 -> state 99 (new)
+- step 118: tap "Hunted and penned in an inglorious spot," at y=738 -> state 100 (new)
+- step 119: tap "Close the drawer" at y=681 -> state 101 (new)
