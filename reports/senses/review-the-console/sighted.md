@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-the-console.html
 
-build review-the-console.html · md5 914bd9fe74ed59595f7566aa0108df19 · crawled 2026-12-22T20:47:21+0000 · viewport 400x840
+build review-the-console.html · md5 9de8ef89d7bc10ee86a1e67efa473ceb · crawled 2026-12-22T20:55:38+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -142,7 +142,7 @@ screenshot: states/19.png
 headings: []
 controls in view: ['Simulated feed', "'Seen' receipts", 'Flip to see the research', 'Next →']
 visible text (first 600 chars):
-> Studio / LAB / ASSIGNMENT 5 OF 5 / 11:53 PM / flok. / 0 / daily.loaf / best friend · 64-day streak / did you get my last one? / Seen 11:41 PM · replied just now / sunroom.mornings / mom / call me when you can / Seen 11:41 PM · typing… / q.ramos / college roommate · moved in August / lmk when you're free / Seen 11:44 PM · replied just now / hank.jpg / coworker at the clinic / did you see they moved the 7:30? / Seen 9:52 PM · no reply / el.reads / coworker, the 6:45 AM coffee / coffee at 6:45 still on? / Delivered 11:50 PM · not opened / Reply rate / 40% / — end — / Hank liked / 'Seen' receipts / Read receipts on. / Now they can see she read them. She answer
+> Studio / LAB / ASSIGNMENT 5 OF 5 / 11:53 PM / flok. / 0 / daily.loaf / best friend · 64-day streak / did you get my last one? / Seen 11:41 PM · replied just now / sunroom.mornings / mom / call me when you can / Seen 11:41 PM · typing… / q.ramos / college roommate · moved in August / lmk when you're free / Seen 11:44 PM · typing… / hank.jpg / coworker at the clinic / did you see they moved the 7:30? / Seen 9:52 PM · no reply / el.reads / coworker, the 6:45 AM coffee / coffee at 6:45 still on? / Delivered 11:50 PM · not opened / Reply rate / 40% / — end — / Hank liked / 'Seen' receipts / Read receipts on. / Now they can see she read them. She answered two. T
 
 ## State 20  (reached by: step 33: 'Seen' receipts)
 screenshot: states/20.png
@@ -151,22 +151,15 @@ controls in view: ['Simulated feed', "'Seen' receipts", 'Flip to see the researc
 visible text (first 600 chars):
 > Studio / LAB / ASSIGNMENT 5 OF 5 / 11:53 PM / flok. / 0 / daily.loaf / best friend · 64-day streak / did you get my last one? / Seen 11:41 PM · replied just now / sunroom.mornings / mom / call me when you can / Seen 11:41 PM · typing… / q.ramos / college roommate · moved in August / lmk when you're free / Seen 11:44 PM · replied just now / hank.jpg / coworker at the clinic / did you see they moved the 7:30? / Seen 9:52 PM · no reply / el.reads / coworker, the 6:45 AM coffee / coffee at 6:45 still on? / Delivered 11:50 PM · not opened / Reply rate / 40% / — end — / Hank liked / 'Seen' receipts / Read receipts on. / Now they can see she read them. She answer
 
-## State 21  (reached by: step 35: Simulated feed)
+## State 21  (reached by: step 40: Continue →)
 screenshot: states/21.png
-headings: []
-controls in view: ["'Seen' receipts", 'Flip to see the research', 'Next →', 'Back', 'Home']
-visible text (first 600 chars):
-> Studio / LAB / ASSIGNMENT 5 OF 5 / 11:53 PM / flok. / 0 / daily.loaf / best friend · 64-day streak / did you get my last one? / Seen 11:41 PM · replied just now / sunroom.mornings / mom / call me when you can / Seen 11:41 PM · started a reply, stopped / q.ramos / college roommate · moved in August / lmk when you're free / Seen 11:44 PM · replied just now / hank.jpg / coworker at the clinic / did you see they moved the 7:30? / Seen 9:52 PM · no reply / el.reads / coworker, the 6:45 AM coffee / coffee at 6:45 still on? / Delivered 11:50 PM · not opened / Reply rate / 40% / — end — / Hank liked / 'Seen' receipts / Read receipts on. / Now they can see she read
-
-## State 22  (reached by: step 37: Continue →)
-screenshot: states/22.png
 headings: ['Read more']
 controls in view: ['The studio']
 visible text (first 600 chars):
 > Studio / LAB / ◐ /  / 12:09 AM. She’s still on flok. You kept her past midnight. /  / While you trained the machine, it measured you. /  / YOUR BOOSTS /  paid off /  nothing came / 6 tapped / 4 paid off /  / About one in 2. That is the schedule you were taught to build. /  / 8 / screens of endless feed / 9 / alerts you fired /  / What pulled her back fastest: Quinn viewing her story. /  / What never came on schedule: a like from Rosa. /  / At 12:06, her sister liked the lake photo. That was the post that would have meant the most to her. She didn't see it. /  / Read more / Social Media and Adolescent Health / National Academies, 2023. Weighs what the
 
-## State 23  (reached by: step 39: About the photos)
-screenshot: states/23.png
+## State 22  (reached by: step 42: About the photos)
+screenshot: states/22.png
 headings: ['About the photos']
 controls in view: ['The studio', 'Wikimedia Commons page', 'Wikimedia Commons page']
 visible text (first 600 chars):
@@ -207,90 +200,90 @@ visible text (first 600 chars):
 - step 30: tap "Continue →" at y=464 -> state 17 (new)
 - step 31: tap "Run the play →" at y=675 -> state 18 (new)
 - step 32: tap "'Seen' receipts" at y=547 -> state 19 (new)
-- step 33: tap "'Seen' receipts" at y=207 -> state 20 (new) — screen text did not change
-- step 34: tap "Simulated feed" at y=-151 -> state 20
-- step 35: tap "Simulated feed" at y=-151 -> state 21 (new) — screen text did not change
-- step 36: tap "Next →" at y=579 -> state 16
-- step 37: tap "Continue →" at y=554 -> state 22 (new)
-- step 38: tap "Start over" at y=514 -> state 0
-- step 39: tap "About the photos" at y=809 -> state 23 (new)
-- step 40: tap "Back" at y=579 -> state 0
-- step 41: tap "Clock in" at y=660 -> state 1
-- step 42: tap "Run the play →" at y=675 -> state 2
-- step 43: tap "Boost" at y=506 -> state 2
-- step 44: tap "Boost" at y=506 -> state 2
-- step 45: tap "Boost" at y=506 -> state 2
+- step 33: tap "'Seen' receipts" at y=207 -> state 20 (new)
+- step 34: tap "'Seen' receipts" at y=207 -> state 19
+- step 35: tap "Simulated feed" at y=-151 -> state 19
+- step 36: tap "'Seen' receipts" at y=207 -> state 20
+- step 37: tap "Simulated feed" at y=-151 -> state 20 — screen text did not change
+- step 38: tap "'Seen' receipts" at y=207 -> state 19
+- step 39: tap "Next →" at y=769 -> state 16
+- step 40: tap "Continue →" at y=554 -> state 21 (new)
+- step 41: tap "Start over" at y=514 -> state 0
+- step 42: tap "About the photos" at y=809 -> state 22 (new)
+- step 43: tap "Back" at y=579 -> state 0
+- step 44: tap "Clock in" at y=660 -> state 1
+- step 45: tap "Run the play →" at y=675 -> state 2
 - step 46: tap "Boost" at y=506 -> state 2
 - step 47: tap "Boost" at y=506 -> state 2
-- step 48: tap "Boost" at y=506 -> state 3
-- step 49: tap "Next →" at y=769 -> state 4
-- step 50: tap "Continue →" at y=464 -> state 5
-- step 51: tap "Run the play →" at y=675 -> state 6
-- step 52: tap "Notifications — tap to clear" at y=132 -> state 6
-- step 53: tap "Release notifications" at y=597 -> state 6
-- step 54: tap "Notifications — tap to clear" at y=132 -> state 6
-- step 55: tap "Release notifications" at y=597 -> state 6
-- step 56: tap "Notifications — tap to clear" at y=132 -> state 7
-- step 57: tap "Release notifications" at y=242 -> state 7
-- step 58: tap "Release notifications" at y=242 -> state 7
-- step 59: tap "Notifications — tap to clear" at y=132 -> state 6
-- step 60: tap "Notifications — tap to clear" at y=132 -> state 6 — screen text did not change
-- step 61: tap "Release notifications" at y=597 -> state 6
-- step 62: tap "Next →" at y=580 -> state 8
-- step 63: tap "Continue →" at y=464 -> state 9
-- step 64: tap "Run the play →" at y=675 -> state 10
-- step 65: tap "Simulated feed" at y=189 -> state 10
-- step 66: tap "Simulated feed" at y=189 -> state 10
-- step 67: tap "Simulated feed" at y=189 -> state 11
-- step 68: tap "Next →" at y=770 -> state 12
-- step 69: tap "Continue →" at y=464 -> state 13
-- step 70: tap "Run the play →" at y=675 -> state 14
-- step 71: tap "Send streak alert" at y=634 -> state 14
-- step 72: tap "Send streak alert" at y=634 -> state 14
-- step 73: tap "Send streak alert" at y=634 -> state 15
-- step 74: tap "Send streak alert" at y=266 -> state 15
-- step 75: tap "Send streak alert" at y=266 -> state 15
-- step 76: tap "Next →" at y=770 -> state 16
-- step 77: tap "Continue →" at y=464 -> state 17
-- step 78: tap "Run the play →" at y=675 -> state 18
-- step 79: tap "'Seen' receipts" at y=547 -> state 19
-- step 80: tap "Next →" at y=769 -> state 16
-- step 81: tap "Continue →" at y=554 -> state 22
-- step 82: tap "Start over" at y=514 -> state 0
-- step 83: tap "About the photos" at y=809 -> state 23
-- step 84: tap "Back" at y=579 -> state 0
-- step 85: tap "Clock in" at y=660 -> state 1
-- step 86: tap "Run the play →" at y=675 -> state 2
-- step 87: tap "Boost" at y=506 -> state 2
-- step 88: tap "Boost" at y=506 -> state 2
-- step 89: tap "Boost" at y=506 -> state 2
-- step 90: tap "Boost" at y=506 -> state 2
-- step 91: tap "Boost" at y=506 -> state 2
-- step 92: tap "Boost" at y=506 -> state 3
-- step 93: tap "Next →" at y=769 -> state 4
-- step 94: tap "Continue →" at y=464 -> state 5
-- step 95: tap "Run the play →" at y=675 -> state 6
-- step 96: tap "Release notifications" at y=597 -> state 6
-- step 97: tap "Release notifications" at y=597 -> state 6 — screen text did not change
-- step 98: tap "Notifications — tap to clear" at y=132 -> state 6
-- step 99: tap "Notifications — tap to clear" at y=132 -> state 6 — screen text did not change
-- step 100: tap "Release notifications" at y=597 -> state 6
-- step 101: tap "Release notifications" at y=597 -> state 6
-- step 102: tap "Release notifications" at y=597 -> state 6
+- step 48: tap "Boost" at y=506 -> state 2
+- step 49: tap "Boost" at y=506 -> state 2
+- step 50: tap "Boost" at y=506 -> state 2
+- step 51: tap "Boost" at y=506 -> state 3
+- step 52: tap "Next →" at y=769 -> state 4
+- step 53: tap "Continue →" at y=464 -> state 5
+- step 54: tap "Run the play →" at y=675 -> state 6
+- step 55: tap "Notifications — tap to clear" at y=132 -> state 6
+- step 56: tap "Release notifications" at y=597 -> state 6
+- step 57: tap "Notifications — tap to clear" at y=132 -> state 6
+- step 58: tap "Release notifications" at y=597 -> state 6
+- step 59: tap "Notifications — tap to clear" at y=132 -> state 7
+- step 60: tap "Release notifications" at y=242 -> state 7
+- step 61: tap "Release notifications" at y=242 -> state 7
+- step 62: tap "Notifications — tap to clear" at y=132 -> state 6
+- step 63: tap "Notifications — tap to clear" at y=132 -> state 6 — screen text did not change
+- step 64: tap "Release notifications" at y=597 -> state 6
+- step 65: tap "Next →" at y=580 -> state 8
+- step 66: tap "Continue →" at y=464 -> state 9
+- step 67: tap "Run the play →" at y=675 -> state 10
+- step 68: tap "Simulated feed" at y=189 -> state 10
+- step 69: tap "Simulated feed" at y=189 -> state 10
+- step 70: tap "Simulated feed" at y=189 -> state 11
+- step 71: tap "Next →" at y=770 -> state 12
+- step 72: tap "Continue →" at y=464 -> state 13
+- step 73: tap "Run the play →" at y=675 -> state 14
+- step 74: tap "Send streak alert" at y=634 -> state 14
+- step 75: tap "Send streak alert" at y=634 -> state 14
+- step 76: tap "Send streak alert" at y=634 -> state 15
+- step 77: tap "Send streak alert" at y=266 -> state 15
+- step 78: tap "Send streak alert" at y=266 -> state 15
+- step 79: tap "Next →" at y=770 -> state 16
+- step 80: tap "Continue →" at y=464 -> state 17
+- step 81: tap "Run the play →" at y=675 -> state 18
+- step 82: tap "'Seen' receipts" at y=547 -> state 19
+- step 83: tap "'Seen' receipts" at y=207 -> state 20
+- step 84: tap "'Seen' receipts" at y=207 -> state 19
+- step 85: tap "'Seen' receipts" at y=207 -> state 20
+- step 86: tap "'Seen' receipts" at y=207 -> state 19
+- step 87: tap "Next →" at y=769 -> state 16
+- step 88: tap "Continue →" at y=554 -> state 21
+- step 89: tap "Start over" at y=514 -> state 0
+- step 90: tap "About the photos" at y=809 -> state 22
+- step 91: tap "Back" at y=579 -> state 0
+- step 92: tap "Clock in" at y=660 -> state 1
+- step 93: tap "Run the play →" at y=675 -> state 2
+- step 94: tap "Boost" at y=506 -> state 2
+- step 95: tap "Boost" at y=506 -> state 2
+- step 96: tap "Boost" at y=506 -> state 2
+- step 97: tap "Boost" at y=506 -> state 2
+- step 98: tap "Boost" at y=506 -> state 2
+- step 99: tap "Boost" at y=506 -> state 3
+- step 100: tap "Next →" at y=769 -> state 4
+- step 101: tap "Continue →" at y=464 -> state 5
+- step 102: tap "Run the play →" at y=675 -> state 6
 - step 103: tap "Release notifications" at y=597 -> state 6
-- step 104: tap "Release notifications" at y=597 -> state 6
-- step 105: tap "Release notifications" at y=597 -> state 7
-- step 106: tap "Next →" at y=770 -> state 8
-- step 107: tap "Continue →" at y=464 -> state 9
-- step 108: tap "Run the play →" at y=675 -> state 10
-- step 109: tap "Simulated feed" at y=189 -> state 10
-- step 110: tap "Simulated feed" at y=189 -> state 10
-- step 111: tap "Simulated feed" at y=189 -> state 11
-- step 112: tap "Next →" at y=770 -> state 12
-- step 113: tap "Continue →" at y=464 -> state 13
-- step 114: tap "Run the play →" at y=675 -> state 14
-- step 115: tap "Send streak alert" at y=634 -> state 14
-- step 116: tap "Send streak alert" at y=634 -> state 14
-- step 117: tap "Send streak alert" at y=634 -> state 15
-- step 118: tap "Send streak alert" at y=266 -> state 15
-- step 119: tap "Send streak alert" at y=266 -> state 15
+- step 104: tap "Release notifications" at y=597 -> state 6 — screen text did not change
+- step 105: tap "Notifications — tap to clear" at y=132 -> state 6
+- step 106: tap "Notifications — tap to clear" at y=132 -> state 6 — screen text did not change
+- step 107: tap "Release notifications" at y=597 -> state 6
+- step 108: tap "Release notifications" at y=597 -> state 6
+- step 109: tap "Release notifications" at y=597 -> state 6
+- step 110: tap "Release notifications" at y=597 -> state 6
+- step 111: tap "Release notifications" at y=597 -> state 6
+- step 112: tap "Release notifications" at y=597 -> state 7
+- step 113: tap "Next →" at y=770 -> state 8
+- step 114: tap "Continue →" at y=464 -> state 9
+- step 115: tap "Run the play →" at y=675 -> state 10
+- step 116: tap "Simulated feed" at y=189 -> state 10
+- step 117: tap "Simulated feed" at y=189 -> state 10
+- step 118: tap "Simulated feed" at y=189 -> state 11
+- step 119: tap "Next →" at y=770 -> state 12

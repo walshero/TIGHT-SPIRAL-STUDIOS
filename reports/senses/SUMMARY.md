@@ -4,10 +4,10 @@
 
 | Build | Verdict | Blocking findings | Access warnings | Coverage | By sense |
 |---|---|---|---|---|---|
-| review-table-four | HALT | 11 | 0 | not judged | eyes 11 |
+| review-the-console | HALT | 1 | 0 | 6/6 (was 6/6) | feedback floor 1 |
 
 ## First blocking line per sense
 
-### review-table-four
-- **eyes:** CONTRAST [default] text "1" = 3.6:1 on IMAGE/GRADIENT (floor 4.5)
+### review-the-console
+- **feedback floor:** HALT F2 iphone-se tap 1: no on-screen receipt for this tap (got 'Boost 1: you delivered Mom’s comment: “Beauti
 

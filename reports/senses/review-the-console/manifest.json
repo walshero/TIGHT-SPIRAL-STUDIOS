@@ -1,12 +1,12 @@
 {
  "build": "review-the-console.html",
- "md5": "914bd9fe74ed59595f7566aa0108df19",
- "sha256": "81b4b173ad17138f6d25e2f3d2b40248d647e19aa2d7a1f037714224eef47855",
+ "md5": "9de8ef89d7bc10ee86a1e67efa473ceb",
+ "sha256": "681610c6e0bcf68534e6b756113414bb36416fd53a04b7b7f4b39c1fae87535e",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-22T20:47:21+0000",
+ "crawled": "2026-12-22T20:55:38+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -2004,7 +2004,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 typing\u2026\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 replied just now\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 typing\u2026\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 typing\u2026\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
    "headings": []
   },
   {
@@ -2147,148 +2147,10 @@
   },
   {
    "n": 21,
-   "sig": "903ea4d58c0f",
-   "reached_by": "step 35: Simulated feed",
+   "sig": "324a9c5f1d87",
+   "reached_by": "step 40: Continue \u2192",
    "png": "states/21.png",
    "aria": "states/21.aria.txt",
-   "screen": "sc-train",
-   "controls": [
-    {
-     "name": "The studio",
-     "visible": "Studio",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "index.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 12,
-     "y": -528,
-     "w": 82,
-     "h": 44,
-     "hw": 82,
-     "hh": 44,
-     "inView": false
-    },
-    {
-     "name": "Simulated feed",
-     "visible": "daily.loaf best friend \u00b7 64-day streak did you get my last o",
-     "tag": "div",
-     "id": "feed",
-     "cls": "feed scrollable",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": true,
-     "x": 51,
-     "y": -341,
-     "w": 298,
-     "h": 310,
-     "hw": 298,
-     "hh": 310,
-     "inView": false
-    },
-    {
-     "name": "'Seen' receipts",
-     "visible": "'Seen' receipts",
-     "tag": "button",
-     "id": "knob",
-     "cls": "knob",
-     "pressed": "false",
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 30,
-     "y": 17,
-     "w": 340,
-     "h": 88,
-     "hw": 340,
-     "hh": 88,
-     "inView": true
-    },
-    {
-     "name": "Flip to see the research",
-     "visible": "\u21bb Why does this work? Once someone knows you saw their messa",
-     "tag": "div",
-     "id": "flip",
-     "cls": "flip",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 30,
-     "y": 403,
-     "w": 340,
-     "h": 167,
-     "hw": 340,
-     "hh": 167,
-     "inView": true
-    },
-    {
-     "name": "Next \u2192",
-     "visible": "Next \u2192",
-     "tag": "button",
-     "id": "advanceBtn",
-     "cls": "big-btn advance ready",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 30,
-     "y": 579,
-     "w": 340,
-     "h": 55,
-     "hw": 340,
-     "hh": 55,
-     "inView": true
-    },
-    {
-     "name": "Back",
-     "visible": "Back",
-     "tag": "button",
-     "id": "",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": true,
-     "scrollable": false,
-     "x": 111,
-     "y": 772,
-     "w": 84,
-     "h": 48,
-     "hw": 84,
-     "hh": 48,
-     "inView": true
-    },
-    {
-     "name": "Home",
-     "visible": "Home",
-     "tag": "a",
-     "id": "",
-     "cls": "",
-     "pressed": null,
-     "href": "index.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 205,
-     "y": 772,
-     "w": 84,
-     "h": 48,
-     "hw": 84,
-     "hh": 48,
-     "inView": true
-    }
-   ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 started a reply, stopped\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 replied just now\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
-   "headings": []
-  },
-  {
-   "n": 22,
-   "sig": "324a9c5f1d87",
-   "reached_by": "step 37: Continue \u2192",
-   "png": "states/22.png",
-   "aria": "states/22.aria.txt",
    "screen": "sc-flip-seat",
    "controls": [
     {
@@ -2460,11 +2322,11 @@
    ]
   },
   {
-   "n": 23,
+   "n": 22,
    "sig": "fe8d9354537f",
-   "reached_by": "step 39: About the photos",
-   "png": "states/23.png",
-   "aria": "states/23.aria.txt",
+   "reached_by": "step 42: About the photos",
+   "png": "states/22.png",
+   "aria": "states/22.aria.txt",
    "screen": "sc-about",
    "controls": [
     {
@@ -2788,7 +2650,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1675,
+   "t_click": 1755,
    "box": [
     34,
     660,
@@ -2809,7 +2671,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2492,
+   "t_click": 2641,
    "box": [
     34,
     675,
@@ -2833,7 +2695,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3245,
+   "t_click": 3431,
    "box": [
     30,
     506,
@@ -2856,7 +2718,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3799,
+   "t_click": 3989,
    "box": [
     30,
     506,
@@ -2879,7 +2741,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4353,
+   "t_click": 4548,
    "box": [
     30,
     506,
@@ -2902,7 +2764,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4906,
+   "t_click": 5105,
    "box": [
     30,
     506,
@@ -2925,7 +2787,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5459,
+   "t_click": 5662,
    "box": [
     30,
     506,
@@ -2948,7 +2810,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6011,
+   "t_click": 6219,
    "box": [
     30,
     506,
@@ -2972,7 +2834,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7005,
+   "t_click": 7237,
    "box": [
     30,
     568,
@@ -2993,7 +2855,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 7557,
+   "t_click": 7793,
    "box": [
     30,
     769,
@@ -3016,7 +2878,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 8415,
+   "t_click": 8697,
    "box": [
     30,
     464,
@@ -3037,7 +2899,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 9253,
+   "t_click": 9588,
    "box": [
     34,
     675,
@@ -3061,7 +2923,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9985,
+   "t_click": 10355,
    "box": [
     289,
     132,
@@ -3085,7 +2947,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10543,
+   "t_click": 10914,
    "box": [
     30,
     597,
@@ -3096,7 +2958,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 10562.300000000017,
+     "t": 10952.899999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3104,7 +2966,7 @@
     },
     {
      "k": "src",
-     "t": 10562.400000000023,
+     "t": 10952.899999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3112,7 +2974,7 @@
     },
     {
      "k": "src",
-     "t": 10562.400000000023,
+     "t": 10952.899999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3120,7 +2982,7 @@
     },
     {
      "k": "src",
-     "t": 10562.400000000023,
+     "t": 10953,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3128,7 +2990,7 @@
     },
     {
      "k": "src",
-     "t": 10562.400000000023,
+     "t": 10953,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3136,7 +2998,7 @@
     },
     {
      "k": "src",
-     "t": 10562.400000000023,
+     "t": 10953.099999999977,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3157,7 +3019,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 12790,
+   "t_click": 13191,
    "box": [
     289,
     132,
@@ -3181,7 +3043,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 13788,
+   "t_click": 14303,
    "box": [
     30,
     242,
@@ -3192,7 +3054,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 13790,
+     "t": 14305.699999999983,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3200,7 +3062,7 @@
     },
     {
      "k": "src",
-     "t": 13790,
+     "t": 14305.699999999983,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3208,7 +3070,7 @@
     },
     {
      "k": "src",
-     "t": 13790,
+     "t": 14305.699999999983,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3216,7 +3078,7 @@
     },
     {
      "k": "src",
-     "t": 13790,
+     "t": 14305.699999999983,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3224,7 +3086,7 @@
     },
     {
      "k": "src",
-     "t": 13790.100000000006,
+     "t": 14305.699999999983,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3232,7 +3094,7 @@
     },
     {
      "k": "src",
-     "t": 13790.100000000006,
+     "t": 14305.699999999983,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3253,7 +3115,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 14341,
+   "t_click": 14860,
    "box": [
     30,
     793,
@@ -3276,7 +3138,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 15199,
+   "t_click": 15764,
    "box": [
     30,
     464,
@@ -3297,7 +3159,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 16032,
+   "t_click": 16653,
    "box": [
     34,
     675,
@@ -3321,7 +3183,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16784,
+   "t_click": 17443,
    "box": [
     51,
     189,
@@ -3345,7 +3207,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17363,
+   "t_click": 18014,
    "box": [
     51,
     189,
@@ -3370,7 +3232,7 @@
    "to": 11,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 17936,
+   "t_click": 18599,
    "box": [
     51,
     189,
@@ -3396,7 +3258,7 @@
    "to": 12,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 19091,
+   "t_click": 19774,
    "box": [
     30,
     770,
@@ -3419,7 +3281,7 @@
    "to": 13,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 19948,
+   "t_click": 20679,
    "box": [
     30,
     464,
@@ -3440,7 +3302,7 @@
    "to": 14,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 20817,
+   "t_click": 21608,
    "box": [
     34,
     675,
@@ -3464,7 +3326,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21567,
+   "t_click": 22371,
    "box": [
     30,
     634,
@@ -3487,7 +3349,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22120,
+   "t_click": 22929,
    "box": [
     30,
     634,
@@ -3510,7 +3372,7 @@
    "to": 15,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 22672,
+   "t_click": 23485,
    "box": [
     30,
     634,
@@ -3534,7 +3396,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23671,
+   "t_click": 24504,
    "box": [
     30,
     266,
@@ -3557,7 +3419,7 @@
    "to": 16,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 24224,
+   "t_click": 25061,
    "box": [
     30,
     770,
@@ -3580,7 +3442,7 @@
    "to": 17,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 25081,
+   "t_click": 25965,
    "box": [
     30,
     464,
@@ -3601,7 +3463,7 @@
    "to": 18,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 25914,
+   "t_click": 26847,
    "box": [
     34,
     675,
@@ -3625,7 +3487,7 @@
    "to": 19,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 26614,
+   "t_click": 27599,
    "box": [
     30,
     547,
@@ -3649,14 +3511,14 @@
    "to": 20,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 27707,
+   "t_click": 28621,
    "box": [
     30,
     207,
     340,
     88
    ],
-   "text_changed": false,
+   "text_changed": true,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -3665,12 +3527,33 @@
   },
   {
    "n": 34,
-   "label": "Simulated feed",
+   "label": "'Seen' receipts",
    "from": 20,
-   "to": 20,
+   "to": 19,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28400,
+   "t_click": 29330,
+   "box": [
+    30,
+    207,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 35,
+   "label": "Simulated feed",
+   "from": 19,
+   "to": 19,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 29886,
    "box": [
     51,
     -151,
@@ -3685,13 +3568,34 @@
    "vibrate": []
   },
   {
-   "n": 35,
+   "n": 36,
+   "label": "'Seen' receipts",
+   "from": 19,
+   "to": 20,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30466,
+   "box": [
+    30,
+    207,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 37,
    "label": "Simulated feed",
    "from": 20,
-   "to": 21,
-   "new_state": true,
+   "to": 20,
+   "new_state": false,
    "needs_scroll": false,
-   "t_click": 28968,
+   "t_click": 31022,
    "box": [
     51,
     -151,
@@ -3706,16 +3610,37 @@
    "vibrate": []
   },
   {
-   "n": 36,
+   "n": 38,
+   "label": "'Seen' receipts",
+   "from": 20,
+   "to": 19,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 31598,
+   "box": [
+    30,
+    207,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 39,
    "label": "Next \u2192",
-   "from": 21,
+   "from": 19,
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29707,
+   "t_click": 32154,
    "box": [
     30,
-    579,
+    769,
     340,
     55
    ],
@@ -3729,13 +3654,13 @@
    "vibrate": []
   },
   {
-   "n": 37,
+   "n": 40,
    "label": "Continue \u2192",
    "from": 16,
-   "to": 22,
+   "to": 21,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 30261,
+   "t_click": 32710,
    "box": [
     30,
     554,
@@ -3752,13 +3677,13 @@
    "vibrate": []
   },
   {
-   "n": 38,
+   "n": 41,
    "label": "Start over",
-   "from": 22,
+   "from": 21,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 31359,
+   "t_click": 33834,
    "box": [
     30,
     514,
@@ -3773,13 +3698,13 @@
    "vibrate": []
   },
   {
-   "n": 39,
+   "n": 42,
    "label": "About the photos",
    "from": 0,
-   "to": 23,
+   "to": 22,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 31912,
+   "t_click": 34391,
    "box": [
     106,
     809,
@@ -3794,13 +3719,13 @@
    "vibrate": []
   },
   {
-   "n": 40,
+   "n": 43,
    "label": "Back",
-   "from": 23,
+   "from": 22,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 33067,
+   "t_click": 35587,
    "box": [
     30,
     579,
@@ -3815,13 +3740,13 @@
    "vibrate": []
   },
   {
-   "n": 41,
+   "n": 44,
    "label": "Clock in",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33619,
+   "t_click": 36144,
    "box": [
     34,
     660,
@@ -3836,13 +3761,13 @@
    "vibrate": []
   },
   {
-   "n": 42,
+   "n": 45,
    "label": "Run the play \u2192",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34172,
+   "t_click": 36702,
    "box": [
     34,
     675,
@@ -3860,13 +3785,13 @@
    "vibrate": []
   },
   {
-   "n": 43,
+   "n": 46,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34726,
+   "t_click": 37261,
    "box": [
     30,
     506,
@@ -3883,13 +3808,13 @@
    "vibrate": []
   },
   {
-   "n": 44,
+   "n": 47,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35278,
+   "t_click": 37817,
    "box": [
     30,
     506,
@@ -3906,13 +3831,13 @@
    "vibrate": []
   },
   {
-   "n": 45,
+   "n": 48,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35830,
+   "t_click": 38374,
    "box": [
     30,
     506,
@@ -3929,13 +3854,13 @@
    "vibrate": []
   },
   {
-   "n": 46,
+   "n": 49,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36382,
+   "t_click": 38931,
    "box": [
     30,
     506,
@@ -3952,13 +3877,13 @@
    "vibrate": []
   },
   {
-   "n": 47,
+   "n": 50,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36934,
+   "t_click": 39488,
    "box": [
     30,
     506,
@@ -3975,13 +3900,13 @@
    "vibrate": []
   },
   {
-   "n": 48,
+   "n": 51,
    "label": "Boost",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37488,
+   "t_click": 40043,
    "box": [
     30,
     506,
@@ -3999,13 +3924,13 @@
    "vibrate": []
   },
   {
-   "n": 49,
+   "n": 52,
    "label": "Next \u2192",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38317,
+   "t_click": 40878,
    "box": [
     30,
     769,
@@ -4022,13 +3947,13 @@
    "vibrate": []
   },
   {
-   "n": 50,
+   "n": 53,
    "label": "Continue \u2192",
    "from": 4,
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38870,
+   "t_click": 41436,
    "box": [
     30,
     464,
@@ -4043,13 +3968,13 @@
    "vibrate": []
   },
   {
-   "n": 51,
+   "n": 54,
    "label": "Run the play \u2192",
    "from": 5,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39423,
+   "t_click": 41994,
    "box": [
     34,
     675,
@@ -4067,13 +3992,13 @@
    "vibrate": []
   },
   {
-   "n": 52,
+   "n": 55,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39977,
+   "t_click": 42553,
    "box": [
     289,
     132,
@@ -4091,13 +4016,13 @@
    "vibrate": []
   },
   {
-   "n": 53,
+   "n": 56,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40530,
+   "t_click": 43108,
    "box": [
     30,
     597,
@@ -4108,7 +4033,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 40531.5,
+     "t": 43109.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4116,23 +4041,23 @@
     },
     {
      "k": "src",
-     "t": 40531.5,
+     "t": 43109.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.05000000000000071
+     "ahead": 0.04999999999999716
     },
     {
      "k": "src",
-     "t": 40531.5,
+     "t": 43109.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.120000000000001
+     "ahead": 0.11999999999999744
     },
     {
      "k": "src",
-     "t": 40531.600000000006,
+     "t": 43109.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4140,15 +4065,15 @@
     },
     {
      "k": "src",
-     "t": 40531.600000000006,
+     "t": 43109.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.23999999999999844
+     "ahead": 0.240000000000002
     },
     {
      "k": "src",
-     "t": 40531.600000000006,
+     "t": 43109.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4163,13 +4088,13 @@
    "vibrate": []
   },
   {
-   "n": 54,
+   "n": 57,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41084,
+   "t_click": 43666,
    "box": [
     289,
     132,
@@ -4186,13 +4111,13 @@
    "vibrate": []
   },
   {
-   "n": 55,
+   "n": 58,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41637,
+   "t_click": 44221,
    "box": [
     30,
     597,
@@ -4203,7 +4128,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 41638.30000000002,
+     "t": 44223,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4211,23 +4136,23 @@
     },
     {
      "k": "src",
-     "t": 41638.30000000002,
+     "t": 44223,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.05000000000000071
+     "ahead": 0.04999999999999716
     },
     {
      "k": "src",
-     "t": 41638.30000000002,
+     "t": 44223.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.120000000000001
+     "ahead": 0.11999999999999744
     },
     {
      "k": "src",
-     "t": 41638.30000000002,
+     "t": 44223.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4235,15 +4160,15 @@
     },
     {
      "k": "src",
-     "t": 41638.30000000002,
+     "t": 44223.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.23999999999999844
+     "ahead": 0.240000000000002
     },
     {
      "k": "src",
-     "t": 41638.30000000002,
+     "t": 44223.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4258,13 +4183,13 @@
    "vibrate": []
   },
   {
-   "n": 56,
+   "n": 59,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42190,
+   "t_click": 44779,
    "box": [
     289,
     132,
@@ -4282,13 +4207,13 @@
    "vibrate": []
   },
   {
-   "n": 57,
+   "n": 60,
    "label": "Release notifications",
    "from": 7,
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43018,
+   "t_click": 45616,
    "box": [
     30,
     242,
@@ -4299,7 +4224,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 43019.20000000001,
+     "t": 45618,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4307,7 +4232,7 @@
     },
     {
      "k": "src",
-     "t": 43019.20000000001,
+     "t": 45618.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4315,7 +4240,7 @@
     },
     {
      "k": "src",
-     "t": 43019.30000000002,
+     "t": 45618.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4323,7 +4248,7 @@
     },
     {
      "k": "src",
-     "t": 43019.30000000002,
+     "t": 45618.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4331,7 +4256,7 @@
     },
     {
      "k": "src",
-     "t": 43019.30000000002,
+     "t": 45618.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4339,7 +4264,7 @@
     },
     {
      "k": "src",
-     "t": 43019.30000000002,
+     "t": 45618.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4354,13 +4279,13 @@
    "vibrate": []
   },
   {
-   "n": 58,
+   "n": 61,
    "label": "Release notifications",
    "from": 7,
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43571,
+   "t_click": 46174,
    "box": [
     30,
     242,
@@ -4371,7 +4296,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 43572,
+     "t": 46175.69999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4379,7 +4304,7 @@
     },
     {
      "k": "src",
-     "t": 43572,
+     "t": 46175.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4387,7 +4312,7 @@
     },
     {
      "k": "src",
-     "t": 43572,
+     "t": 46175.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4395,7 +4320,7 @@
     },
     {
      "k": "src",
-     "t": 43572,
+     "t": 46175.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4403,7 +4328,7 @@
     },
     {
      "k": "src",
-     "t": 43572,
+     "t": 46175.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4411,7 +4336,7 @@
     },
     {
      "k": "src",
-     "t": 43572.100000000006,
+     "t": 46175.899999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4426,13 +4351,13 @@
    "vibrate": []
   },
   {
-   "n": 59,
+   "n": 62,
    "label": "Notifications \u2014 tap to clear",
    "from": 7,
    "to": 6,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 44478,
+   "t_click": 47087,
    "box": [
     289,
     132,
@@ -4449,13 +4374,13 @@
    "vibrate": []
   },
   {
-   "n": 60,
+   "n": 63,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45030,
+   "t_click": 47643,
    "box": [
     289,
     132,
@@ -4470,13 +4395,13 @@
    "vibrate": []
   },
   {
-   "n": 61,
+   "n": 64,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45581,
+   "t_click": 48198,
    "box": [
     30,
     597,
@@ -4487,7 +4412,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 45582.40000000002,
+     "t": 48199.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4495,7 +4420,7 @@
     },
     {
      "k": "src",
-     "t": 45582.40000000002,
+     "t": 48199.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4503,7 +4428,7 @@
     },
     {
      "k": "src",
-     "t": 45582.40000000002,
+     "t": 48199.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4511,7 +4436,7 @@
     },
     {
      "k": "src",
-     "t": 45582.40000000002,
+     "t": 48199.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4519,7 +4444,7 @@
     },
     {
      "k": "src",
-     "t": 45582.5,
+     "t": 48199.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4527,7 +4452,7 @@
     },
     {
      "k": "src",
-     "t": 45582.5,
+     "t": 48199.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4542,13 +4467,13 @@
    "vibrate": []
   },
   {
-   "n": 62,
+   "n": 65,
    "label": "Next \u2192",
    "from": 6,
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 46489,
+   "t_click": 49110,
    "box": [
     30,
     580,
@@ -4565,13 +4490,13 @@
    "vibrate": []
   },
   {
-   "n": 63,
+   "n": 66,
    "label": "Continue \u2192",
    "from": 8,
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47041,
+   "t_click": 49667,
    "box": [
     30,
     464,
@@ -4586,13 +4511,13 @@
    "vibrate": []
   },
   {
-   "n": 64,
+   "n": 67,
    "label": "Run the play \u2192",
    "from": 9,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47593,
+   "t_click": 50225,
    "box": [
     34,
     675,
@@ -4610,13 +4535,13 @@
    "vibrate": []
   },
   {
-   "n": 65,
+   "n": 68,
    "label": "Simulated feed",
    "from": 10,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48148,
+   "t_click": 50785,
    "box": [
     51,
     189,
@@ -4634,13 +4559,13 @@
    "vibrate": []
   },
   {
-   "n": 66,
+   "n": 69,
    "label": "Simulated feed",
    "from": 10,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48700,
+   "t_click": 51348,
    "box": [
     51,
     189,
@@ -4659,13 +4584,13 @@
    "vibrate": []
   },
   {
-   "n": 67,
+   "n": 70,
    "label": "Simulated feed",
    "from": 10,
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 49284,
+   "t_click": 51931,
    "box": [
     51,
     189,
@@ -4685,13 +4610,13 @@
    "vibrate": []
   },
   {
-   "n": 68,
+   "n": 71,
    "label": "Next \u2192",
    "from": 11,
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50237,
+   "t_click": 52795,
    "box": [
     30,
     770,
@@ -4708,13 +4633,13 @@
    "vibrate": []
   },
   {
-   "n": 69,
+   "n": 72,
    "label": "Continue \u2192",
    "from": 12,
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50790,
+   "t_click": 53353,
    "box": [
     30,
     464,
@@ -4729,13 +4654,13 @@
    "vibrate": []
   },
   {
-   "n": 70,
+   "n": 73,
    "label": "Run the play \u2192",
    "from": 13,
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51342,
+   "t_click": 53909,
    "box": [
     34,
     675,
@@ -4753,13 +4678,13 @@
    "vibrate": []
   },
   {
-   "n": 71,
+   "n": 74,
    "label": "Send streak alert",
    "from": 14,
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51896,
+   "t_click": 54468,
    "box": [
     30,
     634,
@@ -4776,13 +4701,13 @@
    "vibrate": []
   },
   {
-   "n": 72,
+   "n": 75,
    "label": "Send streak alert",
    "from": 14,
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52449,
+   "t_click": 55025,
    "box": [
     30,
     634,
@@ -4799,13 +4724,13 @@
    "vibrate": []
   },
   {
-   "n": 73,
+   "n": 76,
    "label": "Send streak alert",
    "from": 14,
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53001,
+   "t_click": 55580,
    "box": [
     30,
     634,
@@ -4823,13 +4748,13 @@
    "vibrate": []
   },
   {
-   "n": 74,
+   "n": 77,
    "label": "Send streak alert",
    "from": 15,
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53923,
+   "t_click": 56416,
    "box": [
     30,
     266,
@@ -4846,13 +4771,13 @@
    "vibrate": []
   },
   {
-   "n": 75,
+   "n": 78,
    "label": "Send streak alert",
    "from": 15,
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54475,
+   "t_click": 56972,
    "box": [
     30,
     266,
@@ -4869,13 +4794,13 @@
    "vibrate": []
   },
   {
-   "n": 76,
+   "n": 79,
    "label": "Next \u2192",
    "from": 15,
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55027,
+   "t_click": 57532,
    "box": [
     30,
     770,
@@ -4892,13 +4817,13 @@
    "vibrate": []
   },
   {
-   "n": 77,
+   "n": 80,
    "label": "Continue \u2192",
    "from": 16,
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55579,
+   "t_click": 58088,
    "box": [
     30,
     464,
@@ -4913,13 +4838,13 @@
    "vibrate": []
   },
   {
-   "n": 78,
+   "n": 81,
    "label": "Run the play \u2192",
    "from": 17,
    "to": 18,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56132,
+   "t_click": 58645,
    "box": [
     34,
     675,
@@ -4937,13 +4862,13 @@
    "vibrate": []
   },
   {
-   "n": 79,
+   "n": 82,
    "label": "'Seen' receipts",
    "from": 18,
    "to": 19,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56687,
+   "t_click": 59202,
    "box": [
     30,
     547,
@@ -4961,13 +4886,97 @@
    "vibrate": []
   },
   {
-   "n": 80,
+   "n": 83,
+   "label": "'Seen' receipts",
+   "from": 19,
+   "to": 20,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 60036,
+   "box": [
+    30,
+    207,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 84,
+   "label": "'Seen' receipts",
+   "from": 20,
+   "to": 19,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 60590,
+   "box": [
+    30,
+    207,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 85,
+   "label": "'Seen' receipts",
+   "from": 19,
+   "to": 20,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 61147,
+   "box": [
+    30,
+    207,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 86,
+   "label": "'Seen' receipts",
+   "from": 20,
+   "to": 19,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 61702,
+   "box": [
+    30,
+    207,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 87,
    "label": "Next \u2192",
    "from": 19,
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57517,
+   "t_click": 62256,
    "box": [
     30,
     769,
@@ -4984,13 +4993,13 @@
    "vibrate": []
   },
   {
-   "n": 81,
+   "n": 88,
    "label": "Continue \u2192",
    "from": 16,
-   "to": 22,
+   "to": 21,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58070,
+   "t_click": 62812,
    "box": [
     30,
     554,
@@ -5007,13 +5016,13 @@
    "vibrate": []
   },
   {
-   "n": 82,
+   "n": 89,
    "label": "Start over",
-   "from": 22,
+   "from": 21,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 58978,
+   "t_click": 63726,
    "box": [
     30,
     514,
@@ -5028,13 +5037,13 @@
    "vibrate": []
   },
   {
-   "n": 83,
+   "n": 90,
    "label": "About the photos",
    "from": 0,
-   "to": 23,
+   "to": 22,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59531,
+   "t_click": 64282,
    "box": [
     106,
     809,
@@ -5049,13 +5058,13 @@
    "vibrate": []
   },
   {
-   "n": 84,
+   "n": 91,
    "label": "Back",
-   "from": 23,
+   "from": 22,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 60439,
+   "t_click": 65196,
    "box": [
     30,
     579,
@@ -5070,13 +5079,13 @@
    "vibrate": []
   },
   {
-   "n": 85,
+   "n": 92,
    "label": "Clock in",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60992,
+   "t_click": 65752,
    "box": [
     34,
     660,
@@ -5091,13 +5100,13 @@
    "vibrate": []
   },
   {
-   "n": 86,
+   "n": 93,
    "label": "Run the play \u2192",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61545,
+   "t_click": 66311,
    "box": [
     34,
     675,
@@ -5115,13 +5124,13 @@
    "vibrate": []
   },
   {
-   "n": 87,
+   "n": 94,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62099,
+   "t_click": 66871,
    "box": [
     30,
     506,
@@ -5138,13 +5147,13 @@
    "vibrate": []
   },
   {
-   "n": 88,
+   "n": 95,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62652,
+   "t_click": 67428,
    "box": [
     30,
     506,
@@ -5161,13 +5170,13 @@
    "vibrate": []
   },
   {
-   "n": 89,
+   "n": 96,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63204,
+   "t_click": 67985,
    "box": [
     30,
     506,
@@ -5184,13 +5193,13 @@
    "vibrate": []
   },
   {
-   "n": 90,
+   "n": 97,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63756,
+   "t_click": 68541,
    "box": [
     30,
     506,
@@ -5207,13 +5216,13 @@
    "vibrate": []
   },
   {
-   "n": 91,
+   "n": 98,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64308,
+   "t_click": 69097,
    "box": [
     30,
     506,
@@ -5230,13 +5239,13 @@
    "vibrate": []
   },
   {
-   "n": 92,
+   "n": 99,
    "label": "Boost",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64860,
+   "t_click": 69653,
    "box": [
     30,
     506,
@@ -5254,13 +5263,13 @@
    "vibrate": []
   },
   {
-   "n": 93,
+   "n": 100,
    "label": "Next \u2192",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 65690,
+   "t_click": 70489,
    "box": [
     30,
     769,
@@ -5277,13 +5286,13 @@
    "vibrate": []
   },
   {
-   "n": 94,
+   "n": 101,
    "label": "Continue \u2192",
    "from": 4,
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66241,
+   "t_click": 71046,
    "box": [
     30,
     464,
@@ -5298,13 +5307,13 @@
    "vibrate": []
   },
   {
-   "n": 95,
+   "n": 102,
    "label": "Run the play \u2192",
    "from": 5,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66794,
+   "t_click": 71602,
    "box": [
     34,
     675,
@@ -5322,13 +5331,13 @@
    "vibrate": []
   },
   {
-   "n": 96,
+   "n": 103,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67349,
+   "t_click": 72162,
    "box": [
     30,
     597,
@@ -5345,13 +5354,13 @@
    "vibrate": []
   },
   {
-   "n": 97,
+   "n": 104,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67901,
+   "t_click": 72717,
    "box": [
     30,
     597,
@@ -5366,13 +5375,13 @@
    "vibrate": []
   },
   {
-   "n": 98,
+   "n": 105,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68452,
+   "t_click": 73271,
    "box": [
     289,
     132,
@@ -5390,13 +5399,13 @@
    "vibrate": []
   },
   {
-   "n": 99,
+   "n": 106,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69004,
+   "t_click": 73828,
    "box": [
     289,
     132,
@@ -5411,13 +5420,13 @@
    "vibrate": []
   },
   {
-   "n": 100,
+   "n": 107,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69554,
+   "t_click": 74383,
    "box": [
     30,
     597,
@@ -5428,7 +5437,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 69555.80000000002,
+     "t": 74385.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5436,7 +5445,7 @@
     },
     {
      "k": "src",
-     "t": 69555.80000000002,
+     "t": 74385.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5444,7 +5453,7 @@
     },
     {
      "k": "src",
-     "t": 69555.80000000002,
+     "t": 74385.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5452,7 +5461,7 @@
     },
     {
      "k": "src",
-     "t": 69555.80000000002,
+     "t": 74385.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5460,7 +5469,7 @@
     },
     {
      "k": "src",
-     "t": 69555.80000000002,
+     "t": 74385.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5468,7 +5477,7 @@
     },
     {
      "k": "src",
-     "t": 69555.80000000002,
+     "t": 74385.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5483,13 +5492,13 @@
    "vibrate": []
   },
   {
-   "n": 101,
+   "n": 108,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70107,
+   "t_click": 74939,
    "box": [
     30,
     597,
@@ -5500,7 +5509,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 70108,
+     "t": 74940.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5508,7 +5517,7 @@
     },
     {
      "k": "src",
-     "t": 70108,
+     "t": 74940.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5516,15 +5525,15 @@
     },
     {
      "k": "src",
-     "t": 70108,
+     "t": 74940.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.11999999999999744
+     "ahead": 0.12000000000000455
     },
     {
      "k": "src",
-     "t": 70108,
+     "t": 74940.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5532,19 +5541,19 @@
     },
     {
      "k": "src",
-     "t": 70108.1,
+     "t": 74940.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999488
     },
     {
      "k": "src",
-     "t": 70108.1,
+     "t": 74940.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.28999999999999915
+     "ahead": 0.29000000000000625
     }
    ],
    "loops_started": 0,
@@ -5555,13 +5564,13 @@
    "vibrate": []
   },
   {
-   "n": 102,
+   "n": 109,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70659,
+   "t_click": 75498,
    "box": [
     30,
     597,
@@ -5572,7 +5581,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 70660.5,
+     "t": 75499.69999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5580,7 +5589,7 @@
     },
     {
      "k": "src",
-     "t": 70660.6,
+     "t": 75499.69999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5588,15 +5597,15 @@
     },
     {
      "k": "src",
-     "t": 70660.6,
+     "t": 75499.69999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.11999999999999744
+     "ahead": 0.12000000000000455
     },
     {
      "k": "src",
-     "t": 70660.6,
+     "t": 75499.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5604,19 +5613,19 @@
     },
     {
      "k": "src",
-     "t": 70660.6,
+     "t": 75499.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999488
     },
     {
      "k": "src",
-     "t": 70660.6,
+     "t": 75499.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.28999999999999915
+     "ahead": 0.29000000000000625
     }
    ],
    "loops_started": 0,
@@ -5627,13 +5636,13 @@
    "vibrate": []
   },
   {
-   "n": 103,
+   "n": 110,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71212,
+   "t_click": 76054,
    "box": [
     30,
     597,
@@ -5644,7 +5653,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 71213.20000000001,
+     "t": 76055,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5652,7 +5661,7 @@
     },
     {
      "k": "src",
-     "t": 71213.20000000001,
+     "t": 76055.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5660,15 +5669,15 @@
     },
     {
      "k": "src",
-     "t": 71213.20000000001,
+     "t": 76055.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.11999999999999744
+     "ahead": 0.12000000000000455
     },
     {
      "k": "src",
-     "t": 71213.20000000001,
+     "t": 76055.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5676,19 +5685,19 @@
     },
     {
      "k": "src",
-     "t": 71213.20000000001,
+     "t": 76055.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999488
     },
     {
      "k": "src",
-     "t": 71213.20000000001,
+     "t": 76055.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.28999999999999915
+     "ahead": 0.29000000000000625
     }
    ],
    "loops_started": 0,
@@ -5699,13 +5708,13 @@
    "vibrate": []
   },
   {
-   "n": 104,
+   "n": 111,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71766,
+   "t_click": 76612,
    "box": [
     30,
     597,
@@ -5716,7 +5725,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 71768,
+     "t": 76613.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5724,7 +5733,7 @@
     },
     {
      "k": "src",
-     "t": 71768.1,
+     "t": 76613.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5732,15 +5741,15 @@
     },
     {
      "k": "src",
-     "t": 71768.1,
+     "t": 76613.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.11999999999999744
+     "ahead": 0.12000000000000455
     },
     {
      "k": "src",
-     "t": 71768.1,
+     "t": 76613.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5748,19 +5757,19 @@
     },
     {
      "k": "src",
-     "t": 71768.1,
+     "t": 76613.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999488
     },
     {
      "k": "src",
-     "t": 71768.1,
+     "t": 76614,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.28999999999999915
+     "ahead": 0.29000000000000625
     }
    ],
    "loops_started": 0,
@@ -5771,13 +5780,13 @@
    "vibrate": []
   },
   {
-   "n": 105,
+   "n": 112,
    "label": "Release notifications",
    "from": 6,
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 72320,
+   "t_click": 77168,
    "box": [
     30,
     597,
@@ -5788,7 +5797,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 72320.80000000002,
+     "t": 77170.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5796,7 +5805,7 @@
     },
     {
      "k": "src",
-     "t": 72320.80000000002,
+     "t": 77170.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5804,15 +5813,15 @@
     },
     {
      "k": "src",
-     "t": 72320.90000000002,
+     "t": 77170.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.11999999999999744
+     "ahead": 0.12000000000000455
     },
     {
      "k": "src",
-     "t": 72320.90000000002,
+     "t": 77170.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5820,19 +5829,19 @@
     },
     {
      "k": "src",
-     "t": 72320.90000000002,
+     "t": 77170.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999488
     },
     {
      "k": "src",
-     "t": 72320.90000000002,
+     "t": 77170.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.28999999999999915
+     "ahead": 0.29000000000000625
     }
    ],
    "loops_started": 0,
@@ -5844,13 +5853,13 @@
    "vibrate": []
   },
   {
-   "n": 106,
+   "n": 113,
    "label": "Next \u2192",
    "from": 7,
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 73242,
+   "t_click": 78099,
    "box": [
     30,
     770,
@@ -5867,13 +5876,13 @@
    "vibrate": []
   },
   {
-   "n": 107,
+   "n": 114,
    "label": "Continue \u2192",
    "from": 8,
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 73794,
+   "t_click": 78654,
    "box": [
     30,
     464,
@@ -5888,13 +5897,13 @@
    "vibrate": []
   },
   {
-   "n": 108,
+   "n": 115,
    "label": "Run the play \u2192",
    "from": 9,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 74348,
+   "t_click": 79212,
    "box": [
     34,
     675,
@@ -5912,13 +5921,13 @@
    "vibrate": []
   },
   {
-   "n": 109,
+   "n": 116,
    "label": "Simulated feed",
    "from": 10,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 74904,
+   "t_click": 79771,
    "box": [
     51,
     189,
@@ -5936,13 +5945,13 @@
    "vibrate": []
   },
   {
-   "n": 110,
+   "n": 117,
    "label": "Simulated feed",
    "from": 10,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 75465,
+   "t_click": 80330,
    "box": [
     51,
     189,
@@ -5961,13 +5970,13 @@
    "vibrate": []
   },
   {
-   "n": 111,
+   "n": 118,
    "label": "Simulated feed",
    "from": 10,
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 76032,
+   "t_click": 80915,
    "box": [
     51,
     189,
@@ -5987,13 +5996,13 @@
    "vibrate": []
   },
   {
-   "n": 112,
+   "n": 119,
    "label": "Next \u2192",
    "from": 11,
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 76969,
+   "t_click": 81869,
    "box": [
     30,
     770,
@@ -6006,167 +6015,6 @@
    "media": [],
    "live": [
     "Promoted: Senior Lead. 11:37 PM. She is still on flok."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 113,
-   "label": "Continue \u2192",
-   "from": 12,
-   "to": 13,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 77522,
-   "box": [
-    30,
-    464,
-    340,
-    55
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 114,
-   "label": "Run the play \u2192",
-   "from": 13,
-   "to": 14,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 78074,
-   "box": [
-    34,
-    675,
-    332,
-    60
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Assignment 4 of 5 Tess and Priya have a 64-day streak, and it is draining. Warn her before it dies.",
-    "Don't-lose-it streak \u2014 a loss trick.Send the alert before the streak runs out."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 115,
-   "label": "Send streak alert",
-   "from": 14,
-   "to": 14,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 78628,
-   "box": [
-    30,
-    634,
-    340,
-    55
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Alert 1: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 116,
-   "label": "Send streak alert",
-   "from": 14,
-   "to": 14,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 79181,
-   "box": [
-    30,
-    634,
-    340,
-    55
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Alert 2: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 117,
-   "label": "Send streak alert",
-   "from": 14,
-   "to": 15,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 79732,
-   "box": [
-    30,
-    634,
-    340,
-    55
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Target hit.",
-    "Alert 3: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 118,
-   "label": "Send streak alert",
-   "from": 15,
-   "to": 15,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 80657,
-   "box": [
-    30,
-    266,
-    340,
-    55
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Alert 4: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 119,
-   "label": "Send streak alert",
-   "from": 15,
-   "to": 15,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 81209,
-   "box": [
-    30,
-    266,
-    340,
-    55
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Alert 5: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds."
    ],
    "vibrate": []
   }
@@ -6363,7 +6211,7 @@
   "control": "Sound on",
   "kind": "oneshot",
   "action": "Release notifications",
-  "before_dbfs": -25.6,
+  "before_dbfs": -25.5,
   "after_press_dbfs": -180,
   "action_spent": false,
   "after_second_press_dbfs": -25.6
@@ -6374,223 +6222,188 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1677,
+  "first_gesture_ms": 1757.0999999999767,
   "contexts": 1,
-  "peak_linear": 0.1718,
+  "peak_linear": 0.172,
   "rms_max_dbfs": -25.5,
   "level_windows": [
    [
-    21807,
+    22508,
     -180,
     0
    ],
    [
-    21907,
+    22608,
     -180,
     0
    ],
    [
-    22007,
+    22708,
     -180,
     0
    ],
    [
-    22107,
+    22808,
     -180,
     0
    ],
    [
-    22207,
+    22908,
     -180,
     0
    ],
    [
-    22307,
+    23008,
     -180,
     0
    ],
    [
-    22407,
+    23108,
     -180,
     0
    ],
    [
-    22507,
+    23208,
     -180,
     0
    ],
    [
-    22607,
+    23308,
     -180,
     0
    ],
    [
-    22707,
+    23408,
     -180,
     0
    ],
    [
-    22807,
+    23508,
     -180,
     0
    ],
    [
-    22907,
+    23608,
     -180,
     0
    ],
    [
-    23007,
+    23708,
     -180,
     0
    ],
    [
-    23107,
+    23808,
     -180,
     0
    ],
    [
-    23207,
+    23908,
     -180,
     0
    ],
    [
-    23307,
+    24008,
     -180,
     0
    ],
    [
-    23407,
+    24108,
     -180,
     0
    ],
    [
-    23507,
+    24208,
     -180,
     0
    ],
    [
-    23607,
+    24308,
     -180,
     0
    ],
    [
-    23707,
+    24408,
     -180,
     0
    ],
    [
-    23807,
+    24513,
     -180,
     0
    ],
    [
-    23907,
+    24608,
     -180,
     0
    ],
    [
-    24007,
+    24708,
     -180,
     0
    ],
    [
-    24107,
+    24808,
     -180,
     0
    ],
    [
-    24207,
+    24908,
     -180,
     0
    ],
    [
-    24307,
+    25008,
     -180,
     0
    ],
    [
-    24407,
+    25108,
     -180,
     0
    ],
    [
-    24507,
+    25208,
     -180,
     0
    ],
    [
-    24607,
+    25308,
     -180,
     0
    ],
    [
-    24707,
+    25408,
     -180,
     0
    ],
    [
-    24807,
+    25508,
     -180,
     0
    ],
    [
-    24907,
+    25608,
     -180,
     0
    ],
    [
-    25007,
+    25708,
     -180,
     0
    ],
    [
-    25107,
+    25808,
     -180,
     0
    ],
    [
-    25207,
+    25908,
     -180,
     0
    ],
    [
-    25307,
-    -180,
-    0
-   ],
-   [
-    25407,
-    -180,
-    0
-   ],
-   [
-    25507,
-    -180,
-    0
-   ],
-   [
-    25607,
-    -180,
-    0
-   ],
-   [
-    25707,
-    -180,
-    0
-   ],
-   [
-    25807,
-    -180,
-    0
-   ],
-   [
-    25907,
-    -180,
-    0
-   ],
-   [
-    26007,
+    26008,
     -180,
     0
    ],
@@ -6600,2782 +6413,2817 @@
     0
    ],
    [
-    26207,
+    26208,
     -180,
     0
    ],
    [
-    26307,
+    26308,
     -180,
     0
    ],
    [
-    26407,
+    26408,
     -180,
     0
    ],
    [
-    26507,
+    26508,
     -180,
     0
    ],
    [
-    26607,
+    26608,
     -180,
     0
    ],
    [
-    26707,
+    26708,
     -180,
     0
    ],
    [
-    26807,
+    26808,
     -180,
     0
    ],
    [
-    26907,
+    26908,
     -180,
     0
    ],
    [
-    27007,
+    27008,
     -180,
     0
    ],
    [
-    27107,
+    27108,
     -180,
     0
    ],
    [
-    27207,
+    27208,
     -180,
     0
    ],
    [
-    27307,
+    27308,
     -180,
     0
    ],
    [
-    27407,
+    27409,
     -180,
     0
    ],
    [
-    27507,
+    27508,
     -180,
     0
    ],
    [
-    27607,
+    27608,
     -180,
     0
    ],
    [
-    27707,
+    27708,
     -180,
     0
    ],
    [
-    27807,
+    27808,
     -180,
     0
    ],
    [
-    27907,
+    27908,
     -180,
     0
    ],
    [
-    28007,
+    28008,
     -180,
     0
    ],
    [
-    28107,
+    28108,
     -180,
     0
    ],
    [
-    28207,
+    28208,
     -180,
     0
    ],
    [
-    28307,
+    28308,
     -180,
     0
    ],
    [
-    28407,
+    28408,
     -180,
     0
    ],
    [
-    28507,
+    28508,
     -180,
     0
    ],
    [
-    28607,
+    28608,
     -180,
     0
    ],
    [
-    28707,
+    28708,
     -180,
     0
    ],
    [
-    28807,
+    28808,
     -180,
     0
    ],
    [
-    28907,
+    28908,
     -180,
     0
    ],
    [
-    29007,
+    29008,
     -180,
     0
    ],
    [
-    29107,
+    29108,
     -180,
     0
    ],
    [
-    29207,
+    29208,
     -180,
     0
    ],
    [
-    29307,
+    29308,
     -180,
     0
    ],
    [
-    29407,
+    29408,
     -180,
     0
    ],
    [
-    29507,
+    29508,
     -180,
     0
    ],
    [
-    29607,
+    29608,
     -180,
     0
    ],
    [
-    29707,
+    29708,
     -180,
     0
    ],
    [
-    29807,
+    29808,
     -180,
     0
    ],
    [
-    29907,
+    29908,
     -180,
     0
    ],
    [
-    30007,
+    30008,
     -180,
     0
    ],
    [
-    30107,
+    30108,
     -180,
     0
    ],
    [
-    30207,
+    30208,
     -180,
     0
    ],
    [
-    30307,
+    30308,
     -180,
     0
    ],
    [
-    30407,
+    30408,
     -180,
     0
    ],
    [
-    30507,
+    30508,
     -180,
     0
    ],
    [
-    30607,
+    30608,
     -180,
     0
    ],
    [
-    30707,
+    30708,
     -180,
     0
    ],
    [
-    30807,
+    30808,
     -180,
     0
    ],
    [
-    30907,
+    30908,
     -180,
     0
    ],
    [
-    31007,
+    31008,
     -180,
     0
    ],
    [
-    31107,
+    31108,
     -180,
     0
    ],
    [
-    31207,
+    31208,
     -180,
     0
    ],
    [
-    31307,
+    31308,
     -180,
     0
    ],
    [
-    31407,
+    31408,
     -180,
     0
    ],
    [
-    31507,
+    31508,
     -180,
     0
    ],
    [
-    31607,
+    31608,
     -180,
     0
    ],
    [
-    31707,
+    31708,
     -180,
     0
    ],
    [
-    31807,
+    31808,
     -180,
     0
    ],
    [
-    31907,
+    31908,
     -180,
     0
    ],
    [
-    32007,
+    32008,
     -180,
     0
    ],
    [
-    32107,
+    32108,
     -180,
     0
    ],
    [
-    32207,
+    32208,
     -180,
     0
    ],
    [
-    32307,
+    32308,
     -180,
     0
    ],
    [
-    32407,
+    32408,
     -180,
     0
    ],
    [
-    32507,
+    32508,
     -180,
     0
    ],
    [
-    32607,
+    32608,
     -180,
     0
    ],
    [
-    32709,
+    32708,
     -180,
     0
    ],
    [
-    32807,
+    32808,
     -180,
     0
    ],
    [
-    32907,
+    32908,
     -180,
     0
    ],
    [
-    33007,
+    33008,
     -180,
     0
    ],
    [
-    33107,
+    33108,
     -180,
     0
    ],
    [
-    33207,
+    33208,
     -180,
     0
    ],
    [
-    33307,
+    33308,
     -180,
     0
    ],
    [
-    33407,
+    33408,
     -180,
     0
    ],
    [
-    33507,
+    33508,
     -180,
     0
    ],
    [
-    33607,
+    33608,
     -180,
     0
    ],
    [
-    33707,
+    33708,
     -180,
     0
    ],
    [
-    33807,
+    33808,
     -180,
     0
    ],
    [
-    33907,
+    33908,
     -180,
     0
    ],
    [
-    34007,
+    34008,
     -180,
     0
    ],
    [
-    34107,
+    34108,
     -180,
     0
    ],
    [
-    34207,
+    34208,
     -180,
     0
    ],
    [
-    34307,
+    34308,
     -180,
     0
    ],
    [
-    34407,
+    34408,
     -180,
     0
    ],
    [
-    34507,
+    34508,
     -180,
     0
    ],
    [
-    34607,
+    34608,
     -180,
     0
    ],
    [
-    34707,
+    34708,
     -180,
     0
    ],
    [
-    34807,
+    34808,
     -180,
     0
    ],
    [
-    34907,
+    34908,
     -180,
     0
    ],
    [
-    35007,
+    35008,
     -180,
     0
    ],
    [
-    35107,
+    35108,
     -180,
     0
    ],
    [
-    35207,
+    35208,
     -180,
     0
    ],
    [
-    35307,
+    35308,
     -180,
     0
    ],
    [
-    35407,
+    35408,
     -180,
     0
    ],
    [
-    35507,
+    35508,
     -180,
     0
    ],
    [
-    35607,
+    35608,
     -180,
     0
    ],
    [
-    35707,
+    35708,
     -180,
     0
    ],
    [
-    35807,
+    35808,
     -180,
     0
    ],
    [
-    35907,
+    35908,
     -180,
     0
    ],
    [
-    36007,
+    36008,
     -180,
     0
    ],
    [
-    36107,
+    36108,
     -180,
     0
    ],
    [
-    36207,
+    36208,
     -180,
     0
    ],
    [
-    36307,
+    36308,
     -180,
     0
    ],
    [
-    36407,
+    36408,
     -180,
     0
    ],
    [
-    36507,
+    36508,
     -180,
     0
    ],
    [
-    36607,
+    36608,
     -180,
     0
    ],
    [
-    36707,
+    36715,
     -180,
     0
    ],
    [
-    36807,
+    36808,
     -180,
     0
    ],
    [
-    36907,
+    36908,
     -180,
     0
    ],
    [
-    37007,
+    37008,
     -180,
     0
    ],
    [
-    37107,
+    37108,
     -180,
     0
    ],
    [
-    37207,
+    37208,
     -180,
     0
    ],
    [
-    37307,
+    37308,
     -180,
     0
    ],
    [
-    37407,
+    37408,
     -180,
     0
    ],
    [
-    37507,
+    37508,
     -180,
     0
    ],
    [
-    37607,
+    37608,
     -180,
     0
    ],
    [
-    37707,
+    37708,
     -180,
     0
    ],
    [
-    37807,
+    37808,
     -180,
     0
    ],
    [
-    37907,
+    37908,
     -180,
     0
    ],
    [
-    38007,
+    38008,
     -180,
     0
    ],
    [
-    38107,
+    38108,
     -180,
     0
    ],
    [
-    38207,
+    38208,
     -180,
     0
    ],
    [
-    38307,
+    38308,
     -180,
     0
    ],
    [
-    38407,
+    38408,
     -180,
     0
    ],
    [
-    38507,
+    38508,
     -180,
     0
    ],
    [
-    38607,
+    38608,
     -180,
     0
    ],
    [
-    38707,
+    38708,
     -180,
     0
    ],
    [
-    38807,
+    38808,
     -180,
     0
    ],
    [
-    38907,
+    38908,
     -180,
     0
    ],
    [
-    39007,
+    39008,
     -180,
     0
    ],
    [
-    39107,
+    39108,
     -180,
     0
    ],
    [
-    39207,
+    39208,
     -180,
     0
    ],
    [
-    39307,
+    39308,
     -180,
     0
    ],
    [
-    39407,
+    39408,
     -180,
     0
    ],
    [
-    39507,
+    39508,
     -180,
     0
    ],
    [
-    39607,
+    39608,
     -180,
     0
    ],
    [
-    39707,
+    39708,
     -180,
     0
    ],
    [
-    39807,
+    39808,
     -180,
     0
    ],
    [
-    39907,
+    39908,
     -180,
     0
    ],
    [
-    40007,
+    40008,
     -180,
     0
    ],
    [
-    40107,
+    40108,
     -180,
     0
    ],
    [
-    40207,
+    40208,
     -180,
     0
    ],
    [
-    40307,
+    40308,
     -180,
     0
    ],
    [
-    40407,
+    40408,
     -180,
     0
    ],
    [
-    40507,
+    40508,
     -180,
     0
    ],
    [
-    40607,
-    -25.7,
-    0.165
+    40608,
+    -180,
+    0
+   ],
+   [
+    40708,
+    -180,
+    0
+   ],
+   [
+    40808,
+    -180,
+    0
+   ],
+   [
+    40908,
+    -180,
+    0
+   ],
+   [
+    41008,
+    -180,
+    0
+   ],
+   [
+    41108,
+    -180,
+    0
+   ],
+   [
+    41208,
+    -180,
+    0
+   ],
+   [
+    41308,
+    -180,
+    0
+   ],
+   [
+    41408,
+    -180,
+    0
+   ],
+   [
+    41508,
+    -180,
+    0
+   ],
+   [
+    41608,
+    -180,
+    0
+   ],
+   [
+    41708,
+    -180,
+    0
+   ],
+   [
+    41808,
+    -180,
+    0
+   ],
+   [
+    41908,
+    -180,
+    0
+   ],
+   [
+    42008,
+    -180,
+    0
+   ],
+   [
+    42108,
+    -180,
+    0
+   ],
+   [
+    42208,
+    -180,
+    0
+   ],
+   [
+    42308,
+    -180,
+    0
+   ],
+   [
+    42408,
+    -180,
+    0
+   ],
+   [
+    42508,
+    -180,
+    0
+   ],
+   [
+    42608,
+    -180,
+    0
+   ],
+   [
+    42708,
+    -180,
+    0
+   ],
+   [
+    42808,
+    -180,
+    0
+   ],
+   [
+    42908,
+    -180,
+    0
+   ],
+   [
+    43009,
+    -180,
+    0
+   ],
+   [
+    43108,
+    -180,
+    0
+   ],
+   [
+    43208,
+    -25.5,
+    0.166
    ],
    [
-    40707,
-    -26.7,
+    43308,
+    -25.6,
     0.167
    ],
    [
-    40807,
-    -25.7,
-    0.162
-   ],
-   [
-    40907,
-    -40.6,
-    0.029
-   ],
-   [
-    41007,
-    -84.7,
-    0
-   ],
-   [
-    41107,
-    -180,
-    0
-   ],
-   [
-    41207,
-    -180,
-    0
-   ],
-   [
-    41307,
-    -180,
-    0
-   ],
-   [
-    41407,
-    -180,
-    0
-   ],
-   [
-    41507,
-    -180,
-    0
-   ],
-   [
-    41607,
-    -180,
-    0
-   ],
-   [
-    41707,
-    -25.9,
-    0.165
-   ],
-   [
-    41807,
-    -25.6,
-    0.16
-   ],
-   [
-    41907,
-    -25.9,
-    0.162
-   ],
-   [
-    42007,
-    -36.7,
-    0.047
-   ],
-   [
-    42107,
-    -81.7,
-    0
-   ],
-   [
-    42207,
-    -180,
-    0
-   ],
-   [
-    42307,
-    -180,
-    0
-   ],
-   [
-    42407,
-    -180,
-    0
-   ],
-   [
-    42507,
-    -180,
-    0
-   ],
-   [
-    42607,
-    -180,
-    0
-   ],
-   [
-    42707,
-    -180,
-    0
-   ],
-   [
-    42807,
-    -180,
-    0
-   ],
-   [
-    42907,
-    -180,
-    0
-   ],
-   [
-    43007,
-    -180,
-    0
-   ],
-   [
-    43107,
-    -25.6,
-    0.165
-   ],
-   [
-    43207,
-    -25.8,
-    0.168
-   ],
-   [
-    43307,
-    -25.6,
-    0.162
-   ],
-   [
-    43407,
-    -47.1,
-    0.014
-   ],
-   [
-    43507,
-    -87.7,
-    0
-   ],
-   [
-    43607,
-    -25.7,
-    0.159
-   ],
-   [
-    43707,
-    -26.9,
-    0.16
-   ],
-   [
-    43807,
-    -33.2,
-    0.071
-   ],
-   [
-    43907,
-    -25.5,
-    0.172
-   ],
-   [
-    44007,
-    -69.4,
-    0.001
-   ],
-   [
-    44107,
-    -180,
-    0
-   ],
-   [
-    44207,
-    -180,
-    0
-   ],
-   [
-    44307,
-    -180,
-    0
-   ],
-   [
-    44407,
-    -180,
-    0
-   ],
-   [
-    44507,
-    -180,
-    0
-   ],
-   [
-    44607,
-    -180,
-    0
-   ],
-   [
-    44707,
-    -180,
-    0
-   ],
-   [
-    44807,
-    -180,
-    0
-   ],
-   [
-    44907,
-    -180,
-    0
-   ],
-   [
-    45007,
-    -180,
-    0
-   ],
-   [
-    45107,
-    -180,
-    0
-   ],
-   [
-    45207,
-    -180,
-    0
-   ],
-   [
-    45307,
-    -180,
-    0
-   ],
-   [
-    45407,
-    -180,
-    0
-   ],
-   [
-    45507,
-    -180,
-    0
-   ],
-   [
-    45607,
-    -26.9,
-    0.159
-   ],
-   [
-    45707,
-    -32.4,
-    0.077
-   ],
-   [
-    45807,
-    -25.5,
-    0.168
-   ],
-   [
-    45907,
-    -25.6,
-    0.172
-   ],
-   [
-    46007,
-    -60.2,
-    0.003
-   ],
-   [
-    46107,
-    -180,
-    0
-   ],
-   [
-    46207,
-    -180,
-    0
-   ],
-   [
-    46307,
-    -180,
-    0
-   ],
-   [
-    46407,
-    -180,
-    0
-   ],
-   [
-    46507,
-    -180,
-    0
-   ],
-   [
-    46607,
-    -180,
-    0
-   ],
-   [
-    46707,
-    -180,
-    0
-   ],
-   [
-    46807,
-    -180,
-    0
-   ],
-   [
-    46907,
-    -180,
-    0
-   ],
-   [
-    47007,
-    -180,
-    0
-   ],
-   [
-    47107,
-    -180,
-    0
-   ],
-   [
-    47207,
-    -180,
-    0
-   ],
-   [
-    47307,
-    -180,
-    0
-   ],
-   [
-    47407,
-    -180,
-    0
-   ],
-   [
-    47507,
-    -180,
-    0
-   ],
-   [
-    47607,
-    -180,
-    0
-   ],
-   [
-    47707,
-    -180,
-    0
-   ],
-   [
-    47807,
-    -180,
-    0
-   ],
-   [
-    47907,
-    -180,
-    0
-   ],
-   [
-    48007,
-    -180,
-    0
-   ],
-   [
-    48107,
-    -180,
-    0
-   ],
-   [
-    48207,
-    -180,
-    0
-   ],
-   [
-    48307,
-    -180,
-    0
-   ],
-   [
-    48407,
-    -180,
-    0
-   ],
-   [
-    48507,
-    -180,
-    0
-   ],
-   [
-    48607,
-    -180,
-    0
-   ],
-   [
-    48707,
-    -180,
-    0
-   ],
-   [
-    48807,
-    -180,
-    0
-   ],
-   [
-    48907,
-    -180,
-    0
-   ],
-   [
-    49007,
-    -180,
-    0
-   ],
-   [
-    49107,
-    -180,
-    0
-   ],
-   [
-    49207,
-    -180,
-    0
-   ],
-   [
-    49307,
-    -180,
-    0
-   ],
-   [
-    49407,
-    -180,
-    0
-   ],
-   [
-    49507,
-    -180,
-    0
-   ],
-   [
-    49607,
-    -180,
-    0
-   ],
-   [
-    49707,
-    -180,
-    0
-   ],
-   [
-    49807,
-    -180,
-    0
-   ],
-   [
-    49907,
-    -180,
-    0
-   ],
-   [
-    50007,
-    -180,
-    0
-   ],
-   [
-    50107,
-    -180,
-    0
-   ],
-   [
-    50207,
-    -180,
-    0
-   ],
-   [
-    50307,
-    -180,
-    0
-   ],
-   [
-    50407,
-    -180,
-    0
-   ],
-   [
-    50507,
-    -180,
-    0
-   ],
-   [
-    50607,
-    -180,
-    0
-   ],
-   [
-    50707,
-    -180,
-    0
-   ],
-   [
-    50807,
-    -180,
-    0
-   ],
-   [
-    50907,
-    -180,
-    0
-   ],
-   [
-    51007,
-    -180,
-    0
-   ],
-   [
-    51107,
-    -180,
-    0
-   ],
-   [
-    51207,
-    -180,
-    0
-   ],
-   [
-    51307,
-    -180,
-    0
-   ],
-   [
-    51407,
-    -180,
-    0
-   ],
-   [
-    51507,
-    -180,
-    0
-   ],
-   [
-    51607,
-    -180,
-    0
-   ],
-   [
-    51707,
-    -180,
-    0
-   ],
-   [
-    51807,
-    -180,
-    0
-   ],
-   [
-    51907,
-    -180,
-    0
-   ],
-   [
-    52007,
-    -180,
-    0
-   ],
-   [
-    52107,
-    -180,
-    0
-   ],
-   [
-    52207,
-    -180,
-    0
-   ],
-   [
-    52307,
-    -180,
-    0
-   ],
-   [
-    52407,
-    -180,
-    0
-   ],
-   [
-    52507,
-    -180,
-    0
-   ],
-   [
-    52607,
-    -180,
-    0
-   ],
-   [
-    52707,
-    -180,
-    0
-   ],
-   [
-    52807,
-    -180,
-    0
-   ],
-   [
-    52907,
-    -180,
-    0
-   ],
-   [
-    53018,
-    -180,
-    0
-   ],
-   [
-    53107,
-    -180,
-    0
-   ],
-   [
-    53207,
-    -180,
-    0
-   ],
-   [
-    53307,
-    -180,
-    0
-   ],
-   [
-    53407,
-    -180,
-    0
-   ],
-   [
-    53507,
-    -180,
-    0
-   ],
-   [
-    53607,
-    -180,
-    0
-   ],
-   [
-    53707,
-    -180,
-    0
-   ],
-   [
-    53807,
-    -180,
-    0
-   ],
-   [
-    53907,
-    -180,
-    0
-   ],
-   [
-    54007,
-    -180,
-    0
-   ],
-   [
-    54107,
-    -180,
-    0
-   ],
-   [
-    54207,
-    -180,
-    0
-   ],
-   [
-    54307,
-    -180,
-    0
-   ],
-   [
-    54407,
-    -180,
-    0
-   ],
-   [
-    54507,
-    -180,
-    0
-   ],
-   [
-    54607,
-    -180,
-    0
-   ],
-   [
-    54707,
-    -180,
-    0
-   ],
-   [
-    54807,
-    -180,
-    0
-   ],
-   [
-    54907,
-    -180,
-    0
-   ],
-   [
-    55007,
-    -180,
-    0
-   ],
-   [
-    55107,
-    -180,
-    0
-   ],
-   [
-    55207,
-    -180,
-    0
-   ],
-   [
-    55307,
-    -180,
-    0
-   ],
-   [
-    55407,
-    -180,
-    0
-   ],
-   [
-    55507,
-    -180,
-    0
-   ],
-   [
-    55607,
-    -180,
-    0
-   ],
-   [
-    55707,
-    -180,
-    0
-   ],
-   [
-    55807,
-    -180,
-    0
-   ],
-   [
-    55907,
-    -180,
-    0
-   ],
-   [
-    56007,
-    -180,
-    0
-   ],
-   [
-    56107,
-    -180,
-    0
-   ],
-   [
-    56207,
-    -180,
-    0
-   ],
-   [
-    56307,
-    -180,
-    0
-   ],
-   [
-    56407,
-    -180,
-    0
-   ],
-   [
-    56507,
-    -180,
-    0
-   ],
-   [
-    56607,
-    -180,
-    0
-   ],
-   [
-    56707,
-    -180,
-    0
-   ],
-   [
-    56807,
-    -180,
-    0
-   ],
-   [
-    56907,
-    -180,
-    0
-   ],
-   [
-    57007,
-    -180,
-    0
-   ],
-   [
-    57107,
-    -180,
-    0
-   ],
-   [
-    57207,
-    -180,
-    0
-   ],
-   [
-    57307,
-    -180,
-    0
-   ],
-   [
-    57407,
-    -180,
-    0
-   ],
-   [
-    57507,
-    -180,
-    0
-   ],
-   [
-    57607,
-    -180,
-    0
-   ],
-   [
-    57707,
-    -180,
-    0
-   ],
-   [
-    57807,
-    -180,
-    0
-   ],
-   [
-    57907,
-    -180,
-    0
-   ],
-   [
-    58007,
-    -180,
-    0
-   ],
-   [
-    58107,
-    -180,
-    0
-   ],
-   [
-    58207,
-    -180,
-    0
-   ],
-   [
-    58307,
-    -180,
-    0
-   ],
-   [
-    58407,
-    -180,
-    0
-   ],
-   [
-    58507,
-    -180,
-    0
-   ],
-   [
-    58607,
-    -180,
-    0
-   ],
-   [
-    58707,
-    -180,
-    0
-   ],
-   [
-    58807,
-    -180,
-    0
-   ],
-   [
-    58907,
-    -180,
-    0
-   ],
-   [
-    59007,
-    -180,
-    0
-   ],
-   [
-    59107,
-    -180,
-    0
-   ],
-   [
-    59207,
-    -180,
-    0
-   ],
-   [
-    59307,
-    -180,
-    0
-   ],
-   [
-    59407,
-    -180,
-    0
-   ],
-   [
-    59507,
-    -180,
-    0
-   ],
-   [
-    59607,
-    -180,
-    0
-   ],
-   [
-    59707,
-    -180,
-    0
-   ],
-   [
-    59807,
-    -180,
-    0
-   ],
-   [
-    59907,
-    -180,
-    0
-   ],
-   [
-    60007,
-    -180,
-    0
-   ],
-   [
-    60107,
-    -180,
-    0
-   ],
-   [
-    60207,
-    -180,
-    0
-   ],
-   [
-    60307,
-    -180,
-    0
-   ],
-   [
-    60407,
-    -180,
-    0
-   ],
-   [
-    60507,
-    -180,
-    0
-   ],
-   [
-    60607,
-    -180,
-    0
-   ],
-   [
-    60707,
-    -180,
-    0
-   ],
-   [
-    60807,
-    -180,
-    0
-   ],
-   [
-    60907,
-    -180,
-    0
-   ],
-   [
-    61007,
-    -180,
-    0
-   ],
-   [
-    61107,
-    -180,
-    0
-   ],
-   [
-    61207,
-    -180,
-    0
-   ],
-   [
-    61307,
-    -180,
-    0
-   ],
-   [
-    61407,
-    -180,
-    0
-   ],
-   [
-    61507,
-    -180,
-    0
-   ],
-   [
-    61607,
-    -180,
-    0
-   ],
-   [
-    61707,
-    -180,
-    0
-   ],
-   [
-    61807,
-    -180,
-    0
-   ],
-   [
-    61907,
-    -180,
-    0
-   ],
-   [
-    62007,
-    -180,
-    0
-   ],
-   [
-    62107,
-    -180,
-    0
-   ],
-   [
-    62207,
-    -180,
-    0
-   ],
-   [
-    62307,
-    -180,
-    0
-   ],
-   [
-    62407,
-    -180,
-    0
-   ],
-   [
-    62507,
-    -180,
-    0
-   ],
-   [
-    62607,
-    -180,
-    0
-   ],
-   [
-    62707,
-    -180,
-    0
-   ],
-   [
-    62807,
-    -180,
-    0
-   ],
-   [
-    62907,
-    -180,
-    0
-   ],
-   [
-    63007,
-    -180,
-    0
-   ],
-   [
-    63107,
-    -180,
-    0
-   ],
-   [
-    63217,
-    -180,
-    0
-   ],
-   [
-    63307,
-    -180,
-    0
-   ],
-   [
-    63407,
-    -180,
-    0
-   ],
-   [
-    63507,
-    -180,
-    0
-   ],
-   [
-    63607,
-    -180,
-    0
-   ],
-   [
-    63707,
-    -180,
-    0
-   ],
-   [
-    63807,
-    -180,
-    0
-   ],
-   [
-    63907,
-    -180,
-    0
-   ],
-   [
-    64007,
-    -180,
-    0
-   ],
-   [
-    64107,
-    -180,
-    0
-   ],
-   [
-    64207,
-    -180,
-    0
-   ],
-   [
-    64307,
-    -180,
-    0
-   ],
-   [
-    64407,
-    -180,
-    0
-   ],
-   [
-    64507,
-    -180,
-    0
-   ],
-   [
-    64607,
-    -180,
-    0
-   ],
-   [
-    64707,
-    -180,
-    0
-   ],
-   [
-    64807,
-    -180,
-    0
-   ],
-   [
-    64907,
-    -180,
-    0
-   ],
-   [
-    65007,
-    -180,
-    0
-   ],
-   [
-    65107,
-    -180,
-    0
-   ],
-   [
-    65207,
-    -180,
-    0
-   ],
-   [
-    65307,
-    -180,
-    0
-   ],
-   [
-    65407,
-    -180,
-    0
-   ],
-   [
-    65507,
-    -180,
-    0
-   ],
-   [
-    65607,
-    -180,
-    0
-   ],
-   [
-    65707,
-    -180,
-    0
-   ],
-   [
-    65807,
-    -180,
-    0
-   ],
-   [
-    65907,
-    -180,
-    0
-   ],
-   [
-    66007,
-    -180,
-    0
-   ],
-   [
-    66107,
-    -180,
-    0
-   ],
-   [
-    66207,
-    -180,
-    0
-   ],
-   [
-    66307,
-    -180,
-    0
-   ],
-   [
-    66407,
-    -180,
-    0
-   ],
-   [
-    66507,
-    -180,
-    0
-   ],
-   [
-    66607,
-    -180,
-    0
-   ],
-   [
-    66707,
-    -180,
-    0
-   ],
-   [
-    66807,
-    -180,
-    0
-   ],
-   [
-    66907,
-    -180,
-    0
-   ],
-   [
-    67007,
-    -180,
-    0
-   ],
-   [
-    67107,
-    -180,
-    0
-   ],
-   [
-    67207,
-    -180,
-    0
-   ],
-   [
-    67307,
-    -180,
-    0
-   ],
-   [
-    67407,
-    -180,
-    0
-   ],
-   [
-    67507,
-    -180,
-    0
-   ],
-   [
-    67607,
-    -180,
-    0
-   ],
-   [
-    67707,
-    -180,
-    0
-   ],
-   [
-    67807,
-    -180,
-    0
-   ],
-   [
-    67917,
-    -180,
-    0
-   ],
-   [
-    68007,
-    -180,
-    0
-   ],
-   [
-    68107,
-    -180,
-    0
-   ],
-   [
-    68207,
-    -180,
-    0
-   ],
-   [
-    68307,
-    -180,
-    0
-   ],
-   [
-    68407,
-    -180,
-    0
-   ],
-   [
-    68507,
-    -180,
-    0
-   ],
-   [
-    68607,
-    -180,
-    0
-   ],
-   [
-    68707,
-    -180,
-    0
-   ],
-   [
-    68807,
-    -180,
-    0
-   ],
-   [
-    68907,
-    -180,
-    0
-   ],
-   [
-    69017,
-    -180,
-    0
-   ],
-   [
-    69107,
-    -180,
-    0
-   ],
-   [
-    69207,
-    -180,
-    0
-   ],
-   [
-    69307,
-    -180,
-    0
-   ],
-   [
-    69407,
-    -180,
-    0
-   ],
-   [
-    69507,
-    -180,
-    0
-   ],
-   [
-    69607,
-    -25.6,
-    0.159
-   ],
-   [
-    69707,
-    -25.9,
-    0.16
-   ],
-   [
-    69807,
-    -31.2,
-    0.162
-   ],
-   [
-    69907,
-    -28.8,
-    0.12
-   ],
-   [
-    70007,
-    -73.3,
-    0.001
-   ],
-   [
-    70107,
-    -180,
-    0
-   ],
-   [
-    70207,
-    -25.5,
-    0.165
-   ],
-   [
-    70307,
-    -25.6,
-    0.168
-   ],
-   [
-    70407,
+    43408,
     -26.8,
     0.172
    ],
    [
-    70507,
+    43508,
     -51.1,
     0.009
    ],
    [
-    70607,
+    43608,
     -91,
     0
    ],
    [
-    70707,
+    43708,
+    -180,
+    0
+   ],
+   [
+    43808,
+    -180,
+    0
+   ],
+   [
+    43908,
+    -180,
+    0
+   ],
+   [
+    44008,
+    -180,
+    0
+   ],
+   [
+    44108,
+    -180,
+    0
+   ],
+   [
+    44208,
+    -180,
+    0
+   ],
+   [
+    44308,
+    -25.6,
+    0.165
+   ],
+   [
+    44408,
+    -26.7,
+    0.168
+   ],
+   [
+    44508,
+    -25.7,
+    0.162
+   ],
+   [
+    44608,
+    -41.9,
+    0.026
+   ],
+   [
+    44708,
+    -84.7,
+    0
+   ],
+   [
+    44808,
+    -180,
+    0
+   ],
+   [
+    44908,
+    -180,
+    0
+   ],
+   [
+    45008,
+    -180,
+    0
+   ],
+   [
+    45108,
+    -180,
+    0
+   ],
+   [
+    45208,
+    -180,
+    0
+   ],
+   [
+    45308,
+    -180,
+    0
+   ],
+   [
+    45408,
+    -180,
+    0
+   ],
+   [
+    45508,
+    -180,
+    0
+   ],
+   [
+    45608,
+    -180,
+    0
+   ],
+   [
+    45708,
+    -25.6,
+    0.165
+   ],
+   [
+    45808,
+    -26,
+    0.168
+   ],
+   [
+    45908,
+    -25.6,
+    0.162
+   ],
+   [
+    46008,
+    -45.8,
+    0.016
+   ],
+   [
+    46108,
+    -87.7,
+    0
+   ],
+   [
+    46208,
+    -26,
+    0.159
+   ],
+   [
+    46308,
+    -30.3,
+    0.16
+   ],
+   [
+    46408,
+    -27.9,
+    0.132
+   ],
+   [
+    46508,
+    -25.6,
+    0.172
+   ],
+   [
+    46608,
+    -64.2,
+    0.002
+   ],
+   [
+    46708,
+    -180,
+    0
+   ],
+   [
+    46808,
+    -180,
+    0
+   ],
+   [
+    46908,
+    -180,
+    0
+   ],
+   [
+    47008,
+    -180,
+    0
+   ],
+   [
+    47108,
+    -180,
+    0
+   ],
+   [
+    47208,
+    -180,
+    0
+   ],
+   [
+    47308,
+    -180,
+    0
+   ],
+   [
+    47408,
+    -180,
+    0
+   ],
+   [
+    47508,
+    -180,
+    0
+   ],
+   [
+    47608,
+    -180,
+    0
+   ],
+   [
+    47708,
+    -180,
+    0
+   ],
+   [
+    47808,
+    -180,
+    0
+   ],
+   [
+    47908,
+    -180,
+    0
+   ],
+   [
+    48008,
+    -180,
+    0
+   ],
+   [
+    48108,
+    -180,
+    0
+   ],
+   [
+    48212,
+    -34.7,
+    0.159
+   ],
+   [
+    48308,
+    -28.4,
+    0.115
+   ],
+   [
+    48408,
+    -25.6,
+    0.168
+   ],
+   [
+    48508,
+    -25.9,
+    0.172
+   ],
+   [
+    48608,
+    -55,
+    0.006
+   ],
+   [
+    48708,
+    -180,
+    0
+   ],
+   [
+    48808,
+    -180,
+    0
+   ],
+   [
+    48908,
+    -180,
+    0
+   ],
+   [
+    49008,
+    -180,
+    0
+   ],
+   [
+    49108,
+    -180,
+    0
+   ],
+   [
+    49208,
+    -180,
+    0
+   ],
+   [
+    49308,
+    -180,
+    0
+   ],
+   [
+    49408,
+    -180,
+    0
+   ],
+   [
+    49508,
+    -180,
+    0
+   ],
+   [
+    49608,
+    -180,
+    0
+   ],
+   [
+    49708,
+    -180,
+    0
+   ],
+   [
+    49808,
+    -180,
+    0
+   ],
+   [
+    49908,
+    -180,
+    0
+   ],
+   [
+    50008,
+    -180,
+    0
+   ],
+   [
+    50108,
+    -180,
+    0
+   ],
+   [
+    50208,
+    -180,
+    0
+   ],
+   [
+    50308,
+    -180,
+    0
+   ],
+   [
+    50408,
+    -180,
+    0
+   ],
+   [
+    50508,
+    -180,
+    0
+   ],
+   [
+    50608,
+    -180,
+    0
+   ],
+   [
+    50708,
+    -180,
+    0
+   ],
+   [
+    50808,
+    -180,
+    0
+   ],
+   [
+    50908,
+    -180,
+    0
+   ],
+   [
+    51008,
+    -180,
+    0
+   ],
+   [
+    51108,
+    -180,
+    0
+   ],
+   [
+    51208,
+    -180,
+    0
+   ],
+   [
+    51308,
+    -180,
+    0
+   ],
+   [
+    51408,
+    -180,
+    0
+   ],
+   [
+    51508,
+    -180,
+    0
+   ],
+   [
+    51608,
+    -180,
+    0
+   ],
+   [
+    51708,
+    -180,
+    0
+   ],
+   [
+    51808,
+    -180,
+    0
+   ],
+   [
+    51908,
+    -180,
+    0
+   ],
+   [
+    52008,
+    -180,
+    0
+   ],
+   [
+    52108,
+    -180,
+    0
+   ],
+   [
+    52208,
+    -180,
+    0
+   ],
+   [
+    52308,
+    -180,
+    0
+   ],
+   [
+    52408,
+    -180,
+    0
+   ],
+   [
+    52508,
+    -180,
+    0
+   ],
+   [
+    52608,
+    -180,
+    0
+   ],
+   [
+    52708,
+    -180,
+    0
+   ],
+   [
+    52812,
+    -180,
+    0
+   ],
+   [
+    52908,
+    -180,
+    0
+   ],
+   [
+    53008,
+    -180,
+    0
+   ],
+   [
+    53108,
+    -180,
+    0
+   ],
+   [
+    53208,
+    -180,
+    0
+   ],
+   [
+    53308,
+    -180,
+    0
+   ],
+   [
+    53408,
+    -180,
+    0
+   ],
+   [
+    53508,
+    -180,
+    0
+   ],
+   [
+    53608,
+    -180,
+    0
+   ],
+   [
+    53708,
+    -180,
+    0
+   ],
+   [
+    53808,
+    -180,
+    0
+   ],
+   [
+    53908,
+    -180,
+    0
+   ],
+   [
+    54008,
+    -180,
+    0
+   ],
+   [
+    54108,
+    -180,
+    0
+   ],
+   [
+    54208,
+    -180,
+    0
+   ],
+   [
+    54308,
+    -180,
+    0
+   ],
+   [
+    54408,
+    -180,
+    0
+   ],
+   [
+    54508,
+    -180,
+    0
+   ],
+   [
+    54608,
+    -180,
+    0
+   ],
+   [
+    54708,
+    -180,
+    0
+   ],
+   [
+    54808,
+    -180,
+    0
+   ],
+   [
+    54908,
+    -180,
+    0
+   ],
+   [
+    55008,
+    -180,
+    0
+   ],
+   [
+    55108,
+    -180,
+    0
+   ],
+   [
+    55208,
+    -180,
+    0
+   ],
+   [
+    55308,
+    -180,
+    0
+   ],
+   [
+    55408,
+    -180,
+    0
+   ],
+   [
+    55508,
+    -180,
+    0
+   ],
+   [
+    55608,
+    -180,
+    0
+   ],
+   [
+    55708,
+    -180,
+    0
+   ],
+   [
+    55808,
+    -180,
+    0
+   ],
+   [
+    55908,
+    -180,
+    0
+   ],
+   [
+    56008,
+    -180,
+    0
+   ],
+   [
+    56108,
+    -180,
+    0
+   ],
+   [
+    56208,
+    -180,
+    0
+   ],
+   [
+    56308,
+    -180,
+    0
+   ],
+   [
+    56408,
+    -180,
+    0
+   ],
+   [
+    56508,
+    -180,
+    0
+   ],
+   [
+    56608,
+    -180,
+    0
+   ],
+   [
+    56708,
+    -180,
+    0
+   ],
+   [
+    56808,
+    -180,
+    0
+   ],
+   [
+    56908,
+    -180,
+    0
+   ],
+   [
+    57008,
+    -180,
+    0
+   ],
+   [
+    57108,
+    -180,
+    0
+   ],
+   [
+    57208,
+    -180,
+    0
+   ],
+   [
+    57308,
+    -180,
+    0
+   ],
+   [
+    57408,
+    -180,
+    0
+   ],
+   [
+    57508,
+    -180,
+    0
+   ],
+   [
+    57608,
+    -180,
+    0
+   ],
+   [
+    57708,
+    -180,
+    0
+   ],
+   [
+    57808,
+    -180,
+    0
+   ],
+   [
+    57908,
+    -180,
+    0
+   ],
+   [
+    58008,
+    -180,
+    0
+   ],
+   [
+    58108,
+    -180,
+    0
+   ],
+   [
+    58208,
+    -180,
+    0
+   ],
+   [
+    58308,
+    -180,
+    0
+   ],
+   [
+    58408,
+    -180,
+    0
+   ],
+   [
+    58508,
+    -180,
+    0
+   ],
+   [
+    58608,
+    -180,
+    0
+   ],
+   [
+    58708,
+    -180,
+    0
+   ],
+   [
+    58808,
+    -180,
+    0
+   ],
+   [
+    58908,
+    -180,
+    0
+   ],
+   [
+    59008,
+    -180,
+    0
+   ],
+   [
+    59108,
+    -180,
+    0
+   ],
+   [
+    59208,
+    -180,
+    0
+   ],
+   [
+    59308,
+    -180,
+    0
+   ],
+   [
+    59408,
+    -180,
+    0
+   ],
+   [
+    59508,
+    -180,
+    0
+   ],
+   [
+    59608,
+    -180,
+    0
+   ],
+   [
+    59708,
+    -180,
+    0
+   ],
+   [
+    59808,
+    -180,
+    0
+   ],
+   [
+    59908,
+    -180,
+    0
+   ],
+   [
+    60008,
+    -180,
+    0
+   ],
+   [
+    60108,
+    -180,
+    0
+   ],
+   [
+    60208,
+    -180,
+    0
+   ],
+   [
+    60308,
+    -180,
+    0
+   ],
+   [
+    60408,
+    -180,
+    0
+   ],
+   [
+    60508,
+    -180,
+    0
+   ],
+   [
+    60608,
+    -180,
+    0
+   ],
+   [
+    60708,
+    -180,
+    0
+   ],
+   [
+    60808,
+    -180,
+    0
+   ],
+   [
+    60908,
+    -180,
+    0
+   ],
+   [
+    61008,
+    -180,
+    0
+   ],
+   [
+    61108,
+    -180,
+    0
+   ],
+   [
+    61208,
+    -180,
+    0
+   ],
+   [
+    61308,
+    -180,
+    0
+   ],
+   [
+    61408,
+    -180,
+    0
+   ],
+   [
+    61508,
+    -180,
+    0
+   ],
+   [
+    61608,
+    -180,
+    0
+   ],
+   [
+    61712,
+    -180,
+    0
+   ],
+   [
+    61808,
+    -180,
+    0
+   ],
+   [
+    61908,
+    -180,
+    0
+   ],
+   [
+    62008,
+    -180,
+    0
+   ],
+   [
+    62108,
+    -180,
+    0
+   ],
+   [
+    62208,
+    -180,
+    0
+   ],
+   [
+    62308,
+    -180,
+    0
+   ],
+   [
+    62408,
+    -180,
+    0
+   ],
+   [
+    62508,
+    -180,
+    0
+   ],
+   [
+    62608,
+    -180,
+    0
+   ],
+   [
+    62708,
+    -180,
+    0
+   ],
+   [
+    62808,
+    -180,
+    0
+   ],
+   [
+    62908,
+    -180,
+    0
+   ],
+   [
+    63008,
+    -180,
+    0
+   ],
+   [
+    63108,
+    -180,
+    0
+   ],
+   [
+    63208,
+    -180,
+    0
+   ],
+   [
+    63308,
+    -180,
+    0
+   ],
+   [
+    63408,
+    -180,
+    0
+   ],
+   [
+    63508,
+    -180,
+    0
+   ],
+   [
+    63608,
+    -180,
+    0
+   ],
+   [
+    63708,
+    -180,
+    0
+   ],
+   [
+    63808,
+    -180,
+    0
+   ],
+   [
+    63908,
+    -180,
+    0
+   ],
+   [
+    64008,
+    -180,
+    0
+   ],
+   [
+    64108,
+    -180,
+    0
+   ],
+   [
+    64208,
+    -180,
+    0
+   ],
+   [
+    64308,
+    -180,
+    0
+   ],
+   [
+    64408,
+    -180,
+    0
+   ],
+   [
+    64508,
+    -180,
+    0
+   ],
+   [
+    64608,
+    -180,
+    0
+   ],
+   [
+    64708,
+    -180,
+    0
+   ],
+   [
+    64808,
+    -180,
+    0
+   ],
+   [
+    64908,
+    -180,
+    0
+   ],
+   [
+    65008,
+    -180,
+    0
+   ],
+   [
+    65108,
+    -180,
+    0
+   ],
+   [
+    65208,
+    -180,
+    0
+   ],
+   [
+    65308,
+    -180,
+    0
+   ],
+   [
+    65408,
+    -180,
+    0
+   ],
+   [
+    65508,
+    -180,
+    0
+   ],
+   [
+    65608,
+    -180,
+    0
+   ],
+   [
+    65708,
+    -180,
+    0
+   ],
+   [
+    65808,
+    -180,
+    0
+   ],
+   [
+    65908,
+    -180,
+    0
+   ],
+   [
+    66008,
+    -180,
+    0
+   ],
+   [
+    66108,
+    -180,
+    0
+   ],
+   [
+    66208,
+    -180,
+    0
+   ],
+   [
+    66308,
+    -180,
+    0
+   ],
+   [
+    66408,
+    -180,
+    0
+   ],
+   [
+    66508,
+    -180,
+    0
+   ],
+   [
+    66608,
+    -180,
+    0
+   ],
+   [
+    66708,
+    -180,
+    0
+   ],
+   [
+    66808,
+    -180,
+    0
+   ],
+   [
+    66908,
+    -180,
+    0
+   ],
+   [
+    67008,
+    -180,
+    0
+   ],
+   [
+    67108,
+    -180,
+    0
+   ],
+   [
+    67208,
+    -180,
+    0
+   ],
+   [
+    67308,
+    -180,
+    0
+   ],
+   [
+    67408,
+    -180,
+    0
+   ],
+   [
+    67508,
+    -180,
+    0
+   ],
+   [
+    67608,
+    -180,
+    0
+   ],
+   [
+    67708,
+    -180,
+    0
+   ],
+   [
+    67808,
+    -180,
+    0
+   ],
+   [
+    67908,
+    -180,
+    0
+   ],
+   [
+    68008,
+    -180,
+    0
+   ],
+   [
+    68108,
+    -180,
+    0
+   ],
+   [
+    68208,
+    -180,
+    0
+   ],
+   [
+    68308,
+    -180,
+    0
+   ],
+   [
+    68408,
+    -180,
+    0
+   ],
+   [
+    68508,
+    -180,
+    0
+   ],
+   [
+    68608,
+    -180,
+    0
+   ],
+   [
+    68708,
+    -180,
+    0
+   ],
+   [
+    68808,
+    -180,
+    0
+   ],
+   [
+    68908,
+    -180,
+    0
+   ],
+   [
+    69008,
+    -180,
+    0
+   ],
+   [
+    69111,
+    -180,
+    0
+   ],
+   [
+    69208,
+    -180,
+    0
+   ],
+   [
+    69308,
+    -180,
+    0
+   ],
+   [
+    69408,
+    -180,
+    0
+   ],
+   [
+    69508,
+    -180,
+    0
+   ],
+   [
+    69608,
+    -180,
+    0
+   ],
+   [
+    69708,
+    -180,
+    0
+   ],
+   [
+    69808,
+    -180,
+    0
+   ],
+   [
+    69908,
+    -180,
+    0
+   ],
+   [
+    70008,
+    -180,
+    0
+   ],
+   [
+    70108,
+    -180,
+    0
+   ],
+   [
+    70208,
+    -180,
+    0
+   ],
+   [
+    70308,
+    -180,
+    0
+   ],
+   [
+    70408,
+    -180,
+    0
+   ],
+   [
+    70508,
+    -180,
+    0
+   ],
+   [
+    70608,
+    -180,
+    0
+   ],
+   [
+    70708,
+    -180,
+    0
+   ],
+   [
+    70808,
+    -180,
+    0
+   ],
+   [
+    70908,
+    -180,
+    0
+   ],
+   [
+    71008,
+    -180,
+    0
+   ],
+   [
+    71108,
+    -180,
+    0
+   ],
+   [
+    71208,
+    -180,
+    0
+   ],
+   [
+    71308,
+    -180,
+    0
+   ],
+   [
+    71408,
+    -180,
+    0
+   ],
+   [
+    71508,
+    -180,
+    0
+   ],
+   [
+    71612,
+    -180,
+    0
+   ],
+   [
+    71708,
+    -180,
+    0
+   ],
+   [
+    71808,
+    -180,
+    0
+   ],
+   [
+    71908,
+    -180,
+    0
+   ],
+   [
+    72008,
+    -180,
+    0
+   ],
+   [
+    72108,
+    -180,
+    0
+   ],
+   [
+    72208,
+    -180,
+    0
+   ],
+   [
+    72308,
+    -180,
+    0
+   ],
+   [
+    72408,
+    -180,
+    0
+   ],
+   [
+    72508,
+    -180,
+    0
+   ],
+   [
+    72608,
+    -180,
+    0
+   ],
+   [
+    72708,
+    -180,
+    0
+   ],
+   [
+    72808,
+    -180,
+    0
+   ],
+   [
+    72908,
+    -180,
+    0
+   ],
+   [
+    73008,
+    -180,
+    0
+   ],
+   [
+    73108,
+    -180,
+    0
+   ],
+   [
+    73208,
+    -180,
+    0
+   ],
+   [
+    73308,
+    -180,
+    0
+   ],
+   [
+    73408,
+    -180,
+    0
+   ],
+   [
+    73508,
+    -180,
+    0
+   ],
+   [
+    73608,
+    -180,
+    0
+   ],
+   [
+    73708,
+    -180,
+    0
+   ],
+   [
+    73808,
+    -180,
+    0
+   ],
+   [
+    73908,
+    -180,
+    0
+   ],
+   [
+    74008,
+    -180,
+    0
+   ],
+   [
+    74108,
+    -180,
+    0
+   ],
+   [
+    74208,
+    -180,
+    0
+   ],
+   [
+    74308,
+    -180,
+    0
+   ],
+   [
+    74408,
+    -26.9,
+    0.159
+   ],
+   [
+    74508,
+    -32.4,
+    0.077
+   ],
+   [
+    74608,
+    -25.5,
+    0.168
+   ],
+   [
+    74708,
+    -25.6,
+    0.172
+   ],
+   [
+    74808,
+    -60.2,
+    0.003
+   ],
+   [
+    74908,
+    -180,
+    0
+   ],
+   [
+    75008,
+    -25.8,
+    0.165
+   ],
+   [
+    75108,
+    -25.6,
+    0.16
+   ],
+   [
+    75208,
+    -25.8,
+    0.162
+   ],
+   [
+    75308,
+    -38,
+    0.042
+   ],
+   [
+    75408,
+    -81.7,
+    0
+   ],
+   [
+    75511,
+    -30.1,
+    0.159
+   ],
+   [
+    75608,
+    -28.4,
+    0.115
+   ],
+   [
+    75708,
+    -25.5,
+    0.168
+   ],
+   [
+    75808,
+    -25.9,
+    0.172
+   ],
+   [
+    75908,
+    -56.3,
+    0.005
+   ],
+   [
+    76008,
+    -180,
+    0
+   ],
+   [
+    76108,
     -25.6,
     0.159
    ],
    [
-    70807,
+    76208,
     -25.9,
     0.16
    ],
    [
-    70907,
-    -31.2,
+    76308,
+    -28.9,
     0.162
    ],
    [
-    71007,
+    76408,
     -28.8,
     0.12
    ],
    [
-    71107,
+    76508,
     -73.3,
     0.001
    ],
    [
-    71207,
+    76608,
     -180,
     0
    ],
    [
-    71307,
+    76708,
     -25.6,
     0.165
    ],
    [
-    71407,
+    76808,
     -25.8,
     0.168
    ],
    [
-    71507,
-    -25.6,
-    0.163
-   ],
-   [
-    71607,
-    -47.1,
-    0.014
-   ],
-   [
-    71707,
-    -87.7,
-    0
-   ],
-   [
-    71807,
-    -25.7,
-    0.159
-   ],
-   [
-    71907,
-    -26.9,
-    0.16
-   ],
-   [
-    72007,
-    -31.9,
-    0.082
-   ],
-   [
-    72107,
-    -25.5,
-    0.172
-   ],
-   [
-    72207,
-    -68.1,
-    0.001
-   ],
-   [
-    72307,
-    -180,
-    0
-   ],
-   [
-    72407,
-    -25.6,
-    0.165
-   ],
-   [
-    72507,
-    -25.8,
-    0.168
-   ],
-   [
-    72607,
+    76908,
     -25.6,
     0.162
    ],
    [
-    72707,
+    77008,
     -47.1,
     0.014
    ],
    [
-    72807,
+    77108,
     -87.7,
     0
    ],
    [
-    72907,
-    -180,
-    0
-   ],
-   [
-    73007,
-    -180,
-    0
-   ],
-   [
-    73107,
-    -180,
-    0
-   ],
-   [
-    73207,
-    -180,
-    0
-   ],
-   [
-    73307,
-    -180,
-    0
-   ],
-   [
-    73407,
-    -180,
-    0
-   ],
-   [
-    73507,
-    -180,
-    0
-   ],
-   [
-    73607,
-    -180,
-    0
-   ],
-   [
-    73707,
-    -180,
-    0
-   ],
-   [
-    73807,
-    -180,
-    0
-   ],
-   [
-    73907,
-    -180,
-    0
-   ],
-   [
-    74007,
-    -180,
-    0
-   ],
-   [
-    74107,
-    -180,
-    0
-   ],
-   [
-    74207,
-    -180,
-    0
-   ],
-   [
-    74307,
-    -180,
-    0
-   ],
-   [
-    74407,
-    -180,
-    0
-   ],
-   [
-    74507,
-    -180,
-    0
-   ],
-   [
-    74607,
-    -180,
-    0
-   ],
-   [
-    74707,
-    -180,
-    0
-   ],
-   [
-    74807,
-    -180,
-    0
-   ],
-   [
-    74907,
-    -180,
-    0
-   ],
-   [
-    75007,
-    -180,
-    0
-   ],
-   [
-    75107,
-    -180,
-    0
-   ],
-   [
-    75207,
-    -180,
-    0
-   ],
-   [
-    75307,
-    -180,
-    0
-   ],
-   [
-    75407,
-    -180,
-    0
-   ],
-   [
-    75507,
-    -180,
-    0
-   ],
-   [
-    75607,
-    -180,
-    0
-   ],
-   [
-    75707,
-    -180,
-    0
-   ],
-   [
-    75807,
-    -180,
-    0
-   ],
-   [
-    75907,
-    -180,
-    0
-   ],
-   [
-    76007,
-    -180,
-    0
-   ],
-   [
-    76107,
-    -180,
-    0
-   ],
-   [
-    76207,
-    -180,
-    0
+    77208,
+    -25.7,
+    0.159
    ],
    [
-    76307,
-    -180,
-    0
-   ],
-   [
-    76407,
-    -180,
-    0
-   ],
-   [
-    76507,
-    -180,
-    0
+    77308,
+    -26.9,
+    0.161
    ],
    [
-    76607,
-    -180,
-    0
-   ],
-   [
-    76707,
-    -180,
-    0
+    77408,
+    -31.9,
+    0.083
    ],
    [
-    76807,
-    -180,
-    0
+    77508,
+    -25.5,
+    0.172
    ],
    [
-    76907,
-    -180,
-    0
+    77608,
+    -68.1,
+    0.001
    ],
    [
-    77007,
+    77708,
     -180,
     0
    ],
    [
-    77107,
+    77808,
     -180,
     0
    ],
    [
-    77207,
+    77908,
     -180,
     0
    ],
    [
-    77307,
+    78008,
     -180,
     0
    ],
    [
-    77407,
+    78111,
     -180,
     0
    ],
    [
-    77507,
+    78208,
     -180,
     0
    ],
    [
-    77607,
+    78308,
     -180,
     0
    ],
    [
-    77707,
+    78408,
     -180,
     0
    ],
    [
-    77807,
+    78508,
     -180,
     0
    ],
    [
-    77907,
+    78608,
     -180,
     0
    ],
    [
-    78007,
+    78708,
     -180,
     0
    ],
    [
-    78107,
+    78808,
     -180,
     0
    ],
    [
-    78207,
+    78908,
     -180,
     0
    ],
    [
-    78307,
+    79008,
     -180,
     0
    ],
    [
-    78407,
+    79108,
     -180,
     0
    ],
    [
-    78507,
+    79208,
     -180,
     0
    ],
    [
-    78607,
+    79308,
     -180,
     0
    ],
    [
-    78707,
+    79408,
     -180,
     0
    ],
    [
-    78807,
+    79508,
     -180,
     0
    ],
    [
-    78907,
+    79608,
     -180,
     0
    ],
    [
-    79007,
+    79708,
     -180,
     0
    ],
    [
-    79107,
+    79808,
     -180,
     0
    ],
    [
-    79207,
+    79908,
     -180,
     0
    ],
    [
-    79307,
+    80008,
     -180,
     0
    ],
    [
-    79407,
+    80108,
     -180,
     0
    ],
    [
-    79507,
+    80208,
     -180,
     0
    ],
    [
-    79607,
+    80308,
     -180,
     0
    ],
    [
-    79707,
+    80408,
     -180,
     0
    ],
    [
-    79807,
+    80508,
     -180,
     0
    ],
    [
-    79907,
+    80608,
     -180,
     0
    ],
    [
-    80007,
+    80708,
     -180,
     0
    ],
    [
-    80107,
+    80808,
     -180,
     0
    ],
    [
-    80207,
+    80909,
     -180,
     0
    ],
    [
-    80307,
+    81008,
     -180,
     0
    ],
    [
-    80407,
+    81108,
     -180,
     0
    ],
    [
-    80507,
+    81208,
     -180,
     0
    ],
    [
-    80607,
+    81308,
     -180,
     0
    ],
    [
-    80707,
+    81408,
     -180,
     0
    ],
    [
-    80807,
+    81508,
     -180,
     0
    ],
    [
-    80907,
+    81608,
     -180,
     0
    ],
    [
-    81007,
+    81708,
     -180,
     0
    ],
    [
-    81107,
+    81808,
     -180,
     0
    ],
    [
-    81207,
+    81908,
     -180,
     0
    ],
    [
-    81307,
+    82008,
     -180,
     0
    ],
    [
-    81407,
+    82108,
     -180,
     0
    ],
    [
-    81507,
+    82208,
     -180,
     0
    ],
    [
-    81607,
+    82308,
     -180,
     0
    ],
    [
-    81707,
+    82408,
     -180,
     0
    ]

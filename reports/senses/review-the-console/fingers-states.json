@@ -1,5 +1,5 @@
 {
- "stamp": "build review-the-console.html \u00b7 md5 914bd9fe74ed59595f7566aa0108df19 \u00b7 crawled 2026-12-22T20:47:21+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-the-console.html \u00b7 md5 9de8ef89d7bc10ee86a1e67efa473ceb \u00b7 crawled 2026-12-22T20:55:38+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -255,17 +255,6 @@
   },
   {
    "state": 21,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "'Seen' receipts",
-     17
-    ]
-   ]
-  },
-  {
-   "state": 22,
    "controls_in_view": 1,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -276,7 +265,7 @@
    ]
   },
   {
-   "state": 23,
+   "state": 22,
    "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -299,8 +288,8 @@
   "Simulated feed": 20,
   "Send streak alert": 26,
   "'Seen' receipts": 33,
-  "Start over": 39,
-  "About the photos": 40,
-  "Back": 41
+  "Start over": 42,
+  "About the photos": 43,
+  "Back": 44
  }
 }
