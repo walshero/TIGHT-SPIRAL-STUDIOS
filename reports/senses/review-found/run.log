@@ -1,24 +1,43 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./review-found.html
-  SENSES CRAWL  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7
-    states 63 · steps 120 · audio sources 0 · page errors 0 · external requests 0
-    coverage SHALLOW  3/5 screens reached: s-entry, play, s-shelf  (never reached: s-table, s-poem)
-    left the build 1x and came back (a link escaped the filter)
+  SENSES CRAWL  review-found.html  md5 e5cdddfade1c983e7746a5635772149f
+    states 95 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    coverage FULL  5/5 screens reached: s-entry, play, s-shelf, s-table, s-poem
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-found/manifest.json
+-- goal routes
+  ROUTE table (Explorer) REACHED #s-table in 1.5 s, 3 inputs
+  ROUTE poem (Completer) REACHED #s-poem in 4.4 s, 13 inputs
+  coverage with routes FULL  5/5
 -- ears
-  STUDIO EARS · LAYER 1  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7
+  STUDIO EARS · LAYER 1  review-found.html  md5 e5cdddfade1c983e7746a5635772149f
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7  (120 taps, 63 states)
-  HALT  P3 shallow: never reached s-table, s-poem
-  VERDICT HALT
+  STUDIO FINGERS · PLAY  review-found.html  md5 e5cdddfade1c983e7746a5635772149f  (120 taps, 95 states)
+  VERDICT PASS
 -- feel
   FEEL PROBE  review-found.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 131  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 133  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./review-found.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
@@ -26,7 +45,7 @@ eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
        ADAPTIVITY — 2 advisory (not a HALT; OS §3.1 selectable profiles):
     === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-found.html  md5 14682ac9090eafc8c6357a557c6db7f7
-    sighted.md 569 lines · ear.md 453 lines · fingers-states.json: 0 under-floor targets across 63 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-found; they predict, the founder's play grades)
-exit=1
+  PERSONAS  review-found.html  md5 e5cdddfade1c983e7746a5635772149f
+    sighted.md 793 lines · ear.md 613 lines · fingers-states.json: 1860 under-floor targets across 95 states
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-found; they predict, the founder's play grades)
+exit=0

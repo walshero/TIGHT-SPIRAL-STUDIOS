@@ -1,17 +1,17 @@
 {
  "build": "review-flash-ballast.html",
- "md5": "f32a8aa545c60bd2204864cc96477301",
- "sha256": "80739869cc156cdecf4dd70af91e580b632c9383950f1ab34473a50aef9016bb",
+ "md5": "cd367bc3a217276735291f07f4584eb8",
+ "sha256": "1241ed8359a8184a21ae7acfc8a51acb776cd329a8a4970db5780d299bdc50e0",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T18:18:00+0000",
+ "crawled": "2026-12-22T03:34:12+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
    "n": 0,
-   "sig": "4ac8ff68d158",
+   "sig": "94a887b2289d",
    "reached_by": "cold load",
    "png": "states/00.png",
    "aria": "states/00.aria.txt",
@@ -64,12 +64,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 13,
-     "y": 1147,
+     "y": 774,
      "w": 374,
      "h": 56,
      "hw": 374,
      "hh": 56,
-     "inView": false
+     "inView": true
     },
     {
      "name": "walshero@gmail.com",
@@ -126,7 +126,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE LAUNCH FIELD\nONE NIGHT ONLY \u00b7 THE ASTOUNDING\nOVERWRITTEN BALLOON CO.\n\nA balloon sits on the ground. It is roped to the dirt by every extra word in the draft tied to it.\n\nIt wants to fly. It can't. It's carrying too much.\n\nYou're going to make it fly.\n\nNot by adding anything. By cutting weight.\n\nTap any word in the draft to drop it. Each word you cut falls to the ground as ballast \u2014 and the balloon rises. When the piece is light enough, it lifts off. That's the whole game.\n\nOne promise: a word you cut isn't a bad word. It's just weight this flight doesn't need. It can fly another day, in another piece.\nWalk up to the balloon \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE LAUNCH FIELD\nONE NIGHT ONLY \u00b7 THE ASTOUNDING\nOVERWRITTEN BALLOON CO.\n\nA balloon sits on the ground. It is roped to the dirt by every extra word in the draft tied to it.\n\nIt wants to fly. It can't. It's carrying too much.\n\nYou're going to make it fly.\n\nNot by adding anything. By cutting weight.\n\nTap any word in the draft to drop it. Each word you cut falls to the ground as ballast \u2014 and the balloon rises. When the piece is light enough, it lifts off. That's the whole game.\n\nOne promise: a word you cut isn't a bad word. It's just weight this flight doesn't need. It can fly another day, in another piece.\nWalk up to the balloon \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": [
     "You're going to make it fly."
    ]
@@ -572,7 +572,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\non the ground\nliftoff\nCarrying 18 extra words. Drop the dead weight.\n\nDropped 0 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nnothing dropped yet\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\non the ground\nliftoff\nCarrying 18 extra words. Drop the dead weight.\n\nDropped 0 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nnothing dropped yet\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -962,7 +962,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nrising\nliftoff\nCarrying 15 extra words. Lighter already.\n\nDropped 3 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nrising\nliftoff\nCarrying 15 extra words. Lighter already.\n\nDropped 3 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -1334,7 +1334,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nrising\nliftoff\nCarrying 14 extra words. Lighter already.\n\nDropped 4 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nrising\nliftoff\nCarrying 14 extra words. Lighter already.\n\nDropped 4 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -1688,7 +1688,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nrising\nliftoff\nCarrying 13 extra words. Lighter already.\n\nDropped 5 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nrising\nliftoff\nCarrying 13 extra words. Lighter already.\n\nDropped 5 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -2024,7 +2024,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nrising\nliftoff\nCarrying 12 extra words. Lighter already.\n\nDropped 6 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nrising\nliftoff\nCarrying 12 extra words. Lighter already.\n\nDropped 6 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -2342,7 +2342,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nrising\nliftoff\nCarrying 11 extra words. Lighter already.\n\nDropped 7 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nrising\nliftoff\nCarrying 11 extra words. Lighter already.\n\nDropped 7 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -2642,7 +2642,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nrising\nliftoff\nCarrying 10 extra words. Lighter already.\n\nDropped 8 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nrising\nliftoff\nCarrying 10 extra words. Lighter already.\n\nDropped 8 words. Balloon rising.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nTap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line \u2014 not for zero.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -2942,7 +2942,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 9 extra words. Lighter already.\n\nDropped 9 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 9 extra words. Lighter already.\n\nDropped 9 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -3224,7 +3224,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 8 extra words. Lighter already.\n\nDropped 10 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 8 extra words. Lighter already.\n\nDropped 10 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -3488,7 +3488,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 7 extra words. Lighter already.\n\nDropped 11 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 7 extra words. Lighter already.\n\nDropped 11 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -3734,7 +3734,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 6 extra words. Lighter already.\n\nDropped 12 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nactually\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 6 extra words. Lighter already.\n\nDropped 12 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nactually\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -3962,7 +3962,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 5 extra words. Lighter already.\n\nDropped 13 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nactually\ndefinitely\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 5 extra words. Lighter already.\n\nDropped 13 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nactually\ndefinitely\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -4172,7 +4172,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 4 extra words. Lighter already.\n\nDropped 14 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nactually\ndefinitely\ncold\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 4 extra words. Lighter already.\n\nDropped 14 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nactually\ndefinitely\ncold\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -4364,7 +4364,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 3 extra words. Lighter already.\n\nDropped 15 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nactually\ndefinitely\ncold\nand\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 3 extra words. Lighter already.\n\nDropped 15 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nactually\ndefinitely\ncold\nand\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -4538,7 +4538,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 2 extra words. Lighter already.\n\nDropped 16 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nactually\ndefinitely\ncold\nand\nsmaller\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 2 extra words. Lighter already.\n\nDropped 16 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nactually\ndefinitely\ncold\nand\nsmaller\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -4730,7 +4730,7 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 3 extra words. Lighter already.\n\nDropped 15 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nactually\ndefinitely\ncold\nand\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nTHE CLIMB\nAltitude\nairborne\nliftoff\nCarrying 3 extra words. Lighter already.\n\nDropped 15 words. The balloon has lifted off.\n\nTHE DRAFT TIED TO THE BALLOON\n\"Last Stop\"\nThelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller.\nBALLAST ON THE GROUND (THE CLIMB MADE VISIBLE)\nof\nthe\nentire\nnight\nslowly\njust\nfinally\nvery\nedge\nempty\nhad\nactually\ndefinitely\ncold\nand\nYou hit the line. Notice you didn\u2019t need to reach zero \u2014 you needed to reach lean. Stop here, or shed a little more.\nLiftoff. The piece is light enough to fly. You can keep trimming, or fly it as it is.\nPut the last word back\nSee what flew \u2192\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": []
   },
   {
@@ -4940,7 +4940,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nLIFTOFF\nIt flew.\n\nHere's the piece that was inside the heavy one the whole time \u2014 the part light enough to leave the ground.\n\nThe last bus pulled away as she reached the of the curb. He promised he would wait. The taillights got smaller smaller.\n\nYou didn't write less. You found the piece that could fly. Everything on the ground was real work \u2014 it's how you found this.\n\nSHOW THE ENGINE \u2014 WHAT THIS DRILL WAS\nThe move\tCompression: cut to what carries weight, keep what lifts.\nThe flash-fiction craft\tEvery word earns its place or it's ballast. Implication does the work the cut words were doing.\nWhat \"liftoff\" measured\tNot fewest words \u2014 lean enough to fly. Many different cuts lift off. There's no single right answer, which is the point.\nEN195 link\tThis is the Flash Fiction workshop revision move, made physical: the portfolio piece is the one that flies.\nCARRY IT OUT \u2014 YOUR RECORD (NOTHING IS SENT)\n\nThis builds a clean note you can copy into a Doc, an email, or your portfolio. You choose whether to share it.\n\nOne thing cutting taught you about this piece\nA word or line you fought to keep \u2014 and why\nBuild my record \u2192\nCopy it\n\nFly it again (new draft weight)\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nLIFTOFF\nIt flew.\n\nHere's the piece that was inside the heavy one the whole time \u2014 the part light enough to leave the ground.\n\nThe last bus pulled away as she reached the of the curb. He promised he would wait. The taillights got smaller smaller.\n\nYou didn't write less. You found the piece that could fly. Everything on the ground was real work \u2014 it's how you found this.\n\nSHOW THE ENGINE \u2014 WHAT THIS DRILL WAS\nThe move\tCompression: cut to what carries weight, keep what lifts.\nThe flash-fiction craft\tEvery word earns its place or it's ballast. Implication does the work the cut words were doing.\nWhat \"liftoff\" measured\tNot fewest words \u2014 lean enough to fly. Many different cuts lift off. There's no single right answer, which is the point.\nEN195 link\tThis is the Flash Fiction workshop revision move, made physical: the portfolio piece is the one that flies.\nCARRY IT OUT \u2014 YOUR RECORD (NOTHING IS SENT)\n\nThis builds a clean note you can copy into a Doc, an email, or your portfolio. You choose whether to share it.\n\nOne thing cutting taught you about this piece\nA word or line you fought to keep \u2014 and why\nBuild my record \u2192\nCopy it\n\nFly it again (new draft weight)\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": [
     "It flew."
    ]
@@ -5152,7 +5152,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nLIFTOFF\nIt flew.\n\nHere's the piece that was inside the heavy one the whole time \u2014 the part light enough to leave the ground.\n\nThe last bus pulled away as she reached the of the curb. He promised he would wait. The taillights got smaller smaller.\n\nYou didn't write less. You found the piece that could fly. Everything on the ground was real work \u2014 it's how you found this.\n\nSHOW THE ENGINE \u2014 WHAT THIS DRILL WAS\nThe move\tCompression: cut to what carries weight, keep what lifts.\nThe flash-fiction craft\tEvery word earns its place or it's ballast. Implication does the work the cut words were doing.\nWhat \"liftoff\" measured\tNot fewest words \u2014 lean enough to fly. Many different cuts lift off. There's no single right answer, which is the point.\nEN195 link\tThis is the Flash Fiction workshop revision move, made physical: the portfolio piece is the one that flies.\nCARRY IT OUT \u2014 YOUR RECORD (NOTHING IS SENT)\n\nThis builds a clean note you can copy into a Doc, an email, or your portfolio. You choose whether to share it.\n\nOne thing cutting taught you about this piece\nA word or line you fought to keep \u2014 and why\nBuild my record \u2192\nCopy it\n\nFly it again (new draft weight)\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nLIFTOFF\nIt flew.\n\nHere's the piece that was inside the heavy one the whole time \u2014 the part light enough to leave the ground.\n\nThe last bus pulled away as she reached the of the curb. He promised he would wait. The taillights got smaller smaller.\n\nYou didn't write less. You found the piece that could fly. Everything on the ground was real work \u2014 it's how you found this.\n\nSHOW THE ENGINE \u2014 WHAT THIS DRILL WAS\nThe move\tCompression: cut to what carries weight, keep what lifts.\nThe flash-fiction craft\tEvery word earns its place or it's ballast. Implication does the work the cut words were doing.\nWhat \"liftoff\" measured\tNot fewest words \u2014 lean enough to fly. Many different cuts lift off. There's no single right answer, which is the point.\nEN195 link\tThis is the Flash Fiction workshop revision move, made physical: the portfolio piece is the one that flies.\nCARRY IT OUT \u2014 YOUR RECORD (NOTHING IS SENT)\n\nThis builds a clean note you can copy into a Doc, an email, or your portfolio. You choose whether to share it.\n\nOne thing cutting taught you about this piece\nA word or line you fought to keep \u2014 and why\nBuild my record \u2192\nCopy it\n\nFly it again (new draft weight)\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": [
     "It flew."
    ]
@@ -5364,7 +5364,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 14, 2026\n\u00b7 v17 75e938c\n\nLIFTOFF\nIt flew.\n\nHere's the piece that was inside the heavy one the whole time \u2014 the part light enough to leave the ground.\n\nThe last bus pulled away as she reached the of the curb. He promised he would wait. The taillights got smaller smaller.\n\nYou didn't write less. You found the piece that could fly. Everything on the ground was real work \u2014 it's how you found this.\n\nSHOW THE ENGINE \u2014 WHAT THIS DRILL WAS\nThe move\tCompression: cut to what carries weight, keep what lifts.\nThe flash-fiction craft\tEvery word earns its place or it's ballast. Implication does the work the cut words were doing.\nWhat \"liftoff\" measured\tNot fewest words \u2014 lean enough to fly. Many different cuts lift off. There's no single right answer, which is the point.\nEN195 link\tThis is the Flash Fiction workshop revision move, made physical: the portfolio piece is the one that flies.\nCARRY IT OUT \u2014 YOUR RECORD (NOTHING IS SENT)\n\nThis builds a clean note you can copy into a Doc, an email, or your portfolio. You choose whether to share it.\n\nOne thing cutting taught you about this piece\nA word or line you fought to keep \u2014 and why\nBuild my record \u2192\nCopy it\n\nBuild it first.\n\nFly it again (new draft weight)\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\u00b7 v17 75e938c\n\nLIFTOFF\nIt flew.\n\nHere's the piece that was inside the heavy one the whole time \u2014 the part light enough to leave the ground.\n\nThe last bus pulled away as she reached the of the curb. He promised he would wait. The taillights got smaller smaller.\n\nYou didn't write less. You found the piece that could fly. Everything on the ground was real work \u2014 it's how you found this.\n\nSHOW THE ENGINE \u2014 WHAT THIS DRILL WAS\nThe move\tCompression: cut to what carries weight, keep what lifts.\nThe flash-fiction craft\tEvery word earns its place or it's ballast. Implication does the work the cut words were doing.\nWhat \"liftoff\" measured\tNot fewest words \u2014 lean enough to fly. Many different cuts lift off. There's no single right answer, which is the point.\nEN195 link\tThis is the Flash Fiction workshop revision move, made physical: the portfolio piece is the one that flies.\nCARRY IT OUT \u2014 YOUR RECORD (NOTHING IS SENT)\n\nThis builds a clean note you can copy into a Doc, an email, or your portfolio. You choose whether to share it.\n\nOne thing cutting taught you about this piece\nA word or line you fought to keep \u2014 and why\nBuild my record \u2192\nCopy it\n\nBuild it first.\n\nFly it again (new draft weight)\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Ballast, a flash-fiction climb for EN195. Single file, offline, nothing leaves the page. The draft is original studio text, not a published work. Green-free slate placeholder pending the palette pick.\nHow this was made: the cut-as-ascent mechanic was the founder's image \u2014 drop weight, rise. Panel (Cleese conducting) cleared it on the dignity wording: a cut word is weight, never a failure. You are the human in the loop.\nBack\nHome",
    "headings": [
     "It flew."
    ]
@@ -5377,11 +5377,11 @@
    "from": 0,
    "to": 1,
    "new_state": true,
-   "needs_scroll": true,
-   "t_click": 1763,
+   "needs_scroll": false,
+   "t_click": 1392,
    "box": [
     13,
-    392,
+    774,
     374,
     56
    ],
@@ -5399,7 +5399,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2386,
+   "t_click": 2031,
    "box": [
     150,
     549,
@@ -5424,7 +5424,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2940,
+   "t_click": 2585,
    "box": [
     179,
     549,
@@ -5449,7 +5449,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 3495,
+   "t_click": 3139,
    "box": [
     213,
     549,
@@ -5474,7 +5474,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4121,
+   "t_click": 3752,
    "box": [
     266,
     549,
@@ -5499,7 +5499,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4737,
+   "t_click": 4369,
    "box": [
     88,
     592,
@@ -5524,7 +5524,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5353,
+   "t_click": 4985,
    "box": [
     199,
     592,
@@ -5549,7 +5549,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5968,
+   "t_click": 5601,
    "box": [
     305,
     592,
@@ -5574,7 +5574,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6586,
+   "t_click": 6217,
    "box": [
     137,
     635,
@@ -5599,7 +5599,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 7202,
+   "t_click": 6837,
    "box": [
     181,
     635,
@@ -5624,7 +5624,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 7819,
+   "t_click": 7452,
    "box": [
     290,
     635,
@@ -5649,7 +5649,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 8434,
+   "t_click": 8069,
    "box": [
     130,
     678,
@@ -5674,7 +5674,7 @@
    "to": 11,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 9051,
+   "t_click": 8685,
    "box": [
     169,
     678,
@@ -5699,7 +5699,7 @@
    "to": 12,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 9667,
+   "t_click": 9302,
    "box": [
     87,
     720,
@@ -5724,7 +5724,7 @@
    "to": 13,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 10284,
+   "t_click": 9918,
    "box": [
     272,
     720,
@@ -5749,7 +5749,7 @@
    "to": 14,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 10884,
+   "t_click": 10534,
    "box": [
     211,
     763,
@@ -5774,7 +5774,7 @@
    "to": 15,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 11495,
+   "t_click": 11135,
    "box": [
     249,
     763,
@@ -5799,7 +5799,7 @@
    "to": 16,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 12455,
+   "t_click": 12120,
    "box": [
     13,
     383,
@@ -5824,7 +5824,7 @@
    "to": 17,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 13069,
+   "t_click": 12720,
    "box": [
     206,
     352,
@@ -5845,7 +5845,7 @@
    "to": 18,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 14040,
+   "t_click": 13694,
    "box": [
     29,
     392,
@@ -5866,7 +5866,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14651,
+   "t_click": 14303,
    "box": [
     29,
     639,
@@ -5889,7 +5889,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15202,
+   "t_click": 14854,
    "box": [
     13,
     768,
@@ -5914,7 +5914,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15756,
+   "t_click": 15408,
    "box": [
     150,
     549,
@@ -5939,7 +5939,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16307,
+   "t_click": 15960,
    "box": [
     179,
     549,
@@ -5964,7 +5964,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16859,
+   "t_click": 16512,
    "box": [
     213,
     549,
@@ -5989,7 +5989,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17413,
+   "t_click": 17064,
    "box": [
     266,
     549,
@@ -6014,7 +6014,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17966,
+   "t_click": 17615,
    "box": [
     88,
     592,
@@ -6039,7 +6039,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18519,
+   "t_click": 18168,
    "box": [
     199,
     592,
@@ -6064,7 +6064,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19070,
+   "t_click": 18719,
    "box": [
     305,
     592,
@@ -6089,7 +6089,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19622,
+   "t_click": 19271,
    "box": [
     137,
     635,
@@ -6114,7 +6114,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20173,
+   "t_click": 19823,
    "box": [
     181,
     635,
@@ -6139,7 +6139,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20725,
+   "t_click": 20375,
    "box": [
     290,
     635,
@@ -6164,7 +6164,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21278,
+   "t_click": 20926,
    "box": [
     130,
     678,
@@ -6189,7 +6189,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21830,
+   "t_click": 21478,
    "box": [
     169,
     678,
@@ -6214,7 +6214,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22381,
+   "t_click": 22029,
    "box": [
     87,
     720,
@@ -6239,7 +6239,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22931,
+   "t_click": 22580,
    "box": [
     272,
     720,
@@ -6264,7 +6264,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23484,
+   "t_click": 23132,
    "box": [
     211,
     763,
@@ -6289,7 +6289,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 24035,
+   "t_click": 23682,
    "box": [
     249,
     763,
@@ -6314,7 +6314,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 24941,
+   "t_click": 24586,
    "box": [
     13,
     383,
@@ -6339,7 +6339,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25491,
+   "t_click": 25137,
    "box": [
     206,
     352,
@@ -6360,7 +6360,7 @@
    "to": 19,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 26402,
+   "t_click": 26042,
    "box": [
     29,
     392,
@@ -6383,7 +6383,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27019,
+   "t_click": 26669,
    "box": [
     13,
     511,
@@ -6408,7 +6408,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27572,
+   "t_click": 27221,
    "box": [
     150,
     549,
@@ -6433,7 +6433,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28124,
+   "t_click": 27773,
    "box": [
     179,
     549,
@@ -6458,7 +6458,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28675,
+   "t_click": 28324,
    "box": [
     213,
     549,
@@ -6483,7 +6483,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29227,
+   "t_click": 28874,
    "box": [
     266,
     549,
@@ -6508,7 +6508,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29779,
+   "t_click": 29425,
    "box": [
     88,
     592,
@@ -6533,7 +6533,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 30332,
+   "t_click": 29975,
    "box": [
     199,
     592,
@@ -6558,7 +6558,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 30883,
+   "t_click": 30526,
    "box": [
     305,
     592,
@@ -6583,7 +6583,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31435,
+   "t_click": 31077,
    "box": [
     137,
     635,
@@ -6608,7 +6608,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31988,
+   "t_click": 31629,
    "box": [
     181,
     635,
@@ -6633,7 +6633,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 32540,
+   "t_click": 32181,
    "box": [
     290,
     635,
@@ -6658,7 +6658,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33091,
+   "t_click": 32732,
    "box": [
     130,
     678,
@@ -6683,7 +6683,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33642,
+   "t_click": 33283,
    "box": [
     169,
     678,
@@ -6708,7 +6708,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34194,
+   "t_click": 33834,
    "box": [
     87,
     720,
@@ -6733,7 +6733,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34745,
+   "t_click": 34385,
    "box": [
     272,
     720,
@@ -6758,7 +6758,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35297,
+   "t_click": 34936,
    "box": [
     211,
     763,
@@ -6783,7 +6783,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35848,
+   "t_click": 35488,
    "box": [
     249,
     763,
@@ -6808,7 +6808,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 36755,
+   "t_click": 36398,
    "box": [
     13,
     383,
@@ -6833,7 +6833,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37306,
+   "t_click": 36954,
    "box": [
     206,
     352,
@@ -6854,7 +6854,7 @@
    "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 38221,
+   "t_click": 37859,
    "box": [
     29,
     392,
@@ -6875,7 +6875,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38771,
+   "t_click": 38409,
    "box": [
     13,
     511,
@@ -6900,7 +6900,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39325,
+   "t_click": 38961,
    "box": [
     150,
     549,
@@ -6925,7 +6925,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39878,
+   "t_click": 39518,
    "box": [
     179,
     549,
@@ -6950,7 +6950,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40429,
+   "t_click": 40070,
    "box": [
     213,
     549,
@@ -6975,7 +6975,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40982,
+   "t_click": 40621,
    "box": [
     266,
     549,
@@ -7000,7 +7000,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41535,
+   "t_click": 41172,
    "box": [
     88,
     592,
@@ -7025,7 +7025,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42086,
+   "t_click": 41723,
    "box": [
     199,
     592,
@@ -7050,7 +7050,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42639,
+   "t_click": 42275,
    "box": [
     305,
     592,
@@ -7075,7 +7075,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43191,
+   "t_click": 42827,
    "box": [
     137,
     635,
@@ -7100,7 +7100,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43743,
+   "t_click": 43378,
    "box": [
     181,
     635,
@@ -7125,7 +7125,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44295,
+   "t_click": 43929,
    "box": [
     290,
     635,
@@ -7150,7 +7150,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44847,
+   "t_click": 44480,
    "box": [
     130,
     678,
@@ -7175,7 +7175,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45399,
+   "t_click": 45031,
    "box": [
     169,
     678,
@@ -7200,7 +7200,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45951,
+   "t_click": 45582,
    "box": [
     87,
     720,
@@ -7225,7 +7225,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46502,
+   "t_click": 46133,
    "box": [
     272,
     720,
@@ -7250,7 +7250,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47054,
+   "t_click": 46685,
    "box": [
     211,
     763,
@@ -7275,7 +7275,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47606,
+   "t_click": 47237,
    "box": [
     249,
     763,
@@ -7300,7 +7300,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 48510,
+   "t_click": 48143,
    "box": [
     13,
     383,
@@ -7325,7 +7325,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 49062,
+   "t_click": 48694,
    "box": [
     206,
     352,
@@ -7346,7 +7346,7 @@
    "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 49966,
+   "t_click": 49600,
    "box": [
     29,
     392,
@@ -7367,7 +7367,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50516,
+   "t_click": 50151,
    "box": [
     13,
     511,
@@ -7392,7 +7392,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51068,
+   "t_click": 50704,
    "box": [
     150,
     549,
@@ -7417,7 +7417,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51621,
+   "t_click": 51256,
    "box": [
     179,
     549,
@@ -7442,7 +7442,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52172,
+   "t_click": 51808,
    "box": [
     213,
     549,
@@ -7467,7 +7467,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52724,
+   "t_click": 52361,
    "box": [
     266,
     549,
@@ -7492,7 +7492,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53277,
+   "t_click": 52912,
    "box": [
     88,
     592,
@@ -7517,7 +7517,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53828,
+   "t_click": 53465,
    "box": [
     199,
     592,
@@ -7542,7 +7542,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54378,
+   "t_click": 54017,
    "box": [
     305,
     592,
@@ -7567,7 +7567,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54930,
+   "t_click": 54568,
    "box": [
     137,
     635,
@@ -7592,7 +7592,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55482,
+   "t_click": 55120,
    "box": [
     181,
     635,
@@ -7617,7 +7617,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56032,
+   "t_click": 55672,
    "box": [
     290,
     635,
@@ -7642,7 +7642,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56583,
+   "t_click": 56223,
    "box": [
     130,
     678,
@@ -7667,7 +7667,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57134,
+   "t_click": 56773,
    "box": [
     169,
     678,
@@ -7692,7 +7692,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57685,
+   "t_click": 57324,
    "box": [
     87,
     720,
@@ -7717,7 +7717,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58236,
+   "t_click": 57876,
    "box": [
     272,
     720,
@@ -7742,7 +7742,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58786,
+   "t_click": 58434,
    "box": [
     211,
     763,
@@ -7767,7 +7767,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59336,
+   "t_click": 58985,
    "box": [
     249,
     763,
@@ -7792,7 +7792,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 60239,
+   "t_click": 59891,
    "box": [
     13,
     383,
@@ -7817,7 +7817,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60789,
+   "t_click": 60442,
    "box": [
     206,
     352,
@@ -7838,7 +7838,7 @@
    "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 61693,
+   "t_click": 61348,
    "box": [
     29,
     392,
@@ -7859,7 +7859,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62242,
+   "t_click": 61898,
    "box": [
     13,
     511,
@@ -7884,7 +7884,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62793,
+   "t_click": 62451,
    "box": [
     150,
     549,
@@ -7909,7 +7909,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63345,
+   "t_click": 63003,
    "box": [
     179,
     549,
@@ -7934,7 +7934,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63897,
+   "t_click": 63555,
    "box": [
     213,
     549,
@@ -7959,7 +7959,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64447,
+   "t_click": 64107,
    "box": [
     266,
     549,
@@ -7984,7 +7984,7 @@
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64998,
+   "t_click": 64659,
    "box": [
     88,
     592,
@@ -8009,7 +8009,7 @@
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 65548,
+   "t_click": 65211,
    "box": [
     199,
     592,
@@ -8034,7 +8034,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66099,
+   "t_click": 65762,
    "box": [
     305,
     592,
@@ -8059,7 +8059,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66649,
+   "t_click": 66314,
    "box": [
     137,
     635,
@@ -8084,7 +8084,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67198,
+   "t_click": 66864,
    "box": [
     181,
     635,
@@ -8109,7 +8109,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67749,
+   "t_click": 67416,
    "box": [
     290,
     635,
@@ -8134,7 +8134,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68299,
+   "t_click": 67967,
    "box": [
     130,
     678,
@@ -8159,7 +8159,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68849,
+   "t_click": 68518,
    "box": [
     169,
     678,
@@ -8184,7 +8184,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69399,
+   "t_click": 69069,
    "box": [
     87,
     720,
@@ -8209,7 +8209,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69949,
+   "t_click": 69620,
    "box": [
     272,
     720,
@@ -8234,7 +8234,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70499,
+   "t_click": 70171,
    "box": [
     211,
     763,
@@ -8259,7 +8259,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71049,
+   "t_click": 70722,
    "box": [
     249,
     763,
@@ -8284,7 +8284,7 @@
    "to": 16,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 71952,
+   "t_click": 71627,
    "box": [
     13,
     383,
@@ -8309,7 +8309,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 72502,
+   "t_click": 72177,
    "box": [
     206,
     352,
@@ -8518,7 +8518,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1764.7999999999302,
+  "first_gesture_ms": 1393.5999999999767,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

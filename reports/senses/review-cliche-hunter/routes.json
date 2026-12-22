@@ -1,0 +1,17 @@
+[
+ {
+  "id": "done",
+  "persona": "Explorer",
+  "goal": "#s-done",
+  "reached": true,
+  "seconds": 18.6,
+  "inputs": 31,
+  "passed": [
+   "s-form",
+   "s-set",
+   "s-print",
+   "s-done"
+  ],
+  "expect": true
+ }
+]

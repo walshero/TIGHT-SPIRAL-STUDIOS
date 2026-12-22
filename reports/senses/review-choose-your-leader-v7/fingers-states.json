@@ -1,5 +1,5 @@
 {
- "stamp": "build review-choose-your-leader-v7.html \u00b7 md5 d5457da9c52f607eb9f31a8760135287 \u00b7 crawled 2026-12-14T18:14:27+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-choose-your-leader-v7.html \u00b7 md5 abeae703b7e614ed10736d9b41b110eb \u00b7 crawled 2026-12-22T03:34:40+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -20,127 +20,103 @@
   },
   {
    "state": 2,
-   "controls_in_view": 6,
+   "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 3,
-   "controls_in_view": 6,
+   "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 4,
-   "controls_in_view": 6,
+   "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 5,
-   "controls_in_view": 6,
+   "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 6,
-   "controls_in_view": 8,
+   "controls_in_view": 6,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 7,
-   "controls_in_view": 8,
+   "controls_in_view": 6,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 8,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 9,
-   "controls_in_view": 2,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 10,
-   "controls_in_view": 2,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 11,
    "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
-   "state": 12,
+   "state": 9,
    "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 10,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 11,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 12,
+   "controls_in_view": 8,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 13,
-   "controls_in_view": 6,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 14,
-   "controls_in_view": 6,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 15,
-   "controls_in_view": 6,
+   "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 16,
-   "controls_in_view": 6,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 17,
-   "controls_in_view": 6,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
    "state": 18,
-   "controls_in_view": 11,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 19,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 20,
-   "controls_in_view": 11,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 21,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 22,
-   "controls_in_view": 11,
+   "controls_in_view": 8,
    "under_tap_floor": [],
    "above_thumb_arc": []
   }
@@ -151,27 +127,22 @@
   "The evening paper": 3,
   "The telephone": 4,
   "The doorway": 5,
-  "Home": 6,
-  "Comfort": 7,
-  "Day": 8,
-  "Warm dark": 9,
-  "Text A": 10,
-  "Text A+": 11,
-  "Leave the game": 12,
-  "The room goes quiet. Listen.": 15,
-  "Not much": 16,
-  "Some": 17,
-  "Walk the house": 18,
-  "The house. Arrow keys move you. Enter ac": 19,
-  "The shift Ask for the hours you need": 20,
-  "The back room Touch the thing you were f": 21,
-  "The shelf Get this week's groceries": 22,
-  "Back to the set": 24,
-  "The bulletin": 25,
-  "The wall map": 26,
-  "The clock": 27,
-  "The radio": 28,
-  "Mostly": 41,
-  "Fully": 42
+  "The room goes quiet. Listen.": 6,
+  "Not much": 7,
+  "Some": 8,
+  "Walk the house": 9,
+  "The house. Arrow keys move you. Enter ac": 10,
+  "The shift Ask for the hours you need": 11,
+  "The back room Touch the thing you were f": 12,
+  "The shelf Get this week's groceries": 13,
+  "Home": 14,
+  "Comfort": 15,
+  "Day": 16,
+  "Warm dark": 17,
+  "Text A": 18,
+  "Text A+": 19,
+  "Leave the game": 20,
+  "Mostly": 25,
+  "Fully": 26
  }
 }

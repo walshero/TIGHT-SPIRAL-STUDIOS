@@ -1,0 +1,50 @@
+[
+ {
+  "id": "shift",
+  "persona": "Believer",
+  "goal": "#s-shift",
+  "reached": true,
+  "seconds": 18.6,
+  "inputs": 22,
+  "passed": [
+   "s-room",
+   "s-address",
+   "s-record",
+   "s-drop",
+   "s-walk",
+   "s-shift"
+  ],
+  "expect": true
+ },
+ {
+  "id": "arc",
+  "persona": "Noticer",
+  "goal": "#s-arc",
+  "reached": true,
+  "seconds": 37.7,
+  "inputs": 44,
+  "passed": [
+   "s-room",
+   "s-address",
+   "s-record",
+   "s-drop",
+   "s-walk",
+   "s-shift",
+   "s-arc"
+  ],
+  "expect": true
+ },
+ {
+  "id": "skip",
+  "persona": "Skipper",
+  "goal": "#s-shift",
+  "reached": false,
+  "broken": "tap #toAddress not on screen",
+  "seconds": 0.7,
+  "inputs": 1,
+  "passed": [
+   "s-room"
+  ],
+  "expect": false
+ }
+]

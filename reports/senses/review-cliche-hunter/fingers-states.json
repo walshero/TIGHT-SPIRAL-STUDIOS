@@ -1,5 +1,5 @@
 {
- "stamp": "build review-cliche-hunter.html \u00b7 md5 b36414dfc87c04b8ff82d551d97c6a3f \u00b7 crawled 2026-12-14T18:14:10+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-cliche-hunter.html \u00b7 md5 6926f5e231c5ee90615f32c42e1d0a14 \u00b7 crawled 2026-12-22T03:34:29+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -194,7 +194,7 @@
   },
   {
    "state": 10,
-   "controls_in_view": 8,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -213,7 +213,7 @@
   },
   {
    "state": 11,
-   "controls_in_view": 8,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -232,7 +232,7 @@
   },
   {
    "state": 12,
-   "controls_in_view": 8,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -251,7 +251,7 @@
   },
   {
    "state": 13,
-   "controls_in_view": 8,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -270,7 +270,7 @@
   },
   {
    "state": 14,
-   "controls_in_view": 8,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -289,102 +289,7 @@
   },
   {
    "state": 15,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "upon",
-     89
-    ],
-    [
-     "a heart as good as gold",
-     151
-    ],
-    [
-     "as sure as the sun will rise a",
-     214
-    ]
-   ]
-  },
-  {
-   "state": 16,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "upon",
-     89
-    ],
-    [
-     "a heart as good as gold",
-     151
-    ],
-    [
-     "as sure as the sun will rise a",
-     214
-    ]
-   ]
-  },
-  {
-   "state": 17,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "against all odds, come what ma",
-     88
-    ],
-    [
-     "barrow",
-     151
-    ],
-    [
-     "and time will heal it all in t",
-     213
-    ]
-   ]
-  },
-  {
-   "state": 18,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "against all odds, come what ma",
-     88
-    ],
-    [
-     "barrow",
-     151
-    ],
-    [
-     "and time will heal it all in t",
-     213
-    ]
-   ]
-  },
-  {
-   "state": 19,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "against all odds, come what ma",
-     88
-    ],
-    [
-     "barrow",
-     151
-    ],
-    [
-     "and time will heal it all in t",
-     213
-    ]
-   ]
-  },
-  {
-   "state": 20,
-   "controls_in_view": 2,
+   "controls_in_view": 4,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -394,6 +299,101 @@
     [
      "Cabinet",
      5
+    ]
+   ]
+  },
+  {
+   "state": 16,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "The fog comes",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 17,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "The fog comes",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 18,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "The fog comes",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 19,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "The fog comes",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 20,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "The fog comes",
+     293
     ]
    ]
   },
@@ -449,70 +449,85 @@
      5
     ],
     [
-     "The fog comes",
+     "and time will heal it all in t",
      293
     ]
    ]
   },
   {
    "state": 24,
-   "controls_in_view": 9,
+   "controls_in_view": 10,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Studio",
-     5
+     "as sure as the sun will rise a",
+     89
     ],
     [
-     "Cabinet",
-     5
+     "a heart as good as gold",
+     151
     ],
     [
-     "The fog comes",
-     293
+     "on little cat feet.",
+     214
     ]
    ]
   },
   {
    "state": 25,
-   "controls_in_view": 9,
+   "controls_in_view": 10,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Studio",
-     5
+     "as sure as the sun will rise a",
+     89
     ],
     [
-     "Cabinet",
-     5
+     "a heart as good as gold",
+     151
     ],
     [
-     "The fog comes",
-     293
+     "on little cat feet.",
+     214
     ]
    ]
   },
   {
    "state": 26,
-   "controls_in_view": 9,
+   "controls_in_view": 10,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Studio",
-     5
+     "as sure as the sun will rise a",
+     89
     ],
     [
-     "Cabinet",
-     5
+     "a heart as good as gold",
+     151
     ],
     [
-     "The fog comes",
-     293
+     "on little cat feet.",
+     214
     ]
    ]
   },
   {
    "state": 27,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 28,
    "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -523,29 +538,6 @@
     [
      "Cabinet",
      5
-    ],
-    [
-     "The fog comes",
-     293
-    ]
-   ]
-  },
-  {
-   "state": 28,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     5
-    ],
-    [
-     "Cabinet",
-     5
-    ],
-    [
-     "against all odds, come what ma",
-     293
     ]
    ]
   },
@@ -555,16 +547,12 @@
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "on little cat feet.",
-     89
+     "Studio",
+     5
     ],
     [
-     "as sure as the sun will rise a",
-     151
-    ],
-    [
-     "a heart as good as gold",
-     214
+     "Cabinet",
+     5
     ]
    ]
   },
@@ -574,16 +562,12 @@
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "on little cat feet.",
-     89
+     "Studio",
+     5
     ],
     [
-     "as sure as the sun will rise a",
-     151
-    ],
-    [
-     "a heart as good as gold",
-     214
+     "Cabinet",
+     5
     ]
    ]
   },
@@ -593,16 +577,12 @@
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "on little cat feet.",
-     89
+     "Studio",
+     5
     ],
     [
-     "as sure as the sun will rise a",
-     151
-    ],
-    [
-     "a heart as good as gold",
-     214
+     "Cabinet",
+     5
     ]
    ]
   },
@@ -612,16 +592,12 @@
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "when all is said and done",
-     88
+     "Studio",
+     5
     ],
     [
-     "over harbor and city",
-     151
-    ],
-    [
-     "in the still of the night",
-     213
+     "Cabinet",
+     5
     ]
    ]
   },
@@ -631,197 +607,94 @@
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "when all is said and done",
-     88
+     "Studio",
+     5
     ],
     [
-     "over harbor and city",
-     151
-    ],
-    [
-     "in the still of the night",
-     213
+     "Cabinet",
+     5
     ]
    ]
   },
   {
    "state": 34,
-   "controls_in_view": 9,
+   "controls_in_view": 8,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "when all is said and done",
-     88
+     "a heart as good as gold",
+     50
     ],
     [
-     "over harbor and city",
-     151
+     "And frogs in the pools singing",
+     112
     ],
     [
-     "in the still of the night",
-     213
+     "as sure as the sun will rise a",
+     175
     ]
    ]
   },
   {
    "state": 35,
-   "controls_in_view": 9,
+   "controls_in_view": 8,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "when all is said and done",
-     88
+     "a heart as good as gold",
+     50
     ],
     [
-     "over harbor and city",
-     151
+     "And frogs in the pools singing",
+     112
     ],
     [
-     "in the still of the night",
-     213
+     "as sure as the sun will rise a",
+     175
     ]
    ]
   },
   {
    "state": 36,
-   "controls_in_view": 9,
+   "controls_in_view": 8,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "when all is said and done",
-     88
+     "a heart as good as gold",
+     50
     ],
     [
-     "over harbor and city",
-     151
+     "And frogs in the pools singing",
+     112
     ],
     [
-     "in the still of the night",
-     213
+     "as sure as the sun will rise a",
+     175
     ]
    ]
   },
   {
    "state": 37,
-   "controls_in_view": 9,
+   "controls_in_view": 6,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "when all is said and done",
-     88
+     "And wild plum trees in tremulo",
+     -54
     ],
     [
-     "over harbor and city",
-     151
+     "And blossoms pure as the drive",
+     36
     ],
     [
-     "in the still of the night",
-     213
-    ]
-   ]
-  },
-  {
-   "state": 38,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "when all is said and done",
-     88
-    ],
-    [
-     "over harbor and city",
-     151
-    ],
-    [
-     "in the still of the night",
-     213
-    ]
-   ]
-  },
-  {
-   "state": 39,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "when all is said and done",
-     88
-    ],
-    [
-     "over harbor and city",
-     151
-    ],
-    [
-     "in the still of the night",
-     213
-    ]
-   ]
-  },
-  {
-   "state": 40,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "when all is said and done",
-     88
-    ],
-    [
-     "over harbor and city",
-     151
-    ],
-    [
-     "in the still of the night",
-     213
-    ]
-   ]
-  },
-  {
-   "state": 41,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "when all is said and done",
-     88
-    ],
-    [
-     "over harbor and city",
-     151
-    ],
-    [
-     "in the still of the night",
-     213
-    ]
-   ]
-  },
-  {
-   "state": 42,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "still as a statue",
-     -36
-    ],
-    [
-     "without a care in the world",
-     26
-    ],
-    [
-     "on silent haunches",
-     89
-    ],
-    [
-     "against all odds, come what ma",
+     "Robins will wear their feather",
      267
     ]
    ]
   },
   {
-   "state": 43,
-   "controls_in_view": 2,
+   "state": 38,
+   "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -831,12 +704,163 @@
     [
      "Cabinet",
      5
+    ],
+    [
+     "a heart as good as gold",
+     -39
+    ],
+    [
+     "And frogs in the pools singing",
+     23
+    ],
+    [
+     "as sure as the sun will rise a",
+     86
+    ],
+    [
+     "And trees all dressed in their",
+     290
+    ]
+   ]
+  },
+  {
+   "state": 39,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "against all odds, come what ma",
+     35
+    ],
+    [
+     "and time will heal it all in t",
+     98
+    ],
+    [
+     "There will come soft rains and",
+     160
+    ]
+   ]
+  },
+  {
+   "state": 40,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "against all odds, come what ma",
+     35
+    ],
+    [
+     "and time will heal it all in t",
+     98
+    ],
+    [
+     "There will come soft rains and",
+     160
+    ]
+   ]
+  },
+  {
+   "state": 41,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "against all odds, come what ma",
+     35
+    ],
+    [
+     "and time will heal it all in t",
+     98
+    ],
+    [
+     "There will come soft rains and",
+     160
+    ]
+   ]
+  },
+  {
+   "state": 42,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "against all odds, come what ma",
+     35
+    ],
+    [
+     "and time will heal it all in t",
+     98
+    ],
+    [
+     "There will come soft rains and",
+     160
+    ]
+   ]
+  },
+  {
+   "state": 43,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "against all odds, come what ma",
+     35
+    ],
+    [
+     "and time will heal it all in t",
+     98
+    ],
+    [
+     "There will come soft rains and",
+     160
     ]
    ]
   },
   {
    "state": 44,
-   "controls_in_view": 8,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -846,12 +870,24 @@
     [
      "Cabinet",
      5
+    ],
+    [
+     "against all odds, come what ma",
+     35
+    ],
+    [
+     "and time will heal it all in t",
+     98
+    ],
+    [
+     "There will come soft rains and",
+     160
     ]
    ]
   },
   {
    "state": 45,
-   "controls_in_view": 8,
+   "controls_in_view": 4,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -866,547 +902,7 @@
   },
   {
    "state": 46,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     5
-    ],
-    [
-     "Cabinet",
-     5
-    ]
-   ]
-  },
-  {
-   "state": 47,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     5
-    ],
-    [
-     "Cabinet",
-     5
-    ]
-   ]
-  },
-  {
-   "state": 48,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     5
-    ],
-    [
-     "Cabinet",
-     5
-    ]
-   ]
-  },
-  {
-   "state": 49,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     5
-    ],
-    [
-     "Cabinet",
-     5
-    ]
-   ]
-  },
-  {
-   "state": 50,
-   "controls_in_view": 10,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     11
-    ],
-    [
-     "And trees decked out in their ",
-     96
-    ],
-    [
-     "Robins will wear their feather",
-     195
-    ],
-    [
-     "Whistling their whims on a low",
-     281
-    ]
-   ]
-  },
-  {
-   "state": 51,
-   "controls_in_view": 10,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     11
-    ],
-    [
-     "And trees decked out in their ",
-     96
-    ],
-    [
-     "Robins will wear their feather",
-     195
-    ],
-    [
-     "Whistling their whims on a low",
-     281
-    ]
-   ]
-  },
-  {
-   "state": 52,
-   "controls_in_view": 10,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     11
-    ],
-    [
-     "And trees decked out in their ",
-     96
-    ],
-    [
-     "Robins will wear their feather",
-     195
-    ],
-    [
-     "Whistling their whims on a low",
-     281
-    ]
-   ]
-  },
-  {
-   "state": 53,
-   "controls_in_view": 10,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     11
-    ],
-    [
-     "And trees decked out in their ",
-     96
-    ],
-    [
-     "Robins will wear their feather",
-     195
-    ],
-    [
-     "Whistling their whims on a low",
-     281
-    ]
-   ]
-  },
-  {
-   "state": 54,
-   "controls_in_view": 10,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     11
-    ],
-    [
-     "And trees decked out in their ",
-     96
-    ],
-    [
-     "Robins will wear their feather",
-     195
-    ],
-    [
-     "Whistling their whims on a low",
-     281
-    ]
-   ]
-  },
-  {
-   "state": 55,
-   "controls_in_view": 10,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     11
-    ],
-    [
-     "And trees decked out in their ",
-     96
-    ],
-    [
-     "Robins will wear their feather",
-     195
-    ],
-    [
-     "Whistling their whims on a low",
-     281
-    ]
-   ]
-  },
-  {
-   "state": 56,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     5
-    ],
-    [
-     "Cabinet",
-     5
-    ]
-   ]
-  },
-  {
-   "state": 57,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     50
-    ],
-    [
-     "as sure as the sun will rise a",
-     112
-    ],
-    [
-     "a heart as good as gold",
-     175
-    ]
-   ]
-  },
-  {
-   "state": 58,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     50
-    ],
-    [
-     "as sure as the sun will rise a",
-     112
-    ],
-    [
-     "a heart as good as gold",
-     175
-    ]
-   ]
-  },
-  {
-   "state": 59,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     50
-    ],
-    [
-     "as sure as the sun will rise a",
-     112
-    ],
-    [
-     "a heart as good as gold",
-     175
-    ]
-   ]
-  },
-  {
-   "state": 60,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     50
-    ],
-    [
-     "as sure as the sun will rise a",
-     139
-    ],
-    [
-     "a heart as good as gold",
-     201
-    ]
-   ]
-  },
-  {
-   "state": 61,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     50
-    ],
-    [
-     "as sure as the sun will rise a",
-     112
-    ],
-    [
-     "a heart as good as gold",
-     175
-    ]
-   ]
-  },
-  {
-   "state": 62,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     50
-    ],
-    [
-     "as sure as the sun will rise a",
-     112
-    ],
-    [
-     "a heart as good as gold",
-     175
-    ]
-   ]
-  },
-  {
-   "state": 63,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     50
-    ],
-    [
-     "as sure as the sun will rise a",
-     112
-    ],
-    [
-     "a heart as good as gold",
-     175
-    ]
-   ]
-  },
-  {
-   "state": 64,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And frogs in the pools singing",
-     50
-    ],
-    [
-     "as sure as the sun will rise a",
-     112
-    ],
-    [
-     "a heart as good as gold",
-     175
-    ]
-   ]
-  },
-  {
-   "state": 65,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     5
-    ],
-    [
-     "Cabinet",
-     5
-    ]
-   ]
-  },
-  {
-   "state": 66,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And wild plum trees in tremulo",
-     -54
-    ],
-    [
-     "And trees all dressed in their",
-     36
-    ],
-    [
-     "when all is said and done",
-     267
-    ]
-   ]
-  },
-  {
-   "state": 67,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And wild plum trees in tremulo",
-     -54
-    ],
-    [
-     "And trees all dressed in their",
-     36
-    ],
-    [
-     "when all is said and done",
-     267
-    ]
-   ]
-  },
-  {
-   "state": 68,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Whistling their whims on a low",
-     22
-    ],
-    [
-     "against all odds, come what ma",
-     112
-    ],
-    [
-     "and time will heal it all in t",
-     174
-    ]
-   ]
-  },
-  {
-   "state": 69,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And not one will know of the w",
-     -63
-    ],
-    [
-     "a heart as good as gold",
-     26
-    ],
-    [
-     "as sure as the sun will rise a",
-     89
-    ],
-    [
-     "in the still of the night",
-     267
-    ]
-   ]
-  },
-  {
-   "state": 70,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And not one will know of the w",
-     -63
-    ],
-    [
-     "a heart as good as gold",
-     26
-    ],
-    [
-     "as sure as the sun will rise a",
-     89
-    ],
-    [
-     "in the still of the night",
-     267
-    ]
-   ]
-  },
-  {
-   "state": 71,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "and time will heal it all in t",
-     -1
-    ],
-    [
-     "Not one would mind, neither bi",
-     61
-    ],
-    [
-     "against all odds, come what ma",
-     151
-    ]
-   ]
-  },
-  {
-   "state": 72,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "and time will heal it all in t",
-     -1
-    ],
-    [
-     "Not one would mind, neither bi",
-     61
-    ],
-    [
-     "against all odds, come what ma",
-     151
-    ]
-   ]
-  },
-  {
-   "state": 73,
-   "controls_in_view": 6,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "And Spring herself, when she w",
-     -40
-    ],
-    [
-     "in the still of the night",
-     49
-    ],
-    [
-     "and time will heal it all in t",
-     254
-    ]
-   ]
-  },
-  {
-   "state": 74,
-   "controls_in_view": 11,
+   "controls_in_view": 13,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1418,40 +914,382 @@
      5
     ],
     [
-     "as sure as the sun will rise a",
-     -13
-    ],
-    [
-     "If mankind perished utterly;",
-     50
-    ],
-    [
-     "a heart as good as gold",
-     112
-    ]
-   ]
-  },
-  {
-   "state": 75,
-   "controls_in_view": 6,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     5
-    ],
-    [
-     "Cabinet",
-     5
-    ],
-    [
-     "against all odds, come what ma",
+     "In the desert",
      293
     ]
    ]
   },
   {
-   "state": 76,
+   "state": 47,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 48,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 49,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 50,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 51,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 52,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 53,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 54,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "In the desert",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 55,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "and time will heal it all in t",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 56,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "and time will heal it all in t",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 57,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "and time will heal it all in t",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 58,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "as sure as the sun will rise a",
+     88
+    ],
+    [
+     "a heart as good as gold",
+     151
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 59,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "as sure as the sun will rise a",
+     88
+    ],
+    [
+     "a heart as good as gold",
+     151
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 60,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "as sure as the sun will rise a",
+     88
+    ],
+    [
+     "a heart as good as gold",
+     151
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 61,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "as sure as the sun will rise a",
+     88
+    ],
+    [
+     "a heart as good as gold",
+     151
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 62,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "as sure as the sun will rise a",
+     88
+    ],
+    [
+     "a heart as good as gold",
+     151
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 63,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "as sure as the sun will rise a",
+     88
+    ],
+    [
+     "a heart as good as gold",
+     151
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     213
+    ]
+   ]
+  },
+  {
+   "state": 64,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 65,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Who, squatting upon the ground",
+     -17
+    ],
+    [
+     "Held his heart in his hands,",
+     41
+    ],
+    [
+     "And ate of it.",
+     100
+    ],
+    [
+     "I said, \"Is it good, friend?\"",
+     159
+    ],
+    [
+     "\"It is a bitter pill,\" he answ",
+     217
+    ],
+    [
+     "\"But I like it",
+     276
+    ]
+   ]
+  },
+  {
+   "state": 66,
    "controls_in_view": 6,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1464,14 +1302,180 @@
      5
     ],
     [
-     "against all odds, come what ma",
+     "And because it is my heart.\"",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 67,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "And because it is my heart.\"",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 68,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "And because it is my heart.\"",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 69,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "And because it is my heart.\"",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 70,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 71,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 72,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 73,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 74,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 75,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 76,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ],
+    [
+     "and time will heal it all in t",
      293
     ]
    ]
   },
   {
    "state": 77,
-   "controls_in_view": 6,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1483,14 +1487,14 @@
      5
     ],
     [
-     "against all odds, come what ma",
+     "and time will heal it all in t",
      293
     ]
    ]
   },
   {
    "state": 78,
-   "controls_in_view": 6,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1502,14 +1506,14 @@
      5
     ],
     [
-     "against all odds, come what ma",
+     "and time will heal it all in t",
      293
     ]
    ]
   },
   {
    "state": 79,
-   "controls_in_view": 2,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1519,12 +1523,16 @@
     [
      "Cabinet",
      5
+    ],
+    [
+     "and time will heal it all in t",
+     293
     ]
    ]
   },
   {
    "state": 80,
-   "controls_in_view": 11,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1536,84 +1544,84 @@
      5
     ],
     [
-     "so much depends",
+     "and time will heal it all in t",
      293
     ]
    ]
   },
   {
    "state": 81,
-   "controls_in_view": 11,
+   "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Studio",
-     5
+     "And sings the tune without the",
+     35
     ],
     [
-     "Cabinet",
-     5
+     "And gives you strength to carr",
+     124
     ],
     [
-     "so much depends",
-     293
+     "And lights the darkness of the",
+     213
     ]
    ]
   },
   {
    "state": 82,
-   "controls_in_view": 9,
+   "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Studio",
-     5
+     "And sings the tune without the",
+     35
     ],
     [
-     "Cabinet",
-     5
+     "And gives you strength to carr",
+     124
     ],
     [
-     "upon",
-     293
+     "And lights the darkness of the",
+     187
     ]
    ]
   },
   {
    "state": 83,
-   "controls_in_view": 9,
+   "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Studio",
-     5
+     "And sings the tune without the",
+     35
     ],
     [
-     "Cabinet",
-     5
+     "And gives you strength to carr",
+     124
     ],
     [
-     "upon",
-     293
+     "And lights the darkness of the",
+     213
     ]
    ]
   },
   {
    "state": 84,
-   "controls_in_view": 9,
+   "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Studio",
-     5
+     "And sings the tune without the",
+     35
     ],
     [
-     "Cabinet",
-     5
+     "And gives you strength to carr",
+     124
     ],
     [
-     "upon",
-     293
+     "And lights the darkness of the",
+     213
     ]
    ]
   },
@@ -1631,8 +1639,8 @@
      5
     ],
     [
-     "upon",
-     293
+     "and time will heal it all in t",
+     267
     ]
    ]
   },
@@ -1650,8 +1658,8 @@
      5
     ],
     [
-     "upon",
-     293
+     "and time will heal it all in t",
+     267
     ]
    ]
   },
@@ -1669,8 +1677,8 @@
      5
     ],
     [
-     "upon",
-     293
+     "and time will heal it all in t",
+     267
     ]
    ]
   },
@@ -1688,13 +1696,178 @@
      5
     ],
     [
-     "upon",
-     293
+     "and time will heal it all in t",
+     267
     ]
    ]
   },
   {
    "state": 89,
+   "controls_in_view": 4,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 90,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 91,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 92,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 93,
+   "controls_in_view": 6,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 94,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 95,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 96,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 97,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 98,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 99,
+   "controls_in_view": 10,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     5
+    ],
+    [
+     "Cabinet",
+     5
+    ]
+   ]
+  },
+  {
+   "state": 100,
    "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1705,16 +1878,12 @@
     [
      "Cabinet",
      5
-    ],
-    [
-     "upon",
-     293
     ]
    ]
   },
   {
-   "state": 90,
-   "controls_in_view": 8,
+   "state": 101,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1724,200 +1893,6 @@
     [
      "Cabinet",
      5
-    ],
-    [
-     "The fog comes",
-     293
-    ]
-   ]
-  },
-  {
-   "state": 91,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "on little cat feet.",
-     89
-    ],
-    [
-     "as sure as the sun will rise a",
-     151
-    ],
-    [
-     "a heart as good as gold",
-     214
-    ]
-   ]
-  },
-  {
-   "state": 92,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "on little cat feet.",
-     89
-    ],
-    [
-     "as sure as the sun will rise a",
-     151
-    ],
-    [
-     "a heart as good as gold",
-     214
-    ]
-   ]
-  },
-  {
-   "state": 93,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "on little cat feet.",
-     89
-    ],
-    [
-     "as sure as the sun will rise a",
-     151
-    ],
-    [
-     "a heart as good as gold",
-     214
-    ]
-   ]
-  },
-  {
-   "state": 94,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "on little cat feet.",
-     89
-    ],
-    [
-     "as sure as the sun will rise a",
-     151
-    ],
-    [
-     "a heart as good as gold",
-     214
-    ]
-   ]
-  },
-  {
-   "state": 95,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "on little cat feet.",
-     89
-    ],
-    [
-     "as sure as the sun will rise a",
-     151
-    ],
-    [
-     "a heart as good as gold",
-     214
-    ]
-   ]
-  },
-  {
-   "state": 96,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "on little cat feet.",
-     89
-    ],
-    [
-     "as sure as the sun will rise a",
-     151
-    ],
-    [
-     "a heart as good as gold",
-     214
-    ]
-   ]
-  },
-  {
-   "state": 97,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     5
-    ],
-    [
-     "Cabinet",
-     5
-    ],
-    [
-     "The fog comes",
-     293
-    ]
-   ]
-  },
-  {
-   "state": 98,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "on little cat feet.",
-     89
-    ],
-    [
-     "as sure as the sun will rise a",
-     151
-    ],
-    [
-     "a heart as good as gold",
-     214
-    ]
-   ]
-  },
-  {
-   "state": 99,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "on little cat feet.",
-     89
-    ],
-    [
-     "as sure as the sun will rise a",
-     151
-    ],
-    [
-     "a heart as good as gold",
-     214
-    ]
-   ]
-  },
-  {
-   "state": 100,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "on little cat feet.",
-     89
-    ],
-    [
-     "as sure as the sun will rise a",
-     151
-    ],
-    [
-     "a heart as good as gold",
-     214
     ]
    ]
   }
@@ -1933,50 +1908,67 @@
   "beside the white": 8,
   "chickens": 9,
   "Pull 8 lines": 10,
-  "and time will heal it all in the end": 11,
-  "against all odds, come what may": 12,
-  "a heart as good as gold": 13,
-  "as sure as the sun will rise again": 14,
-  "Skip to the game": 15,
-  "in the still of the night": 16,
-  "when all is said and done": 17,
-  "washed by the rain": 18,
-  "sparkling in the sun": 19,
-  "glazed with rain": 20,
-  "Take the impression": 21,
-  "Next form": 22,
-  "The fog comes": 23,
-  "on little cat feet.": 24,
-  "It sits there, large as life,": 25,
-  "over harbor and city": 26,
-  "as quiet as a mouse": 27,
-  "and then moves on.": 28,
-  "Pull 6 lines": 29,
-  "It sits and bides its time": 30,
-  "It sits as still as death": 31,
-  "It sits looking": 32,
-  "still as a statue": 33,
-  "without a care in the world": 34,
-  "on silent haunches": 35,
-  "Set this one again": 46,
-  "Pull nothing, take the impression": 47,
-  "There will come soft rains and the smell": 49,
-  "And frogs in the pools singing at night,": 50,
-  "And trees decked out in their Sunday whi": 51,
-  "Robins will wear their feathery fire,": 52,
-  "Whistling their whims on a low fence-wir": 53,
-  "And not one will know of the war, not on": 54,
-  "Will care at last when it is done.": 55,
-  "Not one would mind, neither bird nor tre": 56,
-  "If mankind perished utterly;": 57,
-  "And Spring herself, when she woke at daw": 58,
-  "Would scarcely know that we were gone.": 59,
-  "Pull 11 lines": 60,
-  "And blossoms pure as the driven white;": 61,
-  "And wild plum trees in tremulous white;": 62,
-  "And trees all dressed in their purest wh": 63,
-  "Pull 1 line": 83,
-  "Pull 2 lines": 91,
-  "Pull 3 lines": 106
+  "against all odds, come what may": 11,
+  "and time will heal it all in the end": 12,
+  "as sure as the sun will rise again": 13,
+  "a heart as good as gold": 14,
+  "Take the impression": 15,
+  "Next form": 16,
+  "The fog comes": 17,
+  "on little cat feet.": 18,
+  "It sits there, large as life,": 19,
+  "over harbor and city": 20,
+  "as quiet as a mouse": 21,
+  "and then moves on.": 22,
+  "Pull 6 lines": 23,
+  "Skip to the game": 24,
+  "It sits as still as death": 25,
+  "It sits and bides its time": 26,
+  "It sits looking": 27,
+  "when all is said and done": 28,
+  "Set this one again": 29,
+  "Pull nothing, take the impression": 30,
+  "There will come soft rains and the smell": 32,
+  "And frogs in the pools singing at night,": 33,
+  "And trees decked out in their Sunday whi": 34,
+  "Robins will wear their feathery fire,": 35,
+  "Pull 4 lines": 36,
+  "And trees all dressed in their purest wh": 37,
+  "And wild plum trees in tremulous white;": 38,
+  "And blossoms pure as the driven white;": 39,
+  "in the still of the night": 40,
+  "Whistling their whims on a low fence-wir": 50,
+  "In the desert": 52,
+  "I saw a creature, ugly as sin,": 53,
+  "Who, squatting upon the ground,": 54,
+  "Held his heart in his hands,": 55,
+  "And ate of it.": 56,
+  "I said, \"Is it good, friend?\"": 57,
+  "\"It is a bitter pill,\" he answered;": 58,
+  "\"But I like it": 59,
+  "Because it is bitter,": 60,
+  "I saw a creature, mean as a snake,": 61,
+  "I saw a creature, naked, bestial,": 62,
+  "I saw a creature, wild and free,": 63,
+  "\"It is bitter\u2014bitter,\" he answered;": 64,
+  "\"It is hard to swallow,\" he answered;": 65,
+  "\"It is a taste of my own medicine,\" he a": 66,
+  "And because it is my heart.\"": 74,
+  "Pull 1 line": 75,
+  "\"Hope\" is the thing with feathers\u2014": 82,
+  "That perches in the soul\u2014": 83,
+  "And lifts you when you\u2019re feeling down\u2014": 84,
+  "And never stops\u2014at all\u2014": 85,
+  "Pull 3 lines": 87,
+  "And sings the tune without the words\u2014": 88,
+  "And gives you strength to carry on\u2014": 89,
+  "And lights the darkness of the soul\u2014": 90,
+  "If we must die, let it not be like hogs": 114,
+  "Hunted and driven to a hopeless spot,": 115,
+  "While round us bark the mad and hungry d": 116,
+  "Making their mock at our accurs\u00e8d lot.": 117,
+  "If we must die, O let us nobly die,": 118,
+  "So that our lifeblood be not vainly bled": 119,
+  "Hunted and penned in an inglorious spot,": 120
  }
 }

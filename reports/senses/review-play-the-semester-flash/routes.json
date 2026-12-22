@@ -1,0 +1,15 @@
+[
+ {
+  "id": "instructor",
+  "persona": "Instructor",
+  "goal": "#instructor",
+  "reached": true,
+  "seconds": 0.7,
+  "inputs": 1,
+  "passed": [
+   "role",
+   "instructor"
+  ],
+  "expect": true
+ }
+]

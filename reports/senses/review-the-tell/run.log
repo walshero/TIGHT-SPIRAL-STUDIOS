@@ -1,35 +1,51 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./review-the-tell.html
-  SENSES CRAWL  review-the-tell.html  md5 9dfd854e7b2eb5c823aeb2b633ae692c
-    states 9 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+  SENSES CRAWL  review-the-tell.html  md5 cf064ab275af9b2657b3fb27831b0a11
+    states 8 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage SHALLOW  3/4 screens reached: scene, lens, board  (never reached: close)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-the-tell/manifest.json
+-- goal routes
+  ROUTE close (Completer) REACHED #close in 9.8 s, 18 inputs
+  coverage with routes FULL  4/4
 -- ears
-  STUDIO EARS · LAYER 1  review-the-tell.html  md5 9dfd854e7b2eb5c823aeb2b633ae692c
+  STUDIO EARS · LAYER 1  review-the-tell.html  md5 cf064ab275af9b2657b3fb27831b0a11
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-the-tell.html  md5 9dfd854e7b2eb5c823aeb2b633ae692c  (120 taps, 9 states)
-  HALT  P1 verb in view: core verb 'A prior reader tagged this. Call the move: where it had hung' needed a scroll again after the first tap
-  HALT  P1 verb in view: core verb 'Read it the other way' needed a scroll again after the first tap
-  HALT  P3 shallow: never reached close
-  VERDICT HALT
+  STUDIO FINGERS · PLAY  review-the-tell.html  md5 cf064ab275af9b2657b3fb27831b0a11  (120 taps, 8 states)
+  VERDICT PASS
 -- feel
   FEEL PROBE  review-the-tell.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 134  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 133  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./review-the-tell.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 2 defect(s):
+       HALT — 1 defect(s):
          IMAGE_FLOOR [default] first screen is 21% image (floor 50). 2 scene element(s): svg, svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
-         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 26px on the X axis. A word outside its box is a word the reader has to chase.
     === 1 of 1 at HALT ===
 -- personas
-  PERSONAS  review-the-tell.html  md5 9dfd854e7b2eb5c823aeb2b633ae692c
-    sighted.md 191 lines · ear.md 183 lines · fingers-states.json: 8 under-floor targets across 9 states
+  PERSONAS  review-the-tell.html  md5 cf064ab275af9b2657b3fb27831b0a11
+    sighted.md 184 lines · ear.md 178 lines · fingers-states.json: 6 under-floor targets across 8 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-the-tell; they predict, the founder's play grades)
 exit=1

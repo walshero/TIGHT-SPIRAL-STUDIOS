@@ -1,0 +1,17 @@
+[
+ {
+  "id": "close",
+  "persona": "Completer",
+  "goal": "#close",
+  "reached": true,
+  "seconds": 9.8,
+  "inputs": 18,
+  "passed": [
+   "scene",
+   "lens",
+   "board",
+   "close"
+  ],
+  "expect": true
+ }
+]

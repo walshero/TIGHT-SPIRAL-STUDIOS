@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-fys_fys-treasure-trove.html
 
-build review-fys_fys-treasure-trove.html · md5 675e02def5e79e54cebd70ec7d7c9294 · crawled 2026-12-14T18:33:41+0000 · viewport 400x840
+build review-fys_fys-treasure-trove.html · md5 4db9a1f3798a23f1c5d4ebe88040c6d4 · crawled 2026-12-22T03:34:57+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -22,7 +22,7 @@ Tab stops: Skip to the map legend (contents) -> The studio -> The cabinet -> The
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 22, 2026
 - banner "The FYS Treasure Trove title map":
   - img "An illustrated treasure map of an island archipelago representing the First-Year Seminar program, with a compass rose, dotted route, and an X marking the trove.": "N"
   - text: MassBay Community College · First-Year Seminar
@@ -62,7 +62,7 @@ Tab stops: Skip to the map legend (contents) -> The studio -> The cabinet -> The
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 22, 2026
 - banner "The FYS Treasure Trove title map":
   - img "An illustrated treasure map of an island archipelago representing the First-Year Seminar program, with a compass rose, dotted route, and an X marking the trove.": "N"
   - text: MassBay Community College · First-Year Seminar
@@ -102,7 +102,7 @@ Tab stops: Skip to the map legend (contents) -> The studio -> The cabinet -> The
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 14, 2026
+- paragraph: Last updated December 22, 2026
 - banner "The FYS Treasure Trove title map":
   - img "An illustrated treasure map of an island archipelago representing the First-Year Seminar program, with a compass rose, dotted route, and an X marking the trove.": "N"
   - text: MassBay Community College · First-Year Seminar

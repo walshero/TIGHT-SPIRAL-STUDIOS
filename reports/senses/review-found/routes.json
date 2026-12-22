@@ -1,0 +1,29 @@
+[
+ {
+  "id": "table",
+  "persona": "Explorer",
+  "goal": "#s-table",
+  "reached": true,
+  "seconds": 1.5,
+  "inputs": 3,
+  "passed": [
+   "s-shelf",
+   "s-table"
+  ],
+  "expect": true
+ },
+ {
+  "id": "poem",
+  "persona": "Completer",
+  "goal": "#s-poem",
+  "reached": true,
+  "seconds": 4.4,
+  "inputs": 13,
+  "passed": [
+   "s-shelf",
+   "s-table",
+   "s-poem"
+  ],
+  "expect": true
+ }
+]

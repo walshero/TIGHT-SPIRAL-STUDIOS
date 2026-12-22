@@ -1,42 +1,48 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./review-play-the-semester.html
-  SENSES CRAWL  review-play-the-semester.html  md5 546cdcbd9e016286422dd72c8cf21ab3
+  SENSES CRAWL  review-play-the-semester.html  md5 3a5c45cafc245c7d99938de21ec5a5b1
     states 5 · steps 120 · audio sources 0 · page errors 0 · external requests 0
-    coverage FULL  5/5 screens reached: river, w1, w2, w3, w4
+    coverage FULL  5/5 screens reached: river, w1, w4, w2, w3
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-play-the-semester/manifest.json
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/play-the-semester.json)
 -- ears
-  STUDIO EARS · LAYER 1  review-play-the-semester.html  md5 546cdcbd9e016286422dd72c8cf21ab3
+  STUDIO EARS · LAYER 1  review-play-the-semester.html  md5 3a5c45cafc245c7d99938de21ec5a5b1
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-play-the-semester.html  md5 546cdcbd9e016286422dd72c8cf21ab3  (120 taps, 5 states)
-  HALT  P2 path in view: 'WORKSHOP 3 · WEEKS 4–5The 10-Minute PlayTension on a small s' (river -> w3) needed a scroll
-  HALT  P2 path in view: 'WORKSHOP 4 · WEEK 6 · YOU ARE HEREFlash FictionThe whole sto' (river -> w4) needed a scroll
-  VERDICT HALT
+  STUDIO FINGERS · PLAY  review-play-the-semester.html  md5 3a5c45cafc245c7d99938de21ec5a5b1  (120 taps, 5 states)
+  VERDICT PASS
 -- feel
   FEEL PROBE  review-play-the-semester.html
-    taps 2  answered 2  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
-    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
-  Call log:
-    -
-    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
-  Call log:
-    -
-    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
-  Call log:
-    -
+    taps 5  answered 5  median first answer ~60 ms
+    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./review-play-the-semester.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
-         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 40px on the X axis. A word outside its box is a word the reader has to chase.
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-play-the-semester.html  md5 546cdcbd9e016286422dd72c8cf21ab3
+  PERSONAS  review-play-the-semester.html  md5 3a5c45cafc245c7d99938de21ec5a5b1
     sighted.md 163 lines · ear.md 163 lines · fingers-states.json: 0 under-floor targets across 5 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-play-the-semester; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-play-the-semester; they predict, the founder's play grades)
+exit=0

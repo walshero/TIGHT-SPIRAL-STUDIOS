@@ -1,5 +1,5 @@
 {
- "stamp": "build review-play-the-semester.html \u00b7 md5 546cdcbd9e016286422dd72c8cf21ab3 \u00b7 crawled 2026-12-14T18:19:02+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-play-the-semester.html \u00b7 md5 3a5c45cafc245c7d99938de21ec5a5b1 \u00b7 crawled 2026-12-22T03:34:25+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -8,7 +8,7 @@
  "per_state": [
   {
    "state": 0,
-   "controls_in_view": 4,
+   "controls_in_view": 6,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -23,7 +23,7 @@
   },
   {
    "state": 1,
-   "controls_in_view": 2,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -33,12 +33,16 @@
     [
      "The cabinet",
      9
+    ],
+    [
+     "WORKSHOP 4 \u00b7 WEEK 6 \u00b7 YOU ARE ",
+     -99
     ]
    ]
   },
   {
    "state": 2,
-   "controls_in_view": 2,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -48,12 +52,16 @@
     [
      "The cabinet",
      9
+    ],
+    [
+     "WORKSHOP 4 \u00b7 WEEK 6 \u00b7 YOU ARE ",
+     -110
     ]
    ]
   },
   {
    "state": 3,
-   "controls_in_view": 2,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -63,12 +71,16 @@
     [
      "The cabinet",
      9
+    ],
+    [
+     "WORKSHOP 4 \u00b7 WEEK 6 \u00b7 YOU ARE ",
+     -99
     ]
    ]
   },
   {
    "state": 4,
-   "controls_in_view": 2,
+   "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -78,15 +90,19 @@
     [
      "The cabinet",
      9
+    ],
+    [
+     "WORKSHOP 4 \u00b7 WEEK 6 \u00b7 YOU ARE ",
+     -99
     ]
    ]
   }
  ],
  "taps_to_first_press_of": {
   "WORKSHOP 1 \u00b7 WEEKS 1\u20133Creative Nonfictio": 1,
-  "Back to the river": 2,
+  "WORKSHOP 4 \u00b7 WEEK 6 \u00b7 YOU ARE HEREFlash ": 2,
   "WORKSHOP 2 \u00b7 WEEKS 3\u20134PoetryWhere I'm Fr": 3,
-  "WORKSHOP 3 \u00b7 WEEKS 4\u20135The 10-Minute Play": 5,
-  "WORKSHOP 4 \u00b7 WEEK 6 \u00b7 YOU ARE HEREFlash ": 7
+  "WORKSHOP 3 \u00b7 WEEKS 4\u20135The 10-Minute Play": 4,
+  "Back to the river": 5
  }
 }
