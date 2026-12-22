@@ -1,36 +1,22 @@
 {
  "build": "./review-play-the-semester.html",
- "taps": 5,
- "answered": 5,
+ "taps": 2,
+ "answered": 2,
  "median_first_ms": 60,
  "frames": 67,
  "p50_ms": 16.7,
- "p95_ms": 16.8,
+ "p95_ms": 16.7,
  "longest_task_ms": 0,
  "halts": [],
- "warns": [],
+ "warns": [
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
+ ],
  "rows": [
   {
    "control": "button",
    "label": "WORKSHOP 1 \u00b7 WEEKS 1\u20133Creative",
-   "first_ms": 60,
-   "ambient": 0.0
-  },
-  {
-   "control": "button",
-   "label": "WORKSHOP 2 \u00b7 WEEKS 3\u20134PoetryWh",
-   "first_ms": 60,
-   "ambient": 0.0
-  },
-  {
-   "control": "button",
-   "label": "WORKSHOP 3 \u00b7 WEEKS 4\u20135The 10-M",
-   "first_ms": 60,
-   "ambient": 0.0
-  },
-  {
-   "control": "button",
-   "label": "WORKSHOP 4 \u00b7 WEEK 6 \u00b7 YOU ARE ",
    "first_ms": 60,
    "ambient": 0.0
   },

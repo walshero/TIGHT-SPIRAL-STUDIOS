@@ -16,23 +16,32 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./review-play-the-semester.html
-  SENSES CRAWL  review-play-the-semester.html  md5 3a5c45cafc245c7d99938de21ec5a5b1
+  SENSES CRAWL  review-play-the-semester.html  md5 89b3623e9049f540de228586fbffe9d5
     states 5 · steps 120 · audio sources 0 · page errors 0 · external requests 0
-    coverage FULL  5/5 screens reached: river, w1, w4, w2, w3
+    coverage FULL  5/5 screens reached: river, w1, w2, w3, w4
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-play-the-semester/manifest.json
 -- goal routes
   no goal routes yet (studio-senses/goal-routes/play-the-semester.json)
 -- ears
-  STUDIO EARS · LAYER 1  review-play-the-semester.html  md5 3a5c45cafc245c7d99938de21ec5a5b1
+  STUDIO EARS · LAYER 1  review-play-the-semester.html  md5 89b3623e9049f540de228586fbffe9d5
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-play-the-semester.html  md5 3a5c45cafc245c7d99938de21ec5a5b1  (120 taps, 5 states)
+  STUDIO FINGERS · PLAY  review-play-the-semester.html  md5 89b3623e9049f540de228586fbffe9d5  (120 taps, 5 states)
   VERDICT PASS
 -- feel
   FEEL PROBE  review-play-the-semester.html
-    taps 5  answered 5  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    taps 2  answered 2  median first answer ~60 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
+    WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
+  Call log:
+    -
     == PASS
 -- access
   access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
@@ -42,7 +51,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- eyes
     === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-play-the-semester.html  md5 3a5c45cafc245c7d99938de21ec5a5b1
+  PERSONAS  review-play-the-semester.html  md5 89b3623e9049f540de228586fbffe9d5
     sighted.md 163 lines · ear.md 163 lines · fingers-states.json: 0 under-floor targets across 5 states
 == SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-play-the-semester; they predict, the founder's play grades)
 exit=0

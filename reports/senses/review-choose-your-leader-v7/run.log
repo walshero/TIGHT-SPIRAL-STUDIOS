@@ -16,8 +16,8 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./review-choose-your-leader-v7.html
-  SENSES CRAWL  review-choose-your-leader-v7.html  md5 abeae703b7e614ed10736d9b41b110eb
-    states 19 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+  SENSES CRAWL  review-choose-your-leader-v7.html  md5 7c91cd3afa771a0f5b9eeb8f2eba7cb1
+    states 16 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage SHALLOW  6/8 screens reached: s-entry, s-room, s-address, s-record, s-drop, s-walk  (never reached: s-shift, s-arc)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-choose-your-leader-v7/manifest.json
 -- goal routes
@@ -26,16 +26,16 @@ access-selftest: ACCESS SELF-TEST PASSED
   ROUTE skip (Skipper) held: #s-shift not reached in 0.7 s, as it should be
   coverage with routes FULL  8/8
 -- ears
-  STUDIO EARS · LAYER 1  review-choose-your-leader-v7.html  md5 abeae703b7e614ed10736d9b41b110eb
+  STUDIO EARS · LAYER 1  review-choose-your-leader-v7.html  md5 7c91cd3afa771a0f5b9eeb8f2eba7cb1
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-choose-your-leader-v7.html  md5 abeae703b7e614ed10736d9b41b110eb  (120 taps, 19 states)
+  STUDIO FINGERS · PLAY  review-choose-your-leader-v7.html  md5 7c91cd3afa771a0f5b9eeb8f2eba7cb1  (120 taps, 16 states)
   VERDICT PASS
 -- feel
   FEEL PROBE  review-choose-your-leader-v7.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 230  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 215  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- access
   access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
@@ -45,7 +45,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- eyes
     === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-choose-your-leader-v7.html  md5 abeae703b7e614ed10736d9b41b110eb
-    sighted.md 261 lines · ear.md 233 lines · fingers-states.json: 0 under-floor targets across 19 states
+  PERSONAS  review-choose-your-leader-v7.html  md5 7c91cd3afa771a0f5b9eeb8f2eba7cb1
+    sighted.md 240 lines · ear.md 218 lines · fingers-states.json: 0 under-floor targets across 16 states
 == SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-choose-your-leader-v7; they predict, the founder's play grades)
 exit=0

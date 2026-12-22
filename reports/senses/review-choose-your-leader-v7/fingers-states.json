@@ -1,5 +1,5 @@
 {
- "stamp": "build review-choose-your-leader-v7.html \u00b7 md5 abeae703b7e614ed10736d9b41b110eb \u00b7 crawled 2026-12-22T03:34:40+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-choose-your-leader-v7.html \u00b7 md5 7c91cd3afa771a0f5b9eeb8f2eba7cb1 \u00b7 crawled 2026-12-22T03:51:18+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -86,7 +86,7 @@
   },
   {
    "state": 13,
-   "controls_in_view": 11,
+   "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
@@ -98,25 +98,7 @@
   },
   {
    "state": 15,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 16,
    "controls_in_view": 11,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 17,
-   "controls_in_view": 11,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 18,
-   "controls_in_view": 8,
    "under_tap_floor": [],
    "above_thumb_arc": []
   }
@@ -142,7 +124,7 @@
   "Text A": 18,
   "Text A+": 19,
   "Leave the game": 20,
-  "Mostly": 25,
-  "Fully": 26
+  "Mostly": 24,
+  "Fully": 25
  }
 }
