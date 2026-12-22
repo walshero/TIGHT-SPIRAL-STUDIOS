@@ -1,0 +1,27 @@
+# BUILD CARD: table-four.html
+CHANGE: v14. One Friday becomes three Fridays (what you notice is remembered and lets you set tables before the doors open; a table left wronged and not made right does not come back), the cascade becomes a map of the book's connections that reorders the night when a beat is missed, and the player can act before a table asks and make amends in the book's order, with Adjusted Real Covers on the end screen. Founder chose all three on 2026-12-22 ("All three"). New lines in his voice are marked gaps (data-gap 1-3).
+
+## DIRECTOR
+Seats: Rhetorical Situation Director (brief), Creative Director (spine, HALT), Shot Director (seated: held card, empty-table drawing, taller number tents)
+Who sees this screen: the founder first, then a reader of the Wallers' book on a phone. They arrive knowing v13's single night: tap the table that is shaking to serve it, tap a quiet table to notice it.
+What the change must do: turn noticing into memory that pays off by Friday two. A table you wronged and did not make right should be missed. The night should bend where you dropped a beat, so the book's "Everything's Connected" is something you play, not text you read.
+Studio pieces reused: the table-four.html header (v14 plan, verbatim-kept list); claude/CHOREOGRAPHED-CHAOS-SUITE-2026-09-29.md (Table Four v2 graph, the book's connection list, canon notes); SESSION-2026-07-26.md (permission, two open Waller questions); claude/CHOREOGRAPHED-CHAOS-ART-SPEC-2026-09-29.md s3 and s1; art-gate.py; the grep of founder-vision, founder-canon and TSP_Ledger (no Table Four rulings, only a v12 lab note). There is no convening file.
+Spine and rulings checked: the spine is "Every plate went out. That was never the game": attention turns a table number into a regular. Three Fridays serve the book's stranger-to-regular arc. But v14 settles the Wallers' open question 2 (next-visit cost) by design, and it now plays the cellar run they questioned three times a game.
+Target feeling: narrative (regulars across visits) and discovery (the night reorders where you dropped a beat).
+Freedom protected: to fail and to experiment: Not now, Back a beat and a correct make-right keep a lost table recoverable within the night.
+Heuristic sweep: A1 fail: the table focus ring is 1.06:1 on the dark field, and the focus outline on Open the doors and the amends buttons is 1.1:1 on paper. H8/L3 fail: noticing, acting ahead and every amends attempt silently cost the shouting beat. L2 weak: a made-right table still counts against Adjusted Real Covers. H1 minor: "Nothing new here" changes nothing on screen. Rest pass or n/a.
+Evidence: FETCH_HEAD:reports/senses/review-table-four/run.log (md5 e35cbc35, eyes HALT); sighted.md states 2, 9, 13, 25, 41 and step 103; ear.md lines 255-528; table-four.html:56, :100, :170, :216, :235, :326-351, :533, :591; art-gate.py HALT (211,357 B of unprovenanced SVG, same on v13); a 150,000-play random run with a DOM stub found at most 3 of 5 regulars.
+Bet and test: If what you notice on Friday one lets you set table four before Friday two opens, and a wronged table stays gone, then players spend the bar and door beats noticing the quiet tables. It is wrong if a playtest shows players serving only the shouting table for three Fridays, or making it right and then losing the shouting table, so that amends read as not worth it.
+Notes for the builder: The four senses fixes are in the code (md5 5925f23f): 30-unit tents, dashed ring, header wrap, --ink text-only. The dark-mode ring is not fixed. Clear the art lane yourself: art-execution-gate.py needs playwright, which is missing here and was not installed.
+Verdict: HALT. art-gate.py fails on a changed scene (the builder clears it with the lane mark). Founder question: v14 makes a wrong cost the next visit, which is the answer to the Wallers' open July question 2 before they have given it. Ship it to the play lane now, or ask them first?
+SIGNED Director: director-helper-t4v14 (subagent), not the builder, 2026-12-22
+
+## BUILDER RESPONSE (2026-12-22, md5 8bbbb0d7)
+- Focus: tables now get a dashed outline in var(--rule) plus the dashed ring (light and dark); Open the doors and the amends buttons use var(--rule) outlines.
+- Silent cost: every move that is not serving now says on the slip which table went unanswered meanwhile. The end screen says a made-right table is back next Friday but still counts against tonight's covers.
+- Repeats: once the window two-top is known by name, later Fridays skip its "not spoken to by name" beat and the chain says you knew them. Other repeated beat lines (the plate under the lamp) are left for the founder: per-Friday variants are his lines to write.
+- Book fidelity: edge wording now follows the book (the manager covering the bar leaves the host stand empty; bus staff and host, through the next guest). The closing line "Every plate went out" prints only when no table was lost. The corner table can now become a regular (set-up after all three details: number the seats so any runner can take the plate, the book's table-and-seat numbers).
+- Art lane: provenance written on the room svg (data-art: cover vectors DAM_225222 v6, used with permission; room drawn in the cover line style). Not claimed as studio-cut: art-execution-gate.py needs a browser. Same lane debt as v13. Open.
+
+## PRODUCER
+Not signed. v14 is a review copy only (play lane review/table-four.html). The play lane root still serves v12 (md5 1ddab675). Promotion waits on the founder's word and the director's founder question.
