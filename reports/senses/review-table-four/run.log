@@ -16,24 +16,24 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./review-table-four.html
-  SENSES CRAWL  review-table-four.html  md5 e35cbc352d43d6fa698794bce226443a
-    states 51 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+  SENSES CRAWL  review-table-four.html  md5 5925f23f2db7c0ee9b6b61c4e6c55d70
+    states 45 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-table-four/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- goal routes
   no goal routes yet (studio-senses/goal-routes/table-four.json)
 -- ears
-  STUDIO EARS · LAYER 1  review-table-four.html  md5 e35cbc352d43d6fa698794bce226443a
+  STUDIO EARS · LAYER 1  review-table-four.html  md5 5925f23f2db7c0ee9b6b61c4e6c55d70
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-table-four.html  md5 e35cbc352d43d6fa698794bce226443a  (120 taps, 51 states)
+  STUDIO FINGERS · PLAY  review-table-four.html  md5 5925f23f2db7c0ee9b6b61c4e6c55d70  (120 taps, 45 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-table-four.html
     taps 5  answered 5  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 68  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN F2 SLOW_ANSWER g "The host stand at the door" first answered at ~400 ms (aim under 100)
     == PASS
 -- access
@@ -42,23 +42,11 @@ access-selftest: ACCESS SELF-TEST PASSED
   PASS ./review-table-four.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 11 defect(s):
-         CONTRAST [default] text "1" = 3.6:1 on IMAGE/GRADIENT (floor 4.5)
-         CONTRAST [default] text "3" = 1.7:1 on IMAGE/GRADIENT (floor 4.5)
-         CONTRAST [prefers-dark] text "1" = 3.6:1 on IMAGE/GRADIENT (floor 4.5)
-         CONTRAST [prefers-dark] text "3" = 1.7:1 on IMAGE/GRADIENT (floor 4.5)
-         TOKEN_ROLE --ink is BOTH text and decoration. Light may be dim; text may not. Split it.
+       HALT — 1 defect(s):
          FOCUS [default] g has no visible focus ring
-         ESCAPED_TEXT [default x1.5] h1.ttl "Table Four" leaves header.se-chrome by 36px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x1.5] span.ver "v14" leaves header.se-chrome by 11px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] a.tab "Cabinet" leaves header.se-chrome by 17px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] h1.ttl "Table Four" leaves header.se-chrome by 101px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] span.ver "v14" leaves header.se-chrome by 76px on the X axis. A word outside its box is a word the reader has to chase.
-       ADAPTIVITY — 12 advisory (not a HALT; OS §3.1 selectable profiles):
-         ... +2 more
     === 1 of 1 at HALT ===
 -- personas
-  PERSONAS  review-table-four.html  md5 e35cbc352d43d6fa698794bce226443a
-    sighted.md 485 lines · ear.md 392 lines · fingers-states.json: 0 under-floor targets across 51 states
+  PERSONAS  review-table-four.html  md5 5925f23f2db7c0ee9b6b61c4e6c55d70
+    sighted.md 443 lines · ear.md 362 lines · fingers-states.json: 0 under-floor targets across 45 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-table-four; they predict, the founder's play grades)
 exit=1

@@ -1,5 +1,5 @@
 {
- "stamp": "build review-table-four.html \u00b7 md5 e35cbc352d43d6fa698794bce226443a \u00b7 crawled 2026-12-22T20:56:07+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-table-four.html \u00b7 md5 5925f23f2db7c0ee9b6b61c4e6c55d70 \u00b7 crawled 2026-12-22T21:04:24+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -21,19 +21,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Nee",
-     142
+     162
     ]
    ]
   },
@@ -52,19 +52,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Qui",
-     146
+     165
     ]
    ]
   },
@@ -83,19 +83,19 @@
     ],
     [
      "The bar. Needs you now. Tap to",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Qui",
-     146
+     165
     ]
    ]
   },
@@ -114,19 +114,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Qui",
-     146
+     165
     ]
    ]
   },
@@ -145,19 +145,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Qui",
-     146
+     165
     ]
    ]
   },
@@ -176,19 +176,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Qui",
-     146
+     165
     ]
    ]
   },
@@ -207,19 +207,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Qui",
-     146
+     165
     ]
    ]
   },
@@ -238,25 +238,25 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Qui",
-     146
+     165
     ]
    ]
   },
   {
    "state": 8,
-   "controls_in_view": 13,
+   "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -269,19 +269,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Qui",
-     146
+     165
     ]
    ]
   },
@@ -300,19 +300,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Qui",
-     146
+     165
     ]
    ]
   },
@@ -331,19 +331,19 @@
     ],
     [
      "The bar. Needs you now. Tap to",
-     132
+     157
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Qui",
-     146
+     165
     ]
    ]
   },
@@ -362,25 +362,25 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Som",
-     146
+     165
     ]
    ]
   },
   {
    "state": 12,
-   "controls_in_view": 13,
+   "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -393,25 +393,25 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Som",
-     146
+     165
     ]
    ]
   },
   {
    "state": 13,
-   "controls_in_view": 13,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -424,19 +424,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Som",
-     146
+     165
     ]
    ]
   },
@@ -455,19 +455,19 @@
     ],
     [
      "The bar. Needs you now. Tap to",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Som",
-     146
+     165
     ]
    ]
   },
@@ -486,19 +486,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Som",
-     146
+     165
     ]
    ]
   },
@@ -517,24 +517,55 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Som",
-     146
+     165
     ]
    ]
   },
   {
    "state": 17,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     8
+    ],
+    [
+     "Cabinet",
+     8
+    ],
+    [
+     "The bar",
+     158
+    ],
+    [
+     "Table 3, Four-top, working din",
+     267
+    ],
+    [
+     "Table 4, The family , two chil",
+     172
+    ],
+    [
+     "Table 5, The corner table. Som",
+     165
+    ]
+   ]
+  },
+  {
+   "state": 18,
    "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -548,46 +579,15 @@
     ],
     [
      "Table 1, Two-top by the window",
-     112
+     106
     ],
     [
      "Table 2, The wall table. Needs",
-     92
+     85
     ],
     [
      "Table 3, Four-top, working din",
-     -9
-    ]
-   ]
-  },
-  {
-   "state": 18,
-   "controls_in_view": 13,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     8
-    ],
-    [
-     "Cabinet",
-     8
-    ],
-    [
-     "The bar",
-     132
-    ],
-    [
-     "Table 3, Four-top, working din",
-     248
-    ],
-    [
-     "Table 4, The family , two chil",
-     152
-    ],
-    [
-     "Table 5, The corner table. Som",
-     146
+     -16
     ]
    ]
   },
@@ -606,19 +606,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     264
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Som",
-     146
+     165
     ]
    ]
   },
@@ -637,19 +637,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Som",
-     146
+     165
     ]
    ]
   },
@@ -668,24 +668,55 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Som",
-     146
+     165
     ]
    ]
   },
   {
    "state": 22,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     8
+    ],
+    [
+     "Cabinet",
+     8
+    ],
+    [
+     "The bar",
+     158
+    ],
+    [
+     "Table 3, Four-top, working din",
+     267
+    ],
+    [
+     "Table 4, The family , two chil",
+     172
+    ],
+    [
+     "Table 5, The corner table. Som",
+     165
+    ]
+   ]
+  },
+  {
+   "state": 23,
    "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -699,24 +730,24 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
-     "Table 5, The corner table. The",
-     146
+     "Table 5, The corner table. Som",
+     165
     ]
    ]
   },
   {
-   "state": 23,
+   "state": 24,
    "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -730,24 +761,24 @@
     ],
     [
      "The bar. Needs you now. Tap to",
-     131
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. The",
-     146
+     165
     ]
    ]
   },
   {
-   "state": 24,
+   "state": 25,
    "controls_in_view": 13,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -760,25 +791,56 @@
      8
     ],
     [
-     "The bar. Needs you now. Tap to",
-     131
+     "The bar",
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Qui",
-     146
+     165
     ]
    ]
   },
   {
-   "state": 25,
+   "state": 26,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     8
+    ],
+    [
+     "Cabinet",
+     8
+    ],
+    [
+     "The bar",
+     158
+    ],
+    [
+     "Table 3, Four-top, working din",
+     267
+    ],
+    [
+     "Table 4, The family , two chil",
+     172
+    ],
+    [
+     "Table 5, The corner table. Qui",
+     165
+    ]
+   ]
+  },
+  {
+   "state": 27,
    "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -792,87 +854,25 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
      "Table 5, The corner table. Qui",
-     146
-    ]
-   ]
-  },
-  {
-   "state": 26,
-   "controls_in_view": 13,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     8
-    ],
-    [
-     "Cabinet",
-     8
-    ],
-    [
-     "The bar",
-     132
-    ],
-    [
-     "Table 3, Four-top, working din",
-     248
-    ],
-    [
-     "Table 4, The family , two chil",
-     149
-    ],
-    [
-     "Table 5, The corner table. Qui",
-     146
-    ]
-   ]
-  },
-  {
-   "state": 27,
-   "controls_in_view": 13,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     8
-    ],
-    [
-     "Cabinet",
-     8
-    ],
-    [
-     "The bar",
-     132
-    ],
-    [
-     "Table 3, Four-top, working din",
-     248
-    ],
-    [
-     "Table 4, The family , two chil",
-     152
-    ],
-    [
-     "Table 5, The corner table. Qui",
-     146
+     165
     ]
    ]
   },
   {
    "state": 28,
-   "controls_in_view": 13,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -885,86 +885,24 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
-     "Table 5, The corner table. Qui",
-     146
+     "Table 5, The corner table. Som",
+     165
     ]
    ]
   },
   {
    "state": 29,
-   "controls_in_view": 13,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     8
-    ],
-    [
-     "Cabinet",
-     8
-    ],
-    [
-     "The bar",
-     132
-    ],
-    [
-     "Table 3, Four-top, working din",
-     248
-    ],
-    [
-     "Table 4, The family , two chil",
-     152
-    ],
-    [
-     "Table 5, The corner table. Qui",
-     146
-    ]
-   ]
-  },
-  {
-   "state": 30,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     8
-    ],
-    [
-     "Cabinet",
-     8
-    ],
-    [
-     "The bar",
-     132
-    ],
-    [
-     "Table 3, Four-top, working din",
-     248
-    ],
-    [
-     "Table 4, The family , two chil",
-     152
-    ],
-    [
-     "Table 5, The corner table. Qui",
-     146
-    ]
-   ]
-  },
-  {
-   "state": 31,
    "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -978,21 +916,21 @@
     ],
     [
      "Table 1, Two-top by the window",
-     111
+     106
     ],
     [
-     "Table 2, The wall table. Somet",
-     92
+     "Table 2, The wall table. Needs",
+     85
     ],
     [
      "Table 3, Four-top, working din",
-     -9
+     -16
     ]
    ]
   },
   {
-   "state": 32,
-   "controls_in_view": 9,
+   "state": 30,
+   "controls_in_view": 13,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1005,24 +943,24 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
-     "Table 5, The corner table. Qui",
-     146
+     "Table 5, The corner table. Som",
+     165
     ]
    ]
   },
   {
-   "state": 33,
+   "state": 31,
    "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1035,20 +973,82 @@
      8
     ],
     [
-     "The bar. Needs you now. Tap to",
-     132
+     "The bar",
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
-     "Table 5, The corner table. Qui",
-     146
+     "Table 5, The corner table. Som",
+     165
+    ]
+   ]
+  },
+  {
+   "state": 32,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     8
+    ],
+    [
+     "Cabinet",
+     8
+    ],
+    [
+     "The bar",
+     158
+    ],
+    [
+     "Table 3, Four-top, working din",
+     267
+    ],
+    [
+     "Table 4, The family , two chil",
+     172
+    ],
+    [
+     "Table 5, The corner table. Som",
+     165
+    ]
+   ]
+  },
+  {
+   "state": 33,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Studio",
+     8
+    ],
+    [
+     "Cabinet",
+     8
+    ],
+    [
+     "The bar",
+     158
+    ],
+    [
+     "Table 3, Four-top, working din",
+     267
+    ],
+    [
+     "Table 4, The family , two chil",
+     172
+    ],
+    [
+     "Table 5, The corner table. The",
+     165
     ]
    ]
   },
@@ -1067,25 +1067,25 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     170
     ],
     [
-     "Table 5, The corner table. Qui",
-     146
+     "Table 5, The corner table. The",
+     165
     ]
    ]
   },
   {
    "state": 35,
-   "controls_in_view": 13,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1098,25 +1098,25 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
-     "Table 5, The corner table. Nee",
-     146
+     "Table 5, The corner table. The",
+     165
     ]
    ]
   },
   {
    "state": 36,
-   "controls_in_view": 12,
+   "controls_in_view": 10,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1129,25 +1129,25 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
-     "Table 5, The corner table. Nee",
-     143
+     "Table 5, The corner table. The",
+     165
     ]
    ]
   },
   {
    "state": 37,
-   "controls_in_view": 12,
+   "controls_in_view": 10,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1160,19 +1160,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
-     "Table 5, The corner table. Som",
-     146
+     "Table 5, The corner table. The",
+     165
     ]
    ]
   },
@@ -1190,20 +1190,20 @@
      8
     ],
     [
-     "The bar",
-     132
+     "The bar. Needs you now. Tap to",
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
-     "Table 5, The corner table. Som",
-     146
+     "Table 5, The corner table. The",
+     165
     ]
    ]
   },
@@ -1213,24 +1213,28 @@
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
+     "Studio",
+     8
+    ],
+    [
+     "Cabinet",
+     8
+    ],
+    [
      "The bar",
-     -125
-    ],
-    [
-     "The host stand at the door",
-     189
-    ],
-    [
-     "Table 1, Two-top by the window",
-     112
-    ],
-    [
-     "Table 2, The wall table. Needs",
-     89
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     -9
+     267
+    ],
+    [
+     "Table 4, The family , two chil",
+     172
+    ],
+    [
+     "Table 5, The corner table. The",
+     165
     ]
    ]
   },
@@ -1249,25 +1253,25 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
-     "Table 5, The corner table. Som",
-     146
+     "Table 5, The corner table. The",
+     165
     ]
    ]
   },
   {
    "state": 41,
-   "controls_in_view": 13,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1280,19 +1284,19 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
-     "Table 5, The corner table. Not",
-     146
+     "Table 5, The corner table. Qui",
+     165
     ]
    ]
   },
@@ -1311,263 +1315,73 @@
     ],
     [
      "The bar",
-     132
+     158
     ],
     [
      "Table 3, Four-top, working din",
-     248
+     267
     ],
     [
      "Table 4, The family , two chil",
-     152
+     172
     ],
     [
-     "Table 5, The corner table. Not",
-     146
+     "Table 5, The corner table. Qui",
+     165
     ]
    ]
   },
   {
    "state": 43,
-   "controls_in_view": 13,
+   "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Studio",
-     8
-    ],
-    [
-     "Cabinet",
-     8
-    ],
-    [
      "The bar",
-     132
+     -153
+    ],
+    [
+     "The host stand at the door. Ne",
+     159
+    ],
+    [
+     "Table 1, Two-top by the window",
+     78
+    ],
+    [
+     "Table 2, The wall table. Somet",
+     57
     ],
     [
      "Table 3, Four-top, working din",
-     248
-    ],
-    [
-     "Table 4, The family , two chil",
-     152
-    ],
-    [
-     "Table 5, The corner table. Not",
-     146
+     -44
     ]
    ]
   },
   {
    "state": 44,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     8
-    ],
-    [
-     "Cabinet",
-     8
-    ],
-    [
-     "The bar",
-     132
-    ],
-    [
-     "Table 3, Four-top, working din",
-     248
-    ],
-    [
-     "Table 4, The family , two chil",
-     152
-    ],
-    [
-     "Table 5, The corner table. Not",
-     146
-    ]
-   ]
-  },
-  {
-   "state": 45,
    "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The bar",
-     -125
+     -153
     ],
     [
-     "The host stand at the door",
-     189
+     "The host stand at the door. Ne",
+     161
     ],
     [
      "Table 1, Two-top by the window",
-     112
+     78
     ],
     [
-     "Table 2, The wall table. Needs",
-     89
-    ],
-    [
-     "Table 3, Four-top, working din",
-     -9
-    ]
-   ]
-  },
-  {
-   "state": 46,
-   "controls_in_view": 13,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     8
-    ],
-    [
-     "Cabinet",
-     8
-    ],
-    [
-     "The bar",
-     132
+     "Table 2, The wall table. Somet",
+     57
     ],
     [
      "Table 3, Four-top, working din",
-     248
-    ],
-    [
-     "Table 4, The family , two chil",
-     152
-    ],
-    [
-     "Table 5, The corner table. Not",
-     146
-    ]
-   ]
-  },
-  {
-   "state": 47,
-   "controls_in_view": 13,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     8
-    ],
-    [
-     "Cabinet",
-     8
-    ],
-    [
-     "The bar",
-     132
-    ],
-    [
-     "Table 3, Four-top, working din",
-     248
-    ],
-    [
-     "Table 4, The family , two chil",
-     150
-    ],
-    [
-     "Table 5, The corner table. Not",
-     146
-    ]
-   ]
-  },
-  {
-   "state": 48,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     8
-    ],
-    [
-     "Cabinet",
-     8
-    ],
-    [
-     "The bar",
-     132
-    ],
-    [
-     "Table 3, Four-top, working din",
-     248
-    ],
-    [
-     "Table 4, The family , two chil",
-     152
-    ],
-    [
-     "Table 5, The corner table. Not",
-     146
-    ]
-   ]
-  },
-  {
-   "state": 49,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     8
-    ],
-    [
-     "Cabinet",
-     8
-    ],
-    [
-     "The bar. Needs you now. Tap to",
-     132
-    ],
-    [
-     "Table 3, Four-top, working din",
-     248
-    ],
-    [
-     "Table 4, The family , two chil",
-     152
-    ],
-    [
-     "Table 5, The corner table. Not",
-     146
-    ]
-   ]
-  },
-  {
-   "state": 50,
-   "controls_in_view": 13,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Studio",
-     8
-    ],
-    [
-     "Cabinet",
-     8
-    ],
-    [
-     "The bar",
-     132
-    ],
-    [
-     "Table 3, Four-top, working din",
-     248
-    ],
-    [
-     "Table 4, The family , two chil",
-     152
-    ],
-    [
-     "Table 5, The corner table. Not",
-     146
+     -44
     ]
    ]
   }
@@ -1584,25 +1398,28 @@
   "Table 1, Two-top by the window. Needs yo": 10,
   "The host stand at the door": 11,
   "Explain what went wrong": 12,
-  "Table 2, The wall table. They did not co": 13,
-  "Table 1, Two-top by the window. They did": 14,
-  "Open Friday two": 15,
-  "Start over": 16,
-  "Table 2, The wall table. Quiet. Tap to n": 17,
-  "Table 5, The corner table. Something wen": 18,
-  "Table 2, The wall table. Needs you now. ": 19,
-  "Table 1, Two-top by the window. Quiet. T": 20,
-  "Fix it": 21,
-  "Back a beat": 23,
-  "Acknowledge": 25,
-  "Apologize": 26,
-  "Not now": 27,
-  "The host stand at the door. Needs you no": 32,
-  "Table 5, The corner table. They did not ": 34,
-  "Table 3, Four-top, working dinner. Somet": 46,
-  "Table 3, Four-top, working dinner. They ": 57,
-  "Open Friday three": 62,
-  "Table 5, The corner table. Nothing more ": 103,
-  "Table 1, Two-top by the window. Somethin": 106
+  "Table 1, Two-top by the window. Somethin": 13,
+  "Open Friday two": 14,
+  "Table 2, The wall table. They did not co": 15,
+  "Table 1, Two-top by the window. They did": 16,
+  "Start over": 17,
+  "Table 2, The wall table. Quiet. Tap to n": 18,
+  "Table 5, The corner table. Something wen": 19,
+  "Table 2, The wall table. Needs you now. ": 20,
+  "Table 1, Two-top by the window. Quiet. T": 21,
+  "Fix it": 22,
+  "Back a beat": 24,
+  "Acknowledge": 26,
+  "Apologize": 27,
+  "Not now": 28,
+  "The host stand at the door. Needs you no": 33,
+  "Table 5, The corner table. They did not ": 37,
+  "Table 3, Four-top, working dinner. Somet": 49,
+  "Table 3, Four-top, working dinner. Ready": 73,
+  "Table 3, Four-top, working dinner. Handl": 74,
+  "Open Friday three": 76,
+  "Table 3, Four-top, working dinner. You r": 78,
+  "Table 3, Four-top, working dinner. Set b": 79,
+  "Open the doors": 80
  }
 }
