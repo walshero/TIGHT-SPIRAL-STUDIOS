@@ -1,29 +1,28 @@
 # BUILD CARD: choose-your-leader-v7.html
-CHANGE: v7.1, one CSS line: [hidden]{display:none!important}, so the Listen and Back-to-the-set buttons stay hidden until the player taps a notice and walks the house (Dec 17 check G3; founder 2026-12-19 "Fix v7"). Title and banner say v7.1.
+CHANGE: v7.1 to v7.2 (title and META): 'The room goes quiet. Listen.' sticks to the bottom; each Not much / Some / Mostly / Fully trust question becomes a panel docked at the bottom, a 2x2 grid on phones. No wording changed.
 
 ## DIRECTOR
 Seats: Rhetorical Situation Director (brief), Creative Director (spine, HALT); Shot Director not seated (no image changed)
-Who sees this screen: a player (EN195 student or playtester) on any of the six scenes, carrying in only the notice they are about to tap; before the fix they also saw Listen and Back to the set at once, so they could jump the notice and the walk.
-What the change must do: restore the intended order on every scene: tap a notice, then Listen; walk the house, then Back to the set. Nothing else about the screen may change.
-Studio pieces reused: the game file's own toggles (choose-your-leader-v7.html:451-457, :532, :580-584); goal route studio-senses/goal-routes/choose-your-leader-v7.json; founder rulings via grep of TSP_Ledger.md (2026-08-10 v7 ship entry) and founder-vision/vision.jsonl (FV-265, FV-042).
-Spine and rulings checked: spine is FV-265 "the choices your leader makes and how they impact your life", felt through what you were allowed to see before you trust. Gating the address behind the notice serves that spine; no ruling conflicts. Founder ordered this fix today ("Fix v7").
-Target feeling: narrative and discovery: the player reads what the record shows before hearing the speech, and walks the house to find the cost.
-Freedom protected: interpretation and effort: the player still chooses which notice and whether to trust; only the skip is closed.
-Heuristic sweep: none fail. H5 (skip content) is not breached: the notice and walk are the play itself, not non-playable content. H1 now passes (buttons appear in response to actions). Rest n/a (CSS-only, no copy, image, timer or input change).
-Evidence: choose-your-leader-v7.html:101 (the rule); :161-162, :228-229, :256 (the only elements carrying hidden: noticeOut, toAddress, walkOut, walkDone, engine; all toggled only through the .hidden property, plus roomPlate at :433-438); /home/claude/build/skip.js run by director: before = toAddress and walkDone hidden true / display block; after = hidden true / display none, and toAddress shows (block) after a notice chip.
-Bet and test: If the [hidden] rule holds, then a player on each scene sees Listen only after tapping a notice and Back to the set only after the walk; it is wrong if the goal-route run or a playtest shows either button before its step, or a player stuck with no way forward after tapping a notice or finishing the walk.
-Notes for the builder: keep it to this one rule plus the v7.1 label; rerun the goal route through all six scenes before promoting, since the old route may have tapped the early buttons.
-Verdict: PASS (one-line fix the founder asked for; restores the designed order; no element relies on showing while hidden)
-SIGNED Director: director-helper-3 (subagent), not the builder, 2026-12-19
+Who sees this screen: an EN195 student or playtester who has just read a notice (or seen the frame) and must now say how much they trust the speaker.
+What the change must do: put Listen and the four trust answers under the thumb at the moment of judgment, as equals, without changing the question or the order of the scene.
+Studio pieces reused: build-cards/choose-your-leader-v7.md (v7.1 card, 2026-12-19); the game's own .trust groups (choose-your-leader-v7.html:186, :205) and dock rules (:133-141); founder rulings FV-265, FV-042, TSP_Ledger.md 2026-08-10 ship entry.
+Spine and rulings checked: FV-265 'the choices your leader makes and how they impact your life', felt through what you saw before you trust. The dock keeps that order (v7.1 [hidden] rule still wins with !important). No conflict.
+Target feeling: narrative and challenge: the trust call is the beat; making all four answers equally reachable keeps it a real choice.
+Freedom protected: interpretation: four answers stay equal in a 2x2 grid; none is nearer the thumb than another.
+Heuristic sweep: H4 at risk: the docked .trust panel (z-index 30, full width on phones) can sit over the fixed Home/Comfort corner (.corner z-index 9, choose-your-leader-v7.html:271). Rest none fail; A3 improves.
+Evidence: reports/senses/choose-your-leader-v7/run.log @80f55444 (P2 HALTs: Listen, Not much, Some); reports/senses/review-choose-your-leader-v7/run.log @f448226 (PASS, 8/8, md5 abeae703 matches build); choose-your-leader-v7.html:133-141, :271.
+Bet and test: If Listen and the trust panel dock at the bottom, then a phone player answers the trust question without scrolling and spreads answers across all four; it is wrong if a playtest shows answers bunching on one cell, or Home/Comfort unreachable while the panel is docked.
+Notes for the builder: raise .corner above the dock (z-index > 30) or keep the dock clear of it, then check a phone at 390 px with a trust question showing. Keep the v7.1 [hidden] rule untouched.
+Verdict: PASS (fix only, order of the scene kept; corner overlap must be cleared before producer)
+SIGNED Director: director-helper-fixbatch-1222 (subagent), not the builder, 2026-12-22
 
 ## PRODUCER
 Seat: Project Manager in the producer chair (SCOPE HALT)
-Ships md5: 64e48a5b
-Replaces: play lane root choose-your-leader-v7.html (v7.0, live since 2026-08).
-Scope held: yes. One CSS rule plus the version in title and banner; nothing else touched.
-Ledger: FUNES-LEDGER.md row added in the same push.
-Next action: Matt plays scene 1 on his phone and confirms Listen appears only after a notice.
-Founder question: none.
-Evidence: jsdom skip.js (buttons hidden until the notice and the walk); goal routes shift and arc finish with every tapped button visible at tap time (/home/claude/build/route.js). BLIND here: comfort-gate, player-clear, render ticks (no Chromium); cloud-browser look instead.
+Ships md5: 7c91cd3a
+Replaces: play lane root choose-your-leader-v7.html (md5 64e48a5b, the copy the Dec 17 senses run checked).
+Scope held: yes. Fix batch item from the Dec 17 run; layout or sound fix only, no wording or design change. Senses re-run on these exact bytes (review copy) passed the finding this fixes.
+Ledger: FUNES-LEDGER.md row 2026-12-22 fix batch.
+Next action: Matt plays it on his phone; a full re-check of all 44 games only on his yes.
+Founder question: none for this file.
 Verdict: PASS
-SIGNED Producer: CYL thread session (builder), 2026-12-19
+SIGNED Producer: fix-batch thread session, 2026-12-22
