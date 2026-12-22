@@ -3,17 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Table Four v13</title>
+<title>Table Four v14</title>
 <!--
-  file: table-four.html  |  v13  |  lane: business (Choreographed Chaos, Wallers / Damianos)
-  v13 REBUILD (2026-09-29): the room replaces the list. Founder, on the v12 phone screen: "So much text. Help."
-  Seats: Horvath (notice, don't narrate; manifestation before label; contrast is the teaching unit),
-         Hitchcock (pure cinema; show the bomb under the table; one shot, one idea).
-  Kept verbatim from v12 (a3cda75 lineage, sha fe4bba67): TABLES, BEATS, scoring, reveal text, source line.
-  Changed: tap the shouting table = serve; tap a quiet table = notice; each unserved beat tips a pepper
-           shaker at the table that shouted. Rule sentence removed (the cascade teaches it).
+  file: table-four.html  |  v14  |  lane: business (Choreographed Chaos, Wallers / Damianos)
+  v14 (2026-12-22): founder, on v13: Table Four "feels like it barely leverages the lifetime of insight in
+  the book". Plan approved by the founder ("All three"):
+    A. Three Fridays. What you notice is kept. Before the doors open on Fridays two and three you set up to
+       two tables from memory (the recurring moment is one of them). A table that left with something gone
+       wrong, and not made right, does not come back next Friday (the cost lands next visit: Waller
+       question 2 is still open, see SESSION-2026-07-26.md).
+    B. The cascade is a map. The book's own connections (Everything's Connected) are EDGES; an unanswered
+       beat puts weight on the place it connects to, and the next beat is drawn from the heaviest place.
+       Serve everything and the night runs in the book's order.
+    C. Act before they ask, and make amends. Once you have noticed enough at a quiet table, tapping it again
+       does the thing before they ask. A table with something gone wrong offers amends in the book's order
+       (acknowledge, apologize, fix; no excuses). The end screen adds Adjusted Real Covers (Ch12).
+  GAPS for the founder's words are marked data-gap="1..3" and show as "Your line: ...". Fill or remove.
+  Kept verbatim from v12/v13: TABLES, BEATS, the recurring-moment line, Carol Index lines, art, palette.
+  v13 notes: the room replaces the list (founder on v12: "So much text. Help."). Seats Horvath, Hitchcock.
   Art: salt and pepper are the cover's own vectors (DAM_225222 cover v6); everything else drawn in its line style.
-  Palette: claude/CHOREOGRAPHED-CHAOS-ART-SPEC-2026-09-29.md section 3. No comfort control (repo CLAUDE.md, 2026-08-29).
+  Palette: claude/CHOREOGRAPHED-CHAOS-ART-SPEC-2026-09-29.md section 3.
   single file, offline, no external hosts, no emoji
 -->
 <style>
@@ -81,6 +90,15 @@ button:focus-visible,.tab:focus-visible,.moment:focus-visible{outline:3px solid 
 .more .src{border-top:0;margin-top:0;padding-top:0}
 
 .se-rail{margin-top:auto;display:flex;gap:10px;justify-content:center;padding:14px 12px max(14px,env(safe-area-inset-bottom));background:var(--band)}
+.gap{margin:10px 0 0;padding:8px 10px;border:2px dashed var(--rule);font:18px/1.35 var(--mono)}
+.go{display:block;width:100%;min-height:52px;margin-top:12px;background:var(--glow);color:#231F20;border:3px solid #231F20;font:700 19px/1.2 var(--mono);letter-spacing:.03em;cursor:pointer}
+.mend{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.mend p{margin:0;font:700 19px/1.3 var(--serif)}
+.mend button{min-height:48px;text-align:left;padding:10px 14px;background:var(--paper);color:var(--ink);border:3px solid var(--rule);font:700 18px/1.2 var(--mono);cursor:pointer}
+.mend button[disabled]{opacity:1;border-style:dotted;cursor:default}
+.mend button.quiet{border-width:2px;font-weight:400}
+.tb.gone{opacity:.55}
+.go:focus-visible,.mend button:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){ .tb{transition:none} }
 </style>
 </head>
@@ -90,7 +108,7 @@ button:focus-visible,.tab:focus-visible,.moment:focus-visible{outline:3px solid 
 <header class="se-chrome">
   <a class="tab" href="index.html">Studio</a>
   <a class="tab" href="arcade.html">Cabinet</a>
-  <h1 class="ttl">Table Four <span class="ver">v13</span></h1>
+  <h1 class="ttl">Table Four <span class="ver">v14</span></h1>
 </header>
 
 <svg class="room" id="room" viewBox="0 0 360 440" role="group" aria-label="The cafe from above. Tap a table.">
@@ -106,11 +124,20 @@ button:focus-visible,.tab:focus-visible,.moment:focus-visible{outline:3px solid 
 
 <main class="dock" id="play">
   <div class="ticket" id="order">
-    <span class="no" id="beatNo">Beat 1 of 8</span>
+    <span class="no" id="beatNo">Friday one of three</span>
     <p class="line" id="beatLine" aria-live="polite"></p>
-    <p class="slip hidden" id="slip"></p>
+    <p class="gap hidden" id="gapSetup" data-gap="1"></p>
+    <p class="slip hidden" id="slip" aria-live="polite"></p>
     <p class="hint" id="hint">Tap a table.</p>
-    <button type="button" class="moment hidden" id="momentBtn">Crayons down, bread out, a glass of wine each, before anyone asks</button>
+    <button type="button" class="go hidden" id="openBtn">Open the doors</button>
+    <div class="mend hidden" id="mend" role="group" aria-labelledby="mendHead">
+      <p id="mendHead" aria-live="polite"></p>
+      <button type="button" data-step="excuse">Explain what went wrong</button>
+      <button type="button" data-step="fix">Fix it</button>
+      <button type="button" data-step="ack">Acknowledge</button>
+      <button type="button" data-step="sorry">Apologize</button>
+      <button type="button" class="quiet" data-step="not">Not now</button>
+    </div>
   </div>
   <div class="row">
     <button type="button" id="beatBack">Back a beat</button>
@@ -123,9 +150,9 @@ button:focus-visible,.tab:focus-visible,.moment:focus-visible{outline:3px solid 
     <span class="no">What you set in motion</span>
     <div class="tally" id="tally"></div>
     <details class="more"><summary>The chain, link by link</summary><ul class="chain" id="chainList"></ul></details>
-    <details class="more"><summary>Where this comes from</summary><p class="src">Adapted with permission from <b>Choreographed Chaos: Every Table in the Restaurant Counts</b> by Steve &amp; Karen Waller (Damianos Publishing, 2026). The cascade is the book&rsquo;s own &ldquo;Everything&rsquo;s Connected.&rdquo; The scoring is the book&rsquo;s own Carol Index &mdash; a sense of humor and a sense of perspective, the sixth and seventh senses. Tight Spiral Productions vertical slice.</p></details>
+    <details class="more"><summary>Where this comes from</summary><p class="src">Adapted with permission from <b>Choreographed Chaos: Every Table in the Restaurant Counts</b> by Steve &amp; Karen Waller (Damianos Publishing, 2026). The cascade is the book&rsquo;s own &ldquo;Everything&rsquo;s Connected.&rdquo; The scoring is the book&rsquo;s own Carol Index &mdash; a sense of humor and a sense of perspective, the sixth and seventh senses. Acting before the guest asks, the order of amends, and Adjusted Real Covers are the book&rsquo;s own too. Tight Spiral Productions vertical slice.</p></details>
   </div>
-  <div class="row"><button type="button" id="again">Work the same Friday differently</button></div>
+  <div class="row"><button type="button" id="again">Open Friday two</button></div>
 </section>
 
 <nav class="se-rail" aria-label="Page navigation">
@@ -195,12 +222,151 @@ var FIX = {
   BAR:{cx:30, cy:250, label:"The bar"},
   HOST:{cx:48, cy:404, label:"The host stand at the door"}
 };
+var NAMES = {T1:"the window two-top", T2:"the wall table", T3:"the working four-top", T4:"table four", T5:"the corner table", BAR:"the bar", HOST:"the door"};
+var NIGHTS = 3, WORDS = ["one","two","three"], SETUP_MAX = 2;
 
-var S;
-function fresh(){ S={beat:0, forged:[], banked:{}, moment:null, done:false, hist:[], slip:null, touched:false};
-  TABLES.forEach(function(t){S.banked[t.id]=0;}); }
+/* v14 change B: the book's own "Everything's Connected", as a map.
+   A beat that goes unanswered puts weight on the place it connects to,
+   and the next beat is drawn from the heaviest place. Serve everything and
+   the night runs in the book's order; miss one and the night bends. */
+var EDGES = [
+  {from:"T5",  to:"T2",   why:"front and back of the house, through the guests"},
+  {from:"T2",  to:"BAR",  why:"bartender and server, through drink orders"},
+  {from:"T4",  to:"BAR",  why:"bartender and server, through drink orders"},
+  {from:"BAR", to:"HOST", why:"the manager behind the bar is not at the door"},
+  {from:"T3",  to:"HOST", why:"a late party and the next party, through the table"},
+  {from:"HOST",to:"T1",   why:"the host and the next guest"}
+];
 
-/* ---------------- drawing, in the cover's line style ---------------- */
+/* v14 change C: act before they ask. Once you have noticed enough at a quiet table,
+   tapping it again does the thing before the table has to ask. The labels are the
+   game's own serve lines and the v12 recurring moment, kept verbatim. */
+var AHEAD = {
+  T1:{need:1, beats:[7],   act:BEATS[7].serve},
+  T2:{need:1, beats:[1,2], act:BEATS[1].serve},
+  T3:{need:2, beats:[4],   act:BEATS[4].serve},
+  T4:{need:2, beats:[5],   act:"Crayons down, bread out, a glass of wine each, before anyone asks"}
+};
+/* v14 change A: before the doors open on Fridays two and three, set up to two tables
+   from what you remember. Memory is what you noticed on earlier Fridays. */
+var SETUP = {
+  T1:{need:1, beats:[7], label:"Hold the window table for them"},
+  T3:{need:2, beats:[4], label:"Have the four-top's check ready"},
+  T4:{need:2, beats:[5], label:"Crayons down, bread out, a glass of wine each, before anyone asks"}
+};
+/* v14 change C: amends in the book's order. A wrong order or an excuse does not land. */
+var MEND_ORDER = ["ack","sorry","fix"];
+var MEND_WORD = {ack:"Acknowledge", sorry:"Apologize", fix:"Fix it", excuse:"Explain what went wrong"};
+var MEND_DONE = {ack:"Acknowledged.", sorry:"Apologized.", fix:"Fixed."};
+
+var G, S, HIST;
+function table(id){ return TABLES.filter(function(x){return x.id===id;})[0]; }
+function freshGame(){
+  G={night:0, banked:{}, status:{}, carry:{}, nights:[], everAhead:{}, cameBack:{}, momentTaken:false};
+  TABLES.forEach(function(t){ G.banked[t.id]=0; G.status[t.id]="here"; G.cameBack[t.id]=0; });
+  freshNight();
+}
+function freshNight(){
+  S={phase:"service", cur:-1, used:{}, pre:{}, seq:[], load:{}, broken:{}, mended:{}, mend:null, set:{}, slip:null, touched:G.night>0, step:0};
+  for(var k in G.carry) S.load[k]=G.carry[k];
+  TABLES.forEach(function(t){ if(G.status[t.id]==="here") G.cameBack[t.id]++; });
+  HIST=[];
+  if(setupChoices().length){ S.phase="setup"; }
+  else { S.cur=nextBeat(); }
+}
+function setupChoices(){
+  var out=[]; if(G.night===0) return out;
+  for(var id in SETUP){ if(G.status[id]==="here" && G.banked[id]>=SETUP[id].need) out.push(id); }
+  return out;
+}
+function snap(){ HIST.push(JSON.stringify({G:G,S:S})); }
+function goBack(){ if(!HIST.length) return; var o=JSON.parse(HIST.pop()); G=o.G; S=o.S; S.slip=null; render(); }
+
+/* ---------------- the cascade map picks the next beat ---------------- */
+function nextBeat(){
+  var best=-1, bs=-1;
+  for(var i=0;i<BEATS.length;i++){
+    if(S.used[i]) continue;
+    var d=BEATS[i].dem;
+    if(G.status[d]==="gone"){ S.used[i]=1; S.seq.push({b:i,out:"away"}); continue; }
+    if(S.pre[i]){ S.used[i]=1; S.seq.push({b:i,out:S.pre[i]}); continue; }
+    var sc=S.load[d]||0;
+    if(sc>bs){ bs=sc; best=i; }
+  }
+  return best;
+}
+function missCurrent(){
+  var b=S.cur, d=BEATS[b].dem;
+  S.used[b]=1; S.seq.push({b:b,out:"missed"});
+  EDGES.forEach(function(e){ if(e.from===d) S.load[e.to]=(S.load[e.to]||0)+1; });
+  if(table(d)) S.broken[d]=true;
+}
+function advance(){ S.step++; S.cur=nextBeat(); if(S.cur<0) endNight(); else render(); }
+function aheadOpen(id){ var a=AHEAD[id]; if(!a) return false;
+  return a.beats.some(function(b){ return !S.used[b] && !S.pre[b]; }); }
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+function cap(s){ return s.charAt(0).toUpperCase()+s.slice(1); }
+
+/* ---------------- taps ---------------- */
+function tap(id){
+  if(S.phase==="setup"){ toggleSet(id); return; }
+  if(S.phase!=="service" || S.mend) return;
+  S.touched=true;
+  var d=BEATS[S.cur].dem;
+  if(id===d){ snap(); S.used[S.cur]=1; S.seq.push({b:S.cur,out:"served"});
+    S.slip='<b>Served.</b> '+esc(BEATS[S.cur].serve)+'.'; advance(); return; }
+  var t=table(id); if(!t) return;
+  if(G.status[id]==="gone"){ S.slip='<b>Table '+t.label+'.</b> They did not come back tonight.'; render(); return; }
+  if(S.broken[id] && !S.mended[id]){ S.mend={id:id, steps:[]}; S.slip=null; render(); focusFirst(".mend button"); return; }
+  var a=AHEAD[id];
+  if(a && G.banked[id]>=a.need && aheadOpen(id)){
+    snap();
+    a.beats.forEach(function(b){ if(!S.used[b]) S.pre[b]="ahead"; });
+    G.everAhead[id]=true; if(id==="T4") G.momentTaken=true;
+    S.slip='<b>Before they asked, table '+t.label+'.</b> '+esc(a.act)+'.';
+    missCurrent(); advance(); return;
+  }
+  if(G.banked[id]<t.look.length){
+    snap();
+    var line=t.look[G.banked[id]]; G.banked[id]++;
+    S.slip='<b>Noticed, table '+t.label+'.</b> '+esc(line)+
+      ((a && G.banked[id]>=a.need && aheadOpen(id))?' <b>Tap table '+t.label+' again to act before they ask.</b>':'');
+    missCurrent(); advance(); return;
+  }
+  S.slip='<b>Table '+t.label+'.</b> Nothing new here.'; render();
+}
+function pickMend(step){
+  var m=S.mend; if(!m) return;
+  var t=table(m.id);
+  if(step==="not"){ S.mend=null; render(); return; }
+  if(!m.steps.length) snap();
+  m.steps.push(step);
+  if(step!==MEND_ORDER[m.steps.length-1]){
+    S.mend=null;
+    S.slip='<b>Table '+t.label+'.</b> That did not land. The book&rsquo;s order is acknowledge, apologize, fix, and no excuses.';
+    missCurrent(); advance(); return;
+  }
+  if(m.steps.length===MEND_ORDER.length){
+    S.mend=null; S.mended[m.id]=true;
+    S.slip='<b>Made it right at table '+t.label+'.</b> Acknowledged. Apologized. Fixed.';
+    missCurrent(); advance(); return;
+  }
+  render(); focusFirst(".mend button");
+}
+function toggleSet(id){
+  if(setupChoices().indexOf(id)<0){ var t=table(id);
+    S.slip=t?'<b>Table '+t.label+'.</b> '+(G.status[id]==="gone"?'They did not come back.':'Nothing you remember to set here.'):null; render(); return; }
+  if(S.set[id]){ delete S.set[id]; }
+  else { if(Object.keys(S.set).length>=SETUP_MAX){ S.slip='Two tables is all you have time for before the doors open.'; render(); return; } S.set[id]=true; }
+  S.slip=S.set[id]?'<b>Set, table '+table(id).label+'.</b> '+esc(SETUP[id].label)+'.':null; render();
+}
+function openDoors(){
+  for(var id in S.set){ SETUP[id].beats.forEach(function(b){ S.pre[b]="setup"; }); G.everAhead[id]=true; if(id==="T4") G.momentTaken=true; }
+  S.phase="service"; S.slip=null; S.step=0; S.cur=nextBeat();
+  if(S.cur<0) endNight(); else { render(); window.scrollTo(0,0); }
+}
+
+/* ---------------- drawing, in the cover's line style (kept from v13) ---------------- */
 var K='style="fill:var(--il-w);stroke:var(--il-k);stroke-width:2.6"';
 function E(cx,cy,rx,ry,st){ return '<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+rx+'" ry="'+ry+'" '+(st||K)+'/>'; }
 function plate(x,y,full){ return E(x,y,12,7)+'<ellipse cx="'+x+'" cy="'+y+'" rx="7.5" ry="4.2" style="fill:none;stroke:var(--il-k);stroke-width:1.3"/>'+
@@ -220,6 +386,9 @@ function shakers(x,y){ return '<use href="#salt" x="'+(x-10)+'" y="'+(y-19)+'" w
 function chair(x,y,out){ return '<ellipse cx="'+x+'" cy="'+y+'" rx="11" ry="6.5" style="fill:var(--kraft);stroke:var(--il-k);stroke-width:2.2"'+(out?' transform="rotate(28 '+x+' '+y+')"':'')+'/>'; }
 function umbrella(x,y){ var s='<polygon points="'; for(var i=0;i<8;i++){var a=i*Math.PI/4; s+=(x+13*Math.cos(a)).toFixed(1)+','+(y+9*Math.sin(a)).toFixed(1)+' ';}
   s+='" style="fill:var(--il-k);stroke:var(--il-k);stroke-width:2"/>'; for(var j=0;j<8;j++){var b=j*Math.PI/4; s+='<path d="M'+x+' '+y+' L'+(x+12*Math.cos(b)).toFixed(1)+' '+(y+8.2*Math.sin(b)).toFixed(1)+'" style="stroke:var(--il-w);stroke-width:1"/>';} return s+E(x,y,1.8,1.4); }
+/* v14: a folded card that says the table was set before anyone asked */
+function heldCard(x,y){ return '<path d="M'+(x-11)+' '+(y+6)+' L'+(x-7)+' '+(y-8)+' H'+(x+7)+' L'+(x+11)+' '+(y+6)+'Z" style="fill:var(--glow);stroke:var(--il-k);stroke-width:2.2"/>'+
+  '<path d="M'+(x-4)+' '+(y-1)+' l3 4 l6 -8" style="fill:none;stroke:#231F20;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/>'; }
 
 var ART={
   T1:function(t,st){ return menu(t.cx-14,t.cy-2,-12)+(st.forged?'':menu(t.cx+14,t.cy+1,9))+shakers(t.cx+2,t.cy-8)+glass(t.cx-26,t.cy+6)+glass(t.cx+28,t.cy+5); },
@@ -232,153 +401,215 @@ function chairs(t){ var s='', out=(t.id==="T4");
   if(t.seats===2){ s+=chair(t.cx-t.rx-4,t.cy+2)+chair(t.cx+t.rx+4,t.cy+2); }
   else { s+=chair(t.cx-t.rx+10,t.cy-t.ry-2)+chair(t.cx+t.rx-10,t.cy-t.ry-2)+chair(t.cx-t.rx+6,t.cy+t.ry+5,out)+chair(t.cx+t.rx-10,t.cy+t.ry+5); }
   return s; }
-function tent(t,n){ var x=t.cx-t.rx+8, y=t.cy-t.ry-14, ticks='';
+function tent(t,n,ready){ var x=t.cx-t.rx+8, y=t.cy-t.ry-14, ticks='', w=22+n*9+(n?6:0);
   for(var i=0;i<n;i++) ticks+='<path d="M'+(x+26+i*9)+' '+(y+10)+' l3 4 l6 -9" style="fill:none;stroke:var(--il-k);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/>';
-  return '<rect x="'+x+'" y="'+y+'" width="'+(22+n*9+(n?6:0))+'" height="22" style="fill:var(--il-w);stroke:var(--il-k);stroke-width:2.2"/>'+
-    '<text x="'+(x+11)+'" y="'+(y+17.5)+'" text-anchor="middle" style="font:700 18px Georgia,serif;fill:#231F20">'+t.label+'</text>'+ticks; }
+  var dot=ready?'<circle cx="'+(x+w+10)+'" cy="'+(y+11)+'" r="9" style="fill:var(--glow);stroke:var(--il-k);stroke-width:2.4"/>':'';
+  return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="22" style="fill:var(--il-w);stroke:var(--il-k);stroke-width:2.2"/>'+
+    '<text x="'+(x+11)+'" y="'+(y+17.5)+'" text-anchor="middle" style="font:700 18px Georgia,serif;fill:#231F20">'+t.label+'</text>'+ticks+dot; }
 function tipped(x,y,w){ return '<use class="tipp" href="#tip" x="'+(x-w/2)+'" y="'+(y-w*0.37)+'" width="'+w+'" height="'+(w*0.74)+'"/>'; }
 
-function forgedAt(id){ var n=0; S.forged.forEach(function(b){ if(BEATS[b].dem===id) n++; }); return n; }
-function demand(){ return (!S.done && S.beat<BEATS.length) ? BEATS[S.beat].dem : null; }
+function forgedAt(id){ if(S.mended[id]) return 0; var n=0; S.seq.forEach(function(e){ if(e.out==="missed" && BEATS[e.b].dem===id) n++; }); return n; }
+function demand(){ return (S.phase==="service" && S.cur>=0) ? BEATS[S.cur].dem : null; }
+function heldAt(id){ return S.set[id] || (AHEAD[id] && AHEAD[id].beats.some(function(b){ return S.pre[b]; })); }
 
 function drawFixtures(){
   var d=demand(), g='';
-  /* kitchen pass along the top, heat lamps glowing */
   g+='<rect x="0" y="0" width="360" height="46" style="fill:var(--shade)"/>';
   g+='<rect x="70" y="30" width="224" height="16" style="fill:var(--il-w);stroke:var(--il-k);stroke-width:2.6"/>';
   [120,182,244].forEach(function(x){ g+='<ellipse cx="'+x+'" cy="40" rx="24" ry="9" filter="url(#soft)" style="fill:var(--glow)" opacity=".75"/>'+
     '<path d="M'+(x-9)+' 6 H'+(x+9)+' L'+(x+14)+' 22 H'+(x-14)+'Z" style="fill:var(--il-k)"/><path d="M'+x+' 0 V6" style="stroke:var(--il-k);stroke-width:2"/>'; });
-  var cornerPlate = (S.beat===0 && !S.done && S.forged.indexOf(0)<0);
-  if(cornerPlate) g+='<g id="lampPlate">'+plate(244,37,true)+'</g>';
-  /* bar down the left, bottles from above */
+  if(S.cur===0 && S.phase==="service") g+='<g id="lampPlate">'+plate(244,37,true)+'</g>';
   var barNow=(d==="BAR");
-  g+='<g class="tb'+(barNow?' now':'')+'" data-id="BAR" tabindex="0" role="button" aria-label="'+FIX.BAR.label+(barNow?'. Needs you now. Tap to serve: '+BEATS[S.beat].serve:'')+'">';
+  g+='<g class="tb'+(barNow?' now':'')+'" data-id="BAR" tabindex="0" role="button" aria-label="'+FIX.BAR.label+(barNow?'. Needs you now. Tap to serve: '+BEATS[S.cur].serve:'')+'">';
   g+='<ellipse class="ring" cx="30" cy="190" rx="26" ry="120"/>';
   g+='<rect x="10" y="78" width="40" height="224" style="fill:var(--wood);stroke:var(--il-k);stroke-width:2.6"/><rect x="16" y="84" width="28" height="212" style="fill:var(--il-w);stroke:var(--il-k);stroke-width:1.6"/>';
   for(var i=0;i<7;i++){ var y=100+i*28, gap=(i===3);
     g+= gap ? '<circle cx="30" cy="'+y+'" r="8" style="fill:none;stroke:var(--il-k);stroke-width:2;stroke-dasharray:3 3"/>'
             : '<circle cx="30" cy="'+y+'" r="8" style="fill:var(--il-k)"/><circle cx="30" cy="'+y+'" r="3" style="fill:var(--il-w)"/>'; }
-  var bf=forgedAt("BAR"); if(bf) g+=tipped(46,300,60);
+  if(forgedAt("BAR")) g+=tipped(46,300,60);
   g+='</g>';
-  /* door and host stand, lower left */
   var hostNow=(d==="HOST");
   g+='<path d="M0 360 H70" style="stroke:var(--il-k);stroke-width:4"/><path d="M70 360 A56 56 0 0 1 14 416" style="fill:none;stroke:var(--il-k);stroke-width:2;stroke-dasharray:5 4"/>';
-  g+='<g class="tb'+(hostNow?' now':'')+'" data-id="HOST" tabindex="0" role="button" aria-label="'+FIX.HOST.label+(hostNow?'. Needs you now. Tap to serve: '+BEATS[S.beat].serve:'')+'">';
+  g+='<g class="tb'+(hostNow?' now':'')+'" data-id="HOST" tabindex="0" role="button" aria-label="'+FIX.HOST.label+(hostNow?'. Needs you now. Tap to serve: '+BEATS[S.cur].serve:'')+'">';
   g+='<ellipse class="ring" cx="52" cy="404" rx="48" ry="30"/>';
   g+='<rect x="30" y="392" width="40" height="26" style="fill:var(--wood);stroke:var(--il-k);stroke-width:2.6"/><path d="M36 398 H50 V412 H36Z M52 398 H64 V412 H52Z" style="fill:var(--il-w);stroke:var(--il-k);stroke-width:1.6"/>';
   if(hostNow || forgedAt("HOST")) g+=umbrella(88,392)+umbrella(98,414);
   if(forgedAt("HOST")) g+=tipped(84,402,56);
   g+='</g>';
-  /* window along the right wall, by table one */
   g+='<rect x="350" y="280" width="10" height="120" style="fill:var(--il-w);stroke:var(--il-k);stroke-width:2.4"/><path d="M350 320 H360 M350 360 H360" style="stroke:var(--il-k);stroke-width:2"/>';
   document.getElementById("fixtures").innerHTML=g;
 }
 
+function tableLabel(t,now,n,ready,gone,held){
+  var s='Table '+t.label+', '+t.who.replace(/—/g,',')+'. ';
+  if(gone) return s+'They did not come back.';
+  if(S.phase==="setup") return s+(S.set[t.id]?'Set before the doors open: '+SETUP[t.id].label+'. Tap to clear.':(setupChoices().indexOf(t.id)>-1?'You remember enough to set it. Tap to set: '+SETUP[t.id].label+'.':'Nothing to set.'));
+  if(now) return s+'Needs you now. Tap to serve: '+BEATS[S.cur].serve+'.';
+  if(S.broken[t.id] && !S.mended[t.id]) return s+'Something went wrong here. Tap to make it right.';
+  if(ready) return s+'Ready. Tap to act before they ask: '+AHEAD[t.id].act+'.';
+  if(held) return s+'Handled before they asked.';
+  return s+(n<t.look.length?'Quiet. Tap to notice.':'Nothing more to notice.');
+}
 function drawTables(){
   var d=demand(), g='';
   TABLES.forEach(function(t){
-    var now=(d===t.id), n=S.banked[t.id], f=forgedAt(t.id);
-    var label='Table '+t.label+', '+t.who.replace(/—/g,',')+'. '+(now?'Needs you now. Tap to serve: '+BEATS[S.beat].serve+'.':(n<t.look.length?'Quiet. Tap to notice.':'Nothing more to notice.'));
-    g+='<g class="tb'+(now?' now':'')+'" data-id="'+t.id+'" tabindex="0" role="button" aria-label="'+label+'">';
+    var gone=(G.status[t.id]==="gone"), now=(d===t.id), n=G.banked[t.id], f=forgedAt(t.id), held=heldAt(t.id);
+    var ready=!gone && S.phase==="service" && !now && AHEAD[t.id] && n>=AHEAD[t.id].need && aheadOpen(t.id) && !(S.broken[t.id]&&!S.mended[t.id]);
+    if(S.phase==="setup") ready=!gone && setupChoices().indexOf(t.id)>-1 && !S.set[t.id];
+    g+='<g class="tb'+(now?' now':'')+(gone?' gone':'')+'" data-id="'+t.id+'" tabindex="0" role="button" aria-label="'+tableLabel(t,now,n,ready,gone,held)+'">';
     g+='<ellipse cx="'+(t.cx+6)+'" cy="'+(t.cy+12)+'" rx="'+t.rx+'" ry="'+t.ry+'" filter="url(#soft)" style="fill:var(--shade)" opacity=".55"/>';
     g+=chairs(t);
     g+='<ellipse class="ring" cx="'+t.cx+'" cy="'+t.cy+'" rx="'+(t.rx+9)+'" ry="'+(t.ry+8)+'"/>';
     g+='<ellipse cx="'+t.cx+'" cy="'+(t.cy+6)+'" rx="'+t.rx+'" ry="'+t.ry+'" style="fill:var(--shade);stroke:var(--il-k);stroke-width:2.6"/>';
     g+='<ellipse cx="'+t.cx+'" cy="'+t.cy+'" rx="'+t.rx+'" ry="'+t.ry+'" style="fill:var(--il-w);stroke:var(--il-k);stroke-width:2.8"/>';
-    g+='<g class="obj">'+ART[t.id](t,{forged:f})+'</g>';
+    if(!gone) g+='<g class="obj">'+ART[t.id](t,{forged:f})+'</g>';
+    else g+=shakers(t.cx,t.cy-4);
+    if(held && !gone) g+=heldCard(t.cx-t.rx+2,t.cy+t.ry-4);
     for(var k=0;k<f;k++) g+=tipped(t.cx+t.rx-14-k*46,t.cy+t.ry+2+k*6,64);
-    g+=tent(t,n);
+    g+=tent(t,n,ready);
     g+='</g>';
   });
   document.getElementById("tables").innerHTML=g;
 }
 
-/* ---------------- the shout: 12 fps stepped shake, then stillness ---------------- */
+/* ---------------- the shout: 12 fps stepped shake, then stillness (kept from v13) ---------------- */
 var SHAKE=[0,3,-2.5,2,-1,0,0,0,0,0,0,0,0,0];
 var raf=null, t0=0, RM=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 function loop(now){
   var f=Math.floor(Math.max(0,now-t0)/83.33)%SHAKE.length;
   var el=document.querySelector(".tb.now");
-  if(el){ var id=el.getAttribute("data-id"), c=FIX[id]||TABLES.filter(function(x){return x.id===id;})[0];
+  if(el){ var id=el.getAttribute("data-id"), c=FIX[id]||table(id);
     var cx=c.cx, cy=(id==="BAR")?190:c.cy;
     el.setAttribute("transform","rotate("+SHAKE[f]+" "+cx+" "+cy+")"); }
   raf=requestAnimationFrame(loop);
 }
 function startShout(){ if(RM||raf) return; t0=performance.now(); raf=requestAnimationFrame(loop); }
-/* a newly tipped shaker falls in three stepped frames */
 function dropIn(){ if(RM) return; var els=document.querySelectorAll(".tipp.fresh"); if(!els.length) return;
   var k=[-38,-14,4,0], i=0;
   (function step(){ els.forEach(function(e){ var b=e.getBBox(); e.setAttribute("transform","rotate("+k[i]+" "+(b.x+b.width*0.8)+" "+(b.y+b.height*0.4)+")"); });
     if(++i<k.length) setTimeout(step,83); })(); }
+function focusFirst(sel){ var el=document.querySelector(sel); if(el) el.focus(); }
 
-/* ---------------- turn loop (rules kept from v12) ---------------- */
+/* ---------------- render ---------------- */
+function $(id){ return document.getElementById(id); }
 function render(){
-  var b=BEATS[S.beat];
-  document.getElementById("beatNo").textContent="Beat "+(S.beat+1)+" of "+BEATS.length;
-  document.getElementById("beatLine").textContent=b.line;
-  var sl=document.getElementById("slip");
+  var fri='Friday '+WORDS[G.night]+' of three';
+  var setup=(S.phase==="setup");
+  $("beatNo").textContent = setup ? fri+' · before the doors open' : fri+' · beat '+(S.step+1);
+  $("beatLine").textContent = setup ? 'Before the doors open.' : BEATS[S.cur].line;
+  $("gapSetup").classList.toggle("hidden", !setup);
+  $("gapSetup").textContent = 'Your line: Friday '+WORDS[G.night]+', before the doors open';
+  var sl=$("slip");
   if(S.slip){ sl.innerHTML=S.slip; sl.classList.remove("hidden"); } else sl.classList.add("hidden");
-  document.getElementById("hint").classList.toggle("hidden", S.touched);
-  document.getElementById("momentBtn").classList.toggle("hidden", !(S.beat===5 && S.banked.T4>=2 && S.moment===null));
-  document.getElementById("beatBack").disabled=(S.beat===0);
+  var h=$("hint");
+  if(setup){ h.textContent='Tap a table you remember to set it. Two at most.'; h.classList.remove("hidden"); }
+  else { h.textContent='Tap a table.'; h.classList.toggle("hidden", S.touched); }
+  $("openBtn").classList.toggle("hidden", !setup);
+  var m=$("mend");
+  if(S.mend){
+    var t=table(S.mend.id), done=S.mend.steps.map(function(s){return MEND_DONE[s];}).join(' ');
+    $("mendHead").textContent='Make it right at table '+t.label+'.'+(done?' '+done:'');
+    [].forEach.call(m.querySelectorAll("button[data-step]"),function(b){ var st=b.getAttribute("data-step");
+      b.disabled = (S.mend.steps.indexOf(st)>-1); });
+    m.classList.remove("hidden");
+  } else m.classList.add("hidden");
+  $("beatBack").disabled=(HIST.length===0 || !!S.mend);
+  $("room").setAttribute("aria-label", setup ? 'The cafe before the doors open. Tap a table you remember to set it.' : 'The cafe from above. Tap a table.');
   var before=document.querySelectorAll(".tipp").length;
   drawFixtures(); drawTables();
   var all=document.querySelectorAll(".tipp"); for(var i=before;i<all.length;i++) all[i].classList.add("fresh");
   if(all.length>before) dropIn();
 }
-function advance(served){ if(!served) S.forged.push(S.beat); S.beat++; if(S.beat>=BEATS.length) finish(); else render(); }
-function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
-function tap(id){
-  if(S.done) return; S.touched=true;
-  var d=demand();
-  if(id===d){ S.slip='<b>Served.</b> '+esc(BEATS[S.beat].serve)+'.'; S.hist.push("served"); advance(true); return; }
-  var t=TABLES.filter(function(x){return x.id===id;})[0];
-  if(!t){ return; }
-  if(S.banked[id]>=t.look.length){ S.slip='<b>Table '+t.label+'.</b> Nothing new here.'; render(); return; }
-  var line=t.look[S.banked[id]]; S.banked[id]++; S.hist.push("noticed:"+id);
-  S.slip='<b>Noticed, table '+t.label+'.</b> '+esc(line);
-  advance(false);
-}
-function takeMoment(){ S.moment=true; S.hist.push("moment"); S.slip='<b>Table four.</b> Crayons down, bread out, a glass of wine each.'; advance(false); }
-function goBack(){
-  if(S.done){ restart(); return; } if(S.beat===0) return;
-  S.beat--; var i=S.forged.indexOf(S.beat); if(i>-1) S.forged.splice(i,1);
-  var last=S.hist.pop()||""; if(last.indexOf("noticed:")===0){ var id=last.split(":")[1]; if(S.banked[id]>0) S.banked[id]--; }
-  if(last==="moment") S.moment=null; S.slip=null; render();
-}
-function restart(){ fresh(); document.getElementById("out").classList.add("hidden"); document.getElementById("play").classList.remove("hidden"); render(); window.scrollTo(0,0); }
 
-/* ---------------- reveal (scoring kept from v12) ---------------- */
-function finish(){
-  S.done=true; if(S.moment===null) S.moment=false;
+/* ---------------- end of a Friday ---------------- */
+function list(ids){ var n=ids.map(function(id){return NAMES[id];});
+  if(n.length<2) return n.join(''); return n.slice(0,-1).join(', ')+' and '+n[n.length-1]; }
+function endNight(){
+  S.phase="over";
+  var covers=0, lost=0, ahead=[], made=[], leaving=[];
+  TABLES.forEach(function(t){
+    if(G.status[t.id]!=="here") return;
+    covers+=t.seats;
+    if(S.broken[t.id]) lost+=t.seats;
+    if(S.mended[t.id]) made.push(t.id);
+    if(heldAt(t.id)) ahead.push(t.id);
+    if(S.broken[t.id] && !S.mended[t.id]) leaving.push(t.id);
+  });
+  var hostSeated=S.seq.some(function(e){ return BEATS[e.b].dem==="HOST" && e.out==="served"; });
+  if(hostSeated) covers+=2;
+  var arc=covers-lost;
+  var carry={};
+  S.seq.forEach(function(e){ var d=BEATS[e.b].dem;
+    if(e.out==="missed" && !(table(d) && S.mended[d])) EDGES.forEach(function(x){ if(x.from===d) carry[x.to]=(carry[x.to]||0)+1; }); });
+  G.nights.push({covers:covers, arc:arc, ahead:ahead, made:made, leaving:leaving, seq:S.seq.slice()});
+  G.carry=carry;
+  leaving.forEach(function(id){ G.status[id]="gone"; });
   drawFixtures(); drawTables();
-  var li="", lit=0;
-  BEATS.forEach(function(b,i){ var on=S.forged.indexOf(i)>-1; if(on) lit++;
-    li+='<li class="'+(on?'':'off')+'"><b>'+(i+1)+'</b> '+(on?b.link:'Prevented: '+b.link.replace(/\.$/,''))+'</li>'; });
-  document.getElementById("chainList").innerHTML=li;
-  var looked=0, details=0; TABLES.forEach(function(t){ if(S.banked[t.id]>0) looked++; details+=S.banked[t.id]; });
-  var quiet=0; TABLES.forEach(function(t){ var shouted=BEATS.some(function(b){return b.dem===t.id;}); if(S.banked[t.id]>0 && !shouted) quiet++; });
-  var regulars=[]; if(S.moment) regulars.push("Table four"); if(S.banked.T1>0 && S.forged.indexOf(7)===-1) regulars.push("The window two-top");
-  var t='<p class="big">'+lit+' of '+BEATS.length+' links forged.</p><p>Every tipped shaker in the room is one of them.</p>';
-  t+='<p>Perspective &mdash; you looked at '+looked+' of 5 tables, '+details+' detail'+(details===1?'':'s')+' banked'+(quiet?', '+quiet+' of them at a table that was not shouting':'')+'.</p>';
-  t+='<p>Humour &mdash; the recurring moment was '+(S.moment?'taken':'not taken')+(S.moment?', and it cost you the beat.':S.banked.T4>=2?'. You had what you needed to see it.':'. You never learned enough about table four to see it.')+'</p>';
-  t+='<p>'+(regulars.length?'Left as regulars: '+regulars.join(' and ')+'.':'Everyone left as a table number. Tonight you were table four to them, too.')+'</p>';
-  t+='<p>Every plate went out. That was never the game.</p>';
-  document.getElementById("tally").innerHTML=t;
-  document.getElementById("play").classList.add("hidden"); document.getElementById("out").classList.remove("hidden");
+
+  var li="", lit=0, awaySaid={};
+  S.seq.forEach(function(e){ var b=BEATS[e.b], d=b.dem, txt;
+    if(e.out==="away"){ if(awaySaid[d]) return; awaySaid[d]=1; }
+    if(e.out==="missed"){ lit++; txt=b.link;
+      var ed=EDGES.filter(function(x){return x.from===d;})[0];
+      if(ed) txt+=' That put weight on '+NAMES[ed.to]+': '+ed.why+'.';
+      if(table(d) && S.mended[d]) txt+=' You made it right.'; }
+    else if(e.out==="served") txt='Prevented: '+b.link.replace(/\.$/,'');
+    else if(e.out==="away") txt=cap(NAMES[d])+' did not come back, so this never happened.';
+    else txt='Prevented before they asked: '+b.link.replace(/\.$/,'');
+    li+='<li class="'+(e.out==="missed"?'':'off')+'">'+txt+'</li>'; });
+  $("chainList").innerHTML=li;
+
+  var t='';
+  var last=(G.night===NIGHTS-1);
+  t+='<p class="big">Friday '+WORDS[G.night]+': '+lit+' link'+(lit===1?'':'s')+' forged.</p>';
+  t+='<p>Covers seated: '+covers+'. Adjusted Real Covers: '+arc+', once the tables that went wrong come out.</p>';
+  if(ahead.length) t+='<p>Before they asked: '+list(ahead)+'.</p>';
+  if(made.length) t+='<p>Made right: '+list(made)+'.</p>';
+  if(!last){
+    t+= leaving.length ? '<p>Not coming back next Friday: '+list(leaving)+'.</p><p class="gap" data-gap="2">Your line: a table that will not come back</p>'
+                       : '<p>Every table you had tonight is coming back next Friday.</p>';
+  } else {
+    t+=finalTally();
+  }
+  $("tally").innerHTML=t;
+  $("again").textContent = last ? 'Work the three Fridays again' : 'Open Friday '+WORDS[G.night+1];
+  $("play").classList.add("hidden"); $("out").classList.remove("hidden");
+  window.scrollTo(0,0);
 }
+function finalTally(){
+  var looked=0, details=0, quiet=0, covers=0, arc=0;
+  TABLES.forEach(function(t){ if(G.banked[t.id]>0) looked++; details+=G.banked[t.id];
+    var shouted=BEATS.some(function(b){return b.dem===t.id;}); if(G.banked[t.id]>0 && !shouted) quiet++; });
+  G.nights.forEach(function(n){ covers+=n.covers; arc+=n.arc; });
+  var regulars=[];
+  TABLES.forEach(function(t){ if(G.cameBack[t.id]===NIGHTS && G.status[t.id]==="here" && G.everAhead[t.id]) regulars.push(t.id); });
+  var t='<p><b>Three Fridays.</b> Covers seated: '+covers+'. Adjusted Real Covers: '+arc+'.</p>';
+  t+='<p>Perspective &mdash; you looked at '+looked+' of 5 tables, '+details+' detail'+(details===1?'':'s')+' banked'+(quiet?', '+quiet+' of them at a table that was not shouting':'')+'.</p>';
+  t+='<p>Humour &mdash; the recurring moment was '+(G.momentTaken?'taken':'not taken')+(G.momentTaken?'.':G.banked.T4>=2?'. You had what you needed to see it.':'. You never learned enough about table four to see it.')+'</p>';
+  t+='<p>'+(regulars.length?'Left as regulars: '+cap(list(regulars))+'.':'Everyone left as a table number. Tonight you were table four to them, too.')+'</p>';
+  t+='<p class="gap" data-gap="3">Your line: after three Fridays</p>';
+  t+='<p>Every plate went out. That was never the game.</p>';
+  return t;
+}
+function nextFriday(){
+  if(G.night>=NIGHTS-1){ freshGame(); }
+  else { G.night++; freshNight(); }
+  $("out").classList.add("hidden"); $("play").classList.remove("hidden"); render(); window.scrollTo(0,0);
+}
+function restart(){ freshGame(); $("out").classList.add("hidden"); $("play").classList.remove("hidden"); render(); window.scrollTo(0,0); }
 
 /* ---------------- input ---------------- */
-var room=document.getElementById("room");
+var room=$("room");
 room.addEventListener("click",function(e){ var g=e.target.closest(".tb"); if(g) tap(g.getAttribute("data-id")); });
 room.addEventListener("keydown",function(e){ if(e.key!=="Enter"&&e.key!==" ") return; var g=e.target.closest(".tb"); if(g){ e.preventDefault(); var id=g.getAttribute("data-id"); tap(id);
-  var n=room.querySelector('.tb[data-id="'+id+'"]'); if(n) n.focus(); } });
-document.getElementById("momentBtn").addEventListener("click",takeMoment);
-document.getElementById("beatBack").addEventListener("click",goBack);
-document.getElementById("restart").addEventListener("click",restart);
-document.getElementById("again").addEventListener("click",restart);
-window.__t4={tap:tap,S:function(){return S;},back:goBack};
-fresh(); render(); startShout();
+  var n=room.querySelector('.tb[data-id="'+id+'"]'); if(n && !S.mend) n.focus(); } });
+[].forEach.call(document.querySelectorAll("#mend button"),function(b){ b.addEventListener("click",function(){ pickMend(b.getAttribute("data-step")); }); });
+$("openBtn").addEventListener("click",openDoors);
+$("beatBack").addEventListener("click",goBack);
+$("restart").addEventListener("click",restart);
+$("again").addEventListener("click",nextFriday);
+window.__t4={tap:tap, pick:pickMend, open:openDoors, next:nextFriday, back:goBack, G:function(){return G;}, S:function(){return S;}};
+freshGame(); render(); startShout();
 })();
 </script>
 </body>
