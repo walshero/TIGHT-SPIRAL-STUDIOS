@@ -16,25 +16,24 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./review-the-console.html
-  SENSES CRAWL  review-the-console.html  md5 4f4458d47557cb3c48ca5ea6d976872a
-    states 25 · steps 120 · audio sources 90 · page errors 0 · external requests 0
+  SENSES CRAWL  review-the-console.html  md5 04e2dafb6c451a59defe8889f0b4b93d
+    states 24 · steps 120 · audio sources 90 · page errors 0 · external requests 0
     coverage FULL  6/6 screens reached: sc-hire, sc-play, sc-train, sc-rank, sc-flip-seat, sc-about
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-the-console/manifest.json
 -- goal routes
   no goal routes yet (studio-senses/goal-routes/the-console.json)
 -- ears
-  STUDIO EARS · LAYER 1  review-the-console.html  md5 4f4458d47557cb3c48ca5ea6d976872a
+  STUDIO EARS · LAYER 1  review-the-console.html  md5 04e2dafb6c451a59defe8889f0b4b93d
   VERDICT  PASS
-    WARN  E5 SIGHT ALONE  9 of 24 state changes carry no sound, vibration or announcement: step 0 "Clock in"; step 10 "Continue →"; step 17 "Continue →"; step 23 "Continue →"; step 30 "Continue →"; step 33 "'Seen' receipts" .... [CITED] XAG 103.
-    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Release notifications', 'before_dbfs': -25.6, 'after_press_dbfs': -180, 'action_spent': False, 'after_second_press_dbfs': -25.5}
-    fact  channels: {'state_changes': 24, 'with_sound': 0, 'with_vibration': 0, 'with_announcement': 15, 'sight_only': 9}
-    fact  level: {'peak_linear': 0.172, 'rms_max_dbfs': -25.5}
+    WARN  E5 SIGHT ALONE  8 of 23 state changes carry no sound, vibration or announcement: step 0 "Clock in"; step 10 "Continue →"; step 17 "Continue →"; step 23 "Continue →"; step 30 "Continue →"; step 33 "'Seen' receipts" .... [CITED] XAG 103.
+    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Release notifications', 'before_dbfs': -25.5, 'after_press_dbfs': -180, 'action_spent': False, 'after_second_press_dbfs': -25.5}
+    fact  channels: {'state_changes': 23, 'with_sound': 0, 'with_vibration': 0, 'with_announcement': 15, 'sight_only': 8}
+    fact  level: {'peak_linear': 0.1718, 'rms_max_dbfs': -25.5}
 -- fingers play
-  STUDIO FINGERS · PLAY  review-the-console.html  md5 4f4458d47557cb3c48ca5ea6d976872a  (120 taps, 25 states)
+  STUDIO FINGERS · PLAY  review-the-console.html  md5 04e2dafb6c451a59defe8889f0b4b93d  (120 taps, 24 states)
   VERDICT PASS
 -- feedback floor
   STUDIO FINGERS · FEEDBACK FLOOR  ./review-the-console.html  (4 viewports x 12 taps)
-    HALT F2 founder-iphone tap 1: no on-screen receipt for this tap (got 'Boost 1: you delivered Mom’s comment: “Beautiful. Where is t') (+0 more)
     HALT F2 iphone-toolbar tap 1: no on-screen receipt for this tap (got 'Boost 1: you delivered Mom’s comment: “Beautiful. Where is t') (+4 more)
     HALT F2 iphone-se tap 1: no on-screen receipt for this tap (got 'Boost 1: you delivered Mom’s comment: “Beautiful. Where is t') (+4 more)
     VERDICT HALT
@@ -54,7 +53,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- eyes
     === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-the-console.html  md5 4f4458d47557cb3c48ca5ea6d976872a
-    sighted.md 303 lines · ear.md 264 lines · fingers-states.json: 0 under-floor targets across 25 states
+  PERSONAS  review-the-console.html  md5 04e2dafb6c451a59defe8889f0b4b93d
+    sighted.md 296 lines · ear.md 259 lines · fingers-states.json: 0 under-floor targets across 24 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-the-console; they predict, the founder's play grades)
 exit=1

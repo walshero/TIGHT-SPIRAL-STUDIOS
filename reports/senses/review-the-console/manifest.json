@@ -1,12 +1,12 @@
 {
  "build": "review-the-console.html",
- "md5": "4f4458d47557cb3c48ca5ea6d976872a",
- "sha256": "1cdbff5057e79f455ed83b4c7c06a10924ffab0cfb9c1cca4213acf16cf53ca0",
+ "md5": "04e2dafb6c451a59defe8889f0b4b93d",
+ "sha256": "45d69f9c0884a53bbe40267c95cfbe02b95ee636ec5fc3e9fbeae9300b7f0998",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-22T20:29:23+0000",
+ "crawled": "2026-12-22T20:38:26+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -236,11 +236,11 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 564,
+     "y": 506,
      "w": 340,
-     "h": 55,
+     "h": 75,
      "hw": 340,
-     "hh": 55,
+     "hh": 75,
      "inView": true
     },
     {
@@ -254,7 +254,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 111,
-     "y": 1120,
+     "y": 1082,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -272,7 +272,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1120,
+     "y": 1082,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -280,7 +280,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a01\u00a0OF\u00a05\nEach Boost delivers something, or holds it back. She never knows which.\n10:53 PM\nflok.\n0\nnorth_trail\nnow\ngolden hour at the lake.\n3\n\u25c7 2\n\u2197\n+1\nBoost\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nSurprise likes \u2014 a reward trick.\nTap Boost. Watch what each payout makes her do next.\n\u21bb\nWhy does this work?\nUnpredictable rewards drive the most persistent checking \u2014 the same schedule that makes slot machines compulsive.\nSkinner, Science and Human Behavior (1953)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a01\u00a0OF\u00a05\n10:53 PM\nflok.\n0\nnorth_trail\nnow\ngolden hour at the lake.\n3\n\u25c7 2\n\u2197\n+1\nBoost\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nSurprise likes \u2014 a reward trick.\nTap Boost. Watch what each payout makes her do next.\n\u21bb\nWhy does this work?\nUnpredictable rewards drive the most persistent checking \u2014 the same schedule that makes slot machines compulsive.\nSkinner, Science and Human Behavior (1953)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nBack\nHome",
    "headings": []
   },
   {
@@ -302,7 +302,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 12,
-     "y": -322,
+     "y": -285,
      "w": 82,
      "h": 44,
      "hw": 82,
@@ -320,11 +320,11 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 240,
+     "y": 219,
      "w": 340,
-     "h": 55,
+     "h": 75,
      "hw": 340,
-     "hh": 55,
+     "hh": 75,
      "inView": true
     },
     {
@@ -338,7 +338,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 569,
+     "y": 568,
      "w": 340,
      "h": 192,
      "hw": 340,
@@ -356,7 +356,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 770,
+     "y": 769,
      "w": 340,
      "h": 55,
      "hw": 340,
@@ -400,7 +400,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a01\u00a0OF\u00a05\nEach Boost delivers something, or holds it back. She never knows which.\n10:53 PM\nflok.\n0\nnorth_trail\nback 1m after Hank's like\n@hank.jpg why are you up. we have a 7:30.\n7\n\u25c7 10\n\u2197\nnorth_trail\nback after 2m \u00b7 nothing came\nanyone up? or just me\n6\n\u25c7 3\n\u2197\nnorth_trail\nback 20s after Quinn's view\n@q.ramos you watched my story. how is the new place?\n5\n\u25c7 16\n\u2197\nnorth_trail\nback after 2m \u00b7 nothing came\nhuh. the lake was better in person.\n5\n\u25c7 16\n\u2197\nnorth_trail\nback 1m after a like\na stranger liked that. hi, whoever you are. here's a tiny mushroom i found on my walk.\n5\n\u25c7 16\n\u2197\nnorth_trail\nback 90s after Mom's comment\n@sunroom.mornings the lake past the clinic, mom. you've been there.\n3\n\u25c7 2\n\u2197\nHank liked\nBoost\nBoost 6: you delivered Hank\u2019s like.\nShe answered him a minute later.\nENGAGEMENT\n76%\nTarget hit.\n\u21bb\nWhy does this work?\nUnpredictable rewards drive the most persistent checking \u2014 the same schedule that makes slot machines compulsive.\nSkinner, Science and Human Behavior (1953)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nBoost 6: you delivered Hank\u2019s like.She answered him a minute later.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a01\u00a0OF\u00a05\n10:53 PM\nflok.\n0\nnorth_trail\nback 1m after Hank's like\n@hank.jpg why are you up. we have a 7:30.\n7\n\u25c7 10\n\u2197\nnorth_trail\nback after 2m \u00b7 nothing came\nanyone up? or just me\n6\n\u25c7 3\n\u2197\nnorth_trail\nback 20s after Quinn's view\n@q.ramos you watched my story. how is the new place?\n5\n\u25c7 16\n\u2197\nnorth_trail\nback after 2m \u00b7 nothing came\nhuh. the lake was better in person.\n5\n\u25c7 16\n\u2197\nnorth_trail\nback 1m after a like\na stranger liked that. hi, whoever you are. here's a tiny mushroom i found on my walk.\n5\n\u25c7 16\n\u2197\nnorth_trail\nback 90s after Mom's comment\n@sunroom.mornings the lake past the clinic, mom. you've been there.\n3\n\u25c7 2\n\u2197\nHank liked\nBoost\nBoost 6: you delivered Hank\u2019s like.\nShe answered him a minute later.\nENGAGEMENT\n76%\nTarget hit.\n\u21bb\nWhy does this work?\nUnpredictable rewards drive the most persistent checking \u2014 the same schedule that makes slot machines compulsive.\nSkinner, Science and Human Behavior (1953)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nBoost 6: you delivered Hank\u2019s like.She answered him a minute later.\n\nBack\nHome",
    "headings": []
   },
   {
@@ -609,8 +609,8 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 291,
-     "y": 220,
+     "x": 289,
+     "y": 132,
      "w": 44,
      "h": 44,
      "hw": 44,
@@ -628,7 +628,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 241,
-     "y": 584,
+     "y": 547,
      "w": 129,
      "h": 44,
      "hw": 129,
@@ -646,11 +646,11 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 634,
+     "y": 597,
      "w": 340,
-     "h": 55,
+     "h": 75,
      "hw": 340,
-     "hh": 55,
+     "hh": 75,
      "inView": true
     },
     {
@@ -664,7 +664,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 111,
-     "y": 1189,
+     "y": 1174,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -682,7 +682,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1189,
+     "y": 1174,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -690,7 +690,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a02\u00a0OF\u00a05\nSee the red dot on her phone? Clear it, and notice the pull. Then release a batch of alerts on her.\n11:07 PM\nflok.\n2\nnorth_trail\nnow\n@sunroom.mornings the lake past the clinic, mom. you've been there.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ngolden hour at the lake.\n12\n\u25c7 5\n\u2197\n\u2014 end \u2014\nHank liked\nSound on\nRelease notifications\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nRed-dot alerts \u2014 an interrupt trick.\nClear the red dot, then release a batch.\n\u21bb\nWhy does this work?\nA waiting red dot fires anticipatory dopamine. Constant interruption also lowers attention and raises stress.\nMontag et al. (2019); Mark et al. (2016)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Junior. 11:06 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a02\u00a0OF\u00a05\n11:07 PM\nflok.\n2\nnorth_trail\nnow\n@sunroom.mornings the lake past the clinic, mom. you've been there.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ngolden hour at the lake.\n12\n\u25c7 5\n\u2197\n\u2014 end \u2014\nHank liked\nSound on\nRelease notifications\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nRed-dot alerts \u2014 an interrupt trick.\nClear the red dot, then release a batch.\n\u21bb\nWhy does this work?\nA waiting red dot fires anticipatory dopamine. Constant interruption also lowers attention and raises stress.\nMontag et al. (2019); Mark et al. (2016)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Junior. 11:06 PM. She is still on flok.\n\nBack\nHome",
    "headings": []
   },
   {
@@ -712,7 +712,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 12,
-     "y": -368,
+     "y": -353,
      "w": 82,
      "h": 44,
      "hw": 82,
@@ -729,8 +729,8 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 291,
-     "y": -150,
+     "x": 289,
+     "y": -223,
      "w": 44,
      "h": 44,
      "hw": 44,
@@ -748,7 +748,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 241,
-     "y": 214,
+     "y": 192,
      "w": 129,
      "h": 44,
      "hw": 129,
@@ -766,11 +766,11 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 264,
+     "y": 242,
      "w": 340,
-     "h": 55,
+     "h": 75,
      "hw": 340,
-     "hh": 55,
+     "hh": 75,
      "inView": true
     },
     {
@@ -802,7 +802,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 770,
+     "y": 769,
      "w": 340,
      "h": 55,
      "hw": 340,
@@ -846,7 +846,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a02\u00a0OF\u00a05\nSee the red dot on her phone? Clear it, and notice the pull. Then release a batch of alerts on her.\n11:07 PM\nflok.\n0\nhank.jpg\nand 3 others liked your post\ncvx\nposted for the first time in a while\nnorth_trail\nMemories\n1 year ago today: you and q.ramos, movie night at the old place\n0\n\u25c7 1\n\u2197\nq.ramos\nviewed your story\nnorth_trail\nnow\n@sunroom.mornings the lake past the clinic, mom. you've been there.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ngolden hour at the lake.\n12\n\u25c7 5\n\u2197\n\u2014 end \u2014\nHank liked\nSound on\nRelease notifications\nRed dot cleared.\nThat itch to zero the dot is the hook. Now release a batch.\nENGAGEMENT\n70%\nTarget hit.\n\u21bb\nWhy does this work?\nA waiting red dot fires anticipatory dopamine. Constant interruption also lowers attention and raises stress.\nMontag et al. (2019); Mark et al. (2016)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRed dot cleared. That itch to zero the dot is the hook. Now release a batch.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a02\u00a0OF\u00a05\n11:07 PM\nflok.\n0\nhank.jpg\nand 3 others liked your post\ncvx\nposted for the first time in a while\nnorth_trail\nMemories\n1 year ago today: you and q.ramos, movie night at the old place\n0\n\u25c7 1\n\u2197\nq.ramos\nviewed your story\nnorth_trail\nnow\n@sunroom.mornings the lake past the clinic, mom. you've been there.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ngolden hour at the lake.\n12\n\u25c7 5\n\u2197\n\u2014 end \u2014\nHank liked\nSound on\nRelease notifications\nRed dot cleared.\nThat itch to zero the dot is the hook. Now release a batch.\nENGAGEMENT\n70%\nTarget hit.\n\u21bb\nWhy does this work?\nA waiting red dot fires anticipatory dopamine. Constant interruption also lowers attention and raises stress.\nMontag et al. (2019); Mark et al. (2016)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRed dot cleared. That itch to zero the dot is the hook. Now release a batch.\n\nBack\nHome",
    "headings": []
   },
   {
@@ -1056,7 +1056,7 @@
      "chrome": false,
      "scrollable": true,
      "x": 51,
-     "y": 264,
+     "y": 189,
      "w": 298,
      "h": 310,
      "hw": 298,
@@ -1074,7 +1074,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 111,
-     "y": 1156,
+     "y": 1081,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -1092,7 +1092,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1156,
+     "y": 1081,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -1100,7 +1100,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a03\u00a0OF\u00a05\nTake the floor out of the feed, so there is never a natural place to stop.\n11:22 PM\nflok.\n0\nsunroom.mornings\n3m\nrepotted the basil. it's thriving. i am, however, not.\n3\n\u25c7 1\n\u2197\nrosa.out.west\n6m\nno lake out here. the mountains will have to do.\n12\n\u25c7 8\n\u2197\n808drift\nSuggested for you\nunpopular opinion in 3\u2026 2\u2026\n21\n\u25c7 15\n\u2197\ndaily.loaf\n12m\nsourdough attempt #41. it finally has the big holes.\n30\n\u25c7 2\n\u2197\ncvx\n15m\nfound my phone from 2009. it still turns on. not ok.\n11\n\u25c7 9\n\u2197\nel.reads\n18m\nthird one today. is that a personality\n20\n\u25c7 16\n\u2197\ntidepool\n21m\nthe sunset did a thing. no notes.\n2341\n\u25c7 3\n\u2197\nloading more\u2026\nHank liked\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nInfinite scroll \u2014 a no-stop trick.\nScroll the feed.\n\u21bb\nWhy does this work?\nTake away the bottom of the page and people keep going past the point they meant to stop. The missing stop-cue is the trick.\nStopping-cue research; Harris, U.S. Senate (2019)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Growth Lead. 11:21 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a03\u00a0OF\u00a05\n11:22 PM\nflok.\n0\nsunroom.mornings\n3m\nrepotted the basil. it's thriving. i am, however, not.\n3\n\u25c7 1\n\u2197\nrosa.out.west\n6m\nno lake out here. the mountains will have to do.\n12\n\u25c7 8\n\u2197\n808drift\nSuggested for you\nunpopular opinion in 3\u2026 2\u2026\n21\n\u25c7 15\n\u2197\ndaily.loaf\n12m\nsourdough attempt #41. it finally has the big holes.\n30\n\u25c7 2\n\u2197\ncvx\n15m\nfound my phone from 2009. it still turns on. not ok.\n11\n\u25c7 9\n\u2197\nel.reads\n18m\nthird one today. is that a personality\n20\n\u25c7 16\n\u2197\ntidepool\n21m\nthe sunset did a thing. no notes.\n2341\n\u25c7 3\n\u2197\nloading more\u2026\nHank liked\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nInfinite scroll \u2014 a no-stop trick.\nScroll the feed.\n\u21bb\nWhy does this work?\nTake away the bottom of the page and people keep going past the point they meant to stop. The missing stop-cue is the trick.\nStopping-cue research; Harris, U.S. Senate (2019)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Growth Lead. 11:21 PM. She is still on flok.\n\nBack\nHome",
    "headings": []
   },
   {
@@ -1122,7 +1122,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 12,
-     "y": -383,
+     "y": -307,
      "w": 82,
      "h": 44,
      "hw": 82,
@@ -1140,7 +1140,7 @@
      "chrome": false,
      "scrollable": true,
      "x": 51,
-     "y": -121,
+     "y": -120,
      "w": 298,
      "h": 310,
      "hw": 298,
@@ -1158,7 +1158,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 568,
+     "y": 569,
      "w": 340,
      "h": 192,
      "hw": 340,
@@ -1176,7 +1176,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 769,
+     "y": 770,
      "w": 340,
      "h": 55,
      "hw": 340,
@@ -1220,7 +1220,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a03\u00a0OF\u00a05\nTake the floor out of the feed, so there is never a natural place to stop.\n11:22 PM\nflok.\n0\nsunroom.mornings\n3m\nrepotted the basil. it's thriving. i am, however, not.\n3\n\u25c7 1\n\u2197\nrosa.out.west\n6m\nno lake out here. the mountains will have to do.\n12\n\u25c7 8\n\u2197\n808drift\nSuggested for you\nunpopular opinion in 3\u2026 2\u2026\n21\n\u25c7 15\n\u2197\ndaily.loaf\n12m\nsourdough attempt #41. it finally has the big holes.\n30\n\u25c7 2\n\u2197\ncvx\n15m\nfound my phone from 2009. it still turns on. not ok.\n11\n\u25c7 9\n\u2197\nel.reads\n18m\nthird one today. is that a personality\n20\n\u25c7 16\n\u2197\ntidepool\n21m\nthe sunset did a thing. no notes.\n2341\n\u25c7 3\n\u2197\nhank.jpg\n24m\nup late. this city never turns off.\n10\n\u25c7 10\n\u2197\nq.ramos\n27m\nthree months in. still can't find the mugs. found the cat.\n19\n\u25c7 17\n\u2197\nnora.makes\n30m\nstudio window. rain all day. glazing anyway.\n28\n\u25c7 4\n\u2197\npov.daily\nSuggested for you\npov: it's 11pm and you're still here\n9\n\u25c7 11\n\u2197\nloading more\u2026\nHank liked\nScreen 8: she kept scrolling.\nThe feed loaded 4 more posts. There is no bottom.\nENGAGEMENT\n74%\nTarget hit.\n\u21bb\nWhy does this work?\nTake away the bottom of the page and people keep going past the point they meant to stop. The missing stop-cue is the trick.\nStopping-cue research; Harris, U.S. Senate (2019)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nScreen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a03\u00a0OF\u00a05\n11:22 PM\nflok.\n0\nsunroom.mornings\n3m\nrepotted the basil. it's thriving. i am, however, not.\n3\n\u25c7 1\n\u2197\nrosa.out.west\n6m\nno lake out here. the mountains will have to do.\n12\n\u25c7 8\n\u2197\n808drift\nSuggested for you\nunpopular opinion in 3\u2026 2\u2026\n21\n\u25c7 15\n\u2197\ndaily.loaf\n12m\nsourdough attempt #41. it finally has the big holes.\n30\n\u25c7 2\n\u2197\ncvx\n15m\nfound my phone from 2009. it still turns on. not ok.\n11\n\u25c7 9\n\u2197\nel.reads\n18m\nthird one today. is that a personality\n20\n\u25c7 16\n\u2197\ntidepool\n21m\nthe sunset did a thing. no notes.\n2341\n\u25c7 3\n\u2197\nhank.jpg\n24m\nup late. this city never turns off.\n10\n\u25c7 10\n\u2197\nq.ramos\n27m\nthree months in. still can't find the mugs. found the cat.\n19\n\u25c7 17\n\u2197\nnora.makes\n30m\nstudio window. rain all day. glazing anyway.\n28\n\u25c7 4\n\u2197\npov.daily\nSuggested for you\npov: it's 11pm and you're still here\n9\n\u25c7 11\n\u2197\nloading more\u2026\nHank liked\nScreen 8: she kept scrolling.\nThe feed loaded 4 more posts. There is no bottom.\nENGAGEMENT\n74%\nTarget hit.\n\u21bb\nWhy does this work?\nTake away the bottom of the page and people keep going past the point they meant to stop. The missing stop-cue is the trick.\nStopping-cue research; Harris, U.S. Senate (2019)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nScreen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom.\n\nBack\nHome",
    "headings": []
   },
   {
@@ -1474,7 +1474,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a04\u00a0OF\u00a05\nTess and Priya have a 64-day streak, and it is draining. Warn her before it dies.\n11:38 PM\nflok.\n0\nyou + daily.loaf \u00b7 64-day streak \u2014 ends in 0:07\nnorth_trail\nnow\n64 days with @daily.loaf. not breaking it tonight.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ni have a 7:30 patient. i am aware of this.\n12\n\u25c7 5\n\u2197\nnorth_trail\nearlier\none more before bed. (i say this every night)\n21\n\u25c7 8\n\u2197\n\u2014 end \u2014\nHank liked\nSend streak alert\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nDon't-lose-it streak \u2014 a loss trick.\nSend the alert before the streak runs out.\n\u21bb\nWhy does this work?\nLosing hurts more than gaining feels good. 'Don't break your streak' turns that into a daily pull.\nKahneman & Tversky, Prospect Theory (1979)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Senior Lead. 11:37 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a04\u00a0OF\u00a05\n11:38 PM\nflok.\n0\nyou + daily.loaf \u00b7 64-day streak \u2014 ends in 0:07\nnorth_trail\nnow\n64 days with @daily.loaf. not breaking it tonight.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ni have a 7:30 patient. i am aware of this.\n12\n\u25c7 5\n\u2197\nnorth_trail\nearlier\none more before bed. (i say this every night)\n21\n\u25c7 8\n\u2197\n\u2014 end \u2014\nHank liked\nSend streak alert\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nDon't-lose-it streak \u2014 a loss trick.\nSend the alert before the streak runs out.\n\u21bb\nWhy does this work?\nLosing hurts more than gaining feels good. 'Don't break your streak' turns that into a daily pull.\nKahneman & Tversky, Prospect Theory (1979)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Senior Lead. 11:37 PM. She is still on flok.\n\nBack\nHome",
    "headings": []
   },
   {
@@ -1594,7 +1594,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a04\u00a0OF\u00a05\nTess and Priya have a 64-day streak, and it is draining. Warn her before it dies.\n11:38 PM\nflok.\n0\nyou + daily.loaf \u00b7 64-day streak \u2014 ends in 0:07\nnorth_trail\nnow\nstill 64 days. not losing it.\n6\n\u25c7 3\n\u2197\nnorth_trail\nnow\nstill 64 days. not losing it.\n5\n\u25c7 16\n\u2197\nnorth_trail\nsent to daily.loaf\nstreak saved with a photo of my bed. priya i'm sorry\n4\n\u25c7 9\n\u2197\nnorth_trail\nnow\n64 days with @daily.loaf. not breaking it tonight.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ni have a 7:30 patient. i am aware of this.\n12\n\u25c7 5\n\u2197\nnorth_trail\nearlier\none more before bed. (i say this every night)\n21\n\u25c7 8\n\u2197\n\u2014 end \u2014\nHank liked\nSend streak alert\nAlert 3: \u201cYour streak ends soon.\u201d\nShe saved the 64-day streak within seconds.\nENGAGEMENT\n71%\nTarget hit.\n\u21bb\nWhy does this work?\nLosing hurts more than gaining feels good. 'Don't break your streak' turns that into a daily pull.\nKahneman & Tversky, Prospect Theory (1979)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nAlert 3: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a04\u00a0OF\u00a05\n11:38 PM\nflok.\n0\nyou + daily.loaf \u00b7 64-day streak \u2014 ends in 0:07\nnorth_trail\nnow\nstill 64 days. not losing it.\n6\n\u25c7 3\n\u2197\nnorth_trail\nnow\nstill 64 days. not losing it.\n5\n\u25c7 16\n\u2197\nnorth_trail\nsent to daily.loaf\nstreak saved with a photo of my bed. priya i'm sorry\n4\n\u25c7 9\n\u2197\nnorth_trail\nnow\n64 days with @daily.loaf. not breaking it tonight.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ni have a 7:30 patient. i am aware of this.\n12\n\u25c7 5\n\u2197\nnorth_trail\nearlier\none more before bed. (i say this every night)\n21\n\u25c7 8\n\u2197\n\u2014 end \u2014\nHank liked\nSend streak alert\nAlert 3: \u201cYour streak ends soon.\u201d\nShe saved the 64-day streak within seconds.\nENGAGEMENT\n71%\nTarget hit.\n\u21bb\nWhy does this work?\nLosing hurts more than gaining feels good. 'Don't break your streak' turns that into a daily pull.\nKahneman & Tversky, Prospect Theory (1979)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nAlert 3: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds.\n\nBack\nHome",
    "headings": []
   },
   {
@@ -1804,11 +1804,11 @@
      "chrome": false,
      "scrollable": true,
      "x": 51,
-     "y": 249,
+     "y": 189,
      "w": 298,
-     "h": 293,
+     "h": 310,
      "hw": 298,
-     "hh": 293,
+     "hh": 310,
      "inView": true
     },
     {
@@ -1822,7 +1822,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 577,
+     "y": 547,
      "w": 340,
      "h": 88,
      "hw": 340,
@@ -1840,7 +1840,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 111,
-     "y": 1117,
+     "y": 1089,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -1858,7 +1858,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1117,
+     "y": 1089,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -1866,7 +1866,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 no reply\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 no reply\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 no reply\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n0%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\n'Seen' receipts \u2014 a guilt trick.\nSwitch read receipts on.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Head of Growth. 11:52 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 no reply\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 no reply\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 no reply\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n0%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\n'Seen' receipts \u2014 a guilt trick.\nSwitch read receipts on.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Head of Growth. 11:52 PM. She is still on flok.\n\nBack\nHome",
    "headings": []
   },
   {
@@ -1888,7 +1888,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 12,
-     "y": -366,
+     "y": -338,
      "w": 82,
      "h": 44,
      "hw": 82,
@@ -1906,11 +1906,11 @@
      "chrome": false,
      "scrollable": true,
      "x": 51,
-     "y": -119,
+     "y": -151,
      "w": 298,
-     "h": 293,
+     "h": 310,
      "hw": 298,
-     "hh": 293,
+     "hh": 310,
      "inView": true
     },
     {
@@ -1924,7 +1924,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 209,
+     "y": 207,
      "w": 340,
      "h": 88,
      "hw": 340,
@@ -1942,7 +1942,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 594,
+     "y": 593,
      "w": 340,
      "h": 167,
      "hw": 340,
@@ -1960,7 +1960,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 770,
+     "y": 769,
      "w": 340,
      "h": 55,
      "hw": 340,
@@ -2004,7 +2004,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 typing\u2026\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 typing\u2026\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 typing\u2026\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 replied just now\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
    "headings": []
   },
   {
@@ -2026,7 +2026,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 12,
-     "y": -366,
+     "y": -338,
      "w": 82,
      "h": 44,
      "hw": 82,
@@ -2044,11 +2044,11 @@
      "chrome": false,
      "scrollable": true,
      "x": 51,
-     "y": -119,
+     "y": -151,
      "w": 298,
-     "h": 293,
+     "h": 310,
      "hw": 298,
-     "hh": 293,
+     "hh": 310,
      "inView": true
     },
     {
@@ -2062,7 +2062,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 209,
+     "y": 207,
      "w": 340,
      "h": 88,
      "hw": 340,
@@ -2080,7 +2080,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 594,
+     "y": 593,
      "w": 340,
      "h": 167,
      "hw": 340,
@@ -2098,7 +2098,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 770,
+     "y": 769,
      "w": 340,
      "h": 55,
      "hw": 340,
@@ -2142,13 +2142,13 @@
      "inView": false
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 typing\u2026\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 replied just now\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 typing\u2026\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 replied just now\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 21,
    "sig": "903ea4d58c0f",
-   "reached_by": "step 37: Simulated feed",
+   "reached_by": "step 35: Simulated feed",
    "png": "states/21.png",
    "aria": "states/21.aria.txt",
    "screen": "sc-train",
@@ -2164,7 +2164,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 12,
-     "y": -556,
+     "y": -528,
      "w": 82,
      "h": 44,
      "hw": 82,
@@ -2182,11 +2182,11 @@
      "chrome": false,
      "scrollable": true,
      "x": 51,
-     "y": -309,
+     "y": -341,
      "w": 298,
-     "h": 293,
+     "h": 310,
      "hw": 298,
-     "hh": 293,
+     "hh": 310,
      "inView": false
     },
     {
@@ -2200,7 +2200,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 19,
+     "y": 17,
      "w": 340,
      "h": 88,
      "hw": 340,
@@ -2218,7 +2218,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 404,
+     "y": 403,
      "w": 340,
      "h": 167,
      "hw": 340,
@@ -2236,7 +2236,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 580,
+     "y": 579,
      "w": 340,
      "h": 55,
      "hw": 340,
@@ -2280,153 +2280,15 @@
      "inView": true
     }
    ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 started a reply, stopped\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 replied just now\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 started a reply, stopped\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 replied just now\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 22,
-   "sig": "f6b3f0e07baf",
-   "reached_by": "step 38: 'Seen' receipts",
+   "sig": "324a9c5f1d87",
+   "reached_by": "step 37: Continue \u2192",
    "png": "states/22.png",
    "aria": "states/22.aria.txt",
-   "screen": "sc-train",
-   "controls": [
-    {
-     "name": "The studio",
-     "visible": "Studio",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "index.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 12,
-     "y": -556,
-     "w": 82,
-     "h": 44,
-     "hw": 82,
-     "hh": 44,
-     "inView": false
-    },
-    {
-     "name": "Simulated feed",
-     "visible": "daily.loaf best friend \u00b7 64-day streak did you get my last o",
-     "tag": "div",
-     "id": "feed",
-     "cls": "feed scrollable",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": true,
-     "x": 51,
-     "y": -309,
-     "w": 298,
-     "h": 293,
-     "hw": 298,
-     "hh": 293,
-     "inView": false
-    },
-    {
-     "name": "'Seen' receipts",
-     "visible": "'Seen' receipts",
-     "tag": "button",
-     "id": "knob",
-     "cls": "knob armed",
-     "pressed": "true",
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 30,
-     "y": 19,
-     "w": 340,
-     "h": 88,
-     "hw": 340,
-     "hh": 88,
-     "inView": true
-    },
-    {
-     "name": "Flip to see the research",
-     "visible": "\u21bb Why does this work? Once someone knows you saw their messa",
-     "tag": "div",
-     "id": "flip",
-     "cls": "flip",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 30,
-     "y": 404,
-     "w": 340,
-     "h": 167,
-     "hw": 340,
-     "hh": 167,
-     "inView": true
-    },
-    {
-     "name": "Next \u2192",
-     "visible": "Next \u2192",
-     "tag": "button",
-     "id": "advanceBtn",
-     "cls": "big-btn advance ready",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 30,
-     "y": 580,
-     "w": 340,
-     "h": 55,
-     "hw": 340,
-     "hh": 55,
-     "inView": true
-    },
-    {
-     "name": "Back",
-     "visible": "Back",
-     "tag": "button",
-     "id": "",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": true,
-     "scrollable": false,
-     "x": 111,
-     "y": 772,
-     "w": 84,
-     "h": 48,
-     "hw": 84,
-     "hh": 48,
-     "inView": true
-    },
-    {
-     "name": "Home",
-     "visible": "Home",
-     "tag": "a",
-     "id": "",
-     "cls": "",
-     "pressed": null,
-     "href": "index.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 205,
-     "y": 772,
-     "w": 84,
-     "h": 48,
-     "hw": 84,
-     "hh": 48,
-     "inView": true
-    }
-   ],
-   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 typing\u2026\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 typing\u2026\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
-   "headings": []
-  },
-  {
-   "n": 23,
-   "sig": "324a9c5f1d87",
-   "reached_by": "step 40: Continue \u2192",
-   "png": "states/23.png",
-   "aria": "states/23.aria.txt",
    "screen": "sc-flip-seat",
    "controls": [
     {
@@ -2598,11 +2460,11 @@
    ]
   },
   {
-   "n": 24,
+   "n": 23,
    "sig": "fe8d9354537f",
-   "reached_by": "step 42: About the photos",
-   "png": "states/24.png",
-   "aria": "states/24.aria.txt",
+   "reached_by": "step 39: About the photos",
+   "png": "states/23.png",
+   "aria": "states/23.aria.txt",
    "screen": "sc-about",
    "controls": [
     {
@@ -2926,7 +2788,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1721,
+   "t_click": 1659,
    "box": [
     34,
     660,
@@ -2947,7 +2809,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2581,
+   "t_click": 2474,
    "box": [
     34,
     675,
@@ -2971,12 +2833,12 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3370,
+   "t_click": 3221,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -2994,12 +2856,12 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3927,
+   "t_click": 3775,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -3017,12 +2879,12 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4484,
+   "t_click": 4328,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -3040,12 +2902,12 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5038,
+   "t_click": 4882,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -3063,12 +2925,12 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5594,
+   "t_click": 5435,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -3086,12 +2948,12 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6149,
+   "t_click": 5988,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -3110,10 +2972,10 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7198,
+   "t_click": 6986,
    "box": [
     30,
-    569,
+    568,
     340,
     192
    ],
@@ -3131,10 +2993,10 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 7752,
+   "t_click": 7538,
    "box": [
     30,
-    770,
+    769,
     340,
     55
    ],
@@ -3154,7 +3016,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 8648,
+   "t_click": 8392,
    "box": [
     30,
     464,
@@ -3175,7 +3037,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 9526,
+   "t_click": 9216,
    "box": [
     34,
     675,
@@ -3199,10 +3061,10 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10281,
+   "t_click": 9951,
    "box": [
-    291,
-    220,
+    289,
+    132,
     44,
     44
    ],
@@ -3223,18 +3085,18 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10841,
+   "t_click": 10505,
    "box": [
     30,
-    634,
+    597,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 10899.399999999965,
+     "t": 10524.299999999988,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3242,7 +3104,7 @@
     },
     {
      "k": "src",
-     "t": 10899.399999999965,
+     "t": 10524.299999999988,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3250,7 +3112,7 @@
     },
     {
      "k": "src",
-     "t": 10899.5,
+     "t": 10524.299999999988,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3258,7 +3120,7 @@
     },
     {
      "k": "src",
-     "t": 10899.5,
+     "t": 10524.399999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3266,19 +3128,19 @@
     },
     {
      "k": "src",
-     "t": 10899.599999999977,
+     "t": 10524.399999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.23999999999999996
+     "ahead": 0.24
     },
     {
      "k": "src",
-     "t": 10899.599999999977,
+     "t": 10524.399999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.29000000000000004
+     "ahead": 0.29
     }
    ],
    "loops_started": 0,
@@ -3295,10 +3157,10 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 13132,
+   "t_click": 12751,
    "box": [
-    291,
-    220,
+    289,
+    132,
     44,
     44
    ],
@@ -3319,18 +3181,18 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14247,
+   "t_click": 13836,
    "box": [
     30,
-    264,
+    242,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 14248.5,
+     "t": 13837.399999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3338,7 +3200,7 @@
     },
     {
      "k": "src",
-     "t": 14248.5,
+     "t": 13837.399999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3346,7 +3208,7 @@
     },
     {
      "k": "src",
-     "t": 14248.5,
+     "t": 13837.399999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3354,7 +3216,7 @@
     },
     {
      "k": "src",
-     "t": 14248.5,
+     "t": 13837.399999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3362,7 +3224,7 @@
     },
     {
      "k": "src",
-     "t": 14248.5,
+     "t": 13837.399999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3370,7 +3232,7 @@
     },
     {
      "k": "src",
-     "t": 14248.599999999977,
+     "t": 13837.399999999994,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3391,7 +3253,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 14802,
+   "t_click": 14389,
    "box": [
     30,
     793,
@@ -3414,7 +3276,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 15698,
+   "t_click": 15245,
    "box": [
     30,
     464,
@@ -3435,7 +3297,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 16576,
+   "t_click": 16076,
    "box": [
     34,
     675,
@@ -3459,10 +3321,10 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17354,
+   "t_click": 16819,
    "box": [
     51,
-    264,
+    189,
     298,
     310
    ],
@@ -3483,10 +3345,10 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17911,
+   "t_click": 17384,
    "box": [
     51,
-    264,
+    189,
     298,
     310
    ],
@@ -3508,10 +3370,10 @@
    "to": 11,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 18493,
+   "t_click": 17967,
    "box": [
     51,
-    264,
+    189,
     298,
     310
    ],
@@ -3534,10 +3396,10 @@
    "to": 12,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 19676,
+   "t_click": 19154,
    "box": [
     30,
-    769,
+    770,
     340,
     55
    ],
@@ -3557,7 +3419,7 @@
    "to": 13,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 20592,
+   "t_click": 20022,
    "box": [
     30,
     464,
@@ -3578,7 +3440,7 @@
    "to": 14,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 21491,
+   "t_click": 20871,
    "box": [
     34,
     675,
@@ -3602,7 +3464,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22240,
+   "t_click": 21615,
    "box": [
     30,
     634,
@@ -3625,7 +3487,7 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22796,
+   "t_click": 22168,
    "box": [
     30,
     634,
@@ -3648,7 +3510,7 @@
    "to": 15,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 23349,
+   "t_click": 22720,
    "box": [
     30,
     634,
@@ -3672,7 +3534,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 24363,
+   "t_click": 23719,
    "box": [
     30,
     266,
@@ -3695,7 +3557,7 @@
    "to": 16,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 24917,
+   "t_click": 24271,
    "box": [
     30,
     770,
@@ -3718,7 +3580,7 @@
    "to": 17,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 25821,
+   "t_click": 25143,
    "box": [
     30,
     464,
@@ -3739,7 +3601,7 @@
    "to": 18,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 26677,
+   "t_click": 25952,
    "box": [
     34,
     675,
@@ -3763,10 +3625,10 @@
    "to": 19,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 27407,
+   "t_click": 26664,
    "box": [
     30,
-    577,
+    547,
     340,
     88
    ],
@@ -3787,14 +3649,14 @@
    "to": 20,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 28435,
+   "t_click": 27793,
    "box": [
     30,
-    209,
+    207,
     340,
     88
    ],
-   "text_changed": true,
+   "text_changed": false,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -3803,17 +3665,17 @@
   },
   {
    "n": 34,
-   "label": "'Seen' receipts",
+   "label": "Simulated feed",
    "from": 20,
-   "to": 19,
+   "to": 20,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29151,
+   "t_click": 28508,
    "box": [
-    30,
-    209,
-    340,
-    88
+    51,
+    -151,
+    298,
+    310
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -3825,58 +3687,16 @@
   {
    "n": 35,
    "label": "Simulated feed",
-   "from": 19,
-   "to": 19,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 29709,
-   "box": [
-    51,
-    -119,
-    298,
-    293
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 36,
-   "label": "'Seen' receipts",
-   "from": 19,
-   "to": 20,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 30294,
-   "box": [
-    30,
-    209,
-    340,
-    88
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 37,
-   "label": "Simulated feed",
    "from": 20,
    "to": 21,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 30848,
+   "t_click": 29066,
    "box": [
     51,
-    -119,
+    -151,
     298,
-    293
+    310
    ],
    "text_changed": false,
    "oneshot_sounds": [],
@@ -3886,37 +3706,16 @@
    "vibrate": []
   },
   {
-   "n": 38,
-   "label": "'Seen' receipts",
-   "from": 21,
-   "to": 22,
-   "new_state": true,
-   "needs_scroll": false,
-   "t_click": 31600,
-   "box": [
-    30,
-    19,
-    340,
-    88
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 39,
+   "n": 36,
    "label": "Next \u2192",
-   "from": 22,
+   "from": 21,
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 32367,
+   "t_click": 29807,
    "box": [
     30,
-    580,
+    579,
     340,
     55
    ],
@@ -3930,13 +3729,13 @@
    "vibrate": []
   },
   {
-   "n": 40,
+   "n": 37,
    "label": "Continue \u2192",
    "from": 16,
-   "to": 23,
+   "to": 22,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 32922,
+   "t_click": 30360,
    "box": [
     30,
     554,
@@ -3953,13 +3752,13 @@
    "vibrate": []
   },
   {
-   "n": 41,
+   "n": 38,
    "label": "Start over",
-   "from": 23,
+   "from": 22,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 34028,
+   "t_click": 31450,
    "box": [
     30,
     514,
@@ -3974,13 +3773,13 @@
    "vibrate": []
   },
   {
-   "n": 42,
+   "n": 39,
    "label": "About the photos",
    "from": 0,
-   "to": 24,
+   "to": 23,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 34584,
+   "t_click": 32003,
    "box": [
     106,
     809,
@@ -3995,13 +3794,13 @@
    "vibrate": []
   },
   {
-   "n": 43,
+   "n": 40,
    "label": "Back",
-   "from": 24,
+   "from": 23,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 35766,
+   "t_click": 33176,
    "box": [
     30,
     579,
@@ -4016,13 +3815,13 @@
    "vibrate": []
   },
   {
-   "n": 44,
+   "n": 41,
    "label": "Clock in",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36320,
+   "t_click": 33728,
    "box": [
     34,
     660,
@@ -4037,13 +3836,13 @@
    "vibrate": []
   },
   {
-   "n": 45,
+   "n": 42,
    "label": "Run the play \u2192",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36875,
+   "t_click": 34281,
    "box": [
     34,
     675,
@@ -4061,18 +3860,18 @@
    "vibrate": []
   },
   {
-   "n": 46,
+   "n": 43,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37431,
+   "t_click": 34836,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -4084,18 +3883,18 @@
    "vibrate": []
   },
   {
-   "n": 47,
+   "n": 44,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37986,
+   "t_click": 35388,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -4107,18 +3906,18 @@
    "vibrate": []
   },
   {
-   "n": 48,
+   "n": 45,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38540,
+   "t_click": 35940,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -4130,18 +3929,18 @@
    "vibrate": []
   },
   {
-   "n": 49,
+   "n": 46,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39094,
+   "t_click": 36491,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -4153,18 +3952,18 @@
    "vibrate": []
   },
   {
-   "n": 50,
+   "n": 47,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39648,
+   "t_click": 37043,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -4176,18 +3975,18 @@
    "vibrate": []
   },
   {
-   "n": 51,
+   "n": 48,
    "label": "Boost",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40202,
+   "t_click": 37594,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -4200,16 +3999,16 @@
    "vibrate": []
   },
   {
-   "n": 52,
+   "n": 49,
    "label": "Next \u2192",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41036,
+   "t_click": 38424,
    "box": [
     30,
-    770,
+    769,
     340,
     55
    ],
@@ -4223,13 +4022,13 @@
    "vibrate": []
   },
   {
-   "n": 53,
+   "n": 50,
    "label": "Continue \u2192",
    "from": 4,
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41591,
+   "t_click": 38975,
    "box": [
     30,
     464,
@@ -4244,13 +4043,13 @@
    "vibrate": []
   },
   {
-   "n": 54,
+   "n": 51,
    "label": "Run the play \u2192",
    "from": 5,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42147,
+   "t_click": 39531,
    "box": [
     34,
     675,
@@ -4268,16 +4067,16 @@
    "vibrate": []
   },
   {
-   "n": 55,
+   "n": 52,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42706,
+   "t_click": 40085,
    "box": [
-    291,
-    220,
+    289,
+    132,
     44,
     44
    ],
@@ -4292,24 +4091,24 @@
    "vibrate": []
   },
   {
-   "n": 56,
+   "n": 53,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43261,
+   "t_click": 40637,
    "box": [
     30,
-    634,
+    597,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 43262.899999999965,
+     "t": 40638.600000000006,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4317,23 +4116,23 @@
     },
     {
      "k": "src",
-     "t": 43262.899999999965,
+     "t": 40638.600000000006,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.04999999999999716
+     "ahead": 0.05000000000000071
     },
     {
      "k": "src",
-     "t": 43262.899999999965,
+     "t": 40638.600000000006,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.11999999999999744
+     "ahead": 0.120000000000001
     },
     {
      "k": "src",
-     "t": 43262.899999999965,
+     "t": 40638.69999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4341,15 +4140,15 @@
     },
     {
      "k": "src",
-     "t": 43262.899999999965,
+     "t": 40638.69999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999844
     },
     {
      "k": "src",
-     "t": 43262.899999999965,
+     "t": 40638.69999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4364,16 +4163,16 @@
    "vibrate": []
   },
   {
-   "n": 57,
+   "n": 54,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43819,
+   "t_click": 41190,
    "box": [
-    291,
-    220,
+    289,
+    132,
     44,
     44
    ],
@@ -4387,24 +4186,24 @@
    "vibrate": []
   },
   {
-   "n": 58,
+   "n": 55,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44378,
+   "t_click": 41742,
    "box": [
     30,
-    634,
+    597,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 44380.09999999998,
+     "t": 41743.69999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4412,23 +4211,23 @@
     },
     {
      "k": "src",
-     "t": 44380.19999999995,
+     "t": 41743.69999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.04999999999999716
+     "ahead": 0.05000000000000071
     },
     {
      "k": "src",
-     "t": 44380.19999999995,
+     "t": 41743.69999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.11999999999999744
+     "ahead": 0.120000000000001
     },
     {
      "k": "src",
-     "t": 44380.19999999995,
+     "t": 41743.69999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4436,15 +4235,15 @@
     },
     {
      "k": "src",
-     "t": 44380.19999999995,
+     "t": 41743.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999844
     },
     {
      "k": "src",
-     "t": 44380.19999999995,
+     "t": 41743.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4459,16 +4258,16 @@
    "vibrate": []
   },
   {
-   "n": 59,
+   "n": 56,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44938,
+   "t_click": 42295,
    "box": [
-    291,
-    220,
+    289,
+    132,
     44,
     44
    ],
@@ -4483,24 +4282,24 @@
    "vibrate": []
   },
   {
-   "n": 60,
+   "n": 57,
    "label": "Release notifications",
    "from": 7,
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45868,
+   "t_click": 43217,
    "box": [
     30,
-    264,
+    242,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 45870.5,
+     "t": 43219,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4508,7 +4307,7 @@
     },
     {
      "k": "src",
-     "t": 45870.59999999998,
+     "t": 43219,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4516,7 +4315,7 @@
     },
     {
      "k": "src",
-     "t": 45870.59999999998,
+     "t": 43219,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4524,7 +4323,7 @@
     },
     {
      "k": "src",
-     "t": 45870.59999999998,
+     "t": 43219,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4532,7 +4331,7 @@
     },
     {
      "k": "src",
-     "t": 45870.59999999998,
+     "t": 43219,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4540,7 +4339,7 @@
     },
     {
      "k": "src",
-     "t": 45870.69999999995,
+     "t": 43219.100000000006,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4555,24 +4354,24 @@
    "vibrate": []
   },
   {
-   "n": 61,
+   "n": 58,
    "label": "Release notifications",
    "from": 7,
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46429,
+   "t_click": 43771,
    "box": [
     30,
-    264,
+    242,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 46430.5,
+     "t": 43772.100000000006,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4580,7 +4379,7 @@
     },
     {
      "k": "src",
-     "t": 46430.5,
+     "t": 43772.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4588,7 +4387,7 @@
     },
     {
      "k": "src",
-     "t": 46430.59999999998,
+     "t": 43772.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4596,7 +4395,7 @@
     },
     {
      "k": "src",
-     "t": 46430.59999999998,
+     "t": 43772.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4604,7 +4403,7 @@
     },
     {
      "k": "src",
-     "t": 46430.59999999998,
+     "t": 43772.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4612,7 +4411,7 @@
     },
     {
      "k": "src",
-     "t": 46430.59999999998,
+     "t": 43772.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4627,16 +4426,16 @@
    "vibrate": []
   },
   {
-   "n": 62,
+   "n": 59,
    "label": "Notifications \u2014 tap to clear",
    "from": 7,
    "to": 6,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 47343,
+   "t_click": 44677,
    "box": [
-    291,
-    220,
+    289,
+    132,
     44,
     44
    ],
@@ -4650,16 +4449,16 @@
    "vibrate": []
   },
   {
-   "n": 63,
+   "n": 60,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47900,
+   "t_click": 45230,
    "box": [
-    291,
-    220,
+    289,
+    132,
     44,
     44
    ],
@@ -4671,24 +4470,24 @@
    "vibrate": []
   },
   {
-   "n": 64,
+   "n": 61,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48456,
+   "t_click": 45781,
    "box": [
     30,
-    634,
+    597,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 48458.29999999999,
+     "t": 45782.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4696,7 +4495,7 @@
     },
     {
      "k": "src",
-     "t": 48458.29999999999,
+     "t": 45782.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4704,7 +4503,7 @@
     },
     {
      "k": "src",
-     "t": 48458.399999999965,
+     "t": 45782.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4712,7 +4511,7 @@
     },
     {
      "k": "src",
-     "t": 48458.399999999965,
+     "t": 45782.600000000006,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4720,7 +4519,7 @@
     },
     {
      "k": "src",
-     "t": 48458.5,
+     "t": 45782.600000000006,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4728,7 +4527,7 @@
     },
     {
      "k": "src",
-     "t": 48458.5,
+     "t": 45782.600000000006,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4743,13 +4542,13 @@
    "vibrate": []
   },
   {
-   "n": 65,
+   "n": 62,
    "label": "Next \u2192",
    "from": 6,
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 49371,
+   "t_click": 46688,
    "box": [
     30,
     580,
@@ -4766,13 +4565,13 @@
    "vibrate": []
   },
   {
-   "n": 66,
+   "n": 63,
    "label": "Continue \u2192",
    "from": 8,
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 49929,
+   "t_click": 47240,
    "box": [
     30,
     464,
@@ -4787,13 +4586,13 @@
    "vibrate": []
   },
   {
-   "n": 67,
+   "n": 64,
    "label": "Run the play \u2192",
    "from": 9,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50487,
+   "t_click": 47792,
    "box": [
     34,
     675,
@@ -4811,16 +4610,16 @@
    "vibrate": []
   },
   {
-   "n": 68,
+   "n": 65,
    "label": "Simulated feed",
    "from": 10,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51048,
+   "t_click": 48348,
    "box": [
     51,
-    264,
+    189,
     298,
     310
    ],
@@ -4835,16 +4634,16 @@
    "vibrate": []
   },
   {
-   "n": 69,
+   "n": 66,
    "label": "Simulated feed",
    "from": 10,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51610,
+   "t_click": 48915,
    "box": [
     51,
-    264,
+    189,
     298,
     310
    ],
@@ -4860,16 +4659,16 @@
    "vibrate": []
   },
   {
-   "n": 70,
+   "n": 67,
    "label": "Simulated feed",
    "from": 10,
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52194,
+   "t_click": 49498,
    "box": [
     51,
-    264,
+    189,
     298,
     310
    ],
@@ -4886,16 +4685,16 @@
    "vibrate": []
   },
   {
-   "n": 71,
+   "n": 68,
    "label": "Next \u2192",
    "from": 11,
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53152,
+   "t_click": 50435,
    "box": [
     30,
-    769,
+    770,
     340,
     55
    ],
@@ -4909,13 +4708,13 @@
    "vibrate": []
   },
   {
-   "n": 72,
+   "n": 69,
    "label": "Continue \u2192",
    "from": 12,
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53711,
+   "t_click": 50987,
    "box": [
     30,
     464,
@@ -4930,13 +4729,13 @@
    "vibrate": []
   },
   {
-   "n": 73,
+   "n": 70,
    "label": "Run the play \u2192",
    "from": 13,
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54269,
+   "t_click": 51539,
    "box": [
     34,
     675,
@@ -4954,13 +4753,13 @@
    "vibrate": []
   },
   {
-   "n": 74,
+   "n": 71,
    "label": "Send streak alert",
    "from": 14,
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54829,
+   "t_click": 52094,
    "box": [
     30,
     634,
@@ -4977,13 +4776,13 @@
    "vibrate": []
   },
   {
-   "n": 75,
+   "n": 72,
    "label": "Send streak alert",
    "from": 14,
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55387,
+   "t_click": 52646,
    "box": [
     30,
     634,
@@ -5000,13 +4799,13 @@
    "vibrate": []
   },
   {
-   "n": 76,
+   "n": 73,
    "label": "Send streak alert",
    "from": 14,
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55946,
+   "t_click": 53198,
    "box": [
     30,
     634,
@@ -5024,13 +4823,13 @@
    "vibrate": []
   },
   {
-   "n": 77,
+   "n": 74,
    "label": "Send streak alert",
    "from": 15,
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56783,
+   "t_click": 54121,
    "box": [
     30,
     266,
@@ -5047,13 +4846,13 @@
    "vibrate": []
   },
   {
-   "n": 78,
+   "n": 75,
    "label": "Send streak alert",
    "from": 15,
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57341,
+   "t_click": 54673,
    "box": [
     30,
     266,
@@ -5070,13 +4869,13 @@
    "vibrate": []
   },
   {
-   "n": 79,
+   "n": 76,
    "label": "Next \u2192",
    "from": 15,
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57899,
+   "t_click": 55225,
    "box": [
     30,
     770,
@@ -5093,13 +4892,13 @@
    "vibrate": []
   },
   {
-   "n": 80,
+   "n": 77,
    "label": "Continue \u2192",
    "from": 16,
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58455,
+   "t_click": 55777,
    "box": [
     30,
     464,
@@ -5114,13 +4913,13 @@
    "vibrate": []
   },
   {
-   "n": 81,
+   "n": 78,
    "label": "Run the play \u2192",
    "from": 17,
    "to": 18,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59014,
+   "t_click": 56330,
    "box": [
     34,
     675,
@@ -5138,16 +4937,16 @@
    "vibrate": []
   },
   {
-   "n": 82,
+   "n": 79,
    "label": "'Seen' receipts",
    "from": 18,
    "to": 19,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59573,
+   "t_click": 56884,
    "box": [
     30,
-    577,
+    547,
     340,
     88
    ],
@@ -5162,100 +4961,16 @@
    "vibrate": []
   },
   {
-   "n": 83,
-   "label": "'Seen' receipts",
-   "from": 19,
-   "to": 20,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 60411,
-   "box": [
-    30,
-    209,
-    340,
-    88
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 84,
-   "label": "'Seen' receipts",
-   "from": 20,
-   "to": 19,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 60967,
-   "box": [
-    30,
-    209,
-    340,
-    88
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 85,
-   "label": "'Seen' receipts",
-   "from": 19,
-   "to": 20,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 61525,
-   "box": [
-    30,
-    209,
-    340,
-    88
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 86,
-   "label": "'Seen' receipts",
-   "from": 20,
-   "to": 19,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 62081,
-   "box": [
-    30,
-    209,
-    340,
-    88
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 87,
+   "n": 80,
    "label": "Next \u2192",
    "from": 19,
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62638,
+   "t_click": 57713,
    "box": [
     30,
-    770,
+    769,
     340,
     55
    ],
@@ -5269,13 +4984,13 @@
    "vibrate": []
   },
   {
-   "n": 88,
+   "n": 81,
    "label": "Continue \u2192",
    "from": 16,
-   "to": 23,
+   "to": 22,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63193,
+   "t_click": 58265,
    "box": [
     30,
     554,
@@ -5292,13 +5007,13 @@
    "vibrate": []
   },
   {
-   "n": 89,
+   "n": 82,
    "label": "Start over",
-   "from": 23,
+   "from": 22,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 64105,
+   "t_click": 59174,
    "box": [
     30,
     514,
@@ -5313,13 +5028,13 @@
    "vibrate": []
   },
   {
-   "n": 90,
+   "n": 83,
    "label": "About the photos",
    "from": 0,
-   "to": 24,
+   "to": 23,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64666,
+   "t_click": 59727,
    "box": [
     106,
     809,
@@ -5334,13 +5049,13 @@
    "vibrate": []
   },
   {
-   "n": 91,
+   "n": 84,
    "label": "Back",
-   "from": 24,
+   "from": 23,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 65582,
+   "t_click": 60636,
    "box": [
     30,
     579,
@@ -5355,13 +5070,13 @@
    "vibrate": []
   },
   {
-   "n": 92,
+   "n": 85,
    "label": "Clock in",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66139,
+   "t_click": 61188,
    "box": [
     34,
     660,
@@ -5376,13 +5091,13 @@
    "vibrate": []
   },
   {
-   "n": 93,
+   "n": 86,
    "label": "Run the play \u2192",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66696,
+   "t_click": 61741,
    "box": [
     34,
     675,
@@ -5400,18 +5115,18 @@
    "vibrate": []
   },
   {
-   "n": 94,
+   "n": 87,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67254,
+   "t_click": 62296,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -5423,18 +5138,18 @@
    "vibrate": []
   },
   {
-   "n": 95,
+   "n": 88,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67813,
+   "t_click": 62847,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -5446,18 +5161,18 @@
    "vibrate": []
   },
   {
-   "n": 96,
+   "n": 89,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68370,
+   "t_click": 63399,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -5469,18 +5184,18 @@
    "vibrate": []
   },
   {
-   "n": 97,
+   "n": 90,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68928,
+   "t_click": 63952,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -5492,18 +5207,18 @@
    "vibrate": []
   },
   {
-   "n": 98,
+   "n": 91,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69482,
+   "t_click": 64504,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -5515,18 +5230,18 @@
    "vibrate": []
   },
   {
-   "n": 99,
+   "n": 92,
    "label": "Boost",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70036,
+   "t_click": 65055,
    "box": [
     30,
-    564,
+    506,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -5539,16 +5254,16 @@
    "vibrate": []
   },
   {
-   "n": 100,
+   "n": 93,
    "label": "Next \u2192",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70872,
+   "t_click": 65884,
    "box": [
     30,
-    770,
+    769,
     340,
     55
    ],
@@ -5562,13 +5277,13 @@
    "vibrate": []
   },
   {
-   "n": 101,
+   "n": 94,
    "label": "Continue \u2192",
    "from": 4,
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71428,
+   "t_click": 66437,
    "box": [
     30,
     464,
@@ -5583,13 +5298,13 @@
    "vibrate": []
   },
   {
-   "n": 102,
+   "n": 95,
    "label": "Run the play \u2192",
    "from": 5,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71983,
+   "t_click": 66989,
    "box": [
     34,
     675,
@@ -5607,18 +5322,18 @@
    "vibrate": []
   },
   {
-   "n": 103,
+   "n": 96,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 72540,
+   "t_click": 67543,
    "box": [
     30,
-    634,
+    597,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -5630,18 +5345,18 @@
    "vibrate": []
   },
   {
-   "n": 104,
+   "n": 97,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 73094,
+   "t_click": 68095,
    "box": [
     30,
-    634,
+    597,
     340,
-    55
+    75
    ],
    "text_changed": false,
    "oneshot_sounds": [],
@@ -5651,16 +5366,16 @@
    "vibrate": []
   },
   {
-   "n": 105,
+   "n": 98,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 73646,
+   "t_click": 68646,
    "box": [
-    291,
-    220,
+    289,
+    132,
     44,
     44
    ],
@@ -5675,16 +5390,16 @@
    "vibrate": []
   },
   {
-   "n": 106,
+   "n": 99,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 74199,
+   "t_click": 69198,
    "box": [
-    291,
-    220,
+    289,
+    132,
     44,
     44
    ],
@@ -5696,24 +5411,24 @@
    "vibrate": []
   },
   {
-   "n": 107,
+   "n": 100,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 74751,
+   "t_click": 69748,
    "box": [
     30,
-    634,
+    597,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 74752.29999999999,
+     "t": 69749.6,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5721,7 +5436,7 @@
     },
     {
      "k": "src",
-     "t": 74752.29999999999,
+     "t": 69749.6,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5729,7 +5444,7 @@
     },
     {
      "k": "src",
-     "t": 74752.29999999999,
+     "t": 69749.6,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5737,7 +5452,7 @@
     },
     {
      "k": "src",
-     "t": 74752.29999999999,
+     "t": 69749.6,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5745,19 +5460,19 @@
     },
     {
      "k": "src",
-     "t": 74752.29999999999,
+     "t": 69749.6,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.23999999999999488
+     "ahead": 0.240000000000002
     },
     {
      "k": "src",
-     "t": 74752.29999999999,
+     "t": 69749.6,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.29000000000000625
+     "ahead": 0.28999999999999915
     }
    ],
    "loops_started": 0,
@@ -5768,24 +5483,24 @@
    "vibrate": []
   },
   {
-   "n": 108,
+   "n": 101,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 75306,
+   "t_click": 70301,
    "box": [
     30,
-    634,
+    597,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 75307.5,
+     "t": 70302.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5793,7 +5508,7 @@
     },
     {
      "k": "src",
-     "t": 75307.5,
+     "t": 70302.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5801,15 +5516,15 @@
     },
     {
      "k": "src",
-     "t": 75307.59999999998,
+     "t": 70302.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.12000000000000455
+     "ahead": 0.11999999999999744
     },
     {
      "k": "src",
-     "t": 75307.59999999998,
+     "t": 70302.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5817,19 +5532,19 @@
     },
     {
      "k": "src",
-     "t": 75307.59999999998,
+     "t": 70302.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.23999999999999488
+     "ahead": 0.240000000000002
     },
     {
      "k": "src",
-     "t": 75307.59999999998,
+     "t": 70302.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.29000000000000625
+     "ahead": 0.28999999999999915
     }
    ],
    "loops_started": 0,
@@ -5840,24 +5555,24 @@
    "vibrate": []
   },
   {
-   "n": 109,
+   "n": 102,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 75861,
+   "t_click": 70854,
    "box": [
     30,
-    634,
+    597,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 75862.69999999995,
+     "t": 70855.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5865,7 +5580,7 @@
     },
     {
      "k": "src",
-     "t": 75862.79999999999,
+     "t": 70855.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5873,15 +5588,15 @@
     },
     {
      "k": "src",
-     "t": 75862.79999999999,
+     "t": 70855.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.12000000000000455
+     "ahead": 0.11999999999999744
     },
     {
      "k": "src",
-     "t": 75862.79999999999,
+     "t": 70855.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5889,19 +5604,19 @@
     },
     {
      "k": "src",
-     "t": 75862.79999999999,
+     "t": 70855.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.23999999999999488
+     "ahead": 0.240000000000002
     },
     {
      "k": "src",
-     "t": 75862.79999999999,
+     "t": 70855.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.29000000000000625
+     "ahead": 0.28999999999999915
     }
    ],
    "loops_started": 0,
@@ -5912,24 +5627,24 @@
    "vibrate": []
   },
   {
-   "n": 110,
+   "n": 103,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 76416,
+   "t_click": 71406,
    "box": [
     30,
-    634,
+    597,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 76417.5,
+     "t": 71406.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5937,7 +5652,7 @@
     },
     {
      "k": "src",
-     "t": 76417.59999999998,
+     "t": 71406.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5945,15 +5660,15 @@
     },
     {
      "k": "src",
-     "t": 76417.59999999998,
+     "t": 71406.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.12000000000000455
+     "ahead": 0.11999999999999744
     },
     {
      "k": "src",
-     "t": 76417.59999999998,
+     "t": 71406.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5961,19 +5676,19 @@
     },
     {
      "k": "src",
-     "t": 76417.59999999998,
+     "t": 71406.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.23999999999999488
+     "ahead": 0.240000000000002
     },
     {
      "k": "src",
-     "t": 76417.59999999998,
+     "t": 71406.9,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.29000000000000625
+     "ahead": 0.28999999999999915
     }
    ],
    "loops_started": 0,
@@ -5984,24 +5699,24 @@
    "vibrate": []
   },
   {
-   "n": 111,
+   "n": 104,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 76971,
+   "t_click": 71958,
    "box": [
     30,
-    634,
+    597,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 76972.19999999995,
+     "t": 71959.1,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -6009,7 +5724,7 @@
     },
     {
      "k": "src",
-     "t": 76972.19999999995,
+     "t": 71959.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -6017,15 +5732,15 @@
     },
     {
      "k": "src",
-     "t": 76972.19999999995,
+     "t": 71959.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.12000000000000455
+     "ahead": 0.11999999999999744
     },
     {
      "k": "src",
-     "t": 76972.19999999995,
+     "t": 71959.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -6033,19 +5748,19 @@
     },
     {
      "k": "src",
-     "t": 76972.29999999999,
+     "t": 71959.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.23999999999999488
+     "ahead": 0.240000000000002
     },
     {
      "k": "src",
-     "t": 76972.29999999999,
+     "t": 71959.19999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.29000000000000625
+     "ahead": 0.28999999999999915
     }
    ],
    "loops_started": 0,
@@ -6056,24 +5771,24 @@
    "vibrate": []
   },
   {
-   "n": 112,
+   "n": 105,
    "label": "Release notifications",
    "from": 6,
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 77526,
+   "t_click": 72510,
    "box": [
     30,
-    634,
+    597,
     340,
-    55
+    75
    ],
    "text_changed": true,
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 77527.5,
+     "t": 72511.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -6081,7 +5796,7 @@
     },
     {
      "k": "src",
-     "t": 77527.5,
+     "t": 72511.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -6089,15 +5804,15 @@
     },
     {
      "k": "src",
-     "t": 77527.5,
+     "t": 72511.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.12000000000000455
+     "ahead": 0.11999999999999744
     },
     {
      "k": "src",
-     "t": 77527.5,
+     "t": 72511.4,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -6105,19 +5820,19 @@
     },
     {
      "k": "src",
-     "t": 77527.5,
+     "t": 72511.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.23999999999999488
+     "ahead": 0.240000000000002
     },
     {
      "k": "src",
-     "t": 77527.5,
+     "t": 72511.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.29000000000000625
+     "ahead": 0.28999999999999915
     }
    ],
    "loops_started": 0,
@@ -6129,13 +5844,13 @@
    "vibrate": []
   },
   {
-   "n": 113,
+   "n": 106,
    "label": "Next \u2192",
    "from": 7,
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 78450,
+   "t_click": 73434,
    "box": [
     30,
     770,
@@ -6152,13 +5867,13 @@
    "vibrate": []
   },
   {
-   "n": 114,
+   "n": 107,
    "label": "Continue \u2192",
    "from": 8,
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 79004,
+   "t_click": 73985,
    "box": [
     30,
     464,
@@ -6173,13 +5888,13 @@
    "vibrate": []
   },
   {
-   "n": 115,
+   "n": 108,
    "label": "Run the play \u2192",
    "from": 9,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 79560,
+   "t_click": 74538,
    "box": [
     34,
     675,
@@ -6197,16 +5912,16 @@
    "vibrate": []
   },
   {
-   "n": 116,
+   "n": 109,
    "label": "Simulated feed",
    "from": 10,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 80118,
+   "t_click": 75093,
    "box": [
     51,
-    264,
+    189,
     298,
     310
    ],
@@ -6221,16 +5936,16 @@
    "vibrate": []
   },
   {
-   "n": 117,
+   "n": 110,
    "label": "Simulated feed",
    "from": 10,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 80675,
+   "t_click": 75647,
    "box": [
     51,
-    264,
+    189,
     298,
     310
    ],
@@ -6246,16 +5961,16 @@
    "vibrate": []
   },
   {
-   "n": 118,
+   "n": 111,
    "label": "Simulated feed",
    "from": 10,
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 81257,
+   "t_click": 76231,
    "box": [
     51,
-    264,
+    189,
     298,
     310
    ],
@@ -6272,16 +5987,16 @@
    "vibrate": []
   },
   {
-   "n": 119,
+   "n": 112,
    "label": "Next \u2192",
    "from": 11,
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 82211,
+   "t_click": 77184,
    "box": [
     30,
-    769,
+    770,
     340,
     55
    ],
@@ -6291,6 +6006,167 @@
    "media": [],
    "live": [
     "Promoted: Senior Lead. 11:37 PM. She is still on flok."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 113,
+   "label": "Continue \u2192",
+   "from": 12,
+   "to": 13,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 77737,
+   "box": [
+    30,
+    464,
+    340,
+    55
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 114,
+   "label": "Run the play \u2192",
+   "from": 13,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 78289,
+   "box": [
+    34,
+    675,
+    332,
+    60
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Assignment 4 of 5 Tess and Priya have a 64-day streak, and it is draining. Warn her before it dies.",
+    "Don't-lose-it streak \u2014 a loss trick.Send the alert before the streak runs out."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 115,
+   "label": "Send streak alert",
+   "from": 14,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 78843,
+   "box": [
+    30,
+    634,
+    340,
+    55
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Alert 1: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 116,
+   "label": "Send streak alert",
+   "from": 14,
+   "to": 14,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 79396,
+   "box": [
+    30,
+    634,
+    340,
+    55
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Alert 2: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 117,
+   "label": "Send streak alert",
+   "from": 14,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 79947,
+   "box": [
+    30,
+    634,
+    340,
+    55
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Target hit.",
+    "Alert 3: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 118,
+   "label": "Send streak alert",
+   "from": 15,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 80869,
+   "box": [
+    30,
+    266,
+    340,
+    55
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Alert 4: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds."
+   ],
+   "vibrate": []
+  },
+  {
+   "n": 119,
+   "label": "Send streak alert",
+   "from": 15,
+   "to": 15,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 81422,
+   "box": [
+    30,
+    266,
+    340,
+    55
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [
+    "Alert 5: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds."
    ],
    "vibrate": []
   }
@@ -6487,7 +6363,7 @@
   "control": "Sound on",
   "kind": "oneshot",
   "action": "Release notifications",
-  "before_dbfs": -25.6,
+  "before_dbfs": -25.5,
   "after_press_dbfs": -180,
   "action_spent": false,
   "after_second_press_dbfs": -25.5
@@ -6498,508 +6374,548 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1723,
+  "first_gesture_ms": 1660.6000000000058,
   "contexts": 1,
-  "peak_linear": 0.172,
+  "peak_linear": 0.1718,
   "rms_max_dbfs": -25.5,
   "level_windows": [
    [
-    22808,
+    22006,
     -180,
     0
    ],
    [
-    22908,
+    22106,
     -180,
     0
    ],
    [
-    23008,
+    22206,
     -180,
     0
    ],
    [
-    23108,
+    22306,
     -180,
     0
    ],
    [
-    23208,
+    22406,
     -180,
     0
    ],
    [
-    23308,
+    22506,
     -180,
     0
    ],
    [
-    23408,
+    22606,
     -180,
     0
    ],
    [
-    23508,
+    22706,
     -180,
     0
    ],
    [
-    23608,
+    22806,
     -180,
     0
    ],
    [
-    23708,
+    22906,
     -180,
     0
    ],
    [
-    23808,
+    23006,
     -180,
     0
    ],
    [
-    23908,
+    23106,
     -180,
     0
    ],
    [
-    24008,
+    23206,
     -180,
     0
    ],
    [
-    24108,
+    23306,
     -180,
     0
    ],
    [
-    24208,
+    23406,
     -180,
     0
    ],
    [
-    24308,
+    23506,
     -180,
     0
    ],
    [
-    24408,
+    23606,
     -180,
     0
    ],
    [
-    24508,
+    23706,
     -180,
     0
    ],
    [
-    24608,
+    23806,
     -180,
     0
    ],
    [
-    24708,
+    23906,
     -180,
     0
    ],
    [
-    24808,
+    24006,
     -180,
     0
    ],
    [
-    24908,
+    24106,
     -180,
     0
    ],
    [
-    25008,
+    24206,
     -180,
     0
    ],
    [
-    25108,
+    24306,
     -180,
     0
    ],
    [
-    25208,
+    24406,
     -180,
     0
    ],
    [
-    25308,
+    24506,
     -180,
     0
    ],
    [
-    25408,
+    24606,
     -180,
     0
    ],
    [
-    25508,
+    24706,
     -180,
     0
    ],
    [
-    25608,
+    24806,
     -180,
     0
    ],
    [
-    25708,
+    24906,
     -180,
     0
    ],
    [
-    25810,
+    25006,
     -180,
     0
    ],
    [
-    25908,
+    25106,
     -180,
     0
    ],
    [
-    26008,
+    25206,
     -180,
     0
    ],
    [
-    26108,
+    25306,
     -180,
     0
    ],
    [
-    26208,
+    25406,
     -180,
     0
    ],
    [
-    26308,
+    25506,
     -180,
     0
    ],
    [
-    26408,
+    25606,
     -180,
     0
    ],
    [
-    26508,
+    25706,
     -180,
     0
    ],
    [
-    26608,
+    25806,
     -180,
     0
    ],
    [
-    26708,
+    25906,
     -180,
     0
    ],
    [
-    26808,
+    26006,
     -180,
     0
    ],
    [
-    26908,
+    26106,
     -180,
     0
    ],
    [
-    27008,
+    26206,
     -180,
     0
    ],
    [
-    27108,
+    26306,
     -180,
     0
    ],
    [
-    27208,
+    26406,
     -180,
     0
    ],
    [
-    27308,
+    26506,
     -180,
     0
    ],
    [
-    27412,
+    26606,
     -180,
     0
    ],
    [
-    27508,
+    26706,
     -180,
     0
    ],
    [
-    27608,
+    26806,
     -180,
     0
    ],
    [
-    27708,
+    26906,
     -180,
     0
    ],
    [
-    27808,
+    27006,
     -180,
     0
    ],
    [
-    27908,
+    27106,
     -180,
     0
    ],
    [
-    28008,
+    27206,
     -180,
     0
    ],
    [
-    28108,
+    27306,
     -180,
     0
    ],
    [
-    28208,
+    27406,
     -180,
     0
    ],
    [
-    28309,
+    27506,
     -180,
     0
    ],
    [
-    28408,
+    27606,
     -180,
     0
    ],
    [
-    28508,
+    27706,
     -180,
     0
    ],
    [
-    28608,
+    27806,
     -180,
     0
    ],
    [
-    28708,
+    27906,
     -180,
     0
    ],
    [
-    28808,
+    28006,
     -180,
     0
    ],
    [
-    28908,
+    28106,
     -180,
     0
    ],
    [
-    29008,
+    28206,
     -180,
     0
    ],
    [
-    29108,
+    28306,
     -180,
     0
    ],
    [
-    29208,
+    28406,
     -180,
     0
    ],
    [
-    29308,
+    28506,
     -180,
     0
    ],
    [
-    29408,
+    28606,
     -180,
     0
    ],
    [
-    29508,
+    28706,
     -180,
     0
    ],
    [
-    29608,
+    28806,
     -180,
     0
    ],
    [
-    29708,
+    28906,
     -180,
     0
    ],
    [
-    29808,
+    29006,
     -180,
     0
    ],
    [
-    29908,
+    29106,
     -180,
     0
    ],
    [
-    30008,
+    29206,
     -180,
     0
    ],
    [
-    30108,
+    29306,
     -180,
     0
    ],
    [
-    30208,
+    29406,
     -180,
     0
    ],
    [
-    30308,
+    29506,
     -180,
     0
    ],
    [
-    30408,
+    29606,
     -180,
     0
    ],
    [
-    30508,
+    29706,
     -180,
     0
    ],
    [
-    30608,
+    29806,
     -180,
     0
    ],
    [
-    30708,
+    29906,
     -180,
     0
    ],
    [
-    30808,
+    30006,
     -180,
     0
    ],
    [
-    30908,
+    30106,
     -180,
     0
    ],
    [
-    31008,
+    30206,
     -180,
     0
    ],
    [
-    31108,
+    30306,
     -180,
     0
    ],
    [
-    31208,
+    30406,
     -180,
     0
    ],
    [
-    31308,
+    30506,
     -180,
     0
    ],
    [
-    31408,
+    30606,
     -180,
     0
    ],
    [
-    31508,
+    30706,
     -180,
     0
    ],
    [
-    31608,
+    30806,
     -180,
     0
    ],
    [
-    31708,
+    30906,
     -180,
     0
    ],
    [
-    31808,
+    31006,
     -180,
     0
    ],
    [
-    31908,
+    31106,
     -180,
     0
    ],
    [
-    32008,
+    31206,
     -180,
     0
    ],
    [
-    32108,
+    31306,
     -180,
     0
    ],
    [
-    32208,
+    31406,
     -180,
     0
    ],
    [
-    32308,
+    31506,
     -180,
     0
    ],
    [
-    32408,
+    31606,
     -180,
     0
    ],
    [
-    32508,
+    31706,
     -180,
     0
    ],
    [
-    32608,
+    31806,
     -180,
     0
    ],
    [
-    32708,
+    31906,
+    -180,
+    0
+   ],
+   [
+    32017,
+    -180,
+    0
+   ],
+   [
+    32106,
+    -180,
+    0
+   ],
+   [
+    32206,
+    -180,
+    0
+   ],
+   [
+    32306,
+    -180,
+    0
+   ],
+   [
+    32406,
+    -180,
+    0
+   ],
+   [
+    32506,
+    -180,
+    0
+   ],
+   [
+    32606,
+    -180,
+    0
+   ],
+   [
+    32706,
     -180,
     0
    ],
@@ -7009,2497 +6925,2457 @@
     0
    ],
    [
-    32908,
+    32906,
     -180,
     0
    ],
    [
-    33008,
+    33006,
     -180,
     0
    ],
    [
-    33108,
+    33106,
     -180,
     0
    ],
    [
-    33208,
+    33206,
     -180,
     0
    ],
    [
-    33308,
+    33306,
     -180,
     0
    ],
    [
-    33408,
+    33406,
     -180,
     0
    ],
    [
-    33508,
+    33506,
     -180,
     0
    ],
    [
-    33608,
+    33606,
     -180,
     0
    ],
    [
-    33708,
+    33706,
     -180,
     0
    ],
    [
-    33808,
+    33806,
     -180,
     0
    ],
    [
-    33908,
+    33906,
     -180,
     0
    ],
    [
-    34008,
+    34006,
     -180,
     0
    ],
    [
-    34108,
+    34106,
     -180,
     0
    ],
    [
-    34208,
+    34206,
     -180,
     0
    ],
    [
-    34308,
+    34306,
     -180,
     0
    ],
    [
-    34408,
+    34406,
     -180,
     0
    ],
    [
-    34508,
+    34506,
     -180,
     0
    ],
    [
-    34609,
+    34606,
     -180,
     0
    ],
    [
-    34708,
+    34706,
     -180,
     0
    ],
    [
-    34808,
+    34806,
     -180,
     0
    ],
    [
-    34908,
+    34906,
     -180,
     0
    ],
    [
-    35008,
+    35006,
     -180,
     0
    ],
    [
-    35108,
+    35106,
     -180,
     0
    ],
    [
-    35208,
+    35206,
     -180,
     0
    ],
    [
-    35308,
+    35306,
     -180,
     0
    ],
    [
-    35408,
+    35406,
     -180,
     0
    ],
    [
-    35508,
+    35506,
     -180,
     0
    ],
    [
-    35608,
+    35606,
     -180,
     0
    ],
    [
-    35708,
+    35706,
     -180,
     0
    ],
    [
-    35808,
+    35806,
     -180,
     0
    ],
    [
-    35908,
+    35906,
     -180,
     0
    ],
    [
-    36008,
+    36006,
     -180,
     0
    ],
    [
-    36108,
+    36106,
     -180,
     0
    ],
    [
-    36208,
+    36206,
     -180,
     0
    ],
    [
-    36308,
+    36306,
     -180,
     0
    ],
    [
-    36408,
+    36406,
     -180,
     0
    ],
    [
-    36508,
+    36506,
     -180,
     0
    ],
    [
-    36608,
+    36606,
     -180,
     0
    ],
    [
-    36708,
+    36706,
     -180,
     0
    ],
    [
-    36808,
+    36806,
     -180,
     0
    ],
    [
-    36908,
+    36906,
     -180,
     0
    ],
    [
-    37008,
+    37006,
     -180,
     0
    ],
    [
-    37108,
+    37106,
     -180,
     0
    ],
    [
-    37208,
+    37206,
     -180,
     0
    ],
    [
-    37308,
+    37306,
     -180,
     0
    ],
    [
-    37408,
+    37406,
     -180,
     0
    ],
    [
-    37508,
+    37506,
     -180,
     0
    ],
    [
-    37608,
+    37606,
     -180,
     0
    ],
    [
-    37708,
+    37706,
     -180,
     0
    ],
    [
-    37808,
+    37806,
     -180,
     0
    ],
    [
-    37908,
+    37906,
     -180,
     0
    ],
    [
-    38008,
+    38006,
     -180,
     0
    ],
    [
-    38108,
+    38106,
     -180,
     0
    ],
    [
-    38208,
+    38206,
     -180,
     0
    ],
    [
-    38308,
+    38306,
     -180,
     0
    ],
    [
-    38408,
+    38406,
     -180,
     0
    ],
    [
-    38508,
+    38506,
     -180,
     0
    ],
    [
-    38608,
+    38606,
     -180,
     0
    ],
    [
-    38708,
+    38706,
     -180,
     0
    ],
    [
-    38808,
+    38806,
     -180,
     0
    ],
    [
-    38908,
+    38906,
     -180,
     0
    ],
    [
-    39008,
+    39006,
     -180,
     0
    ],
    [
-    39108,
+    39106,
     -180,
     0
    ],
    [
-    39208,
+    39206,
     -180,
     0
    ],
    [
-    39308,
+    39306,
     -180,
     0
    ],
    [
-    39408,
+    39406,
     -180,
     0
    ],
    [
-    39508,
+    39506,
     -180,
     0
    ],
    [
-    39608,
+    39606,
     -180,
     0
    ],
    [
-    39708,
+    39706,
     -180,
     0
    ],
    [
-    39808,
+    39806,
     -180,
     0
    ],
    [
-    39908,
+    39906,
     -180,
     0
    ],
    [
-    40008,
+    40006,
     -180,
     0
    ],
    [
-    40108,
+    40106,
     -180,
     0
    ],
    [
-    40208,
+    40206,
     -180,
     0
    ],
    [
-    40308,
+    40306,
     -180,
     0
    ],
    [
-    40408,
+    40406,
     -180,
     0
    ],
    [
-    40508,
+    40506,
     -180,
     0
    ],
    [
-    40608,
+    40606,
     -180,
     0
    ],
    [
-    40708,
-    -180,
-    0
-   ],
-   [
-    40808,
-    -180,
-    0
-   ],
-   [
-    40908,
-    -180,
-    0
-   ],
-   [
-    41008,
-    -180,
-    0
-   ],
-   [
-    41108,
-    -180,
-    0
-   ],
-   [
-    41208,
-    -180,
-    0
-   ],
-   [
-    41308,
-    -180,
-    0
-   ],
-   [
-    41408,
-    -180,
-    0
-   ],
-   [
-    41508,
-    -180,
-    0
-   ],
-   [
-    41608,
-    -180,
-    0
-   ],
-   [
-    41708,
-    -180,
-    0
-   ],
-   [
-    41808,
-    -180,
-    0
-   ],
-   [
-    41908,
-    -180,
-    0
-   ],
-   [
-    42008,
-    -180,
-    0
-   ],
-   [
-    42108,
-    -180,
-    0
-   ],
-   [
-    42208,
-    -180,
-    0
-   ],
-   [
-    42308,
-    -180,
-    0
-   ],
-   [
-    42408,
-    -180,
-    0
-   ],
-   [
-    42508,
-    -180,
-    0
-   ],
-   [
-    42608,
-    -180,
-    0
-   ],
-   [
-    42710,
-    -180,
-    0
-   ],
-   [
-    42808,
-    -180,
-    0
-   ],
-   [
-    42908,
-    -180,
-    0
-   ],
-   [
-    43008,
-    -180,
-    0
-   ],
-   [
-    43108,
-    -180,
-    0
-   ],
-   [
-    43208,
-    -180,
-    0
-   ],
-   [
-    43308,
-    -25.7,
-    0.159
-   ],
-   [
-    43408,
-    -26.5,
-    0.16
-   ],
-   [
-    43508,
-    -33.2,
-    0.071
-   ],
-   [
-    43608,
-    -25.5,
-    0.172
-   ],
-   [
-    43708,
-    -69.4,
-    0.001
-   ],
-   [
-    43808,
-    -180,
-    0
-   ],
-   [
-    43908,
-    -180,
-    0
-   ],
-   [
-    44008,
-    -180,
-    0
-   ],
-   [
-    44108,
-    -180,
-    0
-   ],
-   [
-    44208,
-    -180,
-    0
-   ],
-   [
-    44308,
-    -180,
-    0
-   ],
-   [
-    44408,
-    -26.9,
-    0.159
-   ],
-   [
-    44508,
-    -33.7,
-    0.064
-   ],
-   [
-    44608,
-    -25.5,
-    0.167
-   ],
-   [
-    44708,
-    -25.6,
-    0.172
-   ],
-   [
-    44808,
-    -60.2,
-    0.003
-   ],
-   [
-    44908,
-    -180,
-    0
-   ],
-   [
-    45008,
-    -180,
-    0
-   ],
-   [
-    45108,
-    -180,
-    0
-   ],
-   [
-    45208,
-    -180,
-    0
-   ],
-   [
-    45308,
-    -180,
-    0
-   ],
-   [
-    45408,
-    -180,
-    0
-   ],
-   [
-    45508,
-    -180,
-    0
-   ],
-   [
-    45608,
-    -180,
-    0
-   ],
-   [
-    45708,
-    -180,
-    0
-   ],
-   [
-    45808,
-    -180,
-    0
-   ],
-   [
-    45908,
-    -26,
-    0.159
-   ],
-   [
-    46008,
-    -34.9,
-    0.116
-   ],
-   [
-    46108,
-    -27.9,
-    0.132
-   ],
-   [
-    46208,
-    -25.6,
-    0.172
-   ],
-   [
-    46308,
-    -64.2,
-    0.002
-   ],
-   [
-    46408,
-    -180,
-    0
-   ],
-   [
-    46508,
+    40706,
     -25.9,
     0.165
    ],
    [
-    46608,
+    40806,
     -25.6,
-    0.16
+    0.161
    ],
    [
-    46708,
+    40906,
     -25.9,
     0.162
    ],
    [
-    46808,
-    -36.7,
-    0.047
+    41006,
+    -38,
+    0.041
    ],
    [
-    46908,
+    41106,
     -81.7,
     0
    ],
    [
-    47008,
+    41206,
     -180,
     0
    ],
    [
-    47108,
+    41306,
     -180,
     0
    ],
    [
-    47208,
+    41406,
     -180,
     0
    ],
    [
-    47308,
+    41506,
     -180,
     0
    ],
    [
-    47408,
+    41606,
     -180,
     0
    ],
    [
-    47508,
+    41706,
     -180,
     0
    ],
    [
-    47608,
-    -180,
-    0
+    41806,
+    -25.9,
+    0.165
    ],
    [
-    47708,
-    -180,
-    0
-   ],
-   [
-    47808,
-    -180,
-    0
-   ],
-   [
-    47908,
-    -180,
-    0
-   ],
-   [
-    48008,
-    -180,
-    0
-   ],
-   [
-    48108,
-    -180,
-    0
-   ],
-   [
-    48208,
-    -180,
-    0
-   ],
-   [
-    48308,
-    -180,
-    0
-   ],
-   [
-    48408,
-    -180,
-    0
-   ],
-   [
-    48508,
+    41907,
     -25.6,
-    0.159
-   ],
-   [
-    48608,
-    -26,
     0.16
    ],
    [
-    48708,
-    -31.2,
+    42006,
+    -25.9,
     0.162
    ],
    [
-    48808,
-    -27.5,
-    0.136
+    42106,
+    -38,
+    0.041
    ],
    [
-    48908,
-    -73.3,
-    0.001
-   ],
-   [
-    49008,
-    -180,
-    0
-   ],
-   [
-    49108,
-    -180,
-    0
-   ],
-   [
-    49208,
-    -180,
-    0
-   ],
-   [
-    49308,
-    -180,
-    0
-   ],
-   [
-    49408,
-    -180,
-    0
-   ],
-   [
-    49508,
-    -180,
-    0
-   ],
-   [
-    49608,
-    -180,
-    0
-   ],
-   [
-    49708,
-    -180,
-    0
-   ],
-   [
-    49808,
-    -180,
-    0
-   ],
-   [
-    49908,
-    -180,
-    0
-   ],
-   [
-    50008,
-    -180,
-    0
-   ],
-   [
-    50108,
-    -180,
-    0
-   ],
-   [
-    50208,
-    -180,
-    0
-   ],
-   [
-    50308,
-    -180,
-    0
-   ],
-   [
-    50408,
-    -180,
-    0
-   ],
-   [
-    50508,
-    -180,
-    0
-   ],
-   [
-    50608,
-    -180,
-    0
-   ],
-   [
-    50708,
-    -180,
-    0
-   ],
-   [
-    50808,
-    -180,
-    0
-   ],
-   [
-    50908,
-    -180,
-    0
-   ],
-   [
-    51008,
-    -180,
-    0
-   ],
-   [
-    51108,
-    -180,
-    0
-   ],
-   [
-    51208,
-    -180,
-    0
-   ],
-   [
-    51308,
-    -180,
-    0
-   ],
-   [
-    51408,
-    -180,
-    0
-   ],
-   [
-    51508,
-    -180,
-    0
-   ],
-   [
-    51608,
-    -180,
-    0
-   ],
-   [
-    51708,
-    -180,
-    0
-   ],
-   [
-    51808,
-    -180,
-    0
-   ],
-   [
-    51908,
-    -180,
-    0
-   ],
-   [
-    52008,
-    -180,
-    0
-   ],
-   [
-    52108,
-    -180,
-    0
-   ],
-   [
-    52208,
-    -180,
-    0
-   ],
-   [
-    52309,
-    -180,
-    0
-   ],
-   [
-    52409,
-    -180,
-    0
-   ],
-   [
-    52508,
-    -180,
-    0
-   ],
-   [
-    52608,
-    -180,
-    0
-   ],
-   [
-    52708,
-    -180,
-    0
-   ],
-   [
-    52808,
-    -180,
-    0
-   ],
-   [
-    52908,
-    -180,
-    0
-   ],
-   [
-    53008,
-    -180,
-    0
-   ],
-   [
-    53108,
-    -180,
-    0
-   ],
-   [
-    53208,
-    -180,
-    0
-   ],
-   [
-    53308,
-    -180,
-    0
-   ],
-   [
-    53408,
-    -180,
-    0
-   ],
-   [
-    53508,
-    -180,
-    0
-   ],
-   [
-    53608,
-    -180,
-    0
-   ],
-   [
-    53708,
-    -180,
-    0
-   ],
-   [
-    53808,
-    -180,
-    0
-   ],
-   [
-    53908,
-    -180,
-    0
-   ],
-   [
-    54008,
-    -180,
-    0
-   ],
-   [
-    54108,
-    -180,
-    0
-   ],
-   [
-    54208,
-    -180,
-    0
-   ],
-   [
-    54308,
-    -180,
-    0
-   ],
-   [
-    54408,
-    -180,
-    0
-   ],
-   [
-    54508,
-    -180,
-    0
-   ],
-   [
-    54608,
-    -180,
-    0
-   ],
-   [
-    54708,
-    -180,
-    0
-   ],
-   [
-    54808,
-    -180,
-    0
-   ],
-   [
-    54908,
-    -180,
-    0
-   ],
-   [
-    55008,
-    -180,
-    0
-   ],
-   [
-    55108,
-    -180,
-    0
-   ],
-   [
-    55208,
-    -180,
-    0
-   ],
-   [
-    55308,
-    -180,
-    0
-   ],
-   [
-    55408,
-    -180,
-    0
-   ],
-   [
-    55508,
-    -180,
-    0
-   ],
-   [
-    55608,
-    -180,
-    0
-   ],
-   [
-    55708,
-    -180,
-    0
-   ],
-   [
-    55808,
-    -180,
-    0
-   ],
-   [
-    55908,
-    -180,
-    0
-   ],
-   [
-    56008,
-    -180,
-    0
-   ],
-   [
-    56108,
-    -180,
-    0
-   ],
-   [
-    56208,
-    -180,
-    0
-   ],
-   [
-    56308,
-    -180,
-    0
-   ],
-   [
-    56408,
-    -180,
-    0
-   ],
-   [
-    56508,
-    -180,
-    0
-   ],
-   [
-    56608,
-    -180,
-    0
-   ],
-   [
-    56708,
-    -180,
-    0
-   ],
-   [
-    56808,
-    -180,
-    0
-   ],
-   [
-    56908,
-    -180,
-    0
-   ],
-   [
-    57008,
-    -180,
-    0
-   ],
-   [
-    57108,
-    -180,
-    0
-   ],
-   [
-    57208,
-    -180,
-    0
-   ],
-   [
-    57308,
-    -180,
-    0
-   ],
-   [
-    57408,
-    -180,
-    0
-   ],
-   [
-    57508,
-    -180,
-    0
-   ],
-   [
-    57608,
-    -180,
-    0
-   ],
-   [
-    57709,
-    -180,
-    0
-   ],
-   [
-    57808,
-    -180,
-    0
-   ],
-   [
-    57908,
-    -180,
-    0
-   ],
-   [
-    58008,
-    -180,
-    0
-   ],
-   [
-    58108,
-    -180,
-    0
-   ],
-   [
-    58208,
-    -180,
-    0
-   ],
-   [
-    58308,
-    -180,
-    0
-   ],
-   [
-    58408,
-    -180,
-    0
-   ],
-   [
-    58508,
-    -180,
-    0
-   ],
-   [
-    58608,
-    -180,
-    0
-   ],
-   [
-    58708,
-    -180,
-    0
-   ],
-   [
-    58808,
-    -180,
-    0
-   ],
-   [
-    58908,
-    -180,
-    0
-   ],
-   [
-    59008,
-    -180,
-    0
-   ],
-   [
-    59108,
-    -180,
-    0
-   ],
-   [
-    59208,
-    -180,
-    0
-   ],
-   [
-    59308,
-    -180,
-    0
-   ],
-   [
-    59408,
-    -180,
-    0
-   ],
-   [
-    59508,
-    -180,
-    0
-   ],
-   [
-    59608,
-    -180,
-    0
-   ],
-   [
-    59708,
-    -180,
-    0
-   ],
-   [
-    59808,
-    -180,
-    0
-   ],
-   [
-    59908,
-    -180,
-    0
-   ],
-   [
-    60008,
-    -180,
-    0
-   ],
-   [
-    60108,
-    -180,
-    0
-   ],
-   [
-    60208,
-    -180,
-    0
-   ],
-   [
-    60308,
-    -180,
-    0
-   ],
-   [
-    60408,
-    -180,
-    0
-   ],
-   [
-    60508,
-    -180,
-    0
-   ],
-   [
-    60608,
-    -180,
-    0
-   ],
-   [
-    60708,
-    -180,
-    0
-   ],
-   [
-    60808,
-    -180,
-    0
-   ],
-   [
-    60908,
-    -180,
-    0
-   ],
-   [
-    61008,
-    -180,
-    0
-   ],
-   [
-    61108,
-    -180,
-    0
-   ],
-   [
-    61208,
-    -180,
-    0
-   ],
-   [
-    61308,
-    -180,
-    0
-   ],
-   [
-    61408,
-    -180,
-    0
-   ],
-   [
-    61508,
-    -180,
-    0
-   ],
-   [
-    61608,
-    -180,
-    0
-   ],
-   [
-    61708,
-    -180,
-    0
-   ],
-   [
-    61808,
-    -180,
-    0
-   ],
-   [
-    61908,
-    -180,
-    0
-   ],
-   [
-    62008,
-    -180,
-    0
-   ],
-   [
-    62108,
-    -180,
-    0
-   ],
-   [
-    62208,
-    -180,
-    0
-   ],
-   [
-    62308,
-    -180,
-    0
-   ],
-   [
-    62408,
-    -180,
-    0
-   ],
-   [
-    62508,
-    -180,
-    0
-   ],
-   [
-    62608,
-    -180,
-    0
-   ],
-   [
-    62708,
-    -180,
-    0
-   ],
-   [
-    62808,
-    -180,
-    0
-   ],
-   [
-    62908,
-    -180,
-    0
-   ],
-   [
-    63008,
-    -180,
-    0
-   ],
-   [
-    63108,
-    -180,
-    0
-   ],
-   [
-    63208,
-    -180,
-    0
-   ],
-   [
-    63308,
-    -180,
-    0
-   ],
-   [
-    63408,
-    -180,
-    0
-   ],
-   [
-    63508,
-    -180,
-    0
-   ],
-   [
-    63608,
-    -180,
-    0
-   ],
-   [
-    63708,
-    -180,
-    0
-   ],
-   [
-    63808,
-    -180,
-    0
-   ],
-   [
-    63908,
-    -180,
-    0
-   ],
-   [
-    64008,
-    -180,
-    0
-   ],
-   [
-    64111,
-    -180,
-    0
-   ],
-   [
-    64208,
-    -180,
-    0
-   ],
-   [
-    64308,
-    -180,
-    0
-   ],
-   [
-    64408,
-    -180,
-    0
-   ],
-   [
-    64508,
-    -180,
-    0
-   ],
-   [
-    64608,
-    -180,
-    0
-   ],
-   [
-    64708,
-    -180,
-    0
-   ],
-   [
-    64808,
-    -180,
-    0
-   ],
-   [
-    64908,
-    -180,
-    0
-   ],
-   [
-    65008,
-    -180,
-    0
-   ],
-   [
-    65108,
-    -180,
-    0
-   ],
-   [
-    65208,
-    -180,
-    0
-   ],
-   [
-    65308,
-    -180,
-    0
-   ],
-   [
-    65408,
-    -180,
-    0
-   ],
-   [
-    65508,
-    -180,
-    0
-   ],
-   [
-    65608,
-    -180,
-    0
-   ],
-   [
-    65708,
-    -180,
-    0
-   ],
-   [
-    65808,
-    -180,
-    0
-   ],
-   [
-    65908,
-    -180,
-    0
-   ],
-   [
-    66008,
-    -180,
-    0
-   ],
-   [
-    66108,
-    -180,
-    0
-   ],
-   [
-    66208,
-    -180,
-    0
-   ],
-   [
-    66308,
-    -180,
-    0
-   ],
-   [
-    66408,
-    -180,
-    0
-   ],
-   [
-    66508,
-    -180,
-    0
-   ],
-   [
-    66608,
-    -180,
-    0
-   ],
-   [
-    66717,
-    -180,
-    0
-   ],
-   [
-    66808,
-    -180,
-    0
-   ],
-   [
-    66908,
-    -180,
-    0
-   ],
-   [
-    67008,
-    -180,
-    0
-   ],
-   [
-    67108,
-    -180,
-    0
-   ],
-   [
-    67208,
-    -180,
-    0
-   ],
-   [
-    67308,
-    -180,
-    0
-   ],
-   [
-    67408,
-    -180,
-    0
-   ],
-   [
-    67508,
-    -180,
-    0
-   ],
-   [
-    67608,
-    -180,
-    0
-   ],
-   [
-    67708,
-    -180,
-    0
-   ],
-   [
-    67808,
-    -180,
-    0
-   ],
-   [
-    67908,
-    -180,
-    0
-   ],
-   [
-    68008,
-    -180,
-    0
-   ],
-   [
-    68108,
-    -180,
-    0
-   ],
-   [
-    68208,
-    -180,
+    42206,
+    -81.7,
     0
    ],
    [
-    68308,
+    42306,
     -180,
     0
    ],
    [
-    68408,
+    42406,
     -180,
     0
    ],
    [
-    68508,
+    42506,
     -180,
     0
    ],
    [
-    68608,
+    42606,
     -180,
     0
    ],
    [
-    68708,
+    42706,
     -180,
     0
    ],
    [
-    68808,
+    42806,
     -180,
     0
    ],
    [
-    68908,
+    42906,
     -180,
     0
    ],
    [
-    69008,
+    43006,
     -180,
     0
    ],
    [
-    69108,
+    43106,
     -180,
     0
-   ],
-   [
-    69208,
-    -180,
-    0
-   ],
-   [
-    69308,
-    -180,
-    0
-   ],
-   [
-    69408,
-    -180,
-    0
-   ],
-   [
-    69508,
-    -180,
-    0
-   ],
-   [
-    69608,
-    -180,
-    0
-   ],
-   [
-    69708,
-    -180,
-    0
-   ],
-   [
-    69808,
-    -180,
-    0
-   ],
-   [
-    69908,
-    -180,
-    0
-   ],
-   [
-    70008,
-    -180,
-    0
-   ],
-   [
-    70108,
-    -180,
-    0
-   ],
-   [
-    70208,
-    -180,
-    0
-   ],
-   [
-    70308,
-    -180,
-    0
-   ],
-   [
-    70408,
-    -180,
-    0
-   ],
-   [
-    70508,
-    -180,
-    0
-   ],
-   [
-    70608,
-    -180,
-    0
-   ],
-   [
-    70708,
-    -180,
-    0
-   ],
-   [
-    70808,
-    -180,
-    0
-   ],
-   [
-    70908,
-    -180,
-    0
-   ],
-   [
-    71008,
-    -180,
-    0
-   ],
-   [
-    71108,
-    -180,
-    0
-   ],
-   [
-    71208,
-    -180,
-    0
-   ],
-   [
-    71308,
-    -180,
-    0
-   ],
-   [
-    71408,
-    -180,
-    0
-   ],
-   [
-    71508,
-    -180,
-    0
-   ],
-   [
-    71608,
-    -180,
-    0
-   ],
-   [
-    71708,
-    -180,
-    0
-   ],
-   [
-    71808,
-    -180,
-    0
-   ],
-   [
-    71908,
-    -180,
-    0
-   ],
-   [
-    72008,
-    -180,
-    0
-   ],
-   [
-    72108,
-    -180,
-    0
-   ],
-   [
-    72208,
-    -180,
-    0
-   ],
-   [
-    72308,
-    -180,
-    0
-   ],
-   [
-    72408,
-    -180,
-    0
-   ],
-   [
-    72508,
-    -180,
-    0
-   ],
-   [
-    72608,
-    -180,
-    0
-   ],
-   [
-    72708,
-    -180,
-    0
-   ],
-   [
-    72808,
-    -180,
-    0
-   ],
-   [
-    72908,
-    -180,
-    0
-   ],
-   [
-    73008,
-    -180,
-    0
-   ],
-   [
-    73108,
-    -180,
-    0
-   ],
-   [
-    73208,
-    -180,
-    0
-   ],
-   [
-    73308,
-    -180,
-    0
-   ],
-   [
-    73408,
-    -180,
-    0
-   ],
-   [
-    73508,
-    -180,
-    0
-   ],
-   [
-    73608,
-    -180,
-    0
-   ],
-   [
-    73708,
-    -180,
-    0
-   ],
-   [
-    73808,
-    -180,
-    0
-   ],
-   [
-    73908,
-    -180,
-    0
-   ],
-   [
-    74008,
-    -180,
-    0
-   ],
-   [
-    74108,
-    -180,
-    0
-   ],
-   [
-    74208,
-    -180,
-    0
-   ],
-   [
-    74308,
-    -180,
-    0
-   ],
-   [
-    74408,
-    -180,
-    0
-   ],
-   [
-    74508,
-    -180,
-    0
-   ],
-   [
-    74608,
-    -180,
-    0
-   ],
-   [
-    74708,
-    -180,
-    0
-   ],
-   [
-    74808,
-    -25.6,
-    0.159
-   ],
-   [
-    74908,
-    -26,
-    0.16
-   ],
-   [
-    75008,
-    -31.2,
-    0.162
-   ],
-   [
-    75108,
-    -27.5,
-    0.135
-   ],
-   [
-    75208,
-    -73.3,
-    0.001
-   ],
-   [
-    75323,
-    -26.9,
-    0.159
-   ],
-   [
-    75408,
-    -25.5,
-    0.166
-   ],
-   [
-    75508,
-    -25.6,
-    0.167
-   ],
-   [
-    75608,
-    -26.5,
-    0.172
-   ],
-   [
-    75708,
-    -51.1,
-    0.009
-   ],
-   [
-    75808,
-    -91,
-    0
-   ],
-   [
-    75908,
-    -25.7,
-    0.159
-   ],
-   [
-    76008,
-    -26.9,
-    0.161
-   ],
-   [
-    76108,
-    -33.2,
-    0.071
-   ],
-   [
-    76208,
-    -25.5,
-    0.172
-   ],
-   [
-    76308,
-    -69.4,
-    0.001
    ],
    [
-    76408,
+    43206,
     -180,
     0
    ],
    [
-    76508,
+    43306,
     -25.6,
     0.165
    ],
    [
-    76608,
-    -26,
+    43406,
+    -25.8,
     0.168
    ],
    [
-    76708,
+    43506,
     -25.6,
     0.162
    ],
    [
-    76808,
+    43606,
     -45.8,
     0.016
    ],
    [
-    76908,
-    -86.9,
+    43706,
+    -87.7,
     0
    ],
    [
-    77008,
+    43806,
+    -25.7,
+    0.159
+   ],
+   [
+    43906,
+    -26.9,
+    0.16
+   ],
+   [
+    44006,
+    -31.9,
+    0.082
+   ],
+   [
+    44106,
+    -25.5,
+    0.172
+   ],
+   [
+    44206,
+    -68.1,
+    0.001
+   ],
+   [
+    44306,
+    -180,
+    0
+   ],
+   [
+    44406,
+    -180,
+    0
+   ],
+   [
+    44506,
+    -180,
+    0
+   ],
+   [
+    44606,
+    -180,
+    0
+   ],
+   [
+    44706,
+    -180,
+    0
+   ],
+   [
+    44806,
+    -180,
+    0
+   ],
+   [
+    44906,
+    -180,
+    0
+   ],
+   [
+    45006,
+    -180,
+    0
+   ],
+   [
+    45106,
+    -180,
+    0
+   ],
+   [
+    45206,
+    -180,
+    0
+   ],
+   [
+    45306,
+    -180,
+    0
+   ],
+   [
+    45406,
+    -180,
+    0
+   ],
+   [
+    45506,
+    -180,
+    0
+   ],
+   [
+    45606,
+    -180,
+    0
+   ],
+   [
+    45706,
+    -180,
+    0
+   ],
+   [
+    45806,
     -26,
     0.159
    ],
    [
-    77108,
-    -34.9,
-    0.116
+    45906,
+    -30.3,
+    0.16
    ],
    [
-    77208,
+    46006,
     -27.9,
     0.132
    ],
    [
-    77308,
-    -25.6,
+    46106,
+    -25.5,
     0.172
    ],
    [
-    77408,
+    46206,
     -64.2,
     0.002
    ],
    [
-    77508,
+    46306,
     -180,
     0
    ],
    [
-    77608,
-    -25.6,
-    0.165
+    46406,
+    -180,
+    0
    ],
    [
-    77708,
-    -26.8,
-    0.167
+    46506,
+    -180,
+    0
    ],
    [
-    77808,
-    -25.6,
+    46606,
+    -180,
+    0
+   ],
+   [
+    46706,
+    -180,
+    0
+   ],
+   [
+    46806,
+    -180,
+    0
+   ],
+   [
+    46906,
+    -180,
+    0
+   ],
+   [
+    47006,
+    -180,
+    0
+   ],
+   [
+    47106,
+    -180,
+    0
+   ],
+   [
+    47206,
+    -180,
+    0
+   ],
+   [
+    47306,
+    -180,
+    0
+   ],
+   [
+    47406,
+    -180,
+    0
+   ],
+   [
+    47506,
+    -180,
+    0
+   ],
+   [
+    47606,
+    -180,
+    0
+   ],
+   [
+    47706,
+    -180,
+    0
+   ],
+   [
+    47806,
+    -180,
+    0
+   ],
+   [
+    47906,
+    -180,
+    0
+   ],
+   [
+    48006,
+    -180,
+    0
+   ],
+   [
+    48106,
+    -180,
+    0
+   ],
+   [
+    48206,
+    -180,
+    0
+   ],
+   [
+    48306,
+    -180,
+    0
+   ],
+   [
+    48406,
+    -180,
+    0
+   ],
+   [
+    48506,
+    -180,
+    0
+   ],
+   [
+    48606,
+    -180,
+    0
+   ],
+   [
+    48706,
+    -180,
+    0
+   ],
+   [
+    48806,
+    -180,
+    0
+   ],
+   [
+    48906,
+    -180,
+    0
+   ],
+   [
+    49006,
+    -180,
+    0
+   ],
+   [
+    49106,
+    -180,
+    0
+   ],
+   [
+    49206,
+    -180,
+    0
+   ],
+   [
+    49306,
+    -180,
+    0
+   ],
+   [
+    49406,
+    -180,
+    0
+   ],
+   [
+    49506,
+    -180,
+    0
+   ],
+   [
+    49606,
+    -180,
+    0
+   ],
+   [
+    49706,
+    -180,
+    0
+   ],
+   [
+    49806,
+    -180,
+    0
+   ],
+   [
+    49906,
+    -180,
+    0
+   ],
+   [
+    50006,
+    -180,
+    0
+   ],
+   [
+    50106,
+    -180,
+    0
+   ],
+   [
+    50206,
+    -180,
+    0
+   ],
+   [
+    50306,
+    -180,
+    0
+   ],
+   [
+    50406,
+    -180,
+    0
+   ],
+   [
+    50506,
+    -180,
+    0
+   ],
+   [
+    50606,
+    -180,
+    0
+   ],
+   [
+    50706,
+    -180,
+    0
+   ],
+   [
+    50806,
+    -180,
+    0
+   ],
+   [
+    50906,
+    -180,
+    0
+   ],
+   [
+    51006,
+    -180,
+    0
+   ],
+   [
+    51106,
+    -180,
+    0
+   ],
+   [
+    51206,
+    -180,
+    0
+   ],
+   [
+    51306,
+    -180,
+    0
+   ],
+   [
+    51406,
+    -180,
+    0
+   ],
+   [
+    51506,
+    -180,
+    0
+   ],
+   [
+    51606,
+    -180,
+    0
+   ],
+   [
+    51706,
+    -180,
+    0
+   ],
+   [
+    51806,
+    -180,
+    0
+   ],
+   [
+    51906,
+    -180,
+    0
+   ],
+   [
+    52006,
+    -180,
+    0
+   ],
+   [
+    52106,
+    -180,
+    0
+   ],
+   [
+    52206,
+    -180,
+    0
+   ],
+   [
+    52306,
+    -180,
+    0
+   ],
+   [
+    52406,
+    -180,
+    0
+   ],
+   [
+    52506,
+    -180,
+    0
+   ],
+   [
+    52606,
+    -180,
+    0
+   ],
+   [
+    52706,
+    -180,
+    0
+   ],
+   [
+    52806,
+    -180,
+    0
+   ],
+   [
+    52906,
+    -180,
+    0
+   ],
+   [
+    53006,
+    -180,
+    0
+   ],
+   [
+    53106,
+    -180,
+    0
+   ],
+   [
+    53206,
+    -180,
+    0
+   ],
+   [
+    53306,
+    -180,
+    0
+   ],
+   [
+    53406,
+    -180,
+    0
+   ],
+   [
+    53506,
+    -180,
+    0
+   ],
+   [
+    53606,
+    -180,
+    0
+   ],
+   [
+    53706,
+    -180,
+    0
+   ],
+   [
+    53806,
+    -180,
+    0
+   ],
+   [
+    53906,
+    -180,
+    0
+   ],
+   [
+    54006,
+    -180,
+    0
+   ],
+   [
+    54106,
+    -180,
+    0
+   ],
+   [
+    54206,
+    -180,
+    0
+   ],
+   [
+    54306,
+    -180,
+    0
+   ],
+   [
+    54406,
+    -180,
+    0
+   ],
+   [
+    54506,
+    -180,
+    0
+   ],
+   [
+    54606,
+    -180,
+    0
+   ],
+   [
+    54706,
+    -180,
+    0
+   ],
+   [
+    54806,
+    -180,
+    0
+   ],
+   [
+    54906,
+    -180,
+    0
+   ],
+   [
+    55006,
+    -180,
+    0
+   ],
+   [
+    55106,
+    -180,
+    0
+   ],
+   [
+    55206,
+    -180,
+    0
+   ],
+   [
+    55306,
+    -180,
+    0
+   ],
+   [
+    55406,
+    -180,
+    0
+   ],
+   [
+    55506,
+    -180,
+    0
+   ],
+   [
+    55606,
+    -180,
+    0
+   ],
+   [
+    55706,
+    -180,
+    0
+   ],
+   [
+    55806,
+    -180,
+    0
+   ],
+   [
+    55906,
+    -180,
+    0
+   ],
+   [
+    56006,
+    -180,
+    0
+   ],
+   [
+    56106,
+    -180,
+    0
+   ],
+   [
+    56206,
+    -180,
+    0
+   ],
+   [
+    56306,
+    -180,
+    0
+   ],
+   [
+    56406,
+    -180,
+    0
+   ],
+   [
+    56506,
+    -180,
+    0
+   ],
+   [
+    56606,
+    -180,
+    0
+   ],
+   [
+    56706,
+    -180,
+    0
+   ],
+   [
+    56806,
+    -180,
+    0
+   ],
+   [
+    56906,
+    -180,
+    0
+   ],
+   [
+    57006,
+    -180,
+    0
+   ],
+   [
+    57106,
+    -180,
+    0
+   ],
+   [
+    57206,
+    -180,
+    0
+   ],
+   [
+    57306,
+    -180,
+    0
+   ],
+   [
+    57406,
+    -180,
+    0
+   ],
+   [
+    57506,
+    -180,
+    0
+   ],
+   [
+    57606,
+    -180,
+    0
+   ],
+   [
+    57706,
+    -180,
+    0
+   ],
+   [
+    57806,
+    -180,
+    0
+   ],
+   [
+    57906,
+    -180,
+    0
+   ],
+   [
+    58006,
+    -180,
+    0
+   ],
+   [
+    58106,
+    -180,
+    0
+   ],
+   [
+    58206,
+    -180,
+    0
+   ],
+   [
+    58306,
+    -180,
+    0
+   ],
+   [
+    58406,
+    -180,
+    0
+   ],
+   [
+    58506,
+    -180,
+    0
+   ],
+   [
+    58606,
+    -180,
+    0
+   ],
+   [
+    58706,
+    -180,
+    0
+   ],
+   [
+    58806,
+    -180,
+    0
+   ],
+   [
+    58906,
+    -180,
+    0
+   ],
+   [
+    59006,
+    -180,
+    0
+   ],
+   [
+    59106,
+    -180,
+    0
+   ],
+   [
+    59206,
+    -180,
+    0
+   ],
+   [
+    59306,
+    -180,
+    0
+   ],
+   [
+    59406,
+    -180,
+    0
+   ],
+   [
+    59506,
+    -180,
+    0
+   ],
+   [
+    59606,
+    -180,
+    0
+   ],
+   [
+    59706,
+    -180,
+    0
+   ],
+   [
+    59806,
+    -180,
+    0
+   ],
+   [
+    59906,
+    -180,
+    0
+   ],
+   [
+    60006,
+    -180,
+    0
+   ],
+   [
+    60106,
+    -180,
+    0
+   ],
+   [
+    60206,
+    -180,
+    0
+   ],
+   [
+    60306,
+    -180,
+    0
+   ],
+   [
+    60406,
+    -180,
+    0
+   ],
+   [
+    60506,
+    -180,
+    0
+   ],
+   [
+    60606,
+    -180,
+    0
+   ],
+   [
+    60706,
+    -180,
+    0
+   ],
+   [
+    60806,
+    -180,
+    0
+   ],
+   [
+    60906,
+    -180,
+    0
+   ],
+   [
+    61006,
+    -180,
+    0
+   ],
+   [
+    61106,
+    -180,
+    0
+   ],
+   [
+    61206,
+    -180,
+    0
+   ],
+   [
+    61306,
+    -180,
+    0
+   ],
+   [
+    61406,
+    -180,
+    0
+   ],
+   [
+    61506,
+    -180,
+    0
+   ],
+   [
+    61606,
+    -180,
+    0
+   ],
+   [
+    61706,
+    -180,
+    0
+   ],
+   [
+    61806,
+    -180,
+    0
+   ],
+   [
+    61906,
+    -180,
+    0
+   ],
+   [
+    62006,
+    -180,
+    0
+   ],
+   [
+    62106,
+    -180,
+    0
+   ],
+   [
+    62206,
+    -180,
+    0
+   ],
+   [
+    62306,
+    -180,
+    0
+   ],
+   [
+    62406,
+    -180,
+    0
+   ],
+   [
+    62506,
+    -180,
+    0
+   ],
+   [
+    62606,
+    -180,
+    0
+   ],
+   [
+    62706,
+    -180,
+    0
+   ],
+   [
+    62806,
+    -180,
+    0
+   ],
+   [
+    62906,
+    -180,
+    0
+   ],
+   [
+    63006,
+    -180,
+    0
+   ],
+   [
+    63106,
+    -180,
+    0
+   ],
+   [
+    63206,
+    -180,
+    0
+   ],
+   [
+    63306,
+    -180,
+    0
+   ],
+   [
+    63415,
+    -180,
+    0
+   ],
+   [
+    63506,
+    -180,
+    0
+   ],
+   [
+    63606,
+    -180,
+    0
+   ],
+   [
+    63706,
+    -180,
+    0
+   ],
+   [
+    63806,
+    -180,
+    0
+   ],
+   [
+    63906,
+    -180,
+    0
+   ],
+   [
+    64006,
+    -180,
+    0
+   ],
+   [
+    64106,
+    -180,
+    0
+   ],
+   [
+    64206,
+    -180,
+    0
+   ],
+   [
+    64306,
+    -180,
+    0
+   ],
+   [
+    64406,
+    -180,
+    0
+   ],
+   [
+    64515,
+    -180,
+    0
+   ],
+   [
+    64606,
+    -180,
+    0
+   ],
+   [
+    64706,
+    -180,
+    0
+   ],
+   [
+    64806,
+    -180,
+    0
+   ],
+   [
+    64906,
+    -180,
+    0
+   ],
+   [
+    65006,
+    -180,
+    0
+   ],
+   [
+    65106,
+    -180,
+    0
+   ],
+   [
+    65206,
+    -180,
+    0
+   ],
+   [
+    65306,
+    -180,
+    0
+   ],
+   [
+    65406,
+    -180,
+    0
+   ],
+   [
+    65506,
+    -180,
+    0
+   ],
+   [
+    65606,
+    -180,
+    0
+   ],
+   [
+    65706,
+    -180,
+    0
+   ],
+   [
+    65806,
+    -180,
+    0
+   ],
+   [
+    65906,
+    -180,
+    0
+   ],
+   [
+    66006,
+    -180,
+    0
+   ],
+   [
+    66106,
+    -180,
+    0
+   ],
+   [
+    66206,
+    -180,
+    0
+   ],
+   [
+    66306,
+    -180,
+    0
+   ],
+   [
+    66406,
+    -180,
+    0
+   ],
+   [
+    66506,
+    -180,
+    0
+   ],
+   [
+    66606,
+    -180,
+    0
+   ],
+   [
+    66706,
+    -180,
+    0
+   ],
+   [
+    66806,
+    -180,
+    0
+   ],
+   [
+    66906,
+    -180,
+    0
+   ],
+   [
+    67006,
+    -180,
+    0
+   ],
+   [
+    67106,
+    -180,
+    0
+   ],
+   [
+    67206,
+    -180,
+    0
+   ],
+   [
+    67306,
+    -180,
+    0
+   ],
+   [
+    67406,
+    -180,
+    0
+   ],
+   [
+    67506,
+    -180,
+    0
+   ],
+   [
+    67606,
+    -180,
+    0
+   ],
+   [
+    67706,
+    -180,
+    0
+   ],
+   [
+    67806,
+    -180,
+    0
+   ],
+   [
+    67906,
+    -180,
+    0
+   ],
+   [
+    68006,
+    -180,
+    0
+   ],
+   [
+    68106,
+    -180,
+    0
+   ],
+   [
+    68206,
+    -180,
+    0
+   ],
+   [
+    68306,
+    -180,
+    0
+   ],
+   [
+    68406,
+    -180,
+    0
+   ],
+   [
+    68506,
+    -180,
+    0
+   ],
+   [
+    68606,
+    -180,
+    0
+   ],
+   [
+    68706,
+    -180,
+    0
+   ],
+   [
+    68806,
+    -180,
+    0
+   ],
+   [
+    68906,
+    -180,
+    0
+   ],
+   [
+    69006,
+    -180,
+    0
+   ],
+   [
+    69106,
+    -180,
+    0
+   ],
+   [
+    69215,
+    -180,
+    0
+   ],
+   [
+    69306,
+    -180,
+    0
+   ],
+   [
+    69406,
+    -180,
+    0
+   ],
+   [
+    69506,
+    -180,
+    0
+   ],
+   [
+    69606,
+    -180,
+    0
+   ],
+   [
+    69706,
+    -180,
+    0
+   ],
+   [
+    69806,
+    -27.1,
+    0.153
+   ],
+   [
+    69906,
+    -25.7,
+    0.16
+   ],
+   [
+    70006,
+    -27,
     0.162
    ],
    [
-    77908,
-    -41.9,
-    0.026
+    70106,
+    -32.7,
+    0.075
    ],
    [
-    78008,
-    -84.7,
+    70206,
+    -77,
     0
    ],
    [
-    78108,
+    70315,
+    -34.7,
+    0.159
+   ],
+   [
+    70406,
+    -28.4,
+    0.115
+   ],
+   [
+    70506,
+    -25.6,
+    0.168
+   ],
+   [
+    70606,
+    -25.9,
+    0.172
+   ],
+   [
+    70706,
+    -55,
+    0.006
+   ],
+   [
+    70806,
     -180,
     0
    ],
    [
-    78208,
+    70906,
+    -27.1,
+    0.153
+   ],
+   [
+    71006,
+    -25.7,
+    0.16
+   ],
+   [
+    71106,
+    -27,
+    0.162
+   ],
+   [
+    71206,
+    -32.7,
+    0.075
+   ],
+   [
+    71306,
+    -77,
+    0
+   ],
+   [
+    71406,
     -180,
     0
    ],
    [
-    78308,
+    71506,
+    -25.5,
+    0.165
+   ],
+   [
+    71606,
+    -25.6,
+    0.168
+   ],
+   [
+    71706,
+    -26.5,
+    0.172
+   ],
+   [
+    71806,
+    -51.1,
+    0.009
+   ],
+   [
+    71906,
+    -93.3,
+    0
+   ],
+   [
+    72006,
+    -25.6,
+    0.159
+   ],
+   [
+    72106,
+    -25.9,
+    0.16
+   ],
+   [
+    72206,
+    -31.2,
+    0.162
+   ],
+   [
+    72306,
+    -28.8,
+    0.12
+   ],
+   [
+    72406,
+    -73.3,
+    0.001
+   ],
+   [
+    72506,
     -180,
     0
    ],
    [
-    78408,
+    72606,
+    -25.5,
+    0.165
+   ],
+   [
+    72706,
+    -25.6,
+    0.168
+   ],
+   [
+    72806,
+    -26.5,
+    0.172
+   ],
+   [
+    72906,
+    -51.1,
+    0.009
+   ],
+   [
+    73006,
+    -93.3,
+    0
+   ],
+   [
+    73106,
     -180,
     0
    ],
    [
-    78508,
+    73206,
     -180,
     0
    ],
    [
-    78608,
+    73306,
     -180,
     0
    ],
    [
-    78708,
+    73406,
     -180,
     0
    ],
    [
-    78808,
+    73506,
     -180,
     0
    ],
    [
-    78908,
+    73606,
     -180,
     0
    ],
    [
-    79009,
+    73706,
     -180,
     0
    ],
    [
-    79108,
+    73806,
     -180,
     0
    ],
    [
-    79208,
+    73906,
     -180,
     0
    ],
    [
-    79308,
+    74006,
     -180,
     0
    ],
    [
-    79408,
+    74106,
     -180,
     0
    ],
    [
-    79508,
+    74206,
     -180,
     0
    ],
    [
-    79608,
+    74306,
     -180,
     0
    ],
    [
-    79708,
+    74406,
     -180,
     0
    ],
    [
-    79808,
+    74506,
     -180,
     0
    ],
    [
-    79908,
+    74606,
     -180,
     0
    ],
    [
-    80008,
+    74706,
     -180,
     0
    ],
    [
-    80108,
+    74806,
     -180,
     0
    ],
    [
-    80208,
+    74906,
     -180,
     0
    ],
    [
-    80308,
+    75006,
     -180,
     0
    ],
    [
-    80408,
+    75106,
     -180,
     0
    ],
    [
-    80508,
+    75206,
     -180,
     0
    ],
    [
-    80608,
+    75306,
     -180,
     0
    ],
    [
-    80708,
+    75406,
     -180,
     0
    ],
    [
-    80808,
+    75506,
     -180,
     0
    ],
    [
-    80908,
+    75606,
     -180,
     0
    ],
    [
-    81008,
+    75706,
     -180,
     0
    ],
    [
-    81108,
+    75806,
     -180,
     0
    ],
    [
-    81208,
+    75906,
     -180,
     0
    ],
    [
-    81309,
+    76006,
     -180,
     0
    ],
    [
-    81408,
+    76106,
     -180,
     0
    ],
    [
-    81508,
+    76206,
     -180,
     0
    ],
    [
-    81608,
+    76306,
     -180,
     0
    ],
    [
-    81708,
+    76406,
     -180,
     0
    ],
    [
-    81808,
+    76506,
     -180,
     0
    ],
    [
-    81908,
+    76606,
     -180,
     0
    ],
    [
-    82008,
+    76706,
     -180,
     0
    ],
    [
-    82108,
+    76806,
     -180,
     0
    ],
    [
-    82208,
+    76906,
     -180,
     0
    ],
    [
-    82308,
+    77006,
     -180,
     0
    ],
    [
-    82408,
+    77106,
     -180,
     0
    ],
    [
-    82508,
+    77206,
     -180,
     0
    ],
    [
-    82608,
+    77306,
     -180,
     0
    ],
    [
-    82708,
+    77406,
+    -180,
+    0
+   ],
+   [
+    77506,
+    -180,
+    0
+   ],
+   [
+    77606,
+    -180,
+    0
+   ],
+   [
+    77706,
+    -180,
+    0
+   ],
+   [
+    77806,
+    -180,
+    0
+   ],
+   [
+    77906,
+    -180,
+    0
+   ],
+   [
+    78006,
+    -180,
+    0
+   ],
+   [
+    78106,
+    -180,
+    0
+   ],
+   [
+    78206,
+    -180,
+    0
+   ],
+   [
+    78306,
+    -180,
+    0
+   ],
+   [
+    78406,
+    -180,
+    0
+   ],
+   [
+    78506,
+    -180,
+    0
+   ],
+   [
+    78606,
+    -180,
+    0
+   ],
+   [
+    78706,
+    -180,
+    0
+   ],
+   [
+    78806,
+    -180,
+    0
+   ],
+   [
+    78906,
+    -180,
+    0
+   ],
+   [
+    79006,
+    -180,
+    0
+   ],
+   [
+    79106,
+    -180,
+    0
+   ],
+   [
+    79206,
+    -180,
+    0
+   ],
+   [
+    79306,
+    -180,
+    0
+   ],
+   [
+    79406,
+    -180,
+    0
+   ],
+   [
+    79506,
+    -180,
+    0
+   ],
+   [
+    79606,
+    -180,
+    0
+   ],
+   [
+    79706,
+    -180,
+    0
+   ],
+   [
+    79806,
+    -180,
+    0
+   ],
+   [
+    79906,
+    -180,
+    0
+   ],
+   [
+    80006,
+    -180,
+    0
+   ],
+   [
+    80106,
+    -180,
+    0
+   ],
+   [
+    80206,
+    -180,
+    0
+   ],
+   [
+    80306,
+    -180,
+    0
+   ],
+   [
+    80406,
+    -180,
+    0
+   ],
+   [
+    80506,
+    -180,
+    0
+   ],
+   [
+    80606,
+    -180,
+    0
+   ],
+   [
+    80706,
+    -180,
+    0
+   ],
+   [
+    80806,
+    -180,
+    0
+   ],
+   [
+    80906,
+    -180,
+    0
+   ],
+   [
+    81006,
+    -180,
+    0
+   ],
+   [
+    81106,
+    -180,
+    0
+   ],
+   [
+    81206,
+    -180,
+    0
+   ],
+   [
+    81306,
+    -180,
+    0
+   ],
+   [
+    81406,
+    -180,
+    0
+   ],
+   [
+    81506,
+    -180,
+    0
+   ],
+   [
+    81606,
+    -180,
+    0
+   ],
+   [
+    81706,
+    -180,
+    0
+   ],
+   [
+    81806,
+    -180,
+    0
+   ],
+   [
+    81906,
     -180,
     0
    ]

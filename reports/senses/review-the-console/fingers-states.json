@@ -1,5 +1,5 @@
 {
- "stamp": "build review-the-console.html \u00b7 md5 4f4458d47557cb3c48ca5ea6d976872a \u00b7 crawled 2026-12-22T20:29:23+0000 \u00b7 viewport 400x840",
+ "stamp": "build review-the-console.html \u00b7 md5 04e2dafb6c451a59defe8889f0b4b93d \u00b7 crawled 2026-12-22T20:38:26+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -46,7 +46,7 @@
    "above_thumb_arc": [
     [
      "Boost",
-     240
+     219
     ]
    ]
   },
@@ -83,7 +83,7 @@
     ],
     [
      "Notifications \u2014 tap to clear",
-     220
+     132
     ]
    ]
   },
@@ -94,11 +94,11 @@
    "above_thumb_arc": [
     [
      "Sound on",
-     214
+     192
     ],
     [
      "Release notifications",
-     264
+     242
     ]
    ]
   },
@@ -142,7 +142,7 @@
    "above_thumb_arc": [
     [
      "Simulated feed",
-     -121
+     -120
     ]
    ]
   },
@@ -230,11 +230,11 @@
    "above_thumb_arc": [
     [
      "Simulated feed",
-     -119
+     -151
     ],
     [
      "'Seen' receipts",
-     209
+     207
     ]
    ]
   },
@@ -245,11 +245,11 @@
    "above_thumb_arc": [
     [
      "Simulated feed",
-     -119
+     -151
     ],
     [
      "'Seen' receipts",
-     209
+     207
     ]
    ]
   },
@@ -260,23 +260,12 @@
    "above_thumb_arc": [
     [
      "'Seen' receipts",
-     19
+     17
     ]
    ]
   },
   {
    "state": 22,
-   "controls_in_view": 5,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "'Seen' receipts",
-     19
-    ]
-   ]
-  },
-  {
-   "state": 23,
    "controls_in_view": 1,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -287,7 +276,7 @@
    ]
   },
   {
-   "state": 24,
+   "state": 23,
    "controls_in_view": 3,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -310,8 +299,8 @@
   "Simulated feed": 20,
   "Send streak alert": 26,
   "'Seen' receipts": 33,
-  "Start over": 42,
-  "About the photos": 43,
-  "Back": 44
+  "Start over": 39,
+  "About the photos": 40,
+  "Back": 41
  }
 }

@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-the-console.html
 
-build review-the-console.html · md5 4f4458d47557cb3c48ca5ea6d976872a · crawled 2026-12-22T20:29:23+0000 · viewport 400x840
+build review-the-console.html · md5 04e2dafb6c451a59defe8889f0b4b93d · crawled 2026-12-22T20:38:26+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -64,7 +64,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Studio
   - text: LAB
 - region "Training":
-  - text: Assignment 1 of 5 Each Boost delivers something, or holds it back. She never knows which. 10:53 PM flok.
+  - text: Assignment 1 of 5 10:53 PM flok.
   - article:
     - text: north_trail now golden hour at the lake.
     - img "A still lake at golden hour, autumn trees reflected in the water"
@@ -91,7 +91,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Studio
   - text: LAB
 - region "Training":
-  - text: Assignment 1 of 5 Each Boost delivers something, or holds it back. She never knows which. 10:53 PM flok.
+  - text: Assignment 1 of 5 10:53 PM flok.
   - article: north_trail back 1m after Hank's like @hank.jpg why are you up. we have a 7:30. 7 ◇ 10 ↗
   - article: north_trail back after 2m · nothing came anyone up? or just me 6 ◇ 3 ↗
   - article: north_trail back 20s after Quinn's view @q.ramos you watched my story. how is the new place? 5 ◇ 16 ↗
@@ -162,7 +162,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Studio
   - text: LAB
 - region "Training":
-  - text: Assignment 2 of 5 See the red dot on her phone? Clear it, and notice the pull. Then release a batch of alerts on her. 11:07 PM flok.
+  - text: Assignment 2 of 5 11:07 PM flok.
   - button "Notifications — tap to clear": "2"
   - article: north_trail now @sunroom.mornings the lake past the clinic, mom. you've been there. 3 ◇ 2 ↗
   - article:
@@ -193,7 +193,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Studio
   - text: LAB
 - region "Training":
-  - text: Assignment 2 of 5 See the red dot on her phone? Clear it, and notice the pull. Then release a batch of alerts on her. 11:07 PM flok.
+  - text: Assignment 2 of 5 11:07 PM flok.
   - button "Notifications — tap to clear": "0"
   - article: hank.jpg and 3 others liked your post
   - article: cvx posted for the first time in a while
@@ -270,7 +270,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Studio
   - text: LAB
 - region "Training":
-  - text: Assignment 3 of 5 Take the floor out of the feed, so there is never a natural place to stop. 11:22 PM flok.
+  - text: Assignment 3 of 5 11:22 PM flok.
   - article:
     - text: sunroom.mornings 3m repotted the basil. it's thriving. i am, however, not.
     - img "A basil plant in a black pot on a garden table"
@@ -317,7 +317,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Studio
   - text: LAB
 - region "Training":
-  - text: Assignment 3 of 5 Take the floor out of the feed, so there is never a natural place to stop. 11:22 PM flok.
+  - text: Assignment 3 of 5 11:22 PM flok.
   - article:
     - text: sunroom.mornings 3m repotted the basil. it's thriving. i am, however, not.
     - img "A basil plant in a black pot on a garden table"
@@ -359,7 +359,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
   - text: "loading more… Result · Screen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom. Engagement 74%"
   - progressbar "Engagement toward target"
   - text: Your move Target hit.
-  - button "Flip to see the research": Why does this work? Take away the bottom of the page and peopl
+  - button "Flip to see the research": Why does this work? Take away the bottom of the page and people keep going past the point they meant to stop. The missing stop-cue is the
 ```
 
 ## State 12  (reached by: step 22: Next →)
@@ -409,7 +409,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Studio
   - text: LAB
 - region "Training":
-  - text: Assignment 4 of 5 Tess and Priya have a 64-day streak, and it is draining. Warn her before it dies. 11:38 PM flok. you + daily.loaf · 64-day streak — ends in 0:07
+  - text: Assignment 4 of 5 11:38 PM flok. you + daily.loaf · 64-day streak — ends in 0:07
   - article: north_trail now 64 days with @daily.loaf. not breaking it tonight. 3 ◇ 2 ↗
   - article: north_trail earlier i have a 7:30 patient. i am aware of this. 12 ◇ 5 ↗
   - article: north_trail earlier one more before bed. (i say this every night) 21 ◇ 8 ↗
@@ -436,7 +436,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Studio
   - text: LAB
 - region "Training":
-  - text: Assignment 4 of 5 Tess and Priya have a 64-day streak, and it is draining. Warn her before it dies. 11:38 PM flok. you + daily.loaf · 64-day streak — ends in 0:07
+  - text: Assignment 4 of 5 11:38 PM flok. you + daily.loaf · 64-day streak — ends in 0:07
   - article: north_trail now still 64 days. not losing it. 6 ◇ 3 ↗
   - article: north_trail now still 64 days. not losing it. 5 ◇ 16 ↗
   - article:
@@ -508,7 +508,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Studio
   - text: LAB
 - region "Training":
-  - text: Assignment 5 of 5 Five people are waiting on her. Switch on read receipts so not answering shows. 11:53 PM flok. daily.loaf best friend · 64-day streak did you get my last one? Seen 11:41 PM · no reply sunroom.mornings mom call me when you can Seen 11:41 PM · no reply q.ramos college roommate · moved in August lmk when you're free Seen 11:44 PM · no reply hank.jpg coworker at the clinic did you see they moved the 7:30? Seen 9:52 PM · no reply el.reads coworker, the 6:45 AM coffee coffee at 6:45 still on? Delivered 11:50 PM · not opened Reply rate 0% — end —
+  - text: Assignment 5 of 5 11:53 PM flok. daily.loaf best friend · 64-day streak did you get my last one? Seen 11:41 PM · no reply sunroom.mornings mom call me when you can Seen 11:41 PM · no reply q.ramos college roommate · moved in August lmk when you're free Seen 11:44 PM · no reply hank.jpg coworker at the clinic did you see they moved the 7:30? Seen 9:52 PM · no reply el.reads coworker, the 6:45 AM coffee coffee at 6:45 still on? Delivered 11:50 PM · not opened Reply rate 0% — end —
   - button "'Seen' receipts"
   - text: Result · No moves yet. Each result lands here. Engagement 26%
   - progressbar "Engagement toward target"
@@ -531,7 +531,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Studio
   - text: LAB
 - region "Training":
-  - text: Assignment 5 of 5 Five people are waiting on her. Switch on read receipts so not answering shows. 11:53 PM flok. daily.loaf best friend · 64-day streak did you get my last one? Seen 11:41 PM · replied just now sunroom.mornings mom call me when you can Seen 11:41 PM · typing… q.ramos college roommate · moved in August lmk when you're free Seen 11:44 PM · replied just now hank.jpg coworker at the clinic did you see they moved the 7:30? Seen 9:52 PM · no reply el.reads coworker, the 6:45 AM coffee coffee at 6:45 still on? Delivered 11:50 PM · not opened Reply rate 40% — end —
+  - text: Assignment 5 of 5 11:53 PM flok. daily.loaf best friend · 64-day streak did you get my last one? Seen 11:41 PM · replied just now sunroom.mornings mom call me when you can Seen 11:41 PM · typing… q.ramos college roommate · moved in August lmk when you're free Seen 11:44 PM · replied just now hank.jpg coworker at the clinic did you see they moved the 7:30? Seen 9:52 PM · no reply el.reads coworker, the 6:45 AM coffee coffee at 6:45 still on? Delivered 11:50 PM · not opened Reply rate 40% — end —
   - button "'Seen' receipts" [pressed]
   - text: Result · Read receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows. Engagement 68%
   - progressbar "Engagement toward target"
@@ -554,7 +554,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Studio
   - text: LAB
 - region "Training":
-  - text: Assignment 5 of 5 Five people are waiting on her. Switch on read receipts so not answering shows. 11:53 PM flok. daily.loaf best friend · 64-day streak did you get my last one? Seen 11:41 PM · replied just now sunroom.mornings mom call me when you can Seen 11:41 PM · started a reply, stopped q.ramos college roommate · moved in August lmk when you're free Seen 11:44 PM · replied just now hank.jpg coworker at the clinic did you see they moved the 7:30? Seen 9:52 PM · no reply el.reads coworker, the 6:45 AM coffee coffee at 6:45 still on? Delivered 11:50 PM · not opened Reply rate 40% — end —
+  - text: Assignment 5 of 5 11:53 PM flok. daily.loaf best friend · 64-day streak did you get my last one? Seen 11:41 PM · replied just now sunroom.mornings mom call me when you can Seen 11:41 PM · started a reply, stopped q.ramos college roommate · moved in August lmk when you're free Seen 11:44 PM · replied just now hank.jpg coworker at the clinic did you see they moved the 7:30? Seen 9:52 PM · no reply el.reads coworker, the 6:45 AM coffee coffee at 6:45 still on? Delivered 11:50 PM · not opened Reply rate 40% — end —
   - button "'Seen' receipts"
   - text: Result · Read receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows. Engagement 68%
   - progressbar "Engagement toward target"
@@ -569,7 +569,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 21  (reached by: step 37: Simulated feed)
+## State 21  (reached by: step 35: Simulated feed)
 ```
 - banner:
   - link "The studio":
@@ -577,7 +577,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - text: Studio
   - text: LAB
 - region "Training":
-  - text: Assignment 5 of 5 Five people are waiting on her. Switch on read receipts so not answering shows. 11:53 PM flok. daily.loaf best friend · 64-day streak did you get my last one? Seen 11:41 PM · replied just now sunroom.mornings mom call me when you can Seen 11:41 PM · started a reply, stopped q.ramos college roommate · moved in August lmk when you're free Seen 11:44 PM · replied just now hank.jpg coworker at the clinic did you see they moved the 7:30? Seen 9:52 PM · no reply el.reads coworker, the 6:45 AM coffee coffee at 6:45 still on? Delivered 11:50 PM · not opened Reply rate 40% — end —
+  - text: Assignment 5 of 5 11:53 PM flok. daily.loaf best friend · 64-day streak did you get my last one? Seen 11:41 PM · replied just now sunroom.mornings mom call me when you can Seen 11:41 PM · started a reply, stopped q.ramos college roommate · moved in August lmk when you're free Seen 11:44 PM · replied just now hank.jpg coworker at the clinic did you see they moved the 7:30? Seen 9:52 PM · no reply el.reads coworker, the 6:45 AM coffee coffee at 6:45 still on? Delivered 11:50 PM · not opened Reply rate 40% — end —
   - button "'Seen' receipts"
   - text: Result · Read receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows. Engagement 68%
   - progressbar "Engagement toward target"
@@ -592,30 +592,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
     - /url: index.html
 ```
 
-## State 22  (reached by: step 38: 'Seen' receipts)
-```
-- banner:
-  - link "The studio":
-    - /url: index.html
-    - text: Studio
-  - text: LAB
-- region "Training":
-  - text: Assignment 5 of 5 Five people are waiting on her. Switch on read receipts so not answering shows. 11:53 PM flok. daily.loaf best friend · 64-day streak did you get my last one? Seen 11:41 PM · replied just now sunroom.mornings mom call me when you can Seen 11:41 PM · typing… q.ramos college roommate · moved in August lmk when you're free Seen 11:44 PM · typing… hank.jpg coworker at the clinic did you see they moved the 7:30? Seen 9:52 PM · no reply el.reads coworker, the 6:45 AM coffee coffee at 6:45 still on? Delivered 11:50 PM · not opened Reply rate 40% — end —
-  - button "'Seen' receipts" [pressed]
-  - text: Result · Read receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows. Engagement 68%
-  - progressbar "Engagement toward target"
-  - text: Your move Target hit.
-  - button "Flip to see the research": Why does this work? Once someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest. Cialdini, Influence (2001)
-  - button "Next →"
-- paragraph: Last updated December 22, 2026 · v40 result stays on screen
-- paragraph: Read receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.
-- navigation "Page navigation":
-  - button "Back"
-  - link "Home":
-    - /url: index.html
-```
-
-## State 23  (reached by: step 40: Continue →)
+## State 22  (reached by: step 37: Continue →)
 ```
 - banner:
   - link "The studio":
@@ -656,7 +633,7 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
 - paragraph: 12:09 AM. She is still on flok. You kept her past midnight. While you trained the machine, it measured you. At 12:06, her sister liked the lake photo. That was the post that would have meant the most to her. She didn’t 
 ```
 
-## State 24  (reached by: step 42: About the photos)
+## State 23  (reached by: step 39: About the photos)
 ```
 - banner:
   - link "The studio":
@@ -733,93 +710,93 @@ The walk CYCLES every 6 stops from a cold load: only these are reachable by keyb
 - step 31: pressed "Run the play →" -> state 18. Heard: no sound. Announced: Assignment 5 of 5 Five people are waiting on her. Switch on read receipts so not answering shows. | 'Seen' receipts — a guilt trick.Switch read receipts on.
 - step 32: pressed "'Seen' receipts" -> state 19. Heard: no sound. Announced: Target hit. | Read receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.
 - step 33: pressed "'Seen' receipts" -> state 20. Heard: no sound. Announced: nothing announced
-- step 34: pressed "'Seen' receipts" -> state 19. Heard: no sound. Announced: nothing announced
-- step 35: pressed "Simulated feed" -> state 19. Heard: no sound. Announced: nothing announced
-- step 36: pressed "'Seen' receipts" -> state 20. Heard: no sound. Announced: nothing announced
-- step 37: pressed "Simulated feed" -> state 21. Heard: no sound. Announced: nothing announced
-- step 38: pressed "'Seen' receipts" -> state 22. Heard: no sound. Announced: nothing announced
-- step 39: pressed "Next →" -> state 16. Heard: no sound. Announced: Shift over. 12:06 AM. Seven notifications. She scrolled past all of them. 12:09 AM. She is still on flok.
-- step 40: pressed "Continue →" -> state 23. Heard: no sound. Announced: 12:09 AM. She is still on flok. You kept her past midnight. While you trained the machine, it measured you. At 12:06, her sister liked the lake photo. That was the post that would have meant the most 
-- step 41: pressed "Start over" -> state 0. Heard: no sound. Announced: nothing announced
-- step 42: pressed "About the photos" -> state 24. Heard: no sound. Announced: nothing announced
-- step 43: pressed "Back" -> state 0. Heard: no sound. Announced: nothing announced
-- step 44: pressed "Clock in" -> state 1. Heard: no sound. Announced: nothing announced
-- step 45: pressed "Run the play →" -> state 2. Heard: no sound. Announced: Assignment 1 of 5 Each Boost delivers something, or holds it back. She never knows which. | Surprise likes — a reward trick.Tap Boost. Watch what each payout makes her do next.
-- step 46: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 1: you delivered Mom’s comment: “Beautiful. Where is this?”She answered her in 90 seconds.
-- step 47: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 2: you delivered a stranger’s like.She posted again a minute later.
-- step 48: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 3: you held it all back.She posted again anyway, 2 minutes later.
-- step 49: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 4: you told her Quinn viewed her story.She posted again in 20 seconds.
-- step 50: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 5: you held it all back.She posted again anyway, 2 minutes later.
-- step 51: pressed "Boost" -> state 3. Heard: no sound. Announced: Target hit. | Boost 6: you delivered Hank’s like.She answered him a minute later.
-- step 52: pressed "Next →" -> state 4. Heard: no sound. Announced: Promoted: Junior. 11:06 PM. She is still on flok.
-- step 53: pressed "Continue →" -> state 5. Heard: no sound. Announced: nothing announced
-- step 54: pressed "Run the play →" -> state 6. Heard: no sound. Announced: Assignment 2 of 5 See the red dot on her phone? Clear it, and notice the pull. Then release a batch of alerts on her. | Red-dot alerts — an interrupt trick.Clear the red dot, then release a batch.
-- step 55: pressed "Notifications — tap to clear" -> state 6. Heard: no sound. Announced: Red-dot alerts — an interrupt trick.Now release a batch. Watch what lands on her phone. | Red dot cleared. That itch to zero the dot is the hook. Now release a batch.
-- step 56: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 1 released: 3 notifications. One landed on her phone. She tapped it within seconds.
-- step 57: pressed "Notifications — tap to clear" -> state 6. Heard: no sound. Announced: Red dot cleared. That itch to zero the dot is the hook. Now release a batch.
-- step 58: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 2 released: 3 notifications. One landed on her phone. She tapped it within seconds.
-- step 59: pressed "Notifications — tap to clear" -> state 7. Heard: no sound. Announced: Target hit. | Red dot cleared. That itch to zero the dot is the hook. Now release a batch.
-- step 60: pressed "Release notifications" -> state 7. Heard: 6 short sound(s). Announced: Batch 3 released: 3 notifications. One landed on her phone. She tapped it within seconds.
-- step 61: pressed "Release notifications" -> state 7. Heard: 6 short sound(s). Announced: Batch 4 released: 3 notifications. One landed on her phone. She tapped it within seconds.
-- step 62: pressed "Notifications — tap to clear" -> state 6. Heard: no sound. Announced: Red dot cleared. That itch to zero the dot is the hook. Now release a batch.
-- step 63: pressed "Notifications — tap to clear" -> state 6. Heard: no sound. Announced: nothing announced
-- step 64: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 5 released: 3 notifications. One landed on her phone. She tapped it within seconds.
-- step 65: pressed "Next →" -> state 8. Heard: no sound. Announced: Promoted: Growth Lead. 11:21 PM. She is still on flok.
-- step 66: pressed "Continue →" -> state 9. Heard: no sound. Announced: nothing announced
-- step 67: pressed "Run the play →" -> state 10. Heard: no sound. Announced: Assignment 3 of 5 Take the floor out of the feed, so there is never a natural place to stop. | Infinite scroll — a no-stop trick.Scroll the feed.
-- step 68: pressed "Simulated feed" -> state 10. Heard: no sound. Announced: Screen 1: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 2: she kept scrolling. The feed loaded 4 more posts. There is no bottom.
-- step 69: pressed "Simulated feed" -> state 10. Heard: no sound. Announced: Screen 3: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 4: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 5: she kept scrolling. The feed loaded 4 more posts. There is no bottom.
-- step 70: pressed "Simulated feed" -> state 11. Heard: no sound. Announced: Target hit. | Screen 6: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 7: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom.
-- step 71: pressed "Next →" -> state 12. Heard: no sound. Announced: Promoted: Senior Lead. 11:37 PM. She is still on flok.
-- step 72: pressed "Continue →" -> state 13. Heard: no sound. Announced: nothing announced
-- step 73: pressed "Run the play →" -> state 14. Heard: no sound. Announced: Assignment 4 of 5 Tess and Priya have a 64-day streak, and it is draining. Warn her before it dies. | Don't-lose-it streak — a loss trick.Send the alert before the streak runs out.
-- step 74: pressed "Send streak alert" -> state 14. Heard: no sound. Announced: Alert 1: “Your streak ends soon.” She saved the 64-day streak within seconds.
-- step 75: pressed "Send streak alert" -> state 14. Heard: no sound. Announced: Alert 2: “Your streak ends soon.” She saved the 64-day streak within seconds.
-- step 76: pressed "Send streak alert" -> state 15. Heard: no sound. Announced: Target hit. | Alert 3: “Your streak ends soon.” She saved the 64-day streak within seconds.
-- step 77: pressed "Send streak alert" -> state 15. Heard: no sound. Announced: Alert 4: “Your streak ends soon.” She saved the 64-day streak within seconds.
-- step 78: pressed "Send streak alert" -> state 15. Heard: no sound. Announced: Alert 5: “Your streak ends soon.” She saved the 64-day streak within seconds.
-- step 79: pressed "Next →" -> state 16. Heard: no sound. Announced: Promoted: Head of Growth. 11:52 PM. She is still on flok.
-- step 80: pressed "Continue →" -> state 17. Heard: no sound. Announced: nothing announced
-- step 81: pressed "Run the play →" -> state 18. Heard: no sound. Announced: Assignment 5 of 5 Five people are waiting on her. Switch on read receipts so not answering shows. | 'Seen' receipts — a guilt trick.Switch read receipts on.
-- step 82: pressed "'Seen' receipts" -> state 19. Heard: no sound. Announced: Target hit. | Read receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.
-- step 83: pressed "'Seen' receipts" -> state 20. Heard: no sound. Announced: nothing announced
-- step 84: pressed "'Seen' receipts" -> state 19. Heard: no sound. Announced: nothing announced
-- step 85: pressed "'Seen' receipts" -> state 20. Heard: no sound. Announced: nothing announced
-- step 86: pressed "'Seen' receipts" -> state 19. Heard: no sound. Announced: nothing announced
-- step 87: pressed "Next →" -> state 16. Heard: no sound. Announced: Shift over. 12:06 AM. Seven notifications. She scrolled past all of them. 12:09 AM. She is still on flok.
-- step 88: pressed "Continue →" -> state 23. Heard: no sound. Announced: 12:09 AM. She is still on flok. You kept her past midnight. While you trained the machine, it measured you. At 12:06, her sister liked the lake photo. That was the post that would have meant the most 
-- step 89: pressed "Start over" -> state 0. Heard: no sound. Announced: nothing announced
-- step 90: pressed "About the photos" -> state 24. Heard: no sound. Announced: nothing announced
-- step 91: pressed "Back" -> state 0. Heard: no sound. Announced: nothing announced
-- step 92: pressed "Clock in" -> state 1. Heard: no sound. Announced: nothing announced
-- step 93: pressed "Run the play →" -> state 2. Heard: no sound. Announced: Assignment 1 of 5 Each Boost delivers something, or holds it back. She never knows which. | Surprise likes — a reward trick.Tap Boost. Watch what each payout makes her do next.
-- step 94: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 1: you delivered Mom’s comment: “Beautiful. Where is this?”She answered her in 90 seconds.
-- step 95: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 2: you delivered a stranger’s like.She posted again a minute later.
-- step 96: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 3: you held it all back.She posted again anyway, 2 minutes later.
-- step 97: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 4: you told her Quinn viewed her story.She posted again in 20 seconds.
-- step 98: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 5: you held it all back.She posted again anyway, 2 minutes later.
-- step 99: pressed "Boost" -> state 3. Heard: no sound. Announced: Target hit. | Boost 6: you delivered Hank’s like.She answered him a minute later.
-- step 100: pressed "Next →" -> state 4. Heard: no sound. Announced: Promoted: Junior. 11:06 PM. She is still on flok.
-- step 101: pressed "Continue →" -> state 5. Heard: no sound. Announced: nothing announced
-- step 102: pressed "Run the play →" -> state 6. Heard: no sound. Announced: Assignment 2 of 5 See the red dot on her phone? Clear it, and notice the pull. Then release a batch of alerts on her. | Red-dot alerts — an interrupt trick.Clear the red dot, then release a batch.
-- step 103: pressed "Release notifications" -> state 6. Heard: no sound. Announced: Clear the red dot first.Tap the red number at the top of the phone.
-- step 104: pressed "Release notifications" -> state 6. Heard: no sound. Announced: nothing announced
-- step 105: pressed "Notifications — tap to clear" -> state 6. Heard: no sound. Announced: Red-dot alerts — an interrupt trick.Now release a batch. Watch what lands on her phone. | Red dot cleared. That itch to zero the dot is the hook. Now release a batch.
-- step 106: pressed "Notifications — tap to clear" -> state 6. Heard: no sound. Announced: nothing announced
-- step 107: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 1 released: 3 notifications. One landed on her phone. She tapped it within seconds.
-- step 108: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 2 released: 3 notifications. One landed on her phone. She tapped it within seconds.
-- step 109: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 3 released: 3 notifications. One landed on her phone. She tapped it within seconds.
-- step 110: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 4 released: 3 notifications. One landed on her phone. She tapped it within seconds.
-- step 111: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 5 released: 3 notifications. One landed on her phone. She tapped it within seconds.
-- step 112: pressed "Release notifications" -> state 7. Heard: 6 short sound(s). Announced: Target hit. | Batch 6 released: 3 notifications. One landed on her phone. She tapped it within seconds.
-- step 113: pressed "Next →" -> state 8. Heard: no sound. Announced: Promoted: Growth Lead. 11:21 PM. She is still on flok.
-- step 114: pressed "Continue →" -> state 9. Heard: no sound. Announced: nothing announced
-- step 115: pressed "Run the play →" -> state 10. Heard: no sound. Announced: Assignment 3 of 5 Take the floor out of the feed, so there is never a natural place to stop. | Infinite scroll — a no-stop trick.Scroll the feed.
-- step 116: pressed "Simulated feed" -> state 10. Heard: no sound. Announced: Screen 1: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 2: she kept scrolling. The feed loaded 4 more posts. There is no bottom.
-- step 117: pressed "Simulated feed" -> state 10. Heard: no sound. Announced: Screen 3: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 4: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 5: she kept scrolling. The feed loaded 4 more posts. There is no bottom.
-- step 118: pressed "Simulated feed" -> state 11. Heard: no sound. Announced: Target hit. | Screen 6: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 7: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom.
-- step 119: pressed "Next →" -> state 12. Heard: no sound. Announced: Promoted: Senior Lead. 11:37 PM. She is still on flok.
+- step 34: pressed "Simulated feed" -> state 20. Heard: no sound. Announced: nothing announced
+- step 35: pressed "Simulated feed" -> state 21. Heard: no sound. Announced: nothing announced
+- step 36: pressed "Next →" -> state 16. Heard: no sound. Announced: Shift over. 12:06 AM. Seven notifications. She scrolled past all of them. 12:09 AM. She is still on flok.
+- step 37: pressed "Continue →" -> state 22. Heard: no sound. Announced: 12:09 AM. She is still on flok. You kept her past midnight. While you trained the machine, it measured you. At 12:06, her sister liked the lake photo. That was the post that would have meant the most 
+- step 38: pressed "Start over" -> state 0. Heard: no sound. Announced: nothing announced
+- step 39: pressed "About the photos" -> state 23. Heard: no sound. Announced: nothing announced
+- step 40: pressed "Back" -> state 0. Heard: no sound. Announced: nothing announced
+- step 41: pressed "Clock in" -> state 1. Heard: no sound. Announced: nothing announced
+- step 42: pressed "Run the play →" -> state 2. Heard: no sound. Announced: Assignment 1 of 5 Each Boost delivers something, or holds it back. She never knows which. | Surprise likes — a reward trick.Tap Boost. Watch what each payout makes her do next.
+- step 43: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 1: you delivered Mom’s comment: “Beautiful. Where is this?”She answered her in 90 seconds.
+- step 44: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 2: you delivered a stranger’s like.She posted again a minute later.
+- step 45: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 3: you held it all back.She posted again anyway, 2 minutes later.
+- step 46: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 4: you told her Quinn viewed her story.She posted again in 20 seconds.
+- step 47: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 5: you held it all back.She posted again anyway, 2 minutes later.
+- step 48: pressed "Boost" -> state 3. Heard: no sound. Announced: Target hit. | Boost 6: you delivered Hank’s like.She answered him a minute later.
+- step 49: pressed "Next →" -> state 4. Heard: no sound. Announced: Promoted: Junior. 11:06 PM. She is still on flok.
+- step 50: pressed "Continue →" -> state 5. Heard: no sound. Announced: nothing announced
+- step 51: pressed "Run the play →" -> state 6. Heard: no sound. Announced: Assignment 2 of 5 See the red dot on her phone? Clear it, and notice the pull. Then release a batch of alerts on her. | Red-dot alerts — an interrupt trick.Clear the red dot, then release a batch.
+- step 52: pressed "Notifications — tap to clear" -> state 6. Heard: no sound. Announced: Red-dot alerts — an interrupt trick.Now release a batch. Watch what lands on her phone. | Red dot cleared. That itch to zero the dot is the hook. Now release a batch.
+- step 53: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 1 released: 3 notifications. One landed on her phone. She tapped it within seconds.
+- step 54: pressed "Notifications — tap to clear" -> state 6. Heard: no sound. Announced: Red dot cleared. That itch to zero the dot is the hook. Now release a batch.
+- step 55: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 2 released: 3 notifications. One landed on her phone. She tapped it within seconds.
+- step 56: pressed "Notifications — tap to clear" -> state 7. Heard: no sound. Announced: Target hit. | Red dot cleared. That itch to zero the dot is the hook. Now release a batch.
+- step 57: pressed "Release notifications" -> state 7. Heard: 6 short sound(s). Announced: Batch 3 released: 3 notifications. One landed on her phone. She tapped it within seconds.
+- step 58: pressed "Release notifications" -> state 7. Heard: 6 short sound(s). Announced: Batch 4 released: 3 notifications. One landed on her phone. She tapped it within seconds.
+- step 59: pressed "Notifications — tap to clear" -> state 6. Heard: no sound. Announced: Red dot cleared. That itch to zero the dot is the hook. Now release a batch.
+- step 60: pressed "Notifications — tap to clear" -> state 6. Heard: no sound. Announced: nothing announced
+- step 61: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 5 released: 3 notifications. One landed on her phone. She tapped it within seconds.
+- step 62: pressed "Next →" -> state 8. Heard: no sound. Announced: Promoted: Growth Lead. 11:21 PM. She is still on flok.
+- step 63: pressed "Continue →" -> state 9. Heard: no sound. Announced: nothing announced
+- step 64: pressed "Run the play →" -> state 10. Heard: no sound. Announced: Assignment 3 of 5 Take the floor out of the feed, so there is never a natural place to stop. | Infinite scroll — a no-stop trick.Scroll the feed.
+- step 65: pressed "Simulated feed" -> state 10. Heard: no sound. Announced: Screen 1: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 2: she kept scrolling. The feed loaded 4 more posts. There is no bottom.
+- step 66: pressed "Simulated feed" -> state 10. Heard: no sound. Announced: Screen 3: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 4: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 5: she kept scrolling. The feed loaded 4 more posts. There is no bottom.
+- step 67: pressed "Simulated feed" -> state 11. Heard: no sound. Announced: Target hit. | Screen 6: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 7: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom.
+- step 68: pressed "Next →" -> state 12. Heard: no sound. Announced: Promoted: Senior Lead. 11:37 PM. She is still on flok.
+- step 69: pressed "Continue →" -> state 13. Heard: no sound. Announced: nothing announced
+- step 70: pressed "Run the play →" -> state 14. Heard: no sound. Announced: Assignment 4 of 5 Tess and Priya have a 64-day streak, and it is draining. Warn her before it dies. | Don't-lose-it streak — a loss trick.Send the alert before the streak runs out.
+- step 71: pressed "Send streak alert" -> state 14. Heard: no sound. Announced: Alert 1: “Your streak ends soon.” She saved the 64-day streak within seconds.
+- step 72: pressed "Send streak alert" -> state 14. Heard: no sound. Announced: Alert 2: “Your streak ends soon.” She saved the 64-day streak within seconds.
+- step 73: pressed "Send streak alert" -> state 15. Heard: no sound. Announced: Target hit. | Alert 3: “Your streak ends soon.” She saved the 64-day streak within seconds.
+- step 74: pressed "Send streak alert" -> state 15. Heard: no sound. Announced: Alert 4: “Your streak ends soon.” She saved the 64-day streak within seconds.
+- step 75: pressed "Send streak alert" -> state 15. Heard: no sound. Announced: Alert 5: “Your streak ends soon.” She saved the 64-day streak within seconds.
+- step 76: pressed "Next →" -> state 16. Heard: no sound. Announced: Promoted: Head of Growth. 11:52 PM. She is still on flok.
+- step 77: pressed "Continue →" -> state 17. Heard: no sound. Announced: nothing announced
+- step 78: pressed "Run the play →" -> state 18. Heard: no sound. Announced: Assignment 5 of 5 Five people are waiting on her. Switch on read receipts so not answering shows. | 'Seen' receipts — a guilt trick.Switch read receipts on.
+- step 79: pressed "'Seen' receipts" -> state 19. Heard: no sound. Announced: Target hit. | Read receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.
+- step 80: pressed "Next →" -> state 16. Heard: no sound. Announced: Shift over. 12:06 AM. Seven notifications. She scrolled past all of them. 12:09 AM. She is still on flok.
+- step 81: pressed "Continue →" -> state 22. Heard: no sound. Announced: 12:09 AM. She is still on flok. You kept her past midnight. While you trained the machine, it measured you. At 12:06, her sister liked the lake photo. That was the post that would have meant the most 
+- step 82: pressed "Start over" -> state 0. Heard: no sound. Announced: nothing announced
+- step 83: pressed "About the photos" -> state 23. Heard: no sound. Announced: nothing announced
+- step 84: pressed "Back" -> state 0. Heard: no sound. Announced: nothing announced
+- step 85: pressed "Clock in" -> state 1. Heard: no sound. Announced: nothing announced
+- step 86: pressed "Run the play →" -> state 2. Heard: no sound. Announced: Assignment 1 of 5 Each Boost delivers something, or holds it back. She never knows which. | Surprise likes — a reward trick.Tap Boost. Watch what each payout makes her do next.
+- step 87: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 1: you delivered Mom’s comment: “Beautiful. Where is this?”She answered her in 90 seconds.
+- step 88: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 2: you delivered a stranger’s like.She posted again a minute later.
+- step 89: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 3: you held it all back.She posted again anyway, 2 minutes later.
+- step 90: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 4: you told her Quinn viewed her story.She posted again in 20 seconds.
+- step 91: pressed "Boost" -> state 2. Heard: no sound. Announced: Boost 5: you held it all back.She posted again anyway, 2 minutes later.
+- step 92: pressed "Boost" -> state 3. Heard: no sound. Announced: Target hit. | Boost 6: you delivered Hank’s like.She answered him a minute later.
+- step 93: pressed "Next →" -> state 4. Heard: no sound. Announced: Promoted: Junior. 11:06 PM. She is still on flok.
+- step 94: pressed "Continue →" -> state 5. Heard: no sound. Announced: nothing announced
+- step 95: pressed "Run the play →" -> state 6. Heard: no sound. Announced: Assignment 2 of 5 See the red dot on her phone? Clear it, and notice the pull. Then release a batch of alerts on her. | Red-dot alerts — an interrupt trick.Clear the red dot, then release a batch.
+- step 96: pressed "Release notifications" -> state 6. Heard: no sound. Announced: Clear the red dot first.Tap the red number at the top of the phone.
+- step 97: pressed "Release notifications" -> state 6. Heard: no sound. Announced: nothing announced
+- step 98: pressed "Notifications — tap to clear" -> state 6. Heard: no sound. Announced: Red-dot alerts — an interrupt trick.Now release a batch. Watch what lands on her phone. | Red dot cleared. That itch to zero the dot is the hook. Now release a batch.
+- step 99: pressed "Notifications — tap to clear" -> state 6. Heard: no sound. Announced: nothing announced
+- step 100: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 1 released: 3 notifications. One landed on her phone. She tapped it within seconds.
+- step 101: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 2 released: 3 notifications. One landed on her phone. She tapped it within seconds.
+- step 102: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 3 released: 3 notifications. One landed on her phone. She tapped it within seconds.
+- step 103: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 4 released: 3 notifications. One landed on her phone. She tapped it within seconds.
+- step 104: pressed "Release notifications" -> state 6. Heard: 6 short sound(s). Announced: Batch 5 released: 3 notifications. One landed on her phone. She tapped it within seconds.
+- step 105: pressed "Release notifications" -> state 7. Heard: 6 short sound(s). Announced: Target hit. | Batch 6 released: 3 notifications. One landed on her phone. She tapped it within seconds.
+- step 106: pressed "Next →" -> state 8. Heard: no sound. Announced: Promoted: Growth Lead. 11:21 PM. She is still on flok.
+- step 107: pressed "Continue →" -> state 9. Heard: no sound. Announced: nothing announced
+- step 108: pressed "Run the play →" -> state 10. Heard: no sound. Announced: Assignment 3 of 5 Take the floor out of the feed, so there is never a natural place to stop. | Infinite scroll — a no-stop trick.Scroll the feed.
+- step 109: pressed "Simulated feed" -> state 10. Heard: no sound. Announced: Screen 1: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 2: she kept scrolling. The feed loaded 4 more posts. There is no bottom.
+- step 110: pressed "Simulated feed" -> state 10. Heard: no sound. Announced: Screen 3: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 4: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 5: she kept scrolling. The feed loaded 4 more posts. There is no bottom.
+- step 111: pressed "Simulated feed" -> state 11. Heard: no sound. Announced: Target hit. | Screen 6: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 7: she kept scrolling. The feed loaded 4 more posts. There is no bottom. | Screen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom.
+- step 112: pressed "Next →" -> state 12. Heard: no sound. Announced: Promoted: Senior Lead. 11:37 PM. She is still on flok.
+- step 113: pressed "Continue →" -> state 13. Heard: no sound. Announced: nothing announced
+- step 114: pressed "Run the play →" -> state 14. Heard: no sound. Announced: Assignment 4 of 5 Tess and Priya have a 64-day streak, and it is draining. Warn her before it dies. | Don't-lose-it streak — a loss trick.Send the alert before the streak runs out.
+- step 115: pressed "Send streak alert" -> state 14. Heard: no sound. Announced: Alert 1: “Your streak ends soon.” She saved the 64-day streak within seconds.
+- step 116: pressed "Send streak alert" -> state 14. Heard: no sound. Announced: Alert 2: “Your streak ends soon.” She saved the 64-day streak within seconds.
+- step 117: pressed "Send streak alert" -> state 15. Heard: no sound. Announced: Target hit. | Alert 3: “Your streak ends soon.” She saved the 64-day streak within seconds.
+- step 118: pressed "Send streak alert" -> state 15. Heard: no sound. Announced: Alert 4: “Your streak ends soon.” She saved the 64-day streak within seconds.
+- step 119: pressed "Send streak alert" -> state 15. Heard: no sound. Announced: Alert 5: “Your streak ends soon.” She saved the 64-day streak within seconds.
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT PASS
-- WARN E5 SIGHT ALONE  9 of 24 state changes carry no sound, vibration or announcement: step 0 "Clock in"; step 10 "Continue →"; step 17 "Continue →"; step 23 "Continue →"; step 30 "Continue →"; step 33 "'Seen' receipts" .... [CITED] XAG 103.
+- WARN E5 SIGHT ALONE  8 of 23 state changes carry no sound, vibration or announcement: step 0 "Clock in"; step 10 "Continue →"; step 17 "Continue →"; step 23 "Continue →"; step 30 "Continue →"; step 33 "'Seen' receipts" .... [CITED] XAG 103.
