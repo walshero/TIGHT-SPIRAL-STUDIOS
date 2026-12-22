@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-the-console.html
 
-build review-the-console.html · md5 04e2dafb6c451a59defe8889f0b4b93d · crawled 2026-12-22T20:38:26+0000 · viewport 400x840
+build review-the-console.html · md5 914bd9fe74ed59595f7566aa0108df19 · crawled 2026-12-22T20:47:21+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

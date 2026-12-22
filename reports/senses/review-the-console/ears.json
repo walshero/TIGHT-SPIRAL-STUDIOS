@@ -1,6 +1,6 @@
 {
  "build": "review-the-console.html",
- "md5": "04e2dafb6c451a59defe8889f0b4b93d",
+ "md5": "914bd9fe74ed59595f7566aa0108df19",
  "halt": [],
  "warn": [
   "E5 SIGHT ALONE  8 of 23 state changes carry no sound, vibration or announcement: step 0 \"Clock in\"; step 10 \"Continue \u2192\"; step 17 \"Continue \u2192\"; step 23 \"Continue \u2192\"; step 30 \"Continue \u2192\"; step 33 \"'Seen' receipts\" .... [CITED] XAG 103."
@@ -11,10 +11,10 @@
    "control": "Sound on",
    "kind": "oneshot",
    "action": "Release notifications",
-   "before_dbfs": -25.5,
+   "before_dbfs": -25.6,
    "after_press_dbfs": -180,
    "action_spent": false,
-   "after_second_press_dbfs": -25.5
+   "after_second_press_dbfs": -25.6
   },
   "channels": {
    "state_changes": 23,
