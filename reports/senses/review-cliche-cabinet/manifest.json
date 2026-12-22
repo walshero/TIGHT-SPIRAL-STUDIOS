@@ -1,12 +1,12 @@
 {
  "build": "review-cliche-cabinet.html",
- "md5": "bf10d8b13462660d89fd0a8663ef84aa",
- "sha256": "88a6c55696680e474be35d4bec922029aaacfd9274c735a75a0b8116ca777d5c",
+ "md5": "a4750483f98f753c8523f381b20ade69",
+ "sha256": "afdcaf5f63dbdefc5fa5a9347c01ad210c9c8c923e6592a05df53272fbf4f921",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-22T03:51:36+0000",
+ "crawled": "2026-12-22T04:01:39+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -304,7 +304,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 1460,
+   "t_click": 1464,
    "box": [
     20,
     270,
@@ -325,7 +325,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2019,
+   "t_click": 2018,
    "box": [
     20,
     532,
@@ -346,7 +346,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 2946,
+   "t_click": 2941,
    "box": [
     20,
     412,
@@ -367,7 +367,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 3928,
+   "t_click": 3903,
    "box": [
     20,
     270,
@@ -388,7 +388,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4484,
+   "t_click": 4456,
    "box": [
     20,
     532,
@@ -409,7 +409,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 5394,
+   "t_click": 5363,
    "box": [
     20,
     412,
@@ -430,7 +430,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 6306,
+   "t_click": 6269,
    "box": [
     20,
     270,
@@ -451,7 +451,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6861,
+   "t_click": 6821,
    "box": [
     20,
     532,
@@ -472,7 +472,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 7773,
+   "t_click": 7727,
    "box": [
     20,
     412,
@@ -677,7 +677,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1462.5,
+  "first_gesture_ms": 1465.5,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,
