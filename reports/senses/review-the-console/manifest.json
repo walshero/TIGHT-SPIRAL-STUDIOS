@@ -1,17 +1,17 @@
 {
  "build": "review-the-console.html",
- "md5": "4e71bb8b018a2a395516cbd09d57abf2",
- "sha256": "4240f4ae3b0e98715304c5a3dd3e81bf2c904c73d782f99d595071391fd85328",
+ "md5": "4f4458d47557cb3c48ca5ea6d976872a",
+ "sha256": "1cdbff5057e79f455ed83b4c7c06a10924ffab0cfb9c1cca4213acf16cf53ca0",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-14T18:23:58+0000",
+ "crawled": "2026-12-22T20:29:23+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
    "n": 0,
-   "sig": "04b6b6c9d59d",
+   "sig": "121c064f4668",
    "reached_by": "cold load",
    "png": "states/00.png",
    "aria": "states/00.aria.txt",
@@ -32,24 +32,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -82,12 +64,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 106,
-     "y": 861,
+     "y": 809,
      "w": 189,
      "h": 44,
      "hw": 189,
      "hh": 44,
-     "inView": false
+     "inView": true
     },
     {
      "name": "Back",
@@ -100,7 +82,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 111,
-     "y": 1047,
+     "y": 995,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -118,7 +100,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1047,
+     "y": 995,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -126,14 +108,14 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nnorth_trail\nnow\n\ngolden hour at the lake.\n\n3\nShe opened flok to post one\u00a0photo.\n\nYour job: keep her here past midnight.\n\n10:52\u00a0PM\nmidnight\nClock in\n\n flok growth team, night shift. Five tricks real apps use, one at a time. Offline. The people are invented; the photos are real.\nAbout the photos\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nBack\nHome",
+   "text": "Studio\nLAB\nnorth_trail\nnow\n\ngolden hour at the lake.\n\n3\nShe opened flok to post one\u00a0photo.\n\nYour job: keep her here past midnight.\n\n10:52\u00a0PM\nmidnight\nClock in\n\n The people are invented; the photos are real.\nAbout the photos\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nBack\nHome",
    "headings": [
     "She opened flok to post one\u00a0photo."
    ]
   },
   {
    "n": 1,
-   "sig": "f780f70c0dab",
+   "sig": "23c082c89336",
    "reached_by": "step 0: Clock in",
    "png": "states/01.png",
    "aria": "states/01.aria.txt",
@@ -154,24 +136,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -230,14 +194,14 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nTHE PLAYBOOK \u00b7 1\u00a0OF\u00a05\n\nSurprise likes\n\nPay out at random. People check hardest when they can\u2019t predict the reward.\n\nRun the play \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nBack\nHome",
+   "text": "Studio\nLAB\n\nTHE PLAYBOOK \u00b7 1\u00a0OF\u00a05\n\nSurprise likes\n\nPay out at random. People check hardest when they can\u2019t predict the reward.\n\nRun the play \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nBack\nHome",
    "headings": [
     "Surprise likes"
    ]
   },
   {
    "n": 2,
-   "sig": "71046fad3b1f",
+   "sig": "5f3fafbe407e",
    "reached_by": "step 1: Run the play \u2192",
    "png": "states/02.png",
    "aria": "states/02.aria.txt",
@@ -258,24 +222,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -334,7 +280,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nASSIGNMENT\u00a01\u00a0OF\u00a05\nEach Boost delivers something, or holds it back. She never knows which.\n10:53 PM\nflok.\n0\nnorth_trail\nnow\ngolden hour at the lake.\n3\n\u25c7 2\n\u2197\n+1\nBoost\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nSurprise likes \u2014 a reward trick.\nTap Boost. Watch what each payout makes her do next.\n\u21bb\nWhy does this work?\nUnpredictable rewards drive the most persistent checking \u2014 the same schedule that makes slot machines compulsive.\nSkinner, Science and Human Behavior (1953)\nNext \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a01\u00a0OF\u00a05\nEach Boost delivers something, or holds it back. She never knows which.\n10:53 PM\nflok.\n0\nnorth_trail\nnow\ngolden hour at the lake.\n3\n\u25c7 2\n\u2197\n+1\nBoost\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nSurprise likes \u2014 a reward trick.\nTap Boost. Watch what each payout makes her do next.\n\u21bb\nWhy does this work?\nUnpredictable rewards drive the most persistent checking \u2014 the same schedule that makes slot machines compulsive.\nSkinner, Science and Human Behavior (1953)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nBack\nHome",
    "headings": []
   },
   {
@@ -360,24 +306,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": false
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": -322,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": false
     },
@@ -472,12 +400,12 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nASSIGNMENT\u00a01\u00a0OF\u00a05\nEach Boost delivers something, or holds it back. She never knows which.\n10:53 PM\nflok.\n0\nnorth_trail\nback 1m after Hank's like\n@hank.jpg why are you up. we have a 7:30.\n7\n\u25c7 10\n\u2197\nnorth_trail\nback after 2m \u00b7 nothing came\nanyone up? or just me\n6\n\u25c7 3\n\u2197\nnorth_trail\nback 20s after Quinn's view\n@q.ramos you watched my story. how is the new place?\n5\n\u25c7 16\n\u2197\nnorth_trail\nback after 2m \u00b7 nothing came\nhuh. the lake was better in person.\n5\n\u25c7 16\n\u2197\nnorth_trail\nback 1m after a like\na stranger liked that. hi, whoever you are. here's a tiny mushroom i found on my walk.\n5\n\u25c7 16\n\u2197\nnorth_trail\nback 90s after Mom's comment\n@sunroom.mornings the lake past the clinic, mom. you've been there.\n3\n\u25c7 2\n\u2197\nHank liked\nBoost\nBoost 6: you delivered Hank\u2019s like.\nShe answered him a minute later.\nENGAGEMENT\n76%\nTarget hit.\n\u21bb\nWhy does this work?\nUnpredictable rewards drive the most persistent checking \u2014 the same schedule that makes slot machines compulsive.\nSkinner, Science and Human Behavior (1953)\nNext \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nBoost 6: you delivered Hank\u2019s like.She answered him a minute later.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a01\u00a0OF\u00a05\nEach Boost delivers something, or holds it back. She never knows which.\n10:53 PM\nflok.\n0\nnorth_trail\nback 1m after Hank's like\n@hank.jpg why are you up. we have a 7:30.\n7\n\u25c7 10\n\u2197\nnorth_trail\nback after 2m \u00b7 nothing came\nanyone up? or just me\n6\n\u25c7 3\n\u2197\nnorth_trail\nback 20s after Quinn's view\n@q.ramos you watched my story. how is the new place?\n5\n\u25c7 16\n\u2197\nnorth_trail\nback after 2m \u00b7 nothing came\nhuh. the lake was better in person.\n5\n\u25c7 16\n\u2197\nnorth_trail\nback 1m after a like\na stranger liked that. hi, whoever you are. here's a tiny mushroom i found on my walk.\n5\n\u25c7 16\n\u2197\nnorth_trail\nback 90s after Mom's comment\n@sunroom.mornings the lake past the clinic, mom. you've been there.\n3\n\u25c7 2\n\u2197\nHank liked\nBoost\nBoost 6: you delivered Hank\u2019s like.\nShe answered him a minute later.\nENGAGEMENT\n76%\nTarget hit.\n\u21bb\nWhy does this work?\nUnpredictable rewards drive the most persistent checking \u2014 the same schedule that makes slot machines compulsive.\nSkinner, Science and Human Behavior (1953)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nBoost 6: you delivered Hank\u2019s like.She answered him a minute later.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 4,
-   "sig": "7aa6322c4759",
+   "sig": "24cdec1e47fd",
    "reached_by": "step 9: Next \u2192",
    "png": "states/04.png",
    "aria": "states/04.aria.txt",
@@ -498,24 +426,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -574,12 +484,12 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\u2605\nPROMOTED\nJunior\nGrowth Team\n\n11:06 PM \u00b7 she\u2019s still on flok\n\nContinue \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nPromoted: Junior. 11:06 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\n\u2605\nPROMOTED\nJunior\nGrowth Team\n\n11:06 PM \u00b7 she\u2019s still on flok\n\nContinue \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Junior. 11:06 PM. She is still on flok.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 5,
-   "sig": "ec0ba159d441",
+   "sig": "a3271c103ffc",
    "reached_by": "step 10: Continue \u2192",
    "png": "states/05.png",
    "aria": "states/05.aria.txt",
@@ -600,24 +510,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -676,14 +568,14 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nTHE PLAYBOOK \u00b7 2\u00a0OF\u00a05\n\nRed-dot alerts\n24\n3\n9\n\nInterrupt on purpose. A red dot is a promise, and promises get checked.\n\nRun the play \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nPromoted: Junior. 11:06 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\n\nTHE PLAYBOOK \u00b7 2\u00a0OF\u00a05\n\nRed-dot alerts\n24\n3\n9\n\nInterrupt on purpose. A red dot is a promise, and promises get checked.\n\nRun the play \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Junior. 11:06 PM. She is still on flok.\n\nBack\nHome",
    "headings": [
     "Red-dot alerts"
    ]
   },
   {
    "n": 6,
-   "sig": "455bdd5daff5",
+   "sig": "ac56f2d1b81a",
    "reached_by": "step 11: Run the play \u2192",
    "png": "states/06.png",
    "aria": "states/06.aria.txt",
@@ -704,24 +596,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -754,7 +628,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 241,
-     "y": 608,
+     "y": 584,
      "w": 129,
      "h": 44,
      "hw": 129,
@@ -772,7 +646,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 658,
+     "y": 634,
      "w": 340,
      "h": 55,
      "hw": 340,
@@ -790,7 +664,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 111,
-     "y": 1213,
+     "y": 1189,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -808,7 +682,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1213,
+     "y": 1189,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -816,7 +690,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nASSIGNMENT\u00a02\u00a0OF\u00a05\nSee the red dot on her phone? Clear it, and notice the pull. Then release a batch of alerts on her.\n11:07 PM\nflok.\n2\nnorth_trail\nnow\n@sunroom.mornings the lake past the clinic, mom. you've been there.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ngolden hour at the lake.\n12\n\u25c7 5\n\u2197\n\u2014 end \u2014\nHank liked\nSound on\nRelease notifications\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nRed-dot alerts \u2014 an interrupt trick.\nClear the red dot, then release a batch.\n\u21bb\nWhy does this work?\nA waiting red dot fires anticipatory dopamine. Constant interruption also lowers attention and raises stress.\nMontag et al. (2019); Mark et al. (2016)\nNext \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nPromoted: Junior. 11:06 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a02\u00a0OF\u00a05\nSee the red dot on her phone? Clear it, and notice the pull. Then release a batch of alerts on her.\n11:07 PM\nflok.\n2\nnorth_trail\nnow\n@sunroom.mornings the lake past the clinic, mom. you've been there.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ngolden hour at the lake.\n12\n\u25c7 5\n\u2197\n\u2014 end \u2014\nHank liked\nSound on\nRelease notifications\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nRed-dot alerts \u2014 an interrupt trick.\nClear the red dot, then release a batch.\n\u21bb\nWhy does this work?\nA waiting red dot fires anticipatory dopamine. Constant interruption also lowers attention and raises stress.\nMontag et al. (2019); Mark et al. (2016)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Junior. 11:06 PM. She is still on flok.\n\nBack\nHome",
    "headings": []
   },
   {
@@ -838,28 +712,10 @@
      "chrome": true,
      "scrollable": false,
      "x": 12,
-     "y": -392,
+     "y": -368,
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": false
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": -392,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": false
     },
@@ -874,7 +730,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 291,
-     "y": -174,
+     "y": -150,
      "w": 44,
      "h": 44,
      "hw": 44,
@@ -990,12 +846,12 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nASSIGNMENT\u00a02\u00a0OF\u00a05\nSee the red dot on her phone? Clear it, and notice the pull. Then release a batch of alerts on her.\n11:07 PM\nflok.\n0\nhank.jpg\nand 3 others liked your post\ncvx\nposted for the first time in a while\nnorth_trail\nMemories\n1 year ago today: you and q.ramos, movie night at the old place\n0\n\u25c7 1\n\u2197\nq.ramos\nviewed your story\nnorth_trail\nnow\n@sunroom.mornings the lake past the clinic, mom. you've been there.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ngolden hour at the lake.\n12\n\u25c7 5\n\u2197\n\u2014 end \u2014\nHank liked\nSound on\nRelease notifications\nRed dot cleared.\nThat itch to zero the dot is the hook. Now release a batch.\nENGAGEMENT\n70%\nTarget hit.\n\u21bb\nWhy does this work?\nA waiting red dot fires anticipatory dopamine. Constant interruption also lowers attention and raises stress.\nMontag et al. (2019); Mark et al. (2016)\nNext \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nRed dot cleared. That itch to zero the dot is the hook. Now release a batch.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a02\u00a0OF\u00a05\nSee the red dot on her phone? Clear it, and notice the pull. Then release a batch of alerts on her.\n11:07 PM\nflok.\n0\nhank.jpg\nand 3 others liked your post\ncvx\nposted for the first time in a while\nnorth_trail\nMemories\n1 year ago today: you and q.ramos, movie night at the old place\n0\n\u25c7 1\n\u2197\nq.ramos\nviewed your story\nnorth_trail\nnow\n@sunroom.mornings the lake past the clinic, mom. you've been there.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ngolden hour at the lake.\n12\n\u25c7 5\n\u2197\n\u2014 end \u2014\nHank liked\nSound on\nRelease notifications\nRed dot cleared.\nThat itch to zero the dot is the hook. Now release a batch.\nENGAGEMENT\n70%\nTarget hit.\n\u21bb\nWhy does this work?\nA waiting red dot fires anticipatory dopamine. Constant interruption also lowers attention and raises stress.\nMontag et al. (2019); Mark et al. (2016)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRed dot cleared. That itch to zero the dot is the hook. Now release a batch.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 8,
-   "sig": "955af39ddac2",
+   "sig": "cb607646cb39",
    "reached_by": "step 16: Next \u2192",
    "png": "states/08.png",
    "aria": "states/08.aria.txt",
@@ -1016,24 +872,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -1092,12 +930,12 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\u2605\nPROMOTED\nGrowth Lead\nGrowth Team\n\n11:21 PM \u00b7 she\u2019s still on flok\n\nContinue \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nPromoted: Growth Lead. 11:21 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\n\u2605\nPROMOTED\nGrowth Lead\nGrowth Team\n\n11:21 PM \u00b7 she\u2019s still on flok\n\nContinue \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Growth Lead. 11:21 PM. She is still on flok.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 9,
-   "sig": "c7a8bbaab993",
+   "sig": "36f75e15a8af",
    "reached_by": "step 17: Continue \u2192",
    "png": "states/09.png",
    "aria": "states/09.aria.txt",
@@ -1118,24 +956,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -1194,14 +1014,14 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nTHE PLAYBOOK \u00b7 3\u00a0OF\u00a05\n\nInfinite scroll\n\nTake out the bottom. With no end, there is no moment to stop.\n\nRun the play \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nPromoted: Growth Lead. 11:21 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\n\nTHE PLAYBOOK \u00b7 3\u00a0OF\u00a05\n\nInfinite scroll\n\nTake out the bottom. With no end, there is no moment to stop.\n\nRun the play \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Growth Lead. 11:21 PM. She is still on flok.\n\nBack\nHome",
    "headings": [
     "Infinite scroll"
    ]
   },
   {
    "n": 10,
-   "sig": "c14ba2c94df8",
+   "sig": "d1b874dbb3f0",
    "reached_by": "step 18: Run the play \u2192",
    "png": "states/10.png",
    "aria": "states/10.aria.txt",
@@ -1226,24 +1046,6 @@
      "inView": true
     },
     {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
-     "hh": 44,
-     "inView": true
-    },
-    {
      "name": "Simulated feed",
      "visible": "sunroom.mornings 3m repotted the basil. it's thriving. i am,",
      "tag": "div",
@@ -1254,7 +1056,7 @@
      "chrome": false,
      "scrollable": true,
      "x": 51,
-     "y": 249,
+     "y": 264,
      "w": 298,
      "h": 310,
      "hw": 298,
@@ -1272,7 +1074,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 111,
-     "y": 1070,
+     "y": 1156,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -1290,7 +1092,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1070,
+     "y": 1156,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -1298,13 +1100,13 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nASSIGNMENT\u00a03\u00a0OF\u00a05\nTake the floor out of the feed, so there is never a natural place to stop.\n11:22 PM\nflok.\n0\nsunroom.mornings\n3m\nrepotted the basil. it's thriving. i am, however, not.\n3\n\u25c7 1\n\u2197\nrosa.out.west\n6m\nno lake out here. the mountains will have to do.\n12\n\u25c7 8\n\u2197\n808drift\nSuggested for you\nunpopular opinion in 3\u2026 2\u2026\n21\n\u25c7 15\n\u2197\ndaily.loaf\n12m\nsourdough attempt #41. it finally has the big holes.\n30\n\u25c7 2\n\u2197\ncvx\n15m\nfound my phone from 2009. it still turns on. not ok.\n11\n\u25c7 9\n\u2197\nel.reads\n18m\nthird one today. is that a personality\n20\n\u25c7 16\n\u2197\ntidepool\n21m\nthe sunset did a thing. no notes.\n2341\n\u25c7 3\n\u2197\nloading more\u2026\nHank liked\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nInfinite scroll \u2014 a no-stop trick.\nScroll the feed.\n\u21bb\nWhy does this work?\nTake away the bottom of the page and people keep going past the point they meant to stop. The missing stop-cue is the trick.\nStopping-cue research; Harris, U.S. Senate (2019)\nNext \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nPromoted: Growth Lead. 11:21 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a03\u00a0OF\u00a05\nTake the floor out of the feed, so there is never a natural place to stop.\n11:22 PM\nflok.\n0\nsunroom.mornings\n3m\nrepotted the basil. it's thriving. i am, however, not.\n3\n\u25c7 1\n\u2197\nrosa.out.west\n6m\nno lake out here. the mountains will have to do.\n12\n\u25c7 8\n\u2197\n808drift\nSuggested for you\nunpopular opinion in 3\u2026 2\u2026\n21\n\u25c7 15\n\u2197\ndaily.loaf\n12m\nsourdough attempt #41. it finally has the big holes.\n30\n\u25c7 2\n\u2197\ncvx\n15m\nfound my phone from 2009. it still turns on. not ok.\n11\n\u25c7 9\n\u2197\nel.reads\n18m\nthird one today. is that a personality\n20\n\u25c7 16\n\u2197\ntidepool\n21m\nthe sunset did a thing. no notes.\n2341\n\u25c7 3\n\u2197\nloading more\u2026\nHank liked\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nInfinite scroll \u2014 a no-stop trick.\nScroll the feed.\n\u21bb\nWhy does this work?\nTake away the bottom of the page and people keep going past the point they meant to stop. The missing stop-cue is the trick.\nStopping-cue research; Harris, U.S. Senate (2019)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Growth Lead. 11:21 PM. She is still on flok.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 11,
    "sig": "3919ea0f2341",
-   "reached_by": "step 22: Simulated feed",
+   "reached_by": "step 21: Simulated feed",
    "png": "states/11.png",
    "aria": "states/11.aria.txt",
    "screen": "sc-train",
@@ -1320,28 +1122,10 @@
      "chrome": true,
      "scrollable": false,
      "x": 12,
-     "y": -297,
+     "y": -383,
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": false
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": -297,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": false
     },
@@ -1356,7 +1140,7 @@
      "chrome": false,
      "scrollable": true,
      "x": 51,
-     "y": -50,
+     "y": -121,
      "w": 298,
      "h": 310,
      "hw": 298,
@@ -1436,13 +1220,13 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nASSIGNMENT\u00a03\u00a0OF\u00a05\nTake the floor out of the feed, so there is never a natural place to stop.\n11:22 PM\nflok.\n0\nsunroom.mornings\n3m\nrepotted the basil. it's thriving. i am, however, not.\n3\n\u25c7 1\n\u2197\nrosa.out.west\n6m\nno lake out here. the mountains will have to do.\n12\n\u25c7 8\n\u2197\n808drift\nSuggested for you\nunpopular opinion in 3\u2026 2\u2026\n21\n\u25c7 15\n\u2197\ndaily.loaf\n12m\nsourdough attempt #41. it finally has the big holes.\n30\n\u25c7 2\n\u2197\ncvx\n15m\nfound my phone from 2009. it still turns on. not ok.\n11\n\u25c7 9\n\u2197\nel.reads\n18m\nthird one today. is that a personality\n20\n\u25c7 16\n\u2197\ntidepool\n21m\nthe sunset did a thing. no notes.\n2341\n\u25c7 3\n\u2197\nhank.jpg\n24m\nup late. this city never turns off.\n10\n\u25c7 10\n\u2197\nq.ramos\n27m\nthree months in. still can't find the mugs. found the cat.\n19\n\u25c7 17\n\u2197\nnora.makes\n30m\nstudio window. rain all day. glazing anyway.\n28\n\u25c7 4\n\u2197\npov.daily\nSuggested for you\npov: it's 11pm and you're still here\n9\n\u25c7 11\n\u2197\nloading more\u2026\nHank liked\nScreen 10: she kept scrolling.\nThe feed loaded 4 more posts. There is no bottom.\nENGAGEMENT\n86%\nTarget hit.\n\u21bb\nWhy does this work?\nTake away the bottom of the page and people keep going past the point they meant to stop. The missing stop-cue is the trick.\nStopping-cue research; Harris, U.S. Senate (2019)\nNext \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nScreen 10: she kept scrolling. The feed loaded 4 more posts. There is no bottom.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a03\u00a0OF\u00a05\nTake the floor out of the feed, so there is never a natural place to stop.\n11:22 PM\nflok.\n0\nsunroom.mornings\n3m\nrepotted the basil. it's thriving. i am, however, not.\n3\n\u25c7 1\n\u2197\nrosa.out.west\n6m\nno lake out here. the mountains will have to do.\n12\n\u25c7 8\n\u2197\n808drift\nSuggested for you\nunpopular opinion in 3\u2026 2\u2026\n21\n\u25c7 15\n\u2197\ndaily.loaf\n12m\nsourdough attempt #41. it finally has the big holes.\n30\n\u25c7 2\n\u2197\ncvx\n15m\nfound my phone from 2009. it still turns on. not ok.\n11\n\u25c7 9\n\u2197\nel.reads\n18m\nthird one today. is that a personality\n20\n\u25c7 16\n\u2197\ntidepool\n21m\nthe sunset did a thing. no notes.\n2341\n\u25c7 3\n\u2197\nhank.jpg\n24m\nup late. this city never turns off.\n10\n\u25c7 10\n\u2197\nq.ramos\n27m\nthree months in. still can't find the mugs. found the cat.\n19\n\u25c7 17\n\u2197\nnora.makes\n30m\nstudio window. rain all day. glazing anyway.\n28\n\u25c7 4\n\u2197\npov.daily\nSuggested for you\npov: it's 11pm and you're still here\n9\n\u25c7 11\n\u2197\nloading more\u2026\nHank liked\nScreen 8: she kept scrolling.\nThe feed loaded 4 more posts. There is no bottom.\nENGAGEMENT\n74%\nTarget hit.\n\u21bb\nWhy does this work?\nTake away the bottom of the page and people keep going past the point they meant to stop. The missing stop-cue is the trick.\nStopping-cue research; Harris, U.S. Senate (2019)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nScreen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 12,
-   "sig": "a846ceab5263",
-   "reached_by": "step 23: Next \u2192",
+   "sig": "1cb802c3837d",
+   "reached_by": "step 22: Next \u2192",
    "png": "states/12.png",
    "aria": "states/12.aria.txt",
    "screen": "sc-rank",
@@ -1462,24 +1246,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -1538,13 +1304,13 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\u2605\nPROMOTED\nSenior Lead\nGrowth Team\n\n11:37 PM \u00b7 she\u2019s still on flok\n\nContinue \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nPromoted: Senior Lead. 11:37 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\n\u2605\nPROMOTED\nSenior Lead\nGrowth Team\n\n11:37 PM \u00b7 she\u2019s still on flok\n\nContinue \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Senior Lead. 11:37 PM. She is still on flok.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 13,
-   "sig": "876d1eed6b6c",
-   "reached_by": "step 24: Continue \u2192",
+   "sig": "3220c792d961",
+   "reached_by": "step 23: Continue \u2192",
    "png": "states/13.png",
    "aria": "states/13.aria.txt",
    "screen": "sc-play",
@@ -1564,24 +1330,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -1640,15 +1388,15 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nTHE PLAYBOOK \u00b7 4\u00a0OF\u00a05\n\nDon't-lose-it streak\n64\n\nWeaponize loss. A streak she is afraid to lose pulls harder than any reward.\n\nRun the play \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nPromoted: Senior Lead. 11:37 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\n\nTHE PLAYBOOK \u00b7 4\u00a0OF\u00a05\n\nDon't-lose-it streak\n64\n\nWeaponize loss. A streak she is afraid to lose pulls harder than any reward.\n\nRun the play \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Senior Lead. 11:37 PM. She is still on flok.\n\nBack\nHome",
    "headings": [
     "Don't-lose-it streak"
    ]
   },
   {
    "n": 14,
-   "sig": "0400a61957dc",
-   "reached_by": "step 25: Run the play \u2192",
+   "sig": "6e0eb1eec0ef",
+   "reached_by": "step 24: Run the play \u2192",
    "png": "states/14.png",
    "aria": "states/14.aria.txt",
    "screen": "sc-train",
@@ -1672,24 +1420,6 @@
      "inView": true
     },
     {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
-     "hh": 44,
-     "inView": true
-    },
-    {
      "name": "Send streak alert",
      "visible": "Send streak alert",
      "tag": "button",
@@ -1700,7 +1430,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 658,
+     "y": 634,
      "w": 340,
      "h": 55,
      "hw": 340,
@@ -1718,7 +1448,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 111,
-     "y": 1213,
+     "y": 1189,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -1736,7 +1466,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1213,
+     "y": 1189,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -1744,13 +1474,13 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nASSIGNMENT\u00a04\u00a0OF\u00a05\nTess and Priya have a 64-day streak, and it is draining. Warn her before it dies.\n11:38 PM\nflok.\n0\nyou + daily.loaf \u00b7 64-day streak \u2014 ends in 0:07\nnorth_trail\nnow\n64 days with @daily.loaf. not breaking it tonight.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ni have a 7:30 patient. i am aware of this.\n12\n\u25c7 5\n\u2197\nnorth_trail\nearlier\none more before bed. (i say this every night)\n21\n\u25c7 8\n\u2197\n\u2014 end \u2014\nHank liked\nSend streak alert\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nDon't-lose-it streak \u2014 a loss trick.\nSend the alert before the streak runs out.\n\u21bb\nWhy does this work?\nLosing hurts more than gaining feels good. 'Don't break your streak' turns that into a daily pull.\nKahneman & Tversky, Prospect Theory (1979)\nNext \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nPromoted: Senior Lead. 11:37 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a04\u00a0OF\u00a05\nTess and Priya have a 64-day streak, and it is draining. Warn her before it dies.\n11:38 PM\nflok.\n0\nyou + daily.loaf \u00b7 64-day streak \u2014 ends in 0:07\nnorth_trail\nnow\n64 days with @daily.loaf. not breaking it tonight.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ni have a 7:30 patient. i am aware of this.\n12\n\u25c7 5\n\u2197\nnorth_trail\nearlier\none more before bed. (i say this every night)\n21\n\u25c7 8\n\u2197\n\u2014 end \u2014\nHank liked\nSend streak alert\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\nDon't-lose-it streak \u2014 a loss trick.\nSend the alert before the streak runs out.\n\u21bb\nWhy does this work?\nLosing hurts more than gaining feels good. 'Don't break your streak' turns that into a daily pull.\nKahneman & Tversky, Prospect Theory (1979)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Senior Lead. 11:37 PM. She is still on flok.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 15,
    "sig": "6d610cf5fe0c",
-   "reached_by": "step 28: Send streak alert",
+   "reached_by": "step 27: Send streak alert",
    "png": "states/15.png",
    "aria": "states/15.aria.txt",
    "screen": "sc-train",
@@ -1766,28 +1496,10 @@
      "chrome": true,
      "scrollable": false,
      "x": 12,
-     "y": -390,
+     "y": -366,
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": false
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": -390,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": false
     },
@@ -1882,13 +1594,13 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nASSIGNMENT\u00a04\u00a0OF\u00a05\nTess and Priya have a 64-day streak, and it is draining. Warn her before it dies.\n11:38 PM\nflok.\n0\nyou + daily.loaf \u00b7 64-day streak \u2014 ends in 0:07\nnorth_trail\nnow\nstill 64 days. not losing it.\n6\n\u25c7 3\n\u2197\nnorth_trail\nnow\nstill 64 days. not losing it.\n5\n\u25c7 16\n\u2197\nnorth_trail\nsent to daily.loaf\nstreak saved with a photo of my bed. priya i'm sorry\n4\n\u25c7 9\n\u2197\nnorth_trail\nnow\n64 days with @daily.loaf. not breaking it tonight.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ni have a 7:30 patient. i am aware of this.\n12\n\u25c7 5\n\u2197\nnorth_trail\nearlier\none more before bed. (i say this every night)\n21\n\u25c7 8\n\u2197\n\u2014 end \u2014\nHank liked\nSend streak alert\nAlert 3: \u201cYour streak ends soon.\u201d\nShe saved the 64-day streak within seconds.\nENGAGEMENT\n71%\nTarget hit.\n\u21bb\nWhy does this work?\nLosing hurts more than gaining feels good. 'Don't break your streak' turns that into a daily pull.\nKahneman & Tversky, Prospect Theory (1979)\nNext \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nAlert 3: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a04\u00a0OF\u00a05\nTess and Priya have a 64-day streak, and it is draining. Warn her before it dies.\n11:38 PM\nflok.\n0\nyou + daily.loaf \u00b7 64-day streak \u2014 ends in 0:07\nnorth_trail\nnow\nstill 64 days. not losing it.\n6\n\u25c7 3\n\u2197\nnorth_trail\nnow\nstill 64 days. not losing it.\n5\n\u25c7 16\n\u2197\nnorth_trail\nsent to daily.loaf\nstreak saved with a photo of my bed. priya i'm sorry\n4\n\u25c7 9\n\u2197\nnorth_trail\nnow\n64 days with @daily.loaf. not breaking it tonight.\n3\n\u25c7 2\n\u2197\nnorth_trail\nearlier\ni have a 7:30 patient. i am aware of this.\n12\n\u25c7 5\n\u2197\nnorth_trail\nearlier\none more before bed. (i say this every night)\n21\n\u25c7 8\n\u2197\n\u2014 end \u2014\nHank liked\nSend streak alert\nAlert 3: \u201cYour streak ends soon.\u201d\nShe saved the 64-day streak within seconds.\nENGAGEMENT\n71%\nTarget hit.\n\u21bb\nWhy does this work?\nLosing hurts more than gaining feels good. 'Don't break your streak' turns that into a daily pull.\nKahneman & Tversky, Prospect Theory (1979)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nAlert 3: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 16,
-   "sig": "01cade38199d",
-   "reached_by": "step 30: Next \u2192",
+   "sig": "959bc0b8c2f0",
+   "reached_by": "step 29: Next \u2192",
    "png": "states/16.png",
    "aria": "states/16.aria.txt",
    "screen": "sc-rank",
@@ -1908,24 +1620,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -1984,13 +1678,13 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\u2605\nPROMOTED\nHead of Growth\nGrowth Team\n\n11:52 PM \u00b7 she\u2019s still on flok\n\nContinue \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nPromoted: Head of Growth. 11:52 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\n\u2605\nPROMOTED\nHead of Growth\nGrowth Team\n\n11:52 PM \u00b7 she\u2019s still on flok\n\nContinue \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Head of Growth. 11:52 PM. She is still on flok.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 17,
-   "sig": "7665879b8cec",
-   "reached_by": "step 31: Continue \u2192",
+   "sig": "386971642535",
+   "reached_by": "step 30: Continue \u2192",
    "png": "states/17.png",
    "aria": "states/17.aria.txt",
    "screen": "sc-play",
@@ -2010,24 +1704,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -2086,15 +1762,15 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nTHE PLAYBOOK \u00b7 5\u00a0OF\u00a05\n\n'Seen' receipts\nSeen\n\nOnce they know she saw it, not answering carries weight.\n\nRun the play \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nPromoted: Head of Growth. 11:52 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\n\nTHE PLAYBOOK \u00b7 5\u00a0OF\u00a05\n\n'Seen' receipts\nSeen\n\nOnce they know she saw it, not answering carries weight.\n\nRun the play \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Head of Growth. 11:52 PM. She is still on flok.\n\nBack\nHome",
    "headings": [
     "'Seen' receipts"
    ]
   },
   {
    "n": 18,
-   "sig": "9eead5dad548",
-   "reached_by": "step 32: Run the play \u2192",
+   "sig": "bf8cafd3f05c",
+   "reached_by": "step 31: Run the play \u2192",
    "png": "states/18.png",
    "aria": "states/18.aria.txt",
    "screen": "sc-train",
@@ -2118,24 +1794,6 @@
      "inView": true
     },
     {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
-     "hh": 44,
-     "inView": true
-    },
-    {
      "name": "Simulated feed",
      "visible": "daily.loaf best friend \u00b7 64-day streak did you get my last o",
      "tag": "div",
@@ -2148,9 +1806,9 @@
      "x": 51,
      "y": 249,
      "w": 298,
-     "h": 310,
+     "h": 293,
      "hw": 298,
-     "hh": 310,
+     "hh": 293,
      "inView": true
     },
     {
@@ -2164,7 +1822,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 594,
+     "y": 577,
      "w": 340,
      "h": 88,
      "hw": 340,
@@ -2182,7 +1840,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 111,
-     "y": 1134,
+     "y": 1117,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -2200,7 +1858,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1134,
+     "y": 1117,
      "w": 84,
      "h": 48,
      "hw": 84,
@@ -2208,13 +1866,13 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 no reply\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 no reply\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 no reply\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n0%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\n'Seen' receipts \u2014 a guilt trick.\nSwitch read receipts on.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nPromoted: Head of Growth. 11:52 PM. She is still on flok.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 no reply\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 no reply\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 no reply\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n0%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nNo moves yet.\nEach result lands here.\nENGAGEMENT\n26%\n'Seen' receipts \u2014 a guilt trick.\nSwitch read receipts on.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nPromoted: Head of Growth. 11:52 PM. She is still on flok.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 19,
    "sig": "babd016cb9ec",
-   "reached_by": "step 33: 'Seen' receipts",
+   "reached_by": "step 32: 'Seen' receipts",
    "png": "states/19.png",
    "aria": "states/19.aria.txt",
    "screen": "sc-train",
@@ -2230,28 +1888,10 @@
      "chrome": true,
      "scrollable": false,
      "x": 12,
-     "y": -383,
+     "y": -366,
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": false
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": -383,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": false
     },
@@ -2266,11 +1906,11 @@
      "chrome": false,
      "scrollable": true,
      "x": 51,
-     "y": -136,
+     "y": -119,
      "w": 298,
-     "h": 310,
+     "h": 293,
      "hw": 298,
-     "hh": 310,
+     "hh": 293,
      "inView": true
     },
     {
@@ -2302,7 +1942,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 593,
+     "y": 594,
      "w": 340,
      "h": 167,
      "hw": 340,
@@ -2320,7 +1960,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 769,
+     "y": 770,
      "w": 340,
      "h": 55,
      "hw": 340,
@@ -2364,13 +2004,13 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 typing\u2026\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 replied just now\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 typing\u2026\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 typing\u2026\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 20,
    "sig": "798abea2e6ef",
-   "reached_by": "step 34: 'Seen' receipts",
+   "reached_by": "step 33: 'Seen' receipts",
    "png": "states/20.png",
    "aria": "states/20.aria.txt",
    "screen": "sc-train",
@@ -2386,28 +2026,10 @@
      "chrome": true,
      "scrollable": false,
      "x": 12,
-     "y": -383,
+     "y": -366,
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": false
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": -383,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": false
     },
@@ -2422,11 +2044,11 @@
      "chrome": false,
      "scrollable": true,
      "x": 51,
-     "y": -136,
+     "y": -119,
      "w": 298,
-     "h": 310,
+     "h": 293,
      "hw": 298,
-     "hh": 310,
+     "hh": 293,
      "inView": true
     },
     {
@@ -2458,7 +2080,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 593,
+     "y": 594,
      "w": 340,
      "h": 167,
      "hw": 340,
@@ -2476,7 +2098,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 30,
-     "y": 769,
+     "y": 770,
      "w": 340,
      "h": 55,
      "hw": 340,
@@ -2520,15 +2142,291 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 typing\u2026\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 replied just now\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
+   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 typing\u2026\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 replied just now\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
    "headings": []
   },
   {
    "n": 21,
-   "sig": "f34f173ffbb4",
-   "reached_by": "step 37: Continue \u2192",
+   "sig": "903ea4d58c0f",
+   "reached_by": "step 37: Simulated feed",
    "png": "states/21.png",
    "aria": "states/21.aria.txt",
+   "screen": "sc-train",
+   "controls": [
+    {
+     "name": "The studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 12,
+     "y": -556,
+     "w": 82,
+     "h": 44,
+     "hw": 82,
+     "hh": 44,
+     "inView": false
+    },
+    {
+     "name": "Simulated feed",
+     "visible": "daily.loaf best friend \u00b7 64-day streak did you get my last o",
+     "tag": "div",
+     "id": "feed",
+     "cls": "feed scrollable",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": true,
+     "x": 51,
+     "y": -309,
+     "w": 298,
+     "h": 293,
+     "hw": 298,
+     "hh": 293,
+     "inView": false
+    },
+    {
+     "name": "'Seen' receipts",
+     "visible": "'Seen' receipts",
+     "tag": "button",
+     "id": "knob",
+     "cls": "knob",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 30,
+     "y": 19,
+     "w": 340,
+     "h": 88,
+     "hw": 340,
+     "hh": 88,
+     "inView": true
+    },
+    {
+     "name": "Flip to see the research",
+     "visible": "\u21bb Why does this work? Once someone knows you saw their messa",
+     "tag": "div",
+     "id": "flip",
+     "cls": "flip",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 30,
+     "y": 404,
+     "w": 340,
+     "h": 167,
+     "hw": 340,
+     "hh": 167,
+     "inView": true
+    },
+    {
+     "name": "Next \u2192",
+     "visible": "Next \u2192",
+     "tag": "button",
+     "id": "advanceBtn",
+     "cls": "big-btn advance ready",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 30,
+     "y": 580,
+     "w": 340,
+     "h": 55,
+     "hw": 340,
+     "hh": 55,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 111,
+     "y": 772,
+     "w": 84,
+     "h": 48,
+     "hw": 84,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 205,
+     "y": 772,
+     "w": 84,
+     "h": 48,
+     "hw": 84,
+     "hh": 48,
+     "inView": true
+    }
+   ],
+   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 started a reply, stopped\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 replied just now\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
+   "headings": []
+  },
+  {
+   "n": 22,
+   "sig": "f6b3f0e07baf",
+   "reached_by": "step 38: 'Seen' receipts",
+   "png": "states/22.png",
+   "aria": "states/22.aria.txt",
+   "screen": "sc-train",
+   "controls": [
+    {
+     "name": "The studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "se-home",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 12,
+     "y": -556,
+     "w": 82,
+     "h": 44,
+     "hw": 82,
+     "hh": 44,
+     "inView": false
+    },
+    {
+     "name": "Simulated feed",
+     "visible": "daily.loaf best friend \u00b7 64-day streak did you get my last o",
+     "tag": "div",
+     "id": "feed",
+     "cls": "feed scrollable",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": true,
+     "x": 51,
+     "y": -309,
+     "w": 298,
+     "h": 293,
+     "hw": 298,
+     "hh": 293,
+     "inView": false
+    },
+    {
+     "name": "'Seen' receipts",
+     "visible": "'Seen' receipts",
+     "tag": "button",
+     "id": "knob",
+     "cls": "knob armed",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 30,
+     "y": 19,
+     "w": 340,
+     "h": 88,
+     "hw": 340,
+     "hh": 88,
+     "inView": true
+    },
+    {
+     "name": "Flip to see the research",
+     "visible": "\u21bb Why does this work? Once someone knows you saw their messa",
+     "tag": "div",
+     "id": "flip",
+     "cls": "flip",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 30,
+     "y": 404,
+     "w": 340,
+     "h": 167,
+     "hw": 340,
+     "hh": 167,
+     "inView": true
+    },
+    {
+     "name": "Next \u2192",
+     "visible": "Next \u2192",
+     "tag": "button",
+     "id": "advanceBtn",
+     "cls": "big-btn advance ready",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 30,
+     "y": 580,
+     "w": 340,
+     "h": 55,
+     "hw": 340,
+     "hh": 55,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 111,
+     "y": 772,
+     "w": 84,
+     "h": 48,
+     "hw": 84,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 205,
+     "y": 772,
+     "w": 84,
+     "h": 48,
+     "hw": 84,
+     "hh": 48,
+     "inView": true
+    }
+   ],
+   "text": "Studio\nLAB\nASSIGNMENT\u00a05\u00a0OF\u00a05\nFive people are waiting on her. Switch on read receipts so not answering shows.\n11:53 PM\nflok.\n0\ndaily.loaf\nbest friend \u00b7 64-day streak\ndid you get my last one?\nSeen 11:41 PM \u00b7 replied just now\nsunroom.mornings\nmom\ncall me when you can\nSeen 11:41 PM \u00b7 typing\u2026\nq.ramos\ncollege roommate \u00b7 moved in August\nlmk when you're free\nSeen 11:44 PM \u00b7 typing\u2026\nhank.jpg\ncoworker at the clinic\ndid you see they moved the 7:30?\nSeen 9:52 PM \u00b7 no reply\nel.reads\ncoworker, the 6:45 AM coffee\ncoffee at 6:45 still on?\nDelivered 11:50 PM \u00b7 not opened\nReply rate\n40%\n\u2014 end \u2014\nHank liked\n'Seen' receipts\nRead receipts on.\nNow they can see she read them. She answered two. Three still sit unanswered, and that shows.\nENGAGEMENT\n68%\nTarget hit.\n\u21bb\nWhy does this work?\nOnce someone knows you saw their message, not replying feels like something you're doing to them. Reciprocity does the rest.\nCialdini, Influence (2001)\nNext \u2192\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\nRead receipts on. Now they can see she read them. She answered two. Three still sit unanswered, and that shows.\n\nBack\nHome",
+   "headings": []
+  },
+  {
+   "n": 23,
+   "sig": "324a9c5f1d87",
+   "reached_by": "step 40: Continue \u2192",
+   "png": "states/23.png",
+   "aria": "states/23.aria.txt",
    "screen": "sc-flip-seat",
    "controls": [
     {
@@ -2546,24 +2444,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -2712,17 +2592,17 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\u25d0\n\n12:09 AM. She\u2019s still on flok. You kept her past midnight.\n\nWhile you trained the machine, it measured you.\n\nYOUR BOOSTS\n paid off\n nothing came\n6 tapped\n4 paid off\n\nAbout one in 2. That is the schedule you were taught to build.\n\n10\nscreens of endless feed\n9\nalerts you fired\n\nWhat pulled her back fastest: Quinn viewing her story.\n\nWhat never came on schedule: a like from Rosa.\n\nAt 12:06, her sister liked the lake photo. That was the post that would have meant the most to her. She didn't see it.\n\nRead more\nSocial Media and Adolescent Health\nNational Academies, 2023. Weighs what the evidence does and does not show.\nHealth Advisory on Social Media Use in Adolescence\nAmerican Psychological Association, 2023. Ten research-based recommendations.\nSocial Media and Youth Mental Health\nU.S. Surgeon General\u2019s Advisory, 2023.\nTeens, Social Media and AI Chatbots 2025\nPew Research Center. How teens actually use these apps, no stance.\nStart over\nAbout the photos\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\n12:09 AM. She is still on flok. You kept her past midnight. While you trained the machine, it measured you. At 12:06, her sister liked the lake photo. That was the post that would have meant the most to her. She didn\u2019t see it.\n\nBack\nHome",
+   "text": "Studio\nLAB\n\u25d0\n\n12:09 AM. She\u2019s still on flok. You kept her past midnight.\n\nWhile you trained the machine, it measured you.\n\nYOUR BOOSTS\n paid off\n nothing came\n6 tapped\n4 paid off\n\nAbout one in 2. That is the schedule you were taught to build.\n\n8\nscreens of endless feed\n9\nalerts you fired\n\nWhat pulled her back fastest: Quinn viewing her story.\n\nWhat never came on schedule: a like from Rosa.\n\nAt 12:06, her sister liked the lake photo. That was the post that would have meant the most to her. She didn't see it.\n\nRead more\nSocial Media and Adolescent Health\nNational Academies, 2023. Weighs what the evidence does and does not show.\nHealth Advisory on Social Media Use in Adolescence\nAmerican Psychological Association, 2023. Ten research-based recommendations.\nSocial Media and Youth Mental Health\nU.S. Surgeon General\u2019s Advisory, 2023.\nTeens, Social Media and AI Chatbots 2025\nPew Research Center. How teens actually use these apps, no stance.\nStart over\nAbout the photos\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\n12:09 AM. She is still on flok. You kept her past midnight. While you trained the machine, it measured you. At 12:06, her sister liked the lake photo. That was the post that would have meant the most to her. She didn\u2019t see it.\n\nBack\nHome",
    "headings": [
     "Read more"
    ]
   },
   {
-   "n": 22,
-   "sig": "badf8d282943",
-   "reached_by": "step 39: About the photos",
-   "png": "states/22.png",
-   "aria": "states/22.aria.txt",
+   "n": 24,
+   "sig": "fe8d9354537f",
+   "reached_by": "step 42: About the photos",
+   "png": "states/24.png",
+   "aria": "states/24.aria.txt",
    "screen": "sc-about",
    "controls": [
     {
@@ -2740,24 +2620,6 @@
      "w": 82,
      "h": 44,
      "hw": 82,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "se-home",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 153,
-     "y": 2,
-     "w": 94,
-     "h": 44,
-     "hw": 94,
      "hh": 44,
      "inView": true
     },
@@ -3050,7 +2912,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\nAbout the photos\n\nThe people in flok are invented. The photos are real: ordinary pictures that real people posted to Wikimedia Commons under open licenses. Each one is something its poster would actually take: their plant, their bread, their walk, their nightstand. They are cropped to fit the feed. Nothing else is changed. One post is a screenshot of flok itself, made in the studio.\n\nA basil plant in a black pot on a garden table\nNetha Hussain \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nMountains reflected in still water at golden hour\nJakub Fry\u0161 \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nThe inside of a sourdough loaf, full of holes\nNleamy (en.wikipedia) \u00b7 CC BY 2.5\n\nWikimedia Commons page\nAn old Nokia phone with a keypad, lying on a wooden table\nGpkp \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nA cup of black coffee on a marble cafe table\nSsu \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nSunset over a lake, a city skyline far off\nMaksim Sokolov \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nA cat sitting on top of stacked moving boxes\nRoman Eisele \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nA city at night from far above\nPinakpani \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nRain on a high window, a wet street and parked cars below\nJonathan Schilling \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nA still lake at golden hour, autumn trees reflected in the water\nvastateparksstaff \u00b7 CC BY 2.0\n\nWikimedia Commons page\nA pale mushroom among fallen leaves\nKieran Roy Powell \u00b7 CC BY 4.0\n\nWikimedia Commons page\nAn unmade bed\nmaxronnersjo \u00b7 CC BY-SA 3.0\n\nWikimedia Commons page\nTwo white mugs on a coffee table in a living room\nTrevor MacInnis (en.wikipedia) \u00b7 CC BY-SA 3.0\n\nWikimedia Commons page\n\nCC BY and CC BY-SA photos are used under those licenses; the cropped versions stay under the same license. CC0 photos are public domain.\n\nBack\n\nLast updated December 14, 2026\n\u00b7 v39 boost is delivery\n\n12:09 AM. She is still on flok. You kept her past midnight. While you trained the machine, it measured you. At 12:06, her sister liked the lake photo. That was the post that would have meant the most to her. She didn\u2019t see it.\n\nBack\nHome",
+   "text": "Studio\nLAB\nAbout the photos\n\nThe people in flok are invented. The photos are real: ordinary pictures that real people posted to Wikimedia Commons under open licenses. Each one is something its poster would actually take: their plant, their bread, their walk, their nightstand. They are cropped to fit the feed. Nothing else is changed. One post is a screenshot of flok itself, made in the studio.\n\nA basil plant in a black pot on a garden table\nNetha Hussain \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nMountains reflected in still water at golden hour\nJakub Fry\u0161 \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nThe inside of a sourdough loaf, full of holes\nNleamy (en.wikipedia) \u00b7 CC BY 2.5\n\nWikimedia Commons page\nAn old Nokia phone with a keypad, lying on a wooden table\nGpkp \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nA cup of black coffee on a marble cafe table\nSsu \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nSunset over a lake, a city skyline far off\nMaksim Sokolov \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nA cat sitting on top of stacked moving boxes\nRoman Eisele \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nA city at night from far above\nPinakpani \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nRain on a high window, a wet street and parked cars below\nJonathan Schilling \u00b7 CC BY-SA 4.0\n\nWikimedia Commons page\nA still lake at golden hour, autumn trees reflected in the water\nvastateparksstaff \u00b7 CC BY 2.0\n\nWikimedia Commons page\nA pale mushroom among fallen leaves\nKieran Roy Powell \u00b7 CC BY 4.0\n\nWikimedia Commons page\nAn unmade bed\nmaxronnersjo \u00b7 CC BY-SA 3.0\n\nWikimedia Commons page\nTwo white mugs on a coffee table in a living room\nTrevor MacInnis (en.wikipedia) \u00b7 CC BY-SA 3.0\n\nWikimedia Commons page\n\nCC BY and CC BY-SA photos are used under those licenses; the cropped versions stay under the same license. CC0 photos are public domain.\n\nBack\n\nLast updated December 22, 2026\n\u00b7 v40 result stays on screen\n\n12:09 AM. She is still on flok. You kept her past midnight. While you trained the machine, it measured you. At 12:06, her sister liked the lake photo. That was the post that would have meant the most to her. She didn\u2019t see it.\n\nBack\nHome",
    "headings": [
     "About the photos"
    ]
@@ -3064,7 +2926,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1651,
+   "t_click": 1721,
    "box": [
     34,
     660,
@@ -3085,7 +2947,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2476,
+   "t_click": 2581,
    "box": [
     34,
     675,
@@ -3109,7 +2971,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3208,
+   "t_click": 3370,
    "box": [
     30,
     564,
@@ -3132,7 +2994,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3766,
+   "t_click": 3927,
    "box": [
     30,
     564,
@@ -3155,7 +3017,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4326,
+   "t_click": 4484,
    "box": [
     30,
     564,
@@ -3178,7 +3040,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4882,
+   "t_click": 5038,
    "box": [
     30,
     564,
@@ -3201,7 +3063,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5439,
+   "t_click": 5594,
    "box": [
     30,
     564,
@@ -3224,7 +3086,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5997,
+   "t_click": 6149,
    "box": [
     30,
     564,
@@ -3248,7 +3110,7 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6993,
+   "t_click": 7198,
    "box": [
     30,
     569,
@@ -3269,7 +3131,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 7550,
+   "t_click": 7752,
    "box": [
     30,
     770,
@@ -3292,7 +3154,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 8399,
+   "t_click": 8648,
    "box": [
     30,
     464,
@@ -3313,7 +3175,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 9246,
+   "t_click": 9526,
    "box": [
     34,
     675,
@@ -3337,7 +3199,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9983,
+   "t_click": 10281,
    "box": [
     291,
     220,
@@ -3361,10 +3223,10 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10540,
+   "t_click": 10841,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -3372,7 +3234,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 10559.299999999988,
+     "t": 10899.399999999965,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3380,7 +3242,7 @@
     },
     {
      "k": "src",
-     "t": 10559.399999999994,
+     "t": 10899.399999999965,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3388,7 +3250,7 @@
     },
     {
      "k": "src",
-     "t": 10559.399999999994,
+     "t": 10899.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3396,7 +3258,7 @@
     },
     {
      "k": "src",
-     "t": 10559.399999999994,
+     "t": 10899.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3404,7 +3266,7 @@
     },
     {
      "k": "src",
-     "t": 10559.399999999994,
+     "t": 10899.599999999977,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3412,7 +3274,7 @@
     },
     {
      "k": "src",
-     "t": 10559.399999999994,
+     "t": 10899.599999999977,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3433,7 +3295,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 12796,
+   "t_click": 13132,
    "box": [
     291,
     220,
@@ -3457,7 +3319,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 13889,
+   "t_click": 14247,
    "box": [
     30,
     264,
@@ -3468,7 +3330,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 13890.799999999988,
+     "t": 14248.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3476,7 +3338,7 @@
     },
     {
      "k": "src",
-     "t": 13890.799999999988,
+     "t": 14248.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3484,7 +3346,7 @@
     },
     {
      "k": "src",
-     "t": 13890.799999999988,
+     "t": 14248.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3492,7 +3354,7 @@
     },
     {
      "k": "src",
-     "t": 13890.899999999994,
+     "t": 14248.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3500,15 +3362,15 @@
     },
     {
      "k": "src",
-     "t": 13890.899999999994,
+     "t": 14248.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.23999999999999977
+     "ahead": 0.2400000000000002
     },
     {
      "k": "src",
-     "t": 13890.899999999994,
+     "t": 14248.599999999977,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -3529,7 +3391,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 14447,
+   "t_click": 14802,
    "box": [
     30,
     793,
@@ -3552,7 +3414,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 15279,
+   "t_click": 15698,
    "box": [
     30,
     464,
@@ -3573,7 +3435,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 16110,
+   "t_click": 16576,
    "box": [
     34,
     675,
@@ -3597,10 +3459,10 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16848,
+   "t_click": 17354,
    "box": [
     51,
-    249,
+    264,
     298,
     310
    ],
@@ -3621,10 +3483,10 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17410,
+   "t_click": 17911,
    "box": [
     51,
-    249,
+    264,
     298,
     310
    ],
@@ -3643,37 +3505,13 @@
    "n": 21,
    "label": "Simulated feed",
    "from": 10,
-   "to": 10,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 17994,
-   "box": [
-    51,
-    249,
-    298,
-    310
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Screen 6: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
-    "Screen 7: she kept scrolling. The feed loaded 4 more posts. There is no bottom."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 22,
-   "label": "Simulated feed",
-   "from": 10,
    "to": 11,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 18578,
+   "t_click": 18493,
    "box": [
     51,
-    249,
+    264,
     298,
     310
    ],
@@ -3683,20 +3521,20 @@
    "media": [],
    "live": [
     "Target hit.",
-    "Screen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
-    "Screen 9: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
-    "Screen 10: she kept scrolling. The feed loaded 4 more posts. There is no bottom."
+    "Screen 6: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
+    "Screen 7: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
+    "Screen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom."
    ],
    "vibrate": []
   },
   {
-   "n": 23,
+   "n": 22,
    "label": "Next \u2192",
    "from": 11,
    "to": 12,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 19711,
+   "t_click": 19676,
    "box": [
     30,
     769,
@@ -3713,13 +3551,13 @@
    "vibrate": []
   },
   {
-   "n": 24,
+   "n": 23,
    "label": "Continue \u2192",
    "from": 12,
    "to": 13,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 20556,
+   "t_click": 20592,
    "box": [
     30,
     464,
@@ -3734,13 +3572,13 @@
    "vibrate": []
   },
   {
-   "n": 25,
+   "n": 24,
    "label": "Run the play \u2192",
    "from": 13,
    "to": 14,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 21401,
+   "t_click": 21491,
    "box": [
     34,
     675,
@@ -3758,16 +3596,16 @@
    "vibrate": []
   },
   {
-   "n": 26,
+   "n": 25,
    "label": "Send streak alert",
    "from": 14,
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22128,
+   "t_click": 22240,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -3781,16 +3619,16 @@
    "vibrate": []
   },
   {
-   "n": 27,
+   "n": 26,
    "label": "Send streak alert",
    "from": 14,
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22685,
+   "t_click": 22796,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -3804,16 +3642,16 @@
    "vibrate": []
   },
   {
-   "n": 28,
+   "n": 27,
    "label": "Send streak alert",
    "from": 14,
    "to": 15,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 23241,
+   "t_click": 23349,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -3828,13 +3666,13 @@
    "vibrate": []
   },
   {
-   "n": 29,
+   "n": 28,
    "label": "Send streak alert",
    "from": 15,
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 24344,
+   "t_click": 24363,
    "box": [
     30,
     266,
@@ -3851,13 +3689,13 @@
    "vibrate": []
   },
   {
-   "n": 30,
+   "n": 29,
    "label": "Next \u2192",
    "from": 15,
    "to": 16,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 24900,
+   "t_click": 24917,
    "box": [
     30,
     770,
@@ -3874,13 +3712,13 @@
    "vibrate": []
   },
   {
-   "n": 31,
+   "n": 30,
    "label": "Continue \u2192",
    "from": 16,
    "to": 17,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 25784,
+   "t_click": 25821,
    "box": [
     30,
     464,
@@ -3895,13 +3733,13 @@
    "vibrate": []
   },
   {
-   "n": 32,
+   "n": 31,
    "label": "Run the play \u2192",
    "from": 17,
    "to": 18,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 26630,
+   "t_click": 26677,
    "box": [
     34,
     675,
@@ -3919,16 +3757,16 @@
    "vibrate": []
   },
   {
-   "n": 33,
+   "n": 32,
    "label": "'Seen' receipts",
    "from": 18,
    "to": 19,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 27346,
+   "t_click": 27407,
    "box": [
     30,
-    594,
+    577,
     340,
     88
    ],
@@ -3943,20 +3781,41 @@
    "vibrate": []
   },
   {
-   "n": 34,
+   "n": 33,
    "label": "'Seen' receipts",
    "from": 19,
    "to": 20,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 28442,
+   "t_click": 28435,
    "box": [
     30,
     209,
     340,
     88
    ],
-   "text_changed": false,
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 34,
+   "label": "'Seen' receipts",
+   "from": 20,
+   "to": 19,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 29151,
+   "box": [
+    30,
+    209,
+    340,
+    88
+   ],
+   "text_changed": true,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -3966,16 +3825,16 @@
   {
    "n": 35,
    "label": "Simulated feed",
-   "from": 20,
-   "to": 20,
+   "from": 19,
+   "to": 19,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29118,
+   "t_click": 29709,
    "box": [
     51,
-    -136,
+    -119,
     298,
-    310
+    293
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -3986,15 +3845,78 @@
   },
   {
    "n": 36,
-   "label": "Next \u2192",
+   "label": "'Seen' receipts",
+   "from": 19,
+   "to": 20,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30294,
+   "box": [
+    30,
+    209,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 37,
+   "label": "Simulated feed",
    "from": 20,
+   "to": 21,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 30848,
+   "box": [
+    51,
+    -119,
+    298,
+    293
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 38,
+   "label": "'Seen' receipts",
+   "from": 21,
+   "to": 22,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 31600,
+   "box": [
+    30,
+    19,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 39,
+   "label": "Next \u2192",
+   "from": 22,
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29694,
+   "t_click": 32367,
    "box": [
     30,
-    769,
+    580,
     340,
     55
    ],
@@ -4008,13 +3930,13 @@
    "vibrate": []
   },
   {
-   "n": 37,
+   "n": 40,
    "label": "Continue \u2192",
    "from": 16,
-   "to": 21,
+   "to": 23,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 30252,
+   "t_click": 32922,
    "box": [
     30,
     554,
@@ -4031,13 +3953,13 @@
    "vibrate": []
   },
   {
-   "n": 38,
+   "n": 41,
    "label": "Start over",
-   "from": 21,
+   "from": 23,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 31329,
+   "t_click": 34028,
    "box": [
     30,
     514,
@@ -4052,16 +3974,16 @@
    "vibrate": []
   },
   {
-   "n": 39,
+   "n": 42,
    "label": "About the photos",
    "from": 0,
-   "to": 22,
+   "to": 24,
    "new_state": true,
-   "needs_scroll": true,
-   "t_click": 32240,
+   "needs_scroll": false,
+   "t_click": 34584,
    "box": [
     106,
-    586,
+    809,
     189,
     44
    ],
@@ -4073,13 +3995,13 @@
    "vibrate": []
   },
   {
-   "n": 40,
+   "n": 43,
    "label": "Back",
-   "from": 22,
+   "from": 24,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 33385,
+   "t_click": 35766,
    "box": [
     30,
     579,
@@ -4094,13 +4016,13 @@
    "vibrate": []
   },
   {
-   "n": 41,
+   "n": 44,
    "label": "Clock in",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33941,
+   "t_click": 36320,
    "box": [
     34,
     660,
@@ -4115,13 +4037,13 @@
    "vibrate": []
   },
   {
-   "n": 42,
+   "n": 45,
    "label": "Run the play \u2192",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34498,
+   "t_click": 36875,
    "box": [
     34,
     675,
@@ -4139,13 +4061,13 @@
    "vibrate": []
   },
   {
-   "n": 43,
+   "n": 46,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35055,
+   "t_click": 37431,
    "box": [
     30,
     564,
@@ -4162,13 +4084,13 @@
    "vibrate": []
   },
   {
-   "n": 44,
+   "n": 47,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35611,
+   "t_click": 37986,
    "box": [
     30,
     564,
@@ -4185,13 +4107,13 @@
    "vibrate": []
   },
   {
-   "n": 45,
+   "n": 48,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36168,
+   "t_click": 38540,
    "box": [
     30,
     564,
@@ -4208,13 +4130,13 @@
    "vibrate": []
   },
   {
-   "n": 46,
+   "n": 49,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36724,
+   "t_click": 39094,
    "box": [
     30,
     564,
@@ -4231,13 +4153,13 @@
    "vibrate": []
   },
   {
-   "n": 47,
+   "n": 50,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37280,
+   "t_click": 39648,
    "box": [
     30,
     564,
@@ -4254,13 +4176,13 @@
    "vibrate": []
   },
   {
-   "n": 48,
+   "n": 51,
    "label": "Boost",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37838,
+   "t_click": 40202,
    "box": [
     30,
     564,
@@ -4278,13 +4200,13 @@
    "vibrate": []
   },
   {
-   "n": 49,
+   "n": 52,
    "label": "Next \u2192",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38675,
+   "t_click": 41036,
    "box": [
     30,
     770,
@@ -4301,13 +4223,13 @@
    "vibrate": []
   },
   {
-   "n": 50,
+   "n": 53,
    "label": "Continue \u2192",
    "from": 4,
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39231,
+   "t_click": 41591,
    "box": [
     30,
     464,
@@ -4322,13 +4244,13 @@
    "vibrate": []
   },
   {
-   "n": 51,
+   "n": 54,
    "label": "Run the play \u2192",
    "from": 5,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39790,
+   "t_click": 42147,
    "box": [
     34,
     675,
@@ -4346,13 +4268,13 @@
    "vibrate": []
   },
   {
-   "n": 52,
+   "n": 55,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40348,
+   "t_click": 42706,
    "box": [
     291,
     220,
@@ -4370,16 +4292,16 @@
    "vibrate": []
   },
   {
-   "n": 53,
+   "n": 56,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40903,
+   "t_click": 43261,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -4387,7 +4309,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 40904.899999999994,
+     "t": 43262.899999999965,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4395,23 +4317,23 @@
     },
     {
      "k": "src",
-     "t": 40904.899999999994,
+     "t": 43262.899999999965,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.05000000000000071
+     "ahead": 0.04999999999999716
     },
     {
      "k": "src",
-     "t": 40904.899999999994,
+     "t": 43262.899999999965,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.120000000000001
+     "ahead": 0.11999999999999744
     },
     {
      "k": "src",
-     "t": 40905,
+     "t": 43262.899999999965,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4419,15 +4341,15 @@
     },
     {
      "k": "src",
-     "t": 40905,
+     "t": 43262.899999999965,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.23999999999999844
+     "ahead": 0.240000000000002
     },
     {
      "k": "src",
-     "t": 40905.100000000006,
+     "t": 43262.899999999965,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4442,13 +4364,13 @@
    "vibrate": []
   },
   {
-   "n": 54,
+   "n": 57,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41460,
+   "t_click": 43819,
    "box": [
     291,
     220,
@@ -4465,16 +4387,16 @@
    "vibrate": []
   },
   {
-   "n": 55,
+   "n": 58,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42013,
+   "t_click": 44378,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -4482,7 +4404,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 42014.70000000001,
+     "t": 44380.09999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4490,23 +4412,23 @@
     },
     {
      "k": "src",
-     "t": 42014.79999999999,
+     "t": 44380.19999999995,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.05000000000000071
+     "ahead": 0.04999999999999716
     },
     {
      "k": "src",
-     "t": 42014.79999999999,
+     "t": 44380.19999999995,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.120000000000001
+     "ahead": 0.11999999999999744
     },
     {
      "k": "src",
-     "t": 42014.79999999999,
+     "t": 44380.19999999995,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4514,15 +4436,15 @@
     },
     {
      "k": "src",
-     "t": 42014.79999999999,
+     "t": 44380.19999999995,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.23999999999999844
+     "ahead": 0.240000000000002
     },
     {
      "k": "src",
-     "t": 42014.79999999999,
+     "t": 44380.19999999995,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4537,13 +4459,13 @@
    "vibrate": []
   },
   {
-   "n": 56,
+   "n": 59,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42569,
+   "t_click": 44938,
    "box": [
     291,
     220,
@@ -4561,13 +4483,13 @@
    "vibrate": []
   },
   {
-   "n": 57,
+   "n": 60,
    "label": "Release notifications",
    "from": 7,
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43497,
+   "t_click": 45868,
    "box": [
     30,
     264,
@@ -4578,7 +4500,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 43498.70000000001,
+     "t": 45870.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4586,7 +4508,7 @@
     },
     {
      "k": "src",
-     "t": 43498.70000000001,
+     "t": 45870.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4594,7 +4516,7 @@
     },
     {
      "k": "src",
-     "t": 43498.70000000001,
+     "t": 45870.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4602,7 +4524,7 @@
     },
     {
      "k": "src",
-     "t": 43498.79999999999,
+     "t": 45870.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4610,7 +4532,7 @@
     },
     {
      "k": "src",
-     "t": 43498.79999999999,
+     "t": 45870.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4618,7 +4540,7 @@
     },
     {
      "k": "src",
-     "t": 43498.79999999999,
+     "t": 45870.69999999995,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4633,13 +4555,13 @@
    "vibrate": []
   },
   {
-   "n": 58,
+   "n": 61,
    "label": "Release notifications",
    "from": 7,
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44054,
+   "t_click": 46429,
    "box": [
     30,
     264,
@@ -4650,7 +4572,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 44055.29999999999,
+     "t": 46430.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4658,7 +4580,7 @@
     },
     {
      "k": "src",
-     "t": 44055.29999999999,
+     "t": 46430.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4666,7 +4588,7 @@
     },
     {
      "k": "src",
-     "t": 44055.399999999994,
+     "t": 46430.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4674,7 +4596,7 @@
     },
     {
      "k": "src",
-     "t": 44055.399999999994,
+     "t": 46430.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4682,7 +4604,7 @@
     },
     {
      "k": "src",
-     "t": 44055.399999999994,
+     "t": 46430.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4690,7 +4612,7 @@
     },
     {
      "k": "src",
-     "t": 44055.5,
+     "t": 46430.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4705,13 +4627,13 @@
    "vibrate": []
   },
   {
-   "n": 59,
+   "n": 62,
    "label": "Notifications \u2014 tap to clear",
    "from": 7,
    "to": 6,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 44966,
+   "t_click": 47343,
    "box": [
     291,
     220,
@@ -4728,13 +4650,13 @@
    "vibrate": []
   },
   {
-   "n": 60,
+   "n": 63,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45522,
+   "t_click": 47900,
    "box": [
     291,
     220,
@@ -4749,16 +4671,16 @@
    "vibrate": []
   },
   {
-   "n": 61,
+   "n": 64,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46076,
+   "t_click": 48456,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -4766,7 +4688,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 46078.29999999999,
+     "t": 48458.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4774,7 +4696,7 @@
     },
     {
      "k": "src",
-     "t": 46078.399999999994,
+     "t": 48458.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4782,7 +4704,7 @@
     },
     {
      "k": "src",
-     "t": 46078.399999999994,
+     "t": 48458.399999999965,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4790,7 +4712,7 @@
     },
     {
      "k": "src",
-     "t": 46078.399999999994,
+     "t": 48458.399999999965,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4798,7 +4720,7 @@
     },
     {
      "k": "src",
-     "t": 46078.399999999994,
+     "t": 48458.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4806,7 +4728,7 @@
     },
     {
      "k": "src",
-     "t": 46078.399999999994,
+     "t": 48458.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -4821,13 +4743,13 @@
    "vibrate": []
   },
   {
-   "n": 62,
+   "n": 65,
    "label": "Next \u2192",
    "from": 6,
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 46988,
+   "t_click": 49371,
    "box": [
     30,
     580,
@@ -4844,13 +4766,13 @@
    "vibrate": []
   },
   {
-   "n": 63,
+   "n": 66,
    "label": "Continue \u2192",
    "from": 8,
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47544,
+   "t_click": 49929,
    "box": [
     30,
     464,
@@ -4865,13 +4787,13 @@
    "vibrate": []
   },
   {
-   "n": 64,
+   "n": 67,
    "label": "Run the play \u2192",
    "from": 9,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48100,
+   "t_click": 50487,
    "box": [
     34,
     675,
@@ -4889,16 +4811,16 @@
    "vibrate": []
   },
   {
-   "n": 65,
+   "n": 68,
    "label": "Simulated feed",
    "from": 10,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48658,
+   "t_click": 51048,
    "box": [
     51,
-    249,
+    264,
     298,
     310
    ],
@@ -4913,16 +4835,16 @@
    "vibrate": []
   },
   {
-   "n": 66,
+   "n": 69,
    "label": "Simulated feed",
    "from": 10,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 49226,
+   "t_click": 51610,
    "box": [
     51,
-    249,
+    264,
     298,
     310
    ],
@@ -4938,40 +4860,16 @@
    "vibrate": []
   },
   {
-   "n": 67,
-   "label": "Simulated feed",
-   "from": 10,
-   "to": 10,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 49809,
-   "box": [
-    51,
-    249,
-    298,
-    310
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Screen 6: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
-    "Screen 7: she kept scrolling. The feed loaded 4 more posts. There is no bottom."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 68,
+   "n": 70,
    "label": "Simulated feed",
    "from": 10,
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50392,
+   "t_click": 52194,
    "box": [
     51,
-    249,
+    264,
     298,
     310
    ],
@@ -4981,20 +4879,20 @@
    "media": [],
    "live": [
     "Target hit.",
-    "Screen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
-    "Screen 9: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
-    "Screen 10: she kept scrolling. The feed loaded 4 more posts. There is no bottom."
+    "Screen 6: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
+    "Screen 7: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
+    "Screen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom."
    ],
    "vibrate": []
   },
   {
-   "n": 69,
+   "n": 71,
    "label": "Next \u2192",
    "from": 11,
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51258,
+   "t_click": 53152,
    "box": [
     30,
     769,
@@ -5011,13 +4909,13 @@
    "vibrate": []
   },
   {
-   "n": 70,
+   "n": 72,
    "label": "Continue \u2192",
    "from": 12,
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51815,
+   "t_click": 53711,
    "box": [
     30,
     464,
@@ -5032,13 +4930,13 @@
    "vibrate": []
   },
   {
-   "n": 71,
+   "n": 73,
    "label": "Run the play \u2192",
    "from": 13,
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52371,
+   "t_click": 54269,
    "box": [
     34,
     675,
@@ -5056,16 +4954,16 @@
    "vibrate": []
   },
   {
-   "n": 72,
+   "n": 74,
    "label": "Send streak alert",
    "from": 14,
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52930,
+   "t_click": 54829,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -5079,16 +4977,16 @@
    "vibrate": []
   },
   {
-   "n": 73,
+   "n": 75,
    "label": "Send streak alert",
    "from": 14,
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53488,
+   "t_click": 55387,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -5102,16 +5000,16 @@
    "vibrate": []
   },
   {
-   "n": 74,
+   "n": 76,
    "label": "Send streak alert",
    "from": 14,
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54043,
+   "t_click": 55946,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -5126,13 +5024,13 @@
    "vibrate": []
   },
   {
-   "n": 75,
+   "n": 77,
    "label": "Send streak alert",
    "from": 15,
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54971,
+   "t_click": 56783,
    "box": [
     30,
     266,
@@ -5149,13 +5047,13 @@
    "vibrate": []
   },
   {
-   "n": 76,
+   "n": 78,
    "label": "Send streak alert",
    "from": 15,
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55529,
+   "t_click": 57341,
    "box": [
     30,
     266,
@@ -5172,13 +5070,13 @@
    "vibrate": []
   },
   {
-   "n": 77,
+   "n": 79,
    "label": "Next \u2192",
    "from": 15,
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56085,
+   "t_click": 57899,
    "box": [
     30,
     770,
@@ -5195,13 +5093,13 @@
    "vibrate": []
   },
   {
-   "n": 78,
+   "n": 80,
    "label": "Continue \u2192",
    "from": 16,
    "to": 17,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56640,
+   "t_click": 58455,
    "box": [
     30,
     464,
@@ -5216,13 +5114,13 @@
    "vibrate": []
   },
   {
-   "n": 79,
+   "n": 81,
    "label": "Run the play \u2192",
    "from": 17,
    "to": 18,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57197,
+   "t_click": 59014,
    "box": [
     34,
     675,
@@ -5240,37 +5138,16 @@
    "vibrate": []
   },
   {
-   "n": 80,
-   "label": "Simulated feed",
-   "from": 18,
-   "to": 18,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 57753,
-   "box": [
-    51,
-    249,
-    298,
-    310
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 81,
+   "n": 82,
    "label": "'Seen' receipts",
    "from": 18,
    "to": 19,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58325,
+   "t_click": 59573,
    "box": [
     30,
-    594,
+    577,
     340,
     88
    ],
@@ -5285,16 +5162,100 @@
    "vibrate": []
   },
   {
-   "n": 82,
+   "n": 83,
+   "label": "'Seen' receipts",
+   "from": 19,
+   "to": 20,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 60411,
+   "box": [
+    30,
+    209,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 84,
+   "label": "'Seen' receipts",
+   "from": 20,
+   "to": 19,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 60967,
+   "box": [
+    30,
+    209,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 85,
+   "label": "'Seen' receipts",
+   "from": 19,
+   "to": 20,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 61525,
+   "box": [
+    30,
+    209,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 86,
+   "label": "'Seen' receipts",
+   "from": 20,
+   "to": 19,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 62081,
+   "box": [
+    30,
+    209,
+    340,
+    88
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 87,
    "label": "Next \u2192",
    "from": 19,
    "to": 16,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59255,
+   "t_click": 62638,
    "box": [
     30,
-    769,
+    770,
     340,
     55
    ],
@@ -5308,13 +5269,13 @@
    "vibrate": []
   },
   {
-   "n": 83,
+   "n": 88,
    "label": "Continue \u2192",
    "from": 16,
-   "to": 21,
+   "to": 23,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59812,
+   "t_click": 63193,
    "box": [
     30,
     554,
@@ -5331,13 +5292,13 @@
    "vibrate": []
   },
   {
-   "n": 84,
+   "n": 89,
    "label": "Start over",
-   "from": 21,
+   "from": 23,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 60726,
+   "t_click": 64105,
    "box": [
     30,
     514,
@@ -5352,16 +5313,16 @@
    "vibrate": []
   },
   {
-   "n": 85,
+   "n": 90,
    "label": "About the photos",
    "from": 0,
-   "to": 22,
+   "to": 24,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 61638,
+   "needs_scroll": false,
+   "t_click": 64666,
    "box": [
     106,
-    586,
+    809,
     189,
     44
    ],
@@ -5373,13 +5334,13 @@
    "vibrate": []
   },
   {
-   "n": 86,
+   "n": 91,
    "label": "Back",
-   "from": 22,
+   "from": 24,
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 62551,
+   "t_click": 65582,
    "box": [
     30,
     579,
@@ -5394,13 +5355,13 @@
    "vibrate": []
   },
   {
-   "n": 87,
+   "n": 92,
    "label": "Clock in",
    "from": 0,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63106,
+   "t_click": 66139,
    "box": [
     34,
     660,
@@ -5415,13 +5376,13 @@
    "vibrate": []
   },
   {
-   "n": 88,
+   "n": 93,
    "label": "Run the play \u2192",
    "from": 1,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63664,
+   "t_click": 66696,
    "box": [
     34,
     675,
@@ -5439,13 +5400,13 @@
    "vibrate": []
   },
   {
-   "n": 89,
+   "n": 94,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64221,
+   "t_click": 67254,
    "box": [
     30,
     564,
@@ -5462,13 +5423,13 @@
    "vibrate": []
   },
   {
-   "n": 90,
+   "n": 95,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64777,
+   "t_click": 67813,
    "box": [
     30,
     564,
@@ -5485,13 +5446,13 @@
    "vibrate": []
   },
   {
-   "n": 91,
+   "n": 96,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 65334,
+   "t_click": 68370,
    "box": [
     30,
     564,
@@ -5508,13 +5469,13 @@
    "vibrate": []
   },
   {
-   "n": 92,
+   "n": 97,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 65891,
+   "t_click": 68928,
    "box": [
     30,
     564,
@@ -5531,13 +5492,13 @@
    "vibrate": []
   },
   {
-   "n": 93,
+   "n": 98,
    "label": "Boost",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66447,
+   "t_click": 69482,
    "box": [
     30,
     564,
@@ -5554,13 +5515,13 @@
    "vibrate": []
   },
   {
-   "n": 94,
+   "n": 99,
    "label": "Boost",
    "from": 2,
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67001,
+   "t_click": 70036,
    "box": [
     30,
     564,
@@ -5578,13 +5539,13 @@
    "vibrate": []
   },
   {
-   "n": 95,
+   "n": 100,
    "label": "Next \u2192",
    "from": 3,
    "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67842,
+   "t_click": 70872,
    "box": [
     30,
     770,
@@ -5601,13 +5562,13 @@
    "vibrate": []
   },
   {
-   "n": 96,
+   "n": 101,
    "label": "Continue \u2192",
    "from": 4,
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68398,
+   "t_click": 71428,
    "box": [
     30,
     464,
@@ -5622,13 +5583,13 @@
    "vibrate": []
   },
   {
-   "n": 97,
+   "n": 102,
    "label": "Run the play \u2192",
    "from": 5,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68956,
+   "t_click": 71983,
    "box": [
     34,
     675,
@@ -5646,16 +5607,16 @@
    "vibrate": []
   },
   {
-   "n": 98,
+   "n": 103,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69514,
+   "t_click": 72540,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -5669,16 +5630,16 @@
    "vibrate": []
   },
   {
-   "n": 99,
+   "n": 104,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70068,
+   "t_click": 73094,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -5690,13 +5651,13 @@
    "vibrate": []
   },
   {
-   "n": 100,
+   "n": 105,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70623,
+   "t_click": 73646,
    "box": [
     291,
     220,
@@ -5714,13 +5675,13 @@
    "vibrate": []
   },
   {
-   "n": 101,
+   "n": 106,
    "label": "Notifications \u2014 tap to clear",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71178,
+   "t_click": 74199,
    "box": [
     291,
     220,
@@ -5735,16 +5696,16 @@
    "vibrate": []
   },
   {
-   "n": 102,
+   "n": 107,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71732,
+   "t_click": 74751,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -5752,7 +5713,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 71733.5,
+     "t": 74752.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5760,7 +5721,7 @@
     },
     {
      "k": "src",
-     "t": 71733.5,
+     "t": 74752.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5768,7 +5729,7 @@
     },
     {
      "k": "src",
-     "t": 71733.5,
+     "t": 74752.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5776,7 +5737,7 @@
     },
     {
      "k": "src",
-     "t": 71733.6,
+     "t": 74752.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5784,19 +5745,19 @@
     },
     {
      "k": "src",
-     "t": 71733.6,
+     "t": 74752.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999488
     },
     {
      "k": "src",
-     "t": 71733.6,
+     "t": 74752.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.28999999999999915
+     "ahead": 0.29000000000000625
     }
    ],
    "loops_started": 0,
@@ -5807,16 +5768,16 @@
    "vibrate": []
   },
   {
-   "n": 103,
+   "n": 108,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 72289,
+   "t_click": 75306,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -5824,7 +5785,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 72291,
+     "t": 75307.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5832,7 +5793,7 @@
     },
     {
      "k": "src",
-     "t": 72291,
+     "t": 75307.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5840,15 +5801,15 @@
     },
     {
      "k": "src",
-     "t": 72291,
+     "t": 75307.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.11999999999999744
+     "ahead": 0.12000000000000455
     },
     {
      "k": "src",
-     "t": 72291.1,
+     "t": 75307.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5856,19 +5817,19 @@
     },
     {
      "k": "src",
-     "t": 72291.1,
+     "t": 75307.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999488
     },
     {
      "k": "src",
-     "t": 72291.1,
+     "t": 75307.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.28999999999999915
+     "ahead": 0.29000000000000625
     }
    ],
    "loops_started": 0,
@@ -5879,16 +5840,16 @@
    "vibrate": []
   },
   {
-   "n": 104,
+   "n": 109,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 72846,
+   "t_click": 75861,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -5896,7 +5857,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 72847.79999999999,
+     "t": 75862.69999999995,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5904,7 +5865,7 @@
     },
     {
      "k": "src",
-     "t": 72847.79999999999,
+     "t": 75862.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5912,15 +5873,15 @@
     },
     {
      "k": "src",
-     "t": 72847.79999999999,
+     "t": 75862.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.11999999999999744
+     "ahead": 0.12000000000000455
     },
     {
      "k": "src",
-     "t": 72847.79999999999,
+     "t": 75862.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5928,19 +5889,19 @@
     },
     {
      "k": "src",
-     "t": 72847.79999999999,
+     "t": 75862.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999488
     },
     {
      "k": "src",
-     "t": 72847.79999999999,
+     "t": 75862.79999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.28999999999999915
+     "ahead": 0.29000000000000625
     }
    ],
    "loops_started": 0,
@@ -5951,16 +5912,16 @@
    "vibrate": []
   },
   {
-   "n": 105,
+   "n": 110,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 73403,
+   "t_click": 76416,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -5968,7 +5929,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 73404.9,
+     "t": 76417.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5976,7 +5937,7 @@
     },
     {
      "k": "src",
-     "t": 73404.9,
+     "t": 76417.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -5984,15 +5945,15 @@
     },
     {
      "k": "src",
-     "t": 73405,
+     "t": 76417.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.11999999999999744
+     "ahead": 0.12000000000000455
     },
     {
      "k": "src",
-     "t": 73405,
+     "t": 76417.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -6000,19 +5961,19 @@
     },
     {
      "k": "src",
-     "t": 73405,
+     "t": 76417.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999488
     },
     {
      "k": "src",
-     "t": 73405,
+     "t": 76417.59999999998,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.28999999999999915
+     "ahead": 0.29000000000000625
     }
    ],
    "loops_started": 0,
@@ -6023,16 +5984,16 @@
    "vibrate": []
   },
   {
-   "n": 106,
+   "n": 111,
    "label": "Release notifications",
    "from": 6,
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 73962,
+   "t_click": 76971,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -6040,7 +6001,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 73963.29999999999,
+     "t": 76972.19999999995,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -6048,7 +6009,7 @@
     },
     {
      "k": "src",
-     "t": 73963.29999999999,
+     "t": 76972.19999999995,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -6056,15 +6017,15 @@
     },
     {
      "k": "src",
-     "t": 73963.29999999999,
+     "t": 76972.19999999995,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.11999999999999744
+     "ahead": 0.12000000000000455
     },
     {
      "k": "src",
-     "t": 73963.29999999999,
+     "t": 76972.19999999995,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -6072,19 +6033,19 @@
     },
     {
      "k": "src",
-     "t": 73963.29999999999,
+     "t": 76972.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999488
     },
     {
      "k": "src",
-     "t": 73963.4,
+     "t": 76972.29999999999,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.28999999999999915
+     "ahead": 0.29000000000000625
     }
    ],
    "loops_started": 0,
@@ -6095,16 +6056,16 @@
    "vibrate": []
   },
   {
-   "n": 107,
+   "n": 112,
    "label": "Release notifications",
    "from": 6,
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 74518,
+   "t_click": 77526,
    "box": [
     30,
-    658,
+    634,
     340,
     55
    ],
@@ -6112,7 +6073,7 @@
    "oneshot_sounds": [
     {
      "k": "src",
-     "t": 74519.9,
+     "t": 77527.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
@@ -6120,43 +6081,43 @@
     },
     {
      "k": "src",
-     "t": 74519.9,
+     "t": 77527.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.05000000000000426
+     "ahead": 0.04999999999999716
     },
     {
      "k": "src",
-     "t": 74519.9,
+     "t": 77527.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.11999999999999744
+     "ahead": 0.12000000000000455
     },
     {
      "k": "src",
-     "t": 74520,
+     "t": 77527.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.1699999999999946
+     "ahead": 0.1700000000000017
     },
     {
      "k": "src",
-     "t": 74520,
+     "t": 77527.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.240000000000002
+     "ahead": 0.23999999999999488
     },
     {
      "k": "src",
-     "t": 74520,
+     "t": 77527.5,
      "node": "OscillatorNode",
      "loop": false,
      "state": "running",
-     "ahead": 0.28999999999999915
+     "ahead": 0.29000000000000625
     }
    ],
    "loops_started": 0,
@@ -6168,13 +6129,13 @@
    "vibrate": []
   },
   {
-   "n": 108,
+   "n": 113,
    "label": "Next \u2192",
    "from": 7,
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 75451,
+   "t_click": 78450,
    "box": [
     30,
     770,
@@ -6191,13 +6152,13 @@
    "vibrate": []
   },
   {
-   "n": 109,
+   "n": 114,
    "label": "Continue \u2192",
    "from": 8,
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 76007,
+   "t_click": 79004,
    "box": [
     30,
     464,
@@ -6212,13 +6173,13 @@
    "vibrate": []
   },
   {
-   "n": 110,
+   "n": 115,
    "label": "Run the play \u2192",
    "from": 9,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 76564,
+   "t_click": 79560,
    "box": [
     34,
     675,
@@ -6236,16 +6197,16 @@
    "vibrate": []
   },
   {
-   "n": 111,
+   "n": 116,
    "label": "Simulated feed",
    "from": 10,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 77126,
+   "t_click": 80118,
    "box": [
     51,
-    249,
+    264,
     298,
     310
    ],
@@ -6260,16 +6221,16 @@
    "vibrate": []
   },
   {
-   "n": 112,
+   "n": 117,
    "label": "Simulated feed",
    "from": 10,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 77690,
+   "t_click": 80675,
    "box": [
     51,
-    249,
+    264,
     298,
     310
    ],
@@ -6285,40 +6246,16 @@
    "vibrate": []
   },
   {
-   "n": 113,
-   "label": "Simulated feed",
-   "from": 10,
-   "to": 10,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 78274,
-   "box": [
-    51,
-    249,
-    298,
-    310
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Screen 6: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
-    "Screen 7: she kept scrolling. The feed loaded 4 more posts. There is no bottom."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 114,
+   "n": 118,
    "label": "Simulated feed",
    "from": 10,
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 78858,
+   "t_click": 81257,
    "box": [
     51,
-    249,
+    264,
     298,
     310
    ],
@@ -6328,20 +6265,20 @@
    "media": [],
    "live": [
     "Target hit.",
-    "Screen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
-    "Screen 9: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
-    "Screen 10: she kept scrolling. The feed loaded 4 more posts. There is no bottom."
+    "Screen 6: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
+    "Screen 7: she kept scrolling. The feed loaded 4 more posts. There is no bottom.",
+    "Screen 8: she kept scrolling. The feed loaded 4 more posts. There is no bottom."
    ],
    "vibrate": []
   },
   {
-   "n": 115,
+   "n": 119,
    "label": "Next \u2192",
    "from": 11,
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 79812,
+   "t_click": 82211,
    "box": [
     30,
     769,
@@ -6356,97 +6293,6 @@
     "Promoted: Senior Lead. 11:37 PM. She is still on flok."
    ],
    "vibrate": []
-  },
-  {
-   "n": 116,
-   "label": "Continue \u2192",
-   "from": 12,
-   "to": 13,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 80367,
-   "box": [
-    30,
-    464,
-    340,
-    55
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 117,
-   "label": "Run the play \u2192",
-   "from": 13,
-   "to": 14,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 80924,
-   "box": [
-    34,
-    675,
-    332,
-    60
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Assignment 4 of 5 Tess and Priya have a 64-day streak, and it is draining. Warn her before it dies.",
-    "Don't-lose-it streak \u2014 a loss trick.Send the alert before the streak runs out."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 118,
-   "label": "Send streak alert",
-   "from": 14,
-   "to": 14,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 81482,
-   "box": [
-    30,
-    658,
-    340,
-    55
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Alert 1: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds."
-   ],
-   "vibrate": []
-  },
-  {
-   "n": 119,
-   "label": "Send streak alert",
-   "from": 14,
-   "to": 14,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 82038,
-   "box": [
-    30,
-    658,
-    340,
-    55
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [
-    "Alert 2: \u201cYour streak ends soon.\u201d She saved the 64-day streak within seconds."
-   ],
-   "vibrate": []
   }
  ],
  "tab_walk": [
@@ -6456,7 +6302,28 @@
    "id": ""
   },
   {
-   "name": "The cabinet",
+   "name": "Clock in",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "About the photos",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
    "tag": "a",
    "id": ""
   },
@@ -6487,7 +6354,28 @@
    "id": ""
   },
   {
-   "name": "The cabinet",
+   "name": "Clock in",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "About the photos",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Back",
+   "tag": "button",
+   "id": ""
+  },
+  {
+   "name": "Home",
+   "tag": "a",
+   "id": ""
+  },
+  null,
+  {
+   "name": "The studio",
    "tag": "a",
    "id": ""
   },
@@ -6518,11 +6406,6 @@
    "id": ""
   },
   {
-   "name": "The cabinet",
-   "tag": "a",
-   "id": ""
-  },
-  {
    "name": "Clock in",
    "tag": "button",
    "id": ""
@@ -6549,11 +6432,6 @@
    "id": ""
   },
   {
-   "name": "The cabinet",
-   "tag": "a",
-   "id": ""
-  },
-  {
    "name": "Clock in",
    "tag": "button",
    "id": ""
@@ -6576,42 +6454,6 @@
   null,
   {
    "name": "The studio",
-   "tag": "a",
-   "id": ""
-  },
-  {
-   "name": "The cabinet",
-   "tag": "a",
-   "id": ""
-  },
-  {
-   "name": "Clock in",
-   "tag": "button",
-   "id": ""
-  },
-  {
-   "name": "About the photos",
-   "tag": "button",
-   "id": ""
-  },
-  {
-   "name": "Back",
-   "tag": "button",
-   "id": ""
-  },
-  {
-   "name": "Home",
-   "tag": "a",
-   "id": ""
-  },
-  null,
-  {
-   "name": "The studio",
-   "tag": "a",
-   "id": ""
-  },
-  {
-   "name": "The cabinet",
    "tag": "a",
    "id": ""
   },
@@ -6648,7 +6490,7 @@
   "before_dbfs": -25.6,
   "after_press_dbfs": -180,
   "action_spent": false,
-  "after_second_press_dbfs": -25.6
+  "after_second_press_dbfs": -25.5
  },
  "left_build": [],
  "mute_test": {
@@ -6656,383 +6498,373 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1653,
+  "first_gesture_ms": 1723,
   "contexts": 1,
-  "peak_linear": 0.1721,
+  "peak_linear": 0.172,
   "rms_max_dbfs": -25.5,
   "level_windows": [
    [
-    22607,
+    22808,
     -180,
     0
    ],
    [
-    22707,
+    22908,
     -180,
     0
    ],
    [
-    22807,
+    23008,
     -180,
     0
    ],
    [
-    22907,
+    23108,
     -180,
     0
    ],
    [
-    23007,
+    23208,
     -180,
     0
    ],
    [
-    23107,
+    23308,
     -180,
     0
    ],
    [
-    23207,
+    23408,
     -180,
     0
    ],
    [
-    23307,
+    23508,
     -180,
     0
    ],
    [
-    23407,
+    23608,
     -180,
     0
    ],
    [
-    23507,
+    23708,
     -180,
     0
    ],
    [
-    23607,
+    23808,
     -180,
     0
    ],
    [
-    23707,
+    23908,
     -180,
     0
    ],
    [
-    23807,
+    24008,
     -180,
     0
    ],
    [
-    23907,
+    24108,
     -180,
     0
    ],
    [
-    24007,
+    24208,
     -180,
     0
    ],
    [
-    24107,
+    24308,
     -180,
     0
    ],
    [
-    24207,
+    24408,
     -180,
     0
    ],
    [
-    24307,
+    24508,
     -180,
     0
    ],
    [
-    24407,
+    24608,
     -180,
     0
    ],
    [
-    24507,
+    24708,
     -180,
     0
    ],
    [
-    24607,
+    24808,
     -180,
     0
    ],
    [
-    24707,
+    24908,
     -180,
     0
    ],
    [
-    24807,
+    25008,
     -180,
     0
    ],
    [
-    24907,
+    25108,
     -180,
     0
    ],
    [
-    25007,
+    25208,
     -180,
     0
    ],
    [
-    25107,
+    25308,
     -180,
     0
    ],
    [
-    25207,
+    25408,
     -180,
     0
    ],
    [
-    25307,
+    25508,
     -180,
     0
    ],
    [
-    25407,
+    25608,
     -180,
     0
    ],
    [
-    25507,
+    25708,
     -180,
     0
    ],
    [
-    25607,
+    25810,
     -180,
     0
    ],
    [
-    25707,
+    25908,
     -180,
     0
    ],
    [
-    25807,
+    26008,
     -180,
     0
    ],
    [
-    25907,
+    26108,
     -180,
     0
    ],
    [
-    26007,
+    26208,
     -180,
     0
    ],
    [
-    26107,
+    26308,
     -180,
     0
    ],
    [
-    26207,
+    26408,
     -180,
     0
    ],
    [
-    26307,
+    26508,
     -180,
     0
    ],
    [
-    26407,
+    26608,
     -180,
     0
    ],
    [
-    26507,
+    26708,
     -180,
     0
    ],
    [
-    26607,
+    26808,
     -180,
     0
    ],
    [
-    26707,
+    26908,
     -180,
     0
    ],
    [
-    26807,
+    27008,
     -180,
     0
    ],
    [
-    26907,
+    27108,
     -180,
     0
    ],
    [
-    27007,
+    27208,
     -180,
     0
    ],
    [
-    27107,
+    27308,
     -180,
     0
    ],
    [
-    27207,
+    27412,
     -180,
     0
    ],
    [
-    27307,
+    27508,
     -180,
     0
    ],
    [
-    27407,
+    27608,
     -180,
     0
    ],
    [
-    27507,
+    27708,
     -180,
     0
    ],
    [
-    27607,
+    27808,
     -180,
     0
    ],
    [
-    27707,
+    27908,
     -180,
     0
    ],
    [
-    27807,
+    28008,
     -180,
     0
    ],
    [
-    27907,
+    28108,
     -180,
     0
    ],
    [
-    28007,
+    28208,
     -180,
     0
    ],
    [
-    28107,
+    28309,
     -180,
     0
    ],
    [
-    28207,
+    28408,
     -180,
     0
    ],
    [
-    28307,
+    28508,
     -180,
     0
    ],
    [
-    28407,
+    28608,
     -180,
     0
    ],
    [
-    28507,
+    28708,
     -180,
     0
    ],
    [
-    28607,
+    28808,
     -180,
     0
    ],
    [
-    28707,
+    28908,
     -180,
     0
    ],
    [
-    28807,
+    29008,
     -180,
     0
    ],
    [
-    28907,
+    29108,
     -180,
     0
    ],
    [
-    29007,
+    29208,
     -180,
     0
    ],
    [
-    29107,
+    29308,
     -180,
     0
    ],
    [
-    29207,
+    29408,
     -180,
     0
    ],
    [
-    29307,
+    29508,
     -180,
     0
    ],
    [
-    29407,
+    29608,
     -180,
     0
    ],
    [
-    29507,
+    29708,
     -180,
     0
    ],
    [
-    29607,
+    29808,
     -180,
     0
    ],
    [
-    29707,
+    29908,
     -180,
     0
    ],
    [
-    29807,
-    -180,
-    0
-   ],
-   [
-    29907,
-    -180,
-    0
-   ],
-   [
-    30007,
+    30008,
     -180,
     0
    ],
@@ -7042,2622 +6874,2632 @@
     0
    ],
    [
-    30207,
+    30208,
     -180,
     0
    ],
    [
-    30307,
+    30308,
     -180,
     0
    ],
    [
-    30407,
+    30408,
     -180,
     0
    ],
    [
-    30507,
+    30508,
     -180,
     0
    ],
    [
-    30607,
+    30608,
     -180,
     0
    ],
    [
-    30707,
+    30708,
     -180,
     0
    ],
    [
-    30807,
+    30808,
     -180,
     0
    ],
    [
-    30907,
+    30908,
     -180,
     0
    ],
    [
-    31007,
+    31008,
     -180,
     0
    ],
    [
-    31107,
+    31108,
     -180,
     0
    ],
    [
-    31207,
+    31208,
     -180,
     0
    ],
    [
-    31307,
+    31308,
     -180,
     0
    ],
    [
-    31407,
+    31408,
     -180,
     0
    ],
    [
-    31507,
+    31508,
     -180,
     0
    ],
    [
-    31607,
+    31608,
     -180,
     0
    ],
    [
-    31707,
+    31708,
     -180,
     0
    ],
    [
-    31807,
+    31808,
     -180,
     0
    ],
    [
-    31907,
+    31908,
     -180,
     0
    ],
    [
-    32007,
+    32008,
     -180,
     0
    ],
    [
-    32107,
+    32108,
     -180,
     0
    ],
    [
-    32207,
+    32208,
     -180,
     0
    ],
    [
-    32307,
+    32308,
     -180,
     0
    ],
    [
-    32407,
+    32408,
     -180,
     0
    ],
    [
-    32507,
+    32508,
     -180,
     0
    ],
    [
-    32607,
+    32608,
     -180,
     0
    ],
    [
-    32707,
+    32708,
     -180,
     0
    ],
    [
-    32807,
+    32808,
     -180,
     0
    ],
    [
-    32907,
+    32908,
     -180,
     0
    ],
    [
-    33007,
+    33008,
     -180,
     0
    ],
    [
-    33107,
+    33108,
     -180,
     0
    ],
    [
-    33207,
+    33208,
     -180,
     0
    ],
    [
-    33307,
+    33308,
     -180,
     0
    ],
    [
-    33407,
+    33408,
     -180,
     0
    ],
    [
-    33507,
+    33508,
     -180,
     0
    ],
    [
-    33607,
+    33608,
     -180,
     0
    ],
    [
-    33707,
+    33708,
     -180,
     0
    ],
    [
-    33807,
+    33808,
     -180,
     0
    ],
    [
-    33907,
+    33908,
     -180,
     0
    ],
    [
-    34007,
+    34008,
     -180,
     0
    ],
    [
-    34107,
+    34108,
     -180,
     0
    ],
    [
-    34207,
+    34208,
     -180,
     0
    ],
    [
-    34307,
+    34308,
     -180,
     0
    ],
    [
-    34407,
+    34408,
     -180,
     0
    ],
    [
-    34514,
+    34508,
     -180,
     0
    ],
    [
-    34607,
+    34609,
     -180,
     0
    ],
    [
-    34707,
+    34708,
     -180,
     0
    ],
    [
-    34807,
+    34808,
     -180,
     0
    ],
    [
-    34907,
+    34908,
     -180,
     0
    ],
    [
-    35007,
+    35008,
     -180,
     0
    ],
    [
-    35107,
+    35108,
     -180,
     0
    ],
    [
-    35207,
+    35208,
     -180,
     0
    ],
    [
-    35307,
+    35308,
     -180,
     0
    ],
    [
-    35407,
+    35408,
     -180,
     0
    ],
    [
-    35507,
+    35508,
     -180,
     0
    ],
    [
-    35607,
+    35608,
     -180,
     0
    ],
    [
-    35707,
+    35708,
     -180,
     0
    ],
    [
-    35807,
+    35808,
     -180,
     0
    ],
    [
-    35907,
+    35908,
     -180,
     0
    ],
    [
-    36007,
+    36008,
     -180,
     0
    ],
    [
-    36107,
+    36108,
     -180,
     0
    ],
    [
-    36207,
+    36208,
     -180,
     0
    ],
    [
-    36307,
+    36308,
     -180,
     0
    ],
    [
-    36407,
+    36408,
     -180,
     0
    ],
    [
-    36507,
+    36508,
     -180,
     0
    ],
    [
-    36607,
+    36608,
     -180,
     0
    ],
    [
-    36707,
+    36708,
     -180,
     0
    ],
    [
-    36807,
+    36808,
     -180,
     0
    ],
    [
-    36907,
+    36908,
     -180,
     0
    ],
    [
-    37007,
+    37008,
     -180,
     0
    ],
    [
-    37107,
+    37108,
     -180,
     0
    ],
    [
-    37207,
+    37208,
     -180,
     0
    ],
    [
-    37307,
+    37308,
     -180,
     0
    ],
    [
-    37407,
+    37408,
     -180,
     0
    ],
    [
-    37507,
+    37508,
     -180,
     0
    ],
    [
-    37607,
+    37608,
     -180,
     0
    ],
    [
-    37707,
+    37708,
     -180,
     0
    ],
    [
-    37807,
+    37808,
     -180,
     0
    ],
    [
-    37907,
+    37908,
     -180,
     0
    ],
    [
-    38007,
+    38008,
     -180,
     0
    ],
    [
-    38107,
+    38108,
     -180,
     0
    ],
    [
-    38207,
+    38208,
     -180,
     0
    ],
    [
-    38307,
+    38308,
     -180,
     0
    ],
    [
-    38407,
+    38408,
     -180,
     0
    ],
    [
-    38507,
+    38508,
     -180,
     0
    ],
    [
-    38607,
+    38608,
     -180,
     0
    ],
    [
-    38707,
+    38708,
     -180,
     0
    ],
    [
-    38807,
+    38808,
     -180,
     0
    ],
    [
-    38907,
+    38908,
     -180,
     0
    ],
    [
-    39007,
+    39008,
     -180,
     0
    ],
    [
-    39107,
+    39108,
     -180,
     0
    ],
    [
-    39207,
+    39208,
     -180,
     0
    ],
    [
-    39307,
+    39308,
     -180,
     0
    ],
    [
-    39407,
+    39408,
     -180,
     0
    ],
    [
-    39507,
+    39508,
     -180,
     0
    ],
    [
-    39607,
+    39608,
     -180,
     0
    ],
    [
-    39707,
+    39708,
     -180,
     0
    ],
    [
-    39810,
+    39808,
     -180,
     0
    ],
    [
-    39907,
+    39908,
     -180,
     0
    ],
    [
-    40007,
+    40008,
     -180,
     0
    ],
    [
-    40107,
+    40108,
     -180,
     0
    ],
    [
-    40207,
+    40208,
     -180,
     0
    ],
    [
-    40307,
+    40308,
     -180,
     0
    ],
    [
-    40407,
+    40408,
     -180,
     0
    ],
    [
-    40507,
+    40508,
     -180,
     0
    ],
    [
-    40607,
+    40608,
     -180,
     0
    ],
    [
-    40707,
+    40708,
     -180,
     0
    ],
    [
-    40807,
+    40808,
     -180,
     0
    ],
    [
-    40907,
+    40908,
     -180,
     0
    ],
    [
-    41007,
-    -25.5,
-    0.165
+    41008,
+    -180,
+    0
    ],
    [
-    41107,
-    -25.6,
-    0.167
+    41108,
+    -180,
+    0
    ],
    [
-    41207,
-    -26.5,
-    0.172
+    41208,
+    -180,
+    0
    ],
    [
-    41307,
-    -51.1,
-    0.009
+    41308,
+    -180,
+    0
    ],
    [
-    41407,
-    -93.3,
+    41408,
+    -180,
     0
    ],
    [
-    41507,
+    41508,
     -180,
     0
    ],
    [
-    41607,
+    41608,
     -180,
     0
    ],
    [
-    41707,
+    41708,
     -180,
     0
    ],
    [
-    41807,
+    41808,
     -180,
     0
    ],
    [
-    41907,
+    41908,
     -180,
     0
    ],
    [
-    42007,
+    42008,
     -180,
     0
    ],
    [
     42108,
-    -25.6,
-    0.165
-   ],
-   [
-    42207,
-    -26,
-    0.167
-   ],
-   [
-    42307,
-    -25.6,
-    0.162
-   ],
-   [
-    42407,
-    -45.8,
-    0.016
-   ],
-   [
-    42507,
-    -87.7,
-    0
-   ],
-   [
-    42607,
     -180,
     0
    ],
    [
-    42707,
+    42208,
     -180,
     0
    ],
    [
-    42807,
+    42308,
     -180,
     0
    ],
    [
-    42907,
+    42408,
     -180,
     0
    ],
    [
-    43007,
+    42508,
     -180,
     0
    ],
    [
-    43107,
+    42608,
     -180,
     0
    ],
    [
-    43207,
+    42710,
     -180,
     0
    ],
    [
-    43307,
+    42808,
     -180,
     0
    ],
    [
-    43407,
+    42908,
     -180,
     0
    ],
    [
-    43507,
-    -34.7,
+    43008,
+    -180,
+    0
+   ],
+   [
+    43108,
+    -180,
+    0
+   ],
+   [
+    43208,
+    -180,
+    0
+   ],
+   [
+    43308,
+    -25.7,
     0.159
    ],
    [
-    43607,
-    -28.4,
-    0.116
-   ],
-   [
-    43707,
-    -25.6,
-    0.167
-   ],
-   [
-    43807,
-    -25.9,
-    0.172
-   ],
-   [
-    43907,
-    -55,
-    0.006
-   ],
-   [
-    44007,
-    -180,
-    0
-   ],
-   [
-    44107,
-    -25.6,
-    0.159
-   ],
-   [
-    44207,
-    -26,
+    43408,
+    -26.5,
     0.16
    ],
    [
-    44307,
-    -31.2,
-    0.163
+    43508,
+    -33.2,
+    0.071
    ],
    [
-    44407,
-    -27.5,
-    0.136
+    43608,
+    -25.5,
+    0.172
    ],
    [
-    44507,
-    -73.3,
+    43708,
+    -69.4,
     0.001
    ],
    [
-    44607,
+    43808,
     -180,
     0
    ],
    [
-    44707,
+    43908,
     -180,
     0
    ],
    [
-    44807,
+    44008,
     -180,
     0
    ],
    [
-    44907,
+    44108,
     -180,
     0
    ],
    [
-    45007,
+    44208,
     -180,
     0
    ],
    [
-    45107,
+    44308,
     -180,
     0
    ],
    [
-    45207,
+    44408,
+    -26.9,
+    0.159
+   ],
+   [
+    44508,
+    -33.7,
+    0.064
+   ],
+   [
+    44608,
+    -25.5,
+    0.167
+   ],
+   [
+    44708,
+    -25.6,
+    0.172
+   ],
+   [
+    44808,
+    -60.2,
+    0.003
+   ],
+   [
+    44908,
     -180,
     0
    ],
    [
-    45307,
+    45008,
     -180,
     0
    ],
    [
-    45407,
+    45108,
     -180,
     0
    ],
    [
-    45507,
+    45208,
     -180,
     0
    ],
    [
-    45607,
+    45308,
     -180,
     0
    ],
    [
-    45707,
+    45408,
     -180,
     0
    ],
    [
-    45807,
+    45508,
     -180,
     0
    ],
    [
-    45907,
+    45608,
     -180,
     0
    ],
    [
-    46007,
+    45708,
     -180,
     0
    ],
    [
-    46107,
+    45808,
+    -180,
+    0
+   ],
+   [
+    45908,
     -26,
     0.159
    ],
    [
-    46207,
+    46008,
     -34.9,
     0.116
    ],
    [
-    46307,
+    46108,
     -27.9,
     0.132
    ],
    [
-    46407,
+    46208,
     -25.6,
     0.172
    ],
    [
-    46507,
+    46308,
     -64.2,
     0.002
    ],
    [
-    46607,
+    46408,
     -180,
     0
    ],
    [
-    46707,
-    -180,
-    0
-   ],
-   [
-    46807,
-    -180,
-    0
-   ],
-   [
-    46907,
-    -180,
-    0
-   ],
-   [
-    47007,
-    -180,
-    0
-   ],
-   [
-    47107,
-    -180,
-    0
-   ],
-   [
-    47207,
-    -180,
-    0
-   ],
-   [
-    47307,
-    -180,
-    0
-   ],
-   [
-    47407,
-    -180,
-    0
-   ],
-   [
-    47507,
-    -180,
-    0
-   ],
-   [
-    47607,
-    -180,
-    0
-   ],
-   [
-    47707,
-    -180,
-    0
-   ],
-   [
-    47807,
-    -180,
-    0
-   ],
-   [
-    47907,
-    -180,
-    0
-   ],
-   [
-    48007,
-    -180,
-    0
-   ],
-   [
-    48110,
-    -180,
-    0
-   ],
-   [
-    48207,
-    -180,
-    0
-   ],
-   [
-    48307,
-    -180,
-    0
-   ],
-   [
-    48407,
-    -180,
-    0
-   ],
-   [
-    48507,
-    -180,
-    0
-   ],
-   [
-    48607,
-    -180,
-    0
-   ],
-   [
-    48707,
-    -180,
-    0
-   ],
-   [
-    48807,
-    -180,
-    0
-   ],
-   [
-    48907,
-    -180,
-    0
-   ],
-   [
-    49007,
-    -180,
-    0
-   ],
-   [
-    49107,
-    -180,
-    0
-   ],
-   [
-    49207,
-    -180,
-    0
-   ],
-   [
-    49307,
-    -180,
-    0
-   ],
-   [
-    49407,
-    -180,
-    0
-   ],
-   [
-    49507,
-    -180,
-    0
-   ],
-   [
-    49607,
-    -180,
-    0
-   ],
-   [
-    49707,
-    -180,
-    0
-   ],
-   [
-    49807,
-    -180,
-    0
-   ],
-   [
-    49907,
-    -180,
-    0
-   ],
-   [
-    50007,
-    -180,
-    0
-   ],
-   [
-    50107,
-    -180,
-    0
-   ],
-   [
-    50207,
-    -180,
-    0
-   ],
-   [
-    50307,
-    -180,
-    0
-   ],
-   [
-    50407,
-    -180,
-    0
-   ],
-   [
-    50507,
-    -180,
-    0
-   ],
-   [
-    50607,
-    -180,
-    0
-   ],
-   [
-    50707,
-    -180,
-    0
-   ],
-   [
-    50807,
-    -180,
-    0
-   ],
-   [
-    50907,
-    -180,
-    0
-   ],
-   [
-    51007,
-    -180,
-    0
-   ],
-   [
-    51107,
-    -180,
-    0
-   ],
-   [
-    51207,
-    -180,
-    0
-   ],
-   [
-    51307,
-    -180,
-    0
-   ],
-   [
-    51407,
-    -180,
-    0
-   ],
-   [
-    51507,
-    -180,
-    0
-   ],
-   [
-    51607,
-    -180,
-    0
-   ],
-   [
-    51707,
-    -180,
-    0
-   ],
-   [
-    51807,
-    -180,
-    0
-   ],
-   [
-    51907,
-    -180,
-    0
-   ],
-   [
-    52007,
-    -180,
-    0
-   ],
-   [
-    52107,
-    -180,
-    0
-   ],
-   [
-    52207,
-    -180,
-    0
-   ],
-   [
-    52307,
-    -180,
-    0
-   ],
-   [
-    52407,
-    -180,
-    0
-   ],
-   [
-    52507,
-    -180,
-    0
-   ],
-   [
-    52607,
-    -180,
-    0
-   ],
-   [
-    52707,
-    -180,
-    0
-   ],
-   [
-    52807,
-    -180,
-    0
-   ],
-   [
-    52907,
-    -180,
-    0
-   ],
-   [
-    53007,
-    -180,
-    0
-   ],
-   [
-    53107,
-    -180,
-    0
-   ],
-   [
-    53207,
-    -180,
-    0
-   ],
-   [
-    53307,
-    -180,
-    0
-   ],
-   [
-    53407,
-    -180,
-    0
-   ],
-   [
-    53507,
-    -180,
-    0
-   ],
-   [
-    53607,
-    -180,
-    0
-   ],
-   [
-    53707,
-    -180,
-    0
-   ],
-   [
-    53807,
-    -180,
-    0
-   ],
-   [
-    53907,
-    -180,
-    0
-   ],
-   [
-    54007,
-    -180,
-    0
-   ],
-   [
-    54107,
-    -180,
-    0
-   ],
-   [
-    54207,
-    -180,
-    0
-   ],
-   [
-    54307,
-    -180,
-    0
-   ],
-   [
-    54407,
-    -180,
-    0
-   ],
-   [
-    54507,
-    -180,
-    0
-   ],
-   [
-    54607,
-    -180,
-    0
-   ],
-   [
-    54707,
-    -180,
-    0
-   ],
-   [
-    54807,
-    -180,
-    0
-   ],
-   [
-    54907,
-    -180,
-    0
-   ],
-   [
-    55007,
-    -180,
-    0
-   ],
-   [
-    55107,
-    -180,
-    0
-   ],
-   [
-    55207,
-    -180,
-    0
-   ],
-   [
-    55307,
-    -180,
-    0
-   ],
-   [
-    55407,
-    -180,
-    0
-   ],
-   [
-    55507,
-    -180,
-    0
-   ],
-   [
-    55607,
-    -180,
-    0
-   ],
-   [
-    55707,
-    -180,
-    0
-   ],
-   [
-    55807,
-    -180,
-    0
-   ],
-   [
-    55907,
-    -180,
-    0
-   ],
-   [
-    56007,
-    -180,
-    0
-   ],
-   [
-    56107,
-    -180,
-    0
-   ],
-   [
-    56207,
-    -180,
-    0
-   ],
-   [
-    56307,
-    -180,
-    0
-   ],
-   [
-    56407,
-    -180,
-    0
-   ],
-   [
-    56507,
-    -180,
-    0
-   ],
-   [
-    56607,
-    -180,
-    0
-   ],
-   [
-    56707,
-    -180,
-    0
-   ],
-   [
-    56807,
-    -180,
-    0
-   ],
-   [
-    56907,
-    -180,
-    0
-   ],
-   [
-    57007,
-    -180,
-    0
-   ],
-   [
-    57107,
-    -180,
-    0
-   ],
-   [
-    57207,
-    -180,
-    0
-   ],
-   [
-    57307,
-    -180,
-    0
-   ],
-   [
-    57407,
-    -180,
-    0
-   ],
-   [
-    57507,
-    -180,
-    0
-   ],
-   [
-    57607,
-    -180,
-    0
-   ],
-   [
-    57707,
-    -180,
-    0
-   ],
-   [
-    57807,
-    -180,
-    0
-   ],
-   [
-    57907,
-    -180,
-    0
-   ],
-   [
-    58007,
-    -180,
-    0
-   ],
-   [
-    58107,
-    -180,
-    0
-   ],
-   [
-    58207,
-    -180,
-    0
-   ],
-   [
-    58307,
-    -180,
-    0
-   ],
-   [
-    58407,
-    -180,
-    0
-   ],
-   [
-    58507,
-    -180,
-    0
-   ],
-   [
-    58607,
-    -180,
-    0
-   ],
-   [
-    58707,
-    -180,
-    0
-   ],
-   [
-    58807,
-    -180,
-    0
-   ],
-   [
-    58907,
-    -180,
-    0
-   ],
-   [
-    59007,
-    -180,
-    0
-   ],
-   [
-    59107,
-    -180,
-    0
-   ],
-   [
-    59207,
-    -180,
-    0
-   ],
-   [
-    59307,
-    -180,
-    0
-   ],
-   [
-    59407,
-    -180,
-    0
-   ],
-   [
-    59507,
-    -180,
-    0
-   ],
-   [
-    59607,
-    -180,
-    0
-   ],
-   [
-    59707,
-    -180,
-    0
-   ],
-   [
-    59807,
-    -180,
-    0
-   ],
-   [
-    59907,
-    -180,
-    0
-   ],
-   [
-    60007,
-    -180,
-    0
-   ],
-   [
-    60107,
-    -180,
-    0
-   ],
-   [
-    60207,
-    -180,
-    0
-   ],
-   [
-    60307,
-    -180,
-    0
-   ],
-   [
-    60407,
-    -180,
-    0
-   ],
-   [
-    60507,
-    -180,
-    0
-   ],
-   [
-    60607,
-    -180,
-    0
-   ],
-   [
-    60707,
-    -180,
-    0
-   ],
-   [
-    60807,
-    -180,
-    0
-   ],
-   [
-    60907,
-    -180,
-    0
-   ],
-   [
-    61007,
-    -180,
-    0
-   ],
-   [
-    61107,
-    -180,
-    0
-   ],
-   [
-    61207,
-    -180,
-    0
-   ],
-   [
-    61307,
-    -180,
-    0
-   ],
-   [
-    61407,
-    -180,
-    0
-   ],
-   [
-    61507,
-    -180,
-    0
-   ],
-   [
-    61607,
-    -180,
-    0
-   ],
-   [
-    61707,
-    -180,
-    0
-   ],
-   [
-    61807,
-    -180,
-    0
-   ],
-   [
-    61907,
-    -180,
-    0
-   ],
-   [
-    62007,
-    -180,
-    0
-   ],
-   [
-    62107,
-    -180,
-    0
-   ],
-   [
-    62207,
-    -180,
-    0
-   ],
-   [
-    62307,
-    -180,
-    0
-   ],
-   [
-    62407,
-    -180,
-    0
-   ],
-   [
-    62507,
-    -180,
-    0
-   ],
-   [
-    62607,
-    -180,
-    0
-   ],
-   [
-    62707,
-    -180,
-    0
-   ],
-   [
-    62807,
-    -180,
-    0
-   ],
-   [
-    62907,
-    -180,
-    0
-   ],
-   [
-    63007,
-    -180,
-    0
-   ],
-   [
-    63107,
-    -180,
-    0
-   ],
-   [
-    63207,
-    -180,
-    0
-   ],
-   [
-    63307,
-    -180,
-    0
-   ],
-   [
-    63407,
-    -180,
-    0
-   ],
-   [
-    63507,
-    -180,
-    0
-   ],
-   [
-    63607,
-    -180,
-    0
-   ],
-   [
-    63707,
-    -180,
-    0
-   ],
-   [
-    63807,
-    -180,
-    0
-   ],
-   [
-    63907,
-    -180,
-    0
-   ],
-   [
-    64007,
-    -180,
-    0
-   ],
-   [
-    64107,
-    -180,
-    0
-   ],
-   [
-    64207,
-    -180,
-    0
-   ],
-   [
-    64307,
-    -180,
-    0
-   ],
-   [
-    64407,
-    -180,
-    0
-   ],
-   [
-    64507,
-    -180,
-    0
-   ],
-   [
-    64607,
-    -180,
-    0
-   ],
-   [
-    64707,
-    -180,
-    0
-   ],
-   [
-    64807,
-    -180,
-    0
-   ],
-   [
-    64907,
-    -180,
-    0
-   ],
-   [
-    65007,
-    -180,
-    0
-   ],
-   [
-    65107,
-    -180,
-    0
-   ],
-   [
-    65207,
-    -180,
-    0
-   ],
-   [
-    65307,
-    -180,
-    0
-   ],
-   [
-    65407,
-    -180,
-    0
-   ],
-   [
-    65507,
-    -180,
-    0
-   ],
-   [
-    65607,
-    -180,
-    0
-   ],
-   [
-    65707,
-    -180,
-    0
-   ],
-   [
-    65807,
-    -180,
-    0
-   ],
-   [
-    65907,
-    -180,
-    0
-   ],
-   [
-    66007,
-    -180,
-    0
-   ],
-   [
-    66107,
-    -180,
-    0
-   ],
-   [
-    66207,
-    -180,
-    0
-   ],
-   [
-    66307,
-    -180,
-    0
-   ],
-   [
-    66407,
-    -180,
-    0
-   ],
-   [
-    66507,
-    -180,
-    0
-   ],
-   [
-    66607,
-    -180,
-    0
-   ],
-   [
-    66707,
-    -180,
-    0
-   ],
-   [
-    66807,
-    -180,
-    0
-   ],
-   [
-    66907,
-    -180,
-    0
-   ],
-   [
-    67007,
-    -180,
-    0
-   ],
-   [
-    67107,
-    -180,
-    0
-   ],
-   [
-    67207,
-    -180,
-    0
-   ],
-   [
-    67307,
-    -180,
-    0
-   ],
-   [
-    67407,
-    -180,
-    0
-   ],
-   [
-    67507,
-    -180,
-    0
-   ],
-   [
-    67607,
-    -180,
-    0
-   ],
-   [
-    67707,
-    -180,
-    0
-   ],
-   [
-    67807,
-    -180,
-    0
-   ],
-   [
-    67907,
-    -180,
-    0
-   ],
-   [
-    68007,
-    -180,
-    0
-   ],
-   [
-    68107,
-    -180,
-    0
-   ],
-   [
-    68207,
-    -180,
-    0
-   ],
-   [
-    68307,
-    -180,
-    0
-   ],
-   [
-    68407,
-    -180,
-    0
-   ],
-   [
-    68507,
-    -180,
-    0
-   ],
-   [
-    68607,
-    -180,
-    0
-   ],
-   [
-    68707,
-    -180,
-    0
-   ],
-   [
-    68807,
-    -180,
-    0
-   ],
-   [
-    68907,
-    -180,
-    0
-   ],
-   [
-    69007,
-    -180,
-    0
-   ],
-   [
-    69107,
-    -180,
-    0
-   ],
-   [
-    69207,
-    -180,
-    0
-   ],
-   [
-    69307,
-    -180,
-    0
-   ],
-   [
-    69407,
-    -180,
-    0
-   ],
-   [
-    69507,
-    -180,
-    0
-   ],
-   [
-    69607,
-    -180,
-    0
-   ],
-   [
-    69707,
-    -180,
-    0
-   ],
-   [
-    69807,
-    -180,
-    0
-   ],
-   [
-    69907,
-    -180,
-    0
-   ],
-   [
-    70007,
-    -180,
-    0
-   ],
-   [
-    70107,
-    -180,
-    0
-   ],
-   [
-    70207,
-    -180,
-    0
-   ],
-   [
-    70307,
-    -180,
-    0
-   ],
-   [
-    70407,
-    -180,
-    0
-   ],
-   [
-    70507,
-    -180,
-    0
-   ],
-   [
-    70607,
-    -180,
-    0
-   ],
-   [
-    70707,
-    -180,
-    0
-   ],
-   [
-    70807,
-    -180,
-    0
-   ],
-   [
-    70907,
-    -180,
-    0
-   ],
-   [
-    71007,
-    -180,
-    0
-   ],
-   [
-    71107,
-    -180,
-    0
-   ],
-   [
-    71207,
-    -180,
-    0
-   ],
-   [
-    71307,
-    -180,
-    0
-   ],
-   [
-    71407,
-    -180,
-    0
-   ],
-   [
-    71507,
-    -180,
-    0
-   ],
-   [
-    71607,
-    -180,
-    0
-   ],
-   [
-    71707,
-    -180,
-    0
-   ],
-   [
-    71807,
+    46508,
     -25.9,
     0.165
    ],
    [
-    71907,
+    46608,
     -25.6,
     0.16
    ],
    [
-    72007,
+    46708,
     -25.9,
     0.162
    ],
    [
-    72107,
-    -38,
-    0.041
+    46808,
+    -36.7,
+    0.047
    ],
    [
-    72207,
+    46908,
     -81.7,
     0
    ],
    [
-    72307,
-    -30.1,
+    47008,
+    -180,
+    0
+   ],
+   [
+    47108,
+    -180,
+    0
+   ],
+   [
+    47208,
+    -180,
+    0
+   ],
+   [
+    47308,
+    -180,
+    0
+   ],
+   [
+    47408,
+    -180,
+    0
+   ],
+   [
+    47508,
+    -180,
+    0
+   ],
+   [
+    47608,
+    -180,
+    0
+   ],
+   [
+    47708,
+    -180,
+    0
+   ],
+   [
+    47808,
+    -180,
+    0
+   ],
+   [
+    47908,
+    -180,
+    0
+   ],
+   [
+    48008,
+    -180,
+    0
+   ],
+   [
+    48108,
+    -180,
+    0
+   ],
+   [
+    48208,
+    -180,
+    0
+   ],
+   [
+    48308,
+    -180,
+    0
+   ],
+   [
+    48408,
+    -180,
+    0
+   ],
+   [
+    48508,
+    -25.6,
     0.159
    ],
    [
-    72407,
-    -28.4,
-    0.115
-   ],
-   [
-    72507,
-    -25.5,
-    0.168
-   ],
-   [
-    72607,
-    -25.9,
-    0.172
-   ],
-   [
-    72707,
-    -56.3,
-    0.005
-   ],
-   [
-    72807,
-    -180,
-    0
-   ],
-   [
-    72907,
-    -27.1,
-    0.153
-   ],
-   [
-    73007,
-    -25.7,
+    48608,
+    -26,
     0.16
    ],
    [
-    73107,
-    -27,
+    48708,
+    -31.2,
     0.162
    ],
    [
-    73207,
-    -32.7,
-    0.075
+    48808,
+    -27.5,
+    0.136
    ],
    [
-    73307,
-    -77,
-    0
+    48908,
+    -73.3,
+    0.001
    ],
    [
-    73407,
+    49008,
     -180,
     0
    ],
    [
-    73507,
-    -25.5,
-    0.165
+    49108,
+    -180,
+    0
    ],
    [
-    73607,
+    49208,
+    -180,
+    0
+   ],
+   [
+    49308,
+    -180,
+    0
+   ],
+   [
+    49408,
+    -180,
+    0
+   ],
+   [
+    49508,
+    -180,
+    0
+   ],
+   [
+    49608,
+    -180,
+    0
+   ],
+   [
+    49708,
+    -180,
+    0
+   ],
+   [
+    49808,
+    -180,
+    0
+   ],
+   [
+    49908,
+    -180,
+    0
+   ],
+   [
+    50008,
+    -180,
+    0
+   ],
+   [
+    50108,
+    -180,
+    0
+   ],
+   [
+    50208,
+    -180,
+    0
+   ],
+   [
+    50308,
+    -180,
+    0
+   ],
+   [
+    50408,
+    -180,
+    0
+   ],
+   [
+    50508,
+    -180,
+    0
+   ],
+   [
+    50608,
+    -180,
+    0
+   ],
+   [
+    50708,
+    -180,
+    0
+   ],
+   [
+    50808,
+    -180,
+    0
+   ],
+   [
+    50908,
+    -180,
+    0
+   ],
+   [
+    51008,
+    -180,
+    0
+   ],
+   [
+    51108,
+    -180,
+    0
+   ],
+   [
+    51208,
+    -180,
+    0
+   ],
+   [
+    51308,
+    -180,
+    0
+   ],
+   [
+    51408,
+    -180,
+    0
+   ],
+   [
+    51508,
+    -180,
+    0
+   ],
+   [
+    51608,
+    -180,
+    0
+   ],
+   [
+    51708,
+    -180,
+    0
+   ],
+   [
+    51808,
+    -180,
+    0
+   ],
+   [
+    51908,
+    -180,
+    0
+   ],
+   [
+    52008,
+    -180,
+    0
+   ],
+   [
+    52108,
+    -180,
+    0
+   ],
+   [
+    52208,
+    -180,
+    0
+   ],
+   [
+    52309,
+    -180,
+    0
+   ],
+   [
+    52409,
+    -180,
+    0
+   ],
+   [
+    52508,
+    -180,
+    0
+   ],
+   [
+    52608,
+    -180,
+    0
+   ],
+   [
+    52708,
+    -180,
+    0
+   ],
+   [
+    52808,
+    -180,
+    0
+   ],
+   [
+    52908,
+    -180,
+    0
+   ],
+   [
+    53008,
+    -180,
+    0
+   ],
+   [
+    53108,
+    -180,
+    0
+   ],
+   [
+    53208,
+    -180,
+    0
+   ],
+   [
+    53308,
+    -180,
+    0
+   ],
+   [
+    53408,
+    -180,
+    0
+   ],
+   [
+    53508,
+    -180,
+    0
+   ],
+   [
+    53608,
+    -180,
+    0
+   ],
+   [
+    53708,
+    -180,
+    0
+   ],
+   [
+    53808,
+    -180,
+    0
+   ],
+   [
+    53908,
+    -180,
+    0
+   ],
+   [
+    54008,
+    -180,
+    0
+   ],
+   [
+    54108,
+    -180,
+    0
+   ],
+   [
+    54208,
+    -180,
+    0
+   ],
+   [
+    54308,
+    -180,
+    0
+   ],
+   [
+    54408,
+    -180,
+    0
+   ],
+   [
+    54508,
+    -180,
+    0
+   ],
+   [
+    54608,
+    -180,
+    0
+   ],
+   [
+    54708,
+    -180,
+    0
+   ],
+   [
+    54808,
+    -180,
+    0
+   ],
+   [
+    54908,
+    -180,
+    0
+   ],
+   [
+    55008,
+    -180,
+    0
+   ],
+   [
+    55108,
+    -180,
+    0
+   ],
+   [
+    55208,
+    -180,
+    0
+   ],
+   [
+    55308,
+    -180,
+    0
+   ],
+   [
+    55408,
+    -180,
+    0
+   ],
+   [
+    55508,
+    -180,
+    0
+   ],
+   [
+    55608,
+    -180,
+    0
+   ],
+   [
+    55708,
+    -180,
+    0
+   ],
+   [
+    55808,
+    -180,
+    0
+   ],
+   [
+    55908,
+    -180,
+    0
+   ],
+   [
+    56008,
+    -180,
+    0
+   ],
+   [
+    56108,
+    -180,
+    0
+   ],
+   [
+    56208,
+    -180,
+    0
+   ],
+   [
+    56308,
+    -180,
+    0
+   ],
+   [
+    56408,
+    -180,
+    0
+   ],
+   [
+    56508,
+    -180,
+    0
+   ],
+   [
+    56608,
+    -180,
+    0
+   ],
+   [
+    56708,
+    -180,
+    0
+   ],
+   [
+    56808,
+    -180,
+    0
+   ],
+   [
+    56908,
+    -180,
+    0
+   ],
+   [
+    57008,
+    -180,
+    0
+   ],
+   [
+    57108,
+    -180,
+    0
+   ],
+   [
+    57208,
+    -180,
+    0
+   ],
+   [
+    57308,
+    -180,
+    0
+   ],
+   [
+    57408,
+    -180,
+    0
+   ],
+   [
+    57508,
+    -180,
+    0
+   ],
+   [
+    57608,
+    -180,
+    0
+   ],
+   [
+    57709,
+    -180,
+    0
+   ],
+   [
+    57808,
+    -180,
+    0
+   ],
+   [
+    57908,
+    -180,
+    0
+   ],
+   [
+    58008,
+    -180,
+    0
+   ],
+   [
+    58108,
+    -180,
+    0
+   ],
+   [
+    58208,
+    -180,
+    0
+   ],
+   [
+    58308,
+    -180,
+    0
+   ],
+   [
+    58408,
+    -180,
+    0
+   ],
+   [
+    58508,
+    -180,
+    0
+   ],
+   [
+    58608,
+    -180,
+    0
+   ],
+   [
+    58708,
+    -180,
+    0
+   ],
+   [
+    58808,
+    -180,
+    0
+   ],
+   [
+    58908,
+    -180,
+    0
+   ],
+   [
+    59008,
+    -180,
+    0
+   ],
+   [
+    59108,
+    -180,
+    0
+   ],
+   [
+    59208,
+    -180,
+    0
+   ],
+   [
+    59308,
+    -180,
+    0
+   ],
+   [
+    59408,
+    -180,
+    0
+   ],
+   [
+    59508,
+    -180,
+    0
+   ],
+   [
+    59608,
+    -180,
+    0
+   ],
+   [
+    59708,
+    -180,
+    0
+   ],
+   [
+    59808,
+    -180,
+    0
+   ],
+   [
+    59908,
+    -180,
+    0
+   ],
+   [
+    60008,
+    -180,
+    0
+   ],
+   [
+    60108,
+    -180,
+    0
+   ],
+   [
+    60208,
+    -180,
+    0
+   ],
+   [
+    60308,
+    -180,
+    0
+   ],
+   [
+    60408,
+    -180,
+    0
+   ],
+   [
+    60508,
+    -180,
+    0
+   ],
+   [
+    60608,
+    -180,
+    0
+   ],
+   [
+    60708,
+    -180,
+    0
+   ],
+   [
+    60808,
+    -180,
+    0
+   ],
+   [
+    60908,
+    -180,
+    0
+   ],
+   [
+    61008,
+    -180,
+    0
+   ],
+   [
+    61108,
+    -180,
+    0
+   ],
+   [
+    61208,
+    -180,
+    0
+   ],
+   [
+    61308,
+    -180,
+    0
+   ],
+   [
+    61408,
+    -180,
+    0
+   ],
+   [
+    61508,
+    -180,
+    0
+   ],
+   [
+    61608,
+    -180,
+    0
+   ],
+   [
+    61708,
+    -180,
+    0
+   ],
+   [
+    61808,
+    -180,
+    0
+   ],
+   [
+    61908,
+    -180,
+    0
+   ],
+   [
+    62008,
+    -180,
+    0
+   ],
+   [
+    62108,
+    -180,
+    0
+   ],
+   [
+    62208,
+    -180,
+    0
+   ],
+   [
+    62308,
+    -180,
+    0
+   ],
+   [
+    62408,
+    -180,
+    0
+   ],
+   [
+    62508,
+    -180,
+    0
+   ],
+   [
+    62608,
+    -180,
+    0
+   ],
+   [
+    62708,
+    -180,
+    0
+   ],
+   [
+    62808,
+    -180,
+    0
+   ],
+   [
+    62908,
+    -180,
+    0
+   ],
+   [
+    63008,
+    -180,
+    0
+   ],
+   [
+    63108,
+    -180,
+    0
+   ],
+   [
+    63208,
+    -180,
+    0
+   ],
+   [
+    63308,
+    -180,
+    0
+   ],
+   [
+    63408,
+    -180,
+    0
+   ],
+   [
+    63508,
+    -180,
+    0
+   ],
+   [
+    63608,
+    -180,
+    0
+   ],
+   [
+    63708,
+    -180,
+    0
+   ],
+   [
+    63808,
+    -180,
+    0
+   ],
+   [
+    63908,
+    -180,
+    0
+   ],
+   [
+    64008,
+    -180,
+    0
+   ],
+   [
+    64111,
+    -180,
+    0
+   ],
+   [
+    64208,
+    -180,
+    0
+   ],
+   [
+    64308,
+    -180,
+    0
+   ],
+   [
+    64408,
+    -180,
+    0
+   ],
+   [
+    64508,
+    -180,
+    0
+   ],
+   [
+    64608,
+    -180,
+    0
+   ],
+   [
+    64708,
+    -180,
+    0
+   ],
+   [
+    64808,
+    -180,
+    0
+   ],
+   [
+    64908,
+    -180,
+    0
+   ],
+   [
+    65008,
+    -180,
+    0
+   ],
+   [
+    65108,
+    -180,
+    0
+   ],
+   [
+    65208,
+    -180,
+    0
+   ],
+   [
+    65308,
+    -180,
+    0
+   ],
+   [
+    65408,
+    -180,
+    0
+   ],
+   [
+    65508,
+    -180,
+    0
+   ],
+   [
+    65608,
+    -180,
+    0
+   ],
+   [
+    65708,
+    -180,
+    0
+   ],
+   [
+    65808,
+    -180,
+    0
+   ],
+   [
+    65908,
+    -180,
+    0
+   ],
+   [
+    66008,
+    -180,
+    0
+   ],
+   [
+    66108,
+    -180,
+    0
+   ],
+   [
+    66208,
+    -180,
+    0
+   ],
+   [
+    66308,
+    -180,
+    0
+   ],
+   [
+    66408,
+    -180,
+    0
+   ],
+   [
+    66508,
+    -180,
+    0
+   ],
+   [
+    66608,
+    -180,
+    0
+   ],
+   [
+    66717,
+    -180,
+    0
+   ],
+   [
+    66808,
+    -180,
+    0
+   ],
+   [
+    66908,
+    -180,
+    0
+   ],
+   [
+    67008,
+    -180,
+    0
+   ],
+   [
+    67108,
+    -180,
+    0
+   ],
+   [
+    67208,
+    -180,
+    0
+   ],
+   [
+    67308,
+    -180,
+    0
+   ],
+   [
+    67408,
+    -180,
+    0
+   ],
+   [
+    67508,
+    -180,
+    0
+   ],
+   [
+    67608,
+    -180,
+    0
+   ],
+   [
+    67708,
+    -180,
+    0
+   ],
+   [
+    67808,
+    -180,
+    0
+   ],
+   [
+    67908,
+    -180,
+    0
+   ],
+   [
+    68008,
+    -180,
+    0
+   ],
+   [
+    68108,
+    -180,
+    0
+   ],
+   [
+    68208,
+    -180,
+    0
+   ],
+   [
+    68308,
+    -180,
+    0
+   ],
+   [
+    68408,
+    -180,
+    0
+   ],
+   [
+    68508,
+    -180,
+    0
+   ],
+   [
+    68608,
+    -180,
+    0
+   ],
+   [
+    68708,
+    -180,
+    0
+   ],
+   [
+    68808,
+    -180,
+    0
+   ],
+   [
+    68908,
+    -180,
+    0
+   ],
+   [
+    69008,
+    -180,
+    0
+   ],
+   [
+    69108,
+    -180,
+    0
+   ],
+   [
+    69208,
+    -180,
+    0
+   ],
+   [
+    69308,
+    -180,
+    0
+   ],
+   [
+    69408,
+    -180,
+    0
+   ],
+   [
+    69508,
+    -180,
+    0
+   ],
+   [
+    69608,
+    -180,
+    0
+   ],
+   [
+    69708,
+    -180,
+    0
+   ],
+   [
+    69808,
+    -180,
+    0
+   ],
+   [
+    69908,
+    -180,
+    0
+   ],
+   [
+    70008,
+    -180,
+    0
+   ],
+   [
+    70108,
+    -180,
+    0
+   ],
+   [
+    70208,
+    -180,
+    0
+   ],
+   [
+    70308,
+    -180,
+    0
+   ],
+   [
+    70408,
+    -180,
+    0
+   ],
+   [
+    70508,
+    -180,
+    0
+   ],
+   [
+    70608,
+    -180,
+    0
+   ],
+   [
+    70708,
+    -180,
+    0
+   ],
+   [
+    70808,
+    -180,
+    0
+   ],
+   [
+    70908,
+    -180,
+    0
+   ],
+   [
+    71008,
+    -180,
+    0
+   ],
+   [
+    71108,
+    -180,
+    0
+   ],
+   [
+    71208,
+    -180,
+    0
+   ],
+   [
+    71308,
+    -180,
+    0
+   ],
+   [
+    71408,
+    -180,
+    0
+   ],
+   [
+    71508,
+    -180,
+    0
+   ],
+   [
+    71608,
+    -180,
+    0
+   ],
+   [
+    71708,
+    -180,
+    0
+   ],
+   [
+    71808,
+    -180,
+    0
+   ],
+   [
+    71908,
+    -180,
+    0
+   ],
+   [
+    72008,
+    -180,
+    0
+   ],
+   [
+    72108,
+    -180,
+    0
+   ],
+   [
+    72208,
+    -180,
+    0
+   ],
+   [
+    72308,
+    -180,
+    0
+   ],
+   [
+    72408,
+    -180,
+    0
+   ],
+   [
+    72508,
+    -180,
+    0
+   ],
+   [
+    72608,
+    -180,
+    0
+   ],
+   [
+    72708,
+    -180,
+    0
+   ],
+   [
+    72808,
+    -180,
+    0
+   ],
+   [
+    72908,
+    -180,
+    0
+   ],
+   [
+    73008,
+    -180,
+    0
+   ],
+   [
+    73108,
+    -180,
+    0
+   ],
+   [
+    73208,
+    -180,
+    0
+   ],
+   [
+    73308,
+    -180,
+    0
+   ],
+   [
+    73408,
+    -180,
+    0
+   ],
+   [
+    73508,
+    -180,
+    0
+   ],
+   [
+    73608,
+    -180,
+    0
+   ],
+   [
+    73708,
+    -180,
+    0
+   ],
+   [
+    73808,
+    -180,
+    0
+   ],
+   [
+    73908,
+    -180,
+    0
+   ],
+   [
+    74008,
+    -180,
+    0
+   ],
+   [
+    74108,
+    -180,
+    0
+   ],
+   [
+    74208,
+    -180,
+    0
+   ],
+   [
+    74308,
+    -180,
+    0
+   ],
+   [
+    74408,
+    -180,
+    0
+   ],
+   [
+    74508,
+    -180,
+    0
+   ],
+   [
+    74608,
+    -180,
+    0
+   ],
+   [
+    74708,
+    -180,
+    0
+   ],
+   [
+    74808,
     -25.6,
-    0.168
+    0.159
    ],
    [
-    73707,
-    -26.8,
+    74908,
+    -26,
+    0.16
+   ],
+   [
+    75008,
+    -31.2,
+    0.162
+   ],
+   [
+    75108,
+    -27.5,
+    0.135
+   ],
+   [
+    75208,
+    -73.3,
+    0.001
+   ],
+   [
+    75323,
+    -26.9,
+    0.159
+   ],
+   [
+    75408,
+    -25.5,
+    0.166
+   ],
+   [
+    75508,
+    -25.6,
+    0.167
+   ],
+   [
+    75608,
+    -26.5,
     0.172
    ],
    [
-    73807,
+    75708,
     -51.1,
     0.009
    ],
    [
-    73907,
+    75808,
     -91,
     0
    ],
    [
-    74007,
+    75908,
     -25.7,
     0.159
    ],
    [
-    74107,
+    76008,
     -26.9,
-    0.16
+    0.161
    ],
    [
-    74207,
-    -31.9,
-    0.082
+    76108,
+    -33.2,
+    0.071
    ],
    [
-    74307,
+    76208,
     -25.5,
     0.172
    ],
    [
-    74407,
-    -68.1,
+    76308,
+    -69.4,
     0.001
    ],
    [
-    74507,
+    76408,
     -180,
     0
    ],
    [
-    74607,
-    -25.7,
+    76508,
+    -25.6,
     0.165
    ],
    [
-    74707,
-    -26.7,
+    76608,
+    -26,
     0.168
    ],
    [
-    74807,
-    -25.7,
+    76708,
+    -25.6,
     0.162
    ],
    [
-    74907,
+    76808,
+    -45.8,
+    0.016
+   ],
+   [
+    76908,
+    -86.9,
+    0
+   ],
+   [
+    77008,
+    -26,
+    0.159
+   ],
+   [
+    77108,
+    -34.9,
+    0.116
+   ],
+   [
+    77208,
+    -27.9,
+    0.132
+   ],
+   [
+    77308,
+    -25.6,
+    0.172
+   ],
+   [
+    77408,
+    -64.2,
+    0.002
+   ],
+   [
+    77508,
+    -180,
+    0
+   ],
+   [
+    77608,
+    -25.6,
+    0.165
+   ],
+   [
+    77708,
+    -26.8,
+    0.167
+   ],
+   [
+    77808,
+    -25.6,
+    0.162
+   ],
+   [
+    77908,
     -41.9,
     0.026
    ],
    [
-    75007,
+    78008,
     -84.7,
     0
    ],
    [
-    75107,
+    78108,
     -180,
     0
    ],
    [
-    75207,
+    78208,
     -180,
     0
    ],
    [
-    75307,
+    78308,
     -180,
     0
    ],
    [
-    75407,
+    78408,
     -180,
     0
    ],
    [
-    75507,
+    78508,
     -180,
     0
    ],
    [
-    75607,
+    78608,
     -180,
     0
    ],
    [
-    75707,
+    78708,
     -180,
     0
    ],
    [
-    75807,
+    78808,
     -180,
     0
    ],
    [
-    75907,
+    78908,
     -180,
     0
    ],
    [
-    76007,
+    79009,
     -180,
     0
    ],
    [
-    76107,
+    79108,
     -180,
     0
    ],
    [
-    76207,
+    79208,
     -180,
     0
    ],
    [
-    76307,
+    79308,
     -180,
     0
    ],
    [
-    76407,
+    79408,
     -180,
     0
    ],
    [
-    76507,
+    79508,
     -180,
     0
    ],
    [
-    76607,
+    79608,
     -180,
     0
    ],
    [
-    76707,
+    79708,
     -180,
     0
    ],
    [
-    76807,
+    79808,
     -180,
     0
    ],
    [
-    76907,
+    79908,
     -180,
     0
    ],
    [
-    77007,
+    80008,
     -180,
     0
    ],
    [
-    77107,
+    80108,
     -180,
     0
    ],
    [
-    77207,
+    80208,
     -180,
     0
    ],
    [
-    77307,
+    80308,
     -180,
     0
    ],
    [
-    77407,
+    80408,
     -180,
     0
    ],
    [
-    77507,
+    80508,
     -180,
     0
    ],
    [
-    77607,
+    80608,
     -180,
     0
    ],
    [
-    77707,
+    80708,
     -180,
     0
    ],
    [
-    77807,
+    80808,
     -180,
     0
    ],
    [
-    77907,
+    80908,
     -180,
     0
    ],
    [
-    78007,
+    81008,
     -180,
     0
    ],
    [
-    78107,
+    81108,
     -180,
     0
    ],
    [
-    78207,
+    81208,
     -180,
     0
    ],
    [
-    78307,
+    81309,
     -180,
     0
    ],
    [
-    78407,
+    81408,
     -180,
     0
    ],
    [
-    78507,
+    81508,
     -180,
     0
    ],
    [
-    78607,
+    81608,
     -180,
     0
    ],
    [
-    78707,
+    81708,
     -180,
     0
    ],
    [
-    78807,
+    81808,
     -180,
     0
    ],
    [
-    78907,
+    81908,
     -180,
     0
    ],
    [
-    79007,
+    82008,
     -180,
     0
    ],
    [
-    79107,
+    82108,
     -180,
     0
    ],
    [
-    79207,
+    82208,
     -180,
     0
    ],
    [
-    79307,
+    82308,
     -180,
     0
    ],
    [
-    79407,
+    82408,
     -180,
     0
    ],
    [
-    79507,
+    82508,
     -180,
     0
    ],
    [
-    79607,
+    82608,
     -180,
     0
    ],
    [
-    79707,
-    -180,
-    0
-   ],
-   [
-    79807,
-    -180,
-    0
-   ],
-   [
-    79907,
-    -180,
-    0
-   ],
-   [
-    80007,
-    -180,
-    0
-   ],
-   [
-    80107,
-    -180,
-    0
-   ],
-   [
-    80207,
-    -180,
-    0
-   ],
-   [
-    80307,
-    -180,
-    0
-   ],
-   [
-    80407,
-    -180,
-    0
-   ],
-   [
-    80507,
-    -180,
-    0
-   ],
-   [
-    80607,
-    -180,
-    0
-   ],
-   [
-    80707,
-    -180,
-    0
-   ],
-   [
-    80807,
-    -180,
-    0
-   ],
-   [
-    80907,
-    -180,
-    0
-   ],
-   [
-    81007,
-    -180,
-    0
-   ],
-   [
-    81107,
-    -180,
-    0
-   ],
-   [
-    81207,
-    -180,
-    0
-   ],
-   [
-    81307,
-    -180,
-    0
-   ],
-   [
-    81407,
-    -180,
-    0
-   ],
-   [
-    81507,
-    -180,
-    0
-   ],
-   [
-    81607,
-    -180,
-    0
-   ],
-   [
-    81707,
-    -180,
-    0
-   ],
-   [
-    81807,
-    -180,
-    0
-   ],
-   [
-    81907,
-    -180,
-    0
-   ],
-   [
-    82007,
-    -180,
-    0
-   ],
-   [
-    82107,
-    -180,
-    0
-   ],
-   [
-    82207,
-    -180,
-    0
-   ],
-   [
-    82307,
-    -180,
-    0
-   ],
-   [
-    82407,
-    -180,
-    0
-   ],
-   [
-    82507,
+    82708,
     -180,
     0
    ]

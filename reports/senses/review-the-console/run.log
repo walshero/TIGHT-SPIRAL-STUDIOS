@@ -1,20 +1,36 @@
 eyes-selftest:   STUDIO EYES v3 · SELF-TEST
-eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
+eyes-selftest:   SELF-TEST PASSED — 43/43 canaries graded correctly.
+feel-selftest:   ok   feel-dead.html   expect ['F1', 'F3'] got ['F1', 'F3']
+feel-selftest:   ok   feel-live.html   expect PASS got PASS
+feel-selftest:   ok   feel-svg-scene.html expect PASS got PASS
+feel-selftest:   ok   feel-flung.html  expect ['F5'] got ['F5']
+feel-selftest:   FEEL PROBE SELF-TEST PASSED
+goal-selftest:   ok   route win    reached=True 
+goal-selftest:   ok   route lose   reached=True 
+goal-selftest:   ok   route stale  reached=False tap #noSuchButton not on screen
+goal-selftest:   ok   route idle   reached=False 
+goal-selftest:   ok   route typed  reached=True 
+goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
+goal-selftest: GOAL SELF-TEST PASSED
+access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest:   ok   access-good.html   expect none got none
+access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./review-the-console.html
-  SENSES CRAWL  review-the-console.html  md5 4e71bb8b018a2a395516cbd09d57abf2
-    states 23 · steps 120 · audio sources 90 · page errors 0 · external requests 0
+  SENSES CRAWL  review-the-console.html  md5 4f4458d47557cb3c48ca5ea6d976872a
+    states 25 · steps 120 · audio sources 90 · page errors 0 · external requests 0
     coverage FULL  6/6 screens reached: sc-hire, sc-play, sc-train, sc-rank, sc-flip-seat, sc-about
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-the-console/manifest.json
+-- goal routes
+  no goal routes yet (studio-senses/goal-routes/the-console.json)
 -- ears
-  STUDIO EARS · LAYER 1  review-the-console.html  md5 4e71bb8b018a2a395516cbd09d57abf2
+  STUDIO EARS · LAYER 1  review-the-console.html  md5 4f4458d47557cb3c48ca5ea6d976872a
   VERDICT  PASS
-    WARN  E5 SIGHT ALONE  7 of 22 state changes carry no sound, vibration or announcement: step 0 "Clock in"; step 10 "Continue →"; step 17 "Continue →"; step 24 "Continue →"; step 31 "Continue →"; step 34 "'Seen' receipts" .... [CITED] XAG 103.
-    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Release notifications', 'before_dbfs': -25.6, 'after_press_dbfs': -180, 'action_spent': False, 'after_second_press_dbfs': -25.6}
-    fact  channels: {'state_changes': 22, 'with_sound': 0, 'with_vibration': 0, 'with_announcement': 15, 'sight_only': 7}
-    fact  level: {'peak_linear': 0.1721, 'rms_max_dbfs': -25.5}
+    WARN  E5 SIGHT ALONE  9 of 24 state changes carry no sound, vibration or announcement: step 0 "Clock in"; step 10 "Continue →"; step 17 "Continue →"; step 23 "Continue →"; step 30 "Continue →"; step 33 "'Seen' receipts" .... [CITED] XAG 103.
+    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Release notifications', 'before_dbfs': -25.6, 'after_press_dbfs': -180, 'action_spent': False, 'after_second_press_dbfs': -25.5}
+    fact  channels: {'state_changes': 24, 'with_sound': 0, 'with_vibration': 0, 'with_announcement': 15, 'sight_only': 9}
+    fact  level: {'peak_linear': 0.172, 'rms_max_dbfs': -25.5}
 -- fingers play
-  STUDIO FINGERS · PLAY  review-the-console.html  md5 4e71bb8b018a2a395516cbd09d57abf2  (120 taps, 23 states)
-  WARN  P2 path in view: 'About the photos' (sc-hire -> sc-about) needed a scroll
+  STUDIO FINGERS · PLAY  review-the-console.html  md5 4f4458d47557cb3c48ca5ea6d976872a  (120 taps, 25 states)
   VERDICT PASS
 -- feedback floor
   STUDIO FINGERS · FEEDBACK FLOOR  ./review-the-console.html  (4 viewports x 12 taps)
@@ -25,20 +41,20 @@ eyes-selftest:   SELF-TEST PASSED — 41/41 canaries graded correctly.
 -- feel
   FEEL PROBE  review-the-console.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
     == PASS
+-- access
+  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
   PASS ./review-the-console.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
-         ESCAPED_TEXT [default x2.0] span.tsp-labchip "LAB" leaves header.se-chrome by 46px on the X axis. A word outside its box is a word the reader has to chase.
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-the-console.html  md5 4e71bb8b018a2a395516cbd09d57abf2
-    sighted.md 289 lines · ear.md 254 lines · fingers-states.json: 0 under-floor targets across 23 states
+  PERSONAS  review-the-console.html  md5 4f4458d47557cb3c48ca5ea6d976872a
+    sighted.md 303 lines · ear.md 264 lines · fingers-states.json: 0 under-floor targets across 25 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-the-console; they predict, the founder's play grades)
 exit=1
