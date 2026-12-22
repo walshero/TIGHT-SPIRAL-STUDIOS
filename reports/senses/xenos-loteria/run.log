@@ -17,7 +17,7 @@ access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./xenos-loteria.html
   SENSES CRAWL  xenos-loteria.html  md5 62f9e4fd47d80d0df7f6149f6877181e
-    states 19 · steps 101 · audio sources 22 · page errors 0 · external requests 0
+    states 35 · steps 120 · audio sources 31 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-loteria/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- goal routes
@@ -26,18 +26,18 @@ access-selftest: ACCESS SELF-TEST PASSED
   STUDIO EARS · LAYER 1  xenos-loteria.html  md5 62f9e4fd47d80d0df7f6149f6877181e
   VERDICT  PASS
     WARN  E2 MUTE RESTORE UNTESTED  "Next clue (N)" was used up before the last press, so turning sound back on could not be heard.
-    WARN  E5 SIGHT ALONE  12 of 18 state changes carry no sound, vibration or announcement: step 0 "Sit down and play"; step 4 "Clue 2. This is great exerci"; step 17 "Row 3, column 1: tractor"; step 25 "Clue 1. My dad says you can "; step 31 "Clue 1. At work, this one we"; step 35 "Clue 1. This one has two leg" .... [CITED] XAG 103.
-    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Next clue (N)', 'before_dbfs': -48.6, 'after_press_dbfs': -180, 'action_spent': True, 'after_second_press_dbfs': -180}
-    fact  channels: {'state_changes': 18, 'with_sound': 6, 'with_vibration': 0, 'with_announcement': 1, 'sight_only': 12}
-    fact  level: {'peak_linear': 0.1456, 'rms_max_dbfs': -25.8}
+    WARN  E5 SIGHT ALONE  24 of 34 state changes carry no sound, vibration or announcement: step 0 "Sit down and play"; step 4 "Clue 2. My uncle says this i"; step 21 "Row 4, column 1: horse, on t"; step 25 "Clue 1. You can sit here."; step 31 "Clue 1. This has wheels."; step 34 "Clue 1. My aunt says she alw" .... [CITED] XAG 103.
+    fact  mute: {'found': True, 'control': 'Sound on', 'kind': 'oneshot', 'action': 'Next clue (N)', 'before_dbfs': -43.1, 'after_press_dbfs': -180, 'action_spent': True, 'after_second_press_dbfs': -180}
+    fact  channels: {'state_changes': 34, 'with_sound': 10, 'with_vibration': 0, 'with_announcement': 1, 'sight_only': 24}
+    fact  level: {'peak_linear': 0.1457, 'rms_max_dbfs': -26.1}
 -- fingers play
-  STUDIO FINGERS · PLAY  xenos-loteria.html  md5 62f9e4fd47d80d0df7f6149f6877181e  (101 taps, 19 states)
+  STUDIO FINGERS · PLAY  xenos-loteria.html  md5 62f9e4fd47d80d0df7f6149f6877181e  (120 taps, 35 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  xenos-loteria.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 974  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 979  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap summary: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -75,6 +75,6 @@ access-selftest: ACCESS SELF-TEST PASSED
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  xenos-loteria.html  md5 62f9e4fd47d80d0df7f6149f6877181e
-    sighted.md 242 lines · ear.md 216 lines · fingers-states.json: 0 under-floor targets across 19 states
+    sighted.md 373 lines · ear.md 315 lines · fingers-states.json: 0 under-floor targets across 35 states
 == SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/xenos-loteria; they predict, the founder's play grades)
 exit=0

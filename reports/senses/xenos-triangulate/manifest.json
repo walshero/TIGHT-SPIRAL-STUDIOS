@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-17T23:20:42+0000",
+ "crawled": "2026-12-22T20:17:45+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -440,7 +440,7 @@
      "inView": true
     }
    ],
-   "text": "Triangulate\nTime 9:59\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
+   "text": "Triangulate\nTime 9:58\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
    "headings": [
     "Triangulate"
    ]
@@ -526,7 +526,7 @@
      "inView": true
     }
    ],
-   "text": "Triangulate\nTime 9:58\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
+   "text": "Triangulate\nTime 9:57\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
    "headings": [
     "Triangulate"
    ]
@@ -534,7 +534,7 @@
   {
    "n": 5,
    "sig": "8d439ac8da5f",
-   "reached_by": "step 9: Captions",
+   "reached_by": "step 10: Captions",
    "png": "states/05.png",
    "aria": "states/05.aria.txt",
    "screen": "",
@@ -612,7 +612,7 @@
      "inView": true
     }
    ],
-   "text": "Triangulate\nTime 9:58\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
+   "text": "Triangulate\nTime 9:55\nScore 0\nCleared 0%\nHear again\nCaptions\nSlow ledges\nTurn your phone sideways for a bigger board.\nhow heavy you are\n\nRebuilt for Tight Spiral Studios from the 2013 Xenos Triangulate code and word lists. Stone look after the Glyphs ruin; picture: Xenos Isle and the 2013 market painting. Spanish words and the level 2 meanings are studio drafts for review.",
    "headings": [
     "Triangulate"
    ]
@@ -626,7 +626,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 1633,
+   "t_click": 1994,
    "box": [
     16,
     207,
@@ -647,7 +647,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2202,
+   "t_click": 2694,
    "box": [
     88,
     315,
@@ -668,7 +668,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2768,
+   "t_click": 3377,
    "box": [
     31,
     369,
@@ -689,7 +689,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3467,
+   "t_click": 4420,
    "box": [
     88,
     426,
@@ -710,7 +710,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4036,
+   "t_click": 5119,
    "box": [
     205,
     426,
@@ -731,7 +731,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4602,
+   "t_click": 5821,
    "box": [
     31,
     484,
@@ -752,14 +752,14 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5368,
+   "t_click": 7052,
    "box": [
     159,
     98,
     121,
     46
    ],
-   "text_changed": false,
+   "text_changed": true,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -773,7 +773,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5949,
+   "t_click": 7787,
    "box": [
     16,
     151,
@@ -794,7 +794,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6670,
+   "t_click": 8957,
    "box": [
     130,
     151,
@@ -810,19 +810,19 @@
   },
   {
    "n": 9,
-   "label": "Captions",
+   "label": "Hear again",
    "from": 4,
-   "to": 5,
-   "new_state": true,
+   "to": 4,
+   "new_state": false,
    "needs_scroll": false,
-   "t_click": 7404,
+   "t_click": 10111,
    "box": [
-    16,
-    151,
-    106,
+    159,
+    98,
+    121,
     46
    ],
-   "text_changed": false,
+   "text_changed": true,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -831,16 +831,16 @@
   },
   {
    "n": 10,
-   "label": "Slow ledges",
-   "from": 5,
-   "to": 2,
-   "new_state": false,
+   "label": "Captions",
+   "from": 4,
+   "to": 5,
+   "new_state": true,
    "needs_scroll": false,
-   "t_click": 8200,
+   "t_click": 10828,
    "box": [
-    130,
+    16,
     151,
-    133,
+    106,
     46
    ],
    "text_changed": true,
@@ -853,11 +853,11 @@
   {
    "n": 11,
    "label": "Slow ledges",
-   "from": 2,
-   "to": 5,
+   "from": 5,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8783,
+   "t_click": 12000,
    "box": [
     130,
     151,
@@ -873,33 +873,12 @@
   },
   {
    "n": 12,
-   "label": "Slow ledges",
-   "from": 5,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 9372,
-   "box": [
-    130,
-    151,
-    133,
-    46
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 13,
    "label": "Hear again",
    "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9966,
+   "t_click": 12731,
    "box": [
     159,
     98,
@@ -914,18 +893,39 @@
    "vibrate": []
   },
   {
-   "n": 14,
-   "label": "Triangulate board",
+   "n": 13,
+   "label": "Captions",
    "from": 2,
-   "to": 2,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10551,
+   "t_click": 13449,
    "box": [
     16,
-    282,
-    368,
-    236
+    151,
+    106,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 14,
+   "label": "Slow ledges",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 14180,
+   "box": [
+    130,
+    151,
+    133,
+    46
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -937,11 +937,116 @@
   {
    "n": 15,
    "label": "Hear again",
-   "from": 2,
-   "to": 2,
+   "from": 4,
+   "to": 4,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11133,
+   "t_click": 14897,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 16,
+   "label": "Slow ledges",
+   "from": 4,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 15613,
+   "box": [
+    130,
+    151,
+    133,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 17,
+   "label": "Hear again",
+   "from": 3,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 16358,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 18,
+   "label": "Hear again",
+   "from": 3,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 17086,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 19,
+   "label": "Hear again",
+   "from": 3,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 17808,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 20,
+   "label": "Hear again",
+   "from": 3,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 18524,
    "box": [
     159,
     98,
@@ -956,123 +1061,18 @@
    "vibrate": []
   },
   {
-   "n": 16,
-   "label": "Captions",
-   "from": 2,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 11717,
-   "box": [
-    16,
-    151,
-    106,
-    46
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 17,
-   "label": "Triangulate board",
-   "from": 3,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 12302,
-   "box": [
-    16,
-    282,
-    368,
-    236
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 18,
-   "label": "Captions",
-   "from": 3,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 12901,
-   "box": [
-    16,
-    151,
-    106,
-    46
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 19,
-   "label": "Triangulate board",
-   "from": 2,
-   "to": 2,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 13483,
-   "box": [
-    16,
-    282,
-    368,
-    236
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 20,
-   "label": "Captions",
-   "from": 2,
-   "to": 3,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 14102,
-   "box": [
-    16,
-    151,
-    106,
-    46
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
    "n": 21,
-   "label": "Slow ledges",
+   "label": "Triangulate board",
    "from": 3,
-   "to": 4,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14700,
+   "t_click": 19250,
    "box": [
-    130,
-    151,
-    133,
-    46
+    16,
+    282,
+    368,
+    236
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1084,11 +1084,11 @@
   {
    "n": 22,
    "label": "Triangulate board",
-   "from": 4,
-   "to": 4,
+   "from": 3,
+   "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15385,
+   "t_click": 19967,
    "box": [
     16,
     282,
@@ -1104,19 +1104,19 @@
   },
   {
    "n": 23,
-   "label": "Slow ledges",
-   "from": 4,
-   "to": 3,
+   "label": "Captions",
+   "from": 3,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15968,
+   "t_click": 20681,
    "box": [
-    130,
+    16,
     151,
-    133,
+    106,
     46
    ],
-   "text_changed": true,
+   "text_changed": false,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -1126,11 +1126,11 @@
   {
    "n": 24,
    "label": "Triangulate board",
-   "from": 3,
-   "to": 3,
+   "from": 2,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16552,
+   "t_click": 21412,
    "box": [
     16,
     282,
@@ -1147,18 +1147,18 @@
   {
    "n": 25,
    "label": "Slow ledges",
-   "from": 3,
-   "to": 4,
+   "from": 2,
+   "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17136,
+   "t_click": 22149,
    "box": [
     130,
     151,
     133,
     46
    ],
-   "text_changed": false,
+   "text_changed": true,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -1168,11 +1168,11 @@
   {
    "n": 26,
    "label": "Triangulate board",
-   "from": 4,
-   "to": 4,
+   "from": 5,
+   "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17703,
+   "t_click": 22880,
    "box": [
     16,
     282,
@@ -1188,17 +1188,17 @@
   },
   {
    "n": 27,
-   "label": "Triangulate board",
-   "from": 4,
-   "to": 4,
+   "label": "Slow ledges",
+   "from": 5,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18269,
+   "t_click": 23612,
    "box": [
-    16,
-    282,
-    368,
-    236
+    130,
+    151,
+    133,
+    46
    ],
    "text_changed": false,
    "oneshot_sounds": [],
@@ -1209,17 +1209,17 @@
   },
   {
    "n": 28,
-   "label": "Hear again",
-   "from": 4,
-   "to": 4,
+   "label": "Triangulate board",
+   "from": 2,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18850,
+   "t_click": 24333,
    "box": [
-    159,
-    98,
-    121,
-    46
+    16,
+    282,
+    368,
+    236
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1230,12 +1230,54 @@
   },
   {
    "n": 29,
-   "label": "Hear again",
-   "from": 4,
-   "to": 4,
+   "label": "Triangulate board",
+   "from": 2,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19419,
+   "t_click": 25050,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 30,
+   "label": "Triangulate board",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 25779,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 31,
+   "label": "Hear again",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 26510,
    "box": [
     159,
     98,
@@ -1250,62 +1292,20 @@
    "vibrate": []
   },
   {
-   "n": 30,
-   "label": "Captions",
-   "from": 4,
-   "to": 5,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 19986,
-   "box": [
-    16,
-    151,
-    106,
-    46
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 31,
-   "label": "Captions",
-   "from": 5,
-   "to": 4,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 20569,
-   "box": [
-    16,
-    151,
-    106,
-    46
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
    "n": 32,
-   "label": "Captions",
-   "from": 4,
-   "to": 5,
+   "label": "Triangulate board",
+   "from": 2,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21136,
+   "t_click": 27250,
    "box": [
     16,
-    151,
-    106,
-    46
+    282,
+    368,
+    236
    ],
-   "text_changed": false,
+   "text_changed": true,
    "oneshot_sounds": [],
    "loops_started": 0,
    "media": [],
@@ -1314,17 +1314,17 @@
   },
   {
    "n": 33,
-   "label": "Slow ledges",
-   "from": 5,
+   "label": "Triangulate board",
+   "from": 2,
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21702,
+   "t_click": 27974,
    "box": [
-    130,
-    151,
-    133,
-    46
+    16,
+    282,
+    368,
+    236
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1335,12 +1335,96 @@
   },
   {
    "n": 34,
-   "label": "Slow ledges",
+   "label": "Triangulate board",
    "from": 2,
-   "to": 5,
+   "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22269,
+   "t_click": 28703,
+   "box": [
+    16,
+    282,
+    368,
+    236
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 35,
+   "label": "Captions",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 29417,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 36,
+   "label": "Captions",
+   "from": 3,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30136,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 37,
+   "label": "Captions",
+   "from": 2,
+   "to": 3,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 30867,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 38,
+   "label": "Slow ledges",
+   "from": 3,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 31602,
    "box": [
     130,
     151,
@@ -1355,18 +1439,18 @@
    "vibrate": []
   },
   {
-   "n": 35,
-   "label": "Triangulate board",
-   "from": 5,
+   "n": 39,
+   "label": "Captions",
+   "from": 4,
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22836,
+   "t_click": 32319,
    "box": [
     16,
-    282,
-    368,
-    236
+    151,
+    106,
+    46
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -1376,18 +1460,207 @@
    "vibrate": []
   },
   {
-   "n": 36,
+   "n": 40,
+   "label": "Captions",
+   "from": 5,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 33054,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 41,
+   "label": "Hear again",
+   "from": 4,
+   "to": 4,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 33767,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 42,
+   "label": "Captions",
+   "from": 4,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 34500,
+   "box": [
+    16,
+    151,
+    106,
+    46
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 43,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35231,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 44,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 35966,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 45,
    "label": "Triangulate board",
    "from": 5,
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23402,
+   "t_click": 36692,
    "box": [
     16,
     282,
     368,
     236
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 46,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 37407,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 47,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 38126,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 48,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 38856,
+   "box": [
+    159,
+    98,
+    121,
+    46
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 49,
+   "label": "Hear again",
+   "from": 5,
+   "to": 5,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 39573,
+   "box": [
+    159,
+    98,
+    121,
+    46
    ],
    "text_changed": false,
    "oneshot_sounds": [],
@@ -1591,7 +1864,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1634,
+  "first_gesture_ms": 2011.2999999999884,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

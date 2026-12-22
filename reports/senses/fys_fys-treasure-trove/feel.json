@@ -1,17 +1,14 @@
 {
  "build": "./fys_fys-treasure-trove.html",
- "taps": 10,
- "answered": 10,
+ "taps": 12,
+ "answered": 12,
  "median_first_ms": 60,
- "frames": 1109,
+ "frames": 1259,
  "p50_ms": 16.7,
- "p95_ms": 16.7,
+ "p95_ms": 16.8,
  "longest_task_ms": 0,
  "halts": [],
- "warns": [
-  "could not tap a: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
-  "could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -"
- ],
+ "warns": [],
  "rows": [
   {
    "control": "a",
@@ -62,6 +59,12 @@
    "ambient": 0.0
   },
   {
+   "control": "a",
+   "label": "The Logbook\nFaculty voices fro",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
    "control": "summary",
    "label": "Open the welcome-letter templa",
    "first_ms": 60,
@@ -70,6 +73,12 @@
   {
    "control": "a",
    "label": "Back to the map legend",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "Back",
    "first_ms": 60,
    "ambient": 0.0
   }

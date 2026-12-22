@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — fys_fys-treasure-trove.html
 
-build fys_fys-treasure-trove.html · md5 128696dff855b38735c45c737b8b0e8a · crawled 2026-12-17T22:58:37+0000 · viewport 400x840
+build fys_fys-treasure-trove.html · md5 9534e111500e8fdbd1da1288480d8b20 · crawled 2026-12-22T20:02:19+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -22,7 +22,7 @@ Tab stops: Skip to the map legend (contents) -> The studio -> The cabinet -> The
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - banner "The FYS Treasure Trove title map":
   - img "An illustrated treasure map of an island archipelago representing the First-Year Seminar program, with a compass rose, dotted route, and an X marking the trove.": "N"
   - text: MassBay Community College · First-Year Seminar
@@ -62,7 +62,7 @@ Tab stops: Skip to the map legend (contents) -> The studio -> The cabinet -> The
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - banner "The FYS Treasure Trove title map":
   - img "An illustrated treasure map of an island archipelago representing the First-Year Seminar program, with a compass rose, dotted route, and an X marking the trove.": "N"
   - text: MassBay Community College · First-Year Seminar
@@ -102,7 +102,7 @@ Tab stops: Skip to the map legend (contents) -> The studio -> The cabinet -> The
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - banner "The FYS Treasure Trove title map":
   - img "An illustrated treasure map of an island archipelago representing the First-Year Seminar program, with a compass rose, dotted route, and an X marking the trove.": "N"
   - text: MassBay Community College · First-Year Seminar

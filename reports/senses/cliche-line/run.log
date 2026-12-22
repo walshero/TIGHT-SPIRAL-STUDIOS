@@ -22,7 +22,7 @@ access-selftest: ACCESS SELF-TEST PASSED
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-line/manifest.json
 -- goal routes
   ROUTE wave (Masher) REACHED #waveScreen in 19.8 s, 35 inputs
-  ROUTE over (Struggler) REACHED #overScreen in 181.4 s, 1 inputs
+  ROUTE over (Struggler) REACHED #overScreen in 181.3 s, 1 inputs
   coverage with routes FULL  3/3
 -- ears
   STUDIO EARS · LAYER 1  cliche-line.html  md5 80ed25f21c7806bc249ff35651aa3581
@@ -34,7 +34,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- feel
   FEEL PROBE  cliche-line.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 320  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 295  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under div#startScreen.screen in this state, so a tap cannot reach it
     WARN F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)
     == PASS

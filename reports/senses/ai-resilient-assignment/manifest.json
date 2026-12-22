@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-17T22:53:18+0000",
+ "crawled": "2026-12-22T20:00:08+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -702,7 +702,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\nAnswer the checks to see where the assignment stands.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowed for specific stages only\nSTANCE C\nNot permitted on this work\nIF LIMITED \u2014 WHICH STAGES ARE ALLOWED?\nWHERE STUDENTS DISCLOSE\nQUESTIONS GO TO\n\nThe draft below assembles from your stance and fields. Edit it freely once you copy it \u2014 thi",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\nAnswer the checks to see where the assignment stands.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowed for specific stages only\nSTANCE C\nNot permitted on this work\nIF LIMITED \u2014 WHICH STAGES ARE ALLOWED?\nWHERE STUDENTS DISCLOSE\nQUESTIONS GO TO\n\nThe draft below assembles from your stance and fields. Edit it freely once you copy it \u2014 thi",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -1407,7 +1407,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n2 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowed for specific stages only\nSTANCE C\nNot permitted on this work\nIF LIMITED \u2014 WHICH STAGES ARE ALLOWED?\nWHERE STUDENTS DISCLOSE\nQUESTIONS GO TO\n\nThe draft below assembles from your stance and fields. Edit it freely once you copy it \u2014 this is ",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n2 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowed for specific stages only\nSTANCE C\nNot permitted on this work\nIF LIMITED \u2014 WHICH STAGES ARE ALLOWED?\nWHERE STUDENTS DISCLOSE\nQUESTIONS GO TO\n\nThe draft below assembles from your stance and fields. Edit it freely once you copy it \u2014 this is ",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -2112,7 +2112,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n1 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n1 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -2817,7 +2817,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -3522,7 +3522,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -4227,7 +4227,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -4932,7 +4932,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -5637,7 +5637,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -6342,7 +6342,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n2 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowed for specific stages only\nSTANCE C\nNot permitted on this work\nIF LIMITED \u2014 WHICH STAGES ARE ALLOWED?\nWHERE STUDENTS DISCLOSE\nQUESTIONS GO TO\n\nThe draft below assembles from your stance and fields. Edit it freely once you copy it \u2014 this is ",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n2 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowed for specific stages only\nSTANCE C\nNot permitted on this work\nIF LIMITED \u2014 WHICH STAGES ARE ALLOWED?\nWHERE STUDENTS DISCLOSE\nQUESTIONS GO TO\n\nThe draft below assembles from your stance and fields. Edit it freely once you copy it \u2014 this is ",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -7047,7 +7047,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n1 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n1 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -7752,7 +7752,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -8457,7 +8457,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n0 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -9162,7 +9162,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n2 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowed for specific stages only\nSTANCE C\nNot permitted on this work\nIF LIMITED \u2014 WHICH STAGES ARE ALLOWED?\nWHERE STUDENTS DISCLOSE\nQUESTIONS GO TO\n\nThe draft below assembles from your stance and fields. Edit it freely once you copy it \u2014 this is ",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n2 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowed for specific stages only\nSTANCE C\nNot permitted on this work\nIF LIMITED \u2014 WHICH STAGES ARE ALLOWED?\nWHERE STUDENTS DISCLOSE\nQUESTIONS GO TO\n\nThe draft below assembles from your stance and fields. Edit it freely once you copy it \u2014 this is ",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -9867,7 +9867,7 @@
      "inView": false
     }
    ],
-   "text": "Home\n\nLast updated December 17, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n1 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
+   "text": "Home\n\nLast updated December 22, 2026\n\u00b7 v3 d25ebb4\n\nTIGHT SPIRAL PRODUCTIONS \u00b7 MASSBAY FACULTY \u00b7 ISLO 1 & 3\n\nMake the assignment AI-resilient \u2014 and say so on the syllabus.\n\nStudents are using AI whether or not we've said anything. The fix isn't detection \u2014 it's assignment design that rewards the thinking AI can't do for them, plus a clear policy so no one has to guess. Run your assignment through seven checks, get concrete redesign moves for the exposed ones, and draft a student-facing GenAI policy you can paste into a syllabus.\n\nEverything you type stays in this page. No account, no network, nothing saved anywhere but your screen.\n\nWhy this exists. MassBay's own English assessment reports found that while students widely use GenAI (about 48% for ideas, 38% for language, 42% for editing), 30% said it wasn't discussed in class, 60% not in the syllabus, and 75% not in the assignment instructions \u2014 and many feared being misread as dishonest. Silence is the gap. This tool closes it on both ends: the assignment and the syllabus.\n\nThe assignment\nCOURSE\nASSIGNMENT\nFACULTY\nThe seven-check AI-resilience audit\nANSWER EACH\n1\nNorms named\n\nDoes the assignment itself state what AI use is allowed and require students to disclose it?\n\nBUILT IN\nPARTLY\nNOT YET\nREDESIGN MOVE\nAdd one line to the assignment naming permitted and not-permitted uses, plus a required disclosure. The reports found ~75% of assignments said nothing \u2014 silence is the exact gap students named, and it's the cheapest fix here.\n2\nProcess collected\n\nAre drafts, outlines, notes, or annotations submitted and actually counted toward the grade?\n\nBUILT IN\nPARTLY\nNOT YET\n3\nVoice baseline\n\nIs any part of the writing produced in a monitored setting \u2014 in class, timed, or handwritten?\n\nBUILT IN\nPARTLY\nNOT YET\n4\nLocal anchor\n\nMust the response draw on the student's own experience or a specific class moment AI wasn't in the room for?\n\nBUILT IN\nPARTLY\nNOT YET\n5\nSources pinned\n\nMust students engage particular assigned texts or library sources, cited to specific pages?\n\nBUILT IN\nPARTLY\nNOT YET\n6\nReasoning shown\n\nDoes the task ask students to explain their choices, their reasoning, or what they revised and why?\n\nBUILT IN\nPARTLY\nNOT YET\n7\nGrade the thinking\n\nDoes the grade reward thinking and revision, not only a clean, polished final product?\n\nBUILT IN\nPARTLY\nNOT YET\n1 / 14\n1 of 7 checks answered \u2014 finish for a full read.\nThe syllabus GenAI policy\nPICK A STANCE, THEN EDIT\nSTANCE A\nEncouraged, with disclosure\nSTANCE B\nAllowe",
    "headings": [
     "Make the assignment AI-resilient \u2014 and say so on the syllabus.",
     "The assignment",
@@ -9888,7 +9888,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 1839,
+   "t_click": 1891,
    "box": [
     57,
     398,
@@ -9909,7 +9909,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2489,
+   "t_click": 2538,
    "box": [
     204,
     398,
@@ -9930,7 +9930,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 3140,
+   "t_click": 3191,
    "box": [
     57,
     450,
@@ -9951,7 +9951,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 4147,
+   "t_click": 4201,
    "box": [
     41,
     390,
@@ -9972,7 +9972,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4801,
+   "t_click": 4838,
    "box": [
     41,
     458,
@@ -9993,7 +9993,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5449,
+   "t_click": 5485,
    "box": [
     41,
     525,
@@ -10014,7 +10014,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 6441,
+   "t_click": 6478,
    "box": [
     22,
     398,
@@ -10037,7 +10037,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7092,
+   "t_click": 7128,
    "box": [
     184,
     398,
@@ -10058,7 +10058,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7650,
+   "t_click": 7688,
    "box": [
     41,
     -15,
@@ -10079,7 +10079,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8208,
+   "t_click": 8248,
    "box": [
     22,
     398,
@@ -10100,7 +10100,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 9131,
+   "t_click": 9173,
    "box": [
     57,
     398,
@@ -10121,7 +10121,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 9766,
+   "t_click": 9818,
    "box": [
     204,
     398,
@@ -10142,7 +10142,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 10421,
+   "t_click": 10456,
    "box": [
     57,
     450,
@@ -10163,7 +10163,7 @@
    "to": 11,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 11428,
+   "t_click": 11465,
    "box": [
     41,
     390,
@@ -10184,7 +10184,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 12068,
+   "t_click": 12104,
    "box": [
     57,
     -8,
@@ -10205,7 +10205,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 12626,
+   "t_click": 12662,
    "box": [
     41,
     390,
@@ -10226,7 +10226,7 @@
    "to": 12,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 13540,
+   "t_click": 13578,
    "box": [
     57,
     398,
@@ -10247,7 +10247,7 @@
    "to": 13,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 14183,
+   "t_click": 14217,
    "box": [
     204,
     398,
@@ -10268,7 +10268,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14836,
+   "t_click": 14854,
    "box": [
     57,
     398,
@@ -10289,7 +10289,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15394,
+   "t_click": 15412,
    "box": [
     204,
     398,
@@ -10310,7 +10310,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15951,
+   "t_click": 15972,
    "box": [
     57,
     398,
@@ -10331,7 +10331,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16511,
+   "t_click": 16532,
    "box": [
     204,
     398,
@@ -10352,7 +10352,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17068,
+   "t_click": 17090,
    "box": [
     57,
     398,
@@ -10373,7 +10373,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 17626,
+   "t_click": 17649,
    "box": [
     204,
     398,
@@ -10394,7 +10394,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18182,
+   "t_click": 18207,
    "box": [
     57,
     398,
@@ -10415,7 +10415,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 18740,
+   "t_click": 18765,
    "box": [
     204,
     398,
@@ -10436,7 +10436,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19298,
+   "t_click": 19324,
    "box": [
     57,
     398,
@@ -10457,7 +10457,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19856,
+   "t_click": 19884,
    "box": [
     204,
     398,
@@ -10478,7 +10478,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20414,
+   "t_click": 20442,
    "box": [
     57,
     398,
@@ -10499,7 +10499,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 20973,
+   "t_click": 21000,
    "box": [
     204,
     398,
@@ -10520,7 +10520,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21530,
+   "t_click": 21559,
    "box": [
     57,
     398,
@@ -10541,7 +10541,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22088,
+   "t_click": 22117,
    "box": [
     204,
     398,
@@ -10562,7 +10562,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22645,
+   "t_click": 22676,
    "box": [
     57,
     398,
@@ -10583,7 +10583,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23203,
+   "t_click": 23235,
    "box": [
     204,
     398,
@@ -10604,7 +10604,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 23761,
+   "t_click": 23794,
    "box": [
     57,
     398,
@@ -10625,7 +10625,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 24319,
+   "t_click": 24352,
    "box": [
     204,
     398,
@@ -10646,7 +10646,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 24877,
+   "t_click": 24912,
    "box": [
     57,
     398,
@@ -10667,7 +10667,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25434,
+   "t_click": 25469,
    "box": [
     204,
     398,
@@ -10688,7 +10688,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25992,
+   "t_click": 26028,
    "box": [
     57,
     398,
@@ -10709,7 +10709,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26549,
+   "t_click": 26587,
    "box": [
     204,
     398,
@@ -10730,7 +10730,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27106,
+   "t_click": 27147,
    "box": [
     57,
     398,
@@ -10751,7 +10751,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27664,
+   "t_click": 27706,
    "box": [
     204,
     398,
@@ -10772,7 +10772,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28222,
+   "t_click": 28265,
    "box": [
     57,
     398,
@@ -10793,7 +10793,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28779,
+   "t_click": 28824,
    "box": [
     204,
     398,
@@ -10814,7 +10814,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29338,
+   "t_click": 29384,
    "box": [
     57,
     398,
@@ -10835,7 +10835,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29896,
+   "t_click": 29944,
    "box": [
     204,
     398,
@@ -10856,7 +10856,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 30455,
+   "t_click": 30506,
    "box": [
     57,
     398,
@@ -10877,7 +10877,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31013,
+   "t_click": 31065,
    "box": [
     204,
     398,
@@ -10898,7 +10898,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 31571,
+   "t_click": 31624,
    "box": [
     57,
     398,
@@ -10919,7 +10919,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 32128,
+   "t_click": 32184,
    "box": [
     204,
     398,
@@ -10940,7 +10940,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 32686,
+   "t_click": 32743,
    "box": [
     57,
     398,
@@ -10961,7 +10961,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33244,
+   "t_click": 33302,
    "box": [
     204,
     398,
@@ -10982,7 +10982,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33808,
+   "t_click": 33870,
    "box": [
     57,
     398,
@@ -11003,7 +11003,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34367,
+   "t_click": 34430,
    "box": [
     204,
     398,
@@ -11024,7 +11024,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34925,
+   "t_click": 34989,
    "box": [
     57,
     398,
@@ -11045,7 +11045,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35484,
+   "t_click": 35548,
    "box": [
     204,
     398,
@@ -11066,7 +11066,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36042,
+   "t_click": 36108,
    "box": [
     57,
     398,
@@ -11087,7 +11087,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36600,
+   "t_click": 36667,
    "box": [
     204,
     398,
@@ -11108,7 +11108,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37158,
+   "t_click": 37226,
    "box": [
     57,
     398,
@@ -11129,7 +11129,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37716,
+   "t_click": 37786,
    "box": [
     204,
     398,
@@ -11150,7 +11150,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38275,
+   "t_click": 38347,
    "box": [
     57,
     398,
@@ -11171,7 +11171,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38833,
+   "t_click": 38906,
    "box": [
     204,
     398,
@@ -11192,7 +11192,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39392,
+   "t_click": 39466,
    "box": [
     57,
     398,
@@ -11213,7 +11213,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 39951,
+   "t_click": 40026,
    "box": [
     204,
     398,
@@ -11234,7 +11234,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40509,
+   "t_click": 40584,
    "box": [
     57,
     398,
@@ -11255,7 +11255,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41068,
+   "t_click": 41143,
    "box": [
     204,
     398,
@@ -11276,7 +11276,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41628,
+   "t_click": 41701,
    "box": [
     57,
     398,
@@ -11297,7 +11297,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42190,
+   "t_click": 42260,
    "box": [
     204,
     398,
@@ -11318,7 +11318,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42749,
+   "t_click": 42818,
    "box": [
     57,
     398,
@@ -11339,7 +11339,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43307,
+   "t_click": 43377,
    "box": [
     204,
     398,
@@ -11360,7 +11360,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 43866,
+   "t_click": 43936,
    "box": [
     57,
     398,
@@ -11381,7 +11381,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44424,
+   "t_click": 44496,
    "box": [
     204,
     398,
@@ -11402,7 +11402,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44982,
+   "t_click": 45055,
    "box": [
     57,
     398,
@@ -11423,7 +11423,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45540,
+   "t_click": 45614,
    "box": [
     204,
     398,
@@ -11444,7 +11444,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46099,
+   "t_click": 46173,
    "box": [
     57,
     398,
@@ -11465,7 +11465,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46656,
+   "t_click": 46732,
    "box": [
     204,
     398,
@@ -11486,7 +11486,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47214,
+   "t_click": 47290,
    "box": [
     57,
     398,
@@ -11507,7 +11507,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47771,
+   "t_click": 47850,
    "box": [
     204,
     398,
@@ -11528,7 +11528,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48330,
+   "t_click": 48408,
    "box": [
     57,
     398,
@@ -11549,7 +11549,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48888,
+   "t_click": 48967,
    "box": [
     204,
     398,
@@ -11570,7 +11570,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 49445,
+   "t_click": 49526,
    "box": [
     57,
     398,
@@ -11591,7 +11591,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50003,
+   "t_click": 50085,
    "box": [
     204,
     398,
@@ -11612,7 +11612,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50561,
+   "t_click": 50643,
    "box": [
     57,
     398,
@@ -11633,7 +11633,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51118,
+   "t_click": 51202,
    "box": [
     204,
     398,
@@ -11654,7 +11654,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51676,
+   "t_click": 51762,
    "box": [
     57,
     398,
@@ -11675,7 +11675,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52234,
+   "t_click": 52321,
    "box": [
     204,
     398,
@@ -11696,7 +11696,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52792,
+   "t_click": 52880,
    "box": [
     57,
     398,
@@ -11717,7 +11717,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53350,
+   "t_click": 53438,
    "box": [
     204,
     398,
@@ -11738,7 +11738,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53908,
+   "t_click": 53997,
    "box": [
     57,
     398,
@@ -11759,7 +11759,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 54466,
+   "t_click": 54556,
    "box": [
     204,
     398,
@@ -11780,7 +11780,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55024,
+   "t_click": 55116,
    "box": [
     57,
     398,
@@ -11801,7 +11801,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55582,
+   "t_click": 55676,
    "box": [
     204,
     398,
@@ -11822,7 +11822,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56139,
+   "t_click": 56237,
    "box": [
     57,
     398,
@@ -11843,7 +11843,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56697,
+   "t_click": 56797,
    "box": [
     204,
     398,
@@ -11864,7 +11864,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57255,
+   "t_click": 57358,
    "box": [
     57,
     398,
@@ -11885,7 +11885,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57813,
+   "t_click": 57918,
    "box": [
     204,
     398,
@@ -11906,7 +11906,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58371,
+   "t_click": 58478,
    "box": [
     57,
     398,
@@ -11927,7 +11927,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58928,
+   "t_click": 59040,
    "box": [
     204,
     398,
@@ -11948,7 +11948,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59486,
+   "t_click": 59601,
    "box": [
     57,
     398,
@@ -11969,7 +11969,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60044,
+   "t_click": 60163,
    "box": [
     204,
     398,
@@ -11990,7 +11990,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60602,
+   "t_click": 60724,
    "box": [
     57,
     398,
@@ -12011,7 +12011,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61161,
+   "t_click": 61285,
    "box": [
     204,
     398,
@@ -12032,7 +12032,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61718,
+   "t_click": 61846,
    "box": [
     57,
     398,
@@ -12053,7 +12053,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62277,
+   "t_click": 62405,
    "box": [
     204,
     398,
@@ -12074,7 +12074,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62835,
+   "t_click": 62965,
    "box": [
     57,
     398,
@@ -12095,7 +12095,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63393,
+   "t_click": 63525,
    "box": [
     204,
     398,
@@ -12116,7 +12116,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63951,
+   "t_click": 64086,
    "box": [
     57,
     398,
@@ -12137,7 +12137,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 64508,
+   "t_click": 64646,
    "box": [
     204,
     398,
@@ -12158,7 +12158,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 65066,
+   "t_click": 65206,
    "box": [
     57,
     398,
@@ -12179,7 +12179,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 65624,
+   "t_click": 65766,
    "box": [
     204,
     398,
@@ -12200,7 +12200,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66182,
+   "t_click": 66325,
    "box": [
     57,
     398,
@@ -12221,7 +12221,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66740,
+   "t_click": 66885,
    "box": [
     204,
     398,
@@ -12242,7 +12242,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67299,
+   "t_click": 67444,
    "box": [
     57,
     398,
@@ -12263,7 +12263,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67857,
+   "t_click": 68003,
    "box": [
     204,
     398,
@@ -12284,7 +12284,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68415,
+   "t_click": 68562,
    "box": [
     57,
     398,
@@ -12305,7 +12305,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68973,
+   "t_click": 69121,
    "box": [
     204,
     398,
@@ -12326,7 +12326,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69532,
+   "t_click": 69680,
    "box": [
     57,
     398,
@@ -12347,7 +12347,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70089,
+   "t_click": 70239,
    "box": [
     204,
     398,
@@ -12368,7 +12368,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70646,
+   "t_click": 70798,
    "box": [
     57,
     398,
@@ -12389,7 +12389,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71204,
+   "t_click": 71359,
    "box": [
     204,
     398,
@@ -12610,7 +12610,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1841,
+  "first_gesture_ms": 1894,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

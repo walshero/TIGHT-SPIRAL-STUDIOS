@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — score-the-room.html
 
-build score-the-room.html · md5 b6395e765ddf785654945cc812885f6a · crawled 2026-12-17T23:03:45+0000 · viewport 400x840
+build score-the-room.html · md5 b6395e765ddf785654945cc812885f6a · crawled 2026-12-22T20:08:15+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -9,77 +9,77 @@ screenshot: states/00.png
 headings: ['Score the room — read a delivery, not just a transcript.', 'The Career Switch']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
 
 ## State 1  (reached by: step 1: TWO · ORGANIZATION The Food Pantry)
 screenshot: states/01.png
 headings: ['Score the room — read a delivery, not just a transcript.', 'The Food Pantry']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
 
 ## State 2  (reached by: step 2: THREE · MESSAGE The Commute)
 screenshot: states/02.png
 headings: ['Score the room — read a delivery, not just a transcript.', 'The Commute']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
 
 ## State 3  (reached by: step 3: FOUR · SUPPORT The Tutoring Pitch)
 screenshot: states/03.png
 headings: ['Score the room — read a delivery, not just a transcript.', 'The Tutoring Pitch']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
 
 ## State 4  (reached by: step 4: Score 4)
 screenshot: states/04.png
 headings: ['Score the room — read a delivery, not just a transcript.', 'The Tutoring Pitch']
 controls in view: ['The studio', 'The cabinet', 'Score 4', 'Score 3', 'Score 2', 'Score 1', 'Meet the normed score', '‹ Back', 'See your calibration ›', 'Back to the iSLO Suite', 'Home — studio front door']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
 
 ## State 5  (reached by: step 5: Score 3)
 screenshot: states/05.png
 headings: ['Score the room — read a delivery, not just a transcript.', 'The Tutoring Pitch']
 controls in view: ['The studio', 'The cabinet', 'Score 4', 'Score 3', 'Score 2', 'Score 1', 'Meet the normed score', '‹ Back', 'See your calibration ›', 'Back to the iSLO Suite', 'Home — studio front door']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
 
 ## State 6  (reached by: step 6: Score 2)
 screenshot: states/06.png
 headings: ['Score the room — read a delivery, not just a transcript.', 'The Tutoring Pitch']
 controls in view: ['The studio', 'The cabinet', 'Score 4', 'Score 3', 'Score 2', 'Score 1', 'Meet the normed score', '‹ Back', 'See your calibration ›', 'Back to the iSLO Suite', 'Home — studio front door']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
 
 ## State 7  (reached by: step 7: Score 1)
 screenshot: states/07.png
 headings: ['Score the room — read a delivery, not just a transcript.', 'The Tutoring Pitch']
 controls in view: ['The studio', 'The cabinet', 'Score 4', 'Score 3', 'Score 2', 'Score 1', 'Meet the normed score', '‹ Back', 'See your calibration ›', 'Back to the iSLO Suite', 'Home — studio front door']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
 
 ## State 8  (reached by: step 8: Meet the normed score)
 screenshot: states/08.png
 headings: ['Score the room — read a delivery, not just a transcript.', 'The Tutoring Pitch']
 controls in view: ['The studio', 'The cabinet', 'Score 4', 'Score 3', 'Score 2', 'Score 1', 'Meet the normed score']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
 
 ## State 9  (reached by: step 10: Next ›)
 screenshot: states/09.png
 headings: ['Score the room — read a delivery, not just a transcript.', 'The Tutoring Pitch']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
 
 ## State 10  (reached by: step 11: See your calibration ›)
 screenshot: states/10.png
 headings: ['Score the room — read a delivery, not just a transcript.', 'How close were you to the rubric?', 'WHAT "THE ROOM" IS REALLY MEASURING']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 1 — THE ORAL HALF OF COMMUNICATION /  / Score the room — read a delivery, not just a transcript. /  / A talk is more than its words. Here you read a short delivery — what was said, and how it was said (pace, pauses, eye contact, fillers) — and score it on the college's oral-communication rubric. Then you meet the normed score and see how close you landed. /  / No microphone, no recording, nothing stored. And it never scores accent or dialect — only the choices a speaker can change. That's the honest way to
 
 ## Steps (what was tapped, where it led)
 

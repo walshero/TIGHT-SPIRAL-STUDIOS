@@ -1,5 +1,5 @@
 {
- "stamp": "build the-tell.html \u00b7 md5 04a3de34268d60a8fa8b957060f1fd2a \u00b7 crawled 2026-12-17T23:06:11+0000 \u00b7 viewport 400x840",
+ "stamp": "build the-tell.html \u00b7 md5 cf064ab275af9b2657b3fb27831b0a11 \u00b7 crawled 2026-12-22T20:11:27+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -48,7 +48,7 @@
   },
   {
    "state": 2,
-   "controls_in_view": 5,
+   "controls_in_view": 6,
    "under_tap_floor": [
     [
      "A prior reader tagged this. Ca",
@@ -73,7 +73,7 @@
   },
   {
    "state": 3,
-   "controls_in_view": 12,
+   "controls_in_view": 13,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -104,32 +104,7 @@
   },
   {
    "state": 4,
-   "controls_in_view": 7,
-   "under_tap_floor": [
-    [
-     "walshero@gmail.com",
-     137,
-     15
-    ]
-   ],
-   "above_thumb_arc": [
-    [
-     "The studio",
-     9
-    ],
-    [
-     "The cabinet",
-     9
-    ],
-    [
-     "A prior reader tagged this. Ca",
-     213
-    ]
-   ]
-  },
-  {
-   "state": 5,
-   "controls_in_view": 5,
+   "controls_in_view": 6,
    "under_tap_floor": [
     [
      "A prior reader tagged this. Ca",
@@ -154,8 +129,8 @@
    ]
   },
   {
-   "state": 6,
-   "controls_in_view": 12,
+   "state": 5,
+   "controls_in_view": 13,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -185,8 +160,8 @@
    ]
   },
   {
-   "state": 7,
-   "controls_in_view": 7,
+   "state": 6,
+   "controls_in_view": 8,
    "under_tap_floor": [
     [
      "A prior reader tagged this. Ca",
@@ -219,15 +194,9 @@
    ]
   },
   {
-   "state": 8,
-   "controls_in_view": 7,
-   "under_tap_floor": [
-    [
-     "walshero@gmail.com",
-     137,
-     15
-    ]
-   ],
+   "state": 7,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "The studio",
@@ -239,7 +208,7 @@
     ],
     [
      "A prior reader tagged this. Ca",
-     25
+     79
     ]
    ]
   }
@@ -256,15 +225,15 @@
   "Interior Weather the felt-state made vis": 9,
   "Stakes Signal why it matters, what could": 10,
   "Turn / Shift the moment it changes direc": 11,
-  "Not yet": 12,
-  "Read it the other way": 14,
-  "Overpacked Suitcase a detail that may no": 16,
-  "Floating Camera unsure where we are or w": 17,
-  "Blurry Stakes unsure what is at risk her": 18,
-  "Dropped Thread felt important, then vani": 19,
-  "Emotional Static feelings do not match t": 20,
-  "Stock Footage Moment generic, not specif": 21,
-  "Driving Too Fast an important beat feels": 22,
-  "Info Dump a block of info stalls momentu": 23
+  "Read it the other way": 12,
+  "Overpacked Suitcase a detail that may no": 14,
+  "Floating Camera unsure where we are or w": 15,
+  "Blurry Stakes unsure what is at risk her": 16,
+  "Dropped Thread felt important, then vani": 17,
+  "Emotional Static feelings do not match t": 18,
+  "Stock Footage Moment generic, not specif": 19,
+  "Driving Too Fast an important beat feels": 20,
+  "Info Dump a block of info stalls momentu": 21,
+  "Not yet": 22
  }
 }

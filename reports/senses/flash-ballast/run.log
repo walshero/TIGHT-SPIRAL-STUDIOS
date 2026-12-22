@@ -16,24 +16,23 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./flash-ballast.html
-  SENSES CRAWL  flash-ballast.html  md5 16dbfb567e3e8661cdec1057b9e13a9b
+  SENSES CRAWL  flash-ballast.html  md5 cd367bc3a217276735291f07f4584eb8
     states 20 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  3/3 screens reached: scene, play, reveal
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/flash-ballast/manifest.json
 -- goal routes
   no goal routes yet (studio-senses/goal-routes/flash-ballast.json)
 -- ears
-  STUDIO EARS · LAYER 1  flash-ballast.html  md5 16dbfb567e3e8661cdec1057b9e13a9b
+  STUDIO EARS · LAYER 1  flash-ballast.html  md5 cd367bc3a217276735291f07f4584eb8
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  flash-ballast.html  md5 16dbfb567e3e8661cdec1057b9e13a9b  (120 taps, 20 states)
-  HALT  P2 path in view: 'Walk up to the balloon →' (scene -> play) needed a scroll
-  VERDICT HALT
+  STUDIO FINGERS · PLAY  flash-ballast.html  md5 cd367bc3a217276735291f07f4584eb8  (120 taps, 20 states)
+  VERDICT PASS
 -- feel
   FEEL PROBE  flash-ballast.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- access
   access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
@@ -43,7 +42,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- eyes
     === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  flash-ballast.html  md5 16dbfb567e3e8661cdec1057b9e13a9b
+  PERSONAS  flash-ballast.html  md5 cd367bc3a217276735291f07f4584eb8
     sighted.md 268 lines · ear.md 238 lines · fingers-states.json: 139 under-floor targets across 20 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/flash-ballast; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/flash-ballast; they predict, the founder's play grades)
+exit=0

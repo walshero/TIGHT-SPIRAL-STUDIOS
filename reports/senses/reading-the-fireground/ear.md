@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — reading-the-fireground.html
 
-build reading-the-fireground.html · md5 4e365216fb8e56ba16dee10af7d00d37 · crawled 2026-12-17T23:00:35+0000 · viewport 400x840
+build reading-the-fireground.html · md5 4e365216fb8e56ba16dee10af7d00d37 · crawled 2026-12-22T20:06:41+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -23,7 +23,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Reading the Fireground":
     - paragraph: Fireground calibration
@@ -52,7 +52,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Under Load":
     - img "A tall apartment building at night, its right half standing and its left half fallen into a dark mound of rubble, seen through the soft dark ring of RP vision.":
@@ -84,7 +84,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -123,7 +123,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -168,7 +168,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -213,7 +213,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -258,7 +258,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -303,7 +303,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -348,7 +348,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -393,7 +393,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -438,7 +438,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -479,7 +479,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -520,7 +520,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -561,7 +561,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -602,7 +602,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -643,7 +643,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -684,7 +684,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -725,7 +725,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Voices are coming from the rubble near the base of the standing wall. Your crew wants to go straight to them. What is your first move?":
     - paragraph: Decision 1 of 3
@@ -766,7 +766,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -806,7 +806,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -846,7 +846,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -886,7 +886,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -926,7 +926,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -966,7 +966,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -1006,7 +1006,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -1046,7 +1046,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -1086,7 +1086,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -1126,7 +1126,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -1166,7 +1166,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -1206,7 +1206,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -1246,7 +1246,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -1286,7 +1286,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -1326,7 +1326,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "You have a marked collapse zone and a reachable void where a survivor is trapped under stacked slabs. The slabs above the void are resting on debris, not on anything engineered. Reaching the survivor means working under them. What now?":
     - paragraph: Decision 2 of 3
@@ -1366,7 +1366,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1405,7 +1405,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1443,7 +1443,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1481,7 +1481,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1519,7 +1519,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1557,7 +1557,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1594,7 +1594,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1631,7 +1631,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1668,7 +1668,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1705,7 +1705,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1742,7 +1742,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1779,7 +1779,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1816,7 +1816,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1853,7 +1853,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "Hours in. More crews have arrived and are working multiple voids across the pile. Nobody has one picture of who is where, what's been marked, and which structures are cleared. A second crew starts into a void you haven't assessed. What do you do?":
     - paragraph: Decision 3 of 3
@@ -1890,7 +1890,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "What this case can and can't teach you":
     - paragraph: The record
@@ -1935,7 +1935,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "What this case can and can't teach you":
     - paragraph: The record
@@ -1975,7 +1975,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "The crew's calibration":
     - paragraph: Facilitator mode
@@ -2034,7 +2034,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "The crew's calibration":
     - paragraph: Facilitator mode
@@ -2093,7 +2093,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "The crew's calibration":
     - paragraph: Facilitator mode
@@ -2152,7 +2152,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "The crew's calibration":
     - paragraph: Facilitator mode
@@ -2211,7 +2211,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "The crew's calibration":
     - paragraph: Facilitator mode
@@ -2270,7 +2270,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "The crew's calibration":
     - paragraph: Facilitator mode
@@ -2329,7 +2329,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "The crew's calibration":
     - paragraph: Facilitator mode
@@ -2388,7 +2388,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "The crew's calibration":
     - paragraph: Facilitator mode
@@ -2447,7 +2447,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "The crew's calibration":
     - paragraph: Facilitator mode
@@ -2506,7 +2506,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "The crew's calibration":
     - paragraph: Facilitator mode
@@ -2565,7 +2565,7 @@ The walk CYCLES every 9 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026 · v13 d701f4e
+- paragraph: Last updated December 22, 2026 · v13 d701f4e
 - main:
   - region "The crew's calibration":
     - paragraph: Facilitator mode

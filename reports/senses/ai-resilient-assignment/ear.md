@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — ai-resilient-assignment.html
 
-build ai-resilient-assignment.html · md5 e81dd8c38922408908902b98213ff481 · crawled 2026-12-17T22:53:18+0000 · viewport 400x840
+build ai-resilient-assignment.html · md5 e81dd8c38922408908902b98213ff481 · crawled 2026-12-22T20:00:08+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -16,7 +16,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -56,7 +56,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -96,7 +96,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -134,7 +134,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -172,7 +172,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -210,7 +210,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -248,7 +248,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -286,7 +286,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -324,7 +324,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -364,7 +364,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -402,7 +402,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -440,7 +440,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -478,7 +478,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3
@@ -518,7 +518,7 @@ Tab stops: Home — studio front door ->  ->  ->  -> BUILT IN -> PARTLY -> NOT Y
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A student crosses a bridge of planks they laid themselves, over a gorge filled with identical gray tiles."
   - paragraph: Tight Spiral Productions · MassBay faculty · iSLO 1 & 3

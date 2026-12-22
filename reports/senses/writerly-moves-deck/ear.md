@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — writerly-moves-deck.html
 
-build writerly-moves-deck.html · md5 07b8a10b799ac754b9b97a6b4bf69209 · crawled 2026-12-17T23:10:37+0000 · viewport 400x840
+build writerly-moves-deck.html · md5 07b8a10b799ac754b9b97a6b4bf69209 · crawled 2026-12-22T20:16:40+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -627,15 +627,17 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather, front of card":
-    - img "Cut-paper picture for Interior Weather"
-    - text: Workshop Diagnostic
+  - article "Honne & Tatemae, front of card":
+    - img "Cut-paper picture for Honne & Tatemae"
+    - text: Core Craft
     - button "Change the picture"
-    - heading "Interior Weather" [level=2]
+    - heading "Honne & Tatemae" [level=2]
     - button "Edit Move name"
-    - paragraph: What is going on inside the character
+    - paragraph: Inner truth vs. public mask; the engine of subtext
     - button "Edit One-line hook"
-    - text: No. 18 / 30
+    - paragraph: from your EN210 exercise
+    - button "Edit Small note under the hook"
+    - text: No. 12 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -658,7 +660,53 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Shuffled
 ```
 
-## State 14  (reached by: step 18: Deck tools)
+## State 14  (reached by: step 18: Edit Small note under the hook)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Honne & Tatemae, front of card":
+    - img "Cut-paper picture for Honne & Tatemae"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Honne & Tatemae" [level=2]
+    - button "Edit Move name"
+    - paragraph: Inner truth vs. public mask; the engine of subtext
+    - button "Edit One-line hook"
+    - text: Small note under the hook
+    - textbox "Small note under the hook": from your EN210 exercise
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 12 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Shuffled
+```
+
+## State 15  (reached by: step 19: Deck tools)
 ```
 - banner:
   - link "The cabinet":
@@ -682,12 +730,12 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Deck tools"
   - region "Deck tools":
     - heading "This card" [level=2]
-    - paragraph: Interior Weather
+    - paragraph: Honne & Tatemae
     - paragraph:
       - text: Group
       - combobox "Group":
-        - option "Core Craft"
-        - option "Workshop Diagnostic" [selected]
+        - option "Core Craft" [selected]
+        - option "Workshop Diagnostic"
         - option "Drafty Air"
         - option "Cliché Clinic"
     - button "Edit the small note under the hook"
@@ -707,10 +755,10 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - heading "How this deck works" [level=2]
     - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
     - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
-    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads 
 ```
 
-## State 15  (reached by: step 19: Edit the small note under the hook)
+## State 16  (reached by: step 20: Edit the small note under the hook)
 ```
 - banner:
   - link "The cabinet":
@@ -720,20 +768,20 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather, front of card":
-    - img "Cut-paper picture for Interior Weather"
-    - text: Workshop Diagnostic
+  - article "Honne & Tatemae, front of card":
+    - img "Cut-paper picture for Honne & Tatemae"
+    - text: Core Craft
     - button "Change the picture"
-    - heading "Interior Weather" [level=2]
+    - heading "Honne & Tatemae" [level=2]
     - button "Edit Move name"
-    - paragraph: What is going on inside the character
+    - paragraph: Inner truth vs. public mask; the engine of subtext
     - button "Edit One-line hook"
     - text: Small note under the hook
-    - textbox "Small note under the hook"
+    - textbox "Small note under the hook": from your EN210 exercise
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - text: No. 18 / 30
+    - text: No. 12 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -756,7 +804,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Shuffled
 ```
 
-## State 16  (reached by: step 20: Change the picture)
+## State 17  (reached by: step 21: Change the picture)
 ```
 - banner:
   - link "The cabinet":
@@ -779,7 +827,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Shuffle"
     - button "Deck tools"
   - region "Choose a picture":
-    - heading "Pick a picture for Interior Weather" [level=2]
+    - heading "Pick a picture for Honne & Tatemae" [level=2]
     - paragraph: Tap a picture. It saves right away and takes you back to the card.
     - button "First Domino"
     - button "Character North Star"
@@ -792,13 +840,13 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Residue Beat"
     - button "Retroactive Setup"
     - button "Status Drift"
-    - button "Honne & Tatemae"
+    - button "Honne & Tatemae" [pressed]
     - button "Anchor in Reality"
     - button "Character Hunger"
     - button "Friction / Obstacle"
     - button "Micro-Tension"
     - button "World Detail That Matters"
-    - button "Interior Weather" [pressed]
+    - button "Interior Weather"
     - button "Stakes Signal"
     - button "Turn / Shift"
     - button "Overpacked Suitcase"
@@ -819,7 +867,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Shuffled
 ```
 
-## State 17  (reached by: step 21: First Domino)
+## State 18  (reached by: step 22: First Domino)
 ```
 - banner:
   - link "The cabinet":
@@ -829,15 +877,17 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather, front of card":
-    - img "Cut-paper picture for Interior Weather"
-    - text: Workshop Diagnostic
+  - article "Honne & Tatemae, front of card":
+    - img "Cut-paper picture for Honne & Tatemae"
+    - text: Core Craft
     - button "Change the picture"
-    - heading "Interior Weather" [level=2]
+    - heading "Honne & Tatemae" [level=2]
     - button "Edit Move name"
-    - paragraph: What is going on inside the character
+    - paragraph: Inner truth vs. public mask; the engine of subtext
     - button "Edit One-line hook"
-    - text: No. 18 / 30
+    - paragraph: from your EN210 exercise
+    - button "Edit Small note under the hook"
+    - text: No. 12 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -860,7 +910,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Picture changed
 ```
 
-## State 18  (reached by: step 22: Edit Move name)
+## State 19  (reached by: step 23: Edit Move name)
 ```
 - banner:
   - link "The cabinet":
@@ -870,17 +920,19 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather, front of card":
-    - img "Cut-paper picture for Interior Weather"
-    - text: Workshop Diagnostic
+  - article "Honne & Tatemae, front of card":
+    - img "Cut-paper picture for Honne & Tatemae"
+    - text: Core Craft
     - button "Change the picture"
     - text: Move name
-    - textbox "Move name": Interior Weather
+    - textbox "Move name": Honne & Tatemae
     - button "Done"
     - button "Cancel"
-    - paragraph: What is going on inside the character
+    - paragraph: Inner truth vs. public mask; the engine of subtext
     - button "Edit One-line hook"
-    - text: No. 18 / 30
+    - paragraph: from your EN210 exercise
+    - button "Edit Small note under the hook"
+    - text: No. 12 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -903,7 +955,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Picture changed
 ```
 
-## State 19  (reached by: step 24: Edit One-line hook)
+## State 20  (reached by: step 25: Edit One-line hook)
 ```
 - banner:
   - link "The cabinet":
@@ -913,18 +965,20 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather, front of card":
-    - img "Cut-paper picture for Interior Weather"
-    - text: Workshop Diagnostic
+  - article "Honne & Tatemae, front of card":
+    - img "Cut-paper picture for Honne & Tatemae"
+    - text: Core Craft
     - button "Change the picture"
-    - heading "Interior Weather" [level=2]
+    - heading "Honne & Tatemae" [level=2]
     - button "Edit Move name"
     - text: One-line hook
-    - textbox "One-line hook": What is going on inside the character
+    - textbox "One-line hook": Inner truth vs. public mask; the engine of subtext
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - text: No. 18 / 30
+    - paragraph: from your EN210 exercise
+    - button "Edit Small note under the hook"
+    - text: No. 12 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -947,7 +1001,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 20  (reached by: step 26: Turn over)
+## State 21  (reached by: step 27: Edit Small note under the hook)
 ```
 - banner:
   - link "The cabinet":
@@ -957,69 +1011,21 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather, back of card":
-    - img "Small picture for Interior Weather"
-    - paragraph: Workshop Diagnostic
-    - heading "Interior Weather" [level=2]
-    - paragraph: What it is
-    - paragraph: "Shows what is going on inside: thought, feeling, judgment, rationalizing, surprise."
-    - button "Edit What it is"
-    - paragraph: Try this
-    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
-    - button "Edit Try this"
-    - paragraph: Literary lens
-    - paragraph: No lens yet
-    - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 18 / 30
-    - button "Turn back"
-  - button "Previous card": Back
-  - button "Next card"
-  - navigation "Deck controls":
-    - text: Group
-    - combobox "Group":
-      - option "All cards (30)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (6)"
-      - option "Cliché Clinic (4)"
-    - button "Browse"
-    - button "Pencils on" [pressed]
-    - button "Shuffle"
-    - button "Deck tools"
-- navigation "Page navigation":
-  - link "Back to the arcade":
-    - /url: arcade.html
-- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
-- status: Saved
-```
-
-## State 21  (reached by: step 27: Edit What it is)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - text: IN BUILD
-  - 'button "Mode: Light. Tap for Dark."'
-- heading "Writerly Moves v1.0" [level=1]
-- main:
-  - article "Interior Weather, back of card":
-    - img "Small picture for Interior Weather"
-    - paragraph: Workshop Diagnostic
-    - heading "Interior Weather" [level=2]
-    - text: What it is
-    - textbox "What it is": "Shows what is going on inside: thought, feeling, judgment, rationalizing, surprise."
+  - article "Honne & Tatemae, front of card":
+    - img "Cut-paper picture for Honne & Tatemae"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Honne & Tatemae" [level=2]
+    - button "Edit Move name"
+    - paragraph: Inner truth vs. public mask; the engine of subtext
+    - button "Edit One-line hook"
+    - text: Small note under the hook
+    - textbox "Small note under the hook": from your EN210 exercise
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - paragraph: Try this
-    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
-    - button "Edit Try this"
-    - paragraph: Literary lens
-    - paragraph: No lens yet
-    - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 18 / 30
-    - button "Turn back"
+    - text: No. 12 / 30
+    - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
   - navigation "Deck controls":
@@ -1051,157 +1057,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather, back of card":
-    - img "Small picture for Interior Weather"
-    - paragraph: Workshop Diagnostic
-    - heading "Interior Weather" [level=2]
-    - paragraph: What it is
-    - paragraph: Add a definition
-    - button "Edit What it is"
-    - paragraph: Try this
-    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
-    - button "Edit Try this"
-    - paragraph: Literary lens
-    - paragraph: No lens yet
-    - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 18 / 30
-    - button "Turn back"
-  - button "Previous card": Back
-  - button "Next card"
-  - navigation "Deck controls":
-    - text: Group
-    - combobox "Group":
-      - option "All cards (30)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (6)"
-      - option "Cliché Clinic (4)"
-    - button "Browse"
-    - button "Pencils on" [pressed]
-    - button "Shuffle"
-    - button "Deck tools"
-- navigation "Page navigation":
-  - link "Back to the arcade":
-    - /url: arcade.html
-- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
-- status: Cleared
-```
-
-## State 23  (reached by: step 29: Edit Try this)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - text: IN BUILD
-  - 'button "Mode: Light. Tap for Dark."'
-- heading "Writerly Moves v1.0" [level=1]
-- main:
-  - article "Interior Weather, back of card":
-    - img "Small picture for Interior Weather"
-    - paragraph: Workshop Diagnostic
-    - heading "Interior Weather" [level=2]
-    - paragraph: What it is
-    - paragraph: Add a definition
-    - button "Edit What it is"
-    - text: Try this
-    - textbox "Try this": "Test: Could we guess the emotional state from this alone? Show it through what they notice."
-    - button "Done"
-    - button "Cancel"
-    - button "Clear this field"
-    - paragraph: Literary lens
-    - paragraph: No lens yet
-    - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 18 / 30
-    - button "Turn back"
-  - button "Previous card": Back
-  - button "Next card"
-  - navigation "Deck controls":
-    - text: Group
-    - combobox "Group":
-      - option "All cards (30)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (6)"
-      - option "Cliché Clinic (4)"
-    - button "Browse"
-    - button "Pencils on" [pressed]
-    - button "Shuffle"
-    - button "Deck tools"
-- navigation "Page navigation":
-  - link "Back to the arcade":
-    - /url: arcade.html
-- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
-- status: Cleared
-```
-
-## State 24  (reached by: step 30: Edit Literary lens (quote; use " / " between lines))
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - text: IN BUILD
-  - 'button "Mode: Light. Tap for Dark."'
-- heading "Writerly Moves v1.0" [level=1]
-- main:
-  - article "Interior Weather, back of card":
-    - img "Small picture for Interior Weather"
-    - paragraph: Workshop Diagnostic
-    - heading "Interior Weather" [level=2]
-    - paragraph: What it is
-    - paragraph: Add a definition
-    - button "Edit What it is"
-    - paragraph: Try this
-    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
-    - button "Edit Try this"
-    - text: Literary lens (quote; use " / " between lines)
-    - textbox "Literary lens (quote; use \" / \" between lines)"
-    - button "Done"
-    - button "Cancel"
-    - button "Clear this field"
-    - text: No. 18 / 30
-    - button "Turn back"
-  - button "Previous card": Back
-  - button "Next card"
-  - navigation "Deck controls":
-    - text: Group
-    - combobox "Group":
-      - option "All cards (30)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (6)"
-      - option "Cliché Clinic (4)"
-    - button "Browse"
-    - button "Pencils on" [pressed]
-    - button "Shuffle"
-    - button "Deck tools"
-- navigation "Page navigation":
-  - link "Back to the arcade":
-    - /url: arcade.html
-- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
-- status: Cleared
-```
-
-## State 25  (reached by: step 32: Previous card)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - text: IN BUILD
-  - 'button "Mode: Light. Tap for Dark."'
-- heading "Writerly Moves v1.0" [level=1]
-- main:
-  - article "Noticeable Info Dump, front of card":
-    - img "Cut-paper picture for Noticeable Info Dump"
-    - text: Drafty Air
+  - article "Honne & Tatemae, front of card":
+    - img "Cut-paper picture for Honne & Tatemae"
+    - text: Core Craft
     - button "Change the picture"
-    - heading "Noticeable Info Dump" [level=2]
+    - heading "Honne & Tatemae" [level=2]
     - button "Edit Move name"
-    - paragraph: Exposition stalling momentum
+    - paragraph: Inner truth vs. public mask; the engine of subtext
     - button "Edit One-line hook"
-    - text: No. 26 / 30
+    - text: No. 12 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1224,7 +1088,238 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 26  (reached by: step 34: Browse)
+## State 23  (reached by: step 29: Turn over)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Honne & Tatemae, back of card":
+    - img "Small picture for Honne & Tatemae"
+    - paragraph: Core Craft
+    - heading "Honne & Tatemae" [level=2]
+    - paragraph: What it is
+    - paragraph: The gap between inner truth (honne) and public mask (tatemae). Subtext lives in that gap.
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: Write a dialogue where the spoken words are the mask and the body language is the truth.
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 12 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 24  (reached by: step 30: Edit What it is)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Honne & Tatemae, back of card":
+    - img "Small picture for Honne & Tatemae"
+    - paragraph: Core Craft
+    - heading "Honne & Tatemae" [level=2]
+    - text: What it is
+    - textbox "What it is": The gap between inner truth (honne) and public mask (tatemae). Subtext lives in that gap.
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - paragraph: Try this
+    - paragraph: Write a dialogue where the spoken words are the mask and the body language is the truth.
+    - button "Edit Try this"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 12 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 25  (reached by: step 31: Edit Try this)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Honne & Tatemae, back of card":
+    - img "Small picture for Honne & Tatemae"
+    - paragraph: Core Craft
+    - heading "Honne & Tatemae" [level=2]
+    - paragraph: What it is
+    - paragraph: The gap between inner truth (honne) and public mask (tatemae). Subtext lives in that gap.
+    - button "Edit What it is"
+    - text: Try this
+    - textbox "Try this": Write a dialogue where the spoken words are the mask and the body language is the truth.
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - paragraph: Literary lens
+    - paragraph: No lens yet
+    - button "Edit Literary lens (quote; use \" / \" between lines)"
+    - text: No. 12 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 26  (reached by: step 32: Edit Literary lens (quote; use " / " between lines))
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Honne & Tatemae, back of card":
+    - img "Small picture for Honne & Tatemae"
+    - paragraph: Core Craft
+    - heading "Honne & Tatemae" [level=2]
+    - paragraph: What it is
+    - paragraph: The gap between inner truth (honne) and public mask (tatemae). Subtext lives in that gap.
+    - button "Edit What it is"
+    - paragraph: Try this
+    - paragraph: Write a dialogue where the spoken words are the mask and the body language is the truth.
+    - button "Edit Try this"
+    - text: Literary lens (quote; use " / " between lines)
+    - textbox "Literary lens (quote; use \" / \" between lines)"
+    - button "Done"
+    - button "Cancel"
+    - button "Clear this field"
+    - text: No. 12 / 30
+    - button "Turn back"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 27  (reached by: step 34: Previous card)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Floating Camera, front of card":
+    - img "Cut-paper picture for Floating Camera"
+    - text: Drafty Air
+    - button "Change the picture"
+    - heading "Floating Camera" [level=2]
+    - button "Edit Move name"
+    - paragraph: Lost POV or ungrounded space
+    - button "Edit One-line hook"
+    - text: No. 22 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 28  (reached by: step 36: Browse)
 ```
 - banner:
   - link "The cabinet":
@@ -1247,43 +1342,43 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Shuffle"
     - button "Deck tools"
   - region "All cards in this group":
-    - button "Interior Weather Workshop Diagnostic · edited"
+    - button "Honne & Tatemae Core Craft · edited"
+    - button "Character Hunger Workshop Diagnostic"
+    - button "Interior Weather Workshop Diagnostic"
+    - button "Driving Too Fast Drafty Air"
+    - button "Noticeable Info Dump Drafty Air"
+    - button "Overpacked Suitcase Drafty Air"
+    - button "Anchor in Reality Workshop Diagnostic"
+    - button "Retroactive Setup Core Craft"
     - button "Friction / Obstacle Workshop Diagnostic"
+    - button "Kishōtenketsu Turn Core Craft"
+    - button "First Thought, Fourth Try Cliché Clinic"
+    - button "Start After the Storm Core Craft"
     - button "Make the Familiar Strange Cliché Clinic"
-    - button "Dropped Thread Drafty Air"
-    - button "Misbelief Engine Core Craft"
-    - button "Stock Footage Moment Drafty Air"
+    - button "Micro-Tension Workshop Diagnostic"
     - button "World Detail That Matters Workshop Diagnostic"
+    - button "The Disclosure Map Core Craft"
+    - button "Dropped Thread Drafty Air"
     - button "Residue Beat Core Craft"
     - button "Stakes Signal Workshop Diagnostic"
-    - button "First Thought, Fourth Try Cliché Clinic"
-    - button "Turn / Shift Workshop Diagnostic"
-    - button "Concrete Over Cloudy Cliché Clinic"
-    - button "Micro-Tension Workshop Diagnostic"
-    - button "Frictive Want Core Craft"
-    - button "Honne & Tatemae Core Craft"
-    - button "Driving Too Fast Drafty Air"
-    - button "Overpacked Suitcase Drafty Air"
-    - button "The Disclosure Map Core Craft"
-    - button "Character Hunger Workshop Diagnostic"
-    - button "Kishōtenketsu Turn Core Craft"
-    - button "Anchor in Reality Workshop Diagnostic"
+    - button "Status Drift Core Craft"
+    - button "The Mind's Eye Core Craft"
     - button "Character North Star Core Craft"
     - button "Body Knows Best Cliché Clinic"
-    - button "Start After the Storm Core Craft"
-    - button "Floating Camera Drafty Air"
-    - button "Retroactive Setup Core Craft"
-    - button "The Mind's Eye Core Craft"
     - button "First Domino Core Craft · edited"
-    - button "Status Drift Core Craft"
-    - button "Noticeable Info Dump Drafty Air"
+    - button "Concrete Over Cloudy Cliché Clinic"
+    - button "Misbelief Engine Core Craft"
+    - button "Turn / Shift Workshop Diagnostic"
+    - button "Stock Footage Moment Drafty Air"
+    - button "Frictive Want Core Craft"
+    - button "Floating Camera Drafty Air"
 - navigation "Page navigation":
   - link "Back to the arcade":
     - /url: arcade.html
 - contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Not
 ```
 
-## State 27  (reached by: step 36: Pencils on)
+## State 29  (reached by: step 37: Honne & Tatemae Core Craft · edited)
 ```
 - banner:
   - link "The cabinet":
@@ -1293,12 +1388,53 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather, front of card":
-    - img "Cut-paper picture for Interior Weather"
-    - text: Workshop Diagnostic
-    - heading "Interior Weather" [level=2]
-    - paragraph: What is going on inside the character
-    - text: No. 18 / 30
+  - article "Honne & Tatemae, front of card":
+    - img "Cut-paper picture for Honne & Tatemae"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "Honne & Tatemae" [level=2]
+    - button "Edit Move name"
+    - paragraph: Inner truth vs. public mask; the engine of subtext
+    - button "Edit One-line hook"
+    - text: No. 12 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Cleared
+```
+
+## State 30  (reached by: step 38: Pencils on)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "Honne & Tatemae, front of card":
+    - img "Cut-paper picture for Honne & Tatemae"
+    - text: Core Craft
+    - heading "Honne & Tatemae" [level=2]
+    - paragraph: Inner truth vs. public mask; the engine of subtext
+    - text: No. 12 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1321,7 +1457,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 28  (reached by: step 40: Duplicate this card)
+## State 31  (reached by: step 40: Shuffle)
 ```
 - banner:
   - link "The cabinet":
@@ -1331,15 +1467,56 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather (copy), front of card":
-    - img "Cut-paper picture for Interior Weather (copy)"
-    - text: Workshop Diagnostic
+  - article "The Mind's Eye, front of card":
+    - img "Cut-paper picture for The Mind's Eye"
+    - text: Core Craft
     - button "Change the picture"
-    - heading "Interior Weather (copy)" [level=2]
+    - heading "The Mind's Eye" [level=2]
     - button "Edit Move name"
-    - paragraph: What is going on inside the character
+    - paragraph: The concrete sensory image that transports the reader
     - button "Edit One-line hook"
-    - text: No. 19 / 31
+    - text: No. 06 / 30
+    - button "Turn over"
+  - button "Previous card": Back
+  - button "Next card"
+  - navigation "Deck controls":
+    - text: Group
+    - combobox "Group":
+      - option "All cards (30)" [selected]
+      - option "Core Craft (12)"
+      - option "Workshop Diagnostic (8)"
+      - option "Drafty Air (6)"
+      - option "Cliché Clinic (4)"
+    - button "Browse"
+    - button "Pencils on" [pressed]
+    - button "Shuffle"
+    - button "Deck tools"
+- navigation "Page navigation":
+  - link "Back to the arcade":
+    - /url: arcade.html
+- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
+- status: Shuffled
+```
+
+## State 32  (reached by: step 42: Duplicate this card)
+```
+- banner:
+  - link "The cabinet":
+    - /url: arcade.html
+    - text: Cabinet
+  - text: IN BUILD
+  - 'button "Mode: Light. Tap for Dark."'
+- heading "Writerly Moves v1.0" [level=1]
+- main:
+  - article "The Mind's Eye (copy), front of card":
+    - img "Cut-paper picture for The Mind's Eye (copy)"
+    - text: Core Craft
+    - button "Change the picture"
+    - heading "The Mind's Eye (copy)" [level=2]
+    - button "Edit Move name"
+    - paragraph: The concrete sensory image that transports the reader
+    - button "Edit One-line hook"
+    - text: No. 07 / 31
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1347,8 +1524,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1362,7 +1539,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Duplicated
 ```
 
-## State 29  (reached by: step 41: Change the picture)
+## State 33  (reached by: step 43: Change the picture)
 ```
 - banner:
   - link "The cabinet":
@@ -1376,8 +1553,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1385,14 +1562,14 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Shuffle"
     - button "Deck tools"
   - region "Choose a picture":
-    - heading "Pick a picture for Interior Weather (copy)" [level=2]
+    - heading "Pick a picture for The Mind's Eye (copy)" [level=2]
     - paragraph: Tap a picture. It saves right away and takes you back to the card.
-    - button "First Domino" [pressed]
+    - button "First Domino"
     - button "Character North Star"
     - button "Misbelief Engine"
     - button "Frictive Want"
     - button "Kishōtenketsu Turn"
-    - button "The Mind's Eye"
+    - button "The Mind's Eye" [pressed]
     - button "The Disclosure Map"
     - button "Start After the Storm"
     - button "Residue Beat"
@@ -1425,7 +1602,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Duplicated
 ```
 
-## State 30  (reached by: step 43: Edit Move name)
+## State 34  (reached by: step 45: Edit Move name)
 ```
 - banner:
   - link "The cabinet":
@@ -1435,17 +1612,17 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather (copy), front of card":
-    - img "Cut-paper picture for Interior Weather (copy)"
-    - text: Workshop Diagnostic
+  - article "The Mind's Eye (copy), front of card":
+    - img "Cut-paper picture for The Mind's Eye (copy)"
+    - text: Core Craft
     - button "Change the picture"
     - text: Move name
-    - textbox "Move name": Interior Weather (copy)
+    - textbox "Move name": The Mind's Eye (copy)
     - button "Done"
     - button "Cancel"
-    - paragraph: What is going on inside the character
+    - paragraph: The concrete sensory image that transports the reader
     - button "Edit One-line hook"
-    - text: No. 19 / 31
+    - text: No. 07 / 31
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1453,8 +1630,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1468,7 +1645,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Picture changed
 ```
 
-## State 31  (reached by: step 45: Edit One-line hook)
+## State 35  (reached by: step 47: Edit One-line hook)
 ```
 - banner:
   - link "The cabinet":
@@ -1478,18 +1655,18 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather (copy), front of card":
-    - img "Cut-paper picture for Interior Weather (copy)"
-    - text: Workshop Diagnostic
+  - article "The Mind's Eye (copy), front of card":
+    - img "Cut-paper picture for The Mind's Eye (copy)"
+    - text: Core Craft
     - button "Change the picture"
-    - heading "Interior Weather (copy)" [level=2]
+    - heading "The Mind's Eye (copy)" [level=2]
     - button "Edit Move name"
     - text: One-line hook
-    - textbox "One-line hook": What is going on inside the character
+    - textbox "One-line hook": The concrete sensory image that transports the reader
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - text: No. 19 / 31
+    - text: No. 07 / 31
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1497,8 +1674,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1512,7 +1689,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 32  (reached by: step 46: Cancel)
+## State 36  (reached by: step 48: Cancel)
 ```
 - banner:
   - link "The cabinet":
@@ -1522,15 +1699,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather (copy), front of card":
-    - img "Cut-paper picture for Interior Weather (copy)"
-    - text: Workshop Diagnostic
+  - article "The Mind's Eye (copy), front of card":
+    - img "Cut-paper picture for The Mind's Eye (copy)"
+    - text: Core Craft
     - button "Change the picture"
-    - heading "Interior Weather (copy)" [level=2]
+    - heading "The Mind's Eye (copy)" [level=2]
     - button "Edit Move name"
-    - paragraph: What is going on inside the character
+    - paragraph: The concrete sensory image that transports the reader
     - button "Edit One-line hook"
-    - text: No. 19 / 31
+    - text: No. 07 / 31
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1538,8 +1715,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1553,7 +1730,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 33  (reached by: step 47: Turn over)
+## State 37  (reached by: step 49: Turn over)
 ```
 - banner:
   - link "The cabinet":
@@ -1563,20 +1740,20 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather (copy), back of card":
-    - img "Small picture for Interior Weather (copy)"
-    - paragraph: Workshop Diagnostic
-    - heading "Interior Weather (copy)" [level=2]
+  - article "The Mind's Eye (copy), back of card":
+    - img "Small picture for The Mind's Eye (copy)"
+    - paragraph: Core Craft
+    - heading "The Mind's Eye (copy)" [level=2]
     - paragraph: What it is
-    - paragraph: Add a definition
+    - paragraph: "The specific image that lets a reader see it: birches, not trees; ripe peaches, not fruit."
     - button "Edit What it is"
     - paragraph: Try this
-    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
+    - paragraph: Rewrite an abstract sentence using only what a camera and a nose could catch.
     - button "Edit Try this"
     - paragraph: Literary lens
     - paragraph: No lens yet
     - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 19 / 31
+    - text: No. 07 / 31
     - button "Turn back"
   - button "Previous card": Back
   - button "Next card"
@@ -1584,8 +1761,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1599,7 +1776,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 34  (reached by: step 48: Edit What it is)
+## State 38  (reached by: step 50: Edit What it is)
 ```
 - banner:
   - link "The cabinet":
@@ -1609,22 +1786,22 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather (copy), back of card":
-    - img "Small picture for Interior Weather (copy)"
-    - paragraph: Workshop Diagnostic
-    - heading "Interior Weather (copy)" [level=2]
+  - article "The Mind's Eye (copy), back of card":
+    - img "Small picture for The Mind's Eye (copy)"
+    - paragraph: Core Craft
+    - heading "The Mind's Eye (copy)" [level=2]
     - text: What it is
-    - textbox "What it is"
+    - textbox "What it is": "The specific image that lets a reader see it: birches, not trees; ripe peaches, not fruit."
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
     - paragraph: Try this
-    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
+    - paragraph: Rewrite an abstract sentence using only what a camera and a nose could catch.
     - button "Edit Try this"
     - paragraph: Literary lens
     - paragraph: No lens yet
     - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 19 / 31
+    - text: No. 07 / 31
     - button "Turn back"
   - button "Previous card": Back
   - button "Next card"
@@ -1632,8 +1809,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1647,7 +1824,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 35  (reached by: step 50: Edit Try this)
+## State 39  (reached by: step 52: Edit Try this)
 ```
 - banner:
   - link "The cabinet":
@@ -1657,22 +1834,22 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather (copy), back of card":
-    - img "Small picture for Interior Weather (copy)"
-    - paragraph: Workshop Diagnostic
-    - heading "Interior Weather (copy)" [level=2]
+  - article "The Mind's Eye (copy), back of card":
+    - img "Small picture for The Mind's Eye (copy)"
+    - paragraph: Core Craft
+    - heading "The Mind's Eye (copy)" [level=2]
     - paragraph: What it is
     - paragraph: Add a definition
     - button "Edit What it is"
     - text: Try this
-    - textbox "Try this": "Test: Could we guess the emotional state from this alone? Show it through what they notice."
+    - textbox "Try this": Rewrite an abstract sentence using only what a camera and a nose could catch.
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
     - paragraph: Literary lens
     - paragraph: No lens yet
     - button "Edit Literary lens (quote; use \" / \" between lines)"
-    - text: No. 19 / 31
+    - text: No. 07 / 31
     - button "Turn back"
   - button "Previous card": Back
   - button "Next card"
@@ -1680,8 +1857,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1695,7 +1872,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 36  (reached by: step 51: Edit Literary lens (quote; use " / " between lines))
+## State 40  (reached by: step 53: Edit Literary lens (quote; use " / " between lines))
 ```
 - banner:
   - link "The cabinet":
@@ -1705,22 +1882,22 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather (copy), back of card":
-    - img "Small picture for Interior Weather (copy)"
-    - paragraph: Workshop Diagnostic
-    - heading "Interior Weather (copy)" [level=2]
+  - article "The Mind's Eye (copy), back of card":
+    - img "Small picture for The Mind's Eye (copy)"
+    - paragraph: Core Craft
+    - heading "The Mind's Eye (copy)" [level=2]
     - paragraph: What it is
     - paragraph: Add a definition
     - button "Edit What it is"
     - paragraph: Try this
-    - paragraph: "Test: Could we guess the emotional state from this alone? Show it through what they notice."
+    - paragraph: Rewrite an abstract sentence using only what a camera and a nose could catch.
     - button "Edit Try this"
     - text: Literary lens (quote; use " / " between lines)
     - textbox "Literary lens (quote; use \" / \" between lines)"
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - text: No. 19 / 31
+    - text: No. 07 / 31
     - button "Turn back"
   - button "Previous card": Back
   - button "Next card"
@@ -1728,8 +1905,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1743,7 +1920,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 37  (reached by: step 53: Previous card)
+## State 41  (reached by: step 55: Previous card)
 ```
 - banner:
   - link "The cabinet":
@@ -1753,15 +1930,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Interior Weather, front of card":
-    - img "Cut-paper picture for Interior Weather"
-    - text: Workshop Diagnostic
+  - article "The Mind's Eye, front of card":
+    - img "Cut-paper picture for The Mind's Eye"
+    - text: Core Craft
     - button "Change the picture"
-    - heading "Interior Weather" [level=2]
+    - heading "The Mind's Eye" [level=2]
     - button "Edit Move name"
-    - paragraph: What is going on inside the character
+    - paragraph: The concrete sensory image that transports the reader
     - button "Edit One-line hook"
-    - text: No. 18 / 31
+    - text: No. 06 / 31
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -1769,8 +1946,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1784,7 +1961,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 38  (reached by: step 55: Browse)
+## State 42  (reached by: step 57: Browse)
 ```
 - banner:
   - link "The cabinet":
@@ -1798,8 +1975,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "One card"
@@ -1813,19 +1990,19 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Frictive Want Core Craft"
     - button "Kishōtenketsu Turn Core Craft"
     - button "The Mind's Eye Core Craft"
+    - button "The Mind's Eye (copy) Core Craft · edited"
     - button "The Disclosure Map Core Craft"
     - button "Start After the Storm Core Craft"
     - button "Residue Beat Core Craft"
     - button "Retroactive Setup Core Craft"
     - button "Status Drift Core Craft"
-    - button "Honne & Tatemae Core Craft"
+    - button "Honne & Tatemae Core Craft · edited"
     - button "Anchor in Reality Workshop Diagnostic"
     - button "Character Hunger Workshop Diagnostic"
     - button "Friction / Obstacle Workshop Diagnostic"
     - button "Micro-Tension Workshop Diagnostic"
     - button "World Detail That Matters Workshop Diagnostic"
-    - button "Interior Weather Workshop Diagnostic · edited"
-    - button "Interior Weather (copy) Workshop Diagnostic · edited"
+    - button "Interior Weather Workshop Diagnostic"
     - button "Stakes Signal Workshop Diagnostic"
     - button "Turn / Shift Workshop Diagnostic"
     - button "Overpacked Suitcase Drafty Air"
@@ -1841,10 +2018,10 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - navigation "Page navigation":
   - link "Back to the arcade":
     - /url: arcade.html
-- contentinfo: Writerly Moves v
+- contentinfo: Writerly Moves v1.0 · 30 mo
 ```
 
-## State 39  (reached by: step 57: Pencils on)
+## State 43  (reached by: step 59: Pencils on)
 ```
 - banner:
   - link "The cabinet":
@@ -1867,8 +2044,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1882,7 +2059,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 40  (reached by: step 58: Pencils off)
+## State 44  (reached by: step 60: Pencils off)
 ```
 - banner:
   - link "The cabinet":
@@ -1908,8 +2085,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1923,48 +2100,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 41  (reached by: step 59: Shuffle)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - text: IN BUILD
-  - 'button "Mode: Light. Tap for Dark."'
-- heading "Writerly Moves v1.0" [level=1]
-- main:
-  - article "World Detail That Matters, front of card":
-    - img "Cut-paper picture for World Detail That Matters"
-    - text: Workshop Diagnostic
-    - button "Change the picture"
-    - heading "World Detail That Matters" [level=2]
-    - button "Edit Move name"
-    - paragraph: A specific detail that quietly carries meaning
-    - button "Edit One-line hook"
-    - text: No. 17 / 31
-    - button "Turn over"
-  - button "Previous card": Back
-  - button "Next card"
-  - navigation "Deck controls":
-    - text: Group
-    - combobox "Group":
-      - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
-      - option "Drafty Air (6)"
-      - option "Cliché Clinic (4)"
-    - button "Browse"
-    - button "Pencils on" [pressed]
-    - button "Shuffle"
-    - button "Deck tools"
-- navigation "Page navigation":
-  - link "Back to the arcade":
-    - /url: arcade.html
-- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
-- status: Shuffled
-```
-
-## State 42  (reached by: step 60: Deck tools)
+## State 45  (reached by: step 62: Deck tools)
 ```
 - banner:
   - link "The cabinet":
@@ -1978,8 +2114,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -1988,12 +2124,12 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Deck tools"
   - region "Deck tools":
     - heading "This card" [level=2]
-    - paragraph: World Detail That Matters
+    - paragraph: The Mind's Eye (copy)
     - paragraph:
       - text: Group
       - combobox "Group":
-        - option "Core Craft"
-        - option "Workshop Diagnostic" [selected]
+        - option "Core Craft" [selected]
+        - option "Workshop Diagnostic"
         - option "Drafty Air"
         - option "Cliché Clinic"
     - button "Edit the small note under the hook"
@@ -2013,10 +2149,10 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - heading "How this deck works" [level=2]
     - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
     - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
-    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the c
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card 
 ```
 
-## State 43  (reached by: step 62: Delete this card)
+## State 46  (reached by: step 64: Delete this card)
 ```
 - banner:
   - link "The cabinet":
@@ -2030,8 +2166,8 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - text: Group
     - combobox "Group":
       - option "All cards (31)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (9)"
+      - option "Core Craft (13)"
+      - option "Workshop Diagnostic (8)"
       - option "Drafty Air (6)"
       - option "Cliché Clinic (4)"
     - button "Browse"
@@ -2040,12 +2176,12 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Deck tools"
   - region "Deck tools":
     - heading "This card" [level=2]
-    - paragraph: World Detail That Matters
+    - paragraph: The Mind's Eye (copy)
     - paragraph:
       - text: Group
       - combobox "Group":
-        - option "Core Craft"
-        - option "Workshop Diagnostic" [selected]
+        - option "Core Craft" [selected]
+        - option "Workshop Diagnostic"
         - option "Drafty Air"
         - option "Cliché Clinic"
     - button "Edit the small note under the hook"
@@ -2065,10 +2201,10 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - heading "How this deck works" [level=2]
     - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
     - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
-    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so th
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the ca
 ```
 
-## State 44  (reached by: step 64: Add a new card)
+## State 47  (reached by: step 66: Add a new card)
 ```
 - banner:
   - link "The cabinet":
@@ -2111,7 +2247,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Deleted
 ```
 
-## State 45  (reached by: step 65: Change the picture)
+## State 48  (reached by: step 67: Change the picture)
 ```
 - banner:
   - link "The cabinet":
@@ -2174,7 +2310,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Deleted
 ```
 
-## State 46  (reached by: step 66: Misbelief Engine)
+## State 49  (reached by: step 68: Misbelief Engine)
 ```
 - banner:
   - link "The cabinet":
@@ -2215,7 +2351,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Picture changed
 ```
 
-## State 47  (reached by: step 69: Edit One-line hook)
+## State 50  (reached by: step 71: Edit One-line hook)
 ```
 - banner:
   - link "The cabinet":
@@ -2259,7 +2395,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 48  (reached by: step 71: Turn over)
+## State 51  (reached by: step 73: Turn over)
 ```
 - banner:
   - link "The cabinet":
@@ -2305,7 +2441,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 49  (reached by: step 72: Edit What it is)
+## State 52  (reached by: step 74: Edit What it is)
 ```
 - banner:
   - link "The cabinet":
@@ -2353,7 +2489,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 50  (reached by: step 74: Edit Try this)
+## State 53  (reached by: step 76: Edit Try this)
 ```
 - banner:
   - link "The cabinet":
@@ -2401,7 +2537,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 51  (reached by: step 75: Edit Literary lens (quote; use " / " between lines))
+## State 54  (reached by: step 77: Edit Literary lens (quote; use " / " between lines))
 ```
 - banner:
   - link "The cabinet":
@@ -2449,7 +2585,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 52  (reached by: step 76: Turn back)
+## State 55  (reached by: step 78: Turn back)
 ```
 - banner:
   - link "The cabinet":
@@ -2490,7 +2626,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 53  (reached by: step 77: Previous card)
+## State 56  (reached by: step 79: Previous card)
 ```
 - banner:
   - link "The cabinet":
@@ -2531,67 +2667,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 54  (reached by: step 79: Browse)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - text: IN BUILD
-  - 'button "Mode: Light. Tap for Dark."'
-- heading "Writerly Moves v1.0" [level=1]
-- main:
-  - navigation "Deck controls":
-    - text: Group
-    - combobox "Group":
-      - option "All cards (31)" [selected]
-      - option "Core Craft (13)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (6)"
-      - option "Cliché Clinic (4)"
-    - button "One card"
-    - button "Pencils on" [pressed]
-    - button "Shuffle"
-    - button "Deck tools"
-  - region "All cards in this group":
-    - button "First Domino Core Craft · edited"
-    - button "Character North Star Core Craft"
-    - button "Misbelief Engine Core Craft"
-    - button "Frictive Want Core Craft"
-    - button "Kishōtenketsu Turn Core Craft"
-    - button "The Mind's Eye Core Craft"
-    - button "The Disclosure Map Core Craft"
-    - button "Start After the Storm Core Craft"
-    - button "Residue Beat Core Craft"
-    - button "Retroactive Setup Core Craft"
-    - button "Status Drift Core Craft"
-    - button "Honne & Tatemae Core Craft"
-    - button "Anchor in Reality Workshop Diagnostic"
-    - button "Character Hunger Workshop Diagnostic"
-    - button "Friction / Obstacle Workshop Diagnostic"
-    - button "Micro-Tension Workshop Diagnostic"
-    - button "Interior Weather Workshop Diagnostic · edited"
-    - button "Interior Weather (copy) Workshop Diagnostic · edited"
-    - button "Stakes Signal Workshop Diagnostic"
-    - button "Turn / Shift Workshop Diagnostic"
-    - button "Overpacked Suitcase Drafty Air"
-    - button "Floating Camera Drafty Air"
-    - button "Dropped Thread Drafty Air"
-    - button "Stock Footage Moment Drafty Air"
-    - button "Driving Too Fast Drafty Air"
-    - button "Noticeable Info Dump Drafty Air"
-    - button "First Thought, Fourth Try Cliché Clinic"
-    - button "Make the Familiar Strange Cliché Clinic"
-    - button "Concrete Over Cloudy Cliché Clinic"
-    - button "Body Knows Best Cliché Clinic"
-    - button "New Move Core Craft · edited"
-- navigation "Page navigation":
-  - link "Back to the arcade":
-    - /url: arcade.html
-- contentinfo: Writerly Moves v1.0 · 30 moves fr
-```
-
-## State 55  (reached by: step 80: Character North Star Core Craft)
+## State 57  (reached by: step 82: Character North Star Core Craft)
 ```
 - banner:
   - link "The cabinet":
@@ -2634,7 +2710,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 56  (reached by: step 81: Edit Small note under the hook)
+## State 58  (reached by: step 83: Edit Small note under the hook)
 ```
 - banner:
   - link "The cabinet":
@@ -2680,7 +2756,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 57  (reached by: step 82: Pencils on)
+## State 59  (reached by: step 84: Pencils on)
 ```
 - banner:
   - link "The cabinet":
@@ -2719,7 +2795,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 58  (reached by: step 83: Pencils off)
+## State 60  (reached by: step 85: Pencils off)
 ```
 - banner:
   - link "The cabinet":
@@ -2762,7 +2838,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 59  (reached by: step 84: Edit Small note under the hook)
+## State 61  (reached by: step 86: Edit Small note under the hook)
 ```
 - banner:
   - link "The cabinet":
@@ -2808,7 +2884,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 60  (reached by: step 85: Shuffle)
+## State 62  (reached by: step 87: Shuffle)
 ```
 - banner:
   - link "The cabinet":
@@ -2818,15 +2894,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Kishōtenketsu Turn, front of card":
-    - img "Cut-paper picture for Kishōtenketsu Turn"
-    - text: Core Craft
+  - article "Friction / Obstacle, front of card":
+    - img "Cut-paper picture for Friction / Obstacle"
+    - text: Workshop Diagnostic
     - button "Change the picture"
-    - heading "Kishōtenketsu Turn" [level=2]
+    - heading "Friction / Obstacle" [level=2]
     - button "Edit Move name"
-    - paragraph: Surprise through juxtaposition, not conflict
+    - paragraph: Something in the way of the want
     - button "Edit One-line hook"
-    - text: No. 05 / 31
+    - text: No. 15 / 31
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -2849,7 +2925,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Shuffled
 ```
 
-## State 61  (reached by: step 86: Deck tools)
+## State 63  (reached by: step 89: Start over from the original 30)
 ```
 - banner:
   - link "The cabinet":
@@ -2873,12 +2949,12 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Deck tools"
   - region "Deck tools":
     - heading "This card" [level=2]
-    - paragraph: Kishōtenketsu Turn
+    - paragraph: Friction / Obstacle
     - paragraph:
       - text: Group
       - combobox "Group":
-        - option "Core Craft" [selected]
-        - option "Workshop Diagnostic"
+        - option "Core Craft"
+        - option "Workshop Diagnostic" [selected]
         - option "Drafty Air"
         - option "Cliché Clinic"
     - button "Edit the small note under the hook"
@@ -2886,59 +2962,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Undo my edits on this card"
     - button "Delete this card"
     - heading "The deck" [level=2]
-    - paragraph: 31 cards · 4 edited or new. Edits stay in this browser as you go.
-    - button "Add a new card"
-    - button "Start over from the original 30"
-    - heading "Send it to the studio" [level=2]
-    - paragraph: Copy edited deck file, then paste it into the Tight Spiral Studios project chat. Claude lands it in the repo from there.
-    - paragraph: Downloads work when this page is opened from the arcade in Safari or Chrome. Inside the Claude app they are blocked, so use Copy.
-    - button "Copy edited deck file"
-    - button "Download edited deck"
-    - button "Copy cards as text"
-    - heading "How this deck works" [level=2]
-    - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
-    - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
-    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card rea
-```
-
-## State 62  (reached by: step 87: Start over from the original 30)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - text: IN BUILD
-  - 'button "Mode: Light. Tap for Dark."'
-- heading "Writerly Moves v1.0" [level=1]
-- main:
-  - navigation "Deck controls":
-    - text: Group
-    - combobox "Group":
-      - option "All cards (31)" [selected]
-      - option "Core Craft (13)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (6)"
-      - option "Cliché Clinic (4)"
-    - button "Browse"
-    - button "Pencils on" [pressed]
-    - button "Shuffle"
-    - button "Deck tools"
-  - region "Deck tools":
-    - heading "This card" [level=2]
-    - paragraph: Kishōtenketsu Turn
-    - paragraph:
-      - text: Group
-      - combobox "Group":
-        - option "Core Craft" [selected]
-        - option "Workshop Diagnostic"
-        - option "Drafty Air"
-        - option "Cliché Clinic"
-    - button "Edit the small note under the hook"
-    - button "Duplicate this card"
-    - button "Undo my edits on this card"
-    - button "Delete this card"
-    - heading "The deck" [level=2]
-    - paragraph: 31 cards · 4 edited or new. Edits stay in this browser as you go.
+    - paragraph: 31 cards · 3 edited or new. Edits stay in this browser as you go.
     - button "Add a new card"
     - button "Tap again to erase every edit"
     - heading "Send it to the studio" [level=2]
@@ -2950,10 +2974,10 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - heading "How this deck works" [level=2]
     - paragraph: Read a card. Tap it to turn it over. The front holds the picture, the name and the hook. The back holds what the move is, something to try, and a literary lens where one fits.
     - paragraph: Edit anything. Every field has a pencil button on its right. Tap the pencil, type, then tap Done. Cancel leaves it as it was. The pencil in the lower right corner of the picture swaps the picture.
-    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads
+    - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card read
 ```
 
-## State 63  (reached by: step 88: Tap again to erase every edit)
+## State 64  (reached by: step 90: Tap again to erase every edit)
 ```
 - banner:
   - link "The cabinet":
@@ -3005,7 +3029,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads cle
 ```
 
-## State 64  (reached by: step 90: Download edited deck)
+## State 65  (reached by: step 92: Download edited deck)
 ```
 - banner:
   - link "The cabinet":
@@ -3057,7 +3081,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - paragraph: Hide the pencils. Pencils on, under the card, switches them off so the card reads cle
 ```
 
-## State 65  (reached by: step 95: Edit Move name)
+## State 66  (reached by: step 97: Edit Move name)
 ```
 - banner:
   - link "The cabinet":
@@ -3100,7 +3124,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Picture changed
 ```
 
-## State 66  (reached by: step 97: Edit One-line hook)
+## State 67  (reached by: step 99: Edit One-line hook)
 ```
 - banner:
   - link "The cabinet":
@@ -3144,7 +3168,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Saved
 ```
 
-## State 67  (reached by: step 107: Browse)
+## State 68  (reached by: step 109: Browse)
 ```
 - banner:
   - link "The cabinet":
@@ -3203,7 +3227,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Desi
 ```
 
-## State 68  (reached by: step 108: Misbelief Engine Core Craft)
+## State 69  (reached by: step 110: Misbelief Engine Core Craft)
 ```
 - banner:
   - link "The cabinet":
@@ -3244,7 +3268,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 69  (reached by: step 109: Pencils on)
+## State 70  (reached by: step 111: Pencils on)
 ```
 - banner:
   - link "The cabinet":
@@ -3282,7 +3306,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 70  (reached by: step 110: Pencils off)
+## State 71  (reached by: step 112: Pencils off)
 ```
 - banner:
   - link "The cabinet":
@@ -3323,7 +3347,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Cleared
 ```
 
-## State 71  (reached by: step 111: Shuffle)
+## State 72  (reached by: step 113: Shuffle)
 ```
 - banner:
   - link "The cabinet":
@@ -3333,15 +3357,15 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Anchor in Reality, front of card":
-    - img "Cut-paper picture for Anchor in Reality"
-    - text: Workshop Diagnostic
+  - article "Stock Footage Moment, front of card":
+    - img "Cut-paper picture for Stock Footage Moment"
+    - text: Drafty Air
     - button "Change the picture"
-    - heading "Anchor in Reality" [level=2]
+    - heading "Stock Footage Moment" [level=2]
     - button "Edit Move name"
-    - paragraph: Grounds us in who, where, and when
+    - paragraph: Generic where specific is needed
     - button "Edit One-line hook"
-    - text: No. 13 / 30
+    - text: No. 24 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -3364,7 +3388,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Shuffled
 ```
 
-## State 72  (reached by: step 113: Edit the small note under the hook)
+## State 73  (reached by: step 115: Edit the small note under the hook)
 ```
 - banner:
   - link "The cabinet":
@@ -3374,20 +3398,20 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Anchor in Reality, front of card":
-    - img "Cut-paper picture for Anchor in Reality"
-    - text: Workshop Diagnostic
+  - article "Stock Footage Moment, front of card":
+    - img "Cut-paper picture for Stock Footage Moment"
+    - text: Drafty Air
     - button "Change the picture"
-    - heading "Anchor in Reality" [level=2]
+    - heading "Stock Footage Moment" [level=2]
     - button "Edit Move name"
-    - paragraph: Grounds us in who, where, and when
+    - paragraph: Generic where specific is needed
     - button "Edit One-line hook"
     - text: Small note under the hook
     - textbox "Small note under the hook"
     - button "Done"
     - button "Cancel"
     - button "Clear this field"
-    - text: No. 13 / 30
+    - text: No. 24 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -3410,7 +3434,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Shuffled
 ```
 
-## State 73  (reached by: step 114: Change the picture)
+## State 74  (reached by: step 116: Change the picture)
 ```
 - banner:
   - link "The cabinet":
@@ -3433,7 +3457,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Shuffle"
     - button "Deck tools"
   - region "Choose a picture":
-    - heading "Pick a picture for Anchor in Reality" [level=2]
+    - heading "Pick a picture for Stock Footage Moment" [level=2]
     - paragraph: Tap a picture. It saves right away and takes you back to the card.
     - button "First Domino"
     - button "Character North Star"
@@ -3447,7 +3471,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Retroactive Setup"
     - button "Status Drift"
     - button "Honne & Tatemae"
-    - button "Anchor in Reality" [pressed]
+    - button "Anchor in Reality"
     - button "Character Hunger"
     - button "Friction / Obstacle"
     - button "Micro-Tension"
@@ -3458,7 +3482,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
     - button "Overpacked Suitcase"
     - button "Floating Camera"
     - button "Dropped Thread"
-    - button "Stock Footage Moment"
+    - button "Stock Footage Moment" [pressed]
     - button "Driving Too Fast"
     - button "Noticeable Info Dump"
     - button "First Thought, Fourth Try"
@@ -3473,7 +3497,7 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Shuffled
 ```
 
-## State 74  (reached by: step 116: Edit Move name)
+## State 75  (reached by: step 118: Edit Move name)
 ```
 - banner:
   - link "The cabinet":
@@ -3483,17 +3507,17 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
   - 'button "Mode: Light. Tap for Dark."'
 - heading "Writerly Moves v1.0" [level=1]
 - main:
-  - article "Anchor in Reality, front of card":
-    - img "Cut-paper picture for Anchor in Reality"
-    - text: Workshop Diagnostic
+  - article "Stock Footage Moment, front of card":
+    - img "Cut-paper picture for Stock Footage Moment"
+    - text: Drafty Air
     - button "Change the picture"
     - text: Move name
-    - textbox "Move name": Anchor in Reality
+    - textbox "Move name": Stock Footage Moment
     - button "Done"
     - button "Cancel"
-    - paragraph: Grounds us in who, where, and when
+    - paragraph: Generic where specific is needed
     - button "Edit One-line hook"
-    - text: No. 13 / 30
+    - text: No. 24 / 30
     - button "Turn over"
   - button "Previous card": Back
   - button "Next card"
@@ -3516,50 +3540,6 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - status: Picture changed
 ```
 
-## State 75  (reached by: step 118: Edit One-line hook)
-```
-- banner:
-  - link "The cabinet":
-    - /url: arcade.html
-    - text: Cabinet
-  - text: IN BUILD
-  - 'button "Mode: Light. Tap for Dark."'
-- heading "Writerly Moves v1.0" [level=1]
-- main:
-  - article "Anchor in Reality, front of card":
-    - img "Cut-paper picture for Anchor in Reality"
-    - text: Workshop Diagnostic
-    - button "Change the picture"
-    - heading "Anchor in Reality" [level=2]
-    - button "Edit Move name"
-    - text: One-line hook
-    - textbox "One-line hook": Grounds us in who, where, and when
-    - button "Done"
-    - button "Cancel"
-    - button "Clear this field"
-    - text: No. 13 / 30
-    - button "Turn over"
-  - button "Previous card": Back
-  - button "Next card"
-  - navigation "Deck controls":
-    - text: Group
-    - combobox "Group":
-      - option "All cards (30)" [selected]
-      - option "Core Craft (12)"
-      - option "Workshop Diagnostic (8)"
-      - option "Drafty Air (6)"
-      - option "Cliché Clinic (4)"
-    - button "Browse"
-    - button "Pencils on" [pressed]
-    - button "Shuffle"
-    - button "Deck tools"
-- navigation "Page navigation":
-  - link "Back to the arcade":
-    - /url: arcade.html
-- contentinfo: Writerly Moves v1.0 · 30 moves from the Move Bible · Tight Spiral Studios. Play. Notice. Design.
-- status: Saved
-```
-
 ## Steps: what you pressed, what you heard
 
 - step 0: pressed "Change the picture" -> state 1. Heard: no sound. Announced: nothing announced
@@ -3579,109 +3559,109 @@ Tab stops: The cabinet -> Mode: Light. Tap for Dark. -> Change the picture -> Ed
 - step 14: pressed "Next card" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
 - step 15: pressed "Pencils on" -> state 12. Heard: no sound. Announced: nothing announced
 - step 16: pressed "Pencils off" -> state 5. Heard: no sound. Announced: nothing announced
-- step 17: pressed "Shuffle" -> state 13. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 30Turn over Back Next card | Shuffled
-- step 18: pressed "Deck tools" -> state 14. Heard: no sound. Announced: nothing announced
-- step 19: pressed "Edit the small note under the hook" -> state 15. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character Small note under the hook DoneCancel Clear this field No. 18 / 30Turn over Back Next card
-- step 20: pressed "Change the picture" -> state 16. Heard: no sound. Announced: nothing announced
-- step 21: pressed "First Domino" -> state 17. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 30Turn over Back Next card | Picture changed
-- step 22: pressed "Edit Move name" -> state 18. Heard: no sound. Announced: Workshop Diagnostic Move name DoneCancel What is going on inside the character No. 18 / 30Turn over Back Next card
-- step 23: pressed "Done" -> state 17. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 30Turn over Back Next card | Saved
-- step 24: pressed "Edit One-line hook" -> state 19. Heard: no sound. Announced: Workshop Diagnostic Interior Weather One-line hook What is going on inside the character DoneCancel Clear this field No. 18 / 30Turn over Back Next card
-- step 25: pressed "Cancel" -> state 13. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 30Turn over Back Next card
-- step 26: pressed "Turn over" -> state 20. Heard: no sound. Announced: Workshop DiagnosticInterior Weather What it isShows what is going on inside: thought, feeling, judgment, rationalizing, surprise. Try thisTest: Could we guess the emotional state from this alone? Show
-- step 27: pressed "Edit What it is" -> state 21. Heard: no sound. Announced: Workshop DiagnosticInterior Weather What it is Shows what is going on inside: thought, feeling, judgment, rationalizing, surprise. DoneCancel Clear this field Try thisTest: Could we guess the emotiona
-- step 28: pressed "Clear this field" -> state 22. Heard: no sound. Announced: Workshop DiagnosticInterior Weather What it isAdd a definition Try thisTest: Could we guess the emotional state from this alone? Show it through what they notice. Literary lensNo lens yet No. 18 / 30T | Cleared
-- step 29: pressed "Edit Try this" -> state 23. Heard: no sound. Announced: Workshop DiagnosticInterior Weather What it isAdd a definition Try this Test: Could we guess the emotional state from this alone? Show it through what they notice. DoneCancel Clear this field Literary
-- step 30: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 24. Heard: no sound. Announced: Workshop DiagnosticInterior Weather What it isAdd a definition Try thisTest: Could we guess the emotional state from this alone? Show it through what they notice. Literary lens (quote; use " / " betwe
-- step 31: pressed "Turn back" -> state 17. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 30Turn over Back Next card
-- step 32: pressed "Previous card" -> state 25. Heard: no sound. Announced: Drafty Air Noticeable Info Dump Exposition stalling momentum No. 26 / 30Turn over Back Next card
-- step 33: pressed "Next card" -> state 13. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 30Turn over Back Next card
-- step 34: pressed "Browse" -> state 26. Heard: no sound. Announced: nothing announced
-- step 35: pressed "Interior Weather Workshop Diagnostic · edited" -> state 17. Heard: no sound. Announced: nothing announced
-- step 36: pressed "Pencils on" -> state 27. Heard: no sound. Announced: nothing announced
-- step 37: pressed "Pencils off" -> state 13. Heard: no sound. Announced: nothing announced
-- step 38: pressed "Shuffle" -> state 13. Heard: no sound. Announced: Shuffled
-- step 39: pressed "Deck tools" -> state 14. Heard: no sound. Announced: nothing announced
-- step 40: pressed "Duplicate this card" -> state 28. Heard: no sound. Announced: Workshop Diagnostic Interior Weather (copy) What is going on inside the character No. 19 / 31Turn over Back Next card | Duplicated
-- step 41: pressed "Change the picture" -> state 29. Heard: no sound. Announced: nothing announced
-- step 42: pressed "Character North Star" -> state 28. Heard: no sound. Announced: Picture changed
-- step 43: pressed "Edit Move name" -> state 30. Heard: no sound. Announced: Workshop Diagnostic Move name DoneCancel What is going on inside the character No. 19 / 31Turn over Back Next card
-- step 44: pressed "Done" -> state 28. Heard: no sound. Announced: Workshop Diagnostic Interior Weather (copy) What is going on inside the character No. 19 / 31Turn over Back Next card | Saved
-- step 45: pressed "Edit One-line hook" -> state 31. Heard: no sound. Announced: Workshop Diagnostic Interior Weather (copy) One-line hook What is going on inside the character DoneCancel Clear this field No. 19 / 31Turn over Back Next card
-- step 46: pressed "Cancel" -> state 32. Heard: no sound. Announced: Workshop Diagnostic Interior Weather (copy) What is going on inside the character No. 19 / 31Turn over Back Next card
-- step 47: pressed "Turn over" -> state 33. Heard: no sound. Announced: Workshop DiagnosticInterior Weather (copy) What it isAdd a definition Try thisTest: Could we guess the emotional state from this alone? Show it through what they notice. Literary lensNo lens yet No. 1
-- step 48: pressed "Edit What it is" -> state 34. Heard: no sound. Announced: Workshop DiagnosticInterior Weather (copy) What it is DoneCancel Clear this field Try thisTest: Could we guess the emotional state from this alone? Show it through what they notice. Literary lensNo le
-- step 49: pressed "Clear this field" -> state 33. Heard: no sound. Announced: Workshop DiagnosticInterior Weather (copy) What it isAdd a definition Try thisTest: Could we guess the emotional state from this alone? Show it through what they notice. Literary lensNo lens yet No. 1 | Cleared
-- step 50: pressed "Edit Try this" -> state 35. Heard: no sound. Announced: Workshop DiagnosticInterior Weather (copy) What it isAdd a definition Try this Test: Could we guess the emotional state from this alone? Show it through what they notice. DoneCancel Clear this field L
-- step 51: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 36. Heard: no sound. Announced: Workshop DiagnosticInterior Weather (copy) What it isAdd a definition Try thisTest: Could we guess the emotional state from this alone? Show it through what they notice. Literary lens (quote; use " / 
-- step 52: pressed "Turn back" -> state 32. Heard: no sound. Announced: Workshop Diagnostic Interior Weather (copy) What is going on inside the character No. 19 / 31Turn over Back Next card
-- step 53: pressed "Previous card" -> state 37. Heard: no sound. Announced: Workshop Diagnostic Interior Weather What is going on inside the character No. 18 / 31Turn over Back Next card
-- step 54: pressed "Next card" -> state 32. Heard: no sound. Announced: Workshop Diagnostic Interior Weather (copy) What is going on inside the character No. 19 / 31Turn over Back Next card
-- step 55: pressed "Browse" -> state 38. Heard: no sound. Announced: nothing announced
-- step 56: pressed "First Domino Core Craft · edited" -> state 0. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 31Turn over Back Next card
-- step 57: pressed "Pencils on" -> state 39. Heard: no sound. Announced: nothing announced
-- step 58: pressed "Pencils off" -> state 40. Heard: no sound. Announced: nothing announced
-- step 59: pressed "Shuffle" -> state 41. Heard: no sound. Announced: Workshop Diagnostic World Detail That Matters A specific detail that quietly carries meaning No. 17 / 31Turn over Back Next card | Shuffled
-- step 60: pressed "Deck tools" -> state 42. Heard: no sound. Announced: nothing announced
-- step 61: pressed "Undo my edits on this card" -> state 42. Heard: no sound. Announced: Card restored
-- step 62: pressed "Delete this card" -> state 43. Heard: no sound. Announced: nothing announced
-- step 63: pressed "Tap again to delete" -> state 42. Heard: no sound. Announced: Deleted
-- step 64: pressed "Add a new card" -> state 44. Heard: no sound. Announced: Core Craft Move name DoneCancel Add a one-line hook No. 31 / 31Turn over Back Next card
-- step 65: pressed "Change the picture" -> state 45. Heard: no sound. Announced: nothing announced
-- step 66: pressed "Misbelief Engine" -> state 46. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card | Picture changed
-- step 67: pressed "Edit Move name" -> state 44. Heard: no sound. Announced: Core Craft Move name DoneCancel Add a one-line hook No. 31 / 31Turn over Back Next card
-- step 68: pressed "Done" -> state 46. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card | Saved
-- step 69: pressed "Edit One-line hook" -> state 47. Heard: no sound. Announced: Core Craft New Move One-line hook DoneCancel Clear this field No. 31 / 31Turn over Back Next card
-- step 70: pressed "Cancel" -> state 46. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
-- step 71: pressed "Turn over" -> state 48. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card
-- step 72: pressed "Edit What it is" -> state 49. Heard: no sound. Announced: Core CraftNew Move What it is DoneCancel Clear this field Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card
-- step 73: pressed "Clear this field" -> state 48. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card | Cleared
-- step 74: pressed "Edit Try this" -> state 50. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try this DoneCancel Clear this field Literary lensNo lens yet No. 31 / 31Turn back Back Next card
-- step 75: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 51. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lens (quote; use " / " between lines) DoneCancel Clear this field No. 31 / 31Turn back Back Next card
-- step 76: pressed "Turn back" -> state 52. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
-- step 77: pressed "Previous card" -> state 53. Heard: no sound. Announced: Cliché Clinic Body Knows Best Embodied emotion, not named emotion No. 30 / 31Turn over Back Next card
-- step 78: pressed "Next card" -> state 52. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
-- step 79: pressed "Browse" -> state 54. Heard: no sound. Announced: nothing announced
-- step 80: pressed "Character North Star Core Craft" -> state 55. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by was Volitional Torque No. 02 / 31Turn over Back Next card
-- step 81: pressed "Edit Small note under the hook" -> state 56. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by Small note under the hook DoneCancel Clear this field No. 02 / 31Turn over Back Next card
-- step 82: pressed "Pencils on" -> state 57. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by was Volitional Torque No. 02 / 31Turn over Back Next card
-- step 83: pressed "Pencils off" -> state 58. Heard: no sound. Announced: nothing announced
-- step 84: pressed "Edit Small note under the hook" -> state 59. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by Small note under the hook DoneCancel Clear this field No. 02 / 31Turn over Back Next card
-- step 85: pressed "Shuffle" -> state 60. Heard: no sound. Announced: Core Craft Kishōtenketsu Turn Surprise through juxtaposition, not conflict No. 05 / 31Turn over Back Next card | Shuffled
-- step 86: pressed "Deck tools" -> state 61. Heard: no sound. Announced: nothing announced
-- step 87: pressed "Start over from the original 30" -> state 62. Heard: no sound. Announced: nothing announced
-- step 88: pressed "Tap again to erase every edit" -> state 63. Heard: no sound. Announced: Back to the original 30
-- step 89: pressed "Copy edited deck file" -> state 63. Heard: no sound. Announced: Copy is blocked here. Use Download.
-- step 90: pressed "Download edited deck" -> state 64. Heard: no sound. Announced: Downloaded writerly-moves-deck-edited.html
-- step 91: pressed "Copy cards as text" -> state 64. Heard: no sound. Announced: Copy is blocked here. Use Download.
-- step 92: pressed "Back to the cards" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
-- step 93: pressed "Change the picture" -> state 1. Heard: no sound. Announced: nothing announced
-- step 94: pressed "Frictive Want" -> state 5. Heard: no sound. Announced: Picture changed
-- step 95: pressed "Edit Move name" -> state 65. Heard: no sound. Announced: Core Craft Move name DoneCancel The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
-- step 96: pressed "Done" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card | Saved
-- step 97: pressed "Edit One-line hook" -> state 66. Heard: no sound. Announced: Core Craft First Domino One-line hook The small first action that makes everything after it inevitable DoneCancel Clear this field No. 01 / 30Turn over Back Next card
-- step 98: pressed "Cancel" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
-- step 99: pressed "Turn over" -> state 6. Heard: no sound. Announced: Core CraftFirst Domino What it isThe first concrete choice a character makes that quietly removes their other options. After it, the story is consequence, not coincidence. Try thisWrite the smallest t
-- step 100: pressed "Edit What it is" -> state 7. Heard: no sound. Announced: Core CraftFirst Domino What it is The first concrete choice a character makes that quietly removes their other options. After it, the story is consequence, not coincidence. DoneCancel Clear this field
-- step 101: pressed "Clear this field" -> state 8. Heard: no sound. Announced: Core CraftFirst Domino What it isAdd a definition Try thisWrite the smallest thing your character does on page one, then list three doors it just closed. Literary lensNo lens yet No. 01 / 30Turn back  | Cleared
-- step 102: pressed "Edit Try this" -> state 9. Heard: no sound. Announced: Core CraftFirst Domino What it isAdd a definition Try this Write the smallest thing your character does on page one, then list three doors it just closed. DoneCancel Clear this field Literary lensNo l
-- step 103: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 10. Heard: no sound. Announced: Core CraftFirst Domino What it isAdd a definition Try thisWrite the smallest thing your character does on page one, then list three doors it just closed. Literary lens (quote; use " / " between lines)
-- step 104: pressed "Turn back" -> state 0. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
-- step 105: pressed "Previous card" -> state 11. Heard: no sound. Announced: Cliché Clinic Body Knows Best Embodied emotion, not named emotion No. 30 / 30Turn over Back Next card
-- step 106: pressed "Next card" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
-- step 107: pressed "Browse" -> state 67. Heard: no sound. Announced: nothing announced
-- step 108: pressed "Misbelief Engine Core Craft" -> state 68. Heard: no sound. Announced: Core Craft Misbelief Engine The false survival rule that distorts every choice No. 03 / 30Turn over Back Next card
-- step 109: pressed "Pencils on" -> state 69. Heard: no sound. Announced: nothing announced
-- step 110: pressed "Pencils off" -> state 70. Heard: no sound. Announced: nothing announced
-- step 111: pressed "Shuffle" -> state 71. Heard: no sound. Announced: Workshop Diagnostic Anchor in Reality Grounds us in who, where, and when No. 13 / 30Turn over Back Next card | Shuffled
-- step 112: pressed "Deck tools" -> state 14. Heard: no sound. Announced: nothing announced
-- step 113: pressed "Edit the small note under the hook" -> state 72. Heard: no sound. Announced: Workshop Diagnostic Anchor in Reality Grounds us in who, where, and when Small note under the hook DoneCancel Clear this field No. 13 / 30Turn over Back Next card
-- step 114: pressed "Change the picture" -> state 73. Heard: no sound. Announced: nothing announced
-- step 115: pressed "Kishōtenketsu Turn" -> state 71. Heard: no sound. Announced: Workshop Diagnostic Anchor in Reality Grounds us in who, where, and when No. 13 / 30Turn over Back Next card | Picture changed
-- step 116: pressed "Edit Move name" -> state 74. Heard: no sound. Announced: Workshop Diagnostic Move name DoneCancel Grounds us in who, where, and when No. 13 / 30Turn over Back Next card
-- step 117: pressed "Done" -> state 71. Heard: no sound. Announced: Workshop Diagnostic Anchor in Reality Grounds us in who, where, and when No. 13 / 30Turn over Back Next card | Saved
-- step 118: pressed "Edit One-line hook" -> state 75. Heard: no sound. Announced: Workshop Diagnostic Anchor in Reality One-line hook Grounds us in who, where, and when DoneCancel Clear this field No. 13 / 30Turn over Back Next card
-- step 119: pressed "Cancel" -> state 71. Heard: no sound. Announced: Workshop Diagnostic Anchor in Reality Grounds us in who, where, and when No. 13 / 30Turn over Back Next card
+- step 17: pressed "Shuffle" -> state 13. Heard: no sound. Announced: Core Craft Honne & Tatemae Inner truth vs. public mask; the engine of subtext from your EN210 exercise No. 12 / 30Turn over Back Next card | Shuffled
+- step 18: pressed "Edit Small note under the hook" -> state 14. Heard: no sound. Announced: Core Craft Honne & Tatemae Inner truth vs. public mask; the engine of subtext Small note under the hook DoneCancel Clear this field No. 12 / 30Turn over Back Next card
+- step 19: pressed "Deck tools" -> state 15. Heard: no sound. Announced: nothing announced
+- step 20: pressed "Edit the small note under the hook" -> state 16. Heard: no sound. Announced: nothing announced
+- step 21: pressed "Change the picture" -> state 17. Heard: no sound. Announced: nothing announced
+- step 22: pressed "First Domino" -> state 18. Heard: no sound. Announced: Core Craft Honne & Tatemae Inner truth vs. public mask; the engine of subtext from your EN210 exercise No. 12 / 30Turn over Back Next card | Picture changed
+- step 23: pressed "Edit Move name" -> state 19. Heard: no sound. Announced: Core Craft Move name DoneCancel Inner truth vs. public mask; the engine of subtext from your EN210 exercise No. 12 / 30Turn over Back Next card
+- step 24: pressed "Done" -> state 18. Heard: no sound. Announced: Core Craft Honne & Tatemae Inner truth vs. public mask; the engine of subtext from your EN210 exercise No. 12 / 30Turn over Back Next card | Saved
+- step 25: pressed "Edit One-line hook" -> state 20. Heard: no sound. Announced: Core Craft Honne & Tatemae One-line hook Inner truth vs. public mask; the engine of subtext DoneCancel Clear this field from your EN210 exercise No. 12 / 30Turn over Back Next card
+- step 26: pressed "Cancel" -> state 13. Heard: no sound. Announced: Core Craft Honne & Tatemae Inner truth vs. public mask; the engine of subtext from your EN210 exercise No. 12 / 30Turn over Back Next card
+- step 27: pressed "Edit Small note under the hook" -> state 21. Heard: no sound. Announced: Core Craft Honne & Tatemae Inner truth vs. public mask; the engine of subtext Small note under the hook DoneCancel Clear this field No. 12 / 30Turn over Back Next card
+- step 28: pressed "Clear this field" -> state 22. Heard: no sound. Announced: Core Craft Honne & Tatemae Inner truth vs. public mask; the engine of subtext No. 12 / 30Turn over Back Next card | Cleared
+- step 29: pressed "Turn over" -> state 23. Heard: no sound. Announced: Core CraftHonne & Tatemae What it isThe gap between inner truth (honne) and public mask (tatemae). Subtext lives in that gap. Try thisWrite a dialogue where the spoken words are the mask and the body 
+- step 30: pressed "Edit What it is" -> state 24. Heard: no sound. Announced: Core CraftHonne & Tatemae What it is The gap between inner truth (honne) and public mask (tatemae). Subtext lives in that gap. DoneCancel Clear this field Try thisWrite a dialogue where the spoken wor
+- step 31: pressed "Edit Try this" -> state 25. Heard: no sound. Announced: Core CraftHonne & Tatemae What it isThe gap between inner truth (honne) and public mask (tatemae). Subtext lives in that gap. Try this Write a dialogue where the spoken words are the mask and the body
+- step 32: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 26. Heard: no sound. Announced: Core CraftHonne & Tatemae What it isThe gap between inner truth (honne) and public mask (tatemae). Subtext lives in that gap. Try thisWrite a dialogue where the spoken words are the mask and the body 
+- step 33: pressed "Turn back" -> state 22. Heard: no sound. Announced: Core Craft Honne & Tatemae Inner truth vs. public mask; the engine of subtext No. 12 / 30Turn over Back Next card
+- step 34: pressed "Previous card" -> state 27. Heard: no sound. Announced: Drafty Air Floating Camera Lost POV or ungrounded space No. 22 / 30Turn over Back Next card
+- step 35: pressed "Next card" -> state 22. Heard: no sound. Announced: Core Craft Honne & Tatemae Inner truth vs. public mask; the engine of subtext No. 12 / 30Turn over Back Next card
+- step 36: pressed "Browse" -> state 28. Heard: no sound. Announced: nothing announced
+- step 37: pressed "Honne & Tatemae Core Craft · edited" -> state 29. Heard: no sound. Announced: nothing announced
+- step 38: pressed "Pencils on" -> state 30. Heard: no sound. Announced: nothing announced
+- step 39: pressed "Pencils off" -> state 22. Heard: no sound. Announced: nothing announced
+- step 40: pressed "Shuffle" -> state 31. Heard: no sound. Announced: Core Craft The Mind's Eye The concrete sensory image that transports the reader No. 06 / 30Turn over Back Next card | Shuffled
+- step 41: pressed "Deck tools" -> state 15. Heard: no sound. Announced: nothing announced
+- step 42: pressed "Duplicate this card" -> state 32. Heard: no sound. Announced: Core Craft The Mind's Eye (copy) The concrete sensory image that transports the reader No. 07 / 31Turn over Back Next card | Duplicated
+- step 43: pressed "Change the picture" -> state 33. Heard: no sound. Announced: nothing announced
+- step 44: pressed "Character North Star" -> state 32. Heard: no sound. Announced: Picture changed
+- step 45: pressed "Edit Move name" -> state 34. Heard: no sound. Announced: Core Craft Move name DoneCancel The concrete sensory image that transports the reader No. 07 / 31Turn over Back Next card
+- step 46: pressed "Done" -> state 32. Heard: no sound. Announced: Core Craft The Mind's Eye (copy) The concrete sensory image that transports the reader No. 07 / 31Turn over Back Next card | Saved
+- step 47: pressed "Edit One-line hook" -> state 35. Heard: no sound. Announced: Core Craft The Mind's Eye (copy) One-line hook The concrete sensory image that transports the reader DoneCancel Clear this field No. 07 / 31Turn over Back Next card
+- step 48: pressed "Cancel" -> state 36. Heard: no sound. Announced: Core Craft The Mind's Eye (copy) The concrete sensory image that transports the reader No. 07 / 31Turn over Back Next card
+- step 49: pressed "Turn over" -> state 37. Heard: no sound. Announced: Core CraftThe Mind's Eye (copy) What it isThe specific image that lets a reader see it: birches, not trees; ripe peaches, not fruit. Try thisRewrite an abstract sentence using only what a camera and a
+- step 50: pressed "Edit What it is" -> state 38. Heard: no sound. Announced: Core CraftThe Mind's Eye (copy) What it is The specific image that lets a reader see it: birches, not trees; ripe peaches, not fruit. DoneCancel Clear this field Try thisRewrite an abstract sentence u
+- step 51: pressed "Clear this field" -> state 37. Heard: no sound. Announced: Core CraftThe Mind's Eye (copy) What it isAdd a definition Try thisRewrite an abstract sentence using only what a camera and a nose could catch. Literary lensNo lens yet No. 07 / 31Turn back Back Next | Cleared
+- step 52: pressed "Edit Try this" -> state 39. Heard: no sound. Announced: Core CraftThe Mind's Eye (copy) What it isAdd a definition Try this Rewrite an abstract sentence using only what a camera and a nose could catch. DoneCancel Clear this field Literary lensNo lens yet N
+- step 53: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 40. Heard: no sound. Announced: Core CraftThe Mind's Eye (copy) What it isAdd a definition Try thisRewrite an abstract sentence using only what a camera and a nose could catch. Literary lens (quote; use " / " between lines) DoneCanc
+- step 54: pressed "Turn back" -> state 36. Heard: no sound. Announced: Core Craft The Mind's Eye (copy) The concrete sensory image that transports the reader No. 07 / 31Turn over Back Next card
+- step 55: pressed "Previous card" -> state 41. Heard: no sound. Announced: Core Craft The Mind's Eye The concrete sensory image that transports the reader No. 06 / 31Turn over Back Next card
+- step 56: pressed "Next card" -> state 36. Heard: no sound. Announced: Core Craft The Mind's Eye (copy) The concrete sensory image that transports the reader No. 07 / 31Turn over Back Next card
+- step 57: pressed "Browse" -> state 42. Heard: no sound. Announced: nothing announced
+- step 58: pressed "First Domino Core Craft · edited" -> state 0. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 31Turn over Back Next card
+- step 59: pressed "Pencils on" -> state 43. Heard: no sound. Announced: nothing announced
+- step 60: pressed "Pencils off" -> state 44. Heard: no sound. Announced: nothing announced
+- step 61: pressed "Shuffle" -> state 36. Heard: no sound. Announced: Core Craft The Mind's Eye (copy) The concrete sensory image that transports the reader No. 07 / 31Turn over Back Next card | Shuffled
+- step 62: pressed "Deck tools" -> state 45. Heard: no sound. Announced: nothing announced
+- step 63: pressed "Undo my edits on this card" -> state 45. Heard: no sound. Announced: This is a new card, so there is nothing to undo
+- step 64: pressed "Delete this card" -> state 46. Heard: no sound. Announced: nothing announced
+- step 65: pressed "Tap again to delete" -> state 45. Heard: no sound. Announced: Deleted
+- step 66: pressed "Add a new card" -> state 47. Heard: no sound. Announced: Core Craft Move name DoneCancel Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 67: pressed "Change the picture" -> state 48. Heard: no sound. Announced: nothing announced
+- step 68: pressed "Misbelief Engine" -> state 49. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card | Picture changed
+- step 69: pressed "Edit Move name" -> state 47. Heard: no sound. Announced: Core Craft Move name DoneCancel Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 70: pressed "Done" -> state 49. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card | Saved
+- step 71: pressed "Edit One-line hook" -> state 50. Heard: no sound. Announced: Core Craft New Move One-line hook DoneCancel Clear this field No. 31 / 31Turn over Back Next card
+- step 72: pressed "Cancel" -> state 49. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 73: pressed "Turn over" -> state 51. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card
+- step 74: pressed "Edit What it is" -> state 52. Heard: no sound. Announced: Core CraftNew Move What it is DoneCancel Clear this field Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card
+- step 75: pressed "Clear this field" -> state 51. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lensNo lens yet No. 31 / 31Turn back Back Next card | Cleared
+- step 76: pressed "Edit Try this" -> state 53. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try this DoneCancel Clear this field Literary lensNo lens yet No. 31 / 31Turn back Back Next card
+- step 77: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 54. Heard: no sound. Announced: Core CraftNew Move What it isAdd a definition Try thisAdd an exercise Literary lens (quote; use " / " between lines) DoneCancel Clear this field No. 31 / 31Turn back Back Next card
+- step 78: pressed "Turn back" -> state 55. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 79: pressed "Previous card" -> state 56. Heard: no sound. Announced: Cliché Clinic Body Knows Best Embodied emotion, not named emotion No. 30 / 31Turn over Back Next card
+- step 80: pressed "Next card" -> state 55. Heard: no sound. Announced: Core Craft New Move Add a one-line hook No. 31 / 31Turn over Back Next card
+- step 81: pressed "Browse" -> state 42. Heard: no sound. Announced: nothing announced
+- step 82: pressed "Character North Star Core Craft" -> state 57. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by was Volitional Torque No. 02 / 31Turn over Back Next card
+- step 83: pressed "Edit Small note under the hook" -> state 58. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by Small note under the hook DoneCancel Clear this field No. 02 / 31Turn over Back Next card
+- step 84: pressed "Pencils on" -> state 59. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by was Volitional Torque No. 02 / 31Turn over Back Next card
+- step 85: pressed "Pencils off" -> state 60. Heard: no sound. Announced: nothing announced
+- step 86: pressed "Edit Small note under the hook" -> state 61. Heard: no sound. Announced: Core Craft Character North Star The value the character steers by Small note under the hook DoneCancel Clear this field No. 02 / 31Turn over Back Next card
+- step 87: pressed "Shuffle" -> state 62. Heard: no sound. Announced: Workshop Diagnostic Friction / Obstacle Something in the way of the want No. 15 / 31Turn over Back Next card | Shuffled
+- step 88: pressed "Deck tools" -> state 45. Heard: no sound. Announced: nothing announced
+- step 89: pressed "Start over from the original 30" -> state 63. Heard: no sound. Announced: nothing announced
+- step 90: pressed "Tap again to erase every edit" -> state 64. Heard: no sound. Announced: Back to the original 30
+- step 91: pressed "Copy edited deck file" -> state 64. Heard: no sound. Announced: Copy is blocked here. Use Download.
+- step 92: pressed "Download edited deck" -> state 65. Heard: no sound. Announced: Downloaded writerly-moves-deck-edited.html
+- step 93: pressed "Copy cards as text" -> state 65. Heard: no sound. Announced: Copy is blocked here. Use Download.
+- step 94: pressed "Back to the cards" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 95: pressed "Change the picture" -> state 1. Heard: no sound. Announced: nothing announced
+- step 96: pressed "Frictive Want" -> state 5. Heard: no sound. Announced: Picture changed
+- step 97: pressed "Edit Move name" -> state 66. Heard: no sound. Announced: Core Craft Move name DoneCancel The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 98: pressed "Done" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card | Saved
+- step 99: pressed "Edit One-line hook" -> state 67. Heard: no sound. Announced: Core Craft First Domino One-line hook The small first action that makes everything after it inevitable DoneCancel Clear this field No. 01 / 30Turn over Back Next card
+- step 100: pressed "Cancel" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 101: pressed "Turn over" -> state 6. Heard: no sound. Announced: Core CraftFirst Domino What it isThe first concrete choice a character makes that quietly removes their other options. After it, the story is consequence, not coincidence. Try thisWrite the smallest t
+- step 102: pressed "Edit What it is" -> state 7. Heard: no sound. Announced: Core CraftFirst Domino What it is The first concrete choice a character makes that quietly removes their other options. After it, the story is consequence, not coincidence. DoneCancel Clear this field
+- step 103: pressed "Clear this field" -> state 8. Heard: no sound. Announced: Core CraftFirst Domino What it isAdd a definition Try thisWrite the smallest thing your character does on page one, then list three doors it just closed. Literary lensNo lens yet No. 01 / 30Turn back  | Cleared
+- step 104: pressed "Edit Try this" -> state 9. Heard: no sound. Announced: Core CraftFirst Domino What it isAdd a definition Try this Write the smallest thing your character does on page one, then list three doors it just closed. DoneCancel Clear this field Literary lensNo l
+- step 105: pressed "Edit Literary lens (quote; use " / " between lines)" -> state 10. Heard: no sound. Announced: Core CraftFirst Domino What it isAdd a definition Try thisWrite the smallest thing your character does on page one, then list three doors it just closed. Literary lens (quote; use " / " between lines)
+- step 106: pressed "Turn back" -> state 0. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 107: pressed "Previous card" -> state 11. Heard: no sound. Announced: Cliché Clinic Body Knows Best Embodied emotion, not named emotion No. 30 / 30Turn over Back Next card
+- step 108: pressed "Next card" -> state 5. Heard: no sound. Announced: Core Craft First Domino The small first action that makes everything after it inevitable No. 01 / 30Turn over Back Next card
+- step 109: pressed "Browse" -> state 68. Heard: no sound. Announced: nothing announced
+- step 110: pressed "Misbelief Engine Core Craft" -> state 69. Heard: no sound. Announced: Core Craft Misbelief Engine The false survival rule that distorts every choice No. 03 / 30Turn over Back Next card
+- step 111: pressed "Pencils on" -> state 70. Heard: no sound. Announced: nothing announced
+- step 112: pressed "Pencils off" -> state 71. Heard: no sound. Announced: nothing announced
+- step 113: pressed "Shuffle" -> state 72. Heard: no sound. Announced: Drafty Air Stock Footage Moment Generic where specific is needed No. 24 / 30Turn over Back Next card | Shuffled
+- step 114: pressed "Deck tools" -> state 15. Heard: no sound. Announced: nothing announced
+- step 115: pressed "Edit the small note under the hook" -> state 73. Heard: no sound. Announced: Drafty Air Stock Footage Moment Generic where specific is needed Small note under the hook DoneCancel Clear this field No. 24 / 30Turn over Back Next card
+- step 116: pressed "Change the picture" -> state 74. Heard: no sound. Announced: nothing announced
+- step 117: pressed "Kishōtenketsu Turn" -> state 72. Heard: no sound. Announced: Drafty Air Stock Footage Moment Generic where specific is needed No. 24 / 30Turn over Back Next card | Picture changed
+- step 118: pressed "Edit Move name" -> state 75. Heard: no sound. Announced: Drafty Air Move name DoneCancel Generic where specific is needed No. 24 / 30Turn over Back Next card
+- step 119: pressed "Done" -> state 72. Heard: no sound. Announced: Drafty Air Stock Footage Moment Generic where specific is needed No. 24 / 30Turn over Back Next card | Saved
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

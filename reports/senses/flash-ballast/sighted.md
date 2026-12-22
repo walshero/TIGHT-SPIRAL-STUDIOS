@@ -1,152 +1,152 @@
 # SIGHTED TRANSCRIPT — flash-ballast.html
 
-build flash-ballast.html · md5 16dbfb567e3e8661cdec1057b9e13a9b · crawled 2026-12-17T22:57:34+0000 · viewport 400x840
+build flash-ballast.html · md5 cd367bc3a217276735291f07f4584eb8 · crawled 2026-12-22T20:04:28+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
 ## State 0  (reached by: cold load)
 screenshot: states/00.png
 headings: ["You're going to make it fly."]
-controls in view: ['The studio', 'The cabinet']
+controls in view: ['The studio', 'The cabinet', 'Walk up to the balloon →']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE LAUNCH FIELD / ONE NIGHT ONLY · THE ASTOUNDING / OVERWRITTEN BALLOON CO. /  / A balloon sits on the ground. It is roped to the dirt by every extra word in the draft tied to it. /  / It wants to fly. It can't. It's carrying too much. /  / You're going to make it fly. /  / Not by adding anything. By cutting weight. /  / Tap any word in the draft to drop it. Each word you cut falls to the ground as ballast — and the balloon rises. When the piece is light enough, it lifts off. That's the whole game. /  / One promise: a word you cut isn't a bad word. It's j
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE LAUNCH FIELD / ONE NIGHT ONLY · THE ASTOUNDING / OVERWRITTEN BALLOON CO. /  / A balloon sits on the ground. It is roped to the dirt by every extra word in the draft tied to it. /  / It wants to fly. It can't. It's carrying too much. /  / You're going to make it fly. /  / Not by adding anything. By cutting weight. /  / Tap any word in the draft to drop it. Each word you cut falls to the ground as ballast — and the balloon rises. When the piece is light enough, it lifts off. That's the whole game. /  / One promise: a word you cut isn't a bad word. It's j
 
 ## State 1  (reached by: step 0: Walk up to the balloon →)
 screenshot: states/01.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word of', 'drop the word the', 'drop the word entire', 'drop the word night', 'drop the word slowly', 'drop the word just', 'drop the word finally', 'drop the word very', 'drop the word edge', 'drop the word of', 'drop the word the', 'drop the word empty']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / on the ground / liftoff / Carrying 18 extra words. Drop the dead weight. /  / Dropped 0 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / nothing dropped yet / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last word back / See
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / on the ground / liftoff / Carrying 18 extra words. Drop the dead weight. /  / Dropped 0 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / nothing dropped yet / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last word back / See
 
 ## State 2  (reached by: step 3: drop the word entire)
 screenshot: states/02.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word night', 'drop the word slowly', 'drop the word just', 'drop the word finally', 'drop the word very', 'drop the word edge', 'drop the word of', 'drop the word the', 'drop the word empty', 'drop the word had', 'drop the word actually', 'drop the word definitely']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / rising / liftoff / Carrying 15 extra words. Lighter already. /  / Dropped 3 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last word back / See what flew → / Tight
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / rising / liftoff / Carrying 15 extra words. Lighter already. /  / Dropped 3 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last word back / See what flew → / Tight
 
 ## State 3  (reached by: step 4: drop the word night)
 screenshot: states/03.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word slowly', 'drop the word just', 'drop the word finally', 'drop the word very', 'drop the word edge', 'drop the word of', 'drop the word the', 'drop the word empty', 'drop the word had', 'drop the word actually', 'drop the word definitely', 'drop the word cold']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / rising / liftoff / Carrying 14 extra words. Lighter already. /  / Dropped 4 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last word back / See what flew →
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / rising / liftoff / Carrying 14 extra words. Lighter already. /  / Dropped 4 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last word back / See what flew →
 
 ## State 4  (reached by: step 5: drop the word slowly)
 screenshot: states/04.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word just', 'drop the word finally', 'drop the word very', 'drop the word edge', 'drop the word of', 'drop the word the', 'drop the word empty', 'drop the word had', 'drop the word actually', 'drop the word definitely', 'drop the word cold', 'drop the word and']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / rising / liftoff / Carrying 13 extra words. Lighter already. /  / Dropped 5 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last word back / See what
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / rising / liftoff / Carrying 13 extra words. Lighter already. /  / Dropped 5 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last word back / See what
 
 ## State 5  (reached by: step 6: drop the word just)
 screenshot: states/05.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word finally', 'drop the word very', 'drop the word edge', 'drop the word of', 'drop the word the', 'drop the word empty', 'drop the word had', 'drop the word actually', 'drop the word definitely', 'drop the word cold', 'drop the word and', 'drop the word smaller']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / rising / liftoff / Carrying 12 extra words. Lighter already. /  / Dropped 6 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last word back / See
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / rising / liftoff / Carrying 12 extra words. Lighter already. /  / Dropped 6 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last word back / See
 
 ## State 6  (reached by: step 7: drop the word finally)
 screenshot: states/06.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word very', 'drop the word edge', 'drop the word of', 'drop the word the', 'drop the word empty', 'drop the word had', 'drop the word actually', 'drop the word definitely', 'drop the word cold', 'drop the word and', 'drop the word smaller']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / rising / liftoff / Carrying 11 extra words. Lighter already. /  / Dropped 7 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last word 
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / rising / liftoff / Carrying 11 extra words. Lighter already. /  / Dropped 7 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last word 
 
 ## State 7  (reached by: step 8: drop the word very)
 screenshot: states/07.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word edge', 'drop the word of', 'drop the word the', 'drop the word empty', 'drop the word had', 'drop the word actually', 'drop the word definitely', 'drop the word cold', 'drop the word and', 'drop the word smaller']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / rising / liftoff / Carrying 10 extra words. Lighter already. /  / Dropped 8 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last 
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / rising / liftoff / Carrying 10 extra words. Lighter already. /  / Dropped 8 words. Balloon rising. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / Tap words you don't need. Watch the balloon. You're aiming for the dashed liftoff line — not for zero. / Put the last 
 
 ## State 8  (reached by: step 9: drop the word edge)
 screenshot: states/08.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word of', 'drop the word the', 'drop the word empty', 'drop the word had', 'drop the word actually', 'drop the word definitely', 'drop the word cold', 'drop the word and', 'drop the word smaller']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 9 extra words. Lighter already. /  / Dropped 9 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / You hit the line. Notice you didn’t need to reach zero — you needed to reach lean. Stop here, or s
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 9 extra words. Lighter already. /  / Dropped 9 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / You hit the line. Notice you didn’t need to reach zero — you needed to reach lean. Stop here, or s
 
 ## State 9  (reached by: step 10: drop the word empty)
 screenshot: states/09.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word of', 'drop the word the', 'drop the word had', 'drop the word actually', 'drop the word definitely', 'drop the word cold', 'drop the word and', 'drop the word smaller']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 8 extra words. Lighter already. /  / Dropped 10 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / You hit the line. Notice you didn’t need to reach zero — you needed to reach lean. Stop her
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 8 extra words. Lighter already. /  / Dropped 10 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / You hit the line. Notice you didn’t need to reach zero — you needed to reach lean. Stop her
 
 ## State 10  (reached by: step 11: drop the word had)
 screenshot: states/10.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word of', 'drop the word the', 'drop the word actually', 'drop the word definitely', 'drop the word cold', 'drop the word and', 'drop the word smaller']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 7 extra words. Lighter already. /  / Dropped 11 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / You hit the line. Notice you didn’t need to reach zero — you needed to reach lean. Stop
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 7 extra words. Lighter already. /  / Dropped 11 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / You hit the line. Notice you didn’t need to reach zero — you needed to reach lean. Stop
 
 ## State 11  (reached by: step 12: drop the word actually)
 screenshot: states/11.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word of', 'drop the word the', 'drop the word definitely', 'drop the word cold', 'drop the word and', 'drop the word smaller']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 6 extra words. Lighter already. /  / Dropped 12 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / actually / You hit the line. Notice you didn’t need to reach zero — you needed to reach l
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 6 extra words. Lighter already. /  / Dropped 12 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / actually / You hit the line. Notice you didn’t need to reach zero — you needed to reach l
 
 ## State 12  (reached by: step 13: drop the word definitely)
 screenshot: states/12.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word of', 'drop the word the', 'drop the word cold', 'drop the word and', 'drop the word smaller']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 5 extra words. Lighter already. /  / Dropped 13 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / actually / definitely / You hit the line. Notice you didn’t need to reach zero — you needed
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 5 extra words. Lighter already. /  / Dropped 13 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / actually / definitely / You hit the line. Notice you didn’t need to reach zero — you needed
 
 ## State 13  (reached by: step 14: drop the word cold)
 screenshot: states/13.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word of', 'drop the word the', 'drop the word and', 'drop the word smaller']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 4 extra words. Lighter already. /  / Dropped 14 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / actually / definitely / cold / You hit the line. Notice you didn’t need to reach zero — you n
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 4 extra words. Lighter already. /  / Dropped 14 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / actually / definitely / cold / You hit the line. Notice you didn’t need to reach zero — you n
 
 ## State 14  (reached by: step 15: drop the word and)
 screenshot: states/14.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word of', 'drop the word the', 'drop the word smaller']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 3 extra words. Lighter already. /  / Dropped 15 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / actually / definitely / cold / and / You hit the line. Notice you didn’t need to reach zero — y
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 3 extra words. Lighter already. /  / Dropped 15 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / actually / definitely / cold / and / You hit the line. Notice you didn’t need to reach zero — y
 
 ## State 15  (reached by: step 16: drop the word smaller)
 screenshot: states/15.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'drop the word of', 'drop the word the']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 2 extra words. Lighter already. /  / Dropped 16 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / actually / definitely / cold / and / smaller / You hit the line. Notice you didn’t need to reach 
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 2 extra words. Lighter already. /  / Dropped 16 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / actually / definitely / cold / and / smaller / You hit the line. Notice you didn’t need to reach 
 
 ## State 16  (reached by: step 17: Put the last word back)
 screenshot: states/16.png
 headings: []
 controls in view: ['The studio', 'The cabinet', 'Put the last word back', 'See what flew →', 'walshero@gmail.com', 'Back', 'Home']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 3 extra words. Lighter already. /  / Dropped 15 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / actually / definitely / cold / and / You hit the line. Notice you didn’t need to reach zero — y
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / THE CLIMB / Altitude / airborne / liftoff / Carrying 3 extra words. Lighter already. /  / Dropped 15 words. The balloon has lifted off. /  / THE DRAFT TIED TO THE BALLOON / "Last Stop" / Thelastbusoftheentirenightpulledslowlyawayjustasshefinallyreachedtheveryedgeoftheemptycurb.Hehadactuallypromisedhewoulddefinitelywait.Thecoldtaillightsgotsmallerandsmaller. / BALLAST ON THE GROUND (THE CLIMB MADE VISIBLE) / of / the / entire / night / slowly / just / finally / very / edge / empty / had / actually / definitely / cold / and / You hit the line. Notice you didn’t need to reach zero — y
 
 ## State 17  (reached by: step 18: See what flew →)
 screenshot: states/17.png
 headings: ['It flew.']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / LIFTOFF / It flew. /  / Here's the piece that was inside the heavy one the whole time — the part light enough to leave the ground. /  / The last bus pulled away as she reached the of the curb. He promised he would wait. The taillights got smaller smaller. /  / You didn't write less. You found the piece that could fly. Everything on the ground was real work — it's how you found this. /  / SHOW THE ENGINE — WHAT THIS DRILL WAS / The move	Compression: cut to what carries weight, keep what lifts. / The flash-fiction craft	Every word earns its place or it
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / LIFTOFF / It flew. /  / Here's the piece that was inside the heavy one the whole time — the part light enough to leave the ground. /  / The last bus pulled away as she reached the of the curb. He promised he would wait. The taillights got smaller smaller. /  / You didn't write less. You found the piece that could fly. Everything on the ground was real work — it's how you found this. /  / SHOW THE ENGINE — WHAT THIS DRILL WAS / The move	Compression: cut to what carries weight, keep what lifts. / The flash-fiction craft	Every word earns its place or it
 
 ## State 18  (reached by: step 19: Build my record →)
 screenshot: states/18.png
 headings: ['It flew.']
 controls in view: ['The studio', 'The cabinet', '', '', 'Build my record →', 'Your carry-out record', 'Copy it', 'Fly it again (new draft weight)']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / LIFTOFF / It flew. /  / Here's the piece that was inside the heavy one the whole time — the part light enough to leave the ground. /  / The last bus pulled away as she reached the of the curb. He promised he would wait. The taillights got smaller smaller. /  / You didn't write less. You found the piece that could fly. Everything on the ground was real work — it's how you found this. /  / SHOW THE ENGINE — WHAT THIS DRILL WAS / The move	Compression: cut to what carries weight, keep what lifts. / The flash-fiction craft	Every word earns its place or it
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / LIFTOFF / It flew. /  / Here's the piece that was inside the heavy one the whole time — the part light enough to leave the ground. /  / The last bus pulled away as she reached the of the curb. He promised he would wait. The taillights got smaller smaller. /  / You didn't write less. You found the piece that could fly. Everything on the ground was real work — it's how you found this. /  / SHOW THE ENGINE — WHAT THIS DRILL WAS / The move	Compression: cut to what carries weight, keep what lifts. / The flash-fiction craft	Every word earns its place or it
 
 ## State 19  (reached by: step 40: Copy it)
 screenshot: states/19.png
 headings: ['It flew.']
 controls in view: ['The studio', 'The cabinet', '', 'Build my record →', 'Your carry-out record', 'Copy it', 'Fly it again (new draft weight)', 'walshero@gmail.com']
 visible text (first 600 chars):
-> Studio / Cabinet / LAB /  / Last updated December 17, 2026 / · v17 75e938c /  / LIFTOFF / It flew. /  / Here's the piece that was inside the heavy one the whole time — the part light enough to leave the ground. /  / The last bus pulled away as she reached the of the curb. He promised he would wait. The taillights got smaller smaller. /  / You didn't write less. You found the piece that could fly. Everything on the ground was real work — it's how you found this. /  / SHOW THE ENGINE — WHAT THIS DRILL WAS / The move	Compression: cut to what carries weight, keep what lifts. / The flash-fiction craft	Every word earns its place or it
+> Studio / Cabinet / LAB /  / Last updated December 22, 2026 / · v17 75e938c /  / LIFTOFF / It flew. /  / Here's the piece that was inside the heavy one the whole time — the part light enough to leave the ground. /  / The last bus pulled away as she reached the of the curb. He promised he would wait. The taillights got smaller smaller. /  / You didn't write less. You found the piece that could fly. Everything on the ground was real work — it's how you found this. /  / SHOW THE ENGINE — WHAT THIS DRILL WAS / The move	Compression: cut to what carries weight, keep what lifts. / The flash-fiction craft	Every word earns its place or it
 
 ## Steps (what was tapped, where it led)
 
-- step 0: tap "Walk up to the balloon →" at y=392 -> state 1 (new)
+- step 0: tap "Walk up to the balloon →" at y=774 -> state 1 (new)
 - step 1: tap "drop the word of" at y=549 -> state 1
 - step 2: tap "drop the word the" at y=549 -> state 1
 - step 3: tap "drop the word entire" at y=549 -> state 2 (new)

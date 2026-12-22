@@ -16,24 +16,24 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./cliche-cabinet.html
-  SENSES CRAWL  cliche-cabinet.html  md5 e679f8c9d8d61ec0d3eeede32631b0a2
+  SENSES CRAWL  cliche-cabinet.html  md5 a4750483f98f753c8523f381b20ade69
     states 2 · steps 9 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-cabinet/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- goal routes
   no goal routes yet (studio-senses/goal-routes/cliche-cabinet.json)
 -- ears
-  STUDIO EARS · LAYER 1  cliche-cabinet.html  md5 e679f8c9d8d61ec0d3eeede32631b0a2
+  STUDIO EARS · LAYER 1  cliche-cabinet.html  md5 a4750483f98f753c8523f381b20ade69
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  cliche-cabinet.html  md5 e679f8c9d8d61ec0d3eeede32631b0a2  (9 taps, 2 states)
+  STUDIO FINGERS · PLAY  cliche-cabinet.html  md5 a4750483f98f753c8523f381b20ade69  (9 taps, 2 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  cliche-cabinet.html
     taps 0  answered 0  median first answer ~None ms
-    frames 173  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 172  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED a "1
   Cliché Field
   AFTER ASTEROIDS" sits under div.rotate in this state, so a tap cannot reach it
@@ -50,17 +50,12 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- access
   access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
 -- top floor
-  HALT ./cliche-cabinet.html
-    HALT T1 iphone: 3 buried text: se-home "Studio" under rotate; se-home "Cabinet" under rotate
-    HALT T1 iphone-se: 3 buried text: se-home "Studio" under rotate; se-home "Cabinet" under rotate
-  TOP FLOOR: 0 pass, 1 halt, 0 retired (skipped)
+  PASS ./cliche-cabinet.html
+  TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 2 defect(s):
-         ESCAPED_TEXT [default x1.5] div.studio "Tight Spiral Studios" leaves div.marquee by 24px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] div.studio "Tight Spiral Studios" leaves div.marquee by 89px on the X axis. A word outside its box is a word the reader has to chase.
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  cliche-cabinet.html  md5 e679f8c9d8d61ec0d3eeede32631b0a2
+  PERSONAS  cliche-cabinet.html  md5 a4750483f98f753c8523f381b20ade69
     sighted.md 31 lines · ear.md 37 lines · fingers-states.json: 0 under-floor targets across 2 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-cabinet; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-cabinet; they predict, the founder's play grades)
+exit=0

@@ -1,17 +1,17 @@
 {
  "build": "play-the-semester.html",
- "md5": "01235c4b33b61f2e790f23564c6f2a07",
- "sha256": "6994beccea91f83ff26942c06a9bdc8d164a5c984d1f44b218580ce7050a40be",
+ "md5": "89b3623e9049f540de228586fbffe9d5",
+ "sha256": "d913bfe5d2d9463011a632732862a2c6c0937414c943359e0b24fe910de6729e",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-17T22:59:31+0000",
+ "crawled": "2026-12-22T20:05:10+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
    "n": 0,
-   "sig": "2301036338d9",
+   "sig": "2de5a77643e1",
    "reached_by": "cold load",
    "png": "states/00.png",
    "aria": "states/00.aria.txt",
@@ -64,7 +64,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 13,
-     "y": 609,
+     "y": 385,
      "w": 374,
      "h": 117,
      "hw": 374,
@@ -82,7 +82,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 13,
-     "y": 737,
+     "y": 513,
      "w": 374,
      "h": 117,
      "hw": 374,
@@ -100,12 +100,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 13,
-     "y": 865,
+     "y": 641,
      "w": 374,
      "h": 117,
      "hw": 374,
      "hh": 117,
-     "inView": false
+     "inView": true
     },
     {
      "name": "WORKSHOP 4 \u00b7 WEEK 6 \u00b7 YOU ARE HEREFlash FictionThe whole sto",
@@ -118,12 +118,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 13,
-     "y": 994,
+     "y": 770,
      "w": 374,
      "h": 117,
      "hw": 374,
      "hh": 117,
-     "inView": false
+     "inView": true
     },
     {
      "name": "Course Schedule",
@@ -136,7 +136,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 29,
-     "y": 1314,
+     "y": 1352,
      "w": 108,
      "h": 15,
      "hw": 108,
@@ -154,7 +154,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 126,
-     "y": 1568,
+     "y": 1607,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -172,7 +172,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 1568,
+     "y": 1607,
      "w": 69,
      "h": 48,
      "hw": 69,
@@ -180,7 +180,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\nEN195 \u00b7 CREATIVE WRITING \u00b7 SUMMER 2026\nThe whole semester, as a river.\n\nFour workshops feed one portfolio. You are somewhere on it right now. Tap a station to walk in \u2014 read what's due, then play the practice that trains it.\n\nConsider this course a mutual contract: it describes the processes and policies, the resources available to you, and my expectations for your participation. \u2014 from the syllabus\nWORKSHOP 1 \u00b7 WEEKS 1\u20133Creative NonfictionThe true thing, told with craft. Secret worlds and moving images.READ THE WEEK\nWORKSHOP 2 \u00b7 WEEKS 3\u20134PoetryWhere I'm From, then free verse. Image, sound, turn \u2014 no rhyme required.READ THE WEEK\nWORKSHOP 3 \u00b7 WEEKS 4\u20135The 10-Minute PlayTension on a small stage. A want, an obstacle, nine to eleven minutes.READ THE WEEK\nWORKSHOP 4 \u00b7 WEEK 6 \u00b7 YOU ARE HEREFlash FictionThe whole story in one breath. Cut the weight, let the piece rise.PLAY IT NOW\n\nThe station with the amber marker is where the live class is this week. The others open their reading now; their games arrive as the river reaches them.\n\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Play the Semester, all four EN195 workshops in one file. Assignments and dates are transcribed from the live Course Schedule; that document is the record. Single file, offline, nothing stored or sent.\nComfort: reading light, text size, and contrast live in Comfort, top-right \u2014 no default privileged, no wall before you start. The real grade lives in the gradebook. Green-free slate placeholder pending the palette pick.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\nEN195 \u00b7 CREATIVE WRITING \u00b7 SUMMER 2026\nThe whole semester, as a river.\n\nFour workshops feed one portfolio. You are somewhere on it right now. Tap a station to walk in \u2014 read what's due, then play the practice that trains it.\n\nConsider this course a mutual contract: it describes the processes and policies, the resources available to you, and my expectations for your participation. \u2014 from the syllabus\nWORKSHOP 1 \u00b7 WEEKS 1\u20133Creative NonfictionThe true thing, told with craft. Secret worlds and moving images.READ THE WEEK\nWORKSHOP 2 \u00b7 WEEKS 3\u20134PoetryWhere I'm From, then free verse. Image, sound, turn \u2014 no rhyme required.READ THE WEEK\nWORKSHOP 3 \u00b7 WEEKS 4\u20135The 10-Minute PlayTension on a small stage. A want, an obstacle, nine to eleven minutes.READ THE WEEK\nWORKSHOP 4 \u00b7 WEEK 6 \u00b7 YOU ARE HEREFlash FictionThe whole story in one breath. Cut the weight, let the piece rise.PLAY IT NOW\n\nThe station with the amber marker is where the live class is this week. The others open their reading now; their games arrive as the river reaches them.\n\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Play the Semester, all four EN195 workshops in one file. Assignments and dates are transcribed from the live Course Schedule; that document is the record. Single file, offline, nothing stored or sent.\nComfort: reading light, text size, and contrast live in Comfort, top-right \u2014 no default privileged, no wall before you start. The real grade lives in the gradebook. Green-free slate placeholder pending the palette pick.\nBack\nHome",
    "headings": [
     "The whole semester, as a river."
    ]
@@ -302,7 +302,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\nWORKSHOP 1 \u00b7 WEEKS 1\u20133 \u00b7 MAY 26 \u2013 JUNE 8\nCreative Nonfiction\n\nThe true thing, made to land. You'll build two pieces, then bring one to the group.\n\nThis course gives students the opportunity to analyze and experiment in a number of creative writing genres. \u2014 course description\nWEEK 1 \u00b7 DUE FRI MAY 29\n1.08 \u2014 The Secret World\nList ten \"secret worlds,\" pick one, write it (750\u20131500 words). Title the doc, name at the top, post the link.\nWEEK 2 \u00b7 DUE WED JUNE 3\n2.04 \u2014 Moving Images\nList moving images, choose one, write it (750\u20131500 words). Same submission shape.\nWEEK 2 \u00b7 DUE FRI JUNE 5\n2.06 \u2014 Workshop 1 submission\nRevise one of the two (Secret World or Moving Images), title it, share with comment access, post to the Workshop 1 form.\nWEEK 3 \u00b7 DUE MON JUNE 8\n2.09 \u2014 Respond to your group\nAt least two margin comments plus a 100\u2013200 word end comment on each nonfiction piece in your group.\nPractice: reading nonfiction as a writer\nThe station game for this workshop arrives as the river reaches it. For now, the reading and the assignments above are the work.\nBack to the river\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Play the Semester, all four EN195 workshops in one file. Assignments and dates are transcribed from the live Course Schedule; that document is the record. Single file, offline, nothing stored or sent.\nComfort: reading light, text size, and contrast live in Comfort, top-right \u2014 no default privileged, no wall before you start. The real grade lives in the gradebook. Green-free slate placeholder pending the palette pick.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\nWORKSHOP 1 \u00b7 WEEKS 1\u20133 \u00b7 MAY 26 \u2013 JUNE 8\nCreative Nonfiction\n\nThe true thing, made to land. You'll build two pieces, then bring one to the group.\n\nThis course gives students the opportunity to analyze and experiment in a number of creative writing genres. \u2014 course description\nWEEK 1 \u00b7 DUE FRI MAY 29\n1.08 \u2014 The Secret World\nList ten \"secret worlds,\" pick one, write it (750\u20131500 words). Title the doc, name at the top, post the link.\nWEEK 2 \u00b7 DUE WED JUNE 3\n2.04 \u2014 Moving Images\nList moving images, choose one, write it (750\u20131500 words). Same submission shape.\nWEEK 2 \u00b7 DUE FRI JUNE 5\n2.06 \u2014 Workshop 1 submission\nRevise one of the two (Secret World or Moving Images), title it, share with comment access, post to the Workshop 1 form.\nWEEK 3 \u00b7 DUE MON JUNE 8\n2.09 \u2014 Respond to your group\nAt least two margin comments plus a 100\u2013200 word end comment on each nonfiction piece in your group.\nPractice: reading nonfiction as a writer\nThe station game for this workshop arrives as the river reaches it. For now, the reading and the assignments above are the work.\nBack to the river\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Play the Semester, all four EN195 workshops in one file. Assignments and dates are transcribed from the live Course Schedule; that document is the record. Single file, offline, nothing stored or sent.\nComfort: reading light, text size, and contrast live in Comfort, top-right \u2014 no default privileged, no wall before you start. The real grade lives in the gradebook. Green-free slate placeholder pending the palette pick.\nBack\nHome",
    "headings": [
     "Creative Nonfiction"
    ]
@@ -424,7 +424,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\nWORKSHOP 2 \u00b7 WEEKS 3\u20134 \u00b7 JUNE 8 \u2013 JUNE 15\nPoetry\n\nTwo poems, then the group. The goal isn't to decide what a poem \"means\" \u2014 it's to describe how it's landing.\n\nYour job is to help the writer understand how their poem is being experienced by a thoughtful reader. \u2014 Poetry Workshop instructions\nWEEK 3 \u00b7 DUE WED JUNE 10\n3.05 \u2014 Where I'm From\nRead George Ella Lyon's poem and the student samples, then write your own (150\u2013300 words) from the template.\nWEEK 3 \u00b7 DUE THU JUNE 11\n3.06 \u2014 Free Verse\nWrite a free verse poem on any topic \u2014 and you are required not to rhyme. At least 150 words.\nWEEK 3 \u00b7 DUE FRI JUNE 12\n3.08 \u2014 Workshop 2 submission\nChoose one poem, revise it, title it, share with comment access, post to the Workshop 2 board.\nWEEK 4 \u00b7 DUE MON JUNE 15\n4.01 \u2014 Respond to your group\nRead and respond to your group's poems using one of the three reading lenses: Reader Experience, Reading for Craft, or Reading Through Questions.\nPractice: the three reading lenses\nThis station's game trains the poetry lenses. It arrives as the river reaches this workshop.\nBack to the river\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Play the Semester, all four EN195 workshops in one file. Assignments and dates are transcribed from the live Course Schedule; that document is the record. Single file, offline, nothing stored or sent.\nComfort: reading light, text size, and contrast live in Comfort, top-right \u2014 no default privileged, no wall before you start. The real grade lives in the gradebook. Green-free slate placeholder pending the palette pick.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\nWORKSHOP 2 \u00b7 WEEKS 3\u20134 \u00b7 JUNE 8 \u2013 JUNE 15\nPoetry\n\nTwo poems, then the group. The goal isn't to decide what a poem \"means\" \u2014 it's to describe how it's landing.\n\nYour job is to help the writer understand how their poem is being experienced by a thoughtful reader. \u2014 Poetry Workshop instructions\nWEEK 3 \u00b7 DUE WED JUNE 10\n3.05 \u2014 Where I'm From\nRead George Ella Lyon's poem and the student samples, then write your own (150\u2013300 words) from the template.\nWEEK 3 \u00b7 DUE THU JUNE 11\n3.06 \u2014 Free Verse\nWrite a free verse poem on any topic \u2014 and you are required not to rhyme. At least 150 words.\nWEEK 3 \u00b7 DUE FRI JUNE 12\n3.08 \u2014 Workshop 2 submission\nChoose one poem, revise it, title it, share with comment access, post to the Workshop 2 board.\nWEEK 4 \u00b7 DUE MON JUNE 15\n4.01 \u2014 Respond to your group\nRead and respond to your group's poems using one of the three reading lenses: Reader Experience, Reading for Craft, or Reading Through Questions.\nPractice: the three reading lenses\nThis station's game trains the poetry lenses. It arrives as the river reaches this workshop.\nBack to the river\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Play the Semester, all four EN195 workshops in one file. Assignments and dates are transcribed from the live Course Schedule; that document is the record. Single file, offline, nothing stored or sent.\nComfort: reading light, text size, and contrast live in Comfort, top-right \u2014 no default privileged, no wall before you start. The real grade lives in the gradebook. Green-free slate placeholder pending the palette pick.\nBack\nHome",
    "headings": [
     "Poetry"
    ]
@@ -546,7 +546,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\nWORKSHOP 3 \u00b7 WEEKS 4\u20135 \u00b7 JUNE 15 \u2013 JUNE 24\nThe 10-Minute Play\n\nA small stage, real tension. Write it, time it out loud, bring it to the group.\n\nHappy protagonist + all desires fulfilled = boring. No tension. \u2014 Discussion Board #4 prompt\nWEEK 4 \u00b7 DUE TUE JUNE 16\n4.02\u20134.03 \u2014 Read for form and tension\nThe Play/Screenplay section of Chapter 10, plus Chapter 6: Tension. Start brainstorming your play.\nWEEK 4 \u00b7 DUE WED JUNE 17\n4.06 \u2014 Read three plays\nThe Sculptor's Funeral, Going Viral, Family 2.0 \u2014 then Discussion Board #4 on what makes a ten-minute play compelling.\nWEEK 4 \u00b7 DUE MON JUNE 22\n4.08 \u2014 Write your play\nOriginal title, cast, setting, at-rise. 1,000\u20131,500 words. Do a timed read-through \u2014 aim for the 9\u201311 minute range. Then post for Workshop 3.\nWEEK 5 \u00b7 DUE WED JUNE 24\n5.02 \u2014 Respond to your group\nAt least five margin comments plus a 100\u2013200 word end summary on each play in your group.\nPractice: staging tension\nThe staging game for this workshop arrives as the river reaches it.\nBack to the river\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Play the Semester, all four EN195 workshops in one file. Assignments and dates are transcribed from the live Course Schedule; that document is the record. Single file, offline, nothing stored or sent.\nComfort: reading light, text size, and contrast live in Comfort, top-right \u2014 no default privileged, no wall before you start. The real grade lives in the gradebook. Green-free slate placeholder pending the palette pick.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\nWORKSHOP 3 \u00b7 WEEKS 4\u20135 \u00b7 JUNE 15 \u2013 JUNE 24\nThe 10-Minute Play\n\nA small stage, real tension. Write it, time it out loud, bring it to the group.\n\nHappy protagonist + all desires fulfilled = boring. No tension. \u2014 Discussion Board #4 prompt\nWEEK 4 \u00b7 DUE TUE JUNE 16\n4.02\u20134.03 \u2014 Read for form and tension\nThe Play/Screenplay section of Chapter 10, plus Chapter 6: Tension. Start brainstorming your play.\nWEEK 4 \u00b7 DUE WED JUNE 17\n4.06 \u2014 Read three plays\nThe Sculptor's Funeral, Going Viral, Family 2.0 \u2014 then Discussion Board #4 on what makes a ten-minute play compelling.\nWEEK 4 \u00b7 DUE MON JUNE 22\n4.08 \u2014 Write your play\nOriginal title, cast, setting, at-rise. 1,000\u20131,500 words. Do a timed read-through \u2014 aim for the 9\u201311 minute range. Then post for Workshop 3.\nWEEK 5 \u00b7 DUE WED JUNE 24\n5.02 \u2014 Respond to your group\nAt least five margin comments plus a 100\u2013200 word end summary on each play in your group.\nPractice: staging tension\nThe staging game for this workshop arrives as the river reaches it.\nBack to the river\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Play the Semester, all four EN195 workshops in one file. Assignments and dates are transcribed from the live Course Schedule; that document is the record. Single file, offline, nothing stored or sent.\nComfort: reading light, text size, and contrast live in Comfort, top-right \u2014 no default privileged, no wall before you start. The real grade lives in the gradebook. Green-free slate placeholder pending the palette pick.\nBack\nHome",
    "headings": [
     "The 10-Minute Play"
    ]
@@ -722,7 +722,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nLAB\n\nLast updated December 17, 2026\n\nWORKSHOP 4 \u00b7 WEEK 6 \u00b7 JUNE 29 \u2013 JULY 3 \u00b7 YOU ARE HERE\nFlash Fiction\n\nThe whole story in one breath \u2014 750 to 2,000 words, self-contained, any genre. Then the final workshop, where you read in three roles.\n\nYou can draw generally from real life, but your work must be fiction, and it must be self-contained \u2014 no chapter 1, no to-be-continued. \u2014 assignment 6.03\nWEEK 6 \u00b7 DUE MON JUNE 29\n6.03 \u2014 Write the flash story\n750\u20132,000 words. Any genre, realism or speculative. Title it, share with comment access, post for Workshop 4 \u2014 then lurk until the comment deadline passes.\nWEEK 6 \u00b7 WORKSHOP\n6.06 \u2014 Read in three roles\nOn each of your first three pieces, take a different reader role: the Compression Reader, the Image Reader, the Turn Reader. On the fourth, comment on the workshop itself.\nSandbags \u2014 cut it light\nA baggy draft is the right problem. Tap words to cut; each one drops as ballast and the piece lifts. Practices the Compression Reader's move on your own draft.\nOpen Sandbags \u2192\nFlash Ballast \u2014 the whole ascent\nThe compression game as a flight: cut weight, the balloon rises to the last stop. The full Week-6 practice.\nOpen Flash Ballast \u2192\nThe Review Bench \u2014 name the moves\nRead a sample piece, place named moves on it, compare with a strong reviewer. Trains the Image and Turn roles before you comment for real.\nOpen the Review Bench \u2192\n\nIf a game doesn't open, it needs to be saved in the same folder as this file.\n\nWhen I'm not teaching, I'm building things. This EN195 arcade is totally optional. If you're like me, syllabi and documents overwhelm \u2014 they're sources of data, but lousy interfaces. Your comments on gameplay are worth 5 points extra credit. \u2014 assignment 6.08\nBack to the river\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Play the Semester, all four EN195 workshops in one file. Assignments and dates are transcribed from the live Course Schedule; that document is the record. Single file, offline, nothing stored or sent.\nComfort: reading light, text size, and contrast live in Comfort, top-right \u2014 no default privileged, no wall before you start. The real grade lives in the gradebook. Green-free slate placeholder pending the palette pick.\nBack\nHome",
+   "text": "Studio\nCabinet\nLAB\n\nLast updated December 22, 2026\n\nWORKSHOP 4 \u00b7 WEEK 6 \u00b7 JUNE 29 \u2013 JULY 3 \u00b7 YOU ARE HERE\nFlash Fiction\n\nThe whole story in one breath \u2014 750 to 2,000 words, self-contained, any genre. Then the final workshop, where you read in three roles.\n\nYou can draw generally from real life, but your work must be fiction, and it must be self-contained \u2014 no chapter 1, no to-be-continued. \u2014 assignment 6.03\nWEEK 6 \u00b7 DUE MON JUNE 29\n6.03 \u2014 Write the flash story\n750\u20132,000 words. Any genre, realism or speculative. Title it, share with comment access, post for Workshop 4 \u2014 then lurk until the comment deadline passes.\nWEEK 6 \u00b7 WORKSHOP\n6.06 \u2014 Read in three roles\nOn each of your first three pieces, take a different reader role: the Compression Reader, the Image Reader, the Turn Reader. On the fourth, comment on the workshop itself.\nSandbags \u2014 cut it light\nA baggy draft is the right problem. Tap words to cut; each one drops as ballast and the piece lifts. Practices the Compression Reader's move on your own draft.\nOpen Sandbags \u2192\nFlash Ballast \u2014 the whole ascent\nThe compression game as a flight: cut weight, the balloon rises to the last stop. The full Week-6 practice.\nOpen Flash Ballast \u2192\nThe Review Bench \u2014 name the moves\nRead a sample piece, place named moves on it, compare with a strong reviewer. Trains the Image and Turn roles before you comment for real.\nOpen the Review Bench \u2192\n\nIf a game doesn't open, it needs to be saved in the same folder as this file.\n\nWhen I'm not teaching, I'm building things. This EN195 arcade is totally optional. If you're like me, syllabi and documents overwhelm \u2014 they're sources of data, but lousy interfaces. Your comments on gameplay are worth 5 points extra credit. \u2014 assignment 6.08\nBack to the river\nTight Spiral Studios \u00b7 walshero@gmail.com \u2014 Play the Semester, all four EN195 workshops in one file. Assignments and dates are transcribed from the live Course Schedule; that document is the record. Single file, offline, nothing stored or sent.\nComfort: reading light, text size, and contrast live in Comfort, top-right \u2014 no default privileged, no wall before you start. The real grade lives in the gradebook. Green-free slate placeholder pending the palette pick.\nBack\nHome",
    "headings": [
     "Flash Fiction"
    ]
@@ -736,10 +736,10 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1399,
+   "t_click": 1466,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -757,7 +757,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 2365,
+   "t_click": 2486,
    "box": [
     13,
     393,
@@ -778,10 +778,10 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2917,
+   "t_click": 3043,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -799,7 +799,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 3877,
+   "t_click": 4046,
    "box": [
     13,
     393,
@@ -819,11 +819,11 @@
    "from": 0,
    "to": 3,
    "new_state": true,
-   "needs_scroll": true,
-   "t_click": 4782,
+   "needs_scroll": false,
+   "t_click": 4605,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -841,7 +841,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 5745,
+   "t_click": 5596,
    "box": [
     13,
     393,
@@ -861,11 +861,11 @@
    "from": 0,
    "to": 4,
    "new_state": true,
-   "needs_scroll": true,
-   "t_click": 6650,
+   "needs_scroll": false,
+   "t_click": 6153,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -883,7 +883,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 7614,
+   "t_click": 7153,
    "box": [
     13,
     393,
@@ -904,10 +904,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8166,
+   "t_click": 7711,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -925,7 +925,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 9071,
+   "t_click": 8623,
    "box": [
     13,
     393,
@@ -946,10 +946,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9622,
+   "t_click": 9179,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -967,7 +967,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 10524,
+   "t_click": 10090,
    "box": [
     13,
     393,
@@ -987,11 +987,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 11427,
+   "needs_scroll": false,
+   "t_click": 10647,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -1009,7 +1009,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 12328,
+   "t_click": 11558,
    "box": [
     13,
     393,
@@ -1029,11 +1029,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 13231,
+   "needs_scroll": false,
+   "t_click": 12116,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -1051,7 +1051,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 14133,
+   "t_click": 13027,
    "box": [
     13,
     393,
@@ -1072,10 +1072,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14683,
+   "t_click": 13584,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -1093,7 +1093,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 15585,
+   "t_click": 14495,
    "box": [
     13,
     393,
@@ -1114,10 +1114,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16134,
+   "t_click": 15051,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -1135,7 +1135,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 17035,
+   "t_click": 15962,
    "box": [
     13,
     393,
@@ -1155,11 +1155,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 17937,
+   "needs_scroll": false,
+   "t_click": 16518,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -1177,7 +1177,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 18838,
+   "t_click": 17428,
    "box": [
     13,
     393,
@@ -1197,11 +1197,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 19740,
+   "needs_scroll": false,
+   "t_click": 17984,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -1219,7 +1219,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 20642,
+   "t_click": 18895,
    "box": [
     13,
     393,
@@ -1240,10 +1240,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 21190,
+   "t_click": 19450,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -1261,7 +1261,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 22092,
+   "t_click": 20360,
    "box": [
     13,
     393,
@@ -1282,10 +1282,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 22640,
+   "t_click": 20916,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -1303,7 +1303,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 23541,
+   "t_click": 21826,
    "box": [
     13,
     393,
@@ -1323,11 +1323,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 24442,
+   "needs_scroll": false,
+   "t_click": 22380,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -1345,7 +1345,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 25343,
+   "t_click": 23290,
    "box": [
     13,
     393,
@@ -1365,11 +1365,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 26244,
+   "needs_scroll": false,
+   "t_click": 23847,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -1387,7 +1387,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 27146,
+   "t_click": 24759,
    "box": [
     13,
     393,
@@ -1408,10 +1408,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27695,
+   "t_click": 25316,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -1429,7 +1429,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 28595,
+   "t_click": 26225,
    "box": [
     13,
     393,
@@ -1450,10 +1450,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29145,
+   "t_click": 26780,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -1471,7 +1471,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 30046,
+   "t_click": 27690,
    "box": [
     13,
     393,
@@ -1491,11 +1491,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 30949,
+   "needs_scroll": false,
+   "t_click": 28246,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -1513,7 +1513,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 31850,
+   "t_click": 29155,
    "box": [
     13,
     393,
@@ -1533,11 +1533,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 32751,
+   "needs_scroll": false,
+   "t_click": 29712,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -1555,7 +1555,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 33653,
+   "t_click": 30624,
    "box": [
     13,
     393,
@@ -1576,10 +1576,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34202,
+   "t_click": 31182,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -1597,7 +1597,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 35103,
+   "t_click": 32091,
    "box": [
     13,
     393,
@@ -1618,10 +1618,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35653,
+   "t_click": 32646,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -1639,7 +1639,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 36554,
+   "t_click": 33557,
    "box": [
     13,
     393,
@@ -1659,11 +1659,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 37463,
+   "needs_scroll": false,
+   "t_click": 34112,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -1681,7 +1681,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 38364,
+   "t_click": 35023,
    "box": [
     13,
     393,
@@ -1701,11 +1701,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 39266,
+   "needs_scroll": false,
+   "t_click": 35578,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -1723,7 +1723,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 40168,
+   "t_click": 36489,
    "box": [
     13,
     393,
@@ -1744,10 +1744,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40718,
+   "t_click": 37044,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -1765,7 +1765,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 41619,
+   "t_click": 37954,
    "box": [
     13,
     393,
@@ -1786,10 +1786,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42169,
+   "t_click": 38510,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -1807,7 +1807,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 43070,
+   "t_click": 39420,
    "box": [
     13,
     393,
@@ -1827,11 +1827,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 43972,
+   "needs_scroll": false,
+   "t_click": 39977,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -1849,7 +1849,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 44873,
+   "t_click": 40887,
    "box": [
     13,
     393,
@@ -1869,11 +1869,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 45774,
+   "needs_scroll": false,
+   "t_click": 41443,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -1891,7 +1891,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 46676,
+   "t_click": 42356,
    "box": [
     13,
     393,
@@ -1912,10 +1912,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47225,
+   "t_click": 42912,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -1933,7 +1933,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 48125,
+   "t_click": 43823,
    "box": [
     13,
     393,
@@ -1954,10 +1954,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48674,
+   "t_click": 44379,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -1975,7 +1975,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 49574,
+   "t_click": 45290,
    "box": [
     13,
     393,
@@ -1995,11 +1995,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 50474,
+   "needs_scroll": false,
+   "t_click": 45846,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -2017,7 +2017,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 51376,
+   "t_click": 46757,
    "box": [
     13,
     393,
@@ -2037,11 +2037,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 52278,
+   "needs_scroll": false,
+   "t_click": 47312,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -2059,7 +2059,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 53180,
+   "t_click": 48223,
    "box": [
     13,
     393,
@@ -2080,10 +2080,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 53728,
+   "t_click": 48778,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -2101,7 +2101,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 54629,
+   "t_click": 49688,
    "box": [
     13,
     393,
@@ -2122,10 +2122,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55177,
+   "t_click": 50244,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -2143,7 +2143,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 56078,
+   "t_click": 51154,
    "box": [
     13,
     393,
@@ -2163,11 +2163,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 56979,
+   "needs_scroll": false,
+   "t_click": 51711,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -2185,7 +2185,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 57880,
+   "t_click": 52620,
    "box": [
     13,
     393,
@@ -2205,11 +2205,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 58782,
+   "needs_scroll": false,
+   "t_click": 53176,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -2227,7 +2227,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 59684,
+   "t_click": 54087,
    "box": [
     13,
     393,
@@ -2248,10 +2248,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60233,
+   "t_click": 54645,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -2269,7 +2269,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 61132,
+   "t_click": 55555,
    "box": [
     13,
     393,
@@ -2290,10 +2290,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61681,
+   "t_click": 56112,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -2311,7 +2311,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 62582,
+   "t_click": 57022,
    "box": [
     13,
     393,
@@ -2331,11 +2331,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 63483,
+   "needs_scroll": false,
+   "t_click": 57577,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -2353,7 +2353,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 64383,
+   "t_click": 58487,
    "box": [
     13,
     393,
@@ -2373,11 +2373,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 65285,
+   "needs_scroll": false,
+   "t_click": 59042,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -2395,7 +2395,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 66187,
+   "t_click": 59954,
    "box": [
     13,
     393,
@@ -2416,10 +2416,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66736,
+   "t_click": 60510,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -2437,7 +2437,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 67637,
+   "t_click": 61419,
    "box": [
     13,
     393,
@@ -2458,10 +2458,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68185,
+   "t_click": 61976,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -2479,7 +2479,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 69085,
+   "t_click": 62886,
    "box": [
     13,
     393,
@@ -2499,11 +2499,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 69987,
+   "needs_scroll": false,
+   "t_click": 63442,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -2521,7 +2521,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 70888,
+   "t_click": 64351,
    "box": [
     13,
     393,
@@ -2541,11 +2541,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 71789,
+   "needs_scroll": false,
+   "t_click": 64908,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -2563,7 +2563,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 72691,
+   "t_click": 65819,
    "box": [
     13,
     393,
@@ -2584,10 +2584,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 73241,
+   "t_click": 66375,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -2605,7 +2605,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 74143,
+   "t_click": 67284,
    "box": [
     13,
     393,
@@ -2626,10 +2626,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 74693,
+   "t_click": 67840,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -2647,7 +2647,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 75596,
+   "t_click": 68748,
    "box": [
     13,
     393,
@@ -2667,11 +2667,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 76499,
+   "needs_scroll": false,
+   "t_click": 69304,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -2689,7 +2689,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 77400,
+   "t_click": 70214,
    "box": [
     13,
     393,
@@ -2709,11 +2709,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 78303,
+   "needs_scroll": false,
+   "t_click": 70770,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -2731,7 +2731,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 79207,
+   "t_click": 71680,
    "box": [
     13,
     393,
@@ -2752,10 +2752,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 79756,
+   "t_click": 72235,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -2773,7 +2773,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 80658,
+   "t_click": 73146,
    "box": [
     13,
     393,
@@ -2794,10 +2794,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 81209,
+   "t_click": 73702,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -2815,7 +2815,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 82111,
+   "t_click": 74611,
    "box": [
     13,
     393,
@@ -2835,11 +2835,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 83015,
+   "needs_scroll": false,
+   "t_click": 75167,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -2857,7 +2857,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 83918,
+   "t_click": 76077,
    "box": [
     13,
     393,
@@ -2877,11 +2877,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 84820,
+   "needs_scroll": false,
+   "t_click": 76632,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -2899,7 +2899,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 85724,
+   "t_click": 77542,
    "box": [
     13,
     393,
@@ -2920,10 +2920,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 86273,
+   "t_click": 78096,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -2941,7 +2941,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 87176,
+   "t_click": 79004,
    "box": [
     13,
     393,
@@ -2962,10 +2962,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 87725,
+   "t_click": 79560,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -2983,7 +2983,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 88628,
+   "t_click": 80470,
    "box": [
     13,
     393,
@@ -3003,11 +3003,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 89531,
+   "needs_scroll": false,
+   "t_click": 81024,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -3025,7 +3025,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 90432,
+   "t_click": 81933,
    "box": [
     13,
     393,
@@ -3045,11 +3045,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 91334,
+   "needs_scroll": false,
+   "t_click": 82488,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -3067,7 +3067,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 92237,
+   "t_click": 83398,
    "box": [
     13,
     393,
@@ -3088,10 +3088,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 92786,
+   "t_click": 83955,
    "box": [
     13,
-    609,
+    385,
     374,
     117
    ],
@@ -3109,7 +3109,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 93688,
+   "t_click": 84864,
    "box": [
     13,
     393,
@@ -3130,10 +3130,10 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 94237,
+   "t_click": 85420,
    "box": [
     13,
-    737,
+    513,
     374,
     117
    ],
@@ -3151,7 +3151,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 95138,
+   "t_click": 86329,
    "box": [
     13,
     393,
@@ -3171,11 +3171,11 @@
    "from": 0,
    "to": 3,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 96040,
+   "needs_scroll": false,
+   "t_click": 86884,
    "box": [
     13,
-    361,
+    641,
     374,
     117
    ],
@@ -3193,7 +3193,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 96943,
+   "t_click": 87794,
    "box": [
     13,
     393,
@@ -3213,11 +3213,11 @@
    "from": 0,
    "to": 4,
    "new_state": false,
-   "needs_scroll": true,
-   "t_click": 97850,
+   "needs_scroll": false,
+   "t_click": 88349,
    "box": [
     13,
-    361,
+    770,
     374,
     117
    ],
@@ -3235,7 +3235,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 98751,
+   "t_click": 89260,
    "box": [
     13,
     393,
@@ -3450,7 +3450,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1400.6000000000058,
+  "first_gesture_ms": 1468.5999999999767,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

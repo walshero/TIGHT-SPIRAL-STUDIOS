@@ -16,21 +16,19 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./behind-this-door.html
-  SENSES CRAWL  behind-this-door.html  md5 561aee894359927d467164aea794f086
-    states 58 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+  SENSES CRAWL  behind-this-door.html  md5 16afa74580cbf1dfc771f52fd1de1a38
+    states 67 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  3/3 screens reached: title, round, end
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/behind-this-door/manifest.json
 -- goal routes
   no goal routes yet (studio-senses/goal-routes/behind-this-door.json)
 -- ears
-  STUDIO EARS · LAYER 1  behind-this-door.html  md5 561aee894359927d467164aea794f086
+  STUDIO EARS · LAYER 1  behind-this-door.html  md5 16afa74580cbf1dfc771f52fd1de1a38
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  behind-this-door.html  md5 561aee894359927d467164aea794f086  (120 taps, 58 states)
-  HALT  P2 path in view: 'Knock: World Doors' (title -> round) needed a scroll
-  HALT  P2 path in view: 'Next door' (round -> end) needed a scroll
-  VERDICT HALT
+  STUDIO FINGERS · PLAY  behind-this-door.html  md5 16afa74580cbf1dfc771f52fd1de1a38  (120 taps, 67 states)
+  VERDICT PASS
 -- feel
   FEEL PROBE  behind-this-door.html
     taps 2  answered 2  median first answer ~60 ms
@@ -47,7 +45,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- eyes
     === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  behind-this-door.html  md5 561aee894359927d467164aea794f086
-    sighted.md 534 lines · ear.md 428 lines · fingers-states.json: 0 under-floor targets across 58 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/behind-this-door; they predict, the founder's play grades)
-exit=1
+  PERSONAS  behind-this-door.html  md5 16afa74580cbf1dfc771f52fd1de1a38
+    sighted.md 597 lines · ear.md 473 lines · fingers-states.json: 0 under-floor targets across 67 states
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/behind-this-door; they predict, the founder's play grades)
+exit=0

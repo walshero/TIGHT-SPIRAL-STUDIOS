@@ -32,8 +32,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- feel
   FEEL PROBE  course-river.html
     taps 7  answered 7  median first answer ~60 ms
-    frames 67  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
-    WARN F2 SLOW_ANSWER button "W3" first answered at ~120 ms (aim under 100)
+    frames 67  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- access
   access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
@@ -41,8 +40,8 @@ access-selftest: ACCESS SELF-TEST PASSED
   PASS ./course-river.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       ADAPTIVITY — 26 advisory (not a HALT; OS §3.1 selectable profiles):
-         ... +16 more
+       ADAPTIVITY — 41 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +31 more
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  course-river.html  md5 b2fe6cd294f4017e45b772f7468f90f5

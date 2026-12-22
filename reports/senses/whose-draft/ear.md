@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — whose-draft.html
 
-build whose-draft.html · md5 b87549671dc03fc4feb9975e9655908d · crawled 2026-12-17T23:10:05+0000 · viewport 400x840
+build whose-draft.html · md5 b87549671dc03fc4feb9975e9655908d · crawled 2026-12-22T20:15:03+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -19,7 +19,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -61,7 +61,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -104,7 +104,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -147,7 +147,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -190,7 +190,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -233,7 +233,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -276,7 +276,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -317,7 +317,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -360,7 +360,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -403,7 +403,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -446,7 +446,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -487,7 +487,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -524,7 +524,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -561,7 +561,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -604,7 +604,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -647,7 +647,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -690,7 +690,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly
@@ -733,7 +733,7 @@ Tab stops: The studio -> The cabinet -> STEP ONE The Ideas -> STEP TWO The Evide
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "One page on a desk. A fountain pen writes the top half in looping hand. A blinking cursor fills the bottom half with even typed bars."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 & 3 · using AI honestly

@@ -6,6 +6,9 @@
   "reached": true,
   "seconds": 19.8,
   "inputs": 35,
+  "passed": [
+   "waveScreen"
+  ],
   "expect": true
  },
  {
@@ -13,8 +16,11 @@
   "persona": "Struggler",
   "goal": "#overScreen",
   "reached": true,
-  "seconds": 181.4,
+  "seconds": 181.3,
   "inputs": 1,
+  "passed": [
+   "overScreen"
+  ],
   "expect": true
  }
 ]

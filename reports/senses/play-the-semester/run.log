@@ -16,21 +16,19 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./play-the-semester.html
-  SENSES CRAWL  play-the-semester.html  md5 01235c4b33b61f2e790f23564c6f2a07
+  SENSES CRAWL  play-the-semester.html  md5 89b3623e9049f540de228586fbffe9d5
     states 5 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage FULL  5/5 screens reached: river, w1, w2, w3, w4
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/play-the-semester/manifest.json
 -- goal routes
   no goal routes yet (studio-senses/goal-routes/play-the-semester.json)
 -- ears
-  STUDIO EARS · LAYER 1  play-the-semester.html  md5 01235c4b33b61f2e790f23564c6f2a07
+  STUDIO EARS · LAYER 1  play-the-semester.html  md5 89b3623e9049f540de228586fbffe9d5
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  play-the-semester.html  md5 01235c4b33b61f2e790f23564c6f2a07  (120 taps, 5 states)
-  HALT  P2 path in view: 'WORKSHOP 3 · WEEKS 4–5The 10-Minute PlayTension on a small s' (river -> w3) needed a scroll
-  HALT  P2 path in view: 'WORKSHOP 4 · WEEK 6 · YOU ARE HEREFlash FictionThe whole sto' (river -> w4) needed a scroll
-  VERDICT HALT
+  STUDIO FINGERS · PLAY  play-the-semester.html  md5 89b3623e9049f540de228586fbffe9d5  (120 taps, 5 states)
+  VERDICT PASS
 -- feel
   FEEL PROBE  play-the-semester.html
     taps 2  answered 2  median first answer ~60 ms
@@ -53,7 +51,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- eyes
     === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  play-the-semester.html  md5 01235c4b33b61f2e790f23564c6f2a07
+  PERSONAS  play-the-semester.html  md5 89b3623e9049f540de228586fbffe9d5
     sighted.md 163 lines · ear.md 163 lines · fingers-states.json: 0 under-floor targets across 5 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/play-the-semester; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/play-the-semester; they predict, the founder's play grades)
+exit=0

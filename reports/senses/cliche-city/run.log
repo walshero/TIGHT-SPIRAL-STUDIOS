@@ -32,7 +32,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- feel
   FEEL PROBE  cliche-city.html
     taps 5  answered 5  median first answer ~60 ms
-    frames 343  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 351  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under span.strike in this state, so a tap cannot reach it
     WARN F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)
     == PASS

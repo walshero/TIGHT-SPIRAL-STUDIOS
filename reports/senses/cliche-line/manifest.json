@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-17T22:53:17+0000",
+ "crawled": "2026-12-22T19:57:19+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -180,7 +180,7 @@
      "inView": true
     }
    ],
-   "text": "STUDIO\nCABINET\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Line LAB\n\nA real sentence locks behind a force field. You get a few seconds to read it and find the clich\u00e9. Then the field drops \u2014 and the sentence starts falling toward print.\n\nField up: read only. You can move, but you cannot fire yet.\nField down: the line marches. Cut the hot clich\u00e9 before it reaches press.\nNever shoot a pale word \u2014 it doesn't die, it stays wounded, and Control drops.\n\nMove \u2190\u2192\nFire Space (after field drops)\nHOLD THE LINE\n\nRead while the field holds. Fire only when it's down.\n\n\u2039 CABINET\nBACK\nHOME\n\nLast updated December 17, 2026\n\n\u25c0\n\u25b6\nFIRE",
+   "text": "STUDIO\nCABINET\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Line LAB\n\nA real sentence locks behind a force field. You get a few seconds to read it and find the clich\u00e9. Then the field drops \u2014 and the sentence starts falling toward print.\n\nField up: read only. You can move, but you cannot fire yet.\nField down: the line marches. Cut the hot clich\u00e9 before it reaches press.\nNever shoot a pale word \u2014 it doesn't die, it stays wounded, and Control drops.\n\nMove \u2190\u2192\nFire Space (after field drops)\nHOLD THE LINE\n\nRead while the field holds. Fire only when it's down.\n\n\u2039 CABINET\nBACK\nHOME\n\nLast updated December 22, 2026\n\n\u25c0\n\u25b6\nFIRE",
    "headings": [
     "Clich\u00e9 Line LAB"
    ]
@@ -338,7 +338,7 @@
      "inView": true
     }
    ],
-   "text": "STUDIO\nCABINET\nCUT0\nLINE1\nCONTROL\nLIVES3\nLine under revision \u2014 M. Walsh, \u201cLudic Pedagogy,\u201d Sabbatical Report, MassBay, 2012\nTIGHT SPIRAL STUDIOS \u00b7 CONTROL BUILD\n\u2039 CABINET\nBACK\nHOME\n\nLast updated December 17, 2026\n\n\u25c0\n\u25b6\nFIRE",
+   "text": "STUDIO\nCABINET\nCUT0\nLINE1\nCONTROL\nLIVES3\nLine under revision \u2014 M. Walsh, \u201cLudic Pedagogy,\u201d Sabbatical Report, MassBay, 2012\nTIGHT SPIRAL STUDIOS \u00b7 CONTROL BUILD\n\u2039 CABINET\nBACK\nHOME\n\nLast updated December 22, 2026\n\n\u25c0\n\u25b6\nFIRE",
    "headings": []
   }
  ],
@@ -350,7 +350,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 1492,
+   "t_click": 1453,
    "box": [
     101,
     567,
@@ -371,7 +371,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2156,
+   "t_click": 2099,
    "box": [
     14,
     742,
@@ -392,7 +392,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2734,
+   "t_click": 2665,
    "box": [
     108,
     742,
@@ -413,7 +413,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3290,
+   "t_click": 3218,
    "box": [
     304,
     742,
@@ -434,7 +434,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 3850,
+   "t_click": 3771,
    "box": [
     304,
     741,
@@ -455,7 +455,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4407,
+   "t_click": 4324,
    "box": [
     14,
     742,
@@ -476,7 +476,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 4966,
+   "t_click": 4876,
    "box": [
     108,
     742,
@@ -497,7 +497,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5521,
+   "t_click": 5427,
    "box": [
     108,
     741,
@@ -518,7 +518,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6081,
+   "t_click": 5978,
    "box": [
     14,
     742,
@@ -539,7 +539,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6639,
+   "t_click": 6529,
    "box": [
     304,
     742,
@@ -560,7 +560,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7198,
+   "t_click": 7082,
    "box": [
     108,
     742,
@@ -773,7 +773,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1495.2000000000116,
+  "first_gesture_ms": 1454.9000000000233,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

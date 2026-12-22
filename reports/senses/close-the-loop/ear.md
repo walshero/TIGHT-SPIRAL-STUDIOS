@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — close-the-loop.html
 
-build close-the-loop.html · md5 5433c870246b333c7e6b1aa8f6656d5f · crawled 2026-12-17T22:53:50+0000 · viewport 400x840
+build close-the-loop.html · md5 5433c870246b333c7e6b1aa8f6656d5f · crawled 2026-12-22T19:57:11+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -16,7 +16,7 @@ Tab stops: Home — studio front door -> ISLO #1 Written & Oral Communication AA
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A trail loops around a hill lake past four flags and comes back to where it began."
   - paragraph: Tight Spiral Productions · MassBay assessment · measure side
@@ -55,7 +55,7 @@ Tab stops: Home — studio front door -> ISLO #1 Written & Oral Communication AA
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A trail loops around a hill lake past four flags and comes back to where it began."
   - paragraph: Tight Spiral Productions · MassBay assessment · measure side
@@ -94,7 +94,7 @@ Tab stops: Home — studio front door -> ISLO #1 Written & Oral Communication AA
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A trail loops around a hill lake past four flags and comes back to where it began."
   - paragraph: Tight Spiral Productions · MassBay assessment · measure side
@@ -132,7 +132,7 @@ Tab stops: Home — studio front door -> ISLO #1 Written & Oral Communication AA
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A trail loops around a hill lake past four flags and comes back to where it began."
   - paragraph: Tight Spiral Productions · MassBay assessment · measure side
@@ -170,7 +170,7 @@ Tab stops: Home — studio front door -> ISLO #1 Written & Oral Communication AA
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A trail loops around a hill lake past four flags and comes back to where it began."
   - paragraph: Tight Spiral Productions · MassBay assessment · measure side
@@ -208,7 +208,7 @@ Tab stops: Home — studio front door -> ISLO #1 Written & Oral Communication AA
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A trail loops around a hill lake past four flags and comes back to where it began."
   - paragraph: Tight Spiral Productions · MassBay assessment · measure side
@@ -246,7 +246,7 @@ Tab stops: Home — studio front door -> ISLO #1 Written & Oral Communication AA
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A trail loops around a hill lake past four flags and comes back to where it began."
   - paragraph: Tight Spiral Productions · MassBay assessment · measure side
@@ -284,7 +284,7 @@ Tab stops: Home — studio front door -> ISLO #1 Written & Oral Communication AA
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A trail loops around a hill lake past four flags and comes back to where it began."
   - paragraph: Tight Spiral Productions · MassBay assessment · measure side
@@ -323,7 +323,7 @@ Tab stops: Home — studio front door -> ISLO #1 Written & Oral Communication AA
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A trail loops around a hill lake past four flags and comes back to where it began."
   - paragraph: Tight Spiral Productions · MassBay assessment · measure side
@@ -362,7 +362,7 @@ Tab stops: Home — studio front door -> ISLO #1 Written & Oral Communication AA
   - link "Home — studio front door":
     - /url: index.html
     - text: Home
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A trail loops around a hill lake past four flags and comes back to where it began."
   - paragraph: Tight Spiral Productions · MassBay assessment · measure side

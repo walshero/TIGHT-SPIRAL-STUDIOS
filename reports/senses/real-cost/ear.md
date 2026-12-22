@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — real-cost.html
 
-build real-cost.html · md5 8b44452f137b70b0ee122767a6c6d37e · crawled 2026-12-17T23:01:51+0000 · viewport 400x840
+build real-cost.html · md5 8b44452f137b70b0ee122767a6c6d37e · crawled 2026-12-22T20:06:23+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -19,7 +19,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
@@ -67,7 +67,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
@@ -112,7 +112,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
@@ -160,7 +160,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
@@ -208,7 +208,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
@@ -254,7 +254,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
@@ -300,7 +300,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
@@ -344,7 +344,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills
@@ -390,7 +390,7 @@ Tab stops: The studio -> The cabinet -> ONE The Commute -> TWO The Hours -> THRE
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A small iceberg wears a price tag above the water. Below the waterline the ice spreads wide and deep in layers."
   - paragraph: Tight Spiral Productions · MassBay iSLO 2 — Quantitative Skills

@@ -33,7 +33,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- feel
   FEEL PROBE  sandbags.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 199  p50 16.7 ms  p95 16.8 ms  longest task 101 ms
+    frames 189  p50 16.7 ms  p95 16.8 ms  longest task 120 ms
     == PASS
 -- access
   access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)

@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — update-the-model.html
 
-build update-the-model.html · md5 a97d76a39f341f8e9a29a6f3aec898a0 · crawled 2026-12-17T23:08:35+0000 · viewport 400x840
+build update-the-model.html · md5 a97d76a39f341f8e9a29a6f3aec898a0 · crawled 2026-12-22T20:13:07+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -19,7 +19,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -60,7 +60,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -103,7 +103,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -146,7 +146,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -189,7 +189,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -232,7 +232,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -275,7 +275,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -318,7 +318,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -361,7 +361,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -404,7 +404,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -447,7 +447,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -490,7 +490,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -531,7 +531,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -572,7 +572,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -613,7 +613,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -654,7 +654,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -697,7 +697,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -740,7 +740,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World
@@ -774,7 +774,7 @@ Tab stops: The studio -> The cabinet -> ONE The Drop Test -> TWO The 10% Brain -
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - 'img "A balance scale tips: one large stone of belief on the left rises as small stones of evidence pile up on the right. A faint line marks where the beam used to rest."'
   - paragraph: Tight Spiral Productions · MassBay iSLO 4 — Knowledge About the Natural World

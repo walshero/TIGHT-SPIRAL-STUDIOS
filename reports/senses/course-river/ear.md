@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — course-river.html
 
-build course-river.html · md5 b2fe6cd294f4017e45b772f7468f90f5 · crawled 2026-12-17T22:53:03+0000 · viewport 400x840
+build course-river.html · md5 b2fe6cd294f4017e45b772f7468f90f5 · crawled 2026-12-22T19:57:20+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -23,7 +23,7 @@ Tab stops: The studio -> The cabinet -> Jump to Week 1 -> Jump to Week 2 -> Jump
 - region "Your course is a river.":
   - text: EN195 · Summer 2026 · May 26 – July 3
   - heading "Your course is a river." [level=1]
-  - paragraph: Last updated December 17, 2026
+  - paragraph: Last updated December 22, 2026
   - paragraph: "Four kinds of writing flow in as tributaries. Each workshop is where your draft meets your readers. Everything reaches the sea: your portfolio. Follow it down — you always know what's next and what it feeds."
   - text: "a marker — something due (read, draft, post) a confluence — a workshop: your piece meets readers the sea — your portfolio, where it all arrives"
   - button "Jump to Week 1": W1
@@ -58,7 +58,7 @@ Tab stops: The studio -> The cabinet -> Jump to Week 1 -> Jump to Week 2 -> Jump
 - region "Your course is a river.":
   - text: EN195 · Summer 2026 · May 26 – July 3
   - heading "Your course is a river." [level=1]
-  - paragraph: Last updated December 17, 2026
+  - paragraph: Last updated December 22, 2026
   - paragraph: "Four kinds of writing flow in as tributaries. Each workshop is where your draft meets your readers. Everything reaches the sea: your portfolio. Follow it down — you always know what's next and what it feeds."
   - text: "a marker — something due (read, draft, post) a confluence — a workshop: your piece meets readers the sea — your portfolio, where it all arrives"
   - button "Jump to Week 1": W1
@@ -93,7 +93,7 @@ Tab stops: The studio -> The cabinet -> Jump to Week 1 -> Jump to Week 2 -> Jump
 - region "Your course is a river.":
   - text: EN195 · Summer 2026 · May 26 – July 3
   - heading "Your course is a river." [level=1]
-  - paragraph: Last updated December 17, 2026
+  - paragraph: Last updated December 22, 2026
   - paragraph: "Four kinds of writing flow in as tributaries. Each workshop is where your draft meets your readers. Everything reaches the sea: your portfolio. Follow it down — you always know what's next and what it feeds."
   - text: "a marker — something due (read, draft, post) a confluence — a workshop: your piece meets readers the sea — your portfolio, where it all arrives"
   - button "Jump to Week 1": W1
@@ -128,7 +128,7 @@ Tab stops: The studio -> The cabinet -> Jump to Week 1 -> Jump to Week 2 -> Jump
 - region "Your course is a river.":
   - text: EN195 · Summer 2026 · May 26 – July 3
   - heading "Your course is a river." [level=1]
-  - paragraph: Last updated December 17, 2026
+  - paragraph: Last updated December 22, 2026
   - paragraph: "Four kinds of writing flow in as tributaries. Each workshop is where your draft meets your readers. Everything reaches the sea: your portfolio. Follow it down — you always know what's next and what it feeds."
   - text: "a marker — something due (read, draft, post) a confluence — a workshop: your piece meets readers the sea — your portfolio, where it all arrives"
   - button "Jump to Week 1": W1
@@ -163,7 +163,7 @@ Tab stops: The studio -> The cabinet -> Jump to Week 1 -> Jump to Week 2 -> Jump
 - region "Your course is a river.":
   - text: EN195 · Summer 2026 · May 26 – July 3
   - heading "Your course is a river." [level=1]
-  - paragraph: Last updated December 17, 2026
+  - paragraph: Last updated December 22, 2026
   - paragraph: "Four kinds of writing flow in as tributaries. Each workshop is where your draft meets your readers. Everything reaches the sea: your portfolio. Follow it down — you always know what's next and what it feeds."
   - text: "a marker — something due (read, draft, post) a confluence — a workshop: your piece meets readers the sea — your portfolio, where it all arrives"
   - button "Jump to Week 1": W1
@@ -198,7 +198,7 @@ Tab stops: The studio -> The cabinet -> Jump to Week 1 -> Jump to Week 2 -> Jump
 - region "Your course is a river.":
   - text: EN195 · Summer 2026 · May 26 – July 3
   - heading "Your course is a river." [level=1]
-  - paragraph: Last updated December 17, 2026
+  - paragraph: Last updated December 22, 2026
   - paragraph: "Four kinds of writing flow in as tributaries. Each workshop is where your draft meets your readers. Everything reaches the sea: your portfolio. Follow it down — you always know what's next and what it feeds."
   - text: "a marker — something due (read, draft, post) a confluence — a workshop: your piece meets readers the sea — your portfolio, where it all arrives"
   - button "Jump to Week 1": W1
@@ -233,7 +233,7 @@ Tab stops: The studio -> The cabinet -> Jump to Week 1 -> Jump to Week 2 -> Jump
 - region "Your course is a river.":
   - text: EN195 · Summer 2026 · May 26 – July 3
   - heading "Your course is a river." [level=1]
-  - paragraph: Last updated December 17, 2026
+  - paragraph: Last updated December 22, 2026
   - paragraph: "Four kinds of writing flow in as tributaries. Each workshop is where your draft meets your readers. Everything reaches the sea: your portfolio. Follow it down — you always know what's next and what it feeds."
   - text: "a marker — something due (read, draft, post) a confluence — a workshop: your piece meets readers the sea — your portfolio, where it all arrives"
   - button "Jump to Week 1": W1
@@ -268,7 +268,7 @@ Tab stops: The studio -> The cabinet -> Jump to Week 1 -> Jump to Week 2 -> Jump
 - region "Your course is a river.":
   - text: EN195 · Summer 2026 · May 26 – July 3
   - heading "Your course is a river." [level=1]
-  - paragraph: Last updated December 17, 2026
+  - paragraph: Last updated December 22, 2026
   - paragraph: "Four kinds of writing flow in as tributaries. Each workshop is where your draft meets your readers. Everything reaches the sea: your portfolio. Follow it down — you always know what's next and what it feeds."
   - text: "a marker — something due (read, draft, post) a confluence — a workshop: your piece meets readers the sea — your portfolio, where it all arrives"
   - button "Jump to Week 1": W1
@@ -303,7 +303,7 @@ Tab stops: The studio -> The cabinet -> Jump to Week 1 -> Jump to Week 2 -> Jump
 - region "Your course is a river.":
   - text: EN195 · Summer 2026 · May 26 – July 3
   - heading "Your course is a river." [level=1]
-  - paragraph: Last updated December 17, 2026
+  - paragraph: Last updated December 22, 2026
   - paragraph: "Four kinds of writing flow in as tributaries. Each workshop is where your draft meets your readers. Everything reaches the sea: your portfolio. Follow it down — you always know what's next and what it feeds."
   - text: "a marker — something due (read, draft, post) a confluence — a workshop: your piece meets readers the sea — your portfolio, where it all arrives"
   - button "Jump to Week 1": W1
@@ -338,7 +338,7 @@ Tab stops: The studio -> The cabinet -> Jump to Week 1 -> Jump to Week 2 -> Jump
 - region "Your course is a river.":
   - text: EN195 · Summer 2026 · May 26 – July 3
   - heading "Your course is a river." [level=1]
-  - paragraph: Last updated December 17, 2026
+  - paragraph: Last updated December 22, 2026
   - paragraph: "Four kinds of writing flow in as tributaries. Each workshop is where your draft meets your readers. Everything reaches the sea: your portfolio. Follow it down — you always know what's next and what it feeds."
   - text: "a marker — something due (read, draft, post) a confluence — a workshop: your piece meets readers the sea — your portfolio, where it all arrives"
   - button "Jump to Week 1": W1

@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — sandbags.html
 
-build sandbags.html · md5 b5333c69a38286bbf3fe975614361d15 · crawled 2026-12-17T23:03:55+0000 · viewport 400x840
+build sandbags.html · md5 b5333c69a38286bbf3fe975614361d15 · crawled 2026-12-22T20:08:18+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

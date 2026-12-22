@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — workshop-wall.html
 
-build workshop-wall.html · md5 bae72f5143d6227021bff8194e91b501 · crawled 2026-12-17T23:10:22+0000 · viewport 400x840
+build workshop-wall.html · md5 bae72f5143d6227021bff8194e91b501 · crawled 2026-12-22T20:15:38+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -22,7 +22,7 @@ Tab stops: The studio -> The cabinet -> Show the lean version · HEAVY -> Show t
 - region "Every move has a name and a hook.":
   - text: The workshop wall
   - heading "Every move has a name and a hook." [level=1]
-  - paragraph: Last updated December 17, 2026
+  - paragraph: Last updated December 22, 2026
   - text: "You already used the first tool — the shears, when you cut the balloon light. Here's the rest of the rack. Each one is a thing on the wall: its label names the move, the object shows it, and the card flips a heavy line into a lean one so you can see the move work. Next stage, you pick one off the wall and use it on the piece that flew. Move 01 The Cut used in Stage 1"
   - paragraph: Drop a word and the piece rises. Keep only what carries weight.
   - text: See it work The last bus of the entire night pulled slowly away just as she finally reached the curb.
@@ -60,7 +60,7 @@ Tab stops: The studio -> The cabinet -> Show the lean version · HEAVY -> Show t
 - region "Every move has a name and a hook.":
   - text: The workshop wall
   - heading "Every move has a name and a hook." [level=1]
-  - paragraph: Last updated December 17, 2026
+  - paragraph: Last updated December 22, 2026
   - text: "You already used the first tool — the shears, when you cut the balloon light. Here's the rest of the rack. Each one is a thing on the wall: its label names the move, the object shows it, and the card flips a heavy line into a lean one so you can see the move work. Next stage, you pick one off the wall and use it on the piece that flew. Move 01 The Cut used in Stage 1"
   - paragraph: Drop a word and the piece rises. Keep only what carries weight.
   - text: See it work The last bus pulled away as she reached the curb.

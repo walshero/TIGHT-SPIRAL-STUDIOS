@@ -1,5 +1,5 @@
 {
- "stamp": "build xenos-mail-drop.html \u00b7 md5 e5b9a190925a554c3caf3409b7ba1fc2 \u00b7 crawled 2026-12-17T23:12:17+0000 \u00b7 viewport 400x840",
+ "stamp": "build xenos-mail-drop.html \u00b7 md5 44936abfee2a15260543f59532180e55 \u00b7 crawled 2026-12-22T20:17:43+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -64,7 +64,7 @@
   },
   {
    "state": 4,
-   "controls_in_view": 22,
+   "controls_in_view": 26,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -73,55 +73,55 @@
     ],
     [
      "Your inbox",
-     -815
+     -288
     ],
     [
-     "Send to 1, Pizza Parlor",
-     34
+     "Send to 1, Animal Nutritionist",
+     24
     ],
     [
-     "Send to 2, Cab Driver",
-     34
+     "Send to 2, Dog Walker",
+     24
     ],
     [
-     "Send to 3, Animal Nutritionist",
-     34
+     "Send to 3, Cab Driver",
+     24
     ],
     [
-     "Send to 4, Dog Walker",
-     34
+     "Send to 4, Pizza Parlor",
+     24
     ],
     [
-     "Send to 1, Pizza Parlor",
-     168
+     "Send to 1, Animal Nutritionist",
+     159
     ],
     [
-     "Send to 2, Cab Driver",
-     168
+     "Send to 2, Dog Walker",
+     159
     ],
     [
-     "Send to 3, Animal Nutritionist",
-     168
+     "Send to 3, Cab Driver",
+     159
     ],
     [
-     "Send to 4, Dog Walker",
-     168
+     "Send to 4, Pizza Parlor",
+     159
     ],
     [
-     "Send to 1, Pizza Parlor",
-     276
+     "Send to 1, Animal Nutritionist",
+     267
     ],
     [
-     "Send to 2, Cab Driver",
-     276
+     "Send to 2, Dog Walker",
+     267
     ],
     [
-     "Send to 3, Animal Nutritionist",
-     276
+     "Send to 3, Cab Driver",
+     267
     ],
     [
-     "Send to 4, Dog Walker",
-     276
+     "Send to 4, Pizza Parlor",
+     267
     ]
    ]
   },
@@ -147,13 +147,17 @@
     ],
     [
      "Read aloud",
-     138
+     -40
+    ],
+    [
+     "Your inbox",
+     64
     ]
    ]
   },
   {
    "state": 7,
-   "controls_in_view": 6,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -161,22 +165,81 @@
      8
     ],
     [
+     "Read aloud",
+     -40
+    ],
+    [
      "Your inbox",
-     -247
+     64
     ],
     [
-     "1: Pizza Parlor (you, saves th",
-     200
+     "Send to 1, Dog Walker",
+     134
     ],
     [
-     "2: Animal Nutritionist",
-     200
+     "Send to 2, Pizza Parlor",
+     134
+    ],
+    [
+     "Send to 3, Animal Nutritionist",
+     134
+    ],
+    [
+     "Send to 4, Cab Driver",
+     134
     ]
    ]
   },
   {
    "state": 8,
-   "controls_in_view": 10,
+   "controls_in_view": 27,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Read aloud",
+     -40
+    ],
+    [
+     "Send to 1, Dog Walker",
+     160
+    ],
+    [
+     "Send to 2, Pizza Parlor",
+     160
+    ],
+    [
+     "Send to 3, Animal Nutritionist",
+     160
+    ],
+    [
+     "Send to 4, Cab Driver",
+     160
+    ],
+    [
+     "Send to 1, Dog Walker",
+     294
+    ],
+    [
+     "Send to 2, Pizza Parlor",
+     294
+    ],
+    [
+     "Send to 3, Animal Nutritionist",
+     294
+    ],
+    [
+     "Send to 4, Cab Driver",
+     294
+    ]
+   ]
+  },
+  {
+   "state": 9,
+   "controls_in_view": 22,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -185,98 +248,60 @@
     ],
     [
      "Your inbox",
-     -247
+     -837
     ],
     [
-     "Send to 1, Pizza Parlor",
-     -43
+     "Send to 1, Dog Walker",
+     -40
     ],
     [
-     "Send to 2, Animal Nutritionist",
-     -43
+     "Send to 2, Pizza Parlor",
+     -40
     ],
     [
-     "Send to 3, Dog Walker",
-     -43
-    ],
-    [
-     "Send to 4, Cab Driver",
-     -43
-    ],
-    [
-     "1: Pizza Parlor (you, saves th",
-     200
-    ],
-    [
-     "2: Animal Nutritionist",
-     200
-    ]
-   ]
-  },
-  {
-   "state": 9,
-   "controls_in_view": 19,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     90
-    ],
-    [
-     "Send to 1, Pizza Parlor",
-     264
-    ],
-    [
-     "Send to 2, Animal Nutritionist",
-     264
-    ],
-    [
-     "Send to 3, Dog Walker",
-     264
+     "Send to 3, Animal Nutritionist",
+     -40
     ],
     [
      "Send to 4, Cab Driver",
-     264
+     -40
+    ],
+    [
+     "Send to 1, Dog Walker",
+     133
+    ],
+    [
+     "Send to 2, Pizza Parlor",
+     133
+    ],
+    [
+     "Send to 3, Animal Nutritionist",
+     133
+    ],
+    [
+     "Send to 4, Cab Driver",
+     133
+    ],
+    [
+     "Send to 1, Dog Walker",
+     267
+    ],
+    [
+     "Send to 2, Pizza Parlor",
+     267
+    ],
+    [
+     "Send to 3, Animal Nutritionist",
+     267
+    ],
+    [
+     "Send to 4, Cab Driver",
+     267
     ]
    ]
   },
   {
    "state": 10,
-   "controls_in_view": 23,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     90
-    ],
-    [
-     "Send to 1, Pizza Parlor",
-     264
-    ],
-    [
-     "Send to 2, Animal Nutritionist",
-     264
-    ],
-    [
-     "Send to 3, Dog Walker",
-     264
-    ],
-    [
-     "Send to 4, Cab Driver",
-     264
-    ]
-   ]
-  },
-  {
-   "state": 11,
    "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -286,12 +311,207 @@
     ],
     [
      "Read aloud",
-     90
+     -40
+    ],
+    [
+     "Your inbox",
+     64
+    ]
+   ]
+  },
+  {
+   "state": 11,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Read aloud",
+     -40
+    ],
+    [
+     "Your inbox",
+     64
+    ],
+    [
+     "Send to 1, Pizza Parlor",
+     108
+    ],
+    [
+     "Send to 2, Dog Walker",
+     108
+    ],
+    [
+     "Send to 3, Cab Driver",
+     108
+    ],
+    [
+     "Send to 4, Animal Nutritionist",
+     108
     ]
    ]
   },
   {
    "state": 12,
+   "controls_in_view": 29,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Read aloud",
+     -40
+    ],
+    [
+     "Send to 1, Pizza Parlor",
+     108
+    ],
+    [
+     "Send to 2, Dog Walker",
+     108
+    ],
+    [
+     "Send to 3, Cab Driver",
+     108
+    ],
+    [
+     "Send to 4, Animal Nutritionist",
+     108
+    ],
+    [
+     "Send to 1, Pizza Parlor",
+     242
+    ],
+    [
+     "Send to 2, Dog Walker",
+     242
+    ],
+    [
+     "Send to 3, Cab Driver",
+     242
+    ],
+    [
+     "Send to 4, Animal Nutritionist",
+     242
+    ]
+   ]
+  },
+  {
+   "state": 13,
+   "controls_in_view": 27,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Read aloud",
+     -40
+    ],
+    [
+     "Send to 1, Pizza Parlor",
+     134
+    ],
+    [
+     "Send to 2, Dog Walker",
+     134
+    ],
+    [
+     "Send to 3, Cab Driver",
+     134
+    ],
+    [
+     "Send to 4, Animal Nutritionist",
+     134
+    ],
+    [
+     "Send to 1, Pizza Parlor",
+     268
+    ],
+    [
+     "Send to 2, Dog Walker",
+     268
+    ],
+    [
+     "Send to 3, Cab Driver",
+     268
+    ],
+    [
+     "Send to 4, Animal Nutritionist",
+     268
+    ]
+   ]
+  },
+  {
+   "state": 14,
+   "controls_in_view": 18,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Your inbox",
+     -1074
+    ],
+    [
+     "Send to 1, Pizza Parlor",
+     55
+    ],
+    [
+     "Send to 2, Dog Walker",
+     55
+    ],
+    [
+     "Send to 3, Cab Driver",
+     55
+    ],
+    [
+     "Send to 4, Animal Nutritionist",
+     55
+    ],
+    [
+     "Send to 1, Pizza Parlor",
+     226
+    ],
+    [
+     "Send to 2, Dog Walker",
+     226
+    ],
+    [
+     "Send to 3, Cab Driver",
+     226
+    ],
+    [
+     "Send to 4, Animal Nutritionist",
+     226
+    ]
+   ]
+  },
+  {
+   "state": 15,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Sound on",
+     8
+    ],
+    [
+     "Read aloud",
+     138
+    ]
+   ]
+  },
+  {
+   "state": 16,
    "controls_in_view": 6,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -314,164 +534,8 @@
    ]
   },
   {
-   "state": 13,
-   "controls_in_view": 13,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     215
-    ]
-   ]
-  },
-  {
-   "state": 14,
-   "controls_in_view": 19,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     215
-    ]
-   ]
-  },
-  {
-   "state": 15,
-   "controls_in_view": 22,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Your inbox",
-     -461
-    ],
-    [
-     "Send to 1, Animal Nutritionist",
-     -2
-    ],
-    [
-     "Send to 2, Cab Driver",
-     -2
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     -2
-    ],
-    [
-     "Send to 4, Dog Walker",
-     -2
-    ],
-    [
-     "Send to 1, Animal Nutritionist",
-     132
-    ],
-    [
-     "Send to 2, Cab Driver",
-     132
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     132
-    ],
-    [
-     "Send to 4, Dog Walker",
-     132
-    ],
-    [
-     "Send to 1, Animal Nutritionist",
-     267
-    ],
-    [
-     "Send to 2, Cab Driver",
-     267
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     267
-    ],
-    [
-     "Send to 4, Dog Walker",
-     267
-    ]
-   ]
-  },
-  {
-   "state": 16,
-   "controls_in_view": 28,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Your inbox",
-     -461
-    ],
-    [
-     "Send to 1, Animal Nutritionist",
-     -2
-    ],
-    [
-     "Send to 2, Cab Driver",
-     -2
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     -2
-    ],
-    [
-     "Send to 4, Dog Walker",
-     -2
-    ],
-    [
-     "Send to 1, Animal Nutritionist",
-     132
-    ],
-    [
-     "Send to 2, Cab Driver",
-     132
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     132
-    ],
-    [
-     "Send to 4, Dog Walker",
-     132
-    ],
-    [
-     "Send to 1, Animal Nutritionist",
-     267
-    ],
-    [
-     "Send to 2, Cab Driver",
-     267
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     267
-    ],
-    [
-     "Send to 4, Dog Walker",
-     267
-    ]
-   ]
-  },
-  {
    "state": 17,
-   "controls_in_view": 7,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -480,13 +544,13 @@
     ],
     [
      "Read aloud",
-     138
+     215
     ]
    ]
   },
   {
    "state": 18,
-   "controls_in_view": 6,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -494,16 +558,24 @@
      8
     ],
     [
-     "Your inbox",
-     -246
+     "Read aloud",
+     106
     ],
     [
-     "1: Dog Walker (you, saves the ",
-     201
+     "Send to 1, Animal Nutritionist",
+     280
     ],
     [
-     "2: Cab Driver",
-     201
+     "Send to 2, Cab Driver",
+     280
+    ],
+    [
+     "Send to 3, Pizza Parlor",
+     280
+    ],
+    [
+     "Send to 4, Dog Walker",
+     280
     ]
    ]
   },
@@ -518,13 +590,29 @@
     ],
     [
      "Read aloud",
-     215
+     106
+    ],
+    [
+     "Send to 1, Animal Nutritionist",
+     280
+    ],
+    [
+     "Send to 2, Cab Driver",
+     280
+    ],
+    [
+     "Send to 3, Pizza Parlor",
+     280
+    ],
+    [
+     "Send to 4, Dog Walker",
+     280
     ]
    ]
   },
   {
    "state": 20,
-   "controls_in_view": 19,
+   "controls_in_view": 23,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -533,7 +621,23 @@
     ],
     [
      "Read aloud",
-     215
+     106
+    ],
+    [
+     "Send to 1, Animal Nutritionist",
+     280
+    ],
+    [
+     "Send to 2, Cab Driver",
+     280
+    ],
+    [
+     "Send to 3, Pizza Parlor",
+     280
+    ],
+    [
+     "Send to 4, Dog Walker",
+     280
     ]
    ]
   },
@@ -566,20 +670,20 @@
      138
     ],
     [
-     "Send to 1, Cab Driver",
-     292
+     "Send to 1, Dog Walker",
+     288
     ],
     [
      "Send to 2, Animal Nutritionist",
-     292
+     288
     ],
     [
      "Send to 3, Pizza Parlor",
-     292
+     288
     ],
     [
-     "Send to 4, Dog Walker",
-     292
+     "Send to 4, Cab Driver",
+     288
     ]
    ]
   },
@@ -594,21 +698,21 @@
     ],
     [
      "Your inbox",
-     -247
+     -238
     ],
     [
-     "1: Cab Driver (you, saves the ",
-     200
+     "1: Dog Walker (you, saves the ",
+     209
     ],
     [
      "2: Animal Nutritionist",
-     200
+     209
     ]
    ]
   },
   {
    "state": 24,
-   "controls_in_view": 13,
+   "controls_in_view": 5,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -638,259 +742,6 @@
   },
   {
    "state": 26,
-   "controls_in_view": 22,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Your inbox",
-     -821
-    ],
-    [
-     "Send to 1, Cab Driver",
-     -17
-    ],
-    [
-     "Send to 2, Animal Nutritionist",
-     -17
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     -17
-    ],
-    [
-     "Send to 4, Dog Walker",
-     -17
-    ],
-    [
-     "Send to 1, Cab Driver",
-     118
-    ],
-    [
-     "Send to 2, Animal Nutritionist",
-     118
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     118
-    ],
-    [
-     "Send to 4, Dog Walker",
-     118
-    ],
-    [
-     "Send to 1, Cab Driver",
-     252
-    ],
-    [
-     "Send to 2, Animal Nutritionist",
-     252
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     252
-    ],
-    [
-     "Send to 4, Dog Walker",
-     252
-    ]
-   ]
-  },
-  {
-   "state": 27,
-   "controls_in_view": 26,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Send to 1, Cab Driver",
-     5
-    ],
-    [
-     "Send to 2, Animal Nutritionist",
-     5
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     5
-    ],
-    [
-     "Send to 4, Dog Walker",
-     5
-    ],
-    [
-     "Send to 1, Cab Driver",
-     203
-    ],
-    [
-     "Send to 2, Animal Nutritionist",
-     203
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     203
-    ],
-    [
-     "Send to 4, Dog Walker",
-     203
-    ]
-   ]
-  },
-  {
-   "state": 28,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     -40
-    ],
-    [
-     "Your inbox",
-     64
-    ]
-   ]
-  },
-  {
-   "state": 29,
-   "controls_in_view": 11,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     -40
-    ],
-    [
-     "Your inbox",
-     64
-    ],
-    [
-     "Send to 1, Dog Walker",
-     134
-    ],
-    [
-     "Send to 2, Animal Nutritionist",
-     134
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     134
-    ],
-    [
-     "Send to 4, Cab Driver",
-     134
-    ]
-   ]
-  },
-  {
-   "state": 30,
-   "controls_in_view": 19,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     215
-    ]
-   ]
-  },
-  {
-   "state": 31,
-   "controls_in_view": 22,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Your inbox",
-     -952
-    ],
-    [
-     "Send to 1, Dog Walker",
-     18
-    ],
-    [
-     "Send to 2, Animal Nutritionist",
-     18
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     18
-    ],
-    [
-     "Send to 4, Cab Driver",
-     18
-    ],
-    [
-     "Send to 1, Dog Walker",
-     126
-    ],
-    [
-     "Send to 2, Animal Nutritionist",
-     126
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     126
-    ],
-    [
-     "Send to 4, Cab Driver",
-     126
-    ],
-    [
-     "Send to 1, Dog Walker",
-     260
-    ],
-    [
-     "Send to 2, Animal Nutritionist",
-     260
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     260
-    ],
-    [
-     "Send to 4, Cab Driver",
-     260
-    ]
-   ]
-  },
-  {
-   "state": 32,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     138
-    ]
-   ]
-  },
-  {
-   "state": 33,
    "controls_in_view": 6,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -903,149 +754,18 @@
      -238
     ],
     [
-     "1: Animal Nutritionist (you, s",
-     209
-    ],
-    [
-     "2: Dog Walker",
-     209
-    ]
-   ]
-  },
-  {
-   "state": 34,
-   "controls_in_view": 13,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     209
-    ]
-   ]
-  },
-  {
-   "state": 35,
-   "controls_in_view": 19,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     209
-    ]
-   ]
-  },
-  {
-   "state": 36,
-   "controls_in_view": 22,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Your inbox",
-     -1081
-    ],
-    [
-     "Send to 1, Animal Nutritionist",
-     18
-    ],
-    [
-     "Send to 2, Dog Walker",
-     18
-    ],
-    [
-     "Send to 3, Cab Driver",
-     18
-    ],
-    [
-     "Send to 4, Pizza Parlor",
-     18
-    ],
-    [
-     "Send to 1, Animal Nutritionist",
-     126
-    ],
-    [
-     "Send to 2, Dog Walker",
-     126
-    ],
-    [
-     "Send to 3, Cab Driver",
-     126
-    ],
-    [
-     "Send to 4, Pizza Parlor",
-     126
-    ],
-    [
-     "Send to 1, Animal Nutritionist",
-     260
-    ],
-    [
-     "Send to 2, Dog Walker",
-     260
-    ],
-    [
-     "Send to 3, Cab Driver",
-     260
-    ],
-    [
-     "Send to 4, Pizza Parlor",
-     260
-    ]
-   ]
-  },
-  {
-   "state": 37,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     138
-    ]
-   ]
-  },
-  {
-   "state": 38,
-   "controls_in_view": 6,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Your inbox",
-     -246
-    ],
-    [
      "1: Dog Walker (you, saves the ",
-     201
+     209
     ],
     [
-     "2: Cab Driver",
-     201
+     "2: Animal Nutritionist",
+     209
     ]
    ]
   },
   {
-   "state": 39,
-   "controls_in_view": 5,
+   "state": 27,
+   "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1059,8 +779,8 @@
    ]
   },
   {
-   "state": 40,
-   "controls_in_view": 11,
+   "state": 28,
+   "controls_in_view": 19,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1069,217 +789,7 @@
     ],
     [
      "Read aloud",
-     106
-    ],
-    [
-     "Send to 1, Dog Walker",
-     254
-    ],
-    [
-     "Send to 2, Cab Driver",
-     254
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     254
-    ],
-    [
-     "Send to 4, Animal Nutritionist",
-     254
-    ]
-   ]
-  },
-  {
-   "state": 41,
-   "controls_in_view": 21,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     106
-    ],
-    [
-     "Send to 1, Dog Walker",
-     254
-    ],
-    [
-     "Send to 2, Cab Driver",
-     254
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     254
-    ],
-    [
-     "Send to 4, Animal Nutritionist",
-     254
-    ]
-   ]
-  },
-  {
-   "state": 42,
-   "controls_in_view": 23,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     106
-    ],
-    [
-     "Send to 1, Dog Walker",
-     254
-    ],
-    [
-     "Send to 2, Cab Driver",
-     254
-    ],
-    [
-     "Send to 3, Pizza Parlor",
-     254
-    ],
-    [
-     "Send to 4, Animal Nutritionist",
-     254
-    ]
-   ]
-  },
-  {
-   "state": 43,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     106
-    ]
-   ]
-  },
-  {
-   "state": 44,
-   "controls_in_view": 11,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     106
-    ],
-    [
-     "Send to 1, Dog Walker",
-     280
-    ],
-    [
-     "Send to 2, Pizza Parlor",
-     280
-    ],
-    [
-     "Send to 3, Animal Nutritionist",
-     280
-    ],
-    [
-     "Send to 4, Cab Driver",
-     280
-    ]
-   ]
-  },
-  {
-   "state": 45,
-   "controls_in_view": 21,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Read aloud",
-     106
-    ],
-    [
-     "Send to 1, Dog Walker",
-     280
-    ],
-    [
-     "Send to 2, Pizza Parlor",
-     280
-    ],
-    [
-     "Send to 3, Animal Nutritionist",
-     280
-    ],
-    [
-     "Send to 4, Cab Driver",
-     280
-    ]
-   ]
-  },
-  {
-   "state": 46,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Sound on",
-     8
-    ],
-    [
-     "Your inbox",
-     -302
-    ],
-    [
-     "Send to 1, Dog Walker",
-     -16
-    ],
-    [
-     "Send to 2, Pizza Parlor",
-     -16
-    ],
-    [
-     "Send to 3, Animal Nutritionist",
-     -16
-    ],
-    [
-     "Send to 4, Cab Driver",
-     -16
-    ],
-    [
-     "Send to 1, Dog Walker",
-     118
-    ],
-    [
-     "Send to 2, Pizza Parlor",
-     118
-    ],
-    [
-     "Send to 3, Animal Nutritionist",
-     118
-    ],
-    [
-     "Send to 4, Cab Driver",
-     118
-    ],
-    [
-     "1: Dog Walker (you, saves the ",
-     265
-    ],
-    [
-     "2: Pizza Parlor",
-     265
+     215
     ]
    ]
   }
@@ -1290,38 +800,34 @@
   "Ready": 3,
   "Read aloud": 4,
   "Your inbox": 5,
-  "1: Pizza Parlor (you, saves the message)": 6,
-  "Send to 1, Pizza Parlor": 7,
-  "Send to 2, Cab Driver": 8,
-  "Send to 3, Animal Nutritionist": 9,
-  "Send to 4, Dog Walker": 10,
-  "2: Cab Driver": 11,
-  "3: Animal Nutritionist": 12,
-  "4: Dog Walker": 13,
-  "Change level": 14,
-  "2: Animal Nutritionist": 16,
-  "3: Dog Walker": 17,
-  "4: Cab Driver": 18,
-  "Send to 2, Animal Nutritionist": 19,
-  "Send to 3, Dog Walker": 20,
-  "Send to 4, Cab Driver": 21,
-  "1: Animal Nutritionist (you, saves the m": 30,
-  "3: Pizza Parlor": 31,
-  "Send to 1, Animal Nutritionist": 32,
-  "Send to 3, Pizza Parlor": 33,
-  "1: Dog Walker (you, saves the message)": 44,
-  "4: Pizza Parlor": 45,
-  "Send to 1, Dog Walker": 46,
-  "Send to 4, Pizza Parlor": 47,
-  "1: Cab Driver (you, saves the message)": 54,
-  "Send to 1, Cab Driver": 56,
-  "2: Dog Walker": 86,
-  "3: Cab Driver": 87,
-  "Send to 2, Dog Walker": 89,
-  "Send to 3, Cab Driver": 90,
-  "4: Animal Nutritionist": 97,
-  "Send to 4, Animal Nutritionist": 100,
-  "2: Pizza Parlor": 115,
-  "Send to 2, Pizza Parlor": 117
+  "Send to 1, Animal Nutritionist": 6,
+  "Send to 2, Dog Walker": 7,
+  "Send to 3, Cab Driver": 8,
+  "Send to 4, Pizza Parlor": 9,
+  "1: Animal Nutritionist (you, saves the m": 10,
+  "2: Dog Walker": 11,
+  "3: Cab Driver": 12,
+  "4: Pizza Parlor": 13,
+  "Change level": 15,
+  "1: Dog Walker (you, saves the message)": 17,
+  "2: Pizza Parlor": 18,
+  "3: Animal Nutritionist": 19,
+  "4: Cab Driver": 20,
+  "Send to 1, Dog Walker": 21,
+  "Send to 2, Pizza Parlor": 22,
+  "Send to 3, Animal Nutritionist": 23,
+  "Send to 4, Cab Driver": 24,
+  "1: Pizza Parlor (you, saves the message)": 37,
+  "4: Animal Nutritionist": 38,
+  "Send to 1, Pizza Parlor": 41,
+  "Send to 4, Animal Nutritionist": 42,
+  "2: Cab Driver": 51,
+  "3: Pizza Parlor": 52,
+  "4: Dog Walker": 53,
+  "Send to 2, Cab Driver": 54,
+  "Send to 3, Pizza Parlor": 59,
+  "Send to 4, Dog Walker": 65,
+  "2: Animal Nutritionist": 91,
+  "Send to 2, Animal Nutritionist": 93
  }
 }

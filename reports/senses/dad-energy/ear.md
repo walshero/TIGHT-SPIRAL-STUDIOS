@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — dad-energy.html
 
-build dad-energy.html · md5 c9d4e3db177d5d05fec807aedf7c059c · crawled 2026-12-17T22:53:33+0000 · viewport 400x840
+build dad-energy.html · md5 c9d4e3db177d5d05fec807aedf7c059c · crawled 2026-12-22T19:57:07+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -21,7 +21,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - application "Dad Energy, a Father's Day game":
   - 'img "A homemade cardboard castle in a backyard at night: taped refrigerator-box towers, glowing hand-cut windows, a small blue paper flag, and a garden hose for a moat."'
   - paragraph: Tight Spiral Studios presents
@@ -48,7 +48,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - application "Dad Energy, a Father's Day game":
   - paragraph: 7:48 a.m. — the kitchen
   - heading "The Promise" [level=1]
@@ -79,7 +79,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - application "Dad Energy, a Father's Day game":
   - paragraph: 7:48 a.m. — the kitchen
   - heading "The Promise" [level=1]
@@ -105,7 +105,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - application "Dad Energy, a Father's Day game":
   - paragraph: 11:30 a.m. — the minivan
   - heading "The Architect in the Back Seat" [level=1]
@@ -135,7 +135,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - application "Dad Energy, a Father's Day game":
   - paragraph: 11:30 a.m. — the minivan
   - heading "The Architect in the Back Seat" [level=1]
@@ -161,7 +161,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - application "Dad Energy, a Father's Day game":
   - paragraph: 2:10 p.m. — the garage
   - heading "Plan B Has Cardboard" [level=1]
@@ -190,7 +190,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - application "Dad Energy, a Father's Day game":
   - paragraph: 2:10 p.m. — the garage
   - heading "Plan B Has Cardboard" [level=1]
@@ -216,7 +216,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - application "Dad Energy, a Father's Day game":
   - paragraph: 7:55 p.m. — bedtime, almost
   - heading "Stall" [level=1]
@@ -245,7 +245,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - application "Dad Energy, a Father's Day game":
   - paragraph: 7:55 p.m. — bedtime, almost
   - heading "Stall" [level=1]
@@ -271,7 +271,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - application "Dad Energy, a Father's Day game":
   - paragraph: 8:20 p.m. — the backyard
   - heading "The Unveiling" [level=1]
@@ -300,7 +300,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - application "Dad Energy, a Father's Day game":
   - paragraph: 8:20 p.m. — the backyard
   - heading "The Unveiling" [level=1]
@@ -325,7 +325,7 @@ The walk CYCLES every 5 stops from a cold load: only these are reachable by keyb
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - application "Dad Energy, a Father's Day game":
   - paragraph: 8:45 p.m. — the couch
   - heading "The castle held." [level=1]

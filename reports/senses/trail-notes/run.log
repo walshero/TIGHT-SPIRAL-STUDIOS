@@ -16,24 +16,24 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./trail-notes.html
-  SENSES CRAWL  trail-notes.html  md5 77d537197bb8eafbc2783b31f35c3673
+  SENSES CRAWL  trail-notes.html  md5 a51d6e363220e4c6047c37ed7a3493ef
     states 5 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/trail-notes/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- goal routes
   no goal routes yet (studio-senses/goal-routes/trail-notes.json)
 -- ears
-  STUDIO EARS · LAYER 1  trail-notes.html  md5 77d537197bb8eafbc2783b31f35c3673
+  STUDIO EARS · LAYER 1  trail-notes.html  md5 a51d6e363220e4c6047c37ed7a3493ef
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  trail-notes.html  md5 77d537197bb8eafbc2783b31f35c3673  (120 taps, 5 states)
+  STUDIO FINGERS · PLAY  trail-notes.html  md5 a51d6e363220e4c6047c37ed7a3493ef  (120 taps, 5 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  trail-notes.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 149  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 149  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- access
   access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
@@ -41,19 +41,9 @@ access-selftest: ACCESS SELF-TEST PASSED
   PASS ./trail-notes.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 9 defect(s):
-         ESCAPED_TEXT [default x2.0] div.d "Fly Boston (BOS) to Ashevill" leaves div.day by 15px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] div.d "Pick up the car, drive to th" leaves div.day by 3px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] small "About 90 minutes, AVL to Nan" leaves div.day by 3px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] div.d "Nantahala Gorge train, depar" leaves div.day by 19px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] small "~4.5 hr round trip · 1 hr la" leaves div.day by 14px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] div.d "Back in Bryson City · aftern" leaves div.day by 15px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] small "Good window for a short driv" leaves div.day by 11px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] div.d "Drive to Asheville, fly out" leaves div.day by 20px on the X axis. A word outside its box is a word the reader has to chase.
-         ESCAPED_TEXT [default x2.0] small "A close campus on the way ou" leaves div.day by 11px on the X axis. A word outside its box is a word the reader has to chase.
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  trail-notes.html  md5 77d537197bb8eafbc2783b31f35c3673
+  PERSONAS  trail-notes.html  md5 a51d6e363220e4c6047c37ed7a3493ef
     sighted.md 163 lines · ear.md 163 lines · fingers-states.json: 2 under-floor targets across 5 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/trail-notes; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/trail-notes; they predict, the founder's play grades)
+exit=0

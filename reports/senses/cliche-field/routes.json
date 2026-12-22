@@ -4,8 +4,11 @@
   "persona": "Completer",
   "goal": "#winScreen",
   "reached": true,
-  "seconds": 20.8,
-  "inputs": 59,
+  "seconds": 24.4,
+  "inputs": 70,
+  "passed": [
+   "winScreen"
+  ],
   "expect": true
  },
  {
@@ -13,8 +16,11 @@
   "persona": "Struggler",
   "goal": "#overScreen",
   "reached": true,
-  "seconds": 58.7,
-  "inputs": 246,
+  "seconds": 40.7,
+  "inputs": 167,
+  "passed": [
+   "overScreen"
+  ],
   "expect": true
  },
  {
@@ -24,6 +30,7 @@
   "reached": false,
   "seconds": 70.9,
   "inputs": 1,
+  "passed": [],
   "expect": false
  }
 ]

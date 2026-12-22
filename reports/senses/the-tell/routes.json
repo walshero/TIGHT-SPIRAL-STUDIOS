@@ -4,8 +4,14 @@
   "persona": "Completer",
   "goal": "#close",
   "reached": true,
-  "seconds": 9.4,
+  "seconds": 9.6,
   "inputs": 18,
+  "passed": [
+   "scene",
+   "lens",
+   "board",
+   "close"
+  ],
   "expect": true
  }
 ]

@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — your-rp-world.html
 
-build your-rp-world.html · md5 25c707ba4894fc49de15b087fc6ab2c1 · crawled 2026-12-17T23:12:17+0000 · viewport 400x840
+build your-rp-world.html · md5 25c707ba4894fc49de15b087fc6ab2c1 · crawled 2026-12-22T20:17:43+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -22,7 +22,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "Your RP World":
     - img "A doorway of light opening into a dim room, seen the way many people with RP see it — a bright center ringed by soft dark.":
@@ -50,7 +50,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "Do you know your type?":
     - paragraph: Part 1 of 3 · your world · 1/5
@@ -80,7 +80,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "Do you know your type?":
     - paragraph: Part 1 of 3 · your world · 1/5
@@ -112,7 +112,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "Do you know your type?":
     - paragraph: Part 1 of 3 · your world · 1/5
@@ -144,7 +144,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "Do you know your type?":
     - paragraph: Part 1 of 3 · your world · 1/5
@@ -176,7 +176,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "Do you know your type?":
     - paragraph: Part 1 of 3 · your world · 1/5
@@ -208,7 +208,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -242,7 +242,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -278,7 +278,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -314,7 +314,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -350,7 +350,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -386,7 +386,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -422,7 +422,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -458,7 +458,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -494,7 +494,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -530,7 +530,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What went first?":
     - paragraph: Part 1 of 3 · your world · 3/5
@@ -561,7 +561,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What went first?":
     - paragraph: Part 1 of 3 · your world · 3/5
@@ -594,7 +594,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What went first?":
     - paragraph: Part 1 of 3 · your world · 3/5
@@ -627,7 +627,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What went first?":
     - paragraph: Part 1 of 3 · your world · 3/5
@@ -660,7 +660,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What went first?":
     - paragraph: Part 1 of 3 · your world · 3/5
@@ -693,7 +693,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What went first?":
     - paragraph: Part 1 of 3 · your world · 3/5
@@ -726,7 +726,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What went first?":
     - paragraph: Part 1 of 3 · your world · 3/5
@@ -759,7 +759,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What went first?":
     - paragraph: Part 1 of 3 · your world · 3/5
@@ -792,7 +792,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What went first?":
     - paragraph: Part 1 of 3 · your world · 3/5
@@ -825,7 +825,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What's hardest in your day?":
     - paragraph: Part 1 of 3 · your world · 4/5
@@ -856,7 +856,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What's hardest in your day?":
     - paragraph: Part 1 of 3 · your world · 4/5
@@ -889,7 +889,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What's hardest in your day?":
     - paragraph: Part 1 of 3 · your world · 4/5
@@ -922,7 +922,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What's hardest in your day?":
     - paragraph: Part 1 of 3 · your world · 4/5
@@ -955,7 +955,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What's hardest in your day?":
     - paragraph: Part 1 of 3 · your world · 4/5
@@ -988,7 +988,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What's hardest in your day?":
     - paragraph: Part 1 of 3 · your world · 4/5
@@ -1021,7 +1021,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What's hardest in your day?":
     - paragraph: Part 1 of 3 · your world · 4/5
@@ -1054,7 +1054,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What's hardest in your day?":
     - paragraph: Part 1 of 3 · your world · 4/5
@@ -1087,7 +1087,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What's hardest in your day?":
     - paragraph: Part 1 of 3 · your world · 4/5
@@ -1120,7 +1120,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "And what still works?":
     - paragraph: Part 1 of 3 · your world · 5/5
@@ -1151,7 +1151,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "And what still works?":
     - paragraph: Part 1 of 3 · your world · 5/5
@@ -1184,7 +1184,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "And what still works?":
     - paragraph: Part 1 of 3 · your world · 5/5
@@ -1217,7 +1217,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "And what still works?":
     - paragraph: Part 1 of 3 · your world · 5/5
@@ -1250,7 +1250,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "And what still works?":
     - paragraph: Part 1 of 3 · your world · 5/5
@@ -1283,7 +1283,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "Here's your world":
     - paragraph: Part 2 of 3 · your world, reflected
@@ -1311,7 +1311,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What's being studied right now":
     - paragraph: Part 3 of 3 · what's being studied
@@ -1348,7 +1348,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "Want to help design better tools?":
     - paragraph: Your call · nothing is sent without you
@@ -1384,7 +1384,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region:
     - img "Two overlapping eye shapes made of cut paper, one bright and one shadowed, side by side.":
@@ -1410,7 +1410,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "Do you know your type?":
     - paragraph: Part 1 of 3 · your world · 1/5
@@ -1442,7 +1442,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "Do you know your type?":
     - paragraph: Part 1 of 3 · your world · 1/5
@@ -1474,7 +1474,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "Do you know your type?":
     - paragraph: Part 1 of 3 · your world · 1/5
@@ -1506,7 +1506,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -1542,7 +1542,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -1578,7 +1578,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -1614,7 +1614,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "When did you first notice something?":
     - paragraph: Part 1 of 3 · your world · 2/5
@@ -1650,7 +1650,7 @@ The walk CYCLES every 8 stops from a cold load: only these are reachable by keyb
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v12 d701f4e
+- paragraph: Last updated December 22, 2026 · v12 d701f4e
 - main:
   - region "What went first?":
     - paragraph: Part 1 of 3 · your world · 3/5

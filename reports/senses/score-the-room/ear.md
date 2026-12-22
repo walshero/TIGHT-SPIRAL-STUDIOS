@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — score-the-room.html
 
-build score-the-room.html · md5 b6395e765ddf785654945cc812885f6a · crawled 2026-12-17T23:03:45+0000 · viewport 400x840
+build score-the-room.html · md5 b6395e765ddf785654945cc812885f6a · crawled 2026-12-22T20:08:15+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -19,7 +19,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
@@ -51,7 +51,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
@@ -83,7 +83,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
@@ -115,7 +115,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
@@ -147,7 +147,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
@@ -179,7 +179,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
@@ -211,7 +211,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
@@ -243,7 +243,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
@@ -275,7 +275,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
@@ -307,7 +307,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication
@@ -339,7 +339,7 @@ Tab stops: The studio -> The cabinet -> ONE · DELIVERY The Career Switch -> TWO
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 17, 2026 · v3 d25ebb4
+- paragraph: Last updated December 22, 2026 · v3 d25ebb4
 - main:
   - img "A speaker stands at a lectern under a spotlight. Arcs of sound travel out to rows of listeners."
   - paragraph: Tight Spiral Productions · MassBay iSLO 1 — the oral half of communication

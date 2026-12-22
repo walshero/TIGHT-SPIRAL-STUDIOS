@@ -16,7 +16,7 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./play-the-semester-flash.html
-  SENSES CRAWL  play-the-semester-flash.html  md5 def986b32986f4ae5d6b734fb1d226ce
+  SENSES CRAWL  play-the-semester-flash.html  md5 fd9f22e5976efc7439337a78801b46ff
     states 4 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage SHALLOW  3/4 screens reached: role, student, unlock  (never reached: instructor)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/play-the-semester-flash/manifest.json
@@ -24,17 +24,16 @@ access-selftest: ACCESS SELF-TEST PASSED
   ROUTE instructor (Instructor) REACHED #instructor in 0.7 s, 1 inputs
   coverage with routes FULL  4/4
 -- ears
-  STUDIO EARS · LAYER 1  play-the-semester-flash.html  md5 def986b32986f4ae5d6b734fb1d226ce
+  STUDIO EARS · LAYER 1  play-the-semester-flash.html  md5 fd9f22e5976efc7439337a78801b46ff
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  play-the-semester-flash.html  md5 def986b32986f4ae5d6b734fb1d226ce  (120 taps, 4 states)
-  HALT  P2 path in view: 'Open what fits →' (student -> unlock) needed a scroll
-  VERDICT HALT
+  STUDIO FINGERS · PLAY  play-the-semester-flash.html  md5 fd9f22e5976efc7439337a78801b46ff  (120 taps, 4 states)
+  VERDICT PASS
 -- feel
   FEEL PROBE  play-the-semester-flash.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 221  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 224  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap button#asInstructor: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -47,7 +46,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- eyes
     === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  play-the-semester-flash.html  md5 def986b32986f4ae5d6b734fb1d226ce
+  PERSONAS  play-the-semester-flash.html  md5 fd9f22e5976efc7439337a78801b46ff
     sighted.md 156 lines · ear.md 158 lines · fingers-states.json: 0 under-floor targets across 4 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/play-the-semester-flash; they predict, the founder's play grades)
-exit=1
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/play-the-semester-flash; they predict, the founder's play grades)
+exit=0

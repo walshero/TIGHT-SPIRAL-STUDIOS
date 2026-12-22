@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — play-the-semester.html
 
-build play-the-semester.html · md5 01235c4b33b61f2e790f23564c6f2a07 · crawled 2026-12-17T22:59:31+0000 · viewport 400x840
+build play-the-semester.html · md5 89b3623e9049f540de228586fbffe9d5 · crawled 2026-12-22T20:05:10+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -21,7 +21,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - region "The whole semester, as a river.":
   - text: EN195 · Creative Writing · Summer 2026
   - heading "The whole semester, as a river." [level=1]
@@ -53,7 +53,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - region "Creative Nonfiction":
   - text: Workshop 1 · Weeks 1–3 · May 26 – June 8
   - heading "Creative Nonfiction" [level=1]
@@ -80,7 +80,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - region "Poetry":
   - text: Workshop 2 · Weeks 3–4 · June 8 – June 15
   - heading "Poetry" [level=1]
@@ -107,7 +107,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - region "The 10-Minute Play":
   - text: Workshop 3 · Weeks 4–5 · June 15 – June 24
   - heading "The 10-Minute Play" [level=1]
@@ -134,7 +134,7 @@ The walk CYCLES every 10 stops from a cold load: only these are reachable by key
     - /url: arcade.html
     - text: Cabinet
   - text: LAB
-- paragraph: Last updated December 17, 2026
+- paragraph: Last updated December 22, 2026
 - region "Flash Fiction":
   - text: Workshop 4 · Week 6 · June 29 – July 3 · you are here
   - heading "Flash Fiction" [level=1]

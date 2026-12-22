@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — real-cost.html
 
-build real-cost.html · md5 8b44452f137b70b0ee122767a6c6d37e · crawled 2026-12-17T23:01:51+0000 · viewport 400x840
+build real-cost.html · md5 8b44452f137b70b0ee122767a6c6d37e · crawled 2026-12-22T20:06:23+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -9,63 +9,63 @@ screenshot: states/00.png
 headings: ['Real cost — the small number, at the size of a whole semester.', 'The Commute']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
 
 ## State 1  (reached by: step 1: TWO The Hours)
 screenshot: states/01.png
 headings: ['Real cost — the small number, at the size of a whole semester.', 'The Hours']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
 
 ## State 2  (reached by: step 2: THREE The Book)
 screenshot: states/02.png
 headings: ['Real cost — the small number, at the size of a whole semester.', 'The Book']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
 
 ## State 3  (reached by: step 3: FOUR The Whole Bill)
 screenshot: states/03.png
 headings: ['Real cost — the small number, at the size of a whole semester.', 'The Whole Bill']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
 
 ## State 4  (reached by: step 4: Show me the whole number)
 screenshot: states/04.png
 headings: ['Real cost — the small number, at the size of a whole semester.', 'The Whole Bill']
 controls in view: ['The studio', 'The cabinet', 'Show me the whole number']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
 
 ## State 5  (reached by: step 6: Show me cost per use)
 screenshot: states/05.png
 headings: ['Real cost — the small number, at the size of a whole semester.', 'The Book']
 controls in view: ['The studio', 'The cabinet', 'Show me cost per use']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
 
 ## State 6  (reached by: step 8: Show me the hours)
 screenshot: states/06.png
 headings: ['Real cost — the small number, at the size of a whole semester.', 'The Hours']
 controls in view: ['The studio', 'The cabinet', 'Show me the hours']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
 
 ## State 7  (reached by: step 10: Show me the total)
 screenshot: states/07.png
 headings: ['Real cost — the small number, at the size of a whole semester.', 'The Commute']
 controls in view: ['The studio', 'The cabinet', 'Your guess', 'Show me the total']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
 
 ## State 8  (reached by: step 14: See what you read ›)
 screenshot: states/08.png
 headings: ['Real cost — the small number, at the size of a whole semester.', 'Four small numbers, four real ones.', 'THE ONE MOVE, FOUR TIMES']
 controls in view: ['The studio', 'The cabinet']
 visible text (first 600 chars):
-> Studio / Cabinet /  / Last updated December 17, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
+> Studio / Cabinet /  / Last updated December 22, 2026 / · v3 d25ebb4 /  / TIGHT SPIRAL PRODUCTIONS · MASSBAY ISLO 2 — QUANTITATIVE SKILLS /  / Real cost — the small number, at the size of a whole semester. /  / A trip, an hour, a book, a bill. Each one looks small on the day. Multiply it by a real life — commuting, working, parenting, learning in a second language — and it becomes something you can actually plan around. /  / You set every number. The page only multiplies, divides, and adds what you tell it — no claim about anyone's prices, and no verdict about you. Guess first, then watch it come apart. /  / GUESS · DO TH
 
 ## Steps (what was tapped, where it led)
 

@@ -33,7 +33,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- feel
   FEEL PROBE  real-cost.html
     taps 4  answered 4  median first answer ~60 ms
-    frames 668  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
+    frames 667  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap input#c0-trip: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -

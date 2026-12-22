@@ -1,5 +1,5 @@
 {
- "stamp": "build row-k-dress-rehearsal.html \u00b7 md5 a7b821e8002e9cf44da6d16c5bd9d1c3 \u00b7 crawled 2026-12-17T23:03:44+0000 \u00b7 viewport 400x840",
+ "stamp": "build row-k-dress-rehearsal.html \u00b7 md5 a7b821e8002e9cf44da6d16c5bd9d1c3 \u00b7 crawled 2026-12-22T20:08:12+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -605,6 +605,33 @@
      150
     ]
    ]
+  },
+  {
+   "state": 37,
+   "controls_in_view": 5,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "HOME",
+     14
+    ],
+    [
+     "BACK",
+     14
+    ],
+    [
+     "ARCADE",
+     14
+    ],
+    [
+     "Sound",
+     150
+    ],
+    [
+     "Dark mode",
+     150
+    ]
+   ]
   }
  ],
  "taps_to_first_press_of": {
@@ -615,15 +642,15 @@
   "EXTENDED RUN: 6 MORE": 5,
   "Scene 1: THE WINDOW": 6,
   "TO THE STAGE": 7,
-  "Kevin holds up a sign he made in marker:": 8,
-  "Kevin's baseball glove lies on the step ": 9,
+  "Kevin's baseball glove lies on the step ": 8,
+  "Kevin holds up a sign he made in marker:": 9,
   "NEXT": 10,
-  "Every time Mrs. Doherty turns the ball o": 11,
-  "Kevin feels his stomach drop all the way": 12,
-  "Kevin walks downstage, points at the bro": 14,
-  "KEVIN: Okay, I'm going to be honest. It ": 20,
+  "Kevin feels his stomach drop all the way": 11,
+  "Kevin walks downstage, points at the bro": 13,
+  "Every time Mrs. Doherty turns the ball o": 14,
+  "KEVIN (thinking): Please don't notice th": 20,
   "KEVIN: That's a nice ball, Mrs. Doherty.": 21,
-  "KEVIN (thinking): Please don't notice th": 22,
+  "KEVIN: Okay, I'm going to be honest. It ": 22,
   "TO THE REVIEW": 23,
   "Change the prop choice": 24,
   "BACK TO CURTAIN": 25,
@@ -633,14 +660,15 @@
   "RESTAGE": 37,
   "NEXT SCENE": 72,
   "Jas has a sequin cape on, borrowed from ": 74,
-  "Jas wears a sash across her chest that s": 75,
-  "Jas wishes, very hard, that she had stuc": 76,
+  "Jas wishes, very hard, that she had stuc": 75,
+  "Jas wears a sash across her chest that s": 76,
   "A voice on the loudspeaker announces: JA": 84,
   "Jas can hear her heartbeat, loud and fas": 85,
   "The recorder boy squeaks his last note, ": 86,
-  "Ms. Pike says, \u201cJas, you're up.\u201d Jas loo": 97,
-  "Jas holds up a card that says DRAMATIC P": 98,
-  "Jas pauses inside her head for what feel": 99,
-  "Change the costume choice": 107
+  "Jas pauses inside her head for what feel": 97,
+  "Jas holds up a card that says DRAMATIC P": 99,
+  "Ms. Pike says, \u201cJas, you're up.\u201d Jas loo": 100,
+  "Change the costume choice": 106,
+  "Change the pause choice": 120
  }
 }

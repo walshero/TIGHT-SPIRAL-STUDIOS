@@ -16,26 +16,24 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./the-tell.html
-  SENSES CRAWL  the-tell.html  md5 04a3de34268d60a8fa8b957060f1fd2a
-    states 9 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+  SENSES CRAWL  the-tell.html  md5 cf064ab275af9b2657b3fb27831b0a11
+    states 8 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     coverage SHALLOW  3/4 screens reached: scene, lens, board  (never reached: close)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-tell/manifest.json
 -- goal routes
-  ROUTE close (Completer) REACHED #close in 9.4 s, 18 inputs
+  ROUTE close (Completer) REACHED #close in 9.6 s, 18 inputs
   coverage with routes FULL  4/4
 -- ears
-  STUDIO EARS · LAYER 1  the-tell.html  md5 04a3de34268d60a8fa8b957060f1fd2a
+  STUDIO EARS · LAYER 1  the-tell.html  md5 cf064ab275af9b2657b3fb27831b0a11
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  the-tell.html  md5 04a3de34268d60a8fa8b957060f1fd2a  (120 taps, 9 states)
-  HALT  P1 verb in view: core verb 'A prior reader tagged this. Call the move: where it had hung' needed a scroll again after the first tap
-  HALT  P1 verb in view: core verb 'Read it the other way' needed a scroll again after the first tap
-  VERDICT HALT
+  STUDIO FINGERS · PLAY  the-tell.html  md5 cf064ab275af9b2657b3fb27831b0a11  (120 taps, 8 states)
+  VERDICT PASS
 -- feel
   FEEL PROBE  the-tell.html
     taps 1  answered 1  median first answer ~60 ms
-    frames 133  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 132  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- access
   access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
@@ -47,7 +45,7 @@ access-selftest: ACCESS SELF-TEST PASSED
          IMAGE_FLOOR [default] first screen is 21% image (floor 50). 2 scene element(s): svg, svg. Scene-first is a floor, not a preference — a first paint that is mostly prose is a document with buttons.
     === 1 of 1 at HALT ===
 -- personas
-  PERSONAS  the-tell.html  md5 04a3de34268d60a8fa8b957060f1fd2a
-    sighted.md 191 lines · ear.md 183 lines · fingers-states.json: 8 under-floor targets across 9 states
+  PERSONAS  the-tell.html  md5 cf064ab275af9b2657b3fb27831b0a11
+    sighted.md 184 lines · ear.md 178 lines · fingers-states.json: 6 under-floor targets across 8 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/the-tell; they predict, the founder's play grades)
 exit=1

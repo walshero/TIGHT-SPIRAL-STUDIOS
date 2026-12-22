@@ -33,7 +33,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- feel
   FEEL PROBE  writerly-moves-deck.html
     taps 5  answered 5  median first answer ~60 ms
-    frames 704  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 700  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -

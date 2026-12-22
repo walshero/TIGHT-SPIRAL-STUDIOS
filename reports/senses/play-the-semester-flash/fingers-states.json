@@ -1,5 +1,5 @@
 {
- "stamp": "build play-the-semester-flash.html \u00b7 md5 def986b32986f4ae5d6b734fb1d226ce \u00b7 crawled 2026-12-17T22:59:49+0000 \u00b7 viewport 400x840",
+ "stamp": "build play-the-semester-flash.html \u00b7 md5 fd9f22e5976efc7439337a78801b46ff \u00b7 crawled 2026-12-22T20:04:36+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -57,7 +57,7 @@
   },
   {
    "state": 3,
-   "controls_in_view": 5,
+   "controls_in_view": 4,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -76,7 +76,7 @@
   "I haven't started the flash story yet": 2,
   "I have a rough draft \u2014 it's probably too": 3,
   "It's drafted and I want to sharpen it fo": 4,
-  "Open what fits \u2192": 5,
-  "Pick a different spot": 6
+  "Pick a different spot": 5,
+  "Open what fits \u2192": 6
  }
 }

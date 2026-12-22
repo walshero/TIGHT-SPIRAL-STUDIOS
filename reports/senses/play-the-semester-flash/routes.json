@@ -6,6 +6,10 @@
   "reached": true,
   "seconds": 0.7,
   "inputs": 1,
+  "passed": [
+   "role",
+   "instructor"
+  ],
   "expect": true
  }
 ]

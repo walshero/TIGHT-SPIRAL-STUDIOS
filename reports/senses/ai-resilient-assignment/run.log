@@ -33,7 +33,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- feel
   FEEL PROBE  ai-resilient-assignment.html
     taps 26  answered 26  median first answer ~60 ms
-    frames 807  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 806  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     == PASS
 -- access
   access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
@@ -41,7 +41,8 @@ access-selftest: ACCESS SELF-TEST PASSED
   PASS ./ai-resilient-assignment.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       ADAPTIVITY — 9 advisory (not a HALT; OS §3.1 selectable profiles):
+       ADAPTIVITY — 12 advisory (not a HALT; OS §3.1 selectable profiles):
+         ... +2 more
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  ai-resilient-assignment.html  md5 e81dd8c38922408908902b98213ff481

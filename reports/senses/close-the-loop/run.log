@@ -33,7 +33,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- feel
   FEEL PROBE  close-the-loop.html
     taps 6  answered 6  median first answer ~60 ms
-    frames 261  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 261  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     == PASS
 -- access
   access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)

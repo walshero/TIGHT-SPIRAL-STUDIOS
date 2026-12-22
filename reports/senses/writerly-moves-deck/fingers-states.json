@@ -1,5 +1,5 @@
 {
- "stamp": "build writerly-moves-deck.html \u00b7 md5 07b8a10b799ac754b9b97a6b4bf69209 \u00b7 crawled 2026-12-17T23:10:37+0000 \u00b7 viewport 400x840",
+ "stamp": "build writerly-moves-deck.html \u00b7 md5 07b8a10b799ac754b9b97a6b4bf69209 \u00b7 crawled 2026-12-22T20:16:40+0000 \u00b7 viewport 400x840",
  "floors_from": {
   "TAP_FLOOR": 44.0,
   "REACH_ARC": 0.6,
@@ -258,7 +258,7 @@
   },
   {
    "state": 13,
-   "controls_in_view": 12,
+   "controls_in_view": 13,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -277,6 +277,25 @@
   },
   {
    "state": 14,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 15,
    "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -311,7 +330,7 @@
    ]
   },
   {
-   "state": 15,
+   "state": 16,
    "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -326,7 +345,7 @@
    ]
   },
   {
-   "state": 16,
+   "state": 17,
    "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -361,23 +380,8 @@
    ]
   },
   {
-   "state": 17,
-   "controls_in_view": 8,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The cabinet",
-     9
-    ],
-    [
-     "Mode: Light. Tap for Dark.",
-     9
-    ]
-   ]
-  },
-  {
    "state": 18,
-   "controls_in_view": 8,
+   "controls_in_view": 7,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -407,97 +411,40 @@
   },
   {
    "state": 20,
-   "controls_in_view": 12,
+   "controls_in_view": 8,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Edit What it is",
-     -45
+     "The cabinet",
+     9
     ],
     [
-     "Edit Try this",
-     95
-    ],
-    [
-     "Edit Literary lens (quote; use",
-     264
+     "Mode: Light. Tap for Dark.",
+     9
     ]
    ]
   },
   {
    "state": 21,
-   "controls_in_view": 9,
+   "controls_in_view": 16,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "The cabinet",
-     9
+     "Change the picture",
+     48
     ],
     [
-     "Mode: Light. Tap for Dark.",
-     9
+     "Edit Move name",
+     169
+    ],
+    [
+     "Edit One-line hook",
+     233
     ]
    ]
   },
   {
    "state": 22,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The cabinet",
-     9
-    ],
-    [
-     "Mode: Light. Tap for Dark.",
-     9
-    ],
-    [
-     "Edit What it is",
-     283
-    ]
-   ]
-  },
-  {
-   "state": 23,
-   "controls_in_view": 11,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The cabinet",
-     9
-    ],
-    [
-     "Mode: Light. Tap for Dark.",
-     9
-    ],
-    [
-     "Edit What it is",
-     283
-    ]
-   ]
-  },
-  {
-   "state": 24,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The cabinet",
-     9
-    ],
-    [
-     "Mode: Light. Tap for Dark.",
-     9
-    ],
-    [
-     "Edit What it is",
-     283
-    ]
-   ]
-  },
-  {
-   "state": 25,
    "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -516,7 +463,106 @@
    ]
   },
   {
+   "state": 23,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     -16
+    ],
+    [
+     "Edit Try this",
+     124
+    ],
+    [
+     "Edit Literary lens (quote; use",
+     264
+    ]
+   ]
+  },
+  {
+   "state": 24,
+   "controls_in_view": 15,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The gap between inner truth (h",
+     11
+    ],
+    [
+     "Done",
+     145
+    ],
+    [
+     "Cancel",
+     145
+    ],
+    [
+     "Clear this field",
+     145
+    ],
+    [
+     "Edit Try this",
+     225
+    ]
+   ]
+  },
+  {
+   "state": 25,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     -16
+    ],
+    [
+     "Write a dialogue where the spo",
+     151
+    ],
+    [
+     "Done",
+     285
+    ],
+    [
+     "Cancel",
+     285
+    ]
+   ]
+  },
+  {
    "state": 26,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     -16
+    ],
+    [
+     "Edit Try this",
+     124
+    ]
+   ]
+  },
+  {
+   "state": 27,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     172
+    ],
+    [
+     "Edit Move name",
+     293
+    ]
+   ]
+  },
+  {
+   "state": 28,
    "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -551,13 +597,7 @@
    ]
   },
   {
-   "state": 27,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 28,
+   "state": 29,
    "controls_in_view": 8,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -572,7 +612,47 @@
    ]
   },
   {
-   "state": 29,
+   "state": 30,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 31,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 32,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 33,
    "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -585,7 +665,7 @@
      9
     ],
     [
-     "All cards (31) Core Craft (12)",
+     "All cards (31) Core Craft (13)",
      148
     ],
     [
@@ -607,7 +687,7 @@
    ]
   },
   {
-   "state": 30,
+   "state": 34,
    "controls_in_view": 8,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -622,7 +702,7 @@
    ]
   },
   {
-   "state": 31,
+   "state": 35,
    "controls_in_view": 8,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -637,7 +717,7 @@
    ]
   },
   {
-   "state": 32,
+   "state": 36,
    "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -656,17 +736,17 @@
    ]
   },
   {
-   "state": 33,
+   "state": 37,
    "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Edit What it is",
-     11
+     -16
     ],
     [
      "Edit Try this",
-     95
+     124
     ],
     [
      "Edit Literary lens (quote; use",
@@ -675,83 +755,83 @@
    ]
   },
   {
-   "state": 34,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "",
-     38
-    ],
-    [
-     "Done",
-     172
-    ],
-    [
-     "Cancel",
-     172
-    ],
-    [
-     "Clear this field",
-     172
-    ],
-    [
-     "Edit Try this",
-     252
-    ]
-   ]
-  },
-  {
-   "state": 35,
+   "state": 38,
    "controls_in_view": 15,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Edit What it is",
+     "The specific image that lets a",
      11
     ],
     [
-     "Test: Could we guess the emoti",
-     122
-    ],
-    [
      "Done",
-     256
+     145
     ],
     [
      "Cancel",
-     256
+     145
+    ],
+    [
+     "Clear this field",
+     145
+    ],
+    [
+     "Edit Try this",
+     225
     ]
    ]
   },
   {
-   "state": 36,
+   "state": 39,
    "controls_in_view": 14,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Edit What it is",
-     11
+     40
     ],
     [
-     "Edit Try this",
-     95
+     "Rewrite an abstract sentence u",
+     151
+    ],
+    [
+     "Done",
+     285
+    ],
+    [
+     "Cancel",
+     285
     ]
    ]
   },
   {
-   "state": 37,
+   "state": 40,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     40
+    ],
+    [
+     "Edit Try this",
+     124
+    ]
+   ]
+  },
+  {
+   "state": 41,
    "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Change the picture",
-     194
+     228
     ]
    ]
   },
   {
-   "state": 38,
+   "state": 42,
    "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -764,7 +844,7 @@
      9
     ],
     [
-     "All cards (31) Core Craft (12)",
+     "All cards (31) Core Craft (13)",
      148
     ],
     [
@@ -786,139 +866,23 @@
    ]
   },
   {
-   "state": 39,
+   "state": 43,
    "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": []
   },
   {
-   "state": 40,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Change the picture",
-     85
-    ],
-    [
-     "Edit Move name",
-     206
-    ],
-    [
-     "Edit One-line hook",
-     270
-    ]
-   ]
-  },
-  {
-   "state": 41,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Change the picture",
-     85
-    ],
-    [
-     "Edit Move name",
-     206
-    ],
-    [
-     "Edit One-line hook",
-     273
-    ]
-   ]
-  },
-  {
-   "state": 42,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The cabinet",
-     9
-    ],
-    [
-     "Mode: Light. Tap for Dark.",
-     9
-    ],
-    [
-     "All cards (31) Core Craft (12)",
-     148
-    ],
-    [
-     "Browse",
-     208
-    ],
-    [
-     "Pencils on",
-     208
-    ],
-    [
-     "Shuffle",
-     208
-    ],
-    [
-     "Deck tools",
-     268
-    ]
-   ]
-  },
-  {
-   "state": 43,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The cabinet",
-     9
-    ],
-    [
-     "Mode: Light. Tap for Dark.",
-     9
-    ],
-    [
-     "All cards (31) Core Craft (12)",
-     148
-    ],
-    [
-     "Browse",
-     208
-    ],
-    [
-     "Pencils on",
-     208
-    ],
-    [
-     "Shuffle",
-     208
-    ],
-    [
-     "Deck tools",
-     268
-    ]
-   ]
-  },
-  {
    "state": 44,
-   "controls_in_view": 14,
+   "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Change the picture",
-     -2
+     85
     ],
     [
-     "New Move",
-     146
-    ],
-    [
-     "Done",
-     210
-    ],
-    [
-     "Cancel",
-     210
+     "Edit Move name",
+     206
     ],
     [
      "Edit One-line hook",
@@ -928,7 +892,7 @@
   },
   {
    "state": 45,
-   "controls_in_view": 11,
+   "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -967,134 +931,6 @@
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Change the picture",
-     85
-    ],
-    [
-     "Edit Move name",
-     206
-    ],
-    [
-     "Edit One-line hook",
-     270
-    ]
-   ]
-  },
-  {
-   "state": 47,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Change the picture",
-     85
-    ],
-    [
-     "Edit Move name",
-     206
-    ]
-   ]
-  },
-  {
-   "state": 48,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Edit What it is",
-     96
-    ],
-    [
-     "Edit Try this",
-     180
-    ],
-    [
-     "Edit Literary lens (quote; use",
-     264
-    ]
-   ]
-  },
-  {
-   "state": 49,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "",
-     123
-    ],
-    [
-     "Done",
-     257
-    ],
-    [
-     "Cancel",
-     257
-    ],
-    [
-     "Clear this field",
-     257
-    ]
-   ]
-  },
-  {
-   "state": 50,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Edit What it is",
-     96
-    ],
-    [
-     "",
-     207
-    ]
-   ]
-  },
-  {
-   "state": 51,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Edit What it is",
-     96
-    ],
-    [
-     "Edit Try this",
-     180
-    ]
-   ]
-  },
-  {
-   "state": 52,
-   "controls_in_view": 11,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Change the picture",
-     284
-    ]
-   ]
-  },
-  {
-   "state": 53,
-   "controls_in_view": 11,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Change the picture",
-     284
-    ]
-   ]
-  },
-  {
-   "state": 54,
-   "controls_in_view": 11,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
      "The cabinet",
      9
     ],
@@ -1107,7 +943,7 @@
      148
     ],
     [
-     "One card",
+     "Browse",
      208
     ],
     [
@@ -1125,99 +961,25 @@
    ]
   },
   {
-   "state": 55,
-   "controls_in_view": 7,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The cabinet",
-     9
-    ],
-    [
-     "Mode: Light. Tap for Dark.",
-     9
-    ]
-   ]
-  },
-  {
-   "state": 56,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "The cabinet",
-     9
-    ],
-    [
-     "Mode: Light. Tap for Dark.",
-     9
-    ]
-   ]
-  },
-  {
-   "state": 57,
-   "controls_in_view": 9,
-   "under_tap_floor": [],
-   "above_thumb_arc": []
-  },
-  {
-   "state": 58,
-   "controls_in_view": 13,
+   "state": 47,
+   "controls_in_view": 14,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
      "Change the picture",
-     21
+     -2
     ],
     [
-     "Edit Move name",
-     142
+     "New Move",
+     146
     ],
     [
-     "Edit One-line hook",
-     206
+     "Done",
+     210
     ],
     [
-     "Edit Small note under the hook",
-     270
-    ]
-   ]
-  },
-  {
-   "state": 59,
-   "controls_in_view": 16,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Change the picture",
-     21
-    ],
-    [
-     "Edit Move name",
-     142
-    ],
-    [
-     "Edit One-line hook",
-     206
-    ],
-    [
-     "was Volitional Torque",
-     297
-    ]
-   ]
-  },
-  {
-   "state": 60,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Change the picture",
-     85
-    ],
-    [
-     "Edit Move name",
-     206
+     "Cancel",
+     210
     ],
     [
      "Edit One-line hook",
@@ -1226,8 +988,8 @@
    ]
   },
   {
-   "state": 61,
-   "controls_in_view": 12,
+   "state": 48,
+   "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
@@ -1261,25 +1023,231 @@
    ]
   },
   {
-   "state": 62,
-   "controls_in_view": 8,
+   "state": 49,
+   "controls_in_view": 12,
    "under_tap_floor": [],
    "above_thumb_arc": [
     [
-     "Edit the small note under the ",
-     -48
+     "Change the picture",
+     85
     ],
     [
-     "Duplicate this card",
-     12
+     "Edit Move name",
+     206
     ],
     [
-     "Undo my edits on this card",
-     72
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 50,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
     ],
     [
-     "Delete this card",
-     132
+     "Edit Move name",
+     206
+    ]
+   ]
+  },
+  {
+   "state": 51,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     96
+    ],
+    [
+     "Edit Try this",
+     180
+    ],
+    [
+     "Edit Literary lens (quote; use",
+     264
+    ]
+   ]
+  },
+  {
+   "state": 52,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "",
+     123
+    ],
+    [
+     "Done",
+     257
+    ],
+    [
+     "Cancel",
+     257
+    ],
+    [
+     "Clear this field",
+     257
+    ]
+   ]
+  },
+  {
+   "state": 53,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     96
+    ],
+    [
+     "",
+     207
+    ]
+   ]
+  },
+  {
+   "state": 54,
+   "controls_in_view": 14,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit What it is",
+     96
+    ],
+    [
+     "Edit Try this",
+     180
+    ]
+   ]
+  },
+  {
+   "state": 55,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     284
+    ]
+   ]
+  },
+  {
+   "state": 56,
+   "controls_in_view": 11,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     284
+    ]
+   ]
+  },
+  {
+   "state": 57,
+   "controls_in_view": 7,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 58,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "The cabinet",
+     9
+    ],
+    [
+     "Mode: Light. Tap for Dark.",
+     9
+    ]
+   ]
+  },
+  {
+   "state": 59,
+   "controls_in_view": 9,
+   "under_tap_floor": [],
+   "above_thumb_arc": []
+  },
+  {
+   "state": 60,
+   "controls_in_view": 13,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     21
+    ],
+    [
+     "Edit Move name",
+     142
+    ],
+    [
+     "Edit One-line hook",
+     206
+    ],
+    [
+     "Edit Small note under the hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 61,
+   "controls_in_view": 16,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     21
+    ],
+    [
+     "Edit Move name",
+     142
+    ],
+    [
+     "Edit One-line hook",
+     206
+    ],
+    [
+     "was Volitional Torque",
+     297
+    ]
+   ]
+  },
+  {
+   "state": 62,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
     ]
    ]
   },
@@ -1308,6 +1276,29 @@
   },
   {
    "state": 64,
+   "controls_in_view": 8,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Edit the small note under the ",
+     -48
+    ],
+    [
+     "Duplicate this card",
+     12
+    ],
+    [
+     "Undo my edits on this card",
+     72
+    ],
+    [
+     "Delete this card",
+     132
+    ]
+   ]
+  },
+  {
+   "state": 65,
    "controls_in_view": 4,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1318,7 +1309,7 @@
    ]
   },
   {
-   "state": 65,
+   "state": 66,
    "controls_in_view": 14,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1341,7 +1332,7 @@
    ]
   },
   {
-   "state": 66,
+   "state": 67,
    "controls_in_view": 14,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1356,7 +1347,7 @@
    ]
   },
   {
-   "state": 67,
+   "state": 68,
    "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1391,7 +1382,7 @@
    ]
   },
   {
-   "state": 68,
+   "state": 69,
    "controls_in_view": 8,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1406,29 +1397,10 @@
    ]
   },
   {
-   "state": 69,
+   "state": 70,
    "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": []
-  },
-  {
-   "state": 70,
-   "controls_in_view": 12,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Change the picture",
-     85
-    ],
-    [
-     "Edit Move name",
-     206
-    ],
-    [
-     "Edit One-line hook",
-     270
-    ]
-   ]
   },
   {
    "state": 71,
@@ -1451,6 +1423,25 @@
   },
   {
    "state": 72,
+   "controls_in_view": 12,
+   "under_tap_floor": [],
+   "above_thumb_arc": [
+    [
+     "Change the picture",
+     85
+    ],
+    [
+     "Edit Move name",
+     206
+    ],
+    [
+     "Edit One-line hook",
+     270
+    ]
+   ]
+  },
+  {
+   "state": 73,
    "controls_in_view": 9,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1465,7 +1456,7 @@
    ]
   },
   {
-   "state": 73,
+   "state": 74,
    "controls_in_view": 11,
    "under_tap_floor": [],
    "above_thumb_arc": [
@@ -1500,29 +1491,6 @@
    ]
   },
   {
-   "state": 74,
-   "controls_in_view": 14,
-   "under_tap_floor": [],
-   "above_thumb_arc": [
-    [
-     "Change the picture",
-     85
-    ],
-    [
-     "Anchor in Reality",
-     233
-    ],
-    [
-     "Done",
-     297
-    ],
-    [
-     "Cancel",
-     297
-    ]
-   ]
-  },
-  {
    "state": 75,
    "controls_in_view": 14,
    "under_tap_floor": [],
@@ -1532,8 +1500,16 @@
      85
     ],
     [
-     "Edit Move name",
-     206
+     "Stock Footage Moment",
+     233
+    ],
+    [
+     "Done",
+     297
+    ],
+    [
+     "Cancel",
+     297
     ]
    ]
   }
@@ -1557,28 +1533,28 @@
   "Pencils on": 16,
   "Pencils off": 17,
   "Shuffle": 18,
-  "Deck tools": 19,
-  "Edit the small note under the hook": 20,
-  "First Domino": 22,
-  "Interior Weather Workshop Diagnostic \u00b7 e": 36,
-  "Duplicate this card": 41,
-  "Character North Star": 43,
-  "First Domino Core Craft \u00b7 edited": 57,
-  "Undo my edits on this card": 62,
-  "Delete this card": 63,
-  "Tap again to delete": 64,
-  "Add a new card": 65,
-  "Misbelief Engine": 67,
-  "Character North Star Core Craft": 81,
-  "Edit Small note under the hook": 82,
-  "Start over from the original 30": 88,
-  "Tap again to erase every edit": 89,
-  "Copy edited deck file": 90,
-  "Download edited deck": 91,
-  "Copy cards as text": 92,
-  "Back to the cards": 93,
-  "Frictive Want": 95,
-  "Misbelief Engine Core Craft": 109,
-  "Kish\u014dtenketsu Turn": 116
+  "Edit Small note under the hook": 19,
+  "Deck tools": 20,
+  "Edit the small note under the hook": 21,
+  "First Domino": 23,
+  "Honne & Tatemae Core Craft \u00b7 edited": 38,
+  "Duplicate this card": 43,
+  "Character North Star": 45,
+  "First Domino Core Craft \u00b7 edited": 59,
+  "Undo my edits on this card": 64,
+  "Delete this card": 65,
+  "Tap again to delete": 66,
+  "Add a new card": 67,
+  "Misbelief Engine": 69,
+  "Character North Star Core Craft": 83,
+  "Start over from the original 30": 90,
+  "Tap again to erase every edit": 91,
+  "Copy edited deck file": 92,
+  "Download edited deck": 93,
+  "Copy cards as text": 94,
+  "Back to the cards": 95,
+  "Frictive Want": 97,
+  "Misbelief Engine Core Craft": 111,
+  "Kish\u014dtenketsu Turn": 118
  }
 }

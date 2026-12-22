@@ -32,13 +32,13 @@
    "control": "button#descend",
    "label": "Take the stairs down",
    "first_ms": 60,
-   "ambient": 0.0006
+   "ambient": 0.0003
   },
   {
    "control": "button#bookBtn",
    "label": "Read the book by the stairs",
    "first_ms": 60,
-   "ambient": 0.0109
+   "ambient": 0.0017
   },
   {
    "control": "button",
