@@ -3,7 +3,7 @@
  "taps": 2,
  "answered": 2,
  "median_first_ms": 60,
- "frames": 68,
+ "frames": 67,
  "p50_ms": 16.7,
  "p95_ms": 16.7,
  "longest_task_ms": 0,
@@ -16,7 +16,7 @@
    "control": "button",
    "label": "Clock in",
    "first_ms": 60,
-   "ambient": 0.0
+   "ambient": 0.0006
   },
   {
    "control": "button",

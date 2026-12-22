@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-the-console.html
 
-build review-the-console.html · md5 9de8ef89d7bc10ee86a1e67efa473ceb · crawled 2026-12-22T20:55:38+0000 · viewport 400x840
+build review-the-console.html · md5 67f5f629acec662003cbecce0a60c272 · crawled 2026-12-22T21:06:56+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -250,40 +250,40 @@ visible text (first 600 chars):
 - step 80: tap "Continue →" at y=464 -> state 17
 - step 81: tap "Run the play →" at y=675 -> state 18
 - step 82: tap "'Seen' receipts" at y=547 -> state 19
-- step 83: tap "'Seen' receipts" at y=207 -> state 20
-- step 84: tap "'Seen' receipts" at y=207 -> state 19
-- step 85: tap "'Seen' receipts" at y=207 -> state 20
-- step 86: tap "'Seen' receipts" at y=207 -> state 19
-- step 87: tap "Next →" at y=769 -> state 16
-- step 88: tap "Continue →" at y=554 -> state 21
-- step 89: tap "Start over" at y=514 -> state 0
-- step 90: tap "About the photos" at y=809 -> state 22
-- step 91: tap "Back" at y=579 -> state 0
-- step 92: tap "Clock in" at y=660 -> state 1
-- step 93: tap "Run the play →" at y=675 -> state 2
+- step 83: tap "'Seen' receipts" at y=207 -> state 20 — screen text did not change
+- step 84: tap "Next →" at y=769 -> state 16
+- step 85: tap "Continue →" at y=554 -> state 21
+- step 86: tap "Start over" at y=514 -> state 0
+- step 87: tap "About the photos" at y=809 -> state 22
+- step 88: tap "Back" at y=579 -> state 0
+- step 89: tap "Clock in" at y=660 -> state 1
+- step 90: tap "Run the play →" at y=675 -> state 2
+- step 91: tap "Boost" at y=506 -> state 2
+- step 92: tap "Boost" at y=506 -> state 2
+- step 93: tap "Boost" at y=506 -> state 2
 - step 94: tap "Boost" at y=506 -> state 2
 - step 95: tap "Boost" at y=506 -> state 2
-- step 96: tap "Boost" at y=506 -> state 2
-- step 97: tap "Boost" at y=506 -> state 2
-- step 98: tap "Boost" at y=506 -> state 2
-- step 99: tap "Boost" at y=506 -> state 3
-- step 100: tap "Next →" at y=769 -> state 4
-- step 101: tap "Continue →" at y=464 -> state 5
-- step 102: tap "Run the play →" at y=675 -> state 6
-- step 103: tap "Release notifications" at y=597 -> state 6
-- step 104: tap "Release notifications" at y=597 -> state 6 — screen text did not change
-- step 105: tap "Notifications — tap to clear" at y=132 -> state 6
-- step 106: tap "Notifications — tap to clear" at y=132 -> state 6 — screen text did not change
+- step 96: tap "Boost" at y=506 -> state 3
+- step 97: tap "Next →" at y=769 -> state 4
+- step 98: tap "Continue →" at y=464 -> state 5
+- step 99: tap "Run the play →" at y=675 -> state 6
+- step 100: tap "Release notifications" at y=597 -> state 6
+- step 101: tap "Release notifications" at y=597 -> state 6 — screen text did not change
+- step 102: tap "Notifications — tap to clear" at y=132 -> state 6
+- step 103: tap "Notifications — tap to clear" at y=132 -> state 6 — screen text did not change
+- step 104: tap "Release notifications" at y=597 -> state 6
+- step 105: tap "Release notifications" at y=597 -> state 6
+- step 106: tap "Release notifications" at y=597 -> state 6
 - step 107: tap "Release notifications" at y=597 -> state 6
 - step 108: tap "Release notifications" at y=597 -> state 6
-- step 109: tap "Release notifications" at y=597 -> state 6
-- step 110: tap "Release notifications" at y=597 -> state 6
-- step 111: tap "Release notifications" at y=597 -> state 6
-- step 112: tap "Release notifications" at y=597 -> state 7
-- step 113: tap "Next →" at y=770 -> state 8
-- step 114: tap "Continue →" at y=464 -> state 9
-- step 115: tap "Run the play →" at y=675 -> state 10
-- step 116: tap "Simulated feed" at y=189 -> state 10
-- step 117: tap "Simulated feed" at y=189 -> state 10
-- step 118: tap "Simulated feed" at y=189 -> state 11
-- step 119: tap "Next →" at y=770 -> state 12
+- step 109: tap "Release notifications" at y=597 -> state 7
+- step 110: tap "Next →" at y=770 -> state 8
+- step 111: tap "Continue →" at y=464 -> state 9
+- step 112: tap "Run the play →" at y=675 -> state 10
+- step 113: tap "Simulated feed" at y=189 -> state 10
+- step 114: tap "Simulated feed" at y=189 -> state 10
+- step 115: tap "Simulated feed" at y=189 -> state 11
+- step 116: tap "Next →" at y=770 -> state 12
+- step 117: tap "Continue →" at y=464 -> state 13
+- step 118: tap "Run the play →" at y=675 -> state 14
+- step 119: tap "Send streak alert" at y=634 -> state 14

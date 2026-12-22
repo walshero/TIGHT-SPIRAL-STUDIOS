@@ -1,6 +1,6 @@
 {
  "build": "review-the-console.html",
- "md5": "9de8ef89d7bc10ee86a1e67efa473ceb",
+ "md5": "67f5f629acec662003cbecce0a60c272",
  "halt": [],
  "warn": [
   "E5 SIGHT ALONE  7 of 22 state changes carry no sound, vibration or announcement: step 0 \"Clock in\"; step 10 \"Continue \u2192\"; step 17 \"Continue \u2192\"; step 23 \"Continue \u2192\"; step 30 \"Continue \u2192\"; step 33 \"'Seen' receipts\" .... [CITED] XAG 103."
