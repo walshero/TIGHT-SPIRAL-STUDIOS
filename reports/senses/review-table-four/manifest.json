@@ -1,12 +1,12 @@
 {
  "build": "review-table-four.html",
- "md5": "5925f23f2db7c0ee9b6b61c4e6c55d70",
- "sha256": "cfa1221d582ac7a5ef476f57640b4b5d28410f83189053df3fbd95d08ee0b24a",
+ "md5": "8bbbb0d77828e626f9676be3e4f0192a",
+ "sha256": "bdf5bc083bdeaa347cef40ed29cc59c495307e72424a8308e4ca15b1a102f4f4",
  "viewport": {
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-22T21:04:24+0000",
+ "crawled": "2026-12-22T21:34:23+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -489,7 +489,7 @@
   },
   {
    "n": 2,
-   "sig": "4b26019fb62f",
+   "sig": "e7806db8c696",
    "reached_by": "step 2: Table 5, The corner table. Quiet. Tap to notice.",
    "png": "states/02.png",
    "aria": "states/02.aria.txt",
@@ -668,7 +668,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 12,
-     "y": 757,
+     "y": 805,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -686,7 +686,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 205,
-     "y": 757,
+     "y": 805,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -704,12 +704,12 @@
      "chrome": true,
      "scrollable": false,
      "x": 121,
-     "y": 831,
+     "y": 879,
      "w": 74,
      "h": 44,
      "hw": 74,
      "hh": 44,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Home",
@@ -722,15 +722,15 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 831,
+     "y": 879,
      "w": 74,
      "h": 44,
      "hw": 74,
      "hh": 44,
-     "inView": true
+     "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 3\n\nThe bar is out of the bottle that round needs. It lives in the cellar.\n\nNOTICED, TABLE 5. A plate for this table is sitting under the heat lamp, unclaimed.\n\nBack a beat\nStart over\nBack\nHome",
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 3\n\nThe bar is out of the bottle that round needs. It lives in the cellar.\n\nNOTICED, TABLE 5. A plate for this table is sitting under the heat lamp, unclaimed. MEANWHILE THE WALL TABLE WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
    "headings": [
     "TABLE FOUR V14"
    ]
@@ -985,7 +985,7 @@
   },
   {
    "n": 4,
-   "sig": "1feea00135e1",
+   "sig": "680e5f3df9d1",
    "reached_by": "step 4: Table 4, The family , two children, two and four. Quiet. Tap",
    "png": "states/04.png",
    "aria": "states/04.aria.txt",
@@ -1164,7 +1164,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 12,
-     "y": 732,
+     "y": 781,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -1182,7 +1182,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 205,
-     "y": 732,
+     "y": 781,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -1200,12 +1200,12 @@
      "chrome": true,
      "scrollable": false,
      "x": 121,
-     "y": 806,
+     "y": 855,
      "w": 74,
      "h": 44,
      "hw": 74,
      "hh": 44,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Home",
@@ -1218,15 +1218,15 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 806,
+     "y": 855,
      "w": 74,
      "h": 44,
      "hw": 74,
      "hh": 44,
-     "inView": true
+     "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 5\n\nThe four-top has closed their laptops. They want the check, not dessert.\n\nNOTICED, TABLE 4. They have been in before. Many times.\n\nBack a beat\nStart over\nBack\nHome",
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 5\n\nThe four-top has closed their laptops. They want the check, not dessert.\n\nNOTICED, TABLE 4. They have been in before. Many times. MEANWHILE THE WALL TABLE WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
    "headings": [
     "TABLE FOUR V14"
    ]
@@ -1554,9 +1554,9 @@
      "x": 17,
      "y": 469,
      "w": 113,
-     "h": 68,
+     "h": 67,
      "hw": 113,
-     "hh": 68,
+     "hh": 67,
      "inView": true
     },
     {
@@ -1729,7 +1729,7 @@
   },
   {
    "n": 7,
-   "sig": "74a159a454c7",
+   "sig": "b581073e877e",
    "reached_by": "step 7: Table 3, Four-top, working dinner. Quiet. Tap to notice.",
    "png": "states/07.png",
    "aria": "states/07.aria.txt",
@@ -1908,7 +1908,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 12,
-     "y": 757,
+     "y": 781,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -1926,7 +1926,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 205,
-     "y": 757,
+     "y": 781,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -1944,12 +1944,12 @@
      "chrome": true,
      "scrollable": false,
      "x": 121,
-     "y": 831,
+     "y": 855,
      "w": 74,
      "h": 44,
      "hw": 74,
      "hh": 44,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Home",
@@ -1962,15 +1962,15 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 831,
+     "y": 855,
      "w": 74,
      "h": 44,
      "hw": 74,
      "hh": 44,
-     "inView": true
+     "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 8\n\nThe window two-top is finished, and still has not been spoken to by name.\n\nNOTICED, TABLE 3. Laptops half open. They are eating, not dining.\n\nBack a beat\nStart over\nBack\nHome",
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 8\n\nThe window two-top is finished, and still has not been spoken to by name.\n\nNOTICED, TABLE 3. Laptops half open. They are eating, not dining. MEANWHILE THE DOOR WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
    "headings": [
     "TABLE FOUR V14"
    ]
@@ -2066,11 +2066,11 @@
      "chrome": false,
      "scrollable": false,
      "x": 246,
-     "y": 388,
-     "w": 119,
-     "h": 85,
-     "hw": 119,
-     "hh": 85,
+     "y": 389,
+     "w": 118,
+     "h": 82,
+     "hw": 118,
+     "hh": 82,
      "inView": true
     },
     {
@@ -2579,12 +2579,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 14,
-     "y": 157,
-     "w": 62,
-     "h": 249,
-     "hw": 62,
-     "hh": 249,
+     "x": 16,
+     "y": 158,
+     "w": 58,
+     "h": 248,
+     "hw": 58,
+     "hh": 248,
      "inView": true
     },
     {
@@ -2757,7 +2757,7 @@
   },
   {
    "n": 11,
-   "sig": "ff10cb74f014",
+   "sig": "0554d01cd2d8",
    "reached_by": "step 17: Table 2, The wall table. Quiet. Tap to notice.",
    "png": "states/11.png",
    "aria": "states/11.aria.txt",
@@ -2863,12 +2863,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 84,
-     "y": 366,
-     "w": 120,
-     "h": 87,
-     "hw": 120,
-     "hh": 87,
+     "x": 85,
+     "y": 367,
+     "w": 119,
+     "h": 85,
+     "hw": 119,
+     "hh": 85,
      "inView": true
     },
     {
@@ -2936,12 +2936,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 12,
-     "y": 805,
+     "y": 854,
      "w": 183,
      "h": 48,
      "hw": 183,
      "hh": 48,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Start over",
@@ -2954,12 +2954,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 205,
-     "y": 805,
+     "y": 854,
      "w": 183,
      "h": 48,
      "hw": 183,
      "hh": 48,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Back",
@@ -2972,7 +2972,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 121,
-     "y": 879,
+     "y": 928,
      "w": 74,
      "h": 44,
      "hw": 74,
@@ -2990,7 +2990,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 879,
+     "y": 928,
      "w": 74,
      "h": 44,
      "hw": 74,
@@ -2998,7 +2998,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 2\n\nThe wall table wants to know how long. Nobody has told them anything.\n\nNOTICED, TABLE 2. Their entrees are twenty minutes late and nobody has said so. TAP TABLE 2 AGAIN TO ACT BEFORE THEY ASK.\n\nBack a beat\nStart over\nBack\nHome",
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 2\n\nThe wall table wants to know how long. Nobody has told them anything.\n\nNOTICED, TABLE 2. Their entrees are twenty minutes late and nobody has said so. TAP TABLE 2 AGAIN TO ACT BEFORE THEY ASK. MEANWHILE THE CORNER TABLE WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
    "headings": [
     "TABLE FOUR V14"
    ]
@@ -3504,7 +3504,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 12,
-     "y": 781,
+     "y": 805,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -3522,7 +3522,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 205,
-     "y": 781,
+     "y": 805,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -3540,7 +3540,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 121,
-     "y": 855,
+     "y": 879,
      "w": 74,
      "h": 44,
      "hw": 74,
@@ -3558,7 +3558,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 855,
+     "y": 879,
      "w": 74,
      "h": 44,
      "hw": 74,
@@ -3566,7 +3566,7 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 3\n\nDone waiting, the wall table orders a round instead.\n\nTABLE 5. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses.\n\nBack a beat\nStart over\nBack\nHome",
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 3\n\nDone waiting, the wall table orders a round instead.\n\nTABLE 5. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses. MEANWHILE THE WALL TABLE WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
    "headings": [
     "TABLE FOUR V14"
    ]
@@ -4175,12 +4175,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 83,
-     "y": 365,
-     "w": 124,
-     "h": 102,
-     "hw": 124,
-     "hh": 102,
+     "x": 84,
+     "y": 366,
+     "w": 122,
+     "h": 100,
+     "hw": 122,
+     "hh": 100,
      "inView": true
     },
     {
@@ -4975,10 +4975,258 @@
   },
   {
    "n": 19,
-   "sig": "0240372d7769",
-   "reached_by": "step 29: The bar. Needs you now. Tap to serve: Get the bottle from th",
+   "sig": "4fa5545499a1",
+   "reached_by": "step 28: Table 4, The family , two children, two and four. Quiet. Tap",
    "png": "states/19.png",
    "aria": "states/19.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 12,
+     "y": 8,
+     "w": 97,
+     "h": 44,
+     "hw": 97,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 117,
+     "y": 8,
+     "w": 109,
+     "h": 44,
+     "hw": 109,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "The bar. Needs you now. Tap to serve: Get the bottle from th",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 19,
+     "y": 158,
+     "w": 54,
+     "h": 247,
+     "hw": 54,
+     "hh": 247,
+     "inView": true
+    },
+    {
+     "name": "The host stand at the door",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 19,
+     "y": 472,
+     "w": 99,
+     "h": 62,
+     "hw": 99,
+     "hh": 62,
+     "inView": true
+    },
+    {
+     "name": "Table 1, Two-top by the window. Quiet. Tap to notice.",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 246,
+     "y": 389,
+     "w": 118,
+     "h": 82,
+     "hw": 118,
+     "hh": 82,
+     "inView": true
+    },
+    {
+     "name": "Table 2, The wall table. Something went wrong here. Tap to m",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 86,
+     "y": 368,
+     "w": 119,
+     "h": 102,
+     "hw": 119,
+     "hh": 102,
+     "inView": true
+    },
+    {
+     "name": "Table 3, Four-top, working dinner. Quiet. Tap to notice.",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 168,
+     "y": 267,
+     "w": 134,
+     "h": 95,
+     "hw": 134,
+     "hh": 95,
+     "inView": true
+    },
+    {
+     "name": "Table 4, The family , two children, two and four. Quiet. Tap",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 86,
+     "y": 172,
+     "w": 130,
+     "h": 97,
+     "hw": 130,
+     "hh": 97,
+     "inView": true
+    },
+    {
+     "name": "Table 5, The corner table. Something went wrong here. Tap to",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 255,
+     "y": 165,
+     "w": 123,
+     "h": 97,
+     "hw": 123,
+     "hh": 97,
+     "inView": true
+    },
+    {
+     "name": "Back a beat",
+     "visible": "Back a beat",
+     "tag": "button",
+     "id": "beatBack",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 12,
+     "y": 781,
+     "w": 183,
+     "h": 48,
+     "hw": 183,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Start over",
+     "visible": "Start over",
+     "tag": "button",
+     "id": "restart",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 781,
+     "w": 183,
+     "h": 48,
+     "hw": 183,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 121,
+     "y": 855,
+     "w": 74,
+     "h": 44,
+     "hw": 74,
+     "hh": 44,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 205,
+     "y": 855,
+     "w": 74,
+     "h": 44,
+     "hw": 74,
+     "hh": 44,
+     "inView": false
+    }
+   ],
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 4\n\nThe bar is out of the bottle that round needs. It lives in the cellar.\n\nNOTICED, TABLE 4. They have been in before. Many times. MEANWHILE THE WALL TABLE WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
+   "headings": [
+    "TABLE FOUR V14"
+   ]
+  },
+  {
+   "n": 20,
+   "sig": "0240372d7769",
+   "reached_by": "step 29: The bar. Needs you now. Tap to serve: Get the bottle from th",
+   "png": "states/20.png",
+   "aria": "states/20.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -5099,12 +5347,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 166,
-     "y": 264,
-     "w": 139,
-     "h": 102,
-     "hw": 139,
-     "hh": 102,
+     "x": 167,
+     "y": 266,
+     "w": 136,
+     "h": 97,
+     "hw": 136,
+     "hh": 97,
      "inView": true
     },
     {
@@ -5222,11 +5470,11 @@
    ]
   },
   {
-   "n": 20,
+   "n": 21,
    "sig": "0fd9663078f9",
    "reached_by": "step 30: Table 3, Four-top, working dinner. Needs you now. Tap to ser",
-   "png": "states/20.png",
-   "aria": "states/20.aria.txt",
+   "png": "states/21.png",
+   "aria": "states/21.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -5470,11 +5718,11 @@
    ]
   },
   {
-   "n": 21,
+   "n": 22,
    "sig": "564cdc7e2199",
    "reached_by": "step 31: Table 4, The family , two children, two and four. Needs you ",
-   "png": "states/21.png",
-   "aria": "states/21.aria.txt",
+   "png": "states/22.png",
+   "aria": "states/22.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -5541,12 +5789,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 18,
-     "y": 470,
-     "w": 112,
-     "h": 66,
-     "hw": 112,
-     "hh": 66,
+     "x": 19,
+     "y": 472,
+     "w": 110,
+     "h": 62,
+     "hw": 110,
+     "hh": 62,
      "inView": true
     },
     {
@@ -5718,11 +5966,11 @@
    ]
   },
   {
-   "n": 22,
+   "n": 23,
    "sig": "77bbd2d5e36d",
    "reached_by": "step 32: The host stand at the door. Needs you now. Tap to serve: Cov",
-   "png": "states/22.png",
-   "aria": "states/22.aria.txt",
+   "png": "states/23.png",
+   "aria": "states/23.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -5966,11 +6214,11 @@
    ]
   },
   {
-   "n": 23,
+   "n": 24,
    "sig": "f006cd5e4ad6",
    "reached_by": "step 33: Table 3, Four-top, working dinner. Quiet. Tap to notice.",
-   "png": "states/23.png",
-   "aria": "states/23.aria.txt",
+   "png": "states/24.png",
+   "aria": "states/24.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -6196,11 +6444,11 @@
    ]
   },
   {
-   "n": 24,
+   "n": 25,
    "sig": "9cd13be38f90",
    "reached_by": "step 35: Open Friday two",
-   "png": "states/24.png",
-   "aria": "states/24.aria.txt",
+   "png": "states/25.png",
+   "aria": "states/25.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -6426,11 +6674,259 @@
    ]
   },
   {
-   "n": 25,
-   "sig": "6a6826bd197f",
+   "n": 26,
+   "sig": "1feea00135e1",
+   "reached_by": "step 46: Table 2, The wall table. Needs you now. Tap to serve: Take t",
+   "png": "states/26.png",
+   "aria": "states/26.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 12,
+     "y": 8,
+     "w": 97,
+     "h": 44,
+     "hw": 97,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 117,
+     "y": 8,
+     "w": 109,
+     "h": 44,
+     "hw": 109,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "The bar",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 19,
+     "y": 158,
+     "w": 54,
+     "h": 247,
+     "hw": 54,
+     "hh": 247,
+     "inView": true
+    },
+    {
+     "name": "The host stand at the door",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 19,
+     "y": 472,
+     "w": 99,
+     "h": 62,
+     "hw": 99,
+     "hh": 62,
+     "inView": true
+    },
+    {
+     "name": "Table 1, Two-top by the window. Quiet. Tap to notice.",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 246,
+     "y": 389,
+     "w": 118,
+     "h": 82,
+     "hw": 118,
+     "hh": 82,
+     "inView": true
+    },
+    {
+     "name": "Table 2, The wall table. Something went wrong here. Tap to m",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 86,
+     "y": 368,
+     "w": 119,
+     "h": 95,
+     "hw": 119,
+     "hh": 95,
+     "inView": true
+    },
+    {
+     "name": "Table 3, Four-top, working dinner. Needs you now. Tap to ser",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 168,
+     "y": 267,
+     "w": 134,
+     "h": 95,
+     "hw": 134,
+     "hh": 95,
+     "inView": true
+    },
+    {
+     "name": "Table 4, The family , two children, two and four. Quiet. Tap",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 86,
+     "y": 172,
+     "w": 130,
+     "h": 97,
+     "hw": 130,
+     "hh": 97,
+     "inView": true
+    },
+    {
+     "name": "Table 5, The corner table. Quiet. Tap to notice.",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 255,
+     "y": 165,
+     "w": 122,
+     "h": 85,
+     "hw": 122,
+     "hh": 85,
+     "inView": true
+    },
+    {
+     "name": "Back a beat",
+     "visible": "Back a beat",
+     "tag": "button",
+     "id": "beatBack",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 12,
+     "y": 732,
+     "w": 183,
+     "h": 48,
+     "hw": 183,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Start over",
+     "visible": "Start over",
+     "tag": "button",
+     "id": "restart",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 732,
+     "w": 183,
+     "h": 48,
+     "hw": 183,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 121,
+     "y": 806,
+     "w": 74,
+     "h": 44,
+     "hw": 74,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 205,
+     "y": 806,
+     "w": 74,
+     "h": 44,
+     "hw": 74,
+     "hh": 44,
+     "inView": true
+    }
+   ],
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 5\n\nThe four-top has closed their laptops. They want the check, not dessert.\n\nSERVED. Take the round to the bar yourself, right now.\n\nBack a beat\nStart over\nBack\nHome",
+   "headings": [
+    "TABLE FOUR V14"
+   ]
+  },
+  {
+   "n": 27,
+   "sig": "5e72247a963b",
    "reached_by": "step 47: Table 4, The family , two children, two and four. Quiet. Tap",
-   "png": "states/25.png",
-   "aria": "states/25.aria.txt",
+   "png": "states/27.png",
+   "aria": "states/27.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -6606,7 +7102,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 12,
-     "y": 761,
+     "y": 809,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -6624,7 +7120,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 205,
-     "y": 761,
+     "y": 809,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -6642,12 +7138,12 @@
      "chrome": true,
      "scrollable": false,
      "x": 121,
-     "y": 835,
+     "y": 883,
      "w": 74,
      "h": 44,
      "hw": 74,
      "hh": 44,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Home",
@@ -6660,25 +7156,25 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 835,
+     "y": 883,
      "w": 74,
      "h": 44,
      "hw": 74,
      "hh": 44,
-     "inView": true
+     "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 6\n\nTwo people are standing at the door. The stand is empty \u2014 the manager is behind the bar.\n\nNOTICED, TABLE 4. They have been in before. Many times.\n\nBack a beat\nStart over\nBack\nHome",
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 6\n\nTwo people are standing at the door. The stand is empty \u2014 the manager is behind the bar.\n\nNOTICED, TABLE 4. They have been in before. Many times. MEANWHILE THE WORKING FOUR-TOP WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
    "headings": [
     "TABLE FOUR V14"
    ]
   },
   {
-   "n": 26,
+   "n": 28,
    "sig": "101ca8bd8541",
    "reached_by": "step 48: Table 3, Four-top, working dinner. Something went wrong here",
-   "png": "states/26.png",
-   "aria": "states/26.aria.txt",
+   "png": "states/28.png",
+   "aria": "states/28.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -6745,12 +7241,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 18,
-     "y": 470,
-     "w": 112,
-     "h": 66,
-     "hw": 112,
-     "hh": 66,
+     "x": 19,
+     "y": 472,
+     "w": 110,
+     "h": 62,
+     "hw": 110,
+     "hh": 62,
      "inView": true
     },
     {
@@ -6994,11 +7490,11 @@
    ]
   },
   {
-   "n": 27,
+   "n": 29,
    "sig": "830f430ec900",
    "reached_by": "step 51: Explain what went wrong",
-   "png": "states/27.png",
-   "aria": "states/27.aria.txt",
+   "png": "states/29.png",
+   "aria": "states/29.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -7083,12 +7579,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 246,
-     "y": 389,
-     "w": 118,
-     "h": 82,
-     "hw": 118,
-     "hh": 82,
+     "x": 244,
+     "y": 387,
+     "w": 121,
+     "h": 88,
+     "hw": 121,
+     "hh": 88,
      "inView": true
     },
     {
@@ -7174,7 +7670,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 12,
-     "y": 781,
+     "y": 805,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -7192,7 +7688,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 205,
-     "y": 781,
+     "y": 805,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -7210,7 +7706,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 121,
-     "y": 855,
+     "y": 879,
      "w": 74,
      "h": 44,
      "hw": 74,
@@ -7228,7 +7724,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 855,
+     "y": 879,
      "w": 74,
      "h": 44,
      "hw": 74,
@@ -7236,17 +7732,17 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 7\n\nThe window two-top is finished, and still has not been spoken to by name.\n\nTABLE 3. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses.\n\nBack a beat\nStart over\nBack\nHome",
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 7\n\nThe window two-top is finished, and still has not been spoken to by name.\n\nTABLE 3. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses. MEANWHILE THE DOOR WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
    "headings": [
     "TABLE FOUR V14"
    ]
   },
   {
-   "n": 28,
+   "n": 30,
    "sig": "34cc390c134a",
    "reached_by": "step 57: Acknowledge",
-   "png": "states/28.png",
-   "aria": "states/28.aria.txt",
+   "png": "states/30.png",
+   "aria": "states/30.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -7349,12 +7845,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 86,
-     "y": 368,
-     "w": 118,
-     "h": 82,
-     "hw": 118,
-     "hh": 82,
+     "x": 84,
+     "y": 366,
+     "w": 121,
+     "h": 88,
+     "hw": 121,
+     "hh": 88,
      "inView": true
     },
     {
@@ -7544,11 +8040,11 @@
    ]
   },
   {
-   "n": 29,
+   "n": 31,
    "sig": "cf7d29b1f312",
    "reached_by": "step 58: Apologize",
-   "png": "states/29.png",
-   "aria": "states/29.aria.txt",
+   "png": "states/31.png",
+   "aria": "states/31.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -7828,11 +8324,11 @@
    ]
   },
   {
-   "n": 30,
+   "n": 32,
    "sig": "f8525df48a70",
    "reached_by": "step 59: Not now",
-   "png": "states/30.png",
-   "aria": "states/30.aria.txt",
+   "png": "states/32.png",
+   "aria": "states/32.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -7935,12 +8431,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 85,
-     "y": 367,
-     "w": 119,
-     "h": 85,
-     "hw": 119,
-     "hh": 85,
+     "x": 86,
+     "y": 368,
+     "w": 118,
+     "h": 82,
+     "hw": 118,
+     "hh": 82,
      "inView": true
     },
     {
@@ -8076,11 +8572,11 @@
    ]
   },
   {
-   "n": 31,
+   "n": 33,
    "sig": "a28e8d9e747b",
    "reached_by": "step 65: Table 5, The corner table. Something went wrong here. Tap to",
-   "png": "states/31.png",
-   "aria": "states/31.aria.txt",
+   "png": "states/33.png",
+   "aria": "states/33.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -8147,12 +8643,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 18,
-     "y": 470,
-     "w": 111,
-     "h": 64,
-     "hw": 111,
-     "hh": 64,
+     "x": 19,
+     "y": 472,
+     "w": 110,
+     "h": 62,
+     "hw": 110,
+     "hh": 62,
      "inView": true
     },
     {
@@ -8396,11 +8892,11 @@
    ]
   },
   {
-   "n": 32,
+   "n": 34,
    "sig": "ae219c4e374d",
    "reached_by": "step 66: Explain what went wrong",
-   "png": "states/32.png",
-   "aria": "states/32.aria.txt",
+   "png": "states/34.png",
+   "aria": "states/34.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -8485,12 +8981,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 246,
-     "y": 389,
-     "w": 118,
-     "h": 82,
-     "hw": 118,
-     "hh": 82,
+     "x": 245,
+     "y": 387,
+     "w": 120,
+     "h": 87,
+     "hw": 120,
+     "hh": 87,
      "inView": true
     },
     {
@@ -8576,7 +9072,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 12,
-     "y": 781,
+     "y": 805,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -8594,7 +9090,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 205,
-     "y": 781,
+     "y": 805,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -8612,7 +9108,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 121,
-     "y": 855,
+     "y": 879,
      "w": 74,
      "h": 44,
      "hw": 74,
@@ -8630,7 +9126,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 855,
+     "y": 879,
      "w": 74,
      "h": 44,
      "hw": 74,
@@ -8638,17 +9134,17 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 8\n\nThe window two-top is finished, and still has not been spoken to by name.\n\nTABLE 5. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses.\n\nBack a beat\nStart over\nBack\nHome",
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY ONE OF THREE \u00b7 BEAT 8\n\nThe window two-top is finished, and still has not been spoken to by name.\n\nTABLE 5. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses. MEANWHILE THE DOOR WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
    "headings": [
     "TABLE FOUR V14"
    ]
   },
   {
-   "n": 33,
-   "sig": "16e6104ada15",
+   "n": 35,
+   "sig": "7750ce83790b",
    "reached_by": "step 71: Table 3, Four-top, working dinner. Quiet. Tap to notice.",
-   "png": "states/33.png",
-   "aria": "states/33.aria.txt",
+   "png": "states/35.png",
+   "aria": "states/35.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -8824,12 +9320,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 12,
-     "y": 809,
+     "y": 858,
      "w": 183,
      "h": 48,
      "hw": 183,
      "hh": 48,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Start over",
@@ -8842,12 +9338,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 205,
-     "y": 809,
+     "y": 858,
      "w": 183,
      "h": 48,
      "hw": 183,
      "hh": 48,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Back",
@@ -8860,7 +9356,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 121,
-     "y": 883,
+     "y": 932,
      "w": 74,
      "h": 44,
      "hw": 74,
@@ -8878,7 +9374,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 883,
+     "y": 932,
      "w": 74,
      "h": 44,
      "hw": 74,
@@ -8886,17 +9382,17 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY TWO OF THREE \u00b7 BEAT 2\n\nTwo people are standing at the door. The stand is empty \u2014 the manager is behind the bar.\n\nNOTICED, TABLE 3. They want the check before dessert is offered. TAP TABLE 3 AGAIN TO ACT BEFORE THEY ASK.\n\nBack a beat\nStart over\nBack\nHome",
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY TWO OF THREE \u00b7 BEAT 2\n\nTwo people are standing at the door. The stand is empty \u2014 the manager is behind the bar.\n\nNOTICED, TABLE 3. They want the check before dessert is offered. TAP TABLE 3 AGAIN TO ACT BEFORE THEY ASK. MEANWHILE THE BAR WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
    "headings": [
     "TABLE FOUR V14"
    ]
   },
   {
-   "n": 34,
-   "sig": "a1edcee5364c",
+   "n": 36,
+   "sig": "ad7ef1ed14a9",
    "reached_by": "step 72: Table 3, Four-top, working dinner. Ready. Tap to act before ",
-   "png": "states/34.png",
-   "aria": "states/34.aria.txt",
+   "png": "states/36.png",
+   "aria": "states/36.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -9035,12 +9531,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 85,
-     "y": 170,
-     "w": 132,
-     "h": 99,
-     "hw": 132,
-     "hh": 99,
+     "x": 86,
+     "y": 172,
+     "w": 130,
+     "h": 97,
+     "hw": 130,
+     "hh": 97,
      "inView": true
     },
     {
@@ -9072,7 +9568,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 12,
-     "y": 757,
+     "y": 805,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -9090,7 +9586,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 205,
-     "y": 757,
+     "y": 805,
      "w": 183,
      "h": 48,
      "hw": 183,
@@ -9108,12 +9604,12 @@
      "chrome": true,
      "scrollable": false,
      "x": 121,
-     "y": 831,
+     "y": 879,
      "w": 74,
      "h": 44,
      "hw": 74,
      "hh": 44,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Home",
@@ -9126,25 +9622,25 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 831,
+     "y": 879,
      "w": 74,
      "h": 44,
      "hw": 74,
      "hh": 44,
-     "inView": true
+     "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY TWO OF THREE \u00b7 BEAT 3\n\nTable four is seated. The four-year-old is already out of the chair.\n\nBEFORE THEY ASKED, TABLE 3. Drop the check on the four-top before they have to ask twice.\n\nBack a beat\nStart over\nBack\nHome",
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY TWO OF THREE \u00b7 BEAT 3\n\nTable four is seated. The four-year-old is already out of the chair.\n\nBEFORE THEY ASKED, TABLE 3. Drop the check on the four-top before they have to ask twice. MEANWHILE THE DOOR WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
    "headings": [
     "TABLE FOUR V14"
    ]
   },
   {
-   "n": 35,
+   "n": 37,
    "sig": "a84a58cfbaf8",
    "reached_by": "step 73: Table 3, Four-top, working dinner. Handled before they asked",
-   "png": "states/35.png",
-   "aria": "states/35.aria.txt",
+   "png": "states/37.png",
+   "aria": "states/37.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -9370,11 +9866,11 @@
    ]
   },
   {
-   "n": 36,
+   "n": 38,
    "sig": "d4d8b9061914",
    "reached_by": "step 75: Open Friday three",
-   "png": "states/36.png",
-   "aria": "states/36.aria.txt",
+   "png": "states/38.png",
+   "aria": "states/38.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -9618,11 +10114,11 @@
    ]
   },
   {
-   "n": 37,
+   "n": 39,
    "sig": "76f7543ebb35",
    "reached_by": "step 77: Table 3, Four-top, working dinner. You remember enough to se",
-   "png": "states/37.png",
-   "aria": "states/37.aria.txt",
+   "png": "states/39.png",
+   "aria": "states/39.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -9866,11 +10362,11 @@
    ]
   },
   {
-   "n": 38,
+   "n": 40,
    "sig": "8cd5e2c738a4",
    "reached_by": "step 79: Open the doors",
-   "png": "states/38.png",
-   "aria": "states/38.aria.txt",
+   "png": "states/40.png",
+   "aria": "states/40.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -9919,12 +10415,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 16,
+     "x": 19,
      "y": 158,
-     "w": 58,
-     "h": 248,
-     "hw": 58,
-     "hh": 248,
+     "w": 54,
+     "h": 247,
+     "hw": 54,
+     "hh": 247,
      "inView": true
     },
     {
@@ -10096,11 +10592,11 @@
    ]
   },
   {
-   "n": 39,
-   "sig": "b781886351d3",
+   "n": 41,
+   "sig": "30ea6b024435",
    "reached_by": "step 81: Table 3, Four-top, working dinner. Ready. Tap to act before ",
-   "png": "states/39.png",
-   "aria": "states/39.aria.txt",
+   "png": "states/41.png",
+   "aria": "states/41.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -10276,12 +10772,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 12,
-     "y": 807,
+     "y": 855,
      "w": 183,
      "h": 48,
      "hw": 183,
      "hh": 48,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Start over",
@@ -10294,12 +10790,12 @@
      "chrome": false,
      "scrollable": false,
      "x": 205,
-     "y": 807,
+     "y": 855,
      "w": 183,
      "h": 48,
      "hw": 183,
      "hh": 48,
-     "inView": true
+     "inView": false
     },
     {
      "name": "Back",
@@ -10312,7 +10808,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 121,
-     "y": 881,
+     "y": 929,
      "w": 74,
      "h": 44,
      "hw": 74,
@@ -10330,7 +10826,7 @@
      "chrome": true,
      "scrollable": false,
      "x": 205,
-     "y": 881,
+     "y": 929,
      "w": 74,
      "h": 44,
      "hw": 74,
@@ -10338,17 +10834,17 @@
      "inView": false
     }
    ],
-   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY THREE OF THREE \u00b7 BEAT 2\n\nTwo people are standing at the door. The stand is empty \u2014 the manager is behind the bar.\n\nBEFORE THEY ASKED, TABLE 3. Drop the check on the four-top before they have to ask twice.\n\nBack a beat\nStart over\nBack\nHome",
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY THREE OF THREE \u00b7 BEAT 2\n\nTwo people are standing at the door. The stand is empty \u2014 the manager is behind the bar.\n\nBEFORE THEY ASKED, TABLE 3. Drop the check on the four-top before they have to ask twice. MEANWHILE THE BAR WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
    "headings": [
     "TABLE FOUR V14"
    ]
   },
   {
-   "n": 40,
+   "n": 42,
    "sig": "36f340d6d09a",
    "reached_by": "step 82: Table 3, Four-top, working dinner. Handled before they asked",
-   "png": "states/40.png",
-   "aria": "states/40.aria.txt",
+   "png": "states/42.png",
+   "aria": "states/42.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -10415,12 +10911,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 19,
-     "y": 472,
-     "w": 110,
-     "h": 62,
-     "hw": 110,
-     "hh": 62,
+     "x": 18,
+     "y": 470,
+     "w": 112,
+     "h": 66,
+     "hw": 112,
+     "hh": 66,
      "inView": true
     },
     {
@@ -10592,11 +11088,507 @@
    ]
   },
   {
-   "n": 41,
+   "n": 43,
+   "sig": "b781886351d3",
+   "reached_by": "step 83: Table 4, The family , two children, two and four. They did n",
+   "png": "states/43.png",
+   "aria": "states/43.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 12,
+     "y": 8,
+     "w": 97,
+     "h": 44,
+     "hw": 97,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 117,
+     "y": 8,
+     "w": 109,
+     "h": 44,
+     "hw": 109,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "The bar",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 19,
+     "y": 158,
+     "w": 73,
+     "h": 259,
+     "hw": 73,
+     "hh": 259,
+     "inView": true
+    },
+    {
+     "name": "The host stand at the door. Needs you now. Tap to serve: Cov",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 19,
+     "y": 472,
+     "w": 110,
+     "h": 62,
+     "hw": 110,
+     "hh": 62,
+     "inView": true
+    },
+    {
+     "name": "Table 1, Two-top by the window. They did not come back.",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 246,
+     "y": 389,
+     "w": 118,
+     "h": 82,
+     "hw": 118,
+     "hh": 82,
+     "inView": true
+    },
+    {
+     "name": "Table 2, The wall table. They did not come back.",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 86,
+     "y": 368,
+     "w": 118,
+     "h": 82,
+     "hw": 118,
+     "hh": 82,
+     "inView": true
+    },
+    {
+     "name": "Table 3, Four-top, working dinner. Handled before they asked",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 168,
+     "y": 267,
+     "w": 134,
+     "h": 95,
+     "hw": 134,
+     "hh": 95,
+     "inView": true
+    },
+    {
+     "name": "Table 4, The family , two children, two and four. They did n",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 86,
+     "y": 172,
+     "w": 130,
+     "h": 97,
+     "hw": 130,
+     "hh": 97,
+     "inView": true
+    },
+    {
+     "name": "Table 5, The corner table. They did not come back.",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 255,
+     "y": 165,
+     "w": 122,
+     "h": 85,
+     "hw": 122,
+     "hh": 85,
+     "inView": true
+    },
+    {
+     "name": "Back a beat",
+     "visible": "Back a beat",
+     "tag": "button",
+     "id": "beatBack",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 12,
+     "y": 782,
+     "w": 183,
+     "h": 48,
+     "hw": 183,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Start over",
+     "visible": "Start over",
+     "tag": "button",
+     "id": "restart",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 782,
+     "w": 183,
+     "h": 48,
+     "hw": 183,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 121,
+     "y": 856,
+     "w": 74,
+     "h": 44,
+     "hw": 74,
+     "hh": 44,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 205,
+     "y": 856,
+     "w": 74,
+     "h": 44,
+     "hw": 74,
+     "hh": 44,
+     "inView": false
+    }
+   ],
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY THREE OF THREE \u00b7 BEAT 2\n\nTwo people are standing at the door. The stand is empty \u2014 the manager is behind the bar.\n\nTABLE 4. They did not come back tonight.\n\nBack a beat\nStart over\nBack\nHome",
+   "headings": [
+    "TABLE FOUR V14"
+   ]
+  },
+  {
+   "n": 44,
    "sig": "34a29246499d",
    "reached_by": "step 101: Table 3, Four-top, working dinner. Quiet. Tap to notice.",
-   "png": "states/41.png",
-   "aria": "states/41.aria.txt",
+   "png": "states/44.png",
+   "aria": "states/44.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Studio",
+     "visible": "Studio",
+     "tag": "a",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 12,
+     "y": 8,
+     "w": 97,
+     "h": 44,
+     "hw": 97,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "Cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 117,
+     "y": 8,
+     "w": 109,
+     "h": 44,
+     "hw": 109,
+     "hh": 44,
+     "inView": true
+    },
+    {
+     "name": "The bar",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 19,
+     "y": 158,
+     "w": 73,
+     "h": 259,
+     "hw": 73,
+     "hh": 259,
+     "inView": true
+    },
+    {
+     "name": "The host stand at the door. Needs you now. Tap to serve: Cov",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 18,
+     "y": 470,
+     "w": 112,
+     "h": 66,
+     "hw": 112,
+     "hh": 66,
+     "inView": true
+    },
+    {
+     "name": "Table 1, Two-top by the window. They did not come back.",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 246,
+     "y": 389,
+     "w": 118,
+     "h": 82,
+     "hw": 118,
+     "hh": 82,
+     "inView": true
+    },
+    {
+     "name": "Table 2, The wall table. They did not come back.",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 86,
+     "y": 368,
+     "w": 118,
+     "h": 82,
+     "hw": 118,
+     "hh": 82,
+     "inView": true
+    },
+    {
+     "name": "Table 3, Four-top, working dinner. Quiet. Tap to notice.",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 168,
+     "y": 267,
+     "w": 134,
+     "h": 95,
+     "hw": 134,
+     "hh": 95,
+     "inView": true
+    },
+    {
+     "name": "Table 4, The family , two children, two and four. Quiet. Tap",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 86,
+     "y": 172,
+     "w": 130,
+     "h": 97,
+     "hw": 130,
+     "hh": 97,
+     "inView": true
+    },
+    {
+     "name": "Table 5, The corner table. Quiet. Tap to notice.",
+     "visible": "",
+     "tag": "g",
+     "id": "",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 255,
+     "y": 165,
+     "w": 122,
+     "h": 85,
+     "hw": 122,
+     "hh": 85,
+     "inView": true
+    },
+    {
+     "name": "Back a beat",
+     "visible": "Back a beat",
+     "tag": "button",
+     "id": "beatBack",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 12,
+     "y": 809,
+     "w": 183,
+     "h": 48,
+     "hw": 183,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Start over",
+     "visible": "Start over",
+     "tag": "button",
+     "id": "restart",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 205,
+     "y": 809,
+     "w": 183,
+     "h": 48,
+     "hw": 183,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Back",
+     "visible": "Back",
+     "tag": "button",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 121,
+     "y": 883,
+     "w": 74,
+     "h": 44,
+     "hw": 74,
+     "hh": 44,
+     "inView": false
+    },
+    {
+     "name": "Home",
+     "visible": "Home",
+     "tag": "a",
+     "id": "",
+     "cls": "tab",
+     "pressed": null,
+     "href": "index.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 205,
+     "y": 883,
+     "w": 74,
+     "h": 44,
+     "hw": 74,
+     "hh": 44,
+     "inView": false
+    }
+   ],
+   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY TWO OF THREE \u00b7 BEAT 2\n\nTwo people are standing at the door. The stand is empty \u2014 the manager is behind the bar.\n\nNOTICED, TABLE 3. Laptops half open. They are eating, not dining. MEANWHILE THE BAR WENT UNANSWERED.\n\nBack a beat\nStart over\nBack\nHome",
+   "headings": [
+    "TABLE FOUR V14"
+   ]
+  },
+  {
+   "n": 45,
+   "sig": "6de6fbf04dfe",
+   "reached_by": "step 102: Table 2, The wall table. They did not come back.",
+   "png": "states/45.png",
+   "aria": "states/45.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -10772,254 +11764,6 @@
      "chrome": false,
      "scrollable": false,
      "x": 12,
-     "y": 785,
-     "w": 183,
-     "h": 48,
-     "hw": 183,
-     "hh": 48,
-     "inView": true
-    },
-    {
-     "name": "Start over",
-     "visible": "Start over",
-     "tag": "button",
-     "id": "restart",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 205,
-     "y": 785,
-     "w": 183,
-     "h": 48,
-     "hw": 183,
-     "hh": 48,
-     "inView": true
-    },
-    {
-     "name": "Back",
-     "visible": "Back",
-     "tag": "button",
-     "id": "",
-     "cls": "tab",
-     "pressed": null,
-     "href": "",
-     "chrome": true,
-     "scrollable": false,
-     "x": 121,
-     "y": 859,
-     "w": 74,
-     "h": 44,
-     "hw": 74,
-     "hh": 44,
-     "inView": false
-    },
-    {
-     "name": "Home",
-     "visible": "Home",
-     "tag": "a",
-     "id": "",
-     "cls": "tab",
-     "pressed": null,
-     "href": "index.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 205,
-     "y": 859,
-     "w": 74,
-     "h": 44,
-     "hw": 74,
-     "hh": 44,
-     "inView": false
-    }
-   ],
-   "text": "Studio\nCabinet\nTABLE FOUR V14\n1\n2\n3\n4\n5\nFRIDAY TWO OF THREE \u00b7 BEAT 2\n\nTwo people are standing at the door. The stand is empty \u2014 the manager is behind the bar.\n\nNOTICED, TABLE 3. Laptops half open. They are eating, not dining.\n\nBack a beat\nStart over\nBack\nHome",
-   "headings": [
-    "TABLE FOUR V14"
-   ]
-  },
-  {
-   "n": 42,
-   "sig": "6de6fbf04dfe",
-   "reached_by": "step 102: Table 2, The wall table. They did not come back.",
-   "png": "states/42.png",
-   "aria": "states/42.aria.txt",
-   "screen": "",
-   "controls": [
-    {
-     "name": "Studio",
-     "visible": "Studio",
-     "tag": "a",
-     "id": "",
-     "cls": "tab",
-     "pressed": null,
-     "href": "index.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 12,
-     "y": 8,
-     "w": 97,
-     "h": 44,
-     "hw": 97,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "Cabinet",
-     "visible": "Cabinet",
-     "tag": "a",
-     "id": "",
-     "cls": "tab",
-     "pressed": null,
-     "href": "arcade.html",
-     "chrome": true,
-     "scrollable": false,
-     "x": 117,
-     "y": 8,
-     "w": 109,
-     "h": 44,
-     "hw": 109,
-     "hh": 44,
-     "inView": true
-    },
-    {
-     "name": "The bar",
-     "visible": "",
-     "tag": "g",
-     "id": "",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 19,
-     "y": 158,
-     "w": 73,
-     "h": 259,
-     "hw": 73,
-     "hh": 259,
-     "inView": true
-    },
-    {
-     "name": "The host stand at the door. Needs you now. Tap to serve: Cov",
-     "visible": "",
-     "tag": "g",
-     "id": "",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 17,
-     "y": 469,
-     "w": 113,
-     "h": 68,
-     "hw": 113,
-     "hh": 68,
-     "inView": true
-    },
-    {
-     "name": "Table 1, Two-top by the window. They did not come back.",
-     "visible": "",
-     "tag": "g",
-     "id": "",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 246,
-     "y": 389,
-     "w": 118,
-     "h": 82,
-     "hw": 118,
-     "hh": 82,
-     "inView": true
-    },
-    {
-     "name": "Table 2, The wall table. They did not come back.",
-     "visible": "",
-     "tag": "g",
-     "id": "",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 86,
-     "y": 368,
-     "w": 118,
-     "h": 82,
-     "hw": 118,
-     "hh": 82,
-     "inView": true
-    },
-    {
-     "name": "Table 3, Four-top, working dinner. Quiet. Tap to notice.",
-     "visible": "",
-     "tag": "g",
-     "id": "",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 168,
-     "y": 267,
-     "w": 134,
-     "h": 95,
-     "hw": 134,
-     "hh": 95,
-     "inView": true
-    },
-    {
-     "name": "Table 4, The family , two children, two and four. Quiet. Tap",
-     "visible": "",
-     "tag": "g",
-     "id": "",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 86,
-     "y": 172,
-     "w": 130,
-     "h": 97,
-     "hw": 130,
-     "hh": 97,
-     "inView": true
-    },
-    {
-     "name": "Table 5, The corner table. Quiet. Tap to notice.",
-     "visible": "",
-     "tag": "g",
-     "id": "",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 255,
-     "y": 165,
-     "w": 122,
-     "h": 85,
-     "hw": 122,
-     "hh": 85,
-     "inView": true
-    },
-    {
-     "name": "Back a beat",
-     "visible": "Back a beat",
-     "tag": "button",
-     "id": "beatBack",
-     "cls": "",
-     "pressed": null,
-     "href": "",
-     "chrome": false,
-     "scrollable": false,
-     "x": 12,
      "y": 761,
      "w": 183,
      "h": 48,
@@ -11088,11 +11832,11 @@
    ]
   },
   {
-   "n": 43,
+   "n": 46,
    "sig": "0f04661c0458",
    "reached_by": "step 114: Acknowledge",
-   "png": "states/43.png",
-   "aria": "states/43.aria.txt",
+   "png": "states/46.png",
+   "aria": "states/46.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -11159,12 +11903,12 @@
      "href": "",
      "chrome": false,
      "scrollable": false,
-     "x": 18,
-     "y": 159,
-     "w": 111,
-     "h": 64,
-     "hw": 111,
-     "hh": 64,
+     "x": 19,
+     "y": 161,
+     "w": 110,
+     "h": 62,
+     "hw": 110,
+     "hh": 62,
      "inView": true
     },
     {
@@ -11390,11 +12134,11 @@
    ]
   },
   {
-   "n": 44,
+   "n": 47,
    "sig": "475992349037",
    "reached_by": "step 115: Apologize",
-   "png": "states/44.png",
-   "aria": "states/44.aria.txt",
+   "png": "states/47.png",
+   "aria": "states/47.aria.txt",
    "screen": "",
    "controls": [
     {
@@ -11682,7 +12426,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 1480,
+   "t_click": 1491,
    "box": [
     19,
     158,
@@ -11703,7 +12447,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2042,
+   "t_click": 2051,
    "box": [
     255,
     165,
@@ -11727,7 +12471,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2740,
+   "t_click": 2767,
    "box": [
     255,
     165,
@@ -11740,7 +12484,7 @@
    "media": [],
    "live": [
     "The bar is out of the bottle that round needs. It lives in the cellar.",
-    "Noticed, table 5. A plate for this table is sitting under the heat lamp, unclaimed."
+    "Noticed, table 5. A plate for this table is sitting under the heat lamp, unclaimed. Meanwhile the wall table went unanswered."
    ],
    "vibrate": []
   },
@@ -11751,7 +12495,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 3409,
+   "t_click": 3453,
    "box": [
     19,
     158,
@@ -11775,7 +12519,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4075,
+   "t_click": 4139,
    "box": [
     86,
     172,
@@ -11788,7 +12532,7 @@
    "media": [],
    "live": [
     "The four-top has closed their laptops. They want the check, not dessert.",
-    "Noticed, table 4. They have been in before. Many times."
+    "Noticed, table 4. They have been in before. Many times. Meanwhile the wall table went unanswered."
    ],
    "vibrate": []
   },
@@ -11799,7 +12543,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 4757,
+   "t_click": 4833,
    "box": [
     168,
     267,
@@ -11823,7 +12567,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5438,
+   "t_click": 5535,
    "box": [
     86,
     172,
@@ -11847,7 +12591,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6128,
+   "t_click": 6220,
    "box": [
     168,
     267,
@@ -11860,7 +12604,7 @@
    "media": [],
    "live": [
     "The window two-top is finished, and still has not been spoken to by name.",
-    "Noticed, table 3. Laptops half open. They are eating, not dining."
+    "Noticed, table 3. Laptops half open. They are eating, not dining. Meanwhile the door went unanswered."
    ],
    "vibrate": []
   },
@@ -11871,7 +12615,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6824,
+   "t_click": 6915,
    "box": [
     86,
     368,
@@ -11894,12 +12638,12 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7530,
+   "t_click": 7618,
    "box": [
     246,
-    388,
-    119,
-    85
+    389,
+    118,
+    82
    ],
    "text_changed": false,
    "oneshot_sounds": [],
@@ -11915,7 +12659,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8089,
+   "t_click": 8178,
    "box": [
     19,
     472,
@@ -11936,7 +12680,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 8648,
+   "t_click": 8738,
    "box": [
     28,
     697,
@@ -11957,7 +12701,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9347,
+   "t_click": 9437,
    "box": [
     246,
     389,
@@ -11978,7 +12722,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 10261,
+   "t_click": 10350,
    "box": [
     12,
     708,
@@ -12001,7 +12745,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10919,
+   "t_click": 11014,
    "box": [
     86,
     368,
@@ -12024,7 +12768,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11482,
+   "t_click": 11577,
    "box": [
     246,
     389,
@@ -12047,7 +12791,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 12044,
+   "t_click": 12141,
    "box": [
     205,
     732,
@@ -12070,7 +12814,7 @@
    "to": 11,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 12606,
+   "t_click": 12712,
    "box": [
     86,
     368,
@@ -12083,7 +12827,7 @@
    "media": [],
    "live": [
     "The wall table wants to know how long. Nobody has told them anything.",
-    "Noticed, table 2. Their entrees are twenty minutes late and nobody has said so. Tap table 2 again to act before they ask."
+    "Noticed, table 2. Their entrees are twenty minutes late and nobody has said so. Tap table 2 again to act before they ask. Meanwhile the corner table went unanswered."
    ],
    "vibrate": []
   },
@@ -12094,7 +12838,7 @@
    "to": 12,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 13280,
+   "t_click": 13384,
    "box": [
     255,
     165,
@@ -12117,7 +12861,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 13956,
+   "t_click": 14064,
    "box": [
     86,
     368,
@@ -12138,7 +12882,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14515,
+   "t_click": 14619,
    "box": [
     246,
     389,
@@ -12159,7 +12903,7 @@
    "to": 13,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 15073,
+   "t_click": 15177,
    "box": [
     28,
     753,
@@ -12172,7 +12916,7 @@
    "media": [],
    "live": [
     "Done waiting, the wall table orders a round instead.",
-    "Table 5. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses."
+    "Table 5. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses. Meanwhile the wall table went unanswered."
    ],
    "vibrate": []
   },
@@ -12183,7 +12927,7 @@
    "to": 14,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 15738,
+   "t_click": 15864,
    "box": [
     86,
     368,
@@ -12207,7 +12951,7 @@
    "to": 15,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 16404,
+   "t_click": 16537,
    "box": [
     12,
     732,
@@ -12230,7 +12974,7 @@
    "to": 16,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 17070,
+   "t_click": 17229,
    "box": [
     255,
     165,
@@ -12251,7 +12995,7 @@
    "to": 17,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 17755,
+   "t_click": 17914,
    "box": [
     28,
     809,
@@ -12274,7 +13018,7 @@
    "to": 18,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 18796,
+   "t_click": 18937,
    "box": [
     28,
     582,
@@ -12297,7 +13041,7 @@
    "to": 15,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 19460,
+   "t_click": 19603,
    "box": [
     28,
     662,
@@ -12315,10 +13059,10 @@
    "n": 28,
    "label": "Table 4, The family , two children, two and four. Quiet. Tap",
    "from": 15,
-   "to": 14,
-   "new_state": false,
+   "to": 19,
+   "new_state": true,
    "needs_scroll": false,
-   "t_click": 20036,
+   "t_click": 20175,
    "box": [
     86,
     172,
@@ -12331,18 +13075,18 @@
    "media": [],
    "live": [
     "The bar is out of the bottle that round needs. It lives in the cellar.",
-    "Noticed, table 4. They have been in before. Many times."
+    "Noticed, table 4. They have been in before. Many times. Meanwhile the wall table went unanswered."
    ],
    "vibrate": []
   },
   {
    "n": 29,
    "label": "The bar. Needs you now. Tap to serve: Get the bottle from th",
-   "from": 14,
-   "to": 19,
+   "from": 19,
+   "to": 20,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 20606,
+   "t_click": 20852,
    "box": [
     19,
     158,
@@ -12362,16 +13106,16 @@
   {
    "n": 30,
    "label": "Table 3, Four-top, working dinner. Needs you now. Tap to ser",
-   "from": 19,
-   "to": 20,
+   "from": 20,
+   "to": 21,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 21280,
+   "t_click": 21537,
    "box": [
-    166,
-    264,
-    139,
-    102
+    167,
+    266,
+    136,
+    97
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -12386,11 +13130,11 @@
   {
    "n": 31,
    "label": "Table 4, The family , two children, two and four. Needs you ",
-   "from": 20,
-   "to": 21,
+   "from": 21,
+   "to": 22,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 21956,
+   "t_click": 22213,
    "box": [
     86,
     172,
@@ -12410,16 +13154,16 @@
   {
    "n": 32,
    "label": "The host stand at the door. Needs you now. Tap to serve: Cov",
-   "from": 21,
-   "to": 22,
+   "from": 22,
+   "to": 23,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 22643,
+   "t_click": 22883,
    "box": [
-    18,
-    470,
-    112,
-    66
+    19,
+    472,
+    110,
+    62
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -12434,11 +13178,11 @@
   {
    "n": 33,
    "label": "Table 3, Four-top, working dinner. Quiet. Tap to notice.",
-   "from": 22,
-   "to": 23,
+   "from": 23,
+   "to": 24,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 23324,
+   "t_click": 23553,
    "box": [
     168,
     267,
@@ -12455,11 +13199,11 @@
   {
    "n": 34,
    "label": "Table 2, The wall table. Something went wrong here. Tap to m",
-   "from": 23,
-   "to": 23,
+   "from": 24,
+   "to": 24,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 24011,
+   "t_click": 24237,
    "box": [
     86,
     368,
@@ -12476,11 +13220,11 @@
   {
    "n": 35,
    "label": "Open Friday two",
-   "from": 23,
-   "to": 24,
+   "from": 24,
+   "to": 25,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 24925,
+   "t_click": 25149,
    "box": [
     12,
     708,
@@ -12499,11 +13243,11 @@
   {
    "n": 36,
    "label": "Table 5, The corner table. They did not come back.",
-   "from": 24,
-   "to": 24,
+   "from": 25,
+   "to": 25,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25582,
+   "t_click": 25825,
    "box": [
     255,
     165,
@@ -12522,11 +13266,11 @@
   {
    "n": 37,
    "label": "Table 5, The corner table. They did not come back.",
-   "from": 24,
-   "to": 24,
+   "from": 25,
+   "to": 25,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26143,
+   "t_click": 26388,
    "box": [
     255,
     165,
@@ -12543,11 +13287,11 @@
   {
    "n": 38,
    "label": "Table 2, The wall table. They did not come back.",
-   "from": 24,
-   "to": 24,
+   "from": 25,
+   "to": 25,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26713,
+   "t_click": 26960,
    "box": [
     86,
     368,
@@ -12566,11 +13310,11 @@
   {
    "n": 39,
    "label": "Table 1, Two-top by the window. They did not come back.",
-   "from": 24,
-   "to": 24,
+   "from": 25,
+   "to": 25,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27274,
+   "t_click": 27521,
    "box": [
     246,
     389,
@@ -12589,11 +13333,11 @@
   {
    "n": 40,
    "label": "Start over",
-   "from": 24,
+   "from": 25,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27835,
+   "t_click": 28081,
    "box": [
     205,
     732,
@@ -12616,12 +13360,12 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28397,
+   "t_click": 28642,
    "box": [
-    254,
-    164,
-    123,
-    87
+    255,
+    165,
+    122,
+    85
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -12640,7 +13384,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 28958,
+   "t_click": 29202,
    "box": [
     255,
     165,
@@ -12653,7 +13397,7 @@
    "media": [],
    "live": [
     "The bar is out of the bottle that round needs. It lives in the cellar.",
-    "Noticed, table 5. A plate for this table is sitting under the heat lamp, unclaimed."
+    "Noticed, table 5. A plate for this table is sitting under the heat lamp, unclaimed. Meanwhile the wall table went unanswered."
    ],
    "vibrate": []
   },
@@ -12664,10 +13408,10 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 29523,
+   "t_click": 29765,
    "box": [
     12,
-    757,
+    805,
     183,
     48
    ],
@@ -12687,7 +13431,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 30086,
+   "t_click": 30326,
    "box": [
     255,
     165,
@@ -12710,12 +13454,12 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 30650,
+   "t_click": 30890,
    "box": [
-    14,
-    157,
-    62,
-    249
+    19,
+    158,
+    54,
+    247
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -12731,10 +13475,10 @@
    "n": 46,
    "label": "Table 2, The wall table. Needs you now. Tap to serve: Take t",
    "from": 3,
-   "to": 4,
-   "new_state": false,
+   "to": 26,
+   "new_state": true,
    "needs_scroll": false,
-   "t_click": 31213,
+   "t_click": 31454,
    "box": [
     86,
     368,
@@ -12754,11 +13498,11 @@
   {
    "n": 47,
    "label": "Table 4, The family , two children, two and four. Quiet. Tap",
-   "from": 4,
-   "to": 25,
+   "from": 26,
+   "to": 27,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 31780,
+   "t_click": 32131,
    "box": [
     86,
     172,
@@ -12771,18 +13515,18 @@
    "media": [],
    "live": [
     "Two people are standing at the door. The stand is empty \u2014 the manager is behind the bar.",
-    "Noticed, table 4. They have been in before. Many times."
+    "Noticed, table 4. They have been in before. Many times. Meanwhile the working four-top went unanswered."
    ],
    "vibrate": []
   },
   {
    "n": 48,
    "label": "Table 3, Four-top, working dinner. Something went wrong here",
-   "from": 25,
-   "to": 26,
+   "from": 27,
+   "to": 28,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 32460,
+   "t_click": 32839,
    "box": [
     168,
     267,
@@ -12801,11 +13545,11 @@
   {
    "n": 49,
    "label": "Table 3, Four-top, working dinner. Something went wrong here",
-   "from": 26,
-   "to": 26,
+   "from": 28,
+   "to": 28,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33141,
+   "t_click": 33529,
    "box": [
     168,
     267,
@@ -12822,16 +13566,16 @@
   {
    "n": 50,
    "label": "The host stand at the door. Needs you now. Tap to serve: Cov",
-   "from": 26,
-   "to": 26,
+   "from": 28,
+   "to": 28,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 33701,
+   "t_click": 34085,
    "box": [
-    19,
-    472,
-    110,
-    62
+    17,
+    469,
+    113,
+    67
    ],
    "text_changed": false,
    "oneshot_sounds": [],
@@ -12843,11 +13587,11 @@
   {
    "n": 51,
    "label": "Explain what went wrong",
-   "from": 26,
-   "to": 27,
+   "from": 28,
+   "to": 29,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 34258,
+   "t_click": 34649,
    "box": [
     28,
     725,
@@ -12860,21 +13604,21 @@
    "media": [],
    "live": [
     "The window two-top is finished, and still has not been spoken to by name.",
-    "Table 3. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses."
+    "Table 3. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses. Meanwhile the door went unanswered."
    ],
    "vibrate": []
   },
   {
    "n": 52,
    "label": "Back a beat",
-   "from": 27,
-   "to": 26,
+   "from": 29,
+   "to": 28,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 34944,
+   "t_click": 35338,
    "box": [
     12,
-    781,
+    805,
     183,
     48
    ],
@@ -12890,11 +13634,11 @@
   {
    "n": 53,
    "label": "Fix it",
-   "from": 26,
-   "to": 27,
+   "from": 28,
+   "to": 29,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 35512,
+   "t_click": 35904,
    "box": [
     28,
     781,
@@ -12913,14 +13657,14 @@
   {
    "n": 54,
    "label": "Start over",
-   "from": 27,
+   "from": 29,
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36080,
+   "t_click": 36471,
    "box": [
     205,
-    781,
+    805,
     183,
     48
    ],
@@ -12940,7 +13684,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36642,
+   "t_click": 37032,
    "box": [
     86,
     368,
@@ -12953,7 +13697,7 @@
    "media": [],
    "live": [
     "The wall table wants to know how long. Nobody has told them anything.",
-    "Noticed, table 2. Their entrees are twenty minutes late and nobody has said so. Tap table 2 again to act before they ask."
+    "Noticed, table 2. Their entrees are twenty minutes late and nobody has said so. Tap table 2 again to act before they ask. Meanwhile the corner table went unanswered."
    ],
    "vibrate": []
   },
@@ -12964,7 +13708,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37207,
+   "t_click": 37602,
    "box": [
     255,
     165,
@@ -12984,10 +13728,10 @@
    "n": 57,
    "label": "Acknowledge",
    "from": 12,
-   "to": 28,
+   "to": 30,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 37772,
+   "t_click": 38175,
    "box": [
     28,
     809,
@@ -13006,11 +13750,11 @@
   {
    "n": 58,
    "label": "Apologize",
-   "from": 28,
-   "to": 29,
+   "from": 30,
+   "to": 31,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 38824,
+   "t_click": 39204,
    "box": [
     28,
     582,
@@ -13029,11 +13773,11 @@
   {
    "n": 59,
    "label": "Not now",
-   "from": 29,
-   "to": 30,
+   "from": 31,
+   "to": 32,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 39482,
+   "t_click": 39870,
    "box": [
     28,
     662,
@@ -13050,11 +13794,11 @@
   {
    "n": 60,
    "label": "Table 3, Four-top, working dinner. Quiet. Tap to notice.",
-   "from": 30,
-   "to": 15,
+   "from": 32,
+   "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40172,
+   "t_click": 40546,
    "box": [
     168,
     267,
@@ -13067,23 +13811,23 @@
    "media": [],
    "live": [
     "Done waiting, the wall table orders a round instead.",
-    "Noticed, table 3. Laptops half open. They are eating, not dining."
+    "Noticed, table 3. Laptops half open. They are eating, not dining. Meanwhile the wall table went unanswered."
    ],
    "vibrate": []
   },
   {
    "n": 61,
    "label": "Table 2, The wall table. Needs you now. Tap to serve: Take t",
-   "from": 15,
+   "from": 13,
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 40738,
+   "t_click": 41112,
    "box": [
-    86,
-    368,
-    119,
-    95
+    84,
+    366,
+    123,
+    101
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -13099,10 +13843,10 @@
    "n": 62,
    "label": "The bar. Needs you now. Tap to serve: Get the bottle from th",
    "from": 14,
-   "to": 19,
+   "to": 20,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41303,
+   "t_click": 41679,
    "box": [
     19,
     158,
@@ -13122,16 +13866,16 @@
   {
    "n": 63,
    "label": "Table 3, Four-top, working dinner. Needs you now. Tap to ser",
-   "from": 19,
-   "to": 20,
+   "from": 20,
+   "to": 21,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 41868,
+   "t_click": 42244,
    "box": [
-    168,
-    267,
-    134,
-    95
+    166,
+    265,
+    138,
+    101
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -13146,16 +13890,16 @@
   {
    "n": 64,
    "label": "Table 4, The family , two children, two and four. Needs you ",
-   "from": 20,
-   "to": 21,
+   "from": 21,
+   "to": 22,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 42443,
+   "t_click": 42809,
    "box": [
-    85,
-    170,
-    132,
-    99
+    86,
+    172,
+    130,
+    97
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -13170,11 +13914,11 @@
   {
    "n": 65,
    "label": "Table 5, The corner table. Something went wrong here. Tap to",
-   "from": 21,
-   "to": 31,
+   "from": 22,
+   "to": 33,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 43009,
+   "t_click": 43375,
    "box": [
     255,
     165,
@@ -13193,11 +13937,11 @@
   {
    "n": 66,
    "label": "Explain what went wrong",
-   "from": 31,
-   "to": 32,
+   "from": 33,
+   "to": 34,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 43699,
+   "t_click": 44060,
    "box": [
     28,
     725,
@@ -13210,18 +13954,18 @@
    "media": [],
    "live": [
     "The window two-top is finished, and still has not been spoken to by name.",
-    "Table 5. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses."
+    "Table 5. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses. Meanwhile the door went unanswered."
    ],
    "vibrate": []
   },
   {
    "n": 67,
    "label": "Table 4, The family , two children, two and four. Quiet. Tap",
-   "from": 32,
-   "to": 23,
+   "from": 34,
+   "to": 24,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 44376,
+   "t_click": 44738,
    "box": [
     86,
     172,
@@ -13238,11 +13982,11 @@
   {
    "n": 68,
    "label": "Open Friday two",
-   "from": 23,
-   "to": 24,
+   "from": 24,
+   "to": 25,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 45303,
+   "t_click": 45663,
    "box": [
     12,
     708,
@@ -13261,11 +14005,11 @@
   {
    "n": 69,
    "label": "Table 2, The wall table. They did not come back.",
-   "from": 24,
-   "to": 24,
+   "from": 25,
+   "to": 25,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 45866,
+   "t_click": 46225,
    "box": [
     86,
     368,
@@ -13284,11 +14028,11 @@
   {
    "n": 70,
    "label": "Table 1, Two-top by the window. They did not come back.",
-   "from": 24,
-   "to": 24,
+   "from": 25,
+   "to": 25,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46428,
+   "t_click": 46789,
    "box": [
     246,
     389,
@@ -13307,11 +14051,11 @@
   {
    "n": 71,
    "label": "Table 3, Four-top, working dinner. Quiet. Tap to notice.",
-   "from": 24,
-   "to": 33,
+   "from": 25,
+   "to": 35,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 46989,
+   "t_click": 47352,
    "box": [
     168,
     267,
@@ -13324,18 +14068,18 @@
    "media": [],
    "live": [
     "Two people are standing at the door. The stand is empty \u2014 the manager is behind the bar.",
-    "Noticed, table 3. They want the check before dessert is offered. Tap table 3 again to act before they ask."
+    "Noticed, table 3. They want the check before dessert is offered. Tap table 3 again to act before they ask. Meanwhile the bar went unanswered."
    ],
    "vibrate": []
   },
   {
    "n": 72,
    "label": "Table 3, Four-top, working dinner. Ready. Tap to act before ",
-   "from": 33,
-   "to": 34,
+   "from": 35,
+   "to": 36,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 47656,
+   "t_click": 48016,
    "box": [
     168,
     267,
@@ -13348,18 +14092,18 @@
    "media": [],
    "live": [
     "Table four is seated. The four-year-old is already out of the chair.",
-    "Before they asked, table 3. Drop the check on the four-top before they have to ask twice."
+    "Before they asked, table 3. Drop the check on the four-top before they have to ask twice. Meanwhile the door went unanswered."
    ],
    "vibrate": []
   },
   {
    "n": 73,
    "label": "Table 3, Four-top, working dinner. Handled before they asked",
-   "from": 34,
-   "to": 35,
+   "from": 36,
+   "to": 37,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 48322,
+   "t_click": 48716,
    "box": [
     168,
     267,
@@ -13376,11 +14120,11 @@
   {
    "n": 74,
    "label": "Table 4, The family , two children, two and four. Something ",
-   "from": 35,
-   "to": 35,
+   "from": 37,
+   "to": 37,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 48993,
+   "t_click": 49403,
    "box": [
     86,
     172,
@@ -13397,11 +14141,11 @@
   {
    "n": 75,
    "label": "Open Friday three",
-   "from": 35,
-   "to": 36,
+   "from": 37,
+   "to": 38,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 49908,
+   "t_click": 50315,
    "box": [
     12,
     708,
@@ -13420,11 +14164,11 @@
   {
    "n": 76,
    "label": "Table 4, The family , two children, two and four. They did n",
-   "from": 36,
-   "to": 36,
+   "from": 38,
+   "to": 38,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 50565,
+   "t_click": 50970,
    "box": [
     86,
     172,
@@ -13443,11 +14187,11 @@
   {
    "n": 77,
    "label": "Table 3, Four-top, working dinner. You remember enough to se",
-   "from": 36,
-   "to": 37,
+   "from": 38,
+   "to": 39,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 51127,
+   "t_click": 51532,
    "box": [
     168,
     267,
@@ -13466,11 +14210,11 @@
   {
    "n": 78,
    "label": "Table 3, Four-top, working dinner. Set before the doors open",
-   "from": 37,
-   "to": 36,
+   "from": 39,
+   "to": 38,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 51779,
+   "t_click": 52190,
    "box": [
     168,
     267,
@@ -13487,11 +14231,11 @@
   {
    "n": 79,
    "label": "Open the doors",
-   "from": 36,
-   "to": 38,
+   "from": 38,
+   "to": 40,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 52340,
+   "t_click": 52750,
    "box": [
     28,
     767,
@@ -13510,11 +14254,11 @@
   {
    "n": 80,
    "label": "Table 4, The family , two children, two and four. They did n",
-   "from": 38,
-   "to": 38,
+   "from": 40,
+   "to": 40,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 52998,
+   "t_click": 53404,
    "box": [
     86,
     172,
@@ -13533,11 +14277,11 @@
   {
    "n": 81,
    "label": "Table 3, Four-top, working dinner. Ready. Tap to act before ",
-   "from": 38,
-   "to": 39,
+   "from": 40,
+   "to": 41,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 53559,
+   "t_click": 53965,
    "box": [
     168,
     267,
@@ -13550,18 +14294,18 @@
    "media": [],
    "live": [
     "Two people are standing at the door. The stand is empty \u2014 the manager is behind the bar.",
-    "Before they asked, table 3. Drop the check on the four-top before they have to ask twice."
+    "Before they asked, table 3. Drop the check on the four-top before they have to ask twice. Meanwhile the bar went unanswered."
    ],
    "vibrate": []
   },
   {
    "n": 82,
    "label": "Table 3, Four-top, working dinner. Handled before they asked",
-   "from": 39,
-   "to": 40,
+   "from": 41,
+   "to": 42,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 54238,
+   "t_click": 54631,
    "box": [
     168,
     267,
@@ -13580,11 +14324,11 @@
   {
    "n": 83,
    "label": "Table 4, The family , two children, two and four. They did n",
-   "from": 40,
-   "to": 39,
-   "new_state": false,
+   "from": 42,
+   "to": 43,
+   "new_state": true,
    "needs_scroll": false,
-   "t_click": 54918,
+   "t_click": 55295,
    "box": [
     86,
     172,
@@ -13603,11 +14347,11 @@
   {
    "n": 84,
    "label": "Table 3, Four-top, working dinner. Handled before they asked",
-   "from": 39,
-   "to": 40,
+   "from": 43,
+   "to": 42,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 55483,
+   "t_click": 55959,
    "box": [
     168,
     267,
@@ -13626,11 +14370,11 @@
   {
    "n": 85,
    "label": "Table 4, The family , two children, two and four. They did n",
-   "from": 40,
-   "to": 39,
+   "from": 42,
+   "to": 43,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56047,
+   "t_click": 56522,
    "box": [
     86,
     172,
@@ -13649,11 +14393,11 @@
   {
    "n": 86,
    "label": "Table 3, Four-top, working dinner. Handled before they asked",
-   "from": 39,
-   "to": 40,
+   "from": 43,
+   "to": 42,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 56611,
+   "t_click": 57086,
    "box": [
     168,
     267,
@@ -13672,11 +14416,11 @@
   {
    "n": 87,
    "label": "Table 2, The wall table. They did not come back.",
-   "from": 40,
-   "to": 39,
+   "from": 42,
+   "to": 43,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57174,
+   "t_click": 57654,
    "box": [
     86,
     368,
@@ -13695,11 +14439,11 @@
   {
    "n": 88,
    "label": "Table 1, Two-top by the window. They did not come back.",
-   "from": 39,
-   "to": 39,
+   "from": 43,
+   "to": 43,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 57738,
+   "t_click": 58221,
    "box": [
     246,
     389,
@@ -13718,11 +14462,11 @@
   {
    "n": 89,
    "label": "Back a beat",
-   "from": 39,
-   "to": 38,
+   "from": 43,
+   "to": 40,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58302,
+   "t_click": 58787,
    "box": [
     12,
     782,
@@ -13741,11 +14485,11 @@
   {
    "n": 90,
    "label": "Table 3, Four-top, working dinner. Ready. Tap to act before ",
-   "from": 38,
-   "to": 39,
+   "from": 40,
+   "to": 41,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 58864,
+   "t_click": 59349,
    "box": [
     168,
     267,
@@ -13758,21 +14502,21 @@
    "media": [],
    "live": [
     "Two people are standing at the door. The stand is empty \u2014 the manager is behind the bar.",
-    "Before they asked, table 3. Drop the check on the four-top before they have to ask twice."
+    "Before they asked, table 3. Drop the check on the four-top before they have to ask twice. Meanwhile the bar went unanswered."
    ],
    "vibrate": []
   },
   {
    "n": 91,
    "label": "Start over",
-   "from": 39,
+   "from": 41,
    "to": 0,
    "new_state": false,
-   "needs_scroll": false,
-   "t_click": 59428,
+   "needs_scroll": true,
+   "t_click": 60269,
    "box": [
     205,
-    807,
+    708,
     183,
     48
    ],
@@ -13792,12 +14536,12 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 59988,
+   "t_click": 60831,
    "box": [
-    255,
-    165,
-    122,
-    85
+    253,
+    162,
+    126,
+    91
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -13816,7 +14560,7 @@
    "to": 2,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 60551,
+   "t_click": 61391,
    "box": [
     255,
     165,
@@ -13829,7 +14573,7 @@
    "media": [],
    "live": [
     "The bar is out of the bottle that round needs. It lives in the cellar.",
-    "Noticed, table 5. A plate for this table is sitting under the heat lamp, unclaimed."
+    "Noticed, table 5. A plate for this table is sitting under the heat lamp, unclaimed. Meanwhile the wall table went unanswered."
    ],
    "vibrate": []
   },
@@ -13840,12 +14584,12 @@
    "to": 3,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61115,
+   "t_click": 61956,
    "box": [
-    16,
+    19,
     158,
-    58,
-    248
+    54,
+    247
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -13861,10 +14605,10 @@
    "n": 95,
    "label": "Table 2, The wall table. Needs you now. Tap to serve: Take t",
    "from": 3,
-   "to": 4,
+   "to": 26,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 61679,
+   "t_click": 62519,
    "box": [
     86,
     368,
@@ -13884,16 +14628,16 @@
   {
    "n": 96,
    "label": "Table 3, Four-top, working dinner. Needs you now. Tap to ser",
-   "from": 4,
+   "from": 26,
    "to": 5,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62241,
+   "t_click": 63083,
    "box": [
-    167,
-    266,
-    136,
-    97
+    168,
+    267,
+    134,
+    95
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -13912,7 +14656,7 @@
    "to": 6,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 62805,
+   "t_click": 63647,
    "box": [
     86,
     172,
@@ -13936,7 +14680,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63371,
+   "t_click": 64210,
    "box": [
     255,
     165,
@@ -13949,7 +14693,7 @@
    "media": [],
    "live": [
     "The window two-top is finished, and still has not been spoken to by name.",
-    "Noticed, table 5. They have not complained. They are still waiting."
+    "Noticed, table 5. They have not complained. They are still waiting. Meanwhile the door went unanswered."
    ],
    "vibrate": []
   },
@@ -13960,7 +14704,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 63937,
+   "t_click": 64778,
    "box": [
     86,
     172,
@@ -13981,7 +14725,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 64863,
+   "t_click": 65703,
    "box": [
     12,
     708,
@@ -14001,10 +14745,10 @@
    "n": 101,
    "label": "Table 3, Four-top, working dinner. Quiet. Tap to notice.",
    "from": 10,
-   "to": 41,
+   "to": 44,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 65426,
+   "t_click": 66267,
    "box": [
     168,
     267,
@@ -14017,18 +14761,18 @@
    "media": [],
    "live": [
     "Two people are standing at the door. The stand is empty \u2014 the manager is behind the bar.",
-    "Noticed, table 3. Laptops half open. They are eating, not dining."
+    "Noticed, table 3. Laptops half open. They are eating, not dining. Meanwhile the bar went unanswered."
    ],
    "vibrate": []
   },
   {
    "n": 102,
    "label": "Table 2, The wall table. They did not come back.",
-   "from": 41,
-   "to": 42,
+   "from": 44,
+   "to": 45,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 66088,
+   "t_click": 66932,
    "box": [
     86,
     368,
@@ -14047,11 +14791,11 @@
   {
    "n": 103,
    "label": "Table 1, Two-top by the window. They did not come back.",
-   "from": 42,
-   "to": 42,
+   "from": 45,
+   "to": 45,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 66758,
+   "t_click": 67596,
    "box": [
     246,
     389,
@@ -14070,11 +14814,11 @@
   {
    "n": 104,
    "label": "Back a beat",
-   "from": 42,
+   "from": 45,
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67321,
+   "t_click": 68160,
    "box": [
     12,
     761,
@@ -14097,7 +14841,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 67883,
+   "t_click": 68721,
    "box": [
     205,
     674,
@@ -14120,7 +14864,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 68445,
+   "t_click": 69280,
    "box": [
     86,
     368,
@@ -14133,7 +14877,7 @@
    "media": [],
    "live": [
     "The wall table wants to know how long. Nobody has told them anything.",
-    "Noticed, table 2. Their entrees are twenty minutes late and nobody has said so. Tap table 2 again to act before they ask."
+    "Noticed, table 2. Their entrees are twenty minutes late and nobody has said so. Tap table 2 again to act before they ask. Meanwhile the corner table went unanswered."
    ],
    "vibrate": []
   },
@@ -14144,7 +14888,7 @@
    "to": 12,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69009,
+   "t_click": 69843,
    "box": [
     255,
     165,
@@ -14165,7 +14909,7 @@
    "to": 13,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 69573,
+   "t_click": 70406,
    "box": [
     28,
     753,
@@ -14178,7 +14922,7 @@
    "media": [],
    "live": [
     "Done waiting, the wall table orders a round instead.",
-    "Table 5. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses."
+    "Table 5. That did not land. The book\u2019s order is acknowledge, apologize, fix, and no excuses. Meanwhile the wall table went unanswered."
    ],
    "vibrate": []
   },
@@ -14189,12 +14933,12 @@
    "to": 14,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70137,
+   "t_click": 70970,
    "box": [
-    83,
-    365,
-    124,
-    102
+    86,
+    368,
+    119,
+    95
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -14210,15 +14954,15 @@
    "n": 110,
    "label": "The bar. Needs you now. Tap to serve: Get the bottle from th",
    "from": 14,
-   "to": 19,
+   "to": 20,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 70702,
+   "t_click": 71536,
    "box": [
-    19,
-    158,
-    54,
-    247
+    14,
+    157,
+    62,
+    249
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -14233,11 +14977,11 @@
   {
    "n": 111,
    "label": "Table 3, Four-top, working dinner. Needs you now. Tap to ser",
-   "from": 19,
-   "to": 20,
+   "from": 20,
+   "to": 21,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71269,
+   "t_click": 72102,
    "box": [
     168,
     267,
@@ -14257,16 +15001,16 @@
   {
    "n": 112,
    "label": "Table 4, The family , two children, two and four. Needs you ",
-   "from": 20,
-   "to": 21,
+   "from": 21,
+   "to": 22,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 71836,
+   "t_click": 72666,
    "box": [
-    86,
-    172,
-    130,
-    97
+    84,
+    169,
+    133,
+    101
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -14281,11 +15025,11 @@
   {
    "n": 113,
    "label": "Table 5, The corner table. Something went wrong here. Tap to",
-   "from": 21,
-   "to": 31,
+   "from": 22,
+   "to": 33,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 72403,
+   "t_click": 73231,
    "box": [
     255,
     165,
@@ -14302,11 +15046,11 @@
   {
    "n": 114,
    "label": "Acknowledge",
-   "from": 31,
-   "to": 43,
+   "from": 33,
+   "to": 46,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 73326,
+   "t_click": 74154,
    "box": [
     28,
     526,
@@ -14325,11 +15069,11 @@
   {
    "n": 115,
    "label": "Apologize",
-   "from": 43,
-   "to": 44,
+   "from": 46,
+   "to": 47,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 73995,
+   "t_click": 74818,
    "box": [
     28,
     582,
@@ -14348,11 +15092,11 @@
   {
    "n": 116,
    "label": "Not now",
-   "from": 44,
-   "to": 21,
+   "from": 47,
+   "to": 22,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 74664,
+   "t_click": 75483,
    "box": [
     28,
     663,
@@ -14369,11 +15113,11 @@
   {
    "n": 117,
    "label": "Table 4, The family , two children, two and four. Quiet. Tap",
-   "from": 21,
-   "to": 22,
+   "from": 22,
+   "to": 34,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 75230,
+   "t_click": 76046,
    "box": [
     86,
     172,
@@ -14386,18 +15130,18 @@
    "media": [],
    "live": [
     "The window two-top is finished, and still has not been spoken to by name.",
-    "Noticed, table 4. They have been in before. Many times."
+    "Noticed, table 4. They have been in before. Many times. Meanwhile the door went unanswered."
    ],
    "vibrate": []
   },
   {
    "n": 118,
    "label": "Table 3, Four-top, working dinner. Quiet. Tap to notice.",
-   "from": 22,
-   "to": 23,
+   "from": 34,
+   "to": 24,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 75797,
+   "t_click": 76612,
    "box": [
     168,
     267,
@@ -14414,11 +15158,11 @@
   {
    "n": 119,
    "label": "Open Friday two",
-   "from": 23,
-   "to": 24,
+   "from": 24,
+   "to": 25,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 76724,
+   "t_click": 77537,
    "box": [
     12,
     708,
@@ -14633,7 +15377,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1482.1000000000058,
+  "first_gesture_ms": 1492.9000000000233,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

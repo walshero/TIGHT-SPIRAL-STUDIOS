@@ -16,24 +16,24 @@ access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', '
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST PASSED
 == STUDIO SENSES  ./review-table-four.html
-  SENSES CRAWL  review-table-four.html  md5 5925f23f2db7c0ee9b6b61c4e6c55d70
-    states 45 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+  SENSES CRAWL  review-table-four.html  md5 8bbbb0d77828e626f9676be3e4f0192a
+    states 48 · steps 120 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-table-four/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- goal routes
   no goal routes yet (studio-senses/goal-routes/table-four.json)
 -- ears
-  STUDIO EARS · LAYER 1  review-table-four.html  md5 5925f23f2db7c0ee9b6b61c4e6c55d70
+  STUDIO EARS · LAYER 1  review-table-four.html  md5 8bbbb0d77828e626f9676be3e4f0192a
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  review-table-four.html  md5 5925f23f2db7c0ee9b6b61c4e6c55d70  (120 taps, 45 states)
+  STUDIO FINGERS · PLAY  review-table-four.html  md5 8bbbb0d77828e626f9676be3e4f0192a  (120 taps, 48 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-table-four.html
     taps 5  answered 5  median first answer ~60 ms
-    frames 68  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 68  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN F2 SLOW_ANSWER g "The host stand at the door" first answered at ~400 ms (aim under 100)
     == PASS
 -- access
@@ -42,11 +42,9 @@ access-selftest: ACCESS SELF-TEST PASSED
   PASS ./review-table-four.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
 -- eyes
-       HALT — 1 defect(s):
-         FOCUS [default] g has no visible focus ring
-    === 1 of 1 at HALT ===
+    === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-table-four.html  md5 5925f23f2db7c0ee9b6b61c4e6c55d70
-    sighted.md 443 lines · ear.md 362 lines · fingers-states.json: 0 under-floor targets across 45 states
-== SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-table-four; they predict, the founder's play grades)
-exit=1
+  PERSONAS  review-table-four.html  md5 8bbbb0d77828e626f9676be3e4f0192a
+    sighted.md 464 lines · ear.md 377 lines · fingers-states.json: 0 under-floor targets across 48 states
+== SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-table-four; they predict, the founder's play grades)
+exit=0
