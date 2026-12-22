@@ -1,0 +1,46 @@
+{
+ "build": "./review-table-four.html",
+ "taps": 5,
+ "answered": 5,
+ "median_first_ms": 60,
+ "frames": 67,
+ "p50_ms": 16.7,
+ "p95_ms": 16.7,
+ "longest_task_ms": 0,
+ "halts": [],
+ "warns": [
+  "F2 SLOW_ANSWER g \"The host stand at the door\" first answered at ~400 ms (aim under 100)"
+ ],
+ "rows": [
+  {
+   "control": "g",
+   "label": "The bar",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "g",
+   "label": "The host stand at the door",
+   "first_ms": 400,
+   "ambient": 0.0
+  },
+  {
+   "control": "g",
+   "label": "Table 1, Two-top by the window",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button#restart",
+   "label": "Start over",
+   "first_ms": 60,
+   "ambient": 0.0
+  },
+  {
+   "control": "button",
+   "label": "Back",
+   "first_ms": 60,
+   "ambient": 0.0
+  }
+ ]
+}
