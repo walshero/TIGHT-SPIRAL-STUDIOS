@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — cliche-field.html
 
-build cliche-field.html · md5 73b0f06b9197e3f95e2e22406ab2cc1f · crawled 2026-12-23T20:28:34+0000 · viewport 400x840
+build cliche-field.html · md5 73b0f06b9197e3f95e2e22406ab2cc1f · crawled 2026-12-23T21:09:17+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -55,7 +55,7 @@ Tab stops: The studio -> The cabinet -> ENTER THE FIELD -> ‹ CABINET -> Back t
     - text: Cabinet
 - paragraph: Last updated December 23, 2026 · v15 75e938c
 - main:
-  - text: Cleared100 Story5/6 Shields Tight Spiral Studios · recognition build
+  - text: Cleared60 Story3/6 Shields Tight Spiral Studios · recognition build
   - link "‹ Cabinet":
     - /url: cliche-cowpaths.html
 - navigation "Page navigation":
@@ -72,7 +72,7 @@ Tab stops: The studio -> The cabinet -> ENTER THE FIELD -> ‹ CABINET -> Back t
 - button "Hyperspace": HYPER
 ```
 
-## State 2  (reached by: step 3: Fire)
+## State 2  (reached by: step 10: Thrust)
 ```
 - banner:
   - link "The studio":
@@ -86,7 +86,7 @@ Tab stops: The studio -> The cabinet -> ENTER THE FIELD -> ‹ CABINET -> Back t
   - text: Story recovered
   - heading "You win" [level=1]
   - paragraph: “The bell rang. No one moved. She set down the chalk. One word waited on the board. A student read it twice. The room felt larger.”
-  - paragraph: "You cleared 145 and kept 9 shields. Clichés piled: 1."
+  - paragraph: "You cleared 125 and kept 9 shields. Clichés piled: 1."
   - button "Play again"
   - link "‹ Cabinet":
     - /url: cliche-cowpaths.html
@@ -109,31 +109,35 @@ Tab stops: The studio -> The cabinet -> ENTER THE FIELD -> ‹ CABINET -> Back t
 - step 0: pressed "Beam · hold to keep" -> state 0. Heard: no sound. Announced: nothing announced
 - step 1: pressed "ENTER THE FIELD" -> state 1. Heard: no sound. Announced: nothing announced
 - step 2: pressed "Thrust" -> state 1. Heard: no sound. Announced: nothing announced
-- step 3: pressed "Fire" -> state 2. Heard: no sound. Announced: nothing announced
-- step 4: pressed "PLAY AGAIN" -> state 1. Heard: no sound. Announced: nothing announced
-- step 5: pressed "Turn left" -> state 1. Heard: no sound. Announced: nothing announced
-- step 6: pressed "Turn right" -> state 1. Heard: no sound. Announced: nothing announced
-- step 7: pressed "Hyperspace" -> state 2. Heard: no sound. Announced: nothing announced
-- step 8: pressed "PLAY AGAIN" -> state 1. Heard: no sound. Announced: nothing announced
-- step 9: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
-- step 10: pressed "Hyperspace" -> state 1. Heard: no sound. Announced: nothing announced
-- step 11: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
-- step 12: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
-- step 13: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
-- step 14: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
-- step 15: pressed "Beam · hold to keep" -> state 1. Heard: no sound. Announced: nothing announced
-- step 16: pressed "Thrust" -> state 1. Heard: no sound. Announced: nothing announced
-- step 17: pressed "Turn left" -> state 1. Heard: no sound. Announced: nothing announced
-- step 18: pressed "Turn right" -> state 1. Heard: no sound. Announced: nothing announced
-- step 19: pressed "Hyperspace" -> state 1. Heard: no sound. Announced: nothing announced
+- step 3: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
+- step 4: pressed "Turn left" -> state 1. Heard: no sound. Announced: nothing announced
+- step 5: pressed "Turn right" -> state 1. Heard: no sound. Announced: nothing announced
+- step 6: pressed "Hyperspace" -> state 1. Heard: no sound. Announced: nothing announced
+- step 7: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
+- step 8: pressed "Hyperspace" -> state 1. Heard: no sound. Announced: nothing announced
+- step 9: pressed "Beam · hold to keep" -> state 1. Heard: no sound. Announced: nothing announced
+- step 10: pressed "Thrust" -> state 2. Heard: no sound. Announced: nothing announced
+- step 11: pressed "PLAY AGAIN" -> state 1. Heard: no sound. Announced: nothing announced
+- step 12: pressed "Turn left" -> state 1. Heard: no sound. Announced: nothing announced
+- step 13: pressed "Turn right" -> state 1. Heard: no sound. Announced: nothing announced
+- step 14: pressed "Beam · hold to keep" -> state 1. Heard: no sound. Announced: nothing announced
+- step 15: pressed "Thrust" -> state 1. Heard: no sound. Announced: nothing announced
+- step 16: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
+- step 17: pressed "Turn right" -> state 1. Heard: no sound. Announced: nothing announced
+- step 18: pressed "Hyperspace" -> state 1. Heard: no sound. Announced: nothing announced
+- step 19: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
 - step 20: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
 - step 21: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
-- step 22: pressed "Beam · hold to keep" -> state 1. Heard: no sound. Announced: nothing announced
-- step 23: pressed "Thrust" -> state 1. Heard: no sound. Announced: nothing announced
+- step 22: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
+- step 23: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
 - step 24: pressed "Turn left" -> state 1. Heard: no sound. Announced: nothing announced
-- step 25: pressed "Turn right" -> state 1. Heard: no sound. Announced: nothing announced
-- step 26: pressed "Hyperspace" -> state 1. Heard: no sound. Announced: nothing announced
-- step 27: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
+- step 25: pressed "Beam · hold to keep" -> state 1. Heard: no sound. Announced: nothing announced
+- step 26: pressed "Thrust" -> state 1. Heard: no sound. Announced: nothing announced
+- step 27: pressed "Turn right" -> state 1. Heard: no sound. Announced: nothing announced
+- step 28: pressed "Hyperspace" -> state 1. Heard: no sound. Announced: nothing announced
+- step 29: pressed "Turn right" -> state 1. Heard: no sound. Announced: nothing announced
+- step 30: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
+- step 31: pressed "Fire" -> state 1. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

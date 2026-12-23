@@ -12,41 +12,36 @@ goal-selftest:   ok   route idle   reached=False
 goal-selftest:   ok   route typed  reached=True 
 goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
 goal-selftest: GOAL SELF-TEST PASSED
-access-selftest: /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/studio-senses/access-probe.py:182: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-access-selftest:   return [0.2126 * lin[r] + 0.7152 * lin[g] + 0.0722 * lin[b] for r, g, b in im.getdata()]
-access-selftest:   FAIL access-bad.html    expect ['A2', 'A4', 'A5', 'A9', 'R', 'T'] got ['A2', 'A4', 'A5', 'R', 'T']
-access-selftest:        A5 MOTION_IGNORES_REDUCE 8.6% of the screen moved in 1.5 s with no input while the phone asked for reduced motion (div.spin); WCAG 2.3.3, GAG "hide background movement"
-access-selftest:        A4 DRAG_ONLY div#knob is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
-access-selftest:        R REFLOW_320 the page is 740 px wide at a 320 px screen, so a zoomed-in reader scrolls sideways; WCAG 1.4.10
-access-selftest:        A2 COLOUR_ONLY span.chip and span.chip (difference 101 in full colour, 16 for red-green colour blindness): the same shape, size and words, told apart only by colour; WCAG 1.4.1
-access-selftest:        T TEXT_SPACING 1 box(es) cut their words off when a reader widens text spacing: div.cap "A box that holds two lines"; WCAG 1.4.12
+access-selftest:   ok   access-bad.html    expect ['A2', 'A4', 'A5', 'A9', 'R', 'T'] got ['A2', 'A4', 'A5', 'A9', 'R', 'T']
 access-selftest:   ok   access-good.html   expect none got none
-access-selftest: ACCESS SELF-TEST FAILED
+access-selftest: ACCESS SELF-TEST PASSED
 safari-selftest:   ok   safari-bad.html    expect ['S1', 'S2', 'S3'] got ['S1', 'S2', 'S3']
 safari-selftest:   ok   safari-good.html   expect none got none
 safari-selftest: SAFARI SELF-TEST PASSED
 == STUDIO SENSES  ./cliche-field.html
   SENSES CRAWL  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f
-    states 3 · steps 28 · audio sources 0 · page errors 0 · external requests 0
+    states 3 · steps 32 · audio sources 0 · page errors 0 · external requests 0
     coverage SHALLOW  2/3 screens reached: startScreen, winScreen  (never reached: overScreen)
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-field/manifest.json
 -- goal routes
-  ROUTE win (Completer) REACHED #winScreen in 21.3 s, 52 inputs
-  ROUTE lose (Struggler) REACHED #overScreen in 19.1 s, 57 inputs
-  ROUTE idle (Bystander) held: #winScreen not reached in 71.0 s, as it should be
+  ROUTE win (Completer) REACHED #winScreen in 46.7 s, 195 inputs
+  ROUTE lose (Struggler) REACHED #overScreen in 39.1 s, 163 inputs
+  ROUTE idle (Bystander) held: #winScreen not reached in 70.9 s, as it should be
   coverage with routes FULL  3/3
 -- ears
   STUDIO EARS · LAYER 1  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f  (28 taps, 3 states)
+  STUDIO FINGERS · PLAY  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f  (32 taps, 3 states)
   VERDICT PASS
 -- feel
   FEEL PROBE  cliche-field.html
     taps 7  answered 7  median first answer ~60 ms
-    frames 416  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 416  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN COVERED canvas#game "" sits under p.rules in this state, so a tap cannot reach it
+    WARN F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)
+    WARN F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)
     == PASS
 -- access
   WARN R REFLOW_320 the page is 334 px wide at a 320 px screen, so a zoomed-in reader scrolls sideways; WCAG 1.4.10
@@ -59,6 +54,6 @@ safari-selftest: SAFARI SELF-TEST PASSED
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  cliche-field.html  md5 73b0f06b9197e3f95e2e22406ab2cc1f
-    sighted.md 57 lines · ear.md 60 lines · fingers-states.json: 0 under-floor targets across 3 states
+    sighted.md 61 lines · ear.md 64 lines · fingers-states.json: 0 under-floor targets across 3 states
 == SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/cliche-field; they predict, the founder's play grades)
 exit=0

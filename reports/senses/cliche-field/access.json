@@ -9,7 +9,11 @@
   "drag_only": [],
   "page_gestures": [],
   "scroll_width_at_320": 334,
-  "flash_sample_fps": 20.0,
+  "flash_frames": {
+   "source": "screencast",
+   "at_rest": 150,
+   "after_tap": 120
+  },
   "flashes_per_second_max": 0,
   "text_spacing_cut": []
  }

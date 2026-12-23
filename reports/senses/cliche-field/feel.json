@@ -5,11 +5,13 @@
  "median_first_ms": 60,
  "frames": 416,
  "p50_ms": 16.7,
- "p95_ms": 16.7,
+ "p95_ms": 16.8,
  "longest_task_ms": 0,
  "halts": [],
  "warns": [
-  "COVERED canvas#game \"\" sits under p.rules in this state, so a tap cannot reach it"
+  "COVERED canvas#game \"\" sits under p.rules in this state, so a tap cannot reach it",
+  "F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)",
+  "F1 KEY Space held 300 ms changed nothing (keyboard play may be unwired)"
  ],
  "rows": [
   {
@@ -22,37 +24,37 @@
    "control": "button",
    "label": "\u21ba",
    "first_ms": 60,
-   "ambient": 0.0147
+   "ambient": 0.0134
   },
   {
    "control": "button",
    "label": "\u21bb",
    "first_ms": 60,
-   "ambient": 0.009
+   "ambient": 0.0062
   },
   {
    "control": "button",
    "label": "BEAM",
    "first_ms": 60,
-   "ambient": 0.0074
+   "ambient": 0.0202
   },
   {
    "control": "button",
    "label": "THRUST",
    "first_ms": 60,
-   "ambient": 0.0105
+   "ambient": 0.0171
   },
   {
    "control": "button",
    "label": "FIRE",
    "first_ms": 60,
-   "ambient": 0.0104
+   "ambient": 0.0135
   },
   {
    "control": "button",
    "label": "HYPER",
    "first_ms": 60,
-   "ambient": 0.0166
+   "ambient": 0.0
   }
  ]
 }
