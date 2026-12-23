@@ -60,6 +60,9 @@ https://accessible.games/accessible-player-experiences/access-patterns/
 - A6 The screen reader hears what the eye sees (ear.md from personas.py).
 - A7 Play starts without a wall of menus or reading (GAG basic; the studio's opening-wall rule).
 - A8 A slow player is never punished by a clock (APX "Slow It Down"; XAG 116).
+- A9 Nothing flashes more than three times a second over a large part of the screen (WCAG 2.3.1, XAG 118; access-probe warns, 2026-12-23).
+- A2 is also screened by access-probe (2026-12-23): sibling shapes told apart only by a red-green difference. T: text-spacing override cuts words (WCAG 1.4.12).
+- S  Safari: the iPhone engine shows the same first screen, throws no new script error, and the first tap answers (safari-probe warns, 2026-12-23; WebKit on Linux, not an iPhone).
 
 ### L: learning (evidence-centered design, lite)
 Sources: Mislevy, Almond, Lukas 2003, ETS RR-03-16,

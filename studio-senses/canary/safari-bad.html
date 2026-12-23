@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>safari canary: bad</title>
+<style>body{margin:0;font:18px sans-serif;background:#111;color:#eee}.wrap{padding:16px}
+button{font:18px sans-serif;padding:14px 22px;margin:8px 4px 8px 0}#out{width:200px;height:120px;background:#333;margin-top:12px}</style></head>
+<body><div class="wrap"><h1>Bad canary</h1><p>Stands in for a Safari-only bug: WebKit throws, so one button never appears and the other does nothing.</p>
+<button id="go">Start</button><div id="slot"></div><div id="out"></div></div>
+<script>
+// Safari-only failure, stated plainly so the canary tests the probe and not an API list
+const isWebKit = /AppleWebKit/.test(navigator.userAgent) && !/Chrome|Chromium/.test(navigator.userAgent);
+document.getElementById('go').addEventListener('click', () => {
+  if (isWebKit) throw new Error('canary: click handler fails in WebKit');
+  document.getElementById('out').style.background = '#e8b04a';
+});
+if (isWebKit) throw new Error('canary: setup fails in WebKit');
+const b = document.createElement('button'); b.textContent = 'Rules'; document.getElementById('slot').appendChild(b);
+</script></body></html>

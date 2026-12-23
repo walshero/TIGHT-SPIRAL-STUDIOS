@@ -51,10 +51,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Install the senses (headless Chromium)
+      - name: Install the senses (headless Chromium, and WebKit for the Safari probe)
         run: |
           pip install --quiet pillow playwright
-          python -m playwright install --with-deps chromium
+          python -m playwright install --with-deps chromium webkit
       - name: Run the senses on ${{ matrix.build }}
         env:
           SENSES_CLICKS: ${{ inputs.clicks }}
@@ -71,6 +71,7 @@ jobs:
           python3 studio-senses/feel-probe.py --self-test 2>&1 | sed 's/^/feel-selftest: /' | tee -a "senses-$BUILD.log"
           python3 studio-senses/goal-run.py --self-test 2>&1 | sed 's/^/goal-selftest: /' | tee -a "senses-$BUILD.log"
           python3 studio-senses/access-probe.py --self-test 2>&1 | sed 's/^/access-selftest: /' | tee -a "senses-$BUILD.log"
+          python3 studio-senses/safari-probe.py --self-test 2>&1 | sed 's/^/safari-selftest: /' | tee -a "senses-$BUILD.log"
           bash studio-senses/senses-run.sh "./$BUILD" 2>&1 | tee -a "senses-$BUILD.log"
           echo "exit=${PIPESTATUS[0]}" >> "senses-$BUILD.log"
           STEM="${BUILD%.html}"

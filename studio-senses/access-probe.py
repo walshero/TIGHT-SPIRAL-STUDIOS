@@ -17,12 +17,36 @@ motion. Three players they never were:
                      sideways. WCAG 2.2 SC 1.4.10 Reflow; W3C low-vision needs:
                      enlarge without losing the point of regard.
 
-All three are WARN, never HALT: motion can be the point of a game (WCAG exempts
+2026-12-23 (Aleph conference on playtesting blind spots; Matt chose "Safari and access
+checks first"). Three more players the senses never were:
+
+  A9 FLASH           more than three flashes in any one second over a large part of   WARN
+                     the screen, at rest and after the first tap. WCAG 2.2 SC 2.3.1
+                     Three Flashes or Below Threshold; XAG 118 Photosensitivity. Screens
+                     are sampled as fast as headless capture allows (the rate is printed),
+                     so a fast strobe can be missed: this is a screen, not a Harding test.
+  A2 COLOUR_ONLY     two sibling shapes of the same kind, size and words that differ  WARN
+                     only by a colour that a red-green colour-blind player sees as the
+                     same (Machado, Oliveira and Fernandes 2009 simulation, protan and
+                     deutan, severity 1.0; difference under 18 in CIE Lab). WCAG 1.4.1
+                     Use of Color; GAG basic "ensure no essential information is conveyed
+                     by a colour alone". First screen only.
+  T  TEXT_SPACING    with the WCAG text-spacing override (line height 1.5, letters     WARN
+                     0.12 em, words 0.16 em, paragraphs 2 em) a box that hides overflow
+                     now cuts its words off. WCAG 2.2 SC 1.4.12 Text Spacing. Only boxes
+                     that fit before the override count, so a deliberate clip is left alone.
+
+All of them are WARN, never HALT: motion can be the point of a game (WCAG exempts
 essential motion), a drag can have an alternative this probe cannot see, and a
 fixed-board game may need two dimensions. The director's card reads them under A4/A5
 (build-cards/DIRECTOR-CHECKLIST.md) and decides.
 
-Sources (opened 2026-12-17):
+Sources (opened 2026-12-17; 2026-12-23 for A9, A2, T):
+  https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold
+  https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/118
+  https://www.w3.org/WAI/WCAG22/Understanding/use-of-color
+  https://www.w3.org/WAI/WCAG22/Understanding/text-spacing
+  https://www.inf.ufrgs.br/~oliveira/pubs_files/CVD_Simulation/CVD_Simulation.html
   https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/
   https://w3.org/WAI/WCAG21/Understanding/animation-from-interactions
   https://gameaccessibilityguidelines.com/full-list/
@@ -87,6 +111,106 @@ ANIMS = r"""() => document.getAnimations().filter(a => {
   return el.tagName.toLowerCase() + (el.id ? '#' + el.id : '') +
     (typeof el.className === 'string' && el.className.trim() ? '.' + el.className.trim().split(/\s+/)[0] : ''); })"""
 
+COLOUR = r"""() => {
+  // Machado, Oliveira, Fernandes 2009, severity 1.0, applied to linear RGB
+  const M = {protan: [[0.152286,1.052583,-0.204868],[0.114503,0.786281,0.099216],[-0.003882,-0.048116,1.051998]],
+             deutan: [[0.367322,0.860646,-0.227968],[0.280085,0.672501,0.047413],[-0.011820,0.042940,0.968881]]};
+  const lin = v => { v /= 255; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); };
+  const parse = c => { const m = c.match(/rgba?\(([^)]+)\)/); if (!m) return null;
+    const p = m[1].split(/[ ,\/]+/).filter(Boolean).map(Number); if (p.length > 3 && p[3] < 0.6) return null;
+    return [lin(p[0]), lin(p[1]), lin(p[2])]; };
+  const lab = l => { const [r, g, b] = l;
+    const X = (.4124*r + .3576*g + .1805*b) / .95047, Y = .2126*r + .7152*g + .0722*b, Z = (.0193*r + .1192*g + .9505*b) / 1.08883;
+    const f = t => t > 0.008856 ? Math.cbrt(t) : 7.787 * t + 16 / 116;
+    return [116 * f(Y) - 16, 500 * (f(X) - f(Y)), 200 * (f(Y) - f(Z))]; };
+  const de = (a, b) => { const A = lab(a), B = lab(b); return Math.hypot(A[0]-B[0], A[1]-B[1], A[2]-B[2]); };
+  const sim = (l, m) => m.map(row => Math.max(0, Math.min(1, row[0]*l[0] + row[1]*l[1] + row[2]*l[2])));
+  const name = el => el.tagName.toLowerCase() + (el.id ? '#' + el.id : '') +
+    (typeof el.className === 'string' && el.className.trim() ? '.' + el.className.trim().split(/\s+/).join('.') : '');
+  const seen = el => { const r = el.getBoundingClientRect(); const cs = getComputedStyle(el);
+    return r.width >= 8 && r.height >= 8 && r.bottom > 0 && r.top < innerHeight && cs.visibility !== 'hidden' && +cs.opacity > 0.5 ? r : null; };
+  const out = [];
+  const parents = new Set([...document.querySelectorAll('body *')].map(e => e.parentElement).filter(Boolean));
+  for (const par of parents) {
+    const kids = [...par.children].filter(k => !['SCRIPT','STYLE','BR','svg','path'].includes(k.tagName));
+    if (kids.length < 2 || kids.length > 60) continue;
+    const info = kids.map(k => { const r = seen(k); if (!r) return null; const cs = getComputedStyle(k);
+      const fill = parse(cs.backgroundColor) || (k instanceof SVGElement ? parse(cs.fill) : null);
+      return fill ? {k, r, fill, t: (k.textContent || '').trim().toLowerCase(), tag: k.tagName} : null; }).filter(Boolean);
+    for (let i = 0; i < info.length && out.length < 8; i++) for (let j = i + 1; j < info.length; j++) {
+      const a = info[i], b = info[j];
+      if (a.tag !== b.tag || a.t !== b.t) continue;
+      if (Math.abs(a.r.width - b.r.width) > 0.2 * Math.max(a.r.width, b.r.width) ||
+          Math.abs(a.r.height - b.r.height) > 0.2 * Math.max(a.r.height, b.r.height)) continue;
+      const full = de(a.fill, b.fill); if (full < 30) continue;
+      const cv = Math.min(de(sim(a.fill, M.protan), sim(b.fill, M.protan)), de(sim(a.fill, M.deutan), sim(b.fill, M.deutan)));
+      if (cv < 18) { out.push(`${name(a.k)} and ${name(b.k)} (difference ${Math.round(full)} in full colour, ${Math.round(cv)} for red-green colour blindness)`); break; }
+    }
+  }
+  return [...new Set(out)].slice(0, 6);
+}"""
+
+SPACING_CSS = ("*{line-height:1.5!important;letter-spacing:0.12em!important;word-spacing:0.16em!important}"
+               "p{margin-bottom:2em!important}")
+
+CUT = r"""() => {
+  const out = [];
+  document.querySelectorAll('body *').forEach(el => {
+    if (['SCRIPT','STYLE','CANVAS','SVG','svg','IMG','VIDEO','INPUT','TEXTAREA','SELECT'].includes(el.tagName)) return;
+    const own = [...el.childNodes].some(n => n.nodeType === 3 && n.textContent.trim().length > 1);
+    if (!own) return;
+    const cs = getComputedStyle(el);
+    const hides = v => v === 'hidden' || v === 'clip';
+    const clamp = cs.webkitLineClamp && cs.webkitLineClamp !== 'none';
+    if (!(hides(cs.overflowX) || hides(cs.overflowY) || clamp || cs.textOverflow === 'ellipsis')) return;
+    const r = el.getBoundingClientRect(); if (r.width < 4 || r.height < 4) return;
+    if (el.scrollHeight > el.clientHeight + 2 || el.scrollWidth > el.clientWidth + 2) {
+      el.dataset.accCut = '1';
+      out.push(el.tagName.toLowerCase() + (el.id ? '#' + el.id : '') +
+        (typeof el.className === 'string' && el.className.trim() ? '.' + el.className.trim().split(/\s+/)[0] : '') +
+        ' "' + el.textContent.trim().slice(0, 30) + '"');
+    }
+  });
+  return out;
+}"""
+
+def _luma(png):
+    """Relative luminance (0..1) on a coarse grid, one list per frame."""
+    from PIL import Image
+    im = Image.open(io.BytesIO(png)).convert('RGB').resize((78, 169))
+    lin = [((v / 255) / 12.92) if v / 255 <= 0.04045 else (((v / 255) + 0.055) / 1.055) ** 2.4 for v in range(256)]
+    return [0.2126 * lin[r] + 0.7152 * lin[g] + 0.0722 * lin[b] for r, g, b in im.getdata()]
+
+def _flashes(frames, area=0.10):
+    """frames: [(t_ms, luma list)]. A transition is a change of 10% or more of the maximum
+    relative luminance where the darker state is below 0.80 (WCAG 2.3.1 general flash),
+    over at least `area` of the screen in one direction. A flash is a pair of opposing
+    transitions. Returns the most flashes found in any one-second window."""
+    events = []
+    for (t0, a), (t1, b) in zip(frames, frames[1:]):
+        up = dn = 0
+        for x, y in zip(a, b):
+            if abs(y - x) >= 0.1 and min(x, y) < 0.8:
+                if y > x: up += 1
+                else: dn += 1
+        n = len(a)
+        if up / n >= area: events.append((t1, 1))
+        elif dn / n >= area: events.append((t1, -1))
+    flips = [t for (t, d), (_, d0) in zip(events[1:], events) if d != d0]
+    best = 0
+    for i, t in enumerate(flips):
+        k = sum(1 for u in flips[i:] if u - t < 1000) + 1   # flips in the window, plus the first transition
+        best = max(best, k // 2)
+    return best
+
+def _record(page, ms):
+    import time
+    frames, t0 = [], time.time()
+    while (time.time() - t0) * 1000 < ms:
+        png = page.screenshot(type='png')
+        frames.append(((time.time() - t0) * 1000, _luma(png)))
+    return frames
+
 def _diff(a, b):
     from PIL import Image, ImageChops
     A = Image.open(io.BytesIO(a)).convert('L').resize((97, 211))
@@ -133,13 +257,47 @@ def probe(path):
         info['scroll_width_at_320'] = sw
         if sw > 322:
             warns.append(f'R REFLOW_320 the page is {sw} px wide at a 320 px screen, so a zoomed-in reader scrolls sideways; WCAG 1.4.10')
+        ctx.close()
+        # A9 + A2 + T (2026-12-23): full motion, the founder's phone width
+        ctx = b.new_context(viewport={'width': 390, 'height': 844}, has_touch=True, is_mobile=True,
+                            device_scale_factor=1, reduced_motion='no-preference')
+        ctx.route('**/*', keep)
+        page = ctx.new_page(); page.goto(url, wait_until='load'); page.wait_for_timeout(600)
+        frames = _record(page, 2500)
+        tapped = page.evaluate("""() => { const vis = e => { const r = e.getBoundingClientRect();
+            return r.width > 8 && r.height > 8 && r.top >= 0 && r.bottom <= innerHeight; };
+          const b = [...document.querySelectorAll('button,[role=button]')].find(e => vis(e) && !e.disabled);
+          if (!b) return ''; b.click(); return (b.textContent || '').trim().slice(0, 30); }""")
+        if tapped: frames2 = _record(page, 2000)
+        else: frames2 = []
+        fps = round(len(frames) / 2.5, 1)
+        info['flash_sample_fps'] = fps
+        worst = max(_flashes(frames), _flashes(frames2) if len(frames2) > 2 else 0)
+        info['flashes_per_second_max'] = worst
+        if fps < 6:
+            info['flash_note'] = f'screens sampled at {fps} a second, too slow to judge flashing'
+        elif worst > 3:
+            when = 'at rest or after tapping "' + tapped + '"' if tapped else 'at rest'
+            warns.append(f'A9 FLASH {worst} flashes in one second over a large part of the screen ({when}); '
+                         f'WCAG 2.3.1 allows three; XAG 118')
+        page.goto(url, wait_until='load'); page.wait_for_timeout(800)
+        for pair in page.evaluate(COLOUR):
+            warns.append(f'A2 COLOUR_ONLY {pair}: the same shape, size and words, told apart only by colour; WCAG 1.4.1')
+        before = set(page.evaluate(CUT))
+        page.add_style_tag(content=SPACING_CSS); page.wait_for_timeout(300)
+        after = [x for x in page.evaluate(CUT) if x not in before]
+        info['text_spacing_cut'] = after[:8]
+        if after:
+            warns.append(f'T TEXT_SPACING {len(after)} box(es) cut their words off when a reader widens text spacing: '
+                         + '; '.join(after[:4]) + '; WCAG 1.4.12')
+        ctx.close()
         b.close()
     return {'build': path, 'warns': warns, 'info': info}
 
 def self_test():
     here = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'canary')
     ok = True
-    for f, want in (('access-bad.html', {'A5', 'A4', 'R'}), ('access-good.html', set())):
+    for f, want in (('access-bad.html', {'A5', 'A4', 'R', 'A9', 'A2', 'T'}), ('access-good.html', set())):
         r = probe(os.path.join(here, f))
         got = {w.split()[0] for w in r['warns']}
         good = got == want; ok &= good
@@ -156,7 +314,8 @@ def main():
     out = a[a.index('--json') + 1] if '--json' in a else None
     r = probe(a[0])
     for w in r['warns']: print('WARN ' + w)
-    if not r['warns']: print('access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)')
+    if not r['warns']: print('access: no warnings (reduced motion honored, no drag-only control, reflows at 320 px, no flashing, no colour-only pair, text spacing holds)')
+    if r['info'].get('flash_note'): print('note: ' + r['info']['flash_note'])
     if r['info'].get('note'): print('note: ' + r['info']['note'])
     if out:
         with open(out, 'w') as f: json.dump(r, f, indent=1)
