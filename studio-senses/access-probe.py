@@ -174,12 +174,13 @@ CUT = r"""() => {
   return out;
 }"""
 
-def _luma(png):
-    """Relative luminance (0..1) on a coarse grid, one list per frame."""
+def _luma(img):
+    """Relative luminance (0..1) on a coarse grid, one list per frame (PNG or JPEG bytes)."""
     from PIL import Image
-    im = Image.open(io.BytesIO(png)).convert('RGB').resize((78, 169))
+    im = Image.open(io.BytesIO(img)).convert('RGB').resize((78, 169))
     lin = [((v / 255) / 12.92) if v / 255 <= 0.04045 else (((v / 255) + 0.055) / 1.055) ** 2.4 for v in range(256)]
-    return [0.2126 * lin[r] + 0.7152 * lin[g] + 0.0722 * lin[b] for r, g, b in im.getdata()]
+    raw = im.tobytes()
+    return [0.2126 * lin[raw[i]] + 0.7152 * lin[raw[i + 1]] + 0.0722 * lin[raw[i + 2]] for i in range(0, len(raw), 3)]
 
 def _flashes(frames, area=0.10):
     """frames: [(t_ms, luma list)]. A transition is a change of 10% or more of the maximum
@@ -204,12 +205,28 @@ def _flashes(frames, area=0.10):
     return best
 
 def _record(page, ms):
-    import time
-    frames, t0 = [], time.time()
-    while (time.time() - t0) * 1000 < ms:
-        png = page.screenshot(type='png')
-        frames.append(((time.time() - t0) * 1000, _luma(png)))
-    return frames
+    """Every painted frame for `ms`, from Chromium's screencast (one frame per change, with
+    the compositor's own timestamp). Screenshots in a loop were too slow in CI (2026-12-23
+    run 51430174387 missed a 100 ms strobe), so they are only the fallback."""
+    import base64, time
+    frames = []
+    try:
+        cdp = page.context.new_cdp_session(page)
+        def got(e):
+            frames.append((e['metadata']['timestamp'] * 1000, base64.b64decode(e['data'])))
+            try: cdp.send('Page.screencastFrameAck', {'sessionId': e['sessionId']})
+            except Exception: pass
+        cdp.on('Page.screencastFrame', got)
+        cdp.send('Page.startScreencast', {'format': 'jpeg', 'quality': 60, 'maxWidth': 390,
+                                          'maxHeight': 844, 'everyNthFrame': 1})
+        page.wait_for_timeout(ms)
+        cdp.send('Page.stopScreencast'); cdp.detach()
+        src = 'screencast'
+    except Exception:
+        frames, t0, src = [], time.time(), 'screenshots'
+        while (time.time() - t0) * 1000 < ms:
+            frames.append(((time.time() - t0) * 1000, page.screenshot(type='png')))
+    return [(t, _luma(b)) for t, b in frames], src
 
 def _diff(a, b):
     from PIL import Image, ImageChops
@@ -263,18 +280,17 @@ def probe(path):
                             device_scale_factor=1, reduced_motion='no-preference')
         ctx.route('**/*', keep)
         page = ctx.new_page(); page.goto(url, wait_until='load'); page.wait_for_timeout(600)
-        frames = _record(page, 2500)
+        frames, src = _record(page, 2500)
         tapped = page.evaluate("""() => { const vis = e => { const r = e.getBoundingClientRect();
             return r.width > 8 && r.height > 8 && r.top >= 0 && r.bottom <= innerHeight; };
           const b = [...document.querySelectorAll('button,[role=button]')].find(e => vis(e) && !e.disabled);
           if (!b) return ''; b.click(); return (b.textContent || '').trim().slice(0, 30); }""")
-        if tapped: frames2 = _record(page, 2000)
-        else: frames2 = []
+        frames2 = _record(page, 2000)[0] if tapped else []
         fps = round(len(frames) / 2.5, 1)
-        info['flash_sample_fps'] = fps
+        info['flash_frames'] = {'source': src, 'at_rest': len(frames), 'after_tap': len(frames2)}
         worst = max(_flashes(frames), _flashes(frames2) if len(frames2) > 2 else 0)
         info['flashes_per_second_max'] = worst
-        if fps < 6:
+        if src == 'screenshots' and fps < 6:
             info['flash_note'] = f'screens sampled at {fps} a second, too slow to judge flashing'
         elif worst > 3:
             when = 'at rest or after tapping "' + tapped + '"' if tapped else 'at rest'
@@ -304,6 +320,7 @@ def self_test():
         print(f"  {'ok  ' if good else 'FAIL'} {f:18} expect {sorted(want) or 'none'} got {sorted(got) or 'none'}")
         if not good:
             for w in r['warns']: print('       ' + w)
+            print('       flash ' + json.dumps({k: r['info'].get(k) for k in ('flash_frames', 'flashes_per_second_max', 'flash_note')}))
     print('ACCESS SELF-TEST ' + ('PASSED' if ok else 'FAILED'))
     return 0 if ok else 2
 
