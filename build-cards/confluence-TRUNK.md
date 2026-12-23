@@ -19,11 +19,11 @@ SIGNED Director: director-helper (subagent), not the builder, 2026-12-23
 
 ## PRODUCER
 Seat: Project Manager in the producer chair (SCOPE HALT)
-Ships md5: 9490f011 (review lane only: tss-playtest review/confluence-v51.html; not the play-lane root)
-Replaces: nothing live. Play-lane root confluence-TRUNK.html stays v50 plus the Dec 23 copy fix (ffa83512); review/confluence-v50.html stays as it was; TSP-root tombstone untouched.
+Ships md5: 9490f011 (play-lane root confluence-TRUNK.html and review/confluence-v51.html, same bytes)
+Replaces: play-lane root v50 plus the Dec 23 copy fix (ffa83512), on Matt's "Promote v51" 2026-12-23. review/confluence-v50.html stays as it was; TSP-root tombstone untouched.
 Scope held: yes, shipped whole as v51 (training track with two modules, before-lock check, shuffled order, reader mirror, coordinator reading patterns, group training figure, session checklist). All additive: no panel removed or restyled, round code and reader file format unchanged, files import both ways. Director notes followed: training sits below Score in a round, numbers only (no placement labels), Language scored on its own line, one shared profile function, group figure only from three opted-in readers, no timers.
 Ledger: FUNES-LEDGER row 2026-12-23 for review/confluence-v51.html; BUILD-DEBT rows for the visible backend name string (:5032), the disputed 6 scale label (:5803) and the duplicate gwetAC1, carried, not fixed.
-Next action: Matt plays Module 1 on review/confluence-v51.html and says promote or not.
+Next action: confirm the practice draft anchors.
 Founder question: Who confirms the draft anchors for the practice samples before readers rely on them: Matt as Program Chair, or the Assessment Coordinator?
 Verdict: PASS
 SIGNED Producer: thread session (builder, facts only), 2026-12-23
