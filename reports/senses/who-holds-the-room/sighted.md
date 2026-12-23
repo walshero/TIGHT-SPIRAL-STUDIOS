@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — who-holds-the-room.html
 
-build who-holds-the-room.html · md5 d18be70c9079232164df43fea8675bc3 · crawled 2026-12-23T20:28:07+0000 · viewport 400x840
+build who-holds-the-room.html · md5 d18be70c9079232164df43fea8675bc3 · crawled 2026-12-23T20:38:43+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -227,63 +227,3 @@ visible text (first 600 chars):
 - step 57: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 11
 - step 58: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 21
 - step 59: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 11
-- step 60: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11
-- step 61: tap "TylerLives on campus, car, no job this term — the default th" at y=624 -> state 9
-- step 62: tap "‹ Read one" at y=796 -> state 22
-- step 63: tap "Read two: how it lands ›" at y=616 -> state 1
-- step 64: tap "Read three: the move ›" at y=616 -> state 18
-- step 65: tap "See the whole rubric ›" at y=616 -> state 19
-- step 66: tap "READ TWO How it lands" at y=390 -> state 1
-- step 67: tap "READ THREE The move" at y=390 -> state 18
-- step 68: tap "‹ Read two" at y=616 -> state 1
-- step 69: tap "MarisolCarrying a 32-hour week on top of full-time classes O" at y=389 -> state 8
-- step 70: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 9
-- step 71: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 10
-- step 72: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 9
-- step 73: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11
-- step 74: tap "TylerLives on campus, car, no job this term — the default th" at y=795 -> state 11
-- step 75: tap "‹ Read one" at y=616 -> state 22
-- step 76: tap "Read two: how it lands ›" at y=616 -> state 1
-- step 77: tap "Read three: the move ›" at y=616 -> state 18
-- step 78: tap "See the whole rubric ›" at y=616 -> state 19
-- step 79: tap "READ TWO How it lands" at y=390 -> state 1
-- step 80: tap "READ THREE The move" at y=390 -> state 18
-- step 81: tap "‹ Read two" at y=616 -> state 1
-- step 82: tap "MarisolCarrying a 32-hour week on top of full-time classes O" at y=389 -> state 20
-- step 83: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 11
-- step 84: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 21
-- step 85: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 11
-- step 86: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11
-- step 87: tap "TylerLives on campus, car, no job this term — the default th" at y=624 -> state 9
-- step 88: tap "‹ Read one" at y=796 -> state 22
-- step 89: tap "Read two: how it lands ›" at y=616 -> state 1
-- step 90: tap "Read three: the move ›" at y=616 -> state 18
-- step 91: tap "See the whole rubric ›" at y=616 -> state 19
-- step 92: tap "READ TWO How it lands" at y=390 -> state 1
-- step 93: tap "READ THREE The move" at y=390 -> state 18
-- step 94: tap "‹ Read two" at y=616 -> state 1
-- step 95: tap "MarisolCarrying a 32-hour week on top of full-time classes O" at y=389 -> state 8
-- step 96: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 9
-- step 97: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 10
-- step 98: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 9
-- step 99: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11
-- step 100: tap "TylerLives on campus, car, no job this term — the default th" at y=795 -> state 11
-- step 101: tap "‹ Read one" at y=616 -> state 22
-- step 102: tap "Read two: how it lands ›" at y=616 -> state 1
-- step 103: tap "Read three: the move ›" at y=616 -> state 18
-- step 104: tap "See the whole rubric ›" at y=616 -> state 19
-- step 105: tap "READ TWO How it lands" at y=390 -> state 1
-- step 106: tap "READ THREE The move" at y=390 -> state 18
-- step 107: tap "‹ Read two" at y=616 -> state 1
-- step 108: tap "MarisolCarrying a 32-hour week on top of full-time classes O" at y=389 -> state 20
-- step 109: tap "MarisolCarrying a 32-hour week on top of full-time classes C" at y=389 -> state 11
-- step 110: tap "DennisParenting two kids; class is his second shift Open +" at y=462 -> state 21
-- step 111: tap "DennisParenting two kids; class is his second shift Close –" at y=462 -> state 11
-- step 112: tap "AigerimSecond year in the U.S.; strong writer, still gaining" at y=536 -> state 11
-- step 113: tap "TylerLives on campus, car, no job this term — the default th" at y=624 -> state 9
-- step 114: tap "‹ Read one" at y=796 -> state 22
-- step 115: tap "Read two: how it lands ›" at y=616 -> state 1
-- step 116: tap "Read three: the move ›" at y=616 -> state 18
-- step 117: tap "See the whole rubric ›" at y=616 -> state 19
-- step 118: tap "READ TWO How it lands" at y=390 -> state 1
-- step 119: tap "READ THREE The move" at y=390 -> state 18

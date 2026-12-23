@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-23T20:28:07+0000",
+ "crawled": "2026-12-23T20:38:43+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -5908,7 +5908,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 1829,
+   "t_click": 1811,
    "box": [
     22,
     390,
@@ -5929,7 +5929,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 2758,
+   "t_click": 2740,
    "box": [
     204,
     390,
@@ -5950,7 +5950,7 @@
    "to": 2,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 3757,
+   "t_click": 3748,
    "box": [
     22,
     390,
@@ -5971,7 +5971,7 @@
    "to": 3,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 4757,
+   "t_click": 4747,
    "box": [
     22,
     383,
@@ -5992,7 +5992,7 @@
    "to": 4,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 5402,
+   "t_click": 5391,
    "box": [
     22,
     487,
@@ -6013,7 +6013,7 @@
    "to": 5,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6032,
+   "t_click": 6022,
    "box": [
     22,
     547,
@@ -6034,7 +6034,7 @@
    "to": 6,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 6665,
+   "t_click": 6655,
    "box": [
     22,
     651,
@@ -6055,7 +6055,7 @@
    "to": 7,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 7299,
+   "t_click": 7306,
    "box": [
     22,
     805,
@@ -6076,7 +6076,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 8309,
+   "t_click": 8317,
    "box": [
     22,
     616,
@@ -6097,7 +6097,7 @@
    "to": 8,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 9220,
+   "t_click": 9230,
    "box": [
     23,
     389,
@@ -6118,7 +6118,7 @@
    "to": 9,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 9869,
+   "t_click": 9876,
    "box": [
     23,
     389,
@@ -6139,7 +6139,7 @@
    "to": 10,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 10496,
+   "t_click": 10504,
    "box": [
     23,
     462,
@@ -6160,7 +6160,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11148,
+   "t_click": 11157,
    "box": [
     23,
     462,
@@ -6181,7 +6181,7 @@
    "to": 11,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 11703,
+   "t_click": 11713,
    "box": [
     23,
     536,
@@ -6202,7 +6202,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 12352,
+   "t_click": 12360,
    "box": [
     23,
     795,
@@ -6223,7 +6223,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 13261,
+   "t_click": 13270,
    "box": [
     22,
     616,
@@ -6244,7 +6244,7 @@
    "to": 12,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 14172,
+   "t_click": 14182,
    "box": [
     22,
     375,
@@ -6265,7 +6265,7 @@
    "to": 13,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 14814,
+   "t_click": 14838,
    "box": [
     22,
     472,
@@ -6286,7 +6286,7 @@
    "to": 14,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 15447,
+   "t_click": 15471,
    "box": [
     22,
     548,
@@ -6307,7 +6307,7 @@
    "to": 15,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 16082,
+   "t_click": 16106,
    "box": [
     22,
     624,
@@ -6328,7 +6328,7 @@
    "to": 16,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 16714,
+   "t_click": 16754,
    "box": [
     22,
     700,
@@ -6349,7 +6349,7 @@
    "to": 17,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 17348,
+   "t_click": 17387,
    "box": [
     22,
     782,
@@ -6370,7 +6370,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 18357,
+   "t_click": 18382,
    "box": [
     153,
     616,
@@ -6391,7 +6391,7 @@
    "to": 18,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 19267,
+   "t_click": 19293,
    "box": [
     164,
     616,
@@ -6412,7 +6412,7 @@
    "to": 19,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 20270,
+   "t_click": 20295,
    "box": [
     172,
     616,
@@ -6433,7 +6433,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 21270,
+   "t_click": 21295,
    "box": [
     204,
     390,
@@ -6454,7 +6454,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 22180,
+   "t_click": 22206,
    "box": [
     22,
     390,
@@ -6475,7 +6475,7 @@
    "to": 7,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 23090,
+   "t_click": 23116,
    "box": [
     22,
     398,
@@ -6496,7 +6496,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 24006,
+   "t_click": 24036,
    "box": [
     22,
     616,
@@ -6517,7 +6517,7 @@
    "to": 20,
    "new_state": true,
    "needs_scroll": true,
-   "t_click": 24916,
+   "t_click": 24947,
    "box": [
     23,
     389,
@@ -6538,7 +6538,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 25569,
+   "t_click": 25609,
    "box": [
     23,
     389,
@@ -6559,7 +6559,7 @@
    "to": 21,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 26124,
+   "t_click": 26165,
    "box": [
     23,
     462,
@@ -6580,7 +6580,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 26767,
+   "t_click": 26791,
    "box": [
     23,
     462,
@@ -6601,7 +6601,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27321,
+   "t_click": 27347,
    "box": [
     23,
     536,
@@ -6622,7 +6622,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 27876,
+   "t_click": 27901,
    "box": [
     23,
     624,
@@ -6643,7 +6643,7 @@
    "to": 22,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 28431,
+   "t_click": 28457,
    "box": [
     22,
     796,
@@ -6664,7 +6664,7 @@
    "to": 17,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 29437,
+   "t_click": 29444,
    "box": [
     22,
     398,
@@ -6685,7 +6685,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 30348,
+   "t_click": 30354,
    "box": [
     153,
     616,
@@ -6706,7 +6706,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 31260,
+   "t_click": 31267,
    "box": [
     164,
     616,
@@ -6727,7 +6727,7 @@
    "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 32172,
+   "t_click": 32180,
    "box": [
     172,
     616,
@@ -6748,7 +6748,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 33084,
+   "t_click": 33096,
    "box": [
     204,
     390,
@@ -6769,7 +6769,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 33998,
+   "t_click": 34010,
    "box": [
     22,
     390,
@@ -6790,7 +6790,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 34908,
+   "t_click": 34922,
    "box": [
     22,
     616,
@@ -6811,7 +6811,7 @@
    "to": 8,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 35820,
+   "t_click": 35834,
    "box": [
     23,
     389,
@@ -6832,7 +6832,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36374,
+   "t_click": 36389,
    "box": [
     23,
     389,
@@ -6853,7 +6853,7 @@
    "to": 10,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 36928,
+   "t_click": 36944,
    "box": [
     23,
     462,
@@ -6874,7 +6874,7 @@
    "to": 9,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 37482,
+   "t_click": 37502,
    "box": [
     23,
     462,
@@ -6895,7 +6895,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38036,
+   "t_click": 38058,
    "box": [
     23,
     536,
@@ -6916,7 +6916,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 38590,
+   "t_click": 38614,
    "box": [
     23,
     795,
@@ -6937,7 +6937,7 @@
    "to": 22,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 39500,
+   "t_click": 39524,
    "box": [
     22,
     616,
@@ -6958,7 +6958,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 40410,
+   "t_click": 40437,
    "box": [
     153,
     616,
@@ -6979,7 +6979,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 41321,
+   "t_click": 41349,
    "box": [
     164,
     616,
@@ -7000,7 +7000,7 @@
    "to": 19,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 42231,
+   "t_click": 42261,
    "box": [
     172,
     616,
@@ -7021,7 +7021,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 43141,
+   "t_click": 43172,
    "box": [
     204,
     390,
@@ -7042,7 +7042,7 @@
    "to": 18,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 44051,
+   "t_click": 44085,
    "box": [
     22,
     390,
@@ -7063,7 +7063,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 44962,
+   "t_click": 44997,
    "box": [
     22,
     616,
@@ -7084,7 +7084,7 @@
    "to": 20,
    "new_state": false,
    "needs_scroll": true,
-   "t_click": 45871,
+   "t_click": 45909,
    "box": [
     23,
     389,
@@ -7105,7 +7105,7 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46425,
+   "t_click": 46464,
    "box": [
     23,
     389,
@@ -7126,7 +7126,7 @@
    "to": 21,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 46979,
+   "t_click": 47019,
    "box": [
     23,
     462,
@@ -7147,1272 +7147,12 @@
    "to": 11,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 47533,
+   "t_click": 47574,
    "box": [
     23,
     462,
     354,
     61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 60,
-   "label": "AigerimSecond year in the U.S.; strong writer, still gaining",
-   "from": 11,
-   "to": 11,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 48086,
-   "box": [
-    23,
-    536,
-    354,
-    76
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 61,
-   "label": "TylerLives on campus, car, no job this term \u2014 the default th",
-   "from": 11,
-   "to": 9,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 48640,
-   "box": [
-    23,
-    624,
-    354,
-    76
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 62,
-   "label": "\u2039 Read one",
-   "from": 9,
-   "to": 22,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 49194,
-   "box": [
-    22,
-    796,
-    124,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 63,
-   "label": "Read two: how it lands \u203a",
-   "from": 22,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 50105,
-   "box": [
-    153,
-    616,
-    225,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 64,
-   "label": "Read three: the move \u203a",
-   "from": 1,
-   "to": 18,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 51016,
-   "box": [
-    164,
-    616,
-    214,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 65,
-   "label": "See the whole rubric \u203a",
-   "from": 18,
-   "to": 19,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 51926,
-   "box": [
-    172,
-    616,
-    206,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 66,
-   "label": "READ TWO How it lands",
-   "from": 19,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 52836,
-   "box": [
-    204,
-    390,
-    174,
-    59
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 67,
-   "label": "READ THREE The move",
-   "from": 1,
-   "to": 18,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 53746,
-   "box": [
-    22,
-    390,
-    356,
-    59
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 68,
-   "label": "\u2039 Read two",
-   "from": 18,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 54656,
-   "box": [
-    22,
-    616,
-    123,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 69,
-   "label": "MarisolCarrying a 32-hour week on top of full-time classes O",
-   "from": 1,
-   "to": 8,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 55566,
-   "box": [
-    23,
-    389,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 70,
-   "label": "MarisolCarrying a 32-hour week on top of full-time classes C",
-   "from": 8,
-   "to": 9,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 56120,
-   "box": [
-    23,
-    389,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 71,
-   "label": "DennisParenting two kids; class is his second shift Open +",
-   "from": 9,
-   "to": 10,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 56674,
-   "box": [
-    23,
-    462,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 72,
-   "label": "DennisParenting two kids; class is his second shift Close \u2013",
-   "from": 10,
-   "to": 9,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 57229,
-   "box": [
-    23,
-    462,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 73,
-   "label": "AigerimSecond year in the U.S.; strong writer, still gaining",
-   "from": 9,
-   "to": 11,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 57783,
-   "box": [
-    23,
-    536,
-    354,
-    76
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 74,
-   "label": "TylerLives on campus, car, no job this term \u2014 the default th",
-   "from": 11,
-   "to": 11,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 58338,
-   "box": [
-    23,
-    795,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 75,
-   "label": "\u2039 Read one",
-   "from": 11,
-   "to": 22,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 59247,
-   "box": [
-    22,
-    616,
-    124,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 76,
-   "label": "Read two: how it lands \u203a",
-   "from": 22,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 60157,
-   "box": [
-    153,
-    616,
-    225,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 77,
-   "label": "Read three: the move \u203a",
-   "from": 1,
-   "to": 18,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 61069,
-   "box": [
-    164,
-    616,
-    214,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 78,
-   "label": "See the whole rubric \u203a",
-   "from": 18,
-   "to": 19,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 61979,
-   "box": [
-    172,
-    616,
-    206,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 79,
-   "label": "READ TWO How it lands",
-   "from": 19,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 62889,
-   "box": [
-    204,
-    390,
-    174,
-    59
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 80,
-   "label": "READ THREE The move",
-   "from": 1,
-   "to": 18,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 63799,
-   "box": [
-    22,
-    390,
-    356,
-    59
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 81,
-   "label": "\u2039 Read two",
-   "from": 18,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 64707,
-   "box": [
-    22,
-    616,
-    123,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 82,
-   "label": "MarisolCarrying a 32-hour week on top of full-time classes O",
-   "from": 1,
-   "to": 20,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 65618,
-   "box": [
-    23,
-    389,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 83,
-   "label": "MarisolCarrying a 32-hour week on top of full-time classes C",
-   "from": 20,
-   "to": 11,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 66172,
-   "box": [
-    23,
-    389,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 84,
-   "label": "DennisParenting two kids; class is his second shift Open +",
-   "from": 11,
-   "to": 21,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 66726,
-   "box": [
-    23,
-    462,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 85,
-   "label": "DennisParenting two kids; class is his second shift Close \u2013",
-   "from": 21,
-   "to": 11,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 67280,
-   "box": [
-    23,
-    462,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 86,
-   "label": "AigerimSecond year in the U.S.; strong writer, still gaining",
-   "from": 11,
-   "to": 11,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 67834,
-   "box": [
-    23,
-    536,
-    354,
-    76
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 87,
-   "label": "TylerLives on campus, car, no job this term \u2014 the default th",
-   "from": 11,
-   "to": 9,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 68388,
-   "box": [
-    23,
-    624,
-    354,
-    76
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 88,
-   "label": "\u2039 Read one",
-   "from": 9,
-   "to": 22,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 68942,
-   "box": [
-    22,
-    796,
-    124,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 89,
-   "label": "Read two: how it lands \u203a",
-   "from": 22,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 69853,
-   "box": [
-    153,
-    616,
-    225,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 90,
-   "label": "Read three: the move \u203a",
-   "from": 1,
-   "to": 18,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 70763,
-   "box": [
-    164,
-    616,
-    214,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 91,
-   "label": "See the whole rubric \u203a",
-   "from": 18,
-   "to": 19,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 71673,
-   "box": [
-    172,
-    616,
-    206,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 92,
-   "label": "READ TWO How it lands",
-   "from": 19,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 72582,
-   "box": [
-    204,
-    390,
-    174,
-    59
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 93,
-   "label": "READ THREE The move",
-   "from": 1,
-   "to": 18,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 73492,
-   "box": [
-    22,
-    390,
-    356,
-    59
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 94,
-   "label": "\u2039 Read two",
-   "from": 18,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 74403,
-   "box": [
-    22,
-    616,
-    123,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 95,
-   "label": "MarisolCarrying a 32-hour week on top of full-time classes O",
-   "from": 1,
-   "to": 8,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 75312,
-   "box": [
-    23,
-    389,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 96,
-   "label": "MarisolCarrying a 32-hour week on top of full-time classes C",
-   "from": 8,
-   "to": 9,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 75866,
-   "box": [
-    23,
-    389,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 97,
-   "label": "DennisParenting two kids; class is his second shift Open +",
-   "from": 9,
-   "to": 10,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 76420,
-   "box": [
-    23,
-    462,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 98,
-   "label": "DennisParenting two kids; class is his second shift Close \u2013",
-   "from": 10,
-   "to": 9,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 76974,
-   "box": [
-    23,
-    462,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 99,
-   "label": "AigerimSecond year in the U.S.; strong writer, still gaining",
-   "from": 9,
-   "to": 11,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 77528,
-   "box": [
-    23,
-    536,
-    354,
-    76
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 100,
-   "label": "TylerLives on campus, car, no job this term \u2014 the default th",
-   "from": 11,
-   "to": 11,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 78082,
-   "box": [
-    23,
-    795,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 101,
-   "label": "\u2039 Read one",
-   "from": 11,
-   "to": 22,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 78990,
-   "box": [
-    22,
-    616,
-    124,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 102,
-   "label": "Read two: how it lands \u203a",
-   "from": 22,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 79900,
-   "box": [
-    153,
-    616,
-    225,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 103,
-   "label": "Read three: the move \u203a",
-   "from": 1,
-   "to": 18,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 80810,
-   "box": [
-    164,
-    616,
-    214,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 104,
-   "label": "See the whole rubric \u203a",
-   "from": 18,
-   "to": 19,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 81721,
-   "box": [
-    172,
-    616,
-    206,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 105,
-   "label": "READ TWO How it lands",
-   "from": 19,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 82630,
-   "box": [
-    204,
-    390,
-    174,
-    59
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 106,
-   "label": "READ THREE The move",
-   "from": 1,
-   "to": 18,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 83541,
-   "box": [
-    22,
-    390,
-    356,
-    59
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 107,
-   "label": "\u2039 Read two",
-   "from": 18,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 84451,
-   "box": [
-    22,
-    616,
-    123,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 108,
-   "label": "MarisolCarrying a 32-hour week on top of full-time classes O",
-   "from": 1,
-   "to": 20,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 85360,
-   "box": [
-    23,
-    389,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 109,
-   "label": "MarisolCarrying a 32-hour week on top of full-time classes C",
-   "from": 20,
-   "to": 11,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 85914,
-   "box": [
-    23,
-    389,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 110,
-   "label": "DennisParenting two kids; class is his second shift Open +",
-   "from": 11,
-   "to": 21,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 86468,
-   "box": [
-    23,
-    462,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 111,
-   "label": "DennisParenting two kids; class is his second shift Close \u2013",
-   "from": 21,
-   "to": 11,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 87023,
-   "box": [
-    23,
-    462,
-    354,
-    61
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 112,
-   "label": "AigerimSecond year in the U.S.; strong writer, still gaining",
-   "from": 11,
-   "to": 11,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 87576,
-   "box": [
-    23,
-    536,
-    354,
-    76
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 113,
-   "label": "TylerLives on campus, car, no job this term \u2014 the default th",
-   "from": 11,
-   "to": 9,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 88130,
-   "box": [
-    23,
-    624,
-    354,
-    76
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 114,
-   "label": "\u2039 Read one",
-   "from": 9,
-   "to": 22,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 88685,
-   "box": [
-    22,
-    796,
-    124,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 115,
-   "label": "Read two: how it lands \u203a",
-   "from": 22,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 89595,
-   "box": [
-    153,
-    616,
-    225,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 116,
-   "label": "Read three: the move \u203a",
-   "from": 1,
-   "to": 18,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 90506,
-   "box": [
-    164,
-    616,
-    214,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 117,
-   "label": "See the whole rubric \u203a",
-   "from": 18,
-   "to": 19,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 91416,
-   "box": [
-    172,
-    616,
-    206,
-    44
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 118,
-   "label": "READ TWO How it lands",
-   "from": 19,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 92326,
-   "box": [
-    204,
-    390,
-    174,
-    59
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 119,
-   "label": "READ THREE The move",
-   "from": 1,
-   "to": 18,
-   "new_state": false,
-   "needs_scroll": true,
-   "t_click": 93236,
-   "box": [
-    22,
-    390,
-    356,
-    59
    ],
    "text_changed": true,
    "oneshot_sounds": [],
@@ -8624,7 +7364,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1830.6999999999825,
+  "first_gesture_ms": 1813.3999999999942,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

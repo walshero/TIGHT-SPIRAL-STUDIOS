@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — who-holds-the-room.html
 
-build who-holds-the-room.html · md5 d18be70c9079232164df43fea8675bc3 · crawled 2026-12-23T20:28:07+0000 · viewport 400x840
+build who-holds-the-room.html · md5 d18be70c9079232164df43fea8675bc3 · crawled 2026-12-23T20:38:43+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -853,66 +853,6 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
 - step 57: pressed "MarisolCarrying a 32-hour week on top of full-time classes C" -> state 11. Heard: no sound. Announced: nothing announced
 - step 58: pressed "DennisParenting two kids; class is his second shift Open +" -> state 21. Heard: no sound. Announced: nothing announced
 - step 59: pressed "DennisParenting two kids; class is his second shift Close –" -> state 11. Heard: no sound. Announced: nothing announced
-- step 60: pressed "AigerimSecond year in the U.S.; strong writer, still gaining" -> state 11. Heard: no sound. Announced: nothing announced
-- step 61: pressed "TylerLives on campus, car, no job this term — the default th" -> state 9. Heard: no sound. Announced: nothing announced
-- step 62: pressed "‹ Read one" -> state 22. Heard: no sound. Announced: nothing announced
-- step 63: pressed "Read two: how it lands ›" -> state 1. Heard: no sound. Announced: nothing announced
-- step 64: pressed "Read three: the move ›" -> state 18. Heard: no sound. Announced: nothing announced
-- step 65: pressed "See the whole rubric ›" -> state 19. Heard: no sound. Announced: nothing announced
-- step 66: pressed "READ TWO How it lands" -> state 1. Heard: no sound. Announced: nothing announced
-- step 67: pressed "READ THREE The move" -> state 18. Heard: no sound. Announced: nothing announced
-- step 68: pressed "‹ Read two" -> state 1. Heard: no sound. Announced: nothing announced
-- step 69: pressed "MarisolCarrying a 32-hour week on top of full-time classes O" -> state 8. Heard: no sound. Announced: nothing announced
-- step 70: pressed "MarisolCarrying a 32-hour week on top of full-time classes C" -> state 9. Heard: no sound. Announced: nothing announced
-- step 71: pressed "DennisParenting two kids; class is his second shift Open +" -> state 10. Heard: no sound. Announced: nothing announced
-- step 72: pressed "DennisParenting two kids; class is his second shift Close –" -> state 9. Heard: no sound. Announced: nothing announced
-- step 73: pressed "AigerimSecond year in the U.S.; strong writer, still gaining" -> state 11. Heard: no sound. Announced: nothing announced
-- step 74: pressed "TylerLives on campus, car, no job this term — the default th" -> state 11. Heard: no sound. Announced: nothing announced
-- step 75: pressed "‹ Read one" -> state 22. Heard: no sound. Announced: nothing announced
-- step 76: pressed "Read two: how it lands ›" -> state 1. Heard: no sound. Announced: nothing announced
-- step 77: pressed "Read three: the move ›" -> state 18. Heard: no sound. Announced: nothing announced
-- step 78: pressed "See the whole rubric ›" -> state 19. Heard: no sound. Announced: nothing announced
-- step 79: pressed "READ TWO How it lands" -> state 1. Heard: no sound. Announced: nothing announced
-- step 80: pressed "READ THREE The move" -> state 18. Heard: no sound. Announced: nothing announced
-- step 81: pressed "‹ Read two" -> state 1. Heard: no sound. Announced: nothing announced
-- step 82: pressed "MarisolCarrying a 32-hour week on top of full-time classes O" -> state 20. Heard: no sound. Announced: nothing announced
-- step 83: pressed "MarisolCarrying a 32-hour week on top of full-time classes C" -> state 11. Heard: no sound. Announced: nothing announced
-- step 84: pressed "DennisParenting two kids; class is his second shift Open +" -> state 21. Heard: no sound. Announced: nothing announced
-- step 85: pressed "DennisParenting two kids; class is his second shift Close –" -> state 11. Heard: no sound. Announced: nothing announced
-- step 86: pressed "AigerimSecond year in the U.S.; strong writer, still gaining" -> state 11. Heard: no sound. Announced: nothing announced
-- step 87: pressed "TylerLives on campus, car, no job this term — the default th" -> state 9. Heard: no sound. Announced: nothing announced
-- step 88: pressed "‹ Read one" -> state 22. Heard: no sound. Announced: nothing announced
-- step 89: pressed "Read two: how it lands ›" -> state 1. Heard: no sound. Announced: nothing announced
-- step 90: pressed "Read three: the move ›" -> state 18. Heard: no sound. Announced: nothing announced
-- step 91: pressed "See the whole rubric ›" -> state 19. Heard: no sound. Announced: nothing announced
-- step 92: pressed "READ TWO How it lands" -> state 1. Heard: no sound. Announced: nothing announced
-- step 93: pressed "READ THREE The move" -> state 18. Heard: no sound. Announced: nothing announced
-- step 94: pressed "‹ Read two" -> state 1. Heard: no sound. Announced: nothing announced
-- step 95: pressed "MarisolCarrying a 32-hour week on top of full-time classes O" -> state 8. Heard: no sound. Announced: nothing announced
-- step 96: pressed "MarisolCarrying a 32-hour week on top of full-time classes C" -> state 9. Heard: no sound. Announced: nothing announced
-- step 97: pressed "DennisParenting two kids; class is his second shift Open +" -> state 10. Heard: no sound. Announced: nothing announced
-- step 98: pressed "DennisParenting two kids; class is his second shift Close –" -> state 9. Heard: no sound. Announced: nothing announced
-- step 99: pressed "AigerimSecond year in the U.S.; strong writer, still gaining" -> state 11. Heard: no sound. Announced: nothing announced
-- step 100: pressed "TylerLives on campus, car, no job this term — the default th" -> state 11. Heard: no sound. Announced: nothing announced
-- step 101: pressed "‹ Read one" -> state 22. Heard: no sound. Announced: nothing announced
-- step 102: pressed "Read two: how it lands ›" -> state 1. Heard: no sound. Announced: nothing announced
-- step 103: pressed "Read three: the move ›" -> state 18. Heard: no sound. Announced: nothing announced
-- step 104: pressed "See the whole rubric ›" -> state 19. Heard: no sound. Announced: nothing announced
-- step 105: pressed "READ TWO How it lands" -> state 1. Heard: no sound. Announced: nothing announced
-- step 106: pressed "READ THREE The move" -> state 18. Heard: no sound. Announced: nothing announced
-- step 107: pressed "‹ Read two" -> state 1. Heard: no sound. Announced: nothing announced
-- step 108: pressed "MarisolCarrying a 32-hour week on top of full-time classes O" -> state 20. Heard: no sound. Announced: nothing announced
-- step 109: pressed "MarisolCarrying a 32-hour week on top of full-time classes C" -> state 11. Heard: no sound. Announced: nothing announced
-- step 110: pressed "DennisParenting two kids; class is his second shift Open +" -> state 21. Heard: no sound. Announced: nothing announced
-- step 111: pressed "DennisParenting two kids; class is his second shift Close –" -> state 11. Heard: no sound. Announced: nothing announced
-- step 112: pressed "AigerimSecond year in the U.S.; strong writer, still gaining" -> state 11. Heard: no sound. Announced: nothing announced
-- step 113: pressed "TylerLives on campus, car, no job this term — the default th" -> state 9. Heard: no sound. Announced: nothing announced
-- step 114: pressed "‹ Read one" -> state 22. Heard: no sound. Announced: nothing announced
-- step 115: pressed "Read two: how it lands ›" -> state 1. Heard: no sound. Announced: nothing announced
-- step 116: pressed "Read three: the move ›" -> state 18. Heard: no sound. Announced: nothing announced
-- step 117: pressed "See the whole rubric ›" -> state 19. Heard: no sound. Announced: nothing announced
-- step 118: pressed "READ TWO How it lands" -> state 1. Heard: no sound. Announced: nothing announced
-- step 119: pressed "READ THREE The move" -> state 18. Heard: no sound. Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT SILENT

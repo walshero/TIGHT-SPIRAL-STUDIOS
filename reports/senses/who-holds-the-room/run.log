@@ -12,14 +12,13 @@ goal-selftest:   ok   route idle   reached=False
 goal-selftest:   ok   route typed  reached=True 
 goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
 goal-selftest: GOAL SELF-TEST PASSED
-access-selftest: /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/studio-senses/access-probe.py:182: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-access-selftest:   return [0.2126 * lin[r] + 0.7152 * lin[g] + 0.0722 * lin[b] for r, g, b in im.getdata()]
 access-selftest:   FAIL access-bad.html    expect ['A2', 'A4', 'A5', 'A9', 'R', 'T'] got ['A2', 'A4', 'A5', 'R', 'T']
 access-selftest:        A5 MOTION_IGNORES_REDUCE 8.6% of the screen moved in 1.5 s with no input while the phone asked for reduced motion (div.spin); WCAG 2.3.3, GAG "hide background movement"
 access-selftest:        A4 DRAG_ONLY div#knob is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
 access-selftest:        R REFLOW_320 the page is 740 px wide at a 320 px screen, so a zoomed-in reader scrolls sideways; WCAG 1.4.10
 access-selftest:        A2 COLOUR_ONLY span.chip and span.chip (difference 101 in full colour, 16 for red-green colour blindness): the same shape, size and words, told apart only by colour; WCAG 1.4.1
 access-selftest:        T TEXT_SPACING 1 box(es) cut their words off when a reader widens text spacing: div.cap "A box that holds two lines"; WCAG 1.4.12
+access-selftest:        flash {"flash_frames": {"source": "screencast", "at_rest": 150, "after_tap": 0}, "flashes_per_second_max": 0, "flash_note": null}
 access-selftest:   ok   access-good.html   expect none got none
 access-selftest: ACCESS SELF-TEST FAILED
 safari-selftest:   ok   safari-bad.html    expect ['S1', 'S2', 'S3'] got ['S1', 'S2', 'S3']
@@ -27,7 +26,7 @@ safari-selftest:   ok   safari-good.html   expect none got none
 safari-selftest: SAFARI SELF-TEST PASSED
 == STUDIO SENSES  ./who-holds-the-room.html
   SENSES CRAWL  who-holds-the-room.html  md5 d18be70c9079232164df43fea8675bc3
-    states 23 · steps 120 · audio sources 0 · page errors 0 · external requests 0
+    states 23 · steps 60 · audio sources 0 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/who-holds-the-room/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- goal routes
@@ -37,13 +36,13 @@ safari-selftest: SAFARI SELF-TEST PASSED
   VERDICT  SILENT
     fact  note: No audio source and no media element started in the crawl.
 -- fingers play
-  STUDIO FINGERS · PLAY  who-holds-the-room.html  md5 d18be70c9079232164df43fea8675bc3  (120 taps, 23 states)
+  STUDIO FINGERS · PLAY  who-holds-the-room.html  md5 d18be70c9079232164df43fea8675bc3  (60 taps, 23 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  who-holds-the-room.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 731  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 729  p50 16.7 ms  p95 16.8 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -74,6 +73,6 @@ safari-selftest: SAFARI SELF-TEST PASSED
     === 0 of 1 at HALT ===
 -- personas
   PERSONAS  who-holds-the-room.html  md5 d18be70c9079232164df43fea8675bc3
-    sighted.md 289 lines · ear.md 252 lines · fingers-states.json: 0 under-floor targets across 23 states
+    sighted.md 229 lines · ear.md 192 lines · fingers-states.json: 0 under-floor targets across 23 states
 == SENSES: PASS  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/who-holds-the-room; they predict, the founder's play grades)
 exit=0
