@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — who-holds-the-room.html
 
-build who-holds-the-room.html · md5 d18be70c9079232164df43fea8675bc3 · crawled 2026-12-23T20:38:43+0000 · viewport 400x840
+build who-holds-the-room.html · md5 d18be70c9079232164df43fea8675bc3 · crawled 2026-12-23T20:46:15+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

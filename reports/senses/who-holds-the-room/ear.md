@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — who-holds-the-room.html
 
-build who-holds-the-room.html · md5 d18be70c9079232164df43fea8675bc3 · crawled 2026-12-23T20:38:43+0000 · viewport 400x840
+build who-holds-the-room.html · md5 d18be70c9079232164df43fea8675bc3 · crawled 2026-12-23T20:46:15+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
