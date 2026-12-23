@@ -6,6 +6,9 @@
   "looping_animations_under_reduce": [],
   "drag_only": [],
   "page_gestures": [],
-  "scroll_width_at_320": 320
+  "scroll_width_at_320": 320,
+  "flash_sample_fps": 9.6,
+  "flashes_per_second_max": 0,
+  "text_spacing_cut": []
  }
 }

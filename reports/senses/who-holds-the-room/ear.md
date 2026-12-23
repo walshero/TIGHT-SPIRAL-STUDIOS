@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — who-holds-the-room.html
 
-build who-holds-the-room.html · md5 d18be70c9079232164df43fea8675bc3 · crawled 2026-12-22T20:14:43+0000 · viewport 400x840
+build who-holds-the-room.html · md5 d18be70c9079232164df43fea8675bc3 · crawled 2026-12-23T20:28:07+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -19,7 +19,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -54,7 +54,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -87,7 +87,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -121,7 +121,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -155,7 +155,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -189,7 +189,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -223,7 +223,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -257,7 +257,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -291,7 +291,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -324,7 +324,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -357,7 +357,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -390,7 +390,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -423,7 +423,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -458,7 +458,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -493,7 +493,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -528,7 +528,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -563,7 +563,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -598,7 +598,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -633,7 +633,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -667,7 +667,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -699,7 +699,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -732,7 +732,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion
@@ -765,7 +765,7 @@ Tab stops: The studio -> The cabinet -> READ ONE Who holds power -> READ TWO How
   - link "The cabinet":
     - /url: arcade.html
     - text: Cabinet
-- paragraph: Last updated December 22, 2026 · v3 d25ebb4
+- paragraph: Last updated December 23, 2026 · v3 d25ebb4
 - main:
   - img "A round table seen from above. One tall chair sits at the head; one chair has been pushed back from the table; light from a doorway falls across one side."
   - paragraph: Tight Spiral Productions · MassBay iSLO 5 — Diversity, Equity & Inclusion

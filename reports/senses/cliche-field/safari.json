@@ -1,0 +1,70 @@
+{
+ "build": "./cliche-field.html",
+ "warns": [],
+ "info": {
+  "chromium": {
+   "first": {
+    "inview": [
+     "Enter the field",
+     "Turn left",
+     "Turn right",
+     "Beam \u00b7 hold to keep",
+     "Thrust",
+     "Fire",
+     "Hyperspace"
+    ],
+    "all": [
+     "Enter the field",
+     "Turn left",
+     "Turn right",
+     "Beam \u00b7 hold to keep",
+     "Thrust",
+     "Fire",
+     "Hyperspace"
+    ],
+    "sw": 405
+   },
+   "errors": [],
+   "tap": {
+    "label": "Enter the field",
+    "x": 202.5,
+    "y": 561.25
+   },
+   "moved": 0.38143435511856566
+  },
+  "webkit": {
+   "first": {
+    "inview": [
+     "Enter the field",
+     "Turn left",
+     "Turn right",
+     "Beam \u00b7 hold to keep",
+     "Thrust",
+     "Fire",
+     "Hyperspace"
+    ],
+    "all": [
+     "Enter the field",
+     "Turn left",
+     "Turn right",
+     "Beam \u00b7 hold to keep",
+     "Thrust",
+     "Fire",
+     "Hyperspace"
+    ],
+    "sw": 404
+   },
+   "errors": [],
+   "tap": {
+    "label": "Enter the field",
+    "x": 195,
+    "y": 562.140625
+   },
+   "moved": 0.33111625216888374
+  },
+  "size": [
+   390,
+   664
+  ]
+ }
+}

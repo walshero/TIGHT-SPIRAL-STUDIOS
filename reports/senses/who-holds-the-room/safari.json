@@ -1,0 +1,52 @@
+{
+ "build": "./who-holds-the-room.html",
+ "warns": [],
+ "info": {
+  "chromium": {
+   "first": {
+    "inview": [],
+    "all": [
+     "Read oneWho holds power",
+     "Read twoHow it lands",
+     "Read threeThe move",
+     "has reliable transportation and can get ",
+     "has hours free of paid work whenever the",
+     "has no children or family members depend",
+     "is confident speaking up and negotiating",
+     "can organize a group without having been",
+     "Read the structure",
+     "Read two: how it lands \u203a"
+    ],
+    "sw": 390
+   },
+   "errors": [],
+   "tap": null,
+   "moved": null
+  },
+  "webkit": {
+   "first": {
+    "inview": [],
+    "all": [
+     "Read oneWho holds power",
+     "Read twoHow it lands",
+     "Read threeThe move",
+     "has reliable transportation and can get ",
+     "has hours free of paid work whenever the",
+     "has no children or family members depend",
+     "is confident speaking up and negotiating",
+     "can organize a group without having been",
+     "Read the structure",
+     "Read two: how it lands \u203a"
+    ],
+    "sw": 390
+   },
+   "errors": [],
+   "tap": null,
+   "moved": null
+  },
+  "size": [
+   390,
+   664
+  ]
+ }
+}

@@ -6,7 +6,7 @@
   "width": 400,
   "height": 840
  },
- "crawled": "2026-12-22T19:57:56+0000",
+ "crawled": "2026-12-23T20:28:34+0000",
  "tool": "senses-crawl.py v2.1",
  "states": [
   {
@@ -234,7 +234,7 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 22, 2026\n\u00b7 v15 75e938c\n\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Field LAB\n\nEverything drifting out there looks the same. Some of it is tired clich\u00e9. Some of it is the living line of a story. Nothing is color-coded. You have to read.\n\nThink it's a clich\u00e9? Fire \u2014 it drops onto the pile of dead language below.\nThink it's a living line? Beam it in (hold \u2193) and keep holding to lock it into your story. The beam holds a phrase safely up close so you can read it \u2014 not a keeper? Let go.\nA clich\u00e9 that touches your ship costs shields. Recover all six lines to win. Watch for a golden line.\n\nTurn \u2190\u2192\nThrust \u2191\nBeam \u00b7 hold to keep \u2193\nFire Space\nHyperspace Shift\nENTER THE FIELD\n\nIt drifts slowly. Read first. Fire or beam second.\n\n\u2039 CABINET\nBack\nHome\n\u21ba\n\u21bb\nBEAM\nTHRUST\nFIRE\nHYPER",
+   "text": "Studio\nCabinet\n\nLast updated December 23, 2026\n\u00b7 v15 75e938c\n\nTIGHT SPIRAL STUDIOS\nClich\u00e9 Field LAB\n\nEverything drifting out there looks the same. Some of it is tired clich\u00e9. Some of it is the living line of a story. Nothing is color-coded. You have to read.\n\nThink it's a clich\u00e9? Fire \u2014 it drops onto the pile of dead language below.\nThink it's a living line? Beam it in (hold \u2193) and keep holding to lock it into your story. The beam holds a phrase safely up close so you can read it \u2014 not a keeper? Let go.\nA clich\u00e9 that touches your ship costs shields. Recover all six lines to win. Watch for a golden line.\n\nTurn \u2190\u2192\nThrust \u2191\nBeam \u00b7 hold to keep \u2193\nFire Space\nHyperspace Shift\nENTER THE FIELD\n\nIt drifts slowly. Read first. Fire or beam second.\n\n\u2039 CABINET\nBack\nHome\n\u21ba\n\u21bb\nBEAM\nTHRUST\nFIRE\nHYPER",
    "headings": [
     "Clich\u00e9 Field LAB"
    ]
@@ -446,13 +446,13 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 22, 2026\n\u00b7 v15 75e938c\n\nCLEARED100\nSTORY5/6\nSHIELDS\nTIGHT SPIRAL STUDIOS \u00b7 RECOGNITION BUILD\n\u2039 CABINET\nBack\nHome\n\u21ba\n\u21bb\nBEAM\nTHRUST\nFIRE\nHYPER",
+   "text": "Studio\nCabinet\n\nLast updated December 23, 2026\n\u00b7 v15 75e938c\n\nCLEARED100\nSTORY5/6\nSHIELDS\nTIGHT SPIRAL STUDIOS \u00b7 RECOGNITION BUILD\n\u2039 CABINET\nBack\nHome\n\u21ba\n\u21bb\nBEAM\nTHRUST\nFIRE\nHYPER",
    "headings": []
   },
   {
    "n": 2,
    "sig": "c01379f69d45",
-   "reached_by": "step 6: Hyperspace",
+   "reached_by": "step 3: Fire",
    "png": "states/02.png",
    "aria": "states/02.aria.txt",
    "screen": "",
@@ -648,7 +648,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 208,
-     "y": 742,
+     "y": 741,
      "w": 82,
      "h": 82,
      "hw": 82,
@@ -666,7 +666,7 @@
      "chrome": false,
      "scrollable": false,
      "x": 302,
-     "y": 761,
+     "y": 762,
      "w": 84,
      "h": 62,
      "hw": 84,
@@ -674,7 +674,7 @@
      "inView": true
     }
    ],
-   "text": "Studio\nCabinet\n\nLast updated December 22, 2026\n\u00b7 v15 75e938c\n\nSTORY RECOVERED\nYou win\n\n\u201cThe bell rang. No one moved. She set down the chalk. One word waited on the board. A student read it twice. The room felt larger.\u201d\n\nYou cleared 145 and kept 9 shields. Clich\u00e9s piled: 1.\n\nPLAY AGAIN\n\u2039 CABINET\nBack\nHome\n\u21ba\n\u21bb\nBEAM\nTHRUST\nFIRE\nHYPER",
+   "text": "Studio\nCabinet\n\nLast updated December 23, 2026\n\u00b7 v15 75e938c\n\nSTORY RECOVERED\nYou win\n\n\u201cThe bell rang. No one moved. She set down the chalk. One word waited on the board. A student read it twice. The room felt larger.\u201d\n\nYou cleared 145 and kept 9 shields. Clich\u00e9s piled: 1.\n\nPLAY AGAIN\n\u2039 CABINET\nBack\nHome\n\u21ba\n\u21bb\nBEAM\nTHRUST\nFIRE\nHYPER",
    "headings": [
     "You win"
    ]
@@ -688,7 +688,7 @@
    "to": 0,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 1482,
+   "t_click": 1499,
    "box": [
     310,
     574,
@@ -709,7 +709,7 @@
    "to": 1,
    "new_state": true,
    "needs_scroll": false,
-   "t_click": 2038,
+   "t_click": 2056,
    "box": [
     89,
     611,
@@ -730,7 +730,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 2707,
+   "t_click": 2745,
    "box": [
     288,
     648,
@@ -748,10 +748,10 @@
    "n": 3,
    "label": "Fire",
    "from": 1,
-   "to": 1,
-   "new_state": false,
+   "to": 2,
+   "new_state": true,
    "needs_scroll": false,
-   "t_click": 3260,
+   "t_click": 3299,
    "box": [
     208,
     742,
@@ -767,75 +767,12 @@
   },
   {
    "n": 4,
-   "label": "Turn left",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 3815,
-   "box": [
-    14,
-    762,
-    62,
-    62
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 5,
-   "label": "Turn right",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 4371,
-   "box": [
-    88,
-    762,
-    62,
-    62
-   ],
-   "text_changed": false,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 6,
-   "label": "Hyperspace",
-   "from": 1,
-   "to": 2,
-   "new_state": true,
-   "needs_scroll": false,
-   "t_click": 4926,
-   "box": [
-    302,
-    762,
-    84,
-    62
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
-   "n": 7,
    "label": "PLAY AGAIN",
    "from": 2,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 5559,
+   "t_click": 3937,
    "box": [
     113,
     542,
@@ -850,13 +787,97 @@
    "vibrate": []
   },
   {
+   "n": 5,
+   "label": "Turn left",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 4491,
+   "box": [
+    14,
+    762,
+    62,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 6,
+   "label": "Turn right",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 5046,
+   "box": [
+    88,
+    762,
+    62,
+    62
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 7,
+   "label": "Hyperspace",
+   "from": 1,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 5600,
+   "box": [
+    302,
+    762,
+    84,
+    62
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
    "n": 8,
+   "label": "PLAY AGAIN",
+   "from": 2,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 6155,
+   "box": [
+    113,
+    542,
+    173,
+    44
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 9,
    "label": "Fire",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6115,
+   "t_click": 6708,
    "box": [
     208,
     742,
@@ -871,13 +892,13 @@
    "vibrate": []
   },
   {
-   "n": 9,
+   "n": 10,
    "label": "Hyperspace",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 6667,
+   "t_click": 7261,
    "box": [
     302,
     762,
@@ -892,37 +913,16 @@
    "vibrate": []
   },
   {
-   "n": 10,
-   "label": "Fire",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 7220,
-   "box": [
-    208,
-    742,
-    82,
-    82
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
    "n": 11,
    "label": "Fire",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 7773,
+   "t_click": 7814,
    "box": [
     208,
-    741,
+    742,
     82,
     82
    ],
@@ -940,7 +940,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8325,
+   "t_click": 8369,
    "box": [
     208,
     741,
@@ -961,7 +961,28 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 8880,
+   "t_click": 8924,
+   "box": [
+    208,
+    741,
+    82,
+    82
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 14,
+   "label": "Fire",
+   "from": 1,
+   "to": 1,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 9477,
    "box": [
     208,
     741,
@@ -976,13 +997,13 @@
    "vibrate": []
   },
   {
-   "n": 14,
+   "n": 15,
    "label": "Beam \u00b7 hold to keep",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9433,
+   "t_click": 10031,
    "box": [
     310,
     574,
@@ -997,13 +1018,13 @@
    "vibrate": []
   },
   {
-   "n": 15,
+   "n": 16,
    "label": "Thrust",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 9986,
+   "t_click": 10585,
    "box": [
     288,
     648,
@@ -1018,13 +1039,13 @@
    "vibrate": []
   },
   {
-   "n": 16,
+   "n": 17,
    "label": "Turn left",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 10538,
+   "t_click": 11139,
    "box": [
     14,
     762,
@@ -1039,13 +1060,13 @@
    "vibrate": []
   },
   {
-   "n": 17,
+   "n": 18,
    "label": "Turn right",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11090,
+   "t_click": 11692,
    "box": [
     88,
     762,
@@ -1060,13 +1081,13 @@
    "vibrate": []
   },
   {
-   "n": 18,
+   "n": 19,
    "label": "Hyperspace",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 11643,
+   "t_click": 12245,
    "box": [
     302,
     762,
@@ -1081,37 +1102,16 @@
    "vibrate": []
   },
   {
-   "n": 19,
-   "label": "Fire",
-   "from": 1,
-   "to": 1,
-   "new_state": false,
-   "needs_scroll": false,
-   "t_click": 12194,
-   "box": [
-    208,
-    742,
-    82,
-    82
-   ],
-   "text_changed": true,
-   "oneshot_sounds": [],
-   "loops_started": 0,
-   "media": [],
-   "live": [],
-   "vibrate": []
-  },
-  {
    "n": 20,
    "label": "Fire",
    "from": 1,
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 12749,
+   "t_click": 12799,
    "box": [
     208,
-    741,
+    742,
     82,
     82
    ],
@@ -1129,7 +1129,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 13303,
+   "t_click": 13352,
    "box": [
     208,
     741,
@@ -1150,7 +1150,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 13855,
+   "t_click": 13905,
    "box": [
     310,
     574,
@@ -1171,7 +1171,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14408,
+   "t_click": 14457,
    "box": [
     288,
     648,
@@ -1192,7 +1192,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 14963,
+   "t_click": 15010,
    "box": [
     14,
     762,
@@ -1213,7 +1213,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 15516,
+   "t_click": 15563,
    "box": [
     88,
     762,
@@ -1234,7 +1234,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16070,
+   "t_click": 16116,
    "box": [
     302,
     762,
@@ -1255,7 +1255,7 @@
    "to": 1,
    "new_state": false,
    "needs_scroll": false,
-   "t_click": 16622,
+   "t_click": 16669,
    "box": [
     208,
     742,
@@ -1472,7 +1472,7 @@
   "control": null
  },
  "audio": {
-  "first_gesture_ms": 1483.7000000000116,
+  "first_gesture_ms": 1501.6999999999534,
   "contexts": 0,
   "peak_linear": 0,
   "rms_max_dbfs": -120,

@@ -1,0 +1,51 @@
+{
+ "build": "./the-console.html",
+ "warns": [],
+ "info": {
+  "chromium": {
+   "first": {
+    "inview": [
+     "Clock in"
+    ],
+    "all": [
+     "Clock in",
+     "About the photos",
+     "Back"
+    ],
+    "sw": 390
+   },
+   "errors": [],
+   "tap": {
+    "label": "Clock in",
+    "x": 195,
+    "y": 505.703125
+   },
+   "moved": 0.7304800462695199
+  },
+  "webkit": {
+   "first": {
+    "inview": [
+     "Clock in",
+     "About the photos"
+    ],
+    "all": [
+     "Clock in",
+     "About the photos",
+     "Back"
+    ],
+    "sw": 390
+   },
+   "errors": [],
+   "tap": {
+    "label": "Clock in",
+    "x": 194.99999237060547,
+    "y": 502.3837127685547
+   },
+   "moved": 0.5060728744939271
+  },
+  "size": [
+   390,
+   664
+  ]
+ }
+}

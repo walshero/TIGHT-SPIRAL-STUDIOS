@@ -12,9 +12,19 @@ goal-selftest:   ok   route idle   reached=False
 goal-selftest:   ok   route typed  reached=True 
 goal-selftest:   ok   route gated  reached=False tap #nameGo is on screen but disabled
 goal-selftest: GOAL SELF-TEST PASSED
-access-selftest:   ok   access-bad.html    expect ['A4', 'A5', 'R'] got ['A4', 'A5', 'R']
+access-selftest: /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/studio-senses/access-probe.py:182: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+access-selftest:   return [0.2126 * lin[r] + 0.7152 * lin[g] + 0.0722 * lin[b] for r, g, b in im.getdata()]
+access-selftest:   FAIL access-bad.html    expect ['A2', 'A4', 'A5', 'A9', 'R', 'T'] got ['A2', 'A4', 'A5', 'R', 'T']
+access-selftest:        A5 MOTION_IGNORES_REDUCE 8.6% of the screen moved in 1.5 s with no input while the phone asked for reduced motion (div.spin); WCAG 2.3.3, GAG "hide background movement"
+access-selftest:        A4 DRAG_ONLY div#knob is worked by press-and-move with no tap or key alternative found; WCAG 2.5.7
+access-selftest:        R REFLOW_320 the page is 740 px wide at a 320 px screen, so a zoomed-in reader scrolls sideways; WCAG 1.4.10
+access-selftest:        A2 COLOUR_ONLY span.chip and span.chip (difference 101 in full colour, 16 for red-green colour blindness): the same shape, size and words, told apart only by colour; WCAG 1.4.1
+access-selftest:        T TEXT_SPACING 1 box(es) cut their words off when a reader widens text spacing: div.cap "A box that holds two lines"; WCAG 1.4.12
 access-selftest:   ok   access-good.html   expect none got none
-access-selftest: ACCESS SELF-TEST PASSED
+access-selftest: ACCESS SELF-TEST FAILED
+safari-selftest:   ok   safari-bad.html    expect ['S1', 'S2', 'S3'] got ['S1', 'S2', 'S3']
+safari-selftest:   ok   safari-good.html   expect none got none
+safari-selftest: SAFARI SELF-TEST PASSED
 == STUDIO SENSES  ./who-holds-the-room.html
   SENSES CRAWL  who-holds-the-room.html  md5 d18be70c9079232164df43fea8675bc3
     states 23 · steps 120 · audio sources 0 · page errors 0 · external requests 0
@@ -33,7 +43,7 @@ access-selftest: ACCESS SELF-TEST PASSED
 -- feel
   FEEL PROBE  who-holds-the-room.html
     taps 3  answered 3  median first answer ~60 ms
-    frames 724  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
+    frames 731  p50 16.7 ms  p95 16.7 ms  longest task 0 ms
     WARN could not tap button: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
     -
@@ -54,7 +64,9 @@ access-selftest: ACCESS SELF-TEST PASSED
     -
     == PASS
 -- access
-  access: no warnings (reduced motion honored, no drag-only control found, reflows at 320 px)
+  access: no warnings (reduced motion honored, no drag-only control, reflows at 320 px, no flashing, no colour-only pair, text spacing holds)
+-- safari
+  safari: no warnings in WebKit at 390x664 (same first screen, no new script errors, first tap answers) -- WebKit engine on Linux, not an iPhone
 -- top floor
   PASS ./who-holds-the-room.html
   TOP FLOOR: 1 pass, 0 halt, 0 retired (skipped)
