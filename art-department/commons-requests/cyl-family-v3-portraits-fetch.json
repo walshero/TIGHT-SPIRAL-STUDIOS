@@ -1,0 +1,30 @@
+{
+ "mode": "fetch",
+ "width": 600,
+ "files": {
+  "kennedy_1": "File:John F. Kennedy, White House color photo portrait.jpg",
+  "kennedy_2": "File:Jfk2.jpg",
+  "nixon_1": "File:Richard Nixon presidential portrait.jpg",
+  "nixon_2": "File:Richard M. Nixon, ca. 1935 - 1982 - NARA - 530679.jpg",
+  "nixon_3": "File:Vice President Richard Nixon.jpg",
+  "lbj_1": "File:37 Lyndon Johnson 3x4.jpg",
+  "lbj_2": "File:Lyndon B. Johnson, photo portrait, leaning on chair, color.jpg",
+  "goldwater_1": "File:Barry Goldwater photo1962.jpg",
+  "goldwater_2": "File:Barry Goldwater.jpg",
+  "humphrey_1": "File:Hubert Humphrey crop.jpg",
+  "humphrey_2": "File:Hubert H. Humphrey.jpg",
+  "humphrey_3": "File:Hubert Humphrey vice presidential portrait.jpg",
+  "wallace_1": "File:George C Wallace.jpg",
+  "wallace_2": "File:George Wallace.jpg",
+  "wallace_3": "File:George C. Wallace.jpg",
+  "obama_1": "File:President Barack Obama.jpg",
+  "obama_2": "File:Official portrait of Barack Obama.jpg",
+  "romney_1": "File:Mitt Romney by Gage Skidmore 7.jpg",
+  "romney_2": "File:Mitt Romney by Gage Skidmore 6.jpg",
+  "clinton_1": "File:Hillary Clinton official Secretary of State portrait crop.jpg",
+  "clinton_2": "File:Hillary Rodham Clinton-Secretary of State portrait crop.jpg",
+  "trump_1": "File:Donald Trump official portrait.jpg",
+  "biden_1": "File:Official portrait of Vice President Joe Biden.jpg",
+  "biden_2": "File:Joe Biden official portrait 2013.jpg"
+ }
+}
