@@ -1,10 +1,11 @@
 {
  "build": "review-rewilder.html",
- "md5": "3afc413519d50f2a02c81d304aed282c",
+ "md5": "da6ebd282797b23e1df340d53e09d987",
  "halt": [
-  "E2 MUTE WORKS  pressing \"Sound on\" left the speaker at -25.6 dBFS (floor -70). [CITED] WCAG 2.2 SC 1.4.2."
+  "E2 MUTE WORKS  pressing \"Sound on\" left the speaker at -35.1 dBFS (floor -70). [CITED] WCAG 2.2 SC 1.4.2."
  ],
  "warn": [
+  "E2 MUTE RESTORE  second press gave -32.6 dBFS against -20.5 before muting.",
   "E4 SOUND ALONE  step 2 \"Lens: show what each thing does\": sound, no visible change, no announcement. [CITED] XAG 104.",
   "E4 SOUND ALONE  step 3 \"Menu: Rewilder, Lab build\": sound, no visible change, no announcement. [CITED] XAG 104.",
   "E4 SOUND ALONE  step 4 \"Lens: show what each thing does\": sound, no visible change, no announcement. [CITED] XAG 104.",
@@ -18,9 +19,9 @@
    "found": true,
    "control": "Sound on",
    "before_dbfs": -20.5,
-   "after_press_dbfs": -25.6,
+   "after_press_dbfs": -35.1,
    "label_after": "Sound on",
-   "after_second_press_dbfs": -20.6
+   "after_second_press_dbfs": -32.6
   },
   "channels": {
    "state_changes": 2,
@@ -31,7 +32,7 @@
   },
   "level": {
    "peak_linear": 0.2963,
-   "rms_max_dbfs": -20.1
+   "rms_max_dbfs": -20.0
   }
  },
  "verdict": "HALT"

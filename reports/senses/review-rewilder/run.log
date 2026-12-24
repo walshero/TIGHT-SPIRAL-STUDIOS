@@ -19,16 +19,17 @@ safari-selftest:   ok   safari-bad.html    expect ['S1', 'S2', 'S3'] got ['S1', 
 safari-selftest:   ok   safari-good.html   expect none got none
 safari-selftest: SAFARI SELF-TEST PASSED
 == STUDIO SENSES  ./review-rewilder.html
-  SENSES CRAWL  review-rewilder.html  md5 3afc413519d50f2a02c81d304aed282c
-    states 3 · steps 8 · audio sources 155 · page errors 0 · external requests 0
+  SENSES CRAWL  review-rewilder.html  md5 da6ebd282797b23e1df340d53e09d987
+    states 3 · steps 8 · audio sources 152 · page errors 0 · external requests 0
     bundle -> /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-rewilder/manifest.json
   (no .screen census: single-scene build, coverage not judged)
 -- goal routes
   no goal routes yet (studio-senses/goal-routes/rewilder.json)
 -- ears
-  STUDIO EARS · LAYER 1  review-rewilder.html  md5 3afc413519d50f2a02c81d304aed282c
+  STUDIO EARS · LAYER 1  review-rewilder.html  md5 da6ebd282797b23e1df340d53e09d987
   VERDICT  HALT
-    HALT  E2 MUTE WORKS  pressing "Sound on" left the speaker at -25.6 dBFS (floor -70). [CITED] WCAG 2.2 SC 1.4.2.
+    HALT  E2 MUTE WORKS  pressing "Sound on" left the speaker at -35.1 dBFS (floor -70). [CITED] WCAG 2.2 SC 1.4.2.
+    WARN  E2 MUTE RESTORE  second press gave -32.6 dBFS against -20.5 before muting.
     WARN  E4 SOUND ALONE  step 2 "Lens: show what each thing does": sound, no visible change, no announcement. [CITED] XAG 104.
     WARN  E4 SOUND ALONE  step 3 "Menu: Rewilder, Lab build": sound, no visible change, no announcement. [CITED] XAG 104.
     WARN  E4 SOUND ALONE  step 4 "Lens: show what each thing does": sound, no visible change, no announcement. [CITED] XAG 104.
@@ -36,17 +37,17 @@ safari-selftest: SAFARI SELF-TEST PASSED
     WARN  E4 SOUND ALONE  step 6 "Lens: show what each thing does": sound, no visible change, no announcement. [CITED] XAG 104.
     WARN  E4 SOUND ALONE  step 7 "Menu: Rewilder, Lab build": sound, no visible change, no announcement. [CITED] XAG 104.
     WARN  E5 SIGHT ALONE  1 of 2 state changes carry no sound, vibration or announcement: step 0 "Menu: Rewilder, Lab build". [CITED] XAG 103.
-    fact  mute: {'found': True, 'control': 'Sound on', 'before_dbfs': -20.5, 'after_press_dbfs': -25.6, 'label_after': 'Sound on', 'after_second_press_dbfs': -20.6}
+    fact  mute: {'found': True, 'control': 'Sound on', 'before_dbfs': -20.5, 'after_press_dbfs': -35.1, 'label_after': 'Sound on', 'after_second_press_dbfs': -32.6}
     fact  channels: {'state_changes': 2, 'with_sound': 1, 'with_vibration': 0, 'with_announcement': 0, 'sight_only': 1}
-    fact  level: {'peak_linear': 0.2963, 'rms_max_dbfs': -20.1}
+    fact  level: {'peak_linear': 0.2963, 'rms_max_dbfs': -20.0}
 -- fingers play
-  STUDIO FINGERS · PLAY  review-rewilder.html  md5 3afc413519d50f2a02c81d304aed282c  (8 taps, 3 states)
+  STUDIO FINGERS · PLAY  review-rewilder.html  md5 da6ebd282797b23e1df340d53e09d987  (8 taps, 3 states)
   WARN  P3 single-scene build: no .screen census, coverage not judged
   VERDICT PASS
 -- feel
   FEEL PROBE  review-rewilder.html
     taps 2  answered 2  median first answer ~60 ms
-    frames 416  p50 16.7 ms  p95 33.4 ms  longest task 123 ms
+    frames 423  p50 16.7 ms  p95 16.7 ms  longest task 102 ms
     WARN COVERED button#soundBtn "Sound on" sits under h1 in this state, so a tap cannot reach it
     WARN could not tap button#startBtn: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.
   Call log:
@@ -54,7 +55,7 @@ safari-selftest: SAFARI SELF-TEST PASSED
     WARN F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)
     == PASS
 -- access
-  WARN A5 MOTION_IGNORES_REDUCE 43.1% of the screen moved in 1.5 s with no input while the phone asked for reduced motion (canvas or script motion); WCAG 2.3.3, GAG "hide background movement"
+  WARN A5 MOTION_IGNORES_REDUCE 31.8% of the screen moved in 1.5 s with no input while the phone asked for reduced motion (canvas or script motion); WCAG 2.3.3, GAG "hide background movement"
 -- safari
   safari: no warnings in WebKit at 390x664 (same first screen, no new script errors, first tap answers) -- WebKit engine on Linux, not an iPhone
 -- top floor
@@ -63,7 +64,7 @@ safari-selftest: SAFARI SELF-TEST PASSED
 -- eyes
     === 0 of 1 at HALT ===
 -- personas
-  PERSONAS  review-rewilder.html  md5 3afc413519d50f2a02c81d304aed282c
-    sighted.md 37 lines · ear.md 49 lines · fingers-states.json: 0 under-floor targets across 3 states
+  PERSONAS  review-rewilder.html  md5 da6ebd282797b23e1df340d53e09d987
+    sighted.md 37 lines · ear.md 50 lines · fingers-states.json: 0 under-floor targets across 3 states
 == SENSES: HALT  (seats read /home/runner/work/TIGHT-SPIRAL-STUDIOS/TIGHT-SPIRAL-STUDIOS/reports/senses/review-rewilder; they predict, the founder's play grades)
 exit=1

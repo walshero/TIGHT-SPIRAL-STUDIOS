@@ -9,5 +9,5 @@
 ## First blocking line per sense
 
 ### review-rewilder
-- **ears:** HALT  E2 MUTE WORKS  pressing "Sound on" left the speaker at -25.6 dBFS (floor -70). [CITED] WCAG 2.2 SC 1.4.2
+- **ears:** HALT  E2 MUTE WORKS  pressing "Sound on" left the speaker at -35.1 dBFS (floor -70). [CITED] WCAG 2.2 SC 1.4.2
 

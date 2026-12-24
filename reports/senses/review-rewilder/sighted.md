@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-rewilder.html
 
-build review-rewilder.html · md5 3afc413519d50f2a02c81d304aed282c · crawled 2026-12-24T18:17:19+0000 · viewport 400x840
+build review-rewilder.html · md5 da6ebd282797b23e1df340d53e09d987 · crawled 2026-12-24T18:31:51+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 
@@ -13,17 +13,17 @@ visible text (first 600 chars):
 
 ## State 1  (reached by: step 0: Menu: Rewilder, Lab build)
 screenshot: states/01.png
-headings: ['Rewilder', 'Rewilder\nv1.24\nLAB']
+headings: ['Rewilder', 'Rewilder\nv1.25\nLAB']
 controls in view: ['Cabinet', 'Mode: Dark. Switch to Light.', 'Field guide', 'Level 1', 'Level 2', 'Level 3', 'Island', 'Close menu', 'Menu: Rewilder, Lab build', 'Sound on', 'Start smashing']
 visible text (first 600 chars):
-> Rewilder / Cabinet / Rewilder / v1.24 / LAB / Field guide / Playtest: start at / Level 1 / Level 2 / Level 3 / Island / Start smashing
+> Rewilder / Cabinet / Rewilder / v1.25 / LAB / Field guide / Playtest: start at / Level 1 / Level 2 / Level 3 / Island / Start smashing
 
 ## State 2  (reached by: step 1: Start smashing)
 screenshot: states/02.png
-headings: ['Rewilder\nv1.24\nLAB']
+headings: ['Rewilder\nv1.25\nLAB']
 controls in view: ['Cabinet', 'Mode: Dark. Switch to Light.', 'Field guide', 'Level 1', 'Level 2', 'Level 3', 'Island', 'Close menu', 'Menu: Rewilder, Lab build', 'Lens: show what each thing does', 'Sound on']
 visible text (first 600 chars):
-> Cabinet / Rewilder / v1.24 / LAB / Field guide / Playtest: start at / Level 1 / Level 2 / Level 3 / Island / 0 / /5 / Smash
+> Cabinet / Rewilder / v1.25 / LAB / Field guide / Playtest: start at / Level 1 / Level 2 / Level 3 / Island / 0 / /5 / Smash
 
 ## Steps (what was tapped, where it led)
 
