@@ -18,7 +18,7 @@ SIGNED Director: director-helper-litweb-1224 (subagent), not the builder, 2026-1
 
 ## PRODUCER
 Seat: Project Manager in the producer chair (SCOPE HALT)
-Ships md5: 522ad313
+Ships md5: c6934a10
 Replaces: nothing. New Lab piece, first live at lab/literature-web.html on the play lane.
 Scope held: yes. One tool, one opening screen, one data set. The engine sits apart from the data (webs/engine, webs/build.py) because Matt asked for a second web in this style for EN195; that web is a separate build. The 55 looser links stay in, drawn dashed and labeled "Looser link", instead of being left out as the director offered.
 Ledger: FUNES-LEDGER.md row written 2026-12-24.
