@@ -1,5 +1,5 @@
 # BUILD CARD: index.html
-CHANGE: v106 founder named the studio (Tight Spiral Production Studio, short TSP Studio); Flok card drops the file name; gaps still open.
+CHANGE: v107 founder studio line placed verbatim under the name; v106 studio name and Flok wording; Flok line and closing line still open.
 
 ## DIRECTOR
 Seats: Rhetorical Situation Director (brief), Creative Director (spine, HALT); Shot Director sits, because the whole ground changes to paper cut
