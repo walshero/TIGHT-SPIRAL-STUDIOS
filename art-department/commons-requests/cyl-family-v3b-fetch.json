@@ -1,0 +1,28 @@
+{
+ "mode": "fetch",
+ "width": 800,
+ "files": {
+  "kennedy": "File:Jfk2.jpg",
+  "nixon60": "File:Richard Nixon In 1960.jpg",
+  "nixon68": "File:Nixon press conference at Hotel Drake, New York City.jpg",
+  "lbj": "File:37 Lyndon Johnson 3x4.jpg",
+  "goldwater": "File:Barry Goldwater photo1962.jpg",
+  "humphrey": "File:Hubert Humphrey crop.jpg",
+  "wallace": "File:George C Wallace (Alabama Governor).png",
+  "obama": "File:Official portrait of Barack Obama.jpg",
+  "romney": "File:Mitt Romney by Gage Skidmore 6.jpg",
+  "trump17": "File:Donald Trump official portrait.jpg",
+  "biden21": "File:Joe Biden presidential portrait.jpg",
+  "clinton_g2": "File:Hillary Clinton by Gage Skidmore 2.jpg",
+  "clinton_g3": "File:Hillary Clinton by Gage Skidmore 3.jpg",
+  "clinton_g4": "File:Hillary Clinton by Gage Skidmore 4.jpg",
+  "clinton_g": "File:Hillary Clinton by Gage Skidmore.jpg",
+  "trump_g": "File:Donald Trump by Gage Skidmore.jpg",
+  "trump_g2": "File:Donald Trump by Gage Skidmore 2.jpg",
+  "trump_g3": "File:Donald Trump by Gage Skidmore 3.jpg",
+  "trump_g4": "File:Donald Trump by Gage Skidmore 4.jpg",
+  "trump_g5": "File:Donald Trump by Gage Skidmore 5.jpg",
+  "biden_g": "File:Joe Biden by Gage Skidmore.jpg",
+  "biden_g2": "File:Joe Biden by Gage Skidmore 2.jpg"
+ }
+}

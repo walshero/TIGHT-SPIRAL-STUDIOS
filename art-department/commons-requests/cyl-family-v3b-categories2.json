@@ -1,0 +1,13 @@
+{
+ "mode": "category",
+ "per_query": 40,
+ "queries": {
+  "clintonGS": "Category:Hillary Clinton by Gage Skidmore",
+  "clintoncamp": "Category:Hillary Clinton presidential campaign, 2016",
+  "trumpGS": "Category:Donald Trump by Gage Skidmore",
+  "bidencamp": "Category:Joe Biden 2020 presidential campaign",
+  "bidenGS": "Category:Joe Biden by Gage Skidmore",
+  "bidenport": "Category:Official portraits of Joe Biden",
+  "clintonport": "Category:Portraits of Hillary Clinton"
+ }
+}
