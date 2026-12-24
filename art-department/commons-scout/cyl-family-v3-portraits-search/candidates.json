@@ -1,0 +1,143 @@
+{
+ "kennedy": {
+  "query": "John F. Kennedy official portrait",
+  "candidates": []
+ },
+ "nixon": {
+  "query": "Richard Nixon vice president portrait",
+  "candidates": []
+ },
+ "lbj": {
+  "query": "Lyndon B. Johnson official portrait",
+  "candidates": []
+ },
+ "goldwater": {
+  "query": "Barry Goldwater portrait",
+  "candidates": []
+ },
+ "humphrey": {
+  "query": "Hubert Humphrey portrait",
+  "candidates": []
+ },
+ "wallace": {
+  "query": "George Wallace 1968",
+  "candidates": []
+ },
+ "obama": {
+  "query": "Barack Obama official portrait 2012",
+  "candidates": []
+ },
+ "romney": {
+  "query": "Mitt Romney portrait",
+  "candidates": []
+ },
+ "clinton": {
+  "query": "Hillary Clinton official portrait",
+  "candidates": []
+ },
+ "trump": {
+  "query": "Donald Trump official portrait",
+  "candidates": [
+   {
+    "title": "File:Donald Trump official portrait.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADonald_Trump_official_portrait.jpg",
+    "w": 2250,
+    "h": 2850,
+    "license": "Public domain",
+    "artist": "Shealeah Craighead",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/500px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 1
+   },
+   {
+    "title": "File:Donald Trump official portrait (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADonald_Trump_official_portrait_%28cropped%29.jpg",
+    "w": 1520,
+    "h": 2096,
+    "license": "Public domain",
+    "artist": "Shealeah Craighead",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Donald_Trump_official_portrait_%28cropped%29.jpg/500px-Donald_Trump_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 2
+   },
+   {
+    "title": "File:President-Donald-Trump-Official-Presidential-Portrait.png",
+    "page": "https://commons.wikimedia.org/wiki/File%3APresident-Donald-Trump-Official-Presidential-Portrait.png",
+    "w": 1335,
+    "h": 1688,
+    "license": "Public domain",
+    "artist": "Daniel Torok",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/President-Donald-Trump-Official-Presidential-Portrait.png/500px-President-Donald-Trump-Official-Presidential-Portrait.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 3
+   },
+   {
+    "title": "File:January 2025 Official Presidential Portrait of Donald J. Trump.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJanuary_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg",
+    "w": 2550,
+    "h": 3300,
+    "license": "Public domain",
+    "artist": "Daniel Torok",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg/500px-January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 4
+   },
+   {
+    "title": "File:Donald Trump official portrait (cropped 2).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADonald_Trump_official_portrait_%28cropped_2%29.jpg",
+    "w": 2091,
+    "h": 2850,
+    "license": "Public domain",
+    "artist": "Shealeah Craighead",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Donald_Trump_official_portrait_%28cropped_2%29.jpg/500px-Donald_Trump_official_portrait_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 5
+   },
+   {
+    "title": "File:Donald Trump official portrait (3x4a).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADonald_Trump_official_portrait_%283x4a%29.jpg",
+    "w": 1576,
+    "h": 2102,
+    "license": "Public domain",
+    "artist": "Shealeah Craighead",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Donald_Trump_official_portrait_%283x4a%29.jpg/500px-Donald_Trump_official_portrait_%283x4a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 6
+   },
+   {
+    "title": "File:Donald Trump official portrait, 2025 (cropped headshot).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADonald_Trump_official_portrait%2C_2025_%28cropped_headshot%29.jpg",
+    "w": 1270,
+    "h": 1707,
+    "license": "Public domain",
+    "artist": "Daniel Torok",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Donald_Trump_official_portrait%2C_2025_%28cropped_headshot%29.jpg/500px-Donald_Trump_official_portrait%2C_2025_%28cropped_headshot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 7
+   },
+   {
+    "title": "File:National Portrait Gallery Portrait of President Donald J Trump 2026 (HR).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANational_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_%28HR%29.jpg",
+    "w": 2000,
+    "h": 3000,
+    "license": "Public domain",
+    "artist": "Daniel Torok",
+    "make": "",
+    "phone": false,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_%28HR%29.jpg/500px-National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_%28HR%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "index": 8
+   }
+  ]
+ },
+ "biden": {
+  "query": "Joe Biden official portrait",
+  "candidates": []
+ }
+}
