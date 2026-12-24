@@ -1,0 +1,54 @@
+{
+ "build": "./review-rewilder.html",
+ "warns": [],
+ "info": {
+  "chromium": {
+   "first": {
+    "inview": [
+     "Menu: Rewilder, Lab build",
+     "Sound on",
+     "Start smashing"
+    ],
+    "all": [
+     "Menu: Rewilder, Lab build",
+     "Sound on",
+     "Start smashing"
+    ],
+    "sw": 390
+   },
+   "errors": [],
+   "tap": {
+    "label": "Menu: Rewilder, Lab build",
+    "x": 28,
+    "y": 26
+   },
+   "moved": 0.7426257952573742
+  },
+  "webkit": {
+   "first": {
+    "inview": [
+     "Menu: Rewilder, Lab build",
+     "Sound on",
+     "Start smashing"
+    ],
+    "all": [
+     "Menu: Rewilder, Lab build",
+     "Sound on",
+     "Start smashing"
+    ],
+    "sw": 390
+   },
+   "errors": [],
+   "tap": {
+    "label": "Menu: Rewilder, Lab build",
+    "x": 28,
+    "y": 26
+   },
+   "moved": 0.7573742047426258
+  },
+  "size": [
+   390,
+   664
+  ]
+ }
+}

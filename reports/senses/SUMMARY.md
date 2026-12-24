@@ -1,14 +1,13 @@
 # Studio Senses: play-lane run
 
-2 builds. 1 pass all senses.
+1 builds. 0 pass all senses.
 
 | Build | Verdict | Blocking findings | Access warnings | Safari warnings | Coverage | By sense |
 |---|---|---|---|---|---|---|
-| the-console | HALT | 1 | 0 | 0 | 6/6 (was 6/6) | feedback floor 1 |
-| cliche-field | PASS | 0 | 1 | 0 | 3/3 (was 3/3) | none |
+| review-rewilder | HALT | 1 | 1 | 0 | not judged | ears 1 |
 
 ## First blocking line per sense
 
-### the-console
-- **feedback floor:** HALT F2 iphone-se tap 1: no on-screen receipt for this tap (got 'Boost 1: you delivered Mom’s comment: “Beauti
+### review-rewilder
+- **ears:** HALT  E2 MUTE WORKS  pressing "Sound on" left the speaker at -36.9 dBFS (floor -70). [CITED] WCAG 2.2 SC 1.4.2
 

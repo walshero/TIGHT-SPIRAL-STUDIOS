@@ -1,0 +1,30 @@
+{
+ "build": "./review-rewilder.html",
+ "taps": 2,
+ "answered": 2,
+ "median_first_ms": 60,
+ "frames": 439,
+ "p50_ms": 16.7,
+ "p95_ms": 33.3,
+ "longest_task_ms": 118,
+ "halts": [],
+ "warns": [
+  "COVERED button#soundBtn \"Sound on\" sits under h1 in this state, so a tap cannot reach it",
+  "could not tap button#startBtn: ElementHandle.scroll_into_view_if_needed: Timeout 1500ms exceeded.\nCall log:\n  -",
+  "F1 KEY ArrowRight held 300 ms changed nothing (keyboard play may be unwired)"
+ ],
+ "rows": [
+  {
+   "control": "canvas#game",
+   "label": "Rewilder. A giant beaver in a ",
+   "first_ms": 60,
+   "ambient": 0.0278
+  },
+  {
+   "control": "button#menuBtn",
+   "label": "Menu: Rewilder, Lab build",
+   "first_ms": 60,
+   "ambient": 0.0027
+  }
+ ]
+}

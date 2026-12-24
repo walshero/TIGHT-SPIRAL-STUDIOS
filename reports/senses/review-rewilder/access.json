@@ -1,0 +1,20 @@
+{
+ "build": "./review-rewilder.html",
+ "warns": [
+  "A5 MOTION_IGNORES_REDUCE 38.0% of the screen moved in 1.5 s with no input while the phone asked for reduced motion (canvas or script motion); WCAG 2.3.3, GAG \"hide background movement\""
+ ],
+ "info": {
+  "idle_change_under_reduce": 0.3796,
+  "looping_animations_under_reduce": [],
+  "drag_only": [],
+  "page_gestures": [],
+  "scroll_width_at_320": 320,
+  "flash_frames": {
+   "source": "screencast",
+   "at_rest": 110,
+   "after_tap": 0
+  },
+  "flashes_per_second_max": 0,
+  "text_spacing_cut": []
+ }
+}

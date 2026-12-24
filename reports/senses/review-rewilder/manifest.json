@@ -1,0 +1,1831 @@
+{
+ "build": "review-rewilder.html",
+ "md5": "f4fdda5a8c8147979a539c0f8240e178",
+ "sha256": "9c07fa5c22bb13eb77be1b53dddb8f904e144a77983a38f6b3439cf6ab680d61",
+ "viewport": {
+  "width": 400,
+  "height": 840
+ },
+ "crawled": "2026-12-24T18:01:16+0000",
+ "tool": "senses-crawl.py v2.1",
+ "states": [
+  {
+   "n": 0,
+   "sig": "14fa1fd5bcea",
+   "reached_by": "cold load",
+   "png": "states/00.png",
+   "aria": "states/00.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Menu: Rewilder, Lab build",
+     "visible": "",
+     "tag": "button",
+     "id": "menuBtn",
+     "cls": "icon",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 7,
+     "y": 5,
+     "w": 41,
+     "h": 41,
+     "hw": 45,
+     "hh": 45,
+     "inView": true
+    },
+    {
+     "name": "Sound on",
+     "visible": "",
+     "tag": "button",
+     "id": "soundBtn",
+     "cls": "icon",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 351,
+     "y": 5,
+     "w": 41,
+     "h": 41,
+     "hw": 45,
+     "hh": 45,
+     "inView": true
+    },
+    {
+     "name": "Start smashing",
+     "visible": "Start smashing",
+     "tag": "button",
+     "id": "startBtn",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 72,
+     "y": 753,
+     "w": 256,
+     "h": 65,
+     "hw": 256,
+     "hh": 65,
+     "inView": true
+    }
+   ],
+   "text": "Rewilder\nStart smashing",
+   "headings": [
+    "Rewilder",
+    ""
+   ]
+  },
+  {
+   "n": 1,
+   "sig": "7f27283f33e5",
+   "reached_by": "step 0: Menu: Rewilder, Lab build",
+   "png": "states/01.png",
+   "aria": "states/01.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "nav",
+     "pressed": null,
+     "href": "../arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 81,
+     "y": 46,
+     "w": 106,
+     "h": 48,
+     "hw": 106,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Mode: Dark. Switch to Light.",
+     "visible": "",
+     "tag": "button",
+     "id": "modeBtn",
+     "cls": "icon",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 195,
+     "y": 46,
+     "w": 48,
+     "h": 48,
+     "hw": 48,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Field guide",
+     "visible": "Field guide",
+     "tag": "button",
+     "id": "notesBtn",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 251,
+     "y": 46,
+     "w": 141,
+     "h": 48,
+     "hw": 141,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Level 1",
+     "visible": "Level 1",
+     "tag": "button",
+     "id": "",
+     "cls": "lvBtn",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 8,
+     "y": 137,
+     "w": 101,
+     "h": 48,
+     "hw": 101,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Level 2",
+     "visible": "Level 2",
+     "tag": "button",
+     "id": "",
+     "cls": "lvBtn",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 117,
+     "y": 137,
+     "w": 101,
+     "h": 48,
+     "hw": 101,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Level 3",
+     "visible": "Level 3",
+     "tag": "button",
+     "id": "",
+     "cls": "lvBtn",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 225,
+     "y": 137,
+     "w": 101,
+     "h": 48,
+     "hw": 101,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Island",
+     "visible": "Island",
+     "tag": "button",
+     "id": "isleBtn",
+     "cls": "lvBtn",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 8,
+     "y": 195,
+     "w": 89,
+     "h": 48,
+     "hw": 89,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Close menu",
+     "visible": "",
+     "tag": "button",
+     "id": "menuClose",
+     "cls": "icon",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 25,
+     "y": 46,
+     "w": 48,
+     "h": 48,
+     "hw": 48,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Menu: Rewilder, Lab build",
+     "visible": "",
+     "tag": "button",
+     "id": "menuBtn",
+     "cls": "icon",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 7,
+     "y": 5,
+     "w": 41,
+     "h": 41,
+     "hw": 45,
+     "hh": 45,
+     "inView": true
+    },
+    {
+     "name": "Sound on",
+     "visible": "",
+     "tag": "button",
+     "id": "soundBtn",
+     "cls": "icon",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 351,
+     "y": 5,
+     "w": 41,
+     "h": 41,
+     "hw": 45,
+     "hh": 45,
+     "inView": true
+    },
+    {
+     "name": "Start smashing",
+     "visible": "Start smashing",
+     "tag": "button",
+     "id": "startBtn",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 72,
+     "y": 753,
+     "w": 256,
+     "h": 65,
+     "hw": 256,
+     "hh": 65,
+     "inView": true
+    }
+   ],
+   "text": "Rewilder\nCabinet\nRewilder\nv1.24\nLAB\nField guide\nPlaytest: start at\nLevel 1\nLevel 2\nLevel 3\nIsland\nStart smashing",
+   "headings": [
+    "Rewilder",
+    "Rewilder\nv1.24\nLAB"
+   ]
+  },
+  {
+   "n": 2,
+   "sig": "db67ca6fcf15",
+   "reached_by": "step 1: Start smashing",
+   "png": "states/02.png",
+   "aria": "states/02.aria.txt",
+   "screen": "",
+   "controls": [
+    {
+     "name": "Cabinet",
+     "visible": "Cabinet",
+     "tag": "a",
+     "id": "",
+     "cls": "nav",
+     "pressed": null,
+     "href": "../arcade.html",
+     "chrome": true,
+     "scrollable": false,
+     "x": 81,
+     "y": 46,
+     "w": 106,
+     "h": 48,
+     "hw": 106,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Mode: Dark. Switch to Light.",
+     "visible": "",
+     "tag": "button",
+     "id": "modeBtn",
+     "cls": "icon",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 195,
+     "y": 46,
+     "w": 48,
+     "h": 48,
+     "hw": 48,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Field guide",
+     "visible": "Field guide",
+     "tag": "button",
+     "id": "notesBtn",
+     "cls": "",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 251,
+     "y": 46,
+     "w": 141,
+     "h": 48,
+     "hw": 141,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Level 1",
+     "visible": "Level 1",
+     "tag": "button",
+     "id": "",
+     "cls": "lvBtn",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 8,
+     "y": 137,
+     "w": 101,
+     "h": 48,
+     "hw": 101,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Level 2",
+     "visible": "Level 2",
+     "tag": "button",
+     "id": "",
+     "cls": "lvBtn",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 117,
+     "y": 137,
+     "w": 101,
+     "h": 48,
+     "hw": 101,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Level 3",
+     "visible": "Level 3",
+     "tag": "button",
+     "id": "",
+     "cls": "lvBtn",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 225,
+     "y": 137,
+     "w": 101,
+     "h": 48,
+     "hw": 101,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Island",
+     "visible": "Island",
+     "tag": "button",
+     "id": "isleBtn",
+     "cls": "lvBtn",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 8,
+     "y": 195,
+     "w": 89,
+     "h": 48,
+     "hw": 89,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Close menu",
+     "visible": "",
+     "tag": "button",
+     "id": "menuClose",
+     "cls": "icon",
+     "pressed": null,
+     "href": "",
+     "chrome": true,
+     "scrollable": false,
+     "x": 25,
+     "y": 46,
+     "w": 48,
+     "h": 48,
+     "hw": 48,
+     "hh": 48,
+     "inView": true
+    },
+    {
+     "name": "Menu: Rewilder, Lab build",
+     "visible": "",
+     "tag": "button",
+     "id": "menuBtn",
+     "cls": "icon",
+     "pressed": null,
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 7,
+     "y": 5,
+     "w": 41,
+     "h": 41,
+     "hw": 45,
+     "hh": 45,
+     "inView": true
+    },
+    {
+     "name": "Lens: show what each thing does",
+     "visible": "",
+     "tag": "button",
+     "id": "lensBtn",
+     "cls": "icon",
+     "pressed": "false",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 307,
+     "y": 6,
+     "w": 41,
+     "h": 41,
+     "hw": 45,
+     "hh": 45,
+     "inView": true
+    },
+    {
+     "name": "Sound on",
+     "visible": "",
+     "tag": "button",
+     "id": "soundBtn",
+     "cls": "icon",
+     "pressed": "true",
+     "href": "",
+     "chrome": false,
+     "scrollable": false,
+     "x": 351,
+     "y": 5,
+     "w": 41,
+     "h": 41,
+     "hw": 45,
+     "hh": 45,
+     "inView": true
+    }
+   ],
+   "text": "Cabinet\nRewilder\nv1.24\nLAB\nField guide\nPlaytest: start at\nLevel 1\nLevel 2\nLevel 3\nIsland\n0\n/5\nSmash",
+   "headings": [
+    "Rewilder\nv1.24\nLAB"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "n": 0,
+   "label": "Menu: Rewilder, Lab build",
+   "from": 0,
+   "to": 1,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 2809,
+   "box": [
+    7,
+    5,
+    41,
+    41
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 1,
+   "label": "Start smashing",
+   "from": 1,
+   "to": 2,
+   "new_state": true,
+   "needs_scroll": false,
+   "t_click": 4378,
+   "box": [
+    72,
+    753,
+    256,
+    65
+   ],
+   "text_changed": true,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 4514.899999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.018730158730158736
+    },
+    {
+     "k": "src",
+     "t": 4514.899999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.018730158730158736
+    },
+    {
+     "k": "src",
+     "t": 4515,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.30719169719169714
+    },
+    {
+     "k": "src",
+     "t": 4565.700000000012,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4251569858712716
+    },
+    {
+     "k": "src",
+     "t": 4566.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4251569858712716
+    },
+    {
+     "k": "src",
+     "t": 4566.700000000012,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4251569858712716
+    },
+    {
+     "k": "src",
+     "t": 4566.700000000012,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4251569858712716
+    },
+    {
+     "k": "src",
+     "t": 4566.700000000012,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4251569858712716
+    },
+    {
+     "k": "src",
+     "t": 4667.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44472353043781615
+    },
+    {
+     "k": "src",
+     "t": 4667.700000000012,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44472353043781615
+    },
+    {
+     "k": "src",
+     "t": 4820.899999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.45239403453689164
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 2,
+   "label": "Lens: show what each thing does",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 5937,
+   "box": [
+    307,
+    6,
+    41,
+    41
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 6114.8000000000175,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.43868655154369374
+    },
+    {
+     "k": "src",
+     "t": 6114.8000000000175,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.43868655154369374
+    },
+    {
+     "k": "src",
+     "t": 6265.899999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4550645386359664
+    },
+    {
+     "k": "src",
+     "t": 6265.899999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4550645386359664
+    },
+    {
+     "k": "src",
+     "t": 6417.600000000006,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.42528867957439287
+    },
+    {
+     "k": "src",
+     "t": 6417.600000000006,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.42528867957439287
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 3,
+   "label": "Menu: Rewilder, Lab build",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 8537,
+   "box": [
+    7,
+    5,
+    41,
+    41
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 8587.700000000012,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44366387580673106
+    },
+    {
+     "k": "src",
+     "t": 8587.700000000012,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44366387580673106
+    },
+    {
+     "k": "src",
+     "t": 8587.700000000012,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44366387580673106
+    },
+    {
+     "k": "src",
+     "t": 8710.800000000017,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.43420547706261825
+    },
+    {
+     "k": "src",
+     "t": 8710.800000000017,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.43420547706261825
+    },
+    {
+     "k": "src",
+     "t": 9011.600000000006,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4237100994243832
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 4,
+   "label": "Lens: show what each thing does",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 9321,
+   "box": [
+    307,
+    6,
+    41,
+    41
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 9320.700000000012,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4016047444618849
+    },
+    {
+     "k": "src",
+     "t": 9320.800000000017,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4016047444618849
+    },
+    {
+     "k": "src",
+     "t": 9422.100000000006,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4673251351822758
+    },
+    {
+     "k": "src",
+     "t": 9572.399999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44045177045176853
+    },
+    {
+     "k": "src",
+     "t": 9572.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44045177045176853
+    },
+    {
+     "k": "src",
+     "t": 9572.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44045177045176853
+    },
+    {
+     "k": "src",
+     "t": 9572.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44045177045176853
+    },
+    {
+     "k": "src",
+     "t": 9572.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44045177045176853
+    },
+    {
+     "k": "src",
+     "t": 9572.600000000006,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44045177045176853
+    },
+    {
+     "k": "src",
+     "t": 9722.800000000017,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.45682975754404076
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 5,
+   "label": "Menu: Rewilder, Lab build",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 10088,
+   "box": [
+    7,
+    5,
+    41,
+    41
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 10211.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.3759236002093118
+    },
+    {
+     "k": "src",
+     "t": 10211.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.3759236002093118
+    },
+    {
+     "k": "src",
+     "t": 10312.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44454648526076834
+    },
+    {
+     "k": "src",
+     "t": 10312.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44454648526076834
+    },
+    {
+     "k": "src",
+     "t": 10312.5,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44454648526076834
+    },
+    {
+     "k": "src",
+     "t": 10312.600000000006,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.44454648526076834
+    },
+    {
+     "k": "src",
+     "t": 10461.700000000012,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4147706261991946
+    },
+    {
+     "k": "src",
+     "t": 10461.800000000017,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4147706261991946
+    },
+    {
+     "k": "src",
+     "t": 10461.800000000017,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4147706261991946
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 6,
+   "label": "Lens: show what each thing does",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 10875,
+   "box": [
+    307,
+    6,
+    41,
+    41
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 10874.800000000017,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4612881562881537
+    },
+    {
+     "k": "src",
+     "t": 10874.800000000017,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4612881562881537
+    },
+    {
+     "k": "src",
+     "t": 11025.800000000017,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4315122972265799
+    },
+    {
+     "k": "src",
+     "t": 11025.800000000017,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4315122972265799
+    },
+    {
+     "k": "src",
+     "t": 11321.899999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.42101691958834486
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  },
+  {
+   "n": 7,
+   "label": "Menu: Rewilder, Lab build",
+   "from": 2,
+   "to": 2,
+   "new_state": false,
+   "needs_scroll": false,
+   "t_click": 11664,
+   "box": [
+    7,
+    5,
+    41,
+    41
+   ],
+   "text_changed": false,
+   "oneshot_sounds": [
+    {
+     "k": "src",
+     "t": 11769.399999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.42689952904238293
+    },
+    {
+     "k": "src",
+     "t": 11870.399999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.446466073608927
+    },
+    {
+     "k": "src",
+     "t": 11870.399999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.446466073608927
+    },
+    {
+     "k": "src",
+     "t": 11870.399999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.446466073608927
+    },
+    {
+     "k": "src",
+     "t": 11870.399999999994,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.446466073608927
+    },
+    {
+     "k": "src",
+     "t": 11870.600000000006,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.446466073608927
+    },
+    {
+     "k": "src",
+     "t": 11870.600000000006,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.446466073608927
+    },
+    {
+     "k": "src",
+     "t": 12021.200000000012,
+     "node": "OscillatorNode",
+     "loop": false,
+     "state": "running",
+     "ahead": 0.4657465550322666
+    }
+   ],
+   "loops_started": 0,
+   "media": [],
+   "live": [],
+   "vibrate": []
+  }
+ ],
+ "tab_walk": [
+  {
+   "name": "Menu: Rewilder, Lab build",
+   "tag": "button",
+   "id": "menuBtn"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "soundBtn"
+  },
+  {
+   "name": "Start smashing",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  null,
+  {
+   "name": "Menu: Rewilder, Lab build",
+   "tag": "button",
+   "id": "menuBtn"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "soundBtn"
+  },
+  {
+   "name": "Start smashing",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  null,
+  {
+   "name": "Menu: Rewilder, Lab build",
+   "tag": "button",
+   "id": "menuBtn"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "soundBtn"
+  },
+  {
+   "name": "Start smashing",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  null,
+  {
+   "name": "Menu: Rewilder, Lab build",
+   "tag": "button",
+   "id": "menuBtn"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "soundBtn"
+  },
+  {
+   "name": "Start smashing",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  null,
+  {
+   "name": "Menu: Rewilder, Lab build",
+   "tag": "button",
+   "id": "menuBtn"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "soundBtn"
+  },
+  {
+   "name": "Start smashing",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  null,
+  {
+   "name": "Menu: Rewilder, Lab build",
+   "tag": "button",
+   "id": "menuBtn"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "soundBtn"
+  },
+  {
+   "name": "Start smashing",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  null,
+  {
+   "name": "Menu: Rewilder, Lab build",
+   "tag": "button",
+   "id": "menuBtn"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "soundBtn"
+  },
+  {
+   "name": "Start smashing",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  null,
+  {
+   "name": "Menu: Rewilder, Lab build",
+   "tag": "button",
+   "id": "menuBtn"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "soundBtn"
+  },
+  {
+   "name": "Start smashing",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  null,
+  {
+   "name": "Menu: Rewilder, Lab build",
+   "tag": "button",
+   "id": "menuBtn"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "soundBtn"
+  },
+  {
+   "name": "Start smashing",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  null,
+  {
+   "name": "Menu: Rewilder, Lab build",
+   "tag": "button",
+   "id": "menuBtn"
+  },
+  {
+   "name": "Sound on",
+   "tag": "button",
+   "id": "soundBtn"
+  },
+  {
+   "name": "Start smashing",
+   "tag": "button",
+   "id": "startBtn"
+  },
+  null
+ ],
+ "external_requests": [],
+ "screens_seen": [],
+ "mute_test_oneshot": {
+  "found": true,
+  "control": "Sound on",
+  "kind": "oneshot",
+  "action": "Lens: show what each thing does",
+  "before_dbfs": -22,
+  "after_press_dbfs": -20.3,
+  "action_spent": true,
+  "after_second_press_dbfs": -21.8
+ },
+ "left_build": [],
+ "mute_test": {
+  "found": true,
+  "control": "Sound on",
+  "before_dbfs": -20.8,
+  "after_press_dbfs": -36.9,
+  "label_after": "Sound on",
+  "after_second_press_dbfs": -29.9
+ },
+ "audio": {
+  "first_gesture_ms": 2842.8000000000175,
+  "contexts": 1,
+  "peak_linear": 0.2963,
+  "rms_max_dbfs": -20.1,
+  "level_windows": [
+   [
+    4487,
+    -180,
+    0
+   ],
+   [
+    4540,
+    -22.7,
+    0.271
+   ],
+   [
+    4641,
+    -38,
+    0.041
+   ],
+   [
+    4742,
+    -61.9,
+    0.002
+   ],
+   [
+    4846,
+    -46.7,
+    0.022
+   ],
+   [
+    4950,
+    -180,
+    0
+   ],
+   [
+    5051,
+    -33.7,
+    0.064
+   ],
+   [
+    5134,
+    -29.1,
+    0.162
+   ],
+   [
+    5234,
+    -64.9,
+    0.002
+   ],
+   [
+    5339,
+    -34.1,
+    0.06
+   ],
+   [
+    5444,
+    -20.1,
+    0.295
+   ],
+   [
+    5519,
+    -43.5,
+    0.018
+   ],
+   [
+    5620,
+    -31.9,
+    0.079
+   ],
+   [
+    5753,
+    -26,
+    0.121
+   ],
+   [
+    5835,
+    -50.4,
+    0.007
+   ],
+   [
+    5912,
+    -73.1,
+    0.001
+   ],
+   [
+    6039,
+    -34.7,
+    0.055
+   ],
+   [
+    6140,
+    -43.7,
+    0.048
+   ],
+   [
+    6241,
+    -49.7,
+    0.011
+   ],
+   [
+    6342,
+    -35.9,
+    0.047
+   ],
+   [
+    6443,
+    -56.8,
+    0.004
+   ],
+   [
+    6522,
+    -71.8,
+    0.001
+   ],
+   [
+    6654,
+    -52,
+    0.008
+   ],
+   [
+    6756,
+    -32.1,
+    0.086
+   ],
+   [
+    6856,
+    -22,
+    0.273
+   ],
+   [
+    6932,
+    -32.3,
+    0.058
+   ],
+   [
+    7032,
+    -58.3,
+    0.004
+   ],
+   [
+    7133,
+    -47.7,
+    0.022
+   ],
+   [
+    7233,
+    -180,
+    0
+   ],
+   [
+    7337,
+    -29.7,
+    0.097
+   ],
+   [
+    7444,
+    -29.1,
+    0.161
+   ],
+   [
+    7544,
+    -65.9,
+    0.002
+   ],
+   [
+    7645,
+    -32,
+    0.077
+   ],
+   [
+    7746,
+    -20.3,
+    0.293
+   ],
+   [
+    7847,
+    -47.4,
+    0.011
+   ],
+   [
+    7947,
+    -35.3,
+    0.052
+   ],
+   [
+    8049,
+    -24.6,
+    0.14
+   ],
+   [
+    8152,
+    -54.2,
+    0.005
+   ],
+   [
+    8256,
+    -38.6,
+    0.038
+   ],
+   [
+    8335,
+    -21.8,
+    0.207
+   ],
+   [
+    8435,
+    -52.2,
+    0.006
+   ],
+   [
+    8537,
+    -36.5,
+    0.044
+   ],
+   [
+    8637,
+    -37.5,
+    0.055
+   ],
+   [
+    8736,
+    -77.5,
+    0
+   ],
+   [
+    8835,
+    -49.3,
+    0.011
+   ],
+   [
+    8933,
+    -41.8,
+    0.029
+   ],
+   [
+    9037,
+    -23.3,
+    0.296
+   ],
+   [
+    9143,
+    -41.7,
+    0.018
+   ],
+   [
+    9246,
+    -33.4,
+    0.059
+   ],
+   [
+    9372,
+    -64.6,
+    0.001
+   ],
+   [
+    9447,
+    -47.8,
+    0.022
+   ],
+   [
+    9547,
+    -180,
+    0
+   ],
+   [
+    9648,
+    -30.1,
+    0.097
+   ],
+   [
+    9723,
+    -44.4,
+    0.017
+   ],
+   [
+    9851,
+    -67.8,
+    0.001
+   ],
+   [
+    9955,
+    -32.5,
+    0.077
+   ],
+   [
+    10037,
+    -21.1,
+    0.293
+   ],
+   [
+    10138,
+    -41.7,
+    0.022
+   ],
+   [
+    10236,
+    -31.8,
+    0.079
+   ],
+   [
+    10337,
+    -20.4,
+    0.246
+   ],
+   [
+    10436,
+    -46.7,
+    0.01
+   ],
+   [
+    10537,
+    -73.5,
+    0
+   ],
+   [
+    10637,
+    -30.1,
+    0.099
+   ],
+   [
+    10742,
+    -50.9,
+    0.008
+   ],
+   [
+    10848,
+    -48.2,
+    0.013
+   ],
+   [
+    10951,
+    -35.4,
+    0.047
+   ],
+   [
+    11050,
+    -55.8,
+    0.004
+   ],
+   [
+    11124,
+    -69.4,
+    0.001
+   ],
+   [
+    11223,
+    -35.2,
+    0.068
+   ],
+   [
+    11322,
+    -70,
+    0.001
+   ],
+   [
+    11450,
+    -58,
+    0.004
+   ],
+   [
+    11555,
+    -34.4,
+    0.061
+   ],
+   [
+    11638,
+    -58,
+    0.004
+   ],
+   [
+    11744,
+    -78.6,
+    0
+   ],
+   [
+    11820,
+    -72.7,
+    0.001
+   ],
+   [
+    11945,
+    -29.9,
+    0.097
+   ],
+   [
+    12046,
+    -30.1,
+    0.162
+   ],
+   [
+    12147,
+    -61.2,
+    0.003
+   ],
+   [
+    12247,
+    -30.2,
+    0.098
+   ],
+   [
+    12323,
+    -27.1,
+    0.296
+   ],
+   [
+    12450,
+    -46.2,
+    0.012
+   ],
+   [
+    12553,
+    -33.6,
+    0.064
+   ],
+   [
+    12632,
+    -20.8,
+    0.249
+   ],
+   [
+    12758,
+    -49.2,
+    0.008
+   ],
+   [
+    12832,
+    -31.6,
+    0.081
+   ],
+   [
+    12931,
+    -20.6,
+    0.256
+   ],
+   [
+    13054,
+    -53.3,
+    0.005
+   ],
+   [
+    13153,
+    -37.2,
+    0.043
+   ],
+   [
+    13254,
+    -39.9,
+    0.044
+   ],
+   [
+    13355,
+    -54.2,
+    0.025
+   ],
+   [
+    13432,
+    -43.4,
+    0.025
+   ],
+   [
+    13538,
+    -36.9,
+    0.05
+   ],
+   [
+    13636,
+    -70.8,
+    0.001
+   ],
+   [
+    13743,
+    -36.4,
+    0.036
+   ],
+   [
+    13844,
+    -31,
+    0.071
+   ],
+   [
+    13944,
+    -55.8,
+    0.005
+   ],
+   [
+    14044,
+    -75.3,
+    0
+   ],
+   [
+    14145,
+    -79.3,
+    0.001
+   ],
+   [
+    14250,
+    -30.1,
+    0.097
+   ],
+   [
+    14351,
+    -29.9,
+    0.162
+   ],
+   [
+    14457,
+    -62.3,
+    0.002
+   ],
+   [
+    14530,
+    -31.1,
+    0.098
+   ]
+  ],
+  "pre_gesture_sources": [],
+  "sources_total": 153,
+  "media_total": 0
+ },
+ "page_errors": [],
+ "screens_secondary": [],
+ "screens_total": []
+}

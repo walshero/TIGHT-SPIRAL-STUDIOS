@@ -1,0 +1,39 @@
+{
+ "build": "review-rewilder.html",
+ "md5": "f4fdda5a8c8147979a539c0f8240e178",
+ "halt": [
+  "E2 MUTE WORKS  pressing \"Sound on\" left the speaker at -36.9 dBFS (floor -70). [CITED] WCAG 2.2 SC 1.4.2."
+ ],
+ "warn": [
+  "E2 MUTE RESTORE  second press gave -29.9 dBFS against -20.8 before muting.",
+  "E4 SOUND ALONE  step 2 \"Lens: show what each thing does\": sound, no visible change, no announcement. [CITED] XAG 104.",
+  "E4 SOUND ALONE  step 3 \"Menu: Rewilder, Lab build\": sound, no visible change, no announcement. [CITED] XAG 104.",
+  "E4 SOUND ALONE  step 4 \"Lens: show what each thing does\": sound, no visible change, no announcement. [CITED] XAG 104.",
+  "E4 SOUND ALONE  step 5 \"Menu: Rewilder, Lab build\": sound, no visible change, no announcement. [CITED] XAG 104.",
+  "E4 SOUND ALONE  step 6 \"Lens: show what each thing does\": sound, no visible change, no announcement. [CITED] XAG 104.",
+  "E4 SOUND ALONE  step 7 \"Menu: Rewilder, Lab build\": sound, no visible change, no announcement. [CITED] XAG 104.",
+  "E5 SIGHT ALONE  1 of 2 state changes carry no sound, vibration or announcement: step 0 \"Menu: Rewilder, Lab build\". [CITED] XAG 103."
+ ],
+ "facts": {
+  "mute": {
+   "found": true,
+   "control": "Sound on",
+   "before_dbfs": -20.8,
+   "after_press_dbfs": -36.9,
+   "label_after": "Sound on",
+   "after_second_press_dbfs": -29.9
+  },
+  "channels": {
+   "state_changes": 2,
+   "with_sound": 1,
+   "with_vibration": 0,
+   "with_announcement": 0,
+   "sight_only": 1
+  },
+  "level": {
+   "peak_linear": 0.2963,
+   "rms_max_dbfs": -20.1
+  }
+ },
+ "verdict": "HALT"
+}
