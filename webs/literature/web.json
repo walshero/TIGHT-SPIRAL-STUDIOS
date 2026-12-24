@@ -1,5 +1,5 @@
 {
- "title": "Literature Web", "version": "v0.1", "out": "lab/literature-web.html", "start": "beloved",
+ "title": "Literature Web", "version": "v0.2", "out": "lab/literature-web.html", "start": "beloved",
  "item": "book", "items": "books", "themeWord": "theme", "themes": "themes",
  "stage_label": "The web. One thing in the middle, with everything it connects to around it.",
  "find": "Find a book", "find_label": "Title, author, country or theme", "group_tab": "Prizes",
@@ -11,7 +11,7 @@
   {"name": "Power and society", "ground": "#69498f", "accent": "#f3a64a", "string": "#c3a0ee", "shape": "eight"},
   {"name": "History and violence", "ground": "#5a5148", "accent": "#e8643c", "string": "#d9c9b0", "shape": "star"},
   {"name": "The world", "ground": "#1f6f74", "accent": "#f4a93f", "string": "#5fc9c9", "shape": "six"},
-  {"name": "Art and truth", "ground": "#a8650f", "accent": "#ffd98a", "string": "#f5b341", "shape": "ticket"}
+  {"name": "Art and truth", "ground": "#a8650f", "text": "#8a5208", "accent": "#ffd98a", "string": "#f5b341", "shape": "ticket"}
  ],
  "lists": {"WL": "Bokklubben World Library, 100 books chosen by writers from around the world", "BBC": "BBC Culture, 100 Stories That Shaped the World", "LM": "Le Monde, 100 Books of the Century", "NYT": "The New York Times, 100 Best Books of the 21st Century", "ATL": "The Atlantic, The Great American Novels", "LOC": "Library of Congress, Books That Shaped America", "AF": "Africa's 100 Best Books of the 20th Century", "PL": "The 101 Greatest Plays of the Past 100 Years", "GB": "The Greatest Books, a ranking built from many best-book lists"},
  "nobel_notes": {"Jean-Paul Sartre": " and declined it"},

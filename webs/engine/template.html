@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-light="night">
+<html lang="en" data-light="day">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -18,21 +18,22 @@
   <div class="se-brand"><h1>{{TITLE}} <span class="ver">{{VERSION}}</span><span class="tsp-labchip">LAB</span></h1></div>
   <a href="../index.html">Studio</a>
   <a href="../arcade.html">Cabinet</a>
-  <button class="modebtn" id="mode" aria-label="Mode: Dark. Next: Light."><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 2a10 10 0 0 1 0 20z" fill="currentColor"/></svg></button>
+  <button class="modebtn" id="mode" aria-label="Mode: Light. Next: Dark."><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 2a10 10 0 0 1 0 20z" fill="currentColor"/></svg></button>
 </header>
 <main>
 <div class="web" id="stage" role="group" aria-label="{{STAGELABEL}}">
-<div class="stage" data-scene data-art-class="studio-cut" aria-hidden="true">{{SCENE}}</div>
 <svg class="strings" id="strings" aria-hidden="true" focusable="false"></svg>
 </div>
 <div class="dock" role="toolbar" aria-label="Move around the web">
   <button id="back" class="back" hidden>Back</button>
-  <button id="next" class="main">Show others</button>
+  <button id="next" class="main">More</button>
   <button id="openFind">Find</button>
   <button id="luck">Surprise me</button>
 </div>
-<div class="shown"><p id="count"></p><p id="looseNote" hidden>A dashed string is a looser link.</p><p id="tip" aria-hidden="true"></p></div>
+<div class="shown"><p id="tip"></p><p id="count"></p><p id="looseNote" hidden>A dashed line is a looser link.</p></div>
 <p class="vh" id="live" aria-live="polite"></p>
+<section class="plate" aria-label="Up close"><div class="stage" data-scene data-art-class="studio-cut" aria-hidden="true">{{SCENE}}</div>
+<div class="up"><span id="plate" class="jk"></span><div class="pn"><p id="pt"></p><p id="ps"></p></div></div></section>
 <div class="read"><div id="words"></div>
 <section class="about">
 {{ABOUT}}

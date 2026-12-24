@@ -86,7 +86,7 @@ def main(name):
     rep = {'TITLE': cfg['title'], 'VERSION': cfg['version'], 'BUILT': datetime.date.today().isoformat(), 'SOURCE': f'webs/{name}/', 'BANNER': cfg.get('banner', ''), 'CSS': rd('engine', 'web.css').strip(),
            'NAME': name, 'AUDIENCE': cfg['audience'], 'STAGELABEL': cfg['stage_label'], 'SCENE': scene.scene(), 'FIND': cfg['find'], 'FINDLABEL': cfg['find_label'], 'ABOUT': ab,
            'GROUPTAB': f'<button data-m="gr">{cfg["group_tab"]}</button>' if G else '', 'EMBLEMS': ''.join(re.findall(r'<symbol.*?</symbol>', emb, re.S)),
-           'JS': rd('engine', 'web.js').strip(), 'DATA': json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')}
+           'JS': rd('engine', 'wordweb.js').strip() + '\n' + rd('engine', 'web.js').strip(), 'DATA': json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')}
     out = re.sub(r'\{\{(\w+)\}\}', lambda m: rep[m[1]], out)
     dest = os.path.join(HERE, '..', cfg['out']); open(dest, 'w', encoding='utf-8').write(out)
     print(f"OK {cfg['out']}: {N} items, {len(themes)} themes, {sum(cnt)} links ({sum(l[2] for it in items for l in it['l'])} looser), biggest theme {max(cnt)}, smallest {min(cnt)}, {len(out.encode())//1024} KB")
