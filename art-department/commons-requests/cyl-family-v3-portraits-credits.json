@@ -1,0 +1,17 @@
+{
+ "mode": "fetch",
+ "width": 600,
+ "files": {
+  "wallace_1": "File:George C Wallace.jpg",
+  "kennedy_2": "File:Jfk2.jpg",
+  "nixon_1": "File:Richard Nixon presidential portrait.jpg",
+  "lbj_1": "File:37 Lyndon Johnson 3x4.jpg",
+  "goldwater_1": "File:Barry Goldwater photo1962.jpg",
+  "humphrey_1": "File:Hubert Humphrey crop.jpg",
+  "obama_2": "File:Official portrait of Barack Obama.jpg",
+  "romney_2": "File:Mitt Romney by Gage Skidmore 6.jpg",
+  "clinton_1": "File:Hillary Clinton official Secretary of State portrait crop.jpg",
+  "trump_1": "File:Donald Trump official portrait.jpg",
+  "biden_1": "File:Official portrait of Vice President Joe Biden.jpg"
+ }
+}

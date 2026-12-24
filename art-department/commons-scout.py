@@ -66,6 +66,10 @@ def info_for(pages, width):
             "w": ii.get("width"), "h": ii.get("height"),
             "license": lic,
             "artist": strip(em.get("Artist", {}).get("value", ""))[:120],
+            "credit": strip(em.get("Credit", {}).get("value", ""))[:200],
+            "usage": strip(em.get("UsageTerms", {}).get("value", ""))[:200],
+            "date": strip(em.get("DateTimeOriginal", {}).get("value", ""))[:60],
+            "desc": strip(em.get("ImageDescription", {}).get("value", ""))[:200],
             "make": make,
             "phone": any(make.lower().startswith(m) for m in PHONE_MAKES),
             "thumb": ii.get("thumburl"),
@@ -74,7 +78,7 @@ def info_for(pages, width):
     return out
 
 PROPS = dict(prop="imageinfo", iiprop="url|size|extmetadata|commonmetadata",
-             iiextmetadatafilter="LicenseShortName|Artist")
+             iiextmetadatafilter="LicenseShortName|Artist|Credit|UsageTerms|DateTimeOriginal|ImageDescription")
 
 def search(q, n):
     d = get(dict(PROPS, action="query", generator="search", gsrnamespace=6,
