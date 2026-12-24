@@ -1,0 +1,15 @@
+{
+ "mode": "category",
+ "per_query": 40,
+ "queries": {
+  "nixon60": "Category:Richard Nixon in 1960",
+  "nixon68": "Category:Richard Nixon in 1968",
+  "nixon59": "Category:Richard Nixon in 1959",
+  "clinton16": "Category:Hillary Clinton in 2016",
+  "clinton15": "Category:Hillary Clinton in 2015",
+  "biden20": "Category:Joe Biden in 2020",
+  "biden19": "Category:Joe Biden in 2019",
+  "wallace68": "Category:George Wallace in 1968",
+  "wallace": "Category:George Wallace"
+ }
+}

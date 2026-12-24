@@ -9,6 +9,8 @@ Request shapes
   {"mode":"search","per_query":12,"queries":{"basil":"basil pot windowsill", ...}}
       -> candidates.json + sheet-<key>.jpg (numbered contact sheet per query)
   {"mode":"fetch","width":640,"files":{"basil":"File:Some_photo.jpg", ...}}
+  {"mode":"category","per_query":40,"queries":{"nixon60":"Category:Richard Nixon in 1960", ...}}
+      -> same as search, but lists the files in each Commons category (newest uploads last)
       -> <key>.jpg (resized JPEG) + credits.json (artist, license, page URL)
 
 The arithmetic, not the vibe:
@@ -87,6 +89,13 @@ def search(q, n):
     cands.sort(key=lambda c: (not c["phone"], c["index"]))
     return cands[:n]
 
+def category(cat, n):
+    d = get(dict(PROPS, action="query", generator="categorymembers", gcmtitle=cat, gcmtype="file",
+                 gcmlimit=min(max(n * 2, 20), 100), iiurlwidth=360))
+    pages = list((d.get("query") or {}).get("pages", {}).values())
+    cands = info_for(pages, 360)
+    return cands[:n], len(pages)
+
 def sheet(cands, path):
     W, H, PAD = 360, 270, 30
     cols = 4
@@ -119,6 +128,13 @@ def main(req_path):
         for key, q in req["queries"].items():
             c = search(q, req.get("per_query", 12))
             allc[key] = {"query": q, "candidates": c}
+            sheet(c, os.path.join(out, f"sheet-{key}.jpg"))
+        json.dump(allc, open(os.path.join(out, "candidates.json"), "w"), indent=1, ensure_ascii=False)
+    elif req["mode"] == "category":
+        allc = {}
+        for key, q in req["queries"].items():
+            c, raw = category(q, req.get("per_query", 40))
+            allc[key] = {"query": q, "raw": raw, "candidates": c}
             sheet(c, os.path.join(out, f"sheet-{key}.jpg"))
         json.dump(allc, open(os.path.join(out, "candidates.json"), "w"), indent=1, ensure_ascii=False)
     elif req["mode"] == "fetch":
