@@ -1,0 +1,17 @@
+{
+ "mode": "search",
+ "per_query": 8,
+ "queries": {
+  "kennedy": "John F. Kennedy official portrait",
+  "nixon": "Richard Nixon vice president portrait",
+  "lbj": "Lyndon B. Johnson official portrait",
+  "goldwater": "Barry Goldwater portrait",
+  "humphrey": "Hubert Humphrey portrait",
+  "wallace": "George Wallace 1968",
+  "obama": "Barack Obama official portrait 2012",
+  "romney": "Mitt Romney portrait",
+  "clinton": "Hillary Clinton official portrait",
+  "trump": "Donald Trump official portrait",
+  "biden": "Joe Biden official portrait"
+ }
+}
