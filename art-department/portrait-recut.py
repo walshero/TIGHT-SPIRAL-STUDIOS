@@ -3,7 +3,8 @@
 # Output 360x450: eyes at EYE_Y, eye-to-chin = EC of the height, face centred. Crop and one warm tone only.
 import json, sys
 from PIL import Image, ImageOps, ImageStat
-SRC='/home/claude/tight-spiral-studios/art-department/commons-scout/cyl-family-v3b-fetch/'
+import os
+SRCS=['/home/claude/tight-spiral-studios/art-department/commons-scout/cyl-family-v3b-fetch/','/home/claude/tight-spiral-studios/art-department/commons-scout/cyl-family-v3c-kennedy-fetch/']
 EYE_Y, EC, OW, OH = 0.44, 0.27, 360, 450
 M = json.load(open('src/face-marks.json'))
 MAT=(246,238,222)
@@ -14,7 +15,7 @@ def duo(im):
     return ImageOps.colorize(g, (29,24,18), (246,238,222))
 out={}
 for k,(eye,chin,cx) in M.items():
-    im = Image.open(SRC+k+'.jpg').convert('RGB'); W,H = im.size
+    im = Image.open([d for d in SRCS if os.path.exists(d+k+'.jpg')][0]+k+'.jpg').convert('RGB'); W,H = im.size
     ec = (chin-eye)*H; ch = ec/EC; cw = ch*OW/OH
     top = eye*H - EYE_Y*ch; left = cx*W - cw/2
     box = [round(left), round(top), round(left+cw), round(top+ch)]
