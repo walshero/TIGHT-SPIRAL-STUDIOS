@@ -1,5 +1,5 @@
 # BUILD CARD: index.html
-CHANGE: v107 founder studio line placed verbatim under the name; v106 studio name and Flok wording; Flok line and closing line still open.
+CHANGE: v108 founder Flok line and closing line placed verbatim; shelf labels made plain names; review copy complete, waits on founder yes to go live.
 
 ## DIRECTOR
 Seats: Rhetorical Situation Director (brief), Creative Director (spine, HALT); Shot Director sits, because the whole ground changes to paper cut
