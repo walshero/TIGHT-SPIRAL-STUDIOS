@@ -1,0 +1,134 @@
+#PF Pulitzer Prize for Fiction (Novel before 1948)
+1921|The Age of Innocence|Edith Wharton
+1928|The Bridge of San Luis Rey|Thornton Wilder
+1932|The Good Earth|Pearl S. Buck
+1937|Gone with the Wind|Margaret Mitchell
+1940|The Grapes of Wrath|John Steinbeck
+1947|All the King's Men|Robert Penn Warren
+1953|The Old Man and the Sea|Ernest Hemingway
+1961|To Kill a Mockingbird|Harper Lee
+1969|House Made of Dawn|N. Scott Momaday
+1981|A Confederacy of Dunces|John Kennedy Toole
+1983|The Color Purple|Alice Walker
+1986|Lonesome Dove|Larry McMurtry
+1988|Beloved|Toni Morrison
+1994|The Shipping News|Annie Proulx
+1998|American Pastoral|Philip Roth
+2000|Interpreter of Maladies|Jhumpa Lahiri
+2001|The Amazing Adventures of Kavalier & Clay|Michael Chabon
+2003|Middlesex|Jeffrey Eugenides
+2004|The Known World|Edward P. Jones
+2005|Gilead|Marilynne Robinson
+2007|The Road|Cormac McCarthy
+2008|The Brief Wondrous Life of Oscar Wao|Junot Díaz
+2009|Olive Kitteridge|Elizabeth Strout
+2011|A Visit from the Goon Squad|Jennifer Egan
+2016|The Sympathizer|Viet Thanh Nguyen
+2017|The Underground Railroad|Colson Whitehead
+2019|The Overstory|Richard Powers
+2020|The Nickel Boys|Colson Whitehead
+2023|Demon Copperhead|Barbara Kingsolver
+2023|Trust|Hernan Diaz
+2025|James|Percival Everett
+#PD Pulitzer Prize for Drama
+1938|Our Town|Thornton Wilder
+1948|A Streetcar Named Desire|Tennessee Williams
+1949|Death of a Salesman|Arthur Miller
+1957|Long Day's Journey into Night|Eugene O'Neill
+1987|Fences|August Wilson
+1990|The Piano Lesson|August Wilson
+1993|Angels in America|Tony Kushner
+2009|Ruined|Lynn Nottage
+#PP Pulitzer Prize for Poetry
+1993|The Wild Iris|Louise Glück
+2012|Life on Mars|Tracy K. Smith
+2021|Postcolonial Love Poem|Natalie Diaz
+#BK Booker Prize
+1978|The Sea, the Sea|Iris Murdoch
+1981|Midnight's Children|Salman Rushdie
+1983|Life & Times of Michael K|J. M. Coetzee
+1989|The Remains of the Day|Kazuo Ishiguro
+1990|Possession|A. S. Byatt
+1991|The Famished Road|Ben Okri
+1992|The English Patient|Michael Ondaatje
+1997|The God of Small Things|Arundhati Roy
+1999|Disgrace|J. M. Coetzee
+2002|Life of Pi|Yann Martel
+2008|The White Tiger|Aravind Adiga
+2009|Wolf Hall|Hilary Mantel
+2014|The Narrow Road to the Deep North|Richard Flanagan
+2015|A Brief History of Seven Killings|Marlon James
+2016|The Sellout|Paul Beatty
+2017|Lincoln in the Bardo|George Saunders
+2018|Milkman|Anna Burns
+2019|Girl, Woman, Other|Bernardine Evaristo
+2019|The Testaments|Margaret Atwood
+2020|Shuggie Bain|Douglas Stuart
+2021|The Promise|Damon Galgut
+2023|Prophet Song|Paul Lynch
+2024|Orbital|Samantha Harvey
+2025|Flesh|David Szalay
+#IB International Booker Prize
+2016|The Vegetarian|Han Kang
+2018|Flights|Olga Tokarczuk
+2022|Tomb of Sand|Geetanjali Shree
+2025|Heart Lamp|Banu Mushtaq
+#NBA National Book Award for Fiction
+1953|Invisible Man|Ralph Ellison
+1983|The Color Purple|Alice Walker
+1985|White Noise|Don DeLillo
+1993|The Shipping News|Annie Proulx
+2011|Salvage the Bones|Jesmyn Ward
+2012|The Round House|Louise Erdrich
+2016|The Underground Railroad|Colson Whitehead
+2017|Sing, Unburied, Sing|Jesmyn Ward
+2024|James|Percival Everett
+#WP Women's Prize for Fiction
+1997|Fugitive Pieces|Anne Michaels
+2004|Small Island|Andrea Levy
+2007|Half of a Yellow Sun|Chimamanda Ngozi Adichie
+2012|The Song of Achilles|Madeline Miller
+2020|Hamnet|Maggie O'Farrell
+2021|Piranesi|Susanna Clarke
+2023|Demon Copperhead|Barbara Kingsolver
+#NOB Nobel Prize in Literature
+1913||Rabindranath Tagore
+1920||Knut Hamsun
+1929||Thomas Mann
+1934||Luigi Pirandello
+1936||Eugene O'Neill
+1938||Pearl S. Buck
+1948||T. S. Eliot
+1949||William Faulkner
+1954||Ernest Hemingway
+1955||Halldór Laxness
+1957||Albert Camus
+1962||John Steinbeck
+1964||Jean-Paul Sartre
+1967||Miguel Ángel Asturias
+1968||Yasunari Kawabata
+1969||Samuel Beckett
+1970||Aleksandr Solzhenitsyn
+1971||Pablo Neruda
+1973||Patrick White
+1982||Gabriel García Márquez
+1983||William Golding
+1986||Wole Soyinka
+1988||Naguib Mahfouz
+1991||Nadine Gordimer
+1992||Derek Walcott
+1993||Toni Morrison
+1994||Kenzaburo Oe
+1995||Seamus Heaney
+1998||José Saramago
+1999||Günter Grass
+2001||V. S. Naipaul
+2003||J. M. Coetzee
+2007||Doris Lessing
+2010||Mario Vargas Llosa
+2012||Mo Yan
+2017||Kazuo Ishiguro
+2018||Olga Tokarczuk
+2020||Louise Glück
+2022||Annie Ernaux
+2024||Han Kang

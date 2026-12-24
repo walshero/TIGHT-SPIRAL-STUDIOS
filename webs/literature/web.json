@@ -1,0 +1,21 @@
+{
+ "title": "Literature Web", "version": "v0.1", "out": "lab/literature-web.html", "start": "beloved",
+ "item": "book", "items": "books", "themeWord": "theme", "themes": "themes",
+ "stage_label": "The web. One thing in the middle, with everything it connects to around it.",
+ "find": "Find a book", "find_label": "Title, author, country or theme", "group_tab": "Prizes",
+ "audience": "Matt first, then his English students and colleagues, looking for what to read or teach next",
+ "banner": "Intent: a reader follows one string from a book they know to one they had not thought of, and can say why the two are tied. Player: Matt first, then students and colleagues.\n     Founder, 2026-12-24: \"I like the way visual thesaurus works - the web of all associated terms. I want to build one for literature.\"",
+ "families": [
+  {"name": "The self", "ground": "#2f5f8f", "accent": "#f2b84b", "string": "#7db4e6", "shape": "round"},
+  {"name": "Love and family", "ground": "#a83a34", "accent": "#f7c56b", "string": "#ff8a7a", "shape": "petal"},
+  {"name": "Power and society", "ground": "#69498f", "accent": "#f3a64a", "string": "#c3a0ee", "shape": "eight"},
+  {"name": "History and violence", "ground": "#5a5148", "accent": "#e8643c", "string": "#d9c9b0", "shape": "star"},
+  {"name": "The world", "ground": "#1f6f74", "accent": "#f4a93f", "string": "#5fc9c9", "shape": "six"},
+  {"name": "Art and truth", "ground": "#a8650f", "accent": "#ffd98a", "string": "#f5b341", "shape": "ticket"}
+ ],
+ "lists": {"WL": "Bokklubben World Library, 100 books chosen by writers from around the world", "BBC": "BBC Culture, 100 Stories That Shaped the World", "LM": "Le Monde, 100 Books of the Century", "NYT": "The New York Times, 100 Best Books of the 21st Century", "ATL": "The Atlantic, The Great American Novels", "LOC": "Library of Congress, Books That Shaped America", "AF": "Africa's 100 Best Books of the 20th Century", "PL": "The 101 Greatest Plays of the Past 100 Years", "GB": "The Greatest Books, a ranking built from many best-book lists"},
+ "nobel_notes": {"Jean-Paul Sartre": " and declined it"},
+ "group_order": ["Nobel Prize in Literature", "Pulitzer Prize for Fiction", "Booker Prize", "International Booker Prize", "National Book Award for Fiction", "Women's Prize for Fiction", "Pulitzer Prize for Drama", "Pulitzer Prize for Poetry", "Pulitzer Prize, Special Citation"],
+ "group_notes": {"Nobel Prize in Literature": "This one goes to a writer, not a book. These are books here by writers who received it.", "Pulitzer Prize for Fiction": "Called the Pulitzer Prize for the Novel until 1947."},
+ "about": "<h2>How these {N} books were chosen</h2><p>Prizes came first: Pulitzer, Booker, International Booker, National Book Award and Women's Prize winners, and books by writers who received the Nobel. Prizes lean recent and English, so the rest come from published lists that range wider, among them the World Library, Africa's 100 Best Books, the BBC's Stories That Shaped the World and Le Monde's Books of the Century. A few well-taught books on none of those lists were added by hand.</p><p>The {T} themes are a reader's judgment, not a fact about the books. Argue with them.</p><p>The jackets are drawn from each book's own themes. None is a real cover.</p>"
+}
