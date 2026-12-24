@@ -1,6 +1,6 @@
 # SIGHTED TRANSCRIPT — review-rewilder.html
 
-build review-rewilder.html · md5 f4fdda5a8c8147979a539c0f8240e178 · crawled 2026-12-24T18:01:16+0000 · viewport 400x840
+build review-rewilder.html · md5 3afc413519d50f2a02c81d304aed282c · crawled 2026-12-24T18:17:19+0000 · viewport 400x840
 
 You can see. You play by looking. Each state below has a screenshot path; open it.
 

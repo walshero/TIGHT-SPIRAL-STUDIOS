@@ -1,6 +1,6 @@
 # EAR TRANSCRIPT — review-rewilder.html
 
-build review-rewilder.html · md5 f4fdda5a8c8147979a539c0f8240e178 · crawled 2026-12-24T18:01:16+0000 · viewport 400x840
+build review-rewilder.html · md5 3afc413519d50f2a02c81d304aed282c · crawled 2026-12-24T18:17:19+0000 · viewport 400x840
 
 You cannot see the screen. You play with a screen reader and your ears.
 You get the accessibility tree (what a screen reader would read), what was announced aloud,
@@ -69,16 +69,15 @@ The walk CYCLES every 4 stops from a cold load: only these are reachable by keyb
 - step 0: pressed "Menu: Rewilder, Lab build" -> state 1. Heard: no sound. Announced: nothing announced
 - step 1: pressed "Start smashing" -> state 2. Heard: 11 short sound(s). Announced: nothing announced
 - step 2: pressed "Lens: show what each thing does" -> state 2. Heard: 6 short sound(s). Announced: nothing announced
-- step 3: pressed "Menu: Rewilder, Lab build" -> state 2. Heard: 6 short sound(s). Announced: nothing announced
-- step 4: pressed "Lens: show what each thing does" -> state 2. Heard: 10 short sound(s). Announced: nothing announced
+- step 3: pressed "Menu: Rewilder, Lab build" -> state 2. Heard: 8 short sound(s). Announced: nothing announced
+- step 4: pressed "Lens: show what each thing does" -> state 2. Heard: 9 short sound(s). Announced: nothing announced
 - step 5: pressed "Menu: Rewilder, Lab build" -> state 2. Heard: 9 short sound(s). Announced: nothing announced
-- step 6: pressed "Lens: show what each thing does" -> state 2. Heard: 5 short sound(s). Announced: nothing announced
-- step 7: pressed "Menu: Rewilder, Lab build" -> state 2. Heard: 8 short sound(s). Announced: nothing announced
+- step 6: pressed "Lens: show what each thing does" -> state 2. Heard: 8 short sound(s). Announced: nothing announced
+- step 7: pressed "Menu: Rewilder, Lab build" -> state 2. Heard: 9 short sound(s). Announced: nothing announced
 
 ## Studio Ears Layer 1 verdict on this build
 VERDICT HALT
-- HALT E2 MUTE WORKS  pressing "Sound on" left the speaker at -36.9 dBFS (floor -70). [CITED] WCAG 2.2 SC 1.4.2.
-- WARN E2 MUTE RESTORE  second press gave -29.9 dBFS against -20.8 before muting.
+- HALT E2 MUTE WORKS  pressing "Sound on" left the speaker at -25.6 dBFS (floor -70). [CITED] WCAG 2.2 SC 1.4.2.
 - WARN E4 SOUND ALONE  step 2 "Lens: show what each thing does": sound, no visible change, no announcement. [CITED] XAG 104.
 - WARN E4 SOUND ALONE  step 3 "Menu: Rewilder, Lab build": sound, no visible change, no announcement. [CITED] XAG 104.
 - WARN E4 SOUND ALONE  step 4 "Lens: show what each thing does": sound, no visible change, no announcement. [CITED] XAG 104.
