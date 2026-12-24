@@ -1,0 +1,10 @@
+{
+ "mode": "category",
+ "per_query": 40,
+ "queries": {
+  "jfk60": "Category:John F. Kennedy in 1960",
+  "jfk59": "Category:John F. Kennedy in 1959",
+  "jfkport": "Category:Portrait photographs of John F. Kennedy",
+  "jfk61": "Category:John F. Kennedy in 1961"
+ }
+}
